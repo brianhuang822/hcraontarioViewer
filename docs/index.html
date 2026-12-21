@@ -20,19 +20,20 @@
     <nav class="tabs" aria-label="Views">
       <a href="#/" data-view="search">Search</a>
       <a href="#/recent" data-view="recent">Recent HCRA actions</a>
+      <a href="#/compare" data-view="compare">Compare</a>
       <a href="#/about" data-view="about">How ratings work</a>
     </nav>
   </div>
 </header>
 
-<div class="notice" role="note">
+<aside class="notice" aria-label="Disclaimer">
   <div class="wrap">
     <strong>Not affiliated with or endorsed by HCRA or Tarion.</strong>
     Data comes from the <a href="https://obd.hcraontario.ca/" rel="noopener" target="_blank">HCRA Ontario Builder Directory</a>.
     Ratings are this site's own calculation, not an official HCRA rating.
     Always check a builder's official HCRA profile before you sign anything.
   </div>
-</div>
+</aside>
 
 <main id="main" class="wrap">
   <section class="kpis" aria-label="Summary">
@@ -104,7 +105,10 @@
 
     <div class="layout" id="layout">
       <div class="results">
-        <p class="count" id="count" aria-live="polite">Loading builders…</p>
+        <div class="results-head">
+          <p class="count" id="count" aria-live="polite">Loading builders…</p>
+          <button type="button" class="btn small" id="csvBtn" title="Download the current results as a spreadsheet">Download CSV</button>
+        </div>
         <div id="list" class="list"></div>
         <div id="sentinel" aria-hidden="true"></div>
         <button type="button" id="more" class="more" hidden>Show more</button>
@@ -126,6 +130,16 @@
         <tbody></tbody>
       </table>
     </div>
+  </section>
+
+  <!-- COMPARE -->
+  <section id="view-compare" class="view" hidden aria-labelledby="compareHeading">
+    <div class="prose">
+      <h2 id="compareHeading">Compare builders</h2>
+      <p class="muted">Pick up to 4 builders with <b>+ Compare</b> on their profile. Rates use the same record as each rating (own or group).
+        <button type="button" class="btn small" id="compareShare">Copy share link</button></p>
+    </div>
+    <div id="compareBody"></div>
   </section>
 
   <!-- ABOUT -->
@@ -180,6 +194,12 @@
     <p class="muted" id="genInfo"></p>
   </section>
 </main>
+
+<aside id="tray" class="tray" hidden aria-label="Compare selection">
+  <span id="trayCount"></span>
+  <a class="btn primary" href="#/compare">Compare</a>
+  <button type="button" class="btn" id="trayClear">Clear</button>
+</aside>
 
 <footer class="foot">
   <div class="wrap">

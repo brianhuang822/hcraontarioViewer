@@ -51,7 +51,20 @@ const state = {
   all: [], byId: new Map(), filtered: [], shown: 0, meta: null,
   f: { ...DEFAULTS }, selected: null, lastFocus: null,
   shards: new Map(), recent: null,
+  pins: loadPins(),
 };
+const MAX_PINS = 4;
+
+function loadPins() {
+  try {
+    const v = JSON.parse(localStorage.getItem('obl.pins') || '[]');
+    return Array.isArray(v) ? v.filter(x => typeof x === 'string').slice(0, 4) : [];
+  } catch { return []; }
+}
+function savePins() {
+  try { localStorage.setItem('obl.pins', JSON.stringify(state.pins)); } catch { /* private mode */ }
+  renderTray();
+}
 
 // ---------- utils ----------
 const $ = (s, el = document) => el.querySelector(s);
@@ -326,9 +339,15 @@ function detailHead(b) {
     <div class="d-actions">
       <a class="btn primary" href="${officialUrl(b)}" target="_blank" rel="noopener">Official HCRA profile ↗</a>
       <button type="button" class="btn" data-copy>Copy link</button>
+      ${pinButton(b.id)}
     </div>
     <button type="button" class="d-close" aria-label="Close details">✕</button>
   </div>`;
+}
+
+function pinButton(id) {
+  const on = state.pins.includes(id);
+  return `<button type="button" class="btn" data-pin="${esc(id)}" aria-pressed="${on}">${on ? '✓ In compare' : '+ Compare'}</button>`;
 }
 
 function ratingSection(b, d) {
@@ -500,17 +519,108 @@ function renderRecent() {
   }).join('') || '<tr><td colspan="5" class="skeleton">No matching actions.</td></tr>';
 }
 
+// ---------- compare ----------
+function renderTray() {
+  const tray = $('#tray');
+  const n = state.pins.length;
+  tray.hidden = n === 0 || (location.hash || '').startsWith('#/compare');
+  $('#trayCount').textContent = `${n} builder${n === 1 ? '' : 's'} selected`;
+}
+function togglePin(id) {
+  const i = state.pins.indexOf(id);
+  if (i >= 0) state.pins.splice(i, 1);
+  else if (state.pins.length >= MAX_PINS) { alert(`You can compare up to ${MAX_PINS} builders. Remove one first.`); return; }
+  else state.pins.push(id);
+  savePins();
+  for (const btn of $$(`[data-pin="${CSS.escape(id)}"]`)) btn.outerHTML = pinButton(id);
+  if ((location.hash || '').startsWith('#/compare')) renderCompare();
+}
+const per100 = (n, h) => (h ? ((n / h) * 100).toFixed(2) : '–');
+async function renderCompare() {
+  const host = $('#compareBody');
+  const pins = state.pins.filter(id => state.byId.has(id));
+  if (!pins.length) {
+    host.innerHTML = `<p class="muted">Nothing to compare yet. Open a builder and choose <b>+ Compare</b> (up to ${MAX_PINS}).</p>`;
+    return;
+  }
+  host.innerHTML = '<p class="skeleton">Loading…</p>';
+  const rows = await Promise.all(pins.map(async id => [state.byId.get(id), await loadDetail(id).catch(() => ({}))]));
+  const flagsText = f => FLAG_INFO.filter(([bit]) => f & bit).map(([, l]) => l);
+  const defs = [
+    ['Licence status', (b) => badge(b.st)],
+    ['Rating', (b) => `${scoreRing(b)} <div>${ratingLabel(b.r)}${b.r != null ? ` · ${['low', 'medium', 'high'][b.cf]} confidence` : ''}</div>`],
+    ['Record used', (b) => (b.r == null ? '–' : b.g ? `Group: ${esc(b.un || '')}` : 'Own')],
+    ['Homes under warranty', (b, d) => (d.sb ? fmtN(d.sb.h) + (d.sb.basis === 'g' ? ' (group)' : '') : fmtN(b.h))],
+    ['Conciliations / 100 homes', (b, d) => (d.sb ? `${per100(d.sb.cc, d.sb.h)} <span class="muted">(${d.sb.rr.cc.toFixed(2)}× avg)</span>` : '–')],
+    ['Minor claims / 100 homes', (b, d) => (d.sb ? `${per100(d.sb.mi, d.sb.h)} <span class="muted">(${d.sb.rr.mi.toFixed(2)}× avg)</span>` : '–')],
+    ['Major claims / 100 homes', (b, d) => (d.sb ? `${per100(d.sb.ma, d.sb.h)} <span class="muted">(${d.sb.rr.ma.toFixed(2)}× avg)</span>` : '–')],
+    ['Owed to Tarion', (b, d) => {
+      if (d.sb && d.sb.owed) return money.format(d.sb.owed) + (d.sb.owedBy === 'g' ? ' <span class="muted">(group)</span>' : '');
+      return money.format((d.own && d.own.owed) || 0);
+    }],
+    ['Red flags', (b) => (flagsText(b.f || 0).length ? flagChips(b.f) : 'None')],
+    ['HCRA notices', (b, d) => fmtN((d.nops || []).length)],
+    ['Charges / convictions', (b, d) => `${fmtN((d.charges || []).filter(c => c.s === 'charged').length)} / ${fmtN((d.charges || []).filter(c => c.s === 'convicted').length)}`],
+    ['Cancelled condo projects', (b, d) => fmtN((d.condos || []).filter(c => /cancel/i.test(c.st)).length)],
+    ['First licensed', (b, d) => esc(fmtDate((d.lic || {}).first) || '–')],
+    ['Licence expiry', (b, d) => esc(fmtDate((d.lic || {}).exp) || '–')],
+    ['City', (b) => esc(b.c || '–')],
+    ['Official profile', (b) => `<a href="${officialUrl(b)}" target="_blank" rel="noopener">HCRA ↗</a>`],
+  ];
+  let html = `<div class="table-wrap"><table class="tbl compare"><thead><tr><th scope="col"><span class="sr-only">Measure</span></th>` +
+    rows.map(([b]) => `<th scope="col"><button type="button" class="linkish" data-open="${esc(b.id)}">${esc(b.n)}</button>
+      <div class="muted">${esc(b.id)}</div><button type="button" class="chip" data-pin="${esc(b.id)}">Remove</button></th>`).join('') +
+    `</tr></thead><tbody>`;
+  for (const [label, fn] of defs) html += `<tr><th scope="row">${label}</th>${rows.map(([b, d]) => `<td>${fn(b, d)}</td>`).join('')}</tr>`;
+  html += `</tbody></table></div>`;
+  host.innerHTML = html;
+  const share = location.origin + location.pathname + '#/compare/' + encodeURIComponent(pins.join(','));
+  $('#compareShare').dataset.url = share;
+}
+
+// ---------- CSV export ----------
+function csvCell(v) {
+  let s = String(v ?? '');
+  if (/^[=+\-@\t\r]/.test(s)) s = "'" + s;           // spreadsheet formula injection guard
+  return /[",\n\r]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
+}
+function downloadCsv() {
+  const head = ['licence_or_id', 'name', 'operating_name', 'status', 'city', 'related_group', 'rating', 'rating_basis',
+    'confidence', 'homes_under_warranty_own', 'homes_under_warranty_basis', 'red_flags', 'first_licensed_year', 'hcra_profile'];
+  const lines = [head.join(',')];
+  for (const b of state.filtered) {
+    const flags = FLAG_INFO.filter(([bit]) => (b.f || 0) & bit).map(([, l]) => l).join('; ');
+    lines.push([b.id, b.n, b.op || '', statusLabel(b.st), b.c || '', b.un || '', b.r ?? '', b.r == null ? '' : b.g ? 'group' : 'own',
+      b.r == null ? '' : ['low', 'medium', 'high'][b.cf], b.h || 0, homesOf(b), flags, b.y || '', officialUrl(b)].map(csvCell).join(','));
+  }
+  const blob = new Blob(['\ufeff' + lines.join('\r\n')], { type: 'text/csv;charset=utf-8' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = `ontario-builders-${state.meta.listDate}.csv`;
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+}
+
 // ---------- routing ----------
 function route() {
   const h = location.hash || '#/';
   let view = 'search';
   if (h.startsWith('#/recent')) view = 'recent';
   else if (h.startsWith('#/about')) view = 'about';
-  for (const v of ['search', 'recent', 'about']) $(`#view-${v}`).hidden = v !== view;
+  else if (h.startsWith('#/compare')) view = 'compare';
+  for (const v of ['search', 'recent', 'about', 'compare']) $(`#view-${v}`).hidden = v !== view;
   for (const a of $$('.tabs a')) {
     if (a.dataset.view === view) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
   }
   if (view === 'recent') showRecent();
+  if (view === 'compare') {
+    const ids = (h.match(/^#\/compare\/(.+)$/) || [])[1];
+    if (ids) {
+      state.pins = decodeURIComponent(ids).split(',').filter(id => state.byId.has(id)).slice(0, MAX_PINS);
+      savePins();
+    }
+    renderCompare();
+  }
   const m = h.match(/^#\/b\/(.+)$/);
   if (m) {
     const id = decodeURIComponent(m[1]);
@@ -520,9 +630,9 @@ function route() {
   }
 }
 function go(hash) {
-  if (location.hash === hash) return route();
-  history.pushState(null, '', location.pathname + location.search + hash);
+  if (location.hash !== hash) history.pushState(null, '', location.pathname + location.search + hash);
   route();
+  renderTray();
 }
 
 // ---------- init ----------
@@ -591,6 +701,17 @@ function bind() {
     }
     const retry = e.target.closest('[data-retry]');
     if (retry) { const id = retry.dataset.retry; state.selected = null; return openDetail(id); }
+    const pin = e.target.closest('[data-pin]');
+    if (pin) return togglePin(pin.dataset.pin);
+    if (e.target.closest('#trayClear')) { state.pins = []; savePins(); for (const b of $$('[data-pin]')) b.outerHTML = pinButton(b.dataset.pin); return; }
+    if (e.target.closest('#csvBtn')) return downloadCsv();
+    const share = e.target.closest('#compareShare');
+    if (share) {
+      const url = share.dataset.url || location.href;
+      (navigator.clipboard ? navigator.clipboard.writeText(url) : Promise.reject())
+        .then(() => { share.textContent = 'Link copied'; }, () => { window.prompt('Copy this link:', url); });
+      return;
+    }
     const copy = e.target.closest('[data-copy]');
     if (copy) {
       const url = location.href;
@@ -603,8 +724,8 @@ function bind() {
     if (e.key === '/' && document.activeElement === document.body) { e.preventDefault(); $('#q').focus(); }
   });
   $('#recentQ').addEventListener('input', () => state.recent && renderRecent());
-  window.addEventListener('popstate', route);
-  window.addEventListener('hashchange', route);
+  window.addEventListener('popstate', () => { route(); renderTray(); });
+  window.addEventListener('hashchange', () => { route(); renderTray(); });
 }
 
 async function init() {
@@ -620,6 +741,7 @@ async function init() {
   fillMeta();
   applyFilters();
   route();
+  renderTray();
 }
 
 init();

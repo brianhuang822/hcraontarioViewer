@@ -4,7 +4,9 @@ Live site: **https://brianhuang822.github.io/hcraontarioViewer/** (the path is c
 
 A static, dependency-free site for looking up Ontario new-home builders. It covers licence status,
 Tarion warranty record, convictions, HCRA Notices of Proposal, licence conditions, insolvency and
-cancelled condo projects, plus a transparent rating calculated from those numbers.
+cancelled condo projects, plus a transparent rating calculated from those numbers. You can compare up
+to 4 builders side by side (with a shareable link), export any filtered list to CSV, and browse HCRA's
+recent regulatory actions.
 
 > Not affiliated with or endorsed by the Home Construction Regulatory Authority (HCRA) or Tarion.
 > All data comes from the [HCRA Ontario Builder Directory](https://obd.hcraontario.ca/), whose terms

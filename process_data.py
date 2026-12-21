@@ -331,9 +331,9 @@ def rate_entity(status, own, group, charges, conditions, nops, insolvency, condo
     if active_insolvency:
         flags |= FLAG_INSOLVENT
     owed = own["owed"] if own else 0
-    owed_label = "Owes Tarion"
+    owed_label, owed_by = "Owes Tarion", "o"
     if basis == "g" and group and group["owed"] > owed:
-        owed, owed_label = group["owed"], "Group owes Tarion"
+        owed, owed_label, owed_by = group["owed"], "Group owes Tarion", "g"
     if owed > 0:
         flags |= FLAG_OWES
         per_home = owed / stats["h"] if stats and stats["h"] else float("inf")
@@ -375,6 +375,9 @@ def rate_entity(status, own, group, charges, conditions, nops, insolvency, condo
         "cap": cap,
         "final": final,
     }
+    if owed > 0:
+        breakdown["owed"] = round(owed, 2)
+        breakdown["owedBy"] = owed_by
     return final, basis, breakdown, flags
 
 
