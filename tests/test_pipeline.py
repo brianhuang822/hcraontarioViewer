@@ -362,6 +362,7 @@ def test_rating_history_ignores_small_drift_and_replaces_same_day():
     assert pdm.update_rating_history(h, {"B1": [3.6] + snap[1:]}, "2026-12-21") == 0   # Ontario average drift
     assert pdm.update_rating_history(h, {"B1": [3.8] + snap[1:]}, "2026-12-21") == 1   # a real move
     assert pdm.update_rating_history(h, {"B1": [3.9, 120, 1, 0, 0, 0, 0]}, "2026-12-21") == 1  # rebuilt same day
+    assert pdm.update_rating_history(h, {"B1": [3.9, 120, 1, 0, 0, 0, 0]}, "2026-12-21") == 0  # nothing new: not counted
     assert h == {"B1": [["2024-01-28"] + snap, ["2026-12-21", 3.9, 120, 1, 0, 0, 0, 0]]}
     pdm.update_rating_history(h, {"B1": snap}, "2026-12-21")       # same day, back to the old values
     assert h["B1"] == [["2024-01-28"] + snap]
@@ -518,3 +519,30 @@ def test_status_history_records_changes_once():
     scrape.update_status_history(h, [{"ACCOUNTNUMBER": "B1", "LICENSESTATUS": "Revoked"}], "2026-12-28")
     assert n == 1 and h["B1"] == [["Licensed", "2024-01-28"], ["Revoked", "2026-12-21"]]
     assert h["B2"] == [["Licensed", "2026-12-21"]]
+
+
+# ---- similar-builder ranks -------------------------------------------------------------------
+def test_peer_type():
+    t = lambda fh, co: pdm.peer_type({"fh": fh, "co": co})
+    assert (t(100, 0), t(90, 10), t(50, 50), t(5, 95), t(0, 0)) == ("f", "f", "m", "c", "m")
+
+
+def test_peer_ranks_compare_like_with_like():
+    # 40 mid-size freehold builders rated 2.0-3.95 (steps of 0.05), plus condo builders that must not count.
+    rows = [(f"F{i}", round(2 + i * 0.05, 2), 300, "f", True) for i in range(40)]
+    rows += [(f"C{i}", 5.0, 300, "c", True) for i in range(40)]
+    rows += [("small", 1.0, 49, "f", True), ("big", 1.0, 5000, "f", True)]
+    out = pdm.peer_ranks(rows)
+    assert out["F0"] == {"p": 0, "n": 39, "t": "f", "lo": 200, "hi": 1000, "med": 3.0}
+    assert out["F39"]["p"] == 100
+    assert out["C5"]["p"] == 50                     # all tied: the middle, not the bottom or the top
+    assert "small" not in out                       # too few homes to rank
+    assert "big" not in out                         # no peers its size
+
+
+def test_peer_ranks_fall_back_across_home_types_and_skip_group_rated():
+    rows = [(f"F{i}", 3.0, 100, "f", True) for i in range(40)] + [("M", 4.0, 100, "m", True), ("G", 2.0, 100, "f", False)]
+    out = pdm.peer_ranks(rows)
+    assert out["M"]["t"] == "" and out["M"]["n"] == 40 and out["M"]["p"] == 100
+    assert out["G"]["n"] == 40 and out["G"]["p"] == 0       # ranked, but not a peer itself
+    assert out["F0"]["n"] == 39

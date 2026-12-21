@@ -71,10 +71,13 @@ No third-party packages are needed except `pytest` for the tests.
 Full write-up on the site under "How ratings work".
 
 1. **Warranty record.** Chargeable conciliations, minor claims and major structural claims (×2 weight)
-   per home under warranty, each compared with the Ontario average across licensed builders. Small
+   per home delivered in the current year and the 10 before it (HCRA labels these "under warranty"),
+   each compared with the Ontario average across licensed builders. Small
    samples are pulled toward the average (Gamma–Poisson empirical-Bayes prior worth one average event
    per metric). An average record scores 3.5, and each halving or doubling of the issue rate is ±1.5.
-2. **Basis.** A company with under 25 homes under warranty that belongs to a larger related-company
+   Most builders beat the average rate, so profiles also rank the rating against similar licensed
+   builders (same home type and size band, 50+ homes).
+2. **Basis.** A company with under 25 delivered homes that belongs to a larger related-company
    group uses the group's record (labelled "group record"). With no warranty data at all it is
    **Not rated**. No more free 5.0s.
 3. **Regulatory adjustments.** Convictions, unresolved charges, licence conditions, pending HCRA

@@ -166,6 +166,12 @@ h1, h2, h3 { line-height: 1.2; }
 .rating-row .label { font-size: 1.05rem; font-weight: 600; }
 .rating-row .basis { font-size: .84rem; color: var(--ink-2); margin-top: 2px; }
 .linkish { font: inherit; color: var(--link); background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; text-align: left; }
+.peer { margin-top: 14px; font-size: .86rem; }
+.peer p { margin: 6px 0 0; }
+.peer-track { position: relative; height: 6px; border-radius: 3px; background: var(--hair); }
+.peer-track::after { content: ""; position: absolute; left: 50%; top: -3px; bottom: -3px; width: 1px; background: var(--ink-2); }
+.peer-dot { position: absolute; top: 50%; width: 14px; height: 14px; border-radius: 50%; background: var(--ink); border: 2px solid var(--surface); transform: translate(-50%, -50%); z-index: 1; }
+.peer-axis { display: flex; justify-content: space-between; color: var(--ink-2); font-size: .7rem; margin-top: 5px; }
 .breakdown { margin-top: 12px; font-size: .86rem; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 12px; }
 .breakdown .v { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
 .breakdown .neg { color: var(--critical-ink); }
