@@ -1,217 +1,568 @@
 #!/usr/bin/env python3
-"""Process HCRA Ontario builder data into a single JSON for the static web UI."""
+"""Turn the raw HCRA Ontario Builder Directory cache into the static site's data files.
+
+Outputs (all under docs/data/):
+  index.json       one compact row per builder / related-company group (loaded up front)
+  d/NN.json        64 detail shards (contact, licence, convictions, notices, ...), lazy-loaded
+  recent.json      HCRA's recent regulatory actions feed
+
+The rating is this project's own calculation, NOT an HCRA rating. See METHODOLOGY below,
+which is also rendered on the site.
+"""
 
 import json
+import math
 import os
+import re
 import statistics
+import sys
+from datetime import date, datetime, timezone
 
+ROOT = os.path.dirname(os.path.abspath(__file__))
+OUT_DIR = os.path.join(ROOT, "docs", "data")
+SHARDS = 64
+LEGACY_FETCH_DATE = "2024-01-28"
 
-def load_json_safe(path):
-    try:
-        with open(path) as f:
-            return json.load(f)
-    except Exception:
-        return None
+UMBRELLA = "NULL/UMBRELLA"
+TARION_CONVICTION = "NULL/TarionConviction"
 
+# ---- rating parameters (documented on the site) -------------------------------------------
+PRIOR_EVENTS = 1.0          # Gamma-Poisson prior: equivalent to one "average" event per metric
+METRIC_WEIGHTS = {"cc": 1.0, "mi": 1.0, "ma": 2.0}
+BASE_SCORE = 3.5            # an exactly-average warranty record
+POINTS_PER_DOUBLING = 1.5   # each doubling (halving) of the issue rate costs (earns) this much
+MIN_OWN_HOMES = 25          # below this, prefer the related-group record when it is larger
+RECENT_YEARS = 10
+OWED_BIG = 25000            # owed to Tarion at/above this AND ...
+OWED_BIG_PER_HOME = 50      # ... at least this per home under warranty costs -1.0 instead of -0.5
 
-def to_int(val):
-    try:
-        return max(0, int(float(val or 0)))
-    except Exception:
-        return 0
+FLAG_CONVICTED = 1
+FLAG_CHARGED = 2
+FLAG_CONDITIONS = 4
+FLAG_NOP = 8
+FLAG_INSOLVENT = 16
+FLAG_OWES = 32
+FLAG_CONDO_CANCELLED = 64
+FLAG_BARRED = 128
 
-
-STATUS_PENALTIES = {
-    "Licensed": 0.0,
-    "Licensed with Conditions": -0.3,
-    "Expired": -0.5,
-    "Resigned": -0.3,
-    "Refused": -1.0,
-    "Revoked": -2.0,
-    "Suspended": -1.5,
-    "NULL/TarionConviction": -1.5,
-    "Unlicensed": -0.5,
-    "NULL/UMBRELLA": 0.0,
+STATUS_CAPS = {
+    "Revoked": 1.0,
+    "Suspended": 1.0,
+    "Refused": 1.0,
+    TARION_CONVICTION: 1.0,
 }
 
 
-def compute_score(homes, cc, minor, major, convictions, has_conditions, has_breach, status):
-    score = 5.0
-
-    if homes > 0:
-        cc_rate = cc / homes
-        minor_rate = minor / homes
-        major_rate = major / homes
-        # Conciliation rate: 10% rate = -1.0, max -1.5
-        score -= min(cc_rate * 10, 1.5)
-        # Minor claims: 10% rate = -0.8, max -1.0
-        score -= min(minor_rate * 8, 1.0)
-        # Major claims: weighted more heavily, max -1.5
-        score -= min(major_rate * 15, 1.5)
-
-    # Convictions: -0.4 each, max -2.0
-    score -= min(convictions * 0.4, 2.0)
-
-    if has_conditions:
-        score -= 0.3
-
-    if has_breach:
-        score -= 1.0
-
-    score += STATUS_PENALTIES.get(status, -0.5)
-
-    return round(max(0.5, min(5.0, score)), 2)
+# ---- helpers --------------------------------------------------------------------------------
+def load_json(path, default=None):
+    try:
+        with open(path, encoding="utf-8") as f:
+            return json.load(f)
+    except (OSError, json.JSONDecodeError):
+        return default
 
 
-def main():
-    os.makedirs("docs", exist_ok=True)
+def norm_keys(d):
+    """The API renamed fields between 2024 and 2026 ("Umbrella ID" -> "Umbrella_ID",
+    "VB_NAME" -> "VB_Name", ...). Canonical form: spaces -> underscores, upper case."""
+    if not isinstance(d, dict):
+        return {}
+    return {str(k).strip().replace(" ", "_").upper(): v for k, v in d.items()}
 
-    print("Loading umbrella data...")
-    umbrella_cache = {}
-    for fname in os.listdir("Umbrella"):
-        uid = fname.replace(".json", "")
-        data = load_json_safe(f"Umbrella/{fname}")
-        if data:
-            umbrella_cache[uid] = data
 
-    print(f"Loaded {len(umbrella_cache)} umbrella files")
+def norm_list(v):
+    return [norm_keys(x) for x in v] if isinstance(v, list) else []
 
-    print("Loading builders list...")
-    with open("builders.json") as f:
-        builders_list = json.load(f)
 
-    print(f"Processing {len(builders_list)} builders...")
+def num(v):
+    if v is None:
+        return 0.0
+    try:
+        f = float(str(v).replace(",", "").replace("$", "").strip() or 0)
+    except ValueError:
+        return 0.0
+    return f if math.isfinite(f) and f > 0 else 0.0
 
-    output_builders = []
 
-    for idx, binfo in enumerate(builders_list):
-        if idx % 5000 == 0:
-            print(f"  {idx}/{len(builders_list)}...")
+def count(v):
+    return int(round(num(v)))
 
-        account = binfo.get("ACCOUNTNUMBER") or ""
-        name = binfo.get("NAME") or "Unknown"
-        op_name = binfo.get("OPERATINGNAME")
-        city = binfo.get("ADDRESS_2_CITY") or ""
-        status = binfo.get("LICENSESTATUS") or "Unknown"
 
-        homes = 0
-        cc = 0
-        minor = 0
-        major = 0
-        convictions = 0
-        has_conditions = False
-        has_breach = False
-        umbrella_id = None
-        umbrella_name = None
-        address = ""
-        phone = ""
-        website = ""
-        email = ""
+def text(v):
+    if v is None:
+        return ""
+    s = str(v).strip()
+    return "" if s.upper() in ("NULL", "NONE", "N/A") else s
 
-        if status == "NULL/UMBRELLA":
-            data = umbrella_cache.get(str(account))
-            if data:
-                summ_list = data.get("umbrellaSummary", [])
-                s = summ_list[0] if summ_list else {}
-                homes = to_int(s.get("SUMM_TOTAL"))
-                cc = to_int(s.get("SUMM_CC"))
-                minor = to_int(s.get("SUMM_MINOR"))
-                major = to_int(s.get("SUMM_MAJOR"))
-                has_breach = bool(to_int(s.get("BREACH")))
-                address = s.get("ADDRESS") or ""
-                phone = s.get("TELEPHONE") or ""
-                website = s.get("WEBSITEURL") or ""
-                email = s.get("EMAIL") or ""
-        else:
-            data = load_json_safe(f"Builder/{account}.json")
-            if data:
-                summ_list = data.get("builderSummary", [])
-                s = summ_list[0] if summ_list else {}
-                homes = to_int(s.get("SUMM_TOTAL"))
-                cc = to_int(s.get("SUMM_CC"))
-                minor = to_int(s.get("SUMM_MINOR"))
-                major = to_int(s.get("SUMM_MAJOR"))
-                has_breach = bool(to_int(s.get("BREACH")))
-                address = s.get("ADDRESS") or ""
-                phone = s.get("TELEPHONE") or ""
-                website = s.get("WEBSITEURL") or ""
-                email = s.get("EMAIL") or ""
 
-                umbrella_id_raw = s.get("Umbrella ID")
-                umbrella_name = s.get("Umbrella")
-                if umbrella_id_raw and str(umbrella_id_raw) not in ("None", "null", ""):
-                    umbrella_id = str(umbrella_id_raw)
+_DATE_PATTERNS = [
+    (re.compile(r"^(\d{4})-(\d{2})-(\d{2})"), "ymd"),
+    (re.compile(r"^(\d{1,2})/(\d{1,2})/(\d{4})"), "mdy"),
+]
 
-                convictions = len(data.get("builderConvictions") or [])
-                has_conditions = bool(data.get("builderConditions"))
 
-                # If part of umbrella, use umbrella's aggregate stats for scoring
-                if umbrella_id and umbrella_id in umbrella_cache:
-                    umb = umbrella_cache[umbrella_id]
-                    us_list = umb.get("umbrellaSummary", [])
-                    us = us_list[0] if us_list else {}
-                    homes = to_int(us.get("SUMM_TOTAL")) or homes
-                    cc = to_int(us.get("SUMM_CC")) or cc
-                    minor = to_int(us.get("SUMM_MINOR")) or minor
-                    major = to_int(us.get("SUMM_MAJOR")) or major
+def iso_date(v):
+    s = text(v)
+    if not s:
+        return ""
+    for rx, kind in _DATE_PATTERNS:
+        m = rx.match(s)
+        if m:
+            if kind == "ymd":
+                y, mo, d = m.groups()
+            else:
+                mo, d, y = m.groups()
+            try:
+                return date(int(y), int(mo), int(d)).isoformat()
+            except ValueError:
+                return ""
+    return ""
 
-        score = compute_score(homes, cc, minor, major, convictions, has_conditions, has_breach, status)
 
-        entry = {
-            "id": account,
-            "n": name,
-            "c": city,
-            "st": status,
-            "sc": score,
-            "h": homes,
-            "cc": cc,
-            "mi": minor,
-            "ma": major,
-            "cv": convictions,
-        }
-        if op_name:
-            entry["op"] = op_name
-        if umbrella_id:
-            entry["uid"] = umbrella_id
-        if umbrella_name:
-            entry["un"] = umbrella_name
-        if has_conditions:
-            entry["cond"] = True
-        if has_breach:
-            entry["br"] = True
-        if address:
-            entry["addr"] = address
-        if phone:
-            entry["ph"] = phone
-        if website and website.strip():
-            entry["web"] = website.strip()
-        if email:
-            entry["em"] = email
+def clean_city(v):
+    s = text(v)
+    s = re.sub(r",?\s*(ON|ONT|Ontario)\.?$", "", s, flags=re.I).strip(" ,")
+    if s and (s.isupper() or s.islower()):
+        s = " ".join(w.capitalize() if not re.match(r"^(of|the|and)$", w, re.I) or i == 0 else w.lower()
+                     for i, w in enumerate(re.split(r"\s+", s.lower())))
+        s = "-".join(p[:1].upper() + p[1:] for p in s.split("-"))
+    return s
 
-        output_builders.append(entry)
 
-    scores = [b["sc"] for b in output_builders]
-    avg_score = round(statistics.mean(scores), 2)
-    median_score = round(statistics.median(scores), 2)
+def clean_url(v):
+    s = text(v)
+    if not s or " " in s or "." not in s:
+        return ""
+    if not re.match(r"^https?://", s, re.I):
+        s = "https://" + s
+    return s if re.match(r"^https?://[^\s<>\"']+$", s, re.I) else ""
 
-    output = {
-        "builders": output_builders,
-        "stats": {
-            "total": len(output_builders),
-            "avg": avg_score,
-            "median": median_score,
-        },
+
+def shard_of(key):
+    """Must match shardOf() in docs/app.js."""
+    h = 0
+    for ch in key:
+        h = (h * 31 + ord(ch)) & 0xFFFFFFFF
+    return h % SHARDS
+
+
+def years_ago(iso, today):
+    if not iso:
+        return None
+    try:
+        d = date.fromisoformat(iso)
+    except ValueError:
+        return None
+    return (today - d).days / 365.25
+
+
+# ---- extraction -------------------------------------------------------------------------------
+def summary_stats(s):
+    """Warranty statistics from a builderSummary / umbrellaSummary row (normalised keys)."""
+    owed = num(s.get("TOTAL_OUTSTANDING_AMOUNT")) or num(s.get("OUTSTANDINGAMT"))
+    tab = num(s.get("TAB")) or num(s.get("OUTSTANDINGAMTTAB"))
+    breach = num(s.get("BREACH"))
+    return {
+        "h": count(s.get("SUMM_TOTAL")),
+        "fh": count(s.get("SUMM_FREEHOLD")),
+        "co": count(s.get("SUMM_CONDO")),
+        "cc": count(s.get("SUMM_CC")),
+        "mi": count(s.get("SUMM_MINOR")),
+        "ma": count(s.get("SUMM_MAJOR")),
+        "mia": round(num(s.get("SUMM_MINOR_AMT")), 2),
+        "maa": round(num(s.get("SUMM_MAJOR_AMT")), 2),
+        "tca": round(num(s.get("SUMM_TOTAL_CLAIMS")), 2),
+        "owed": round(max(owed, tab + breach), 2),
+        "tab": round(tab, 2),
+        "breach": round(breach, 2),
     }
 
-    out_path = "docs/data.json"
-    print(f"Writing {out_path}...")
-    with open(out_path, "w") as f:
-        json.dump(output, f, separators=(",", ":"))
 
-    size_mb = os.path.getsize(out_path) / 1024 / 1024
-    print(f"Done! {len(output_builders)} builders, avg={avg_score}, median={median_score}")
-    print(f"Output size: {size_mb:.1f} MB")
+def is_convicted(disposition):
+    d = (disposition or "").lower()
+    return "convict" in d or "suspended sentence" in d or d.startswith("fine")
+
+
+def extract_charges(rows):
+    out = []
+    seen = set()
+    for c in rows:
+        key = (text(c.get("CHARGE_ID")), text(c.get("CHARGE_TYPE")), text(c.get("CHARGE_DATE")))
+        if key in seen:
+            continue
+        seen.add(key)
+        disp = text(c.get("DISPOSITION_TYPE"))
+        withdrawn = "withdrawn" in disp.lower() or "stayed" in disp.lower() or "dismiss" in disp.lower()
+        out.append({
+            "t": text(c.get("CHARGE_TYPE")),
+            "cd": iso_date(c.get("CHARGE_DATE")),
+            "dd": iso_date(c.get("DISPOSITION_DATE")),
+            "dt": disp,
+            "fine": round(num(c.get("TOTAL_FINE_AMOUNT")) or num(c.get("THE_FINE_")), 2),
+            "s": "convicted" if is_convicted(disp) else "withdrawn" if withdrawn else "charged",
+        })
+    out.sort(key=lambda x: x["dd"] or x["cd"], reverse=True)
+    return out
+
+
+def extract_nops(rows):
+    out = []
+    for n in rows:
+        if text(n.get("SHOW_ON_OBD_FLAG")).lower() == "false":
+            continue
+        url = text(n.get("SHAREPOINT_URL"))
+        out.append({
+            "d": iso_date(n.get("DATE_ISSUED")) or iso_date(n.get("CREATED_ON_DATE")),
+            "a": text(n.get("LICENCE_ACTION")) or text(n.get("ACTION_VALUE")),
+            "h": text(n.get("OBD_HEADER_VALUE")),
+            "b": text(n.get("PROFILE_BANNER")),
+            "doc": text(n.get("DOCUMENT_NAME")),
+            "url": url if url.startswith("https://") else "",
+        })
+    out.sort(key=lambda x: x["d"], reverse=True)
+    return out
+
+
+def extract_conditions(rows):
+    out = [{"d": iso_date(c.get("HCRA_EFFECTIVEDATE")), "t": text(c.get("HCRA_DESCRIPTION"))} for c in rows]
+    return [c for c in out if c["t"]]
+
+
+def extract_insolvency(rows):
+    out = []
+    for r in rows:
+        url = text(r.get("DOC_SHAREPOINT_URL"))
+        out.append({
+            "type": text(r.get("INSOLVENCY_PROCEEDING_TYPE")),
+            "firm": text(r.get("INSOLVENCY_FIRM")),
+            "d": iso_date(r.get("DECISION_DATE")) or iso_date(r.get("DATE_HCRA_INFORMED")),
+            "end": iso_date(r.get("INSOLVENCY_DISSOLVED_DATE")),
+            "proj": text(r.get("PROJECT_NAMES")),
+            "url": url if url.startswith("https://") else "",
+        })
+    return out
+
+
+def extract_condos(rows):
+    out = []
+    for p in rows:
+        out.append({
+            "n": text(p.get("CONDO_PROJECT_NAME")),
+            "st": text(p.get("PROJECT_STATUS")),
+            "loc": clean_city(p.get("LOCATION")),
+            "addr": text(p.get("ADDRESS")),
+            "u": count(p.get("#_OF_UNITS")),
+            "term": count(p.get("#_OF_TERMINATIONS")),
+            "why": text(p.get("HCRA_CANCELLATIONREASON")).replace(";", "; "),
+            "d": iso_date(p.get("LAST_STATUS_UPDATE")),
+        })
+    out.sort(key=lambda x: x["d"], reverse=True)
+    return out
+
+
+# ---- rating -----------------------------------------------------------------------------------
+def population_rates(stats_iter):
+    """Homes-weighted Ontario average issue rates per home, from currently licensed builders."""
+    h = cc = mi = ma = 0
+    for s in stats_iter:
+        if s["h"] > 0:
+            h += s["h"]
+            cc += s["cc"]
+            mi += s["mi"]
+            ma += s["ma"]
+    if h == 0:
+        return {"cc": 0.0067, "mi": 0.0024, "ma": 0.00007, "homes": 0}
+    # Guard against a zero rate (would make the prior degenerate).
+    return {"cc": max(cc / h, 1e-5), "mi": max(mi / h, 1e-5), "ma": max(ma / h, 1e-6), "homes": h}
+
+
+def warranty_score(s, pop):
+    """Empirical-Bayes (Gamma-Poisson) shrinkage of each issue rate toward the Ontario average,
+    then a log-scale score: average record = 3.5, half the average issue rate = 5.0."""
+    rr = {}
+    for m in ("cc", "mi", "ma"):
+        p = pop[m]
+        k = PRIOR_EVENTS / p                       # prior strength in homes
+        post = (s[m] + PRIOR_EVENTS) / (s["h"] + k)
+        rr[m] = post / p
+    combined = sum(METRIC_WEIGHTS[m] * rr[m] for m in rr) / sum(METRIC_WEIGHTS.values())
+    score = BASE_SCORE - POINTS_PER_DOUBLING * math.log2(combined)
+    return max(0.5, min(5.0, score)), rr, combined
+
+
+def confidence(h):
+    return 0 if h < 50 else 1 if h < 500 else 2
+
+
+def rate_entity(status, own, group, charges, conditions, nops, insolvency, condos, pop, today):
+    """Returns (rating or None, basis 'o'/'g'/None, breakdown dict, flags)."""
+    flags = 0
+    adj = []
+
+    basis, stats = None, None
+    if own and own["h"] >= MIN_OWN_HOMES:
+        basis, stats = "o", own
+    elif group and group["h"] > (own["h"] if own else 0):
+        basis, stats = "g", group
+    elif own and own["h"] > 0:
+        basis, stats = "o", own
+
+    # Regulatory record (always the entity's own record).
+    convicted = [c for c in charges if c["s"] == "convicted"]
+    pending = [c for c in charges if c["s"] == "charged"]
+    if convicted:
+        flags |= FLAG_CONVICTED
+        recent = [c for c in convicted if (years_ago(c["dd"] or c["cd"], today) or 99) <= RECENT_YEARS]
+        old = len(convicted) - len(recent)
+        if recent:
+            adj.append([f"{len(recent)} conviction(s) in the last {RECENT_YEARS} years", -min(0.75 * len(recent), 2.0)])
+        if old:
+            adj.append([f"{old} older conviction(s)", -min(0.25 * old, 0.5)])
+    if pending:
+        flags |= FLAG_CHARGED
+        adj.append([f"{len(pending)} charge(s) not yet resolved", -min(0.25 * len(pending), 0.5)])
+    if conditions or "Condition" in status:
+        flags |= FLAG_CONDITIONS
+        adj.append(["Conditions on licence", -0.5])
+    if "NOP" in status or "Under Appeal" in status:
+        flags |= FLAG_NOP
+        adj.append(["HCRA proposal to refuse/revoke/suspend pending", -1.0])
+    active_insolvency = [i for i in insolvency if not i["end"]]
+    if active_insolvency:
+        flags |= FLAG_INSOLVENT
+    owed = own["owed"] if own else 0
+    owed_label = "Owes Tarion"
+    if basis == "g" and group and group["owed"] > owed:
+        owed, owed_label = group["owed"], "Group owes Tarion"
+    if owed > 0:
+        flags |= FLAG_OWES
+        per_home = owed / stats["h"] if stats and stats["h"] else float("inf")
+        big = owed >= OWED_BIG and per_home >= OWED_BIG_PER_HOME
+        adj.append([f"{owed_label} ${owed:,.0f} (claims paid, >30 days)", -1.0 if big else -0.5])
+    cancelled = [c for c in condos if "cancel" in c["st"].lower()]
+    if cancelled:
+        flags |= FLAG_CONDO_CANCELLED
+        full = sum(1 for c in cancelled if c["st"].lower() == "cancelled")
+        partial = len(cancelled) - full
+        delta = -min(0.75 * full + 0.5 * partial, 1.5)
+        adj.append([f"{len(cancelled)} cancelled condo project(s)", delta])
+    if status in STATUS_CAPS:
+        flags |= FLAG_BARRED
+
+    breakdown = None
+    if stats is None:
+        return None, None, {"adj": adj} if adj else None, flags
+
+    ws, rr, combined = warranty_score(stats, pop)
+    final = ws + sum(a[1] for a in adj)
+    cap = None
+    if active_insolvency:
+        cap = ["Insolvency proceeding", 1.5]
+    if status in STATUS_CAPS and (cap is None or STATUS_CAPS[status] < cap[1]):
+        cap = [f"Licence status: {status_label(status)}", STATUS_CAPS[status]]
+    if cap and final > cap[1]:
+        final = cap[1]
+    else:
+        cap = None
+    final = round(max(0.5, min(5.0, final)), 1)
+    breakdown = {
+        "basis": basis,
+        "h": stats["h"], "cc": stats["cc"], "mi": stats["mi"], "ma": stats["ma"],
+        "rr": {k: round(v, 2) for k, v in rr.items()},
+        "rrc": round(combined, 2),
+        "ws": round(ws, 2),
+        "adj": adj,
+        "cap": cap,
+        "final": final,
+    }
+    return final, basis, breakdown, flags
+
+
+def status_label(st):
+    return {UMBRELLA: "Related-company group", TARION_CONVICTION: "Charged/convicted (unlicensed)"}.get(st, st)
+
+
+# ---- main -------------------------------------------------------------------------------------
+def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True):
+    today = today or date.today()
+    log = print if verbose else (lambda *a, **k: None)
+    builders = load_json(os.path.join(root, "builders.json"), [])
+    manifest = load_json(os.path.join(root, "fetch_manifest.json"), {}) or {}
+    log(f"{len(builders)} entities in builders.json")
+
+    # Pass 1: load raw data, extract everything.
+    entities = []
+    umbrella_stats, umbrella_members, member_of = {}, {}, {}
+    for row in builders:
+        eid = text(row.get("ACCOUNTNUMBER"))
+        if not eid:
+            continue
+        status = text(row.get("LICENSESTATUS")) or "Unknown"
+        kind = "u" if status == UMBRELLA else "x" if status == TARION_CONVICTION else "b"
+        folder = "Umbrella" if kind == "u" else "Builder"
+        raw = load_json(os.path.join(root, folder, f"{eid}.json"), {}) or {}
+        if not isinstance(raw, dict):
+            raw = {}
+        fetched = (manifest.get(f"{folder}/{eid}") or (LEGACY_FETCH_DATE if raw else ""))[:10]
+        e = {"id": eid, "k": kind, "st": status, "row": row, "raw": raw, "fx": fetched}
+
+        if kind == "u":
+            s = norm_keys((raw.get("umbrellaSummary") or [{}])[0])
+            e["summ"] = s
+            e["own"] = summary_stats(s) if s else None
+            umbrella_stats[eid] = e["own"]
+            mems = []
+            for m in norm_list(raw.get("umbrellaMembers")):
+                mid = text(m.get("MEMBERVBNUM"))
+                if not mid:
+                    continue
+                mems.append({"id": mid, "n": text(m.get("MEMBERNAME")),
+                             "op": text(m.get("MEMBEROPERATINGNAME")), "st": text(m.get("MEMBERLICENCESTATUS"))})
+                member_of.setdefault(mid, eid)
+            umbrella_members[eid] = mems
+            e["condos"] = extract_condos(norm_list(raw.get("umbrellaCondoProjects")))
+            e["charges"], e["conditions"], e["nops"], e["insolvency"] = [], [], [], []
+        else:
+            s = norm_keys((raw.get("builderSummary") or [{}])[0])
+            e["summ"] = s
+            e["own"] = summary_stats(s) if s else None
+            e["charges"] = extract_charges(norm_list(raw.get("builderConvictions")) + norm_list(raw.get("unlicensedSummary")))
+            e["conditions"] = extract_conditions(norm_list(raw.get("builderConditions")))
+            e["nops"] = extract_nops(norm_list(raw.get("builderNOPs")))
+            e["insolvency"] = extract_insolvency(norm_list(raw.get("builderInsolvency")))
+            e["condos"] = extract_condos(norm_list(raw.get("builderCondoProjects")))
+        entities.append(e)
+
+    names = {e["id"]: text(e["row"].get("NAME")) for e in entities}
+    pop = population_rates(e["own"] for e in entities if e["k"] == "b" and e["own"] and e["st"].startswith("Licensed"))
+    log(f"Ontario average per 100 homes: conciliations {pop['cc']*100:.3f}, minor {pop['mi']*100:.3f}, "
+        f"major {pop['ma']*100:.4f} (from {pop['homes']:,} homes)")
+
+    # Pass 2: rate, build outputs.
+    index, shards = [], [dict() for _ in range(SHARDS)]
+    for e in entities:
+        row, s, own = e["row"], e["summ"], e["own"]
+        uid = text(s.get("UMBRELLA_ID")) if e["k"] != "u" else ""
+        if uid in ("None", "null", "0"):
+            uid = ""
+        uid = uid or (member_of.get(e["id"], "") if e["k"] != "u" else "")
+        uname = text(s.get("UMBRELLA")) or (names.get(uid, "") if uid else "")
+        group = umbrella_stats.get(uid) if uid else None
+
+        rating, basis, breakdown, flags = rate_entity(
+            e["st"], own, group, e["charges"], e["conditions"], e["nops"], e["insolvency"], e["condos"], pop, today)
+
+        basis_h = breakdown["h"] if breakdown and "h" in breakdown else (own["h"] if own else 0)
+        entry = {"id": e["id"], "k": e["k"], "n": text(row.get("NAME")) or "Unknown", "st": e["st"]}
+        op = text(row.get("OPERATINGNAME"))
+        if op and op != entry["n"]:
+            entry["op"] = op
+        if row.get("AKA"):
+            entry["aka"] = " · ".join(row["AKA"])
+        city = clean_city(row.get("ADDRESS_2_CITY")) or clean_city(s.get("CITY"))
+        if city:
+            entry["c"] = city
+        if rating is not None:
+            entry["r"] = rating
+            entry["cf"] = confidence(basis_h)
+            if basis == "g":
+                entry["g"] = 1
+        entry["h"] = own["h"] if own else 0
+        if basis == "g":
+            entry["gh"] = basis_h
+        if flags:
+            entry["f"] = flags
+        if uid:
+            entry["u"] = uid
+            if uname:
+                entry["un"] = uname
+        first = iso_date(s.get("HCRA_INITIALLICENSEDATE"))
+        if first:
+            entry["y"] = int(first[:4])
+        if e["k"] == "u":
+            entry["m"] = len(umbrella_members.get(e["id"], []))
+        if e["fx"]:
+            entry["fx"] = e["fx"][:7]
+        index.append(entry)
+
+        detail = {"fx": e["fx"]}
+        for k_src, k_dst in (("ADDRESS", "addr"), ("TELEPHONE", "ph"), ("EMAIL", "em")):
+            v = text(s.get(k_src))
+            if v:
+                detail[k_dst] = v
+        web = clean_url(s.get("WEBSITEURL"))
+        if web:
+            detail["web"] = web
+        lic = {"first": first, "exp": iso_date(s.get("EXPIRY_DATE")),
+               "renew": text(s.get("RENL_IN_PROCESS_FLAG")) == "Y"}
+        if any(lic.values()):
+            detail["lic"] = lic
+        if own:
+            detail["own"] = own
+        if breakdown:
+            detail["sb"] = breakdown
+        for k in ("charges", "conditions", "nops", "insolvency", "condos"):
+            if e[k]:
+                detail[k] = e[k]
+        if e["k"] == "u":
+            detail["mem"] = sorted(umbrella_members.get(e["id"], []), key=lambda m: m["n"].lower())
+        shards[shard_of(e["id"])][e["id"]] = detail
+
+    # Recent regulatory actions feed.
+    recent = []
+    for r in norm_list(load_json(os.path.join(root, "recent_actions.json"), [])):
+        url = text(r.get("SHAREPOINT_URL"))
+        recent.append({
+            "d": iso_date(r.get("DATE_ISSUED")) or iso_date(r.get("CREATED_ON_DATE")),
+            "id": text(r.get("LICENCE_NUMBER")) or text(r.get("CUSTOMER_VALUE")),
+            "n": text(r.get("CUSTOMER_VALUE")),
+            "a": text(r.get("LICENCE_ACTION")) or text(r.get("ACTION_VALUE")),
+            "h": text(r.get("OBD_HEADER_VALUE")),
+            "st": text(r.get("LICENSE_STATUS_DISPLAY_OBD")),
+            "doc": text(r.get("DOCUMENT_NAME")),
+            "url": url if url.startswith("https://") else "",
+        })
+    recent = [r for r in recent if r["d"]]
+    recent.sort(key=lambda r: r["d"], reverse=True)
+
+    # Summary stats.
+    licensed = [b for b in index if b["k"] == "b" and b["st"].startswith("Licensed")]
+    rated_licensed = [b["r"] for b in licensed if "r" in b]
+    fetch_dates = sorted(e["fx"] for e in entities if e["fx"])
+    status_counts = {}
+    for b in index:
+        status_counts[b["st"]] = status_counts.get(b["st"], 0) + 1
+    meta = {
+        "generated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "listDate": (manifest.get("_list") or LEGACY_FETCH_DATE)[:10],
+        "recentDate": (manifest.get("_recent") or "")[:10],
+        "oldestFetch": fetch_dates[0] if fetch_dates else "",
+        "total": len(index),
+        "licensed": len(licensed),
+        "ratedLicensed": len(rated_licensed),
+        "medianLicensed": round(statistics.median(rated_licensed), 2) if rated_licensed else None,
+        "statusCounts": dict(sorted(status_counts.items(), key=lambda kv: -kv[1])),
+        "pop": {k: round(v * 100, 4) for k, v in pop.items() if k != "homes"},
+        "popHomes": pop["homes"],
+        "params": {"priorEvents": PRIOR_EVENTS, "weights": METRIC_WEIGHTS, "base": BASE_SCORE,
+                   "perDoubling": POINTS_PER_DOUBLING, "minOwnHomes": MIN_OWN_HOMES,
+                   "recentYears": RECENT_YEARS, "owedBig": OWED_BIG, "owedBigPerHome": OWED_BIG_PER_HOME,
+                   "shards": SHARDS},
+    }
+
+    os.makedirs(os.path.join(out_dir, "d"), exist_ok=True)
+    dump = lambda obj, p: open(p, "w", encoding="utf-8").write(json.dumps(obj, separators=(",", ":"), ensure_ascii=False))
+    dump({"meta": meta, "b": index}, os.path.join(out_dir, "index.json"))
+    for i, sh in enumerate(shards):
+        dump(sh, os.path.join(out_dir, "d", f"{i:02d}.json"))
+    dump({"date": meta["recentDate"], "items": recent}, os.path.join(out_dir, "recent.json"))
+
+    size = os.path.getsize(os.path.join(out_dir, "index.json")) / 1e6
+    log(f"Wrote {len(index)} entities ({size:.1f} MB index, {SHARDS} detail shards, {len(recent)} recent actions)")
+    log(f"Licensed builders: {len(licensed)}, rated: {len(rated_licensed)}, median rating {meta['medianLicensed']}")
+    return meta
 
 
 if __name__ == "__main__":
-    main()
+    build()
+    sys.exit(0)
