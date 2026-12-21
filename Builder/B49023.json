@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B49023",
+            "Account_Number": "B49023",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Bay Moorings Marina Holdings Limited Partnership",
+            "Umbrella_ID": null,
+            "VB_Name": "Bay Moorings Marina Holdings Limited Partnership",
             "OPERATINGNAME": null,
             "CITY": "Midland",
-            "HCRA_INITIALLICENSEDATE": "2021-01-28",
+            "HCRA_INITIALLICENSEDATE": "2021-01-28 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2024-01-04 16:32:59.000 +0000",
-            "Expiry Date": "2025-01-29",
+            "HCRA_LICENSERENEWEDON": "2026-04-08T14:43:16.000Z",
+            "Expiry_Date": "2027-01-29 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "3282 Ogden's Beach Road",
             "TELEPHONE": "705-245-9555",
@@ -18,13 +18,13 @@
             "WEBSITEURL": " ",
             "EMAIL": "jmason@mlmarinas.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 12,
+            "SUMM_FREEHOLD": 20,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 12,
-            "SUMM_CC": 0,
+            "SUMM_TOTAL": 20,
+            "SUMM_CC": 3,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -142,15 +142,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Champlain Shores",
-            "Project Status": null,
+            "Condo_Project_Name": "Champlain Shores",
+            "Project_Status": "Pending",
             "Location": "PENETANGUISHENE",
             "Address": " 200 Fox Street ",
-            "# of Units": 50,
-            "# of Terminations": null,
+            "#_of_Units": 50,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

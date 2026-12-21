@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B49020",
+            "Account_Number": "B49020",
             "Umbrella": "Acme Homes",
-            "Umbrella ID": "12553237",
-            "VB_NAME": "2802013 Ontario Inc",
+            "Umbrella_ID": "12553237",
+            "VB_Name": "2802013 Ontario Inc",
             "OPERATINGNAME": null,
             "CITY": "Oakville",
-            "HCRA_INITIALLICENSEDATE": "2021-01-27",
+            "HCRA_INITIALLICENSEDATE": "2021-01-27 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-12-21 20:09:57.000 +0000",
-            "Expiry Date": "2025-01-28",
+            "HCRA_LICENSERENEWEDON": "2026-12-10T14:20:38.000Z",
+            "Expiry_Date": "2028-01-28 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "3209 Trailside Drive",
             "TELEPHONE": "905-330-3989",
@@ -18,7 +18,7 @@
             "WEBSITEURL": " ",
             "EMAIL": "upandya222@gmail.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -77,15 +77,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Franklin Square",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Franklin Square",
+            "Project_Status": "Completed",
             "Location": "CAMBRIDGE",
-            "Address": " 721 Franklin Boulevard ",
-            "# of Units": 20,
-            "# of Terminations": null,
+            "Address": "721 Franklin Boulevard",
+            "#_of_Units": 20,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2023-02-27"
+            "Last_Status_Update": "2023-02-27 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

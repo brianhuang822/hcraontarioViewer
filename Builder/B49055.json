@@ -1,30 +1,30 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B49055",
+            "Account_Number": "B49055",
             "Umbrella": "Venetian Homes",
-            "Umbrella ID": "12542188",
-            "VB_NAME": "300 Atkinson Inc.",
+            "Umbrella_ID": "12542188",
+            "VB_Name": "300 Atkinson Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2021-05-10",
+            "HCRA_INITIALLICENSEDATE": "2021-05-10 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-19 20:18:23.000 +0000",
-            "Expiry Date": "2024-05-11",
+            "HCRA_LICENSERENEWEDON": "2026-03-30T14:46:36.000Z",
+            "Expiry_Date": "2027-05-11 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "220 Duncan Mill Road",
             "TELEPHONE": "416-444-8780",
             "FAX": "416-444-9870",
             "WEBSITEURL": "http://aryacorp.ca",
             "EMAIL": "mabhary@aryacorp.ca",
-            "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
-            "TAB": null,
-            "BREACH": null,
+            "ACCOUNTNUMBER": "B49055",
+            "Total_Outstanding_Amount": 0,
+            "TAB": 0,
+            "BREACH": 0,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
+            "SUMM_CONDO": 96,
+            "SUMM_TOTAL": 96,
+            "SUMM_CC": 4,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -117,15 +117,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Rosepark Towns",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Rosepark Towns",
+            "Project_Status": "In Progress",
             "Location": "VAUGHAN",
-            "Address": " 300 Atkinson Avenue ",
-            "# of Units": 106,
-            "# of Terminations": null,
+            "Address": "300 Atkinson Avenue",
+            "#_of_Units": 106,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }
