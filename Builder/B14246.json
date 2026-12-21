@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B14246",
+            "Account_Number": "B14246",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Van Arnhem Construction Ltd.",
+            "Umbrella_ID": null,
+            "VB_Name": "Van Arnhem Construction Ltd.",
             "OPERATINGNAME": null,
             "CITY": "LAMBETH",
-            "HCRA_INITIALLICENSEDATE": "1976-01-02",
+            "HCRA_INITIALLICENSEDATE": "1976-01-02 00:00:00",
             "LICENCE_STATUS": "Revoked",
-            "HCRA_LICENSERENEWEDON": "1982-05-14 09:59:58.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "1982-05-14T09:59:58.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "35 Main Street E.",
             "TELEPHONE": "(519)652-3228",
@@ -18,7 +18,7 @@
             "WEBSITEURL": null,
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -79,25 +79,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": null,
-            "Project Status": "Completed",
+            "Condo_Project_Name": null,
+            "Project_Status": "Completed",
             "Location": "LONDON",
             "Address": "230 Clarke Sd. Rd.",
-            "# of Units": 62,
-            "# of Terminations": null,
+            "#_of_Units": 62,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1979-03-01"
+            "Last_Status_Update": "1979-03-01 00:00:00"
         },
         {
-            "Condo Project Name": null,
-            "Project Status": "Completed",
+            "Condo_Project_Name": null,
+            "Project_Status": "Completed",
             "Location": "LONDON",
             "Address": "230 Clarke Side Rd",
-            "# of Units": 51,
-            "# of Terminations": null,
+            "#_of_Units": 51,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1978-07-01"
+            "Last_Status_Update": "1978-07-01 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

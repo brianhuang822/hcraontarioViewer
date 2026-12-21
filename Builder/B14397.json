@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B14397",
+            "Account_Number": "B14397",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Teropa Ltd.",
+            "Umbrella_ID": null,
+            "VB_Name": "Teropa Ltd.",
             "OPERATINGNAME": null,
             "CITY": "SARNIA",
-            "HCRA_INITIALLICENSEDATE": "1976-01-02",
+            "HCRA_INITIALLICENSEDATE": "1976-01-02 00:00:00",
             "LICENCE_STATUS": "Revoked",
-            "HCRA_LICENSERENEWEDON": "1981-04-30 09:59:58.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "1981-04-30T09:59:58.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "Edgewood Gardens (#26)",
             "TELEPHONE": "(519)542-3810",
@@ -18,7 +18,7 @@
             "WEBSITEURL": null,
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -72,25 +72,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": null,
-            "Project Status": "Completed",
+            "Condo_Project_Name": null,
+            "Project_Status": "Completed",
             "Location": "SARNIA",
             "Address": "76 Olympus Crt",
-            "# of Units": 11,
-            "# of Terminations": null,
+            "#_of_Units": 11,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1977-01-05"
+            "Last_Status_Update": "1977-01-05 00:00:00"
         },
         {
-            "Condo Project Name": null,
-            "Project Status": "Completed",
+            "Condo_Project_Name": null,
+            "Project_Status": "Completed",
             "Location": "SARNIA",
             "Address": "76 Olympus Crt.",
-            "# of Units": 18,
-            "# of Terminations": null,
+            "#_of_Units": 18,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1977-01-04"
+            "Last_Status_Update": "1977-01-04 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

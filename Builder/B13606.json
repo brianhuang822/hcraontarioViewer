@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B13606",
+            "Account_Number": "B13606",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Mike Feiler Construction Limited",
+            "Umbrella_ID": null,
+            "VB_Name": "Mike Feiler Construction Limited",
             "OPERATINGNAME": null,
             "CITY": "CONESTOGO",
-            "HCRA_INITIALLICENSEDATE": "1984-05-03",
+            "HCRA_INITIALLICENSEDATE": "1984-05-03 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2010-05-04 15:01:23.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2010-05-04T15:01:23.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "358 Golf Course Rd.",
             "TELEPHONE": "(519)664-2555",
@@ -18,18 +18,18 @@
             "WEBSITEURL": null,
             "EMAIL": "mfcl@rogers.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -78,5 +78,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

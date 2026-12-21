@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B14",
+            "Account_Number": "B14",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Thomas C.Assaly Corp. Ltd.",
+            "Umbrella_ID": null,
+            "VB_Name": "Thomas C.Assaly Corp. Ltd.",
             "OPERATINGNAME": null,
             "CITY": "OTTAWA",
-            "HCRA_INITIALLICENSEDATE": "1976-10-13",
+            "HCRA_INITIALLICENSEDATE": "1976-10-13 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "1993-09-08 09:59:58.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "1993-09-08T09:59:58.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1111 Prince Of Wales Dr., Ste. 400",
             "TELEPHONE": "613-225-7972",
@@ -18,18 +18,18 @@
             "WEBSITEURL": null,
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -135,75 +135,76 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": null,
-            "Project Status": "Completed",
+            "Condo_Project_Name": null,
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": "280 Brittany Dr.",
-            "# of Units": 210,
-            "# of Terminations": null,
+            "#_of_Units": 210,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1990-10-29"
+            "Last_Status_Update": "1990-10-29 00:00:00"
         },
         {
-            "Condo Project Name": null,
-            "Project Status": "Completed",
+            "Condo_Project_Name": null,
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": "900 Dynes Rd.",
-            "# of Units": 4,
-            "# of Terminations": null,
+            "#_of_Units": 4,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1979-12-31"
+            "Last_Status_Update": "1979-12-31 00:00:00"
         },
         {
-            "Condo Project Name": null,
-            "Project Status": "Completed",
+            "Condo_Project_Name": null,
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": "2540 Flannery",
-            "# of Units": 40,
-            "# of Terminations": null,
+            "#_of_Units": 40,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1979-12-19"
+            "Last_Status_Update": "1979-12-19 00:00:00"
         },
         {
-            "Condo Project Name": null,
-            "Project Status": "Completed",
+            "Condo_Project_Name": null,
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": "Draper Ave.",
-            "# of Units": 60,
-            "# of Terminations": null,
+            "#_of_Units": 60,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1978-05-27"
+            "Last_Status_Update": "1978-05-27 00:00:00"
         },
         {
-            "Condo Project Name": "THOMAS ASSALY",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "THOMAS ASSALY",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": "Prince Wales",
-            "# of Units": 99,
-            "# of Terminations": null,
+            "#_of_Units": 99,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1977-05-30"
+            "Last_Status_Update": "1977-05-30 00:00:00"
         },
         {
-            "Condo Project Name": null,
-            "Project Status": "In Progress",
+            "Condo_Project_Name": null,
+            "Project_Status": "In Progress",
             "Location": "OTTAWA",
             "Address": "108 Esterlawn Private",
-            "# of Units": 6,
-            "# of Terminations": null,
+            "#_of_Units": 6,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": null,
-            "Project Status": "In Progress",
+            "Condo_Project_Name": null,
+            "Project_Status": "In Progress",
             "Location": "OTTAWA",
             "Address": "260 Brittany Dr.",
-            "# of Units": 70,
-            "# of Terminations": null,
+            "#_of_Units": 70,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

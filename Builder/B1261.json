@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B1261",
+            "Account_Number": "B1261",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "147025 Canada Limited.",
+            "Umbrella_ID": null,
+            "VB_Name": "147025 Canada Limited.",
             "OPERATINGNAME": null,
             "CITY": "OTTAWA",
-            "HCRA_INITIALLICENSEDATE": "1976-01-02",
+            "HCRA_INITIALLICENSEDATE": "1976-01-02 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "1988-09-03 09:59:58.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "1988-09-03T09:59:58.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "75 Albert Street, Suite 1005",
             "TELEPHONE": "(613)232-1954",
@@ -18,7 +18,7 @@
             "WEBSITEURL": null,
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -65,15 +65,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "BRUYERE ST. CONDO",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "BRUYERE ST. CONDO",
+            "Project_Status": "In Progress",
             "Location": "OTTAWA",
             "Address": "240 Bruyere St.",
-            "# of Units": 3,
-            "# of Terminations": null,
+            "#_of_Units": 3,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

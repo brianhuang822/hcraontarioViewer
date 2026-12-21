@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B13228",
+            "Account_Number": "B13228",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "332569 Ontario Limited",
+            "Umbrella_ID": null,
+            "VB_Name": "332569 Ontario Limited",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "9999-12-30",
+            "HCRA_INITIALLICENSEDATE": "9999-12-30 00:00:00",
             "LICENCE_STATUS": "Refused",
-            "HCRA_LICENSERENEWEDON": "1979-04-11 09:59:58.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "1979-04-11T09:59:58.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "TARION",
             "TELEPHONE": "(416)000-0000",
@@ -18,7 +18,7 @@
             "WEBSITEURL": null,
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -72,15 +72,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": null,
-            "Project Status": "In Progress",
+            "Condo_Project_Name": null,
+            "Project_Status": "In Progress",
             "Location": "KITCHENER",
             "Address": "60 Elmsdale Dr.",
-            "# of Units": 7,
-            "# of Terminations": null,
+            "#_of_Units": 7,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

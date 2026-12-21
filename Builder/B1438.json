@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B1438",
+            "Account_Number": "B1438",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Robertson Square Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Robertson Square Inc.",
             "OPERATINGNAME": null,
             "CITY": "NEPEAN",
-            "HCRA_INITIALLICENSEDATE": "1976-01-02",
+            "HCRA_INITIALLICENSEDATE": "1976-01-02 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "1991-06-17 09:59:58.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "1991-06-17T09:59:58.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "223 Colonnade Rd., Suite 204",
             "TELEPHONE": "(519)226-1595",
@@ -18,18 +18,18 @@
             "WEBSITEURL": null,
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -79,15 +79,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "ROBERTSON SQUARE",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "ROBERTSON SQUARE",
+            "Project_Status": "Completed",
             "Location": "NEPEAN",
             "Address": "2 Waterfall Ln.",
-            "# of Units": 100,
-            "# of Terminations": null,
+            "#_of_Units": 100,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1988-06-08"
+            "Last_Status_Update": "1988-06-08 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

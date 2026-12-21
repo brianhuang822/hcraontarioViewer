@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B13395",
+            "Account_Number": "B13395",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Wiebe Property Corporation Ltd.",
+            "Umbrella_ID": null,
+            "VB_Name": "Wiebe Property Corporation Ltd.",
             "OPERATINGNAME": null,
             "CITY": "WATERLOO",
-            "HCRA_INITIALLICENSEDATE": "1980-01-03",
+            "HCRA_INITIALLICENSEDATE": "1980-01-03 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "1990-01-04 10:59:58.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "1990-01-04T10:59:58.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "295 Weber Street North",
             "TELEPHONE": "(519)886-2410",
@@ -18,18 +18,18 @@
             "WEBSITEURL": null,
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -72,35 +72,36 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": null,
-            "Project Status": "Completed",
+            "Condo_Project_Name": null,
+            "Project_Status": "Completed",
             "Location": "WATERLOO",
             "Address": "50-52-62 Allen",
-            "# of Units": 17,
-            "# of Terminations": null,
+            "#_of_Units": 17,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1988-06-20"
+            "Last_Status_Update": "1988-06-20 00:00:00"
         },
         {
-            "Condo Project Name": null,
-            "Project Status": "Completed",
+            "Condo_Project_Name": null,
+            "Project_Status": "Completed",
             "Location": "WATERLOO",
             "Address": "50-62 Allen St.",
-            "# of Units": 18,
-            "# of Terminations": null,
+            "#_of_Units": 18,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1988-02-09"
+            "Last_Status_Update": "1988-02-09 00:00:00"
         },
         {
-            "Condo Project Name": null,
-            "Project Status": "In Progress",
+            "Condo_Project_Name": null,
+            "Project_Status": "In Progress",
             "Location": "WATERLOO",
             "Address": "50-52-62 Allen St. W.",
-            "# of Units": 13,
-            "# of Terminations": null,
+            "#_of_Units": 13,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

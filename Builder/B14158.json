@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B14158",
+            "Account_Number": "B14158",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Project F.& R.Ltd.,",
+            "Umbrella_ID": null,
+            "VB_Name": "Project F.& R.Ltd.,",
             "OPERATINGNAME": null,
             "CITY": "KITCHENER",
-            "HCRA_INITIALLICENSEDATE": "1976-01-02",
+            "HCRA_INITIALLICENSEDATE": "1976-01-02 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "1989-06-29 09:59:58.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "1989-06-29T09:59:58.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "386 Maple Ave.",
             "TELEPHONE": "(519)745-3181",
@@ -18,7 +18,7 @@
             "WEBSITEURL": null,
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -65,15 +65,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": null,
-            "Project Status": "Completed",
+            "Condo_Project_Name": null,
+            "Project_Status": "Completed",
             "Location": "KITCHENER",
             "Address": "671 Glasgow St",
-            "# of Units": 5,
-            "# of Terminations": null,
+            "#_of_Units": 5,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1989-07-31"
+            "Last_Status_Update": "1989-07-31 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

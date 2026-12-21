@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B14095",
+            "Account_Number": "B14095",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Bombay Trading Corp.",
+            "Umbrella_ID": null,
+            "VB_Name": "Bombay Trading Corp.",
             "OPERATINGNAME": null,
             "CITY": "WATERLOO",
-            "HCRA_INITIALLICENSEDATE": "1976-01-02",
+            "HCRA_INITIALLICENSEDATE": "1976-01-02 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "1991-03-13 10:59:58.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "1991-03-13T10:59:58.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "384 Erb Street West",
             "TELEPHONE": "(519)746-7320",
@@ -18,7 +18,7 @@
             "WEBSITEURL": null,
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -72,15 +72,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "384 ERB ST. CONDO",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "384 ERB ST. CONDO",
+            "Project_Status": "Completed",
             "Location": "WATERLOO",
             "Address": "384 Erb St. W.",
-            "# of Units": 28,
-            "# of Terminations": null,
+            "#_of_Units": 28,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1988-08-03"
+            "Last_Status_Update": "1988-08-03 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

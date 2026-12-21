@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B14647",
+            "Account_Number": "B14647",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Harry Graat Buildings & Holdings Ltd.",
+            "Umbrella_ID": null,
+            "VB_Name": "Harry Graat Buildings & Holdings Ltd.",
             "OPERATINGNAME": null,
             "CITY": "LONDON",
-            "HCRA_INITIALLICENSEDATE": "1976-01-02",
+            "HCRA_INITIALLICENSEDATE": "1976-01-02 00:00:00",
             "LICENCE_STATUS": "Revoked",
-            "HCRA_LICENSERENEWEDON": "1981-06-27 09:59:58.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "1981-06-27T09:59:58.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "P.O.Box 7217,station E,",
             "TELEPHONE": "(519)434-3171",
@@ -18,7 +18,7 @@
             "WEBSITEURL": null,
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -58,15 +58,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "1104 JALNA ST. CONDO",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "1104 JALNA ST. CONDO",
+            "Project_Status": "Completed",
             "Location": "LONDON",
             "Address": "1104 Jalna Blvd.",
-            "# of Units": 42,
-            "# of Terminations": null,
+            "#_of_Units": 42,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1978-12-21"
+            "Last_Status_Update": "1978-12-21 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B13673",
+            "Account_Number": "B13673",
             "Umbrella": "McCann Construction",
-            "Umbrella ID": "12492249",
-            "VB_NAME": "McCann Construction Inc.",
+            "Umbrella_ID": "12492249",
+            "VB_Name": "McCann Construction Inc.",
             "OPERATINGNAME": "McCann Construction",
             "CITY": "STRATFORD",
-            "HCRA_INITIALLICENSEDATE": "1985-02-19",
+            "HCRA_INITIALLICENSEDATE": "1985-02-19 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2018-02-20 13:00:46.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2018-02-20T13:00:46.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "P.O. Box 100, R.R. 5",
             "TELEPHONE": "519-271-0353",
@@ -18,13 +18,13 @@
             "WEBSITEURL": "www.mccannconstruction.com",
             "EMAIL": "mmccann@quadro.net",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 2,
-            "SUMM_TOTAL": 2,
-            "SUMM_CC": 0,
+            "SUMM_CONDO": 28,
+            "SUMM_TOTAL": 28,
+            "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -98,55 +98,56 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "West Village",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "West Village",
+            "Project_Status": "Completed",
             "Location": "STRATFORD",
             "Address": "50 Galt Rd.",
-            "# of Units": 6,
-            "# of Terminations": null,
+            "#_of_Units": 6,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2011-07-06"
+            "Last_Status_Update": "2011-07-06 00:00:00"
         },
         {
-            "Condo Project Name": "West Village",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "West Village",
+            "Project_Status": "Completed",
             "Location": "STRATFORD",
             "Address": "50 Galt Rd.",
-            "# of Units": 8,
-            "# of Terminations": null,
+            "#_of_Units": 8,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2010-11-01"
+            "Last_Status_Update": "2010-11-01 00:00:00"
         },
         {
-            "Condo Project Name": "Mc Carroll Place",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Mc Carroll Place",
+            "Project_Status": "Completed",
             "Location": "STRATFORD",
             "Address": " 589&591 Mornington St. ",
-            "# of Units": 12,
-            "# of Terminations": null,
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2007-05-16"
+            "Last_Status_Update": "2007-05-16 00:00:00"
         },
         {
-            "Condo Project Name": "NATHAN COURT",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "NATHAN COURT",
+            "Project_Status": "Completed",
             "Location": "STRATFORD",
             "Address": " 480 Douglas St. ",
-            "# of Units": 7,
-            "# of Terminations": null,
+            "#_of_Units": 7,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2004-05-26"
+            "Last_Status_Update": "2004-05-26 00:00:00"
         },
         {
-            "Condo Project Name": "NATHAN COURT",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "NATHAN COURT",
+            "Project_Status": "Completed",
             "Location": "STRATFORD",
             "Address": " 480 Douglas St. ",
-            "# of Units": 8,
-            "# of Terminations": null,
+            "#_of_Units": 8,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2003-11-28"
+            "Last_Status_Update": "2003-11-28 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B12630",
+            "Account_Number": "B12630",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "The Beachview Residences Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "The Beachview Residences Inc.",
             "OPERATINGNAME": null,
             "CITY": "ST. CATHARINES",
-            "HCRA_INITIALLICENSEDATE": "1976-01-02",
+            "HCRA_INITIALLICENSEDATE": "1976-01-02 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "1987-11-10 10:59:58.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "1987-11-10T10:59:58.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "333 Lake Street",
             "TELEPHONE": "(416)934-2571",
@@ -18,7 +18,7 @@
             "WEBSITEURL": null,
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -65,25 +65,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "GENEVA ST. CONDO",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "GENEVA ST. CONDO",
+            "Project_Status": "Completed",
             "Location": "ST CATHARINES",
             "Address": "701 Geneva St",
-            "# of Units": 28,
-            "# of Terminations": null,
+            "#_of_Units": 28,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1987-08-24"
+            "Last_Status_Update": "1987-08-24 00:00:00"
         },
         {
-            "Condo Project Name": null,
-            "Project Status": "In Progress",
+            "Condo_Project_Name": null,
+            "Project_Status": "In Progress",
             "Location": "ST. CATHARINES",
             "Address": "Geneva St.",
-            "# of Units": 28,
-            "# of Terminations": null,
+            "#_of_Units": 28,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

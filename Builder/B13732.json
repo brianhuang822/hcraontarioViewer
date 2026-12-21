@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B13732",
+            "Account_Number": "B13732",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Lee Framing Ltd.,",
+            "Umbrella_ID": null,
+            "VB_Name": "Lee Framing Ltd.,",
             "OPERATINGNAME": null,
             "CITY": "KITCHENER",
-            "HCRA_INITIALLICENSEDATE": "9999-12-30",
+            "HCRA_INITIALLICENSEDATE": "9999-12-30 00:00:00",
             "LICENCE_STATUS": "Refused",
-            "HCRA_LICENSERENEWEDON": "1985-07-17 09:59:58.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "1985-07-17T09:59:58.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "19 Morgan Ave. Ste.70",
             "TELEPHONE": "(519)578-8590",
@@ -18,7 +18,7 @@
             "WEBSITEURL": null,
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -57,5 +57,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

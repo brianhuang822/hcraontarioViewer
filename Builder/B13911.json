@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B13911",
+            "Account_Number": "B13911",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Integra Homes Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Integra Homes Inc.",
             "OPERATINGNAME": null,
             "CITY": "TOBERMORY",
-            "HCRA_INITIALLICENSEDATE": "1986-12-02",
+            "HCRA_INITIALLICENSEDATE": "1986-12-02 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2019-01-03 14:00:08.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2019-01-03T14:00:08.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "401 Eagle Road",
             "TELEPHONE": null,
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.integrahomesinc.com",
             "EMAIL": "jamieoliver@hotmail.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 4,
+            "SUMM_FREEHOLD": 1,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 4,
+            "SUMM_TOTAL": 1,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -113,5 +113,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }
