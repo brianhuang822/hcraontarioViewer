@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "A & R Carpentry",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 93,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "A & R Carpentry",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "8213",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "1942 Commerce Park Drive",
             "TELEPHONE": "705-436-4663",
             "FAX": "705-436-4664",
             "WEBSITEURL": "www.arcarpentry.com",
             "EMAIL": "francine@arcarpentry.com",
-            "SUMM_FREEHOLD": 76,
-            "SUMM_CONDO": 17,
-            "SUMM_TOTAL": 93,
+            "SUMM_FREEHOLD": 82,
+            "SUMM_CONDO": 13,
+            "SUMM_TOTAL": 95,
             "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,22 +30,25 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "767847 Ontario Ltd.",
-            "MEMBEROPERATINGNAME": "A & R Carpentry",
-            "MEMBERVBNUM": "B10231",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "767847 Ontario Ltd.",
+            "MemberOperatingName": "A & R Carpentry",
+            "MemberVBNum": "B10231",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "A&R Design Build Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46716",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "A&R Design Build Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46716",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Little Lake Village Homes Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B38871",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Little Lake Village Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B38871",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -294,26 +297,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Little Lake Village Homes",
-            "Account Number": "B38871",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Little Lake Village Homes",
+            "Account_Number": "B38871",
+            "Project_Status": "Completed",
             "Location": "INNISFIL",
             "Address": "1942 Commerce Park Drive",
-            "# of Units": 7,
-            "# of Terminations": null,
+            "#_of_Units": 7,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-05-10"
+            "Last_Status_Update": "2016-05-10 00:00:00"
         },
         {
-            "Condo Project Name": "Little Lake Village Homes",
-            "Account Number": "B38871",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Little Lake Village Homes",
+            "Account_Number": "B38871",
+            "Project_Status": "Completed",
             "Location": "INNISFIL",
             "Address": "1942 Commerce Park Drive",
-            "# of Units": 7,
-            "# of Terminations": null,
+            "#_of_Units": 7,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-05-10"
+            "Last_Status_Update": "2016-05-10 00:00:00"
         }
     ]
 }

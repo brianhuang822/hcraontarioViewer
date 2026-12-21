@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Premium Building Group",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 175,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Premium Building Group",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "1480",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "275 Fourth Avenue",
             "TELEPHONE": "905-688-6048",
             "FAX": "905-688-0606",
             "WEBSITEURL": null,
             "EMAIL": null,
-            "SUMM_FREEHOLD": 175,
+            "SUMM_FREEHOLD": 148,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 175,
+            "SUMM_TOTAL": 148,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,28 +30,32 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "1473941 Ontario Limited",
-            "MEMBEROPERATINGNAME": "Premium Building Group",
-            "MEMBERVBNUM": "B32262",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "1264246 Ontario Limited",
+            "MemberOperatingName": "Monaco Building Group",
+            "MemberVBNum": "B28107",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Trillium Building Group Ltd.",
-            "MEMBEROPERATINGNAME": "Trillium Building Group",
-            "MEMBERVBNUM": "B36950",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "1473941 Ontario Limited",
+            "MemberOperatingName": "Premium Building Group",
+            "MemberVBNum": "B32262",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1264246 Ontario Limited",
-            "MEMBEROPERATINGNAME": "Monaco Building Group",
-            "MEMBERVBNUM": "B28107",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Trillium Building Group Ltd.",
+            "MemberOperatingName": "Monaco Building Group",
+            "MemberVBNum": "B32350",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Trillium Building Group Ltd.",
-            "MEMBEROPERATINGNAME": "Monaco Building Group",
-            "MEMBERVBNUM": "B32350",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Trillium Building Group Ltd.",
+            "MemberOperatingName": "Trillium Building Group",
+            "MemberVBNum": "B36950",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -300,81 +304,81 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Up On Niagara",
-            "Account Number": "B32262",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Up On Niagara",
+            "Account_Number": "B32262",
+            "Project_Status": "Completed",
             "Location": "ST. CATHARINES",
             "Address": "409 Niagara St.",
-            "# of Units": 6,
-            "# of Terminations": null,
+            "#_of_Units": 6,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2010-12-08"
+            "Last_Status_Update": "2010-12-08 00:00:00"
         },
         {
-            "Condo Project Name": "Up On Niagara",
-            "Account Number": "B32262",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Up On Niagara",
+            "Account_Number": "B32262",
+            "Project_Status": "Completed",
             "Location": "ST. CATHARINES",
             "Address": "409 Niagara St.",
-            "# of Units": 4,
-            "# of Terminations": null,
+            "#_of_Units": 4,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2010-06-01"
+            "Last_Status_Update": "2010-06-01 00:00:00"
         },
         {
-            "Condo Project Name": "Up On Niagara",
-            "Account Number": "B32262",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Up On Niagara",
+            "Account_Number": "B32262",
+            "Project_Status": "Completed",
             "Location": "ST. CATHARINES",
-            "Address": " 409 Niagara St ",
-            "# of Units": 9,
-            "# of Terminations": null,
+            "Address": "409 Niagara St",
+            "#_of_Units": 9,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2008-07-10"
+            "Last_Status_Update": "2008-07-10 00:00:00"
         },
         {
-            "Condo Project Name": "Woodfield Lane",
-            "Account Number": "B32262",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Woodfield Lane",
+            "Account_Number": "B32262",
+            "Project_Status": "Completed",
             "Location": "ST. CATHARINES",
-            "Address": " 165 Glendale Ave ",
-            "# of Units": 8,
-            "# of Terminations": null,
+            "Address": "165 Glendale Ave",
+            "#_of_Units": 8,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2007-10-25"
+            "Last_Status_Update": "2007-10-25 00:00:00"
         },
         {
-            "Condo Project Name": "COBBLESTONE GATES ON SAWMILL",
-            "Account Number": "B32262",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "COBBLESTONE GATES ON SAWMILL",
+            "Account_Number": "B32262",
+            "Project_Status": "Completed",
             "Location": "ST. CATHARINES",
-            "Address": " 31 Sawmill Rd. ",
-            "# of Units": 8,
-            "# of Terminations": null,
+            "Address": "31 Sawmill Rd.",
+            "#_of_Units": 8,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2006-09-05"
+            "Last_Status_Update": "2006-09-05 00:00:00"
         },
         {
-            "Condo Project Name": "COBBLESTONE GATES ON SAWMILL",
-            "Account Number": "B32262",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "COBBLESTONE GATES ON SAWMILL",
+            "Account_Number": "B32262",
+            "Project_Status": "Completed",
             "Location": "ST. CATHARINES",
-            "Address": " 31 Sawmill Rd. ",
-            "# of Units": 16,
-            "# of Terminations": null,
+            "Address": "31 Sawmill Rd.",
+            "#_of_Units": 16,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2006-05-10"
+            "Last_Status_Update": "2006-05-10 00:00:00"
         },
         {
-            "Condo Project Name": "GOLF RIDGE ESTATE",
-            "Account Number": "B28107",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "GOLF RIDGE ESTATE",
+            "Account_Number": "B28107",
+            "Project_Status": "Completed",
             "Location": "ST CATHARINES",
             "Address": "308 Queenston St.",
-            "# of Units": 26,
-            "# of Terminations": null,
+            "#_of_Units": 26,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2001-04-26"
+            "Last_Status_Update": "2001-04-26 00:00:00"
         }
     ]
 }

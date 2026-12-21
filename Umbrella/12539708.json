@@ -1,17 +1,17 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Verdone Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 49,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Verdone Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "490",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "14 Malcolm Road",
             "TELEPHONE": "519-824-5311",
             "FAX": "519-824-9452",
@@ -30,34 +30,39 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Verdone Homes (2000) Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B30657",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "474026 Ontario Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B13472",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Verdone Homes (Guelph) Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B23101",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "First Paridien Corporation",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B19154",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Olde Gentry Homes Co. Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B18708",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Verdone Homes (Guelph) Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B23101",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "474026 Ontario Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B13472",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Olde Gentry Homes Co. Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B18708",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "First Paridien Corporation",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B19154",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Verdone Homes (2000) Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B30657",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -306,37 +311,37 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "565 GREENFIELD AVE.",
-            "Account Number": "B19154",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "565 GREENFIELD AVE.",
+            "Account_Number": "B19154",
+            "Project_Status": "Completed",
             "Location": "KITCHENER",
             "Address": "565 Greenfield Ave.",
-            "# of Units": 108,
-            "# of Terminations": null,
+            "#_of_Units": 108,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1991-01-24"
+            "Last_Status_Update": "1991-01-24 00:00:00"
         },
         {
-            "Condo Project Name": null,
-            "Account Number": "B13472",
-            "Project Status": "Completed",
+            "Condo_Project_Name": null,
+            "Account_Number": "B13472",
+            "Project_Status": "Completed",
             "Location": "GUELPH",
             "Address": "80 Ferman Dr.",
-            "# of Units": 38,
-            "# of Terminations": null,
+            "#_of_Units": 38,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1989-07-18"
+            "Last_Status_Update": "1989-07-18 00:00:00"
         },
         {
-            "Condo Project Name": null,
-            "Account Number": "B13472",
-            "Project Status": "Completed",
+            "Condo_Project_Name": null,
+            "Account_Number": "B13472",
+            "Project_Status": "Completed",
             "Location": "CAMBRIDGE",
             "Address": "10 Millcreek Rd.",
-            "# of Units": 32,
-            "# of Terminations": null,
+            "#_of_Units": 32,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1988-02-18"
+            "Last_Status_Update": "1988-02-18 00:00:00"
         }
     ]
 }

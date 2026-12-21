@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Lincoln Construction",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 75,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
-            "ADDRESS": "1-3447 King Street",
+            "UmbrellaName": "Lincoln Construction",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "2950",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
+            "ADDRESS": "3447 King Street",
             "TELEPHONE": "905-562-5139",
             "FAX": "905-562-6161",
             "WEBSITEURL": null,
             "EMAIL": null,
-            "SUMM_FREEHOLD": 30,
-            "SUMM_CONDO": 45,
-            "SUMM_TOTAL": 75,
+            "SUMM_FREEHOLD": 29,
+            "SUMM_CONDO": 50,
+            "SUMM_TOTAL": 79,
             "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "1254349 Ontario Ltd.",
-            "MEMBEROPERATINGNAME": "Lincoln Construction",
-            "MEMBERVBNUM": "B31049",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "1254349 Ontario Ltd.",
+            "MemberOperatingName": "Levi Developments",
+            "MemberVBNum": "B31049",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "John Leyenhorst",
-            "MEMBEROPERATINGNAME": "Lincoln Construction",
-            "MEMBERVBNUM": "B23975",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "John Leyenhorst",
+            "MemberOperatingName": "Lincoln Construction",
+            "MemberVBNum": "B23975",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -200,15 +202,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Adelaar",
-            "Account Number": "B31049",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Adelaar",
+            "Account_Number": "B31049",
+            "Project_Status": "Completed",
             "Location": "VINELAND",
-            "Address": " 3998 Victoria Ave. ",
-            "# of Units": 48,
-            "# of Terminations": null,
+            "Address": "3998 Victoria Ave.",
+            "#_of_Units": 46,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-09-28"
+            "Last_Status_Update": "2022-09-28 00:00:00"
         }
     ]
 }

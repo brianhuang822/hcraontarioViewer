@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Pinewood Group",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 414,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Pinewood Group",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "26261",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "2125 Fruitbelt Parkway",
             "TELEPHONE": "905-262-2222",
             "FAX": "905-262-8272",
             "WEBSITEURL": "www.pinewoodniagarabuilders.ca",
             "EMAIL": "gtremeer@cottoninc.ca",
-            "SUMM_FREEHOLD": 310,
-            "SUMM_CONDO": 104,
-            "SUMM_TOTAL": 414,
+            "SUMM_FREEHOLD": 262,
+            "SUMM_CONDO": 61,
+            "SUMM_TOTAL": 323,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,28 +30,32 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Wedgewood Builders of Niagara Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B36112",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Pinewood Homes (Niagara) Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B12381",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Pinewood Homes (Niagara) Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B12381",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Niagara Innovative Living Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B38963",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Pineview Homes (Niagara) Ltd.",
-            "MEMBEROPERATINGNAME": "Pineview Homes",
-            "MEMBERVBNUM": "B25278",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Pineview Homes (Niagara) Ltd.",
+            "MemberOperatingName": "Pineview Homes",
+            "MemberVBNum": "B25278",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Niagara Innovative Living Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B38963",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Wedgewood Builders of Niagara Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B36112",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -300,180 +304,180 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "The Wow",
-            "Account Number": "B12381",
-            "Project Status": null,
-            "Location": "NIAGARA FALLS",
-            "Address": "7796 Ascot Cir.",
-            "# of Units": 60,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Smart Townes III",
-            "Account Number": "B12381",
-            "Project Status": null,
-            "Location": "NIAGARA FALLS",
-            "Address": "7768 Ascot Cir.",
-            "# of Units": 98,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Arbour Vale",
-            "Account Number": "B12381",
-            "Project Status": null,
-            "Location": "ST. CATHARINES",
-            "Address": "61 Village Rd.",
-            "# of Units": 55,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "West Meadow Phase II",
-            "Account Number": "B36112",
-            "Project Status": null,
-            "Location": "NIAGARA FALLS",
-            "Address": "Montrose Road",
-            "# of Units": 22,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Coveteur",
-            "Account Number": "B38963",
-            "Project Status": null,
-            "Location": "ST. CATHARINES",
-            "Address": " 2 Arbour Vale Common ",
-            "# of Units": 41,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Smart Townes 2",
-            "Account Number": "B12381",
-            "Project Status": null,
-            "Location": "NIAGARA FALLS",
-            "Address": "6118 Kelsey Cres.",
-            "# of Units": 63,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Smart Townes",
-            "Account Number": "B12381",
-            "Project Status": null,
-            "Location": "NIAGARA FALLS",
-            "Address": "6117 Kelsey Cres.",
-            "# of Units": 38,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "TBD",
-            "Account Number": "B36112",
-            "Project Status": null,
-            "Location": "FORT ERIE",
-            "Address": "672 Edgemere Rd.",
-            "# of Units": 21,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Mapleview Terrace",
-            "Account Number": "B38963",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Mapleview Terrace",
+            "Account_Number": "B38963",
+            "Project_Status": "Completed",
             "Location": "WELLAND",
             "Address": " 529 South Pelham Rd. ",
-            "# of Units": 33,
-            "# of Terminations": null,
+            "#_of_Units": 33,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-07-06"
+            "Last_Status_Update": "2020-07-06 00:00:00"
         },
         {
-            "Condo Project Name": "Wood St. Condo's",
-            "Account Number": "B38963",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Wood St. Condo's",
+            "Account_Number": "B38963",
+            "Project_Status": "Completed",
             "Location": "ST. CATHARINES",
             "Address": "14&16 Wood St.",
-            "# of Units": 27,
-            "# of Terminations": null,
+            "#_of_Units": 27,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-04-05"
+            "Last_Status_Update": "2018-04-05 00:00:00"
         },
         {
-            "Condo Project Name": "Walkers Creek Condominium",
-            "Account Number": "B38963",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Walkers Creek Condominium",
+            "Account_Number": "B38963",
+            "Project_Status": "Completed",
             "Location": "ST. CATHARINES",
-            "Address": " 379 Scott St. ",
-            "# of Units": 44,
-            "# of Terminations": null,
+            "Address": "379 Scott St.",
+            "#_of_Units": 44,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2014-11-10"
+            "Last_Status_Update": "2014-11-10 00:00:00"
         },
         {
-            "Condo Project Name": "Stamford Village Condominiums",
-            "Account Number": "B38963",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Stamford Village Condominiums",
+            "Account_Number": "B38963",
+            "Project_Status": "Completed",
             "Location": "NIAGARA FALLS",
             "Address": "2799 St. Paul Ave.",
-            "# of Units": 39,
-            "# of Terminations": null,
+            "#_of_Units": 39,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2008-10-30"
+            "Last_Status_Update": "2008-10-30 00:00:00"
         },
         {
-            "Condo Project Name": "Delpina Gardens",
-            "Account Number": "B36112",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Delpina Gardens",
+            "Account_Number": "B36112",
+            "Project_Status": "Completed",
             "Location": "NIAGARA FALLS",
             "Address": "6753 O' Neil St",
-            "# of Units": 10,
-            "# of Terminations": null,
+            "#_of_Units": 10,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2008-06-03"
+            "Last_Status_Update": "2008-06-03 00:00:00"
         },
         {
-            "Condo Project Name": "Rockspring Gardens",
-            "Account Number": "B12381",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Rockspring Gardens",
+            "Account_Number": "B12381",
+            "Project_Status": "Completed",
             "Location": "NIAGARA FALLS",
             "Address": "6334 Desanka Ave",
-            "# of Units": 26,
-            "# of Terminations": null,
+            "#_of_Units": 26,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2007-11-06"
+            "Last_Status_Update": "2007-11-06 00:00:00"
         },
         {
-            "Condo Project Name": "West Meadow",
-            "Account Number": "B36112",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "West Meadow",
+            "Account_Number": "B36112",
+            "Project_Status": "Completed",
             "Location": "NIAGARA FALLS",
             "Address": "4291 Montrose Rd",
-            "# of Units": 14,
-            "# of Terminations": null,
+            "#_of_Units": 14,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2005-11-15"
+            "Last_Status_Update": "2005-11-15 00:00:00"
         },
         {
-            "Condo Project Name": "Jones Creek",
-            "Account Number": "B36112",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Jones Creek",
+            "Account_Number": "B36112",
+            "Project_Status": "Completed",
             "Location": "NIAGARA FALLS",
             "Address": "4336 Kalar Rd",
-            "# of Units": 13,
-            "# of Terminations": null,
+            "#_of_Units": 13,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2005-03-11"
+            "Last_Status_Update": "2005-03-11 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Coveteur",
+            "Account_Number": "B38963",
+            "Project_Status": "In Progress",
+            "Location": "ST. CATHARINES",
+            "Address": "2 Arbour Vale Common",
+            "#_of_Units": 41,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Smart Townes",
+            "Account_Number": "B12381",
+            "Project_Status": "Pending",
+            "Location": "NIAGARA FALLS",
+            "Address": "6117 Kelsey Cres.",
+            "#_of_Units": 38,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "The Wow",
+            "Account_Number": "B12381",
+            "Project_Status": "Pending",
+            "Location": "NIAGARA FALLS",
+            "Address": "7796 Ascot Cir.",
+            "#_of_Units": 60,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "TBD",
+            "Account_Number": "B36112",
+            "Project_Status": "Pending",
+            "Location": "FORT ERIE",
+            "Address": "672 Edgemere Rd.",
+            "#_of_Units": 21,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Arbour Vale",
+            "Account_Number": "B12381",
+            "Project_Status": "Pending",
+            "Location": "ST. CATHARINES",
+            "Address": "61 Village Rd.",
+            "#_of_Units": 55,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Smart Townes III",
+            "Account_Number": "B12381",
+            "Project_Status": "Pending",
+            "Location": "NIAGARA FALLS",
+            "Address": "7768 Ascot Cir.",
+            "#_of_Units": 98,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "West Meadow Phase II",
+            "Account_Number": "B36112",
+            "Project_Status": "Pending",
+            "Location": "NIAGARA FALLS",
+            "Address": "Montrose Road",
+            "#_of_Units": 22,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Smart Townes 2",
+            "Account_Number": "B12381",
+            "Project_Status": "Pending",
+            "Location": "NIAGARA FALLS",
+            "Address": "6118 Kelsey Cres.",
+            "#_of_Units": 63,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

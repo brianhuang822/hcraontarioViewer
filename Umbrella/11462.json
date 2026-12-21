@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Silvestri Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 32,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Silvestri Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "200",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "900 Gorton Avenue",
             "TELEPHONE": "905-388-7525",
             "FAX": "905-385-4514",
             "WEBSITEURL": null,
             "EMAIL": null,
-            "SUMM_FREEHOLD": 32,
+            "SUMM_FREEHOLD": 20,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 32,
+            "SUMM_TOTAL": 20,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,22 +30,25 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Silvestri Homes Inc.",
-            "MEMBEROPERATINGNAME": "Silvestri Homes",
-            "MEMBERVBNUM": "B22850",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "1528148 Ontario Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B34282",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Maurizio Silvestri",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B39010",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Silvestri Homes Inc.",
+            "MemberOperatingName": "Silvestri Homes",
+            "MemberVBNum": "B22850",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1528148 Ontario Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B34282",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Maurizio Silvestri",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B39010",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -250,37 +253,37 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "MONTICREEK ESTATES",
-            "Account Number": "B22850",
-            "Project Status": null,
-            "Location": "STONEY CREEK",
-            "Address": "78 Peachwood Cres",
-            "# of Units": 15,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "TBD",
-            "Account Number": "B34282",
-            "Project Status": null,
+            "Condo_Project_Name": "TBD",
+            "Account_Number": "B34282",
+            "Project_Status": "Pending",
             "Location": "GRIMSBY",
             "Address": "43 Kerman",
-            "# of Units": 14,
-            "# of Terminations": null,
+            "#_of_Units": 14,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "Seabreeze Estates",
-            "Account Number": "B34282",
-            "Project Status": null,
+            "Condo_Project_Name": "MONTICREEK ESTATES",
+            "Account_Number": "B22850",
+            "Project_Status": "Pending",
+            "Location": "STONEY CREEK",
+            "Address": "78 Peachwood Cres",
+            "#_of_Units": 15,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Seabreeze Estates",
+            "Account_Number": "B34282",
+            "Project_Status": "Pending",
             "Location": "STONEY CREEK",
             "Address": "45 Seabreeze Cres.",
-            "# of Units": 24,
-            "# of Terminations": null,
+            "#_of_Units": 24,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ]
 }

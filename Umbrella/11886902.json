@@ -1,75 +1,82 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Romlee Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 2,
-            "TOTALUNITS": 22,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 6958.56,
+            "UmbrellaName": "Romlee Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 2,
+            "TotalUnits": "140",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "438.48",
             "ADDRESS": "284 Main St., E.",
             "TELEPHONE": "289/799-2395",
             "FAX": null,
             "WEBSITEURL": null,
             "EMAIL": "louisdevor@on.aibm.com",
-            "SUMM_FREEHOLD": 22,
+            "SUMM_FREEHOLD": 14,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 22,
+            "SUMM_TOTAL": 14,
             "SUMM_CC": 2,
-            "SUMM_MINOR": 2,
-            "SUMM_MINOR_AMT": 6958.56,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 438.48,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 6958.56
+            "SUMM_TOTAL_CLAIMS": 438.48
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Leo Rossetto",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B31261",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Romlee Land Development (Old Paisley Mews) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B33047",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Leo Rossetto",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B11741",
-            "MEMBERLICENCESTATUS": "Revoked"
+            "MemberName": "Romlee Land Development (Old Paisley Gardens) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B31985",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Romlee Land Development (River Run) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41585",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Leo Rossetto",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B31261",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Romlee Land Development (Old Paisley Gardens) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B31985",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Romlee Land Development (River Run) Inc.",
+            "MemberOperatingName": "River Run",
+            "MemberVBNum": "B37848",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Romlee Homes (Josies Landing) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B45350",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Leo Rossetto",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B11741",
+            "MemberLicenceStatus": "Revoked",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Romlee Land Development (Old Paisley Mews) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B33047",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Romlee Land Development (River Run) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41585",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Romlee Land Development (River Run) Inc.",
-            "MEMBEROPERATINGNAME": "River Run",
-            "MEMBERVBNUM": "B37848",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Romlee Homes (Josies Landing) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B45350",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -186,15 +193,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Cedar Glen",
-            "Account Number": "B41585",
-            "Project Status": null,
+            "Condo_Project_Name": "Cedar Glen",
+            "Account_Number": "B41585",
+            "Project_Status": "Pending",
             "Location": "GRIMSBY",
             "Address": "288 Main St. E.",
-            "# of Units": 9,
-            "# of Terminations": null,
+            "#_of_Units": 9,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ]
 }

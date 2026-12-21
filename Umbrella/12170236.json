@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Royalcliff Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 308,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Royalcliff Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "1890",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "100 Regina Road",
             "TELEPHONE": "905-265-1611",
             "FAX": "905-265-1711",
             "WEBSITEURL": "www.royalcliffhomes.com",
             "EMAIL": "info@royalcliffhomes.com",
-            "SUMM_FREEHOLD": 308,
+            "SUMM_FREEHOLD": 189,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 308,
+            "SUMM_TOTAL": 189,
             "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,40 +30,46 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Royalcliff Homes Countryside Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B36906",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Royalcliff Homes Countryside Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B36906",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Royal Trees General Partner Inc., as general partner of and on behalf of Royal Trees Limited Partnership",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46804",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Royalcliff Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47486",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Royalcliff Homes Bayview Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B36933",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Royal Trees General Partner Inc., as general partner of and on behalf of Royal Trees Limited Partnership",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46804",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Royalcliff Homes Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B32327",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Royalcliff Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B32327",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Royalcliff Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47486",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Royalcliff Homes Bayview Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B36933",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Quintessa Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B37364",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Quintessa Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B37364",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -246,15 +252,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Twelve Trees Wellington",
-            "Account Number": "B46804",
-            "Project Status": "Cancelled",
+            "Condo_Project_Name": "Twelve Trees Wellington",
+            "Account_Number": "B46804",
+            "Project_Status": "Cancelled",
             "Location": "WELLINGTON",
             "Address": "411 Wellington Main St.",
-            "# of Units": 36,
-            "# of Terminations": null,
+            "#_of_Units": 36,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": "Sales threshold not met; ",
-            "Last Status Update": null
+            "Last_Status_Update": null
         }
     ]
 }

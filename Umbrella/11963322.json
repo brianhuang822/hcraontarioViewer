@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Manorgate Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 38,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Manorgate Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "410",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "208 Oxford Street",
             "TELEPHONE": "416-464-6062",
             "FAX": "905-770-7851",
             "WEBSITEURL": "www.manorgatehomes.com",
             "EMAIL": "colangelo780@rogers.com",
-            "SUMM_FREEHOLD": 38,
+            "SUMM_FREEHOLD": 41,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 38,
+            "SUMM_TOTAL": 41,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,34 +30,39 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Pickering Pkwy Development Corp.",
-            "MEMBEROPERATINGNAME": "Pickering Pkwy Development Corp",
-            "MEMBERVBNUM": "B60973",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Manorgate Homes (Whitby) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48780",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Manorgate Estates Kingston Road Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B43670",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "1521863 Ontario Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41787",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1521863 Ontario Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41787",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Pickering Pkwy Development Corp.",
+            "MemberOperatingName": "Pickering Pkwy Development Corp",
+            "MemberVBNum": "B60973",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Manorgate Homes (Whitby) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48780",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Manorgate Estates Kingston Road Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B43670",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Manorgate Homes Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B28446",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Manorgate Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B28446",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -262,26 +267,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Manorgate Whitby",
-            "Account Number": "B48780",
-            "Project Status": null,
-            "Location": "WHITBY",
-            "Address": " 1010 Dundas Street, West ",
-            "# of Units": 14,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Leslieville Towns",
-            "Account Number": "B41787",
-            "Project Status": null,
+            "Condo_Project_Name": "Leslieville Towns",
+            "Account_Number": "B41787",
+            "Project_Status": "Pending",
             "Location": "TORONTO",
             "Address": "1183 Queen St. E.",
-            "# of Units": 10,
-            "# of Terminations": null,
+            "#_of_Units": 10,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Manorgate Whitby",
+            "Account_Number": "B48780",
+            "Project_Status": "Pending",
+            "Location": "WHITBY",
+            "Address": "1010 Dundas Street, West",
+            "#_of_Units": 14,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "BSAR Group",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 2,
-            "TOTALUNITS": 182,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 7500,
+            "UmbrellaName": "BSAR Group",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 2,
+            "TotalUnits": "0104",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "7500.00",
             "ADDRESS": "250-36 Toronto Street",
             "TELEPHONE": "416/368-3400",
             "FAX": "416/368-3501",
             "WEBSITEURL": "www.bsargroup.com",
             "EMAIL": "info@bsargroup.com",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 182,
-            "SUMM_TOTAL": 182,
+            "SUMM_CONDO": 104,
+            "SUMM_TOTAL": 104,
             "SUMM_CC": 2,
             "SUMM_MINOR": 1,
             "SUMM_MINOR_AMT": 7500,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "BSAR (Eglinton) Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41632",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "BSAR (Beverley) Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B40464",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "BSAR (Beverley) Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B40464",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "BSAR (Eglinton) Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41632",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -200,26 +202,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "The Hill Condominiums",
-            "Account Number": "B41632",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Hill Condominiums",
+            "Account_Number": "B41632",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "170 Chiltern Hill Rd.",
-            "# of Units": 91,
-            "# of Terminations": null,
+            "#_of_Units": 91,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-04-03"
+            "Last_Status_Update": "2018-04-03 00:00:00"
         },
         {
-            "Condo Project Name": "12 Degrees",
-            "Account Number": "B40464",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "12 Degrees",
+            "Account_Number": "B40464",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "15 Beverley St.",
-            "# of Units": 96,
-            "# of Terminations": null,
+            "#_of_Units": 96,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2015-12-02"
+            "Last_Status_Update": "2015-12-02 00:00:00"
         }
     ]
 }

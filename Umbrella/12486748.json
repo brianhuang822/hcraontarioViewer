@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Perspective Condominiums",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 3,
-            "TOTALUNITS": 251,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Perspective Condominiums",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 3,
+            "TotalUnits": "0120",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "3250 Bloor St. W., Ste. 118, East Tower",
             "TELEPHONE": "416-231-1297",
             "FAX": null,
             "WEBSITEURL": "www.pianosi.com",
             "EMAIL": "chrisg@pianosi.com",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 251,
-            "SUMM_TOTAL": 251,
+            "SUMM_CONDO": 120,
+            "SUMM_TOTAL": 120,
             "SUMM_CC": 3,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Perspective Developments Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41311",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Aberfoyle Developments Inc.",
+            "MemberOperatingName": "Town & Country",
+            "MemberVBNum": "B26383",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Aberfoyle Developments Inc.",
-            "MEMBEROPERATINGNAME": "Town & Country",
-            "MEMBERVBNUM": "B26383",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Perspective Developments Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41311",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -112,37 +114,37 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Perspective Condominiums",
-            "Account Number": "B41311",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Perspective Condominiums",
+            "Account_Number": "B41311",
+            "Project_Status": "Completed",
             "Location": "ETOBICOKE",
             "Address": "25 Fontenay Crt.",
-            "# of Units": 289,
-            "# of Terminations": null,
+            "#_of_Units": 289,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-09-30"
+            "Last_Status_Update": "2016-09-30 00:00:00"
         },
         {
-            "Condo Project Name": "TOWN & COUNTRY",
-            "Account Number": "B26383",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "TOWN & COUNTRY",
+            "Account_Number": "B26383",
+            "Project_Status": "Completed",
             "Location": "ETOBICOKE",
             "Address": "2 Aberfoyle Cres.",
-            "# of Units": 116,
-            "# of Terminations": null,
+            "#_of_Units": 116,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2001-10-18"
+            "Last_Status_Update": "2001-10-18 00:00:00"
         },
         {
-            "Condo Project Name": "TOWN & COUNTRY",
-            "Account Number": "B26383",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "TOWN & COUNTRY",
+            "Account_Number": "B26383",
+            "Project_Status": "Completed",
             "Location": "ETOBICOKE",
             "Address": "1 Lomond Dr.",
-            "# of Units": 105,
-            "# of Terminations": null,
+            "#_of_Units": 105,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1999-08-16"
+            "Last_Status_Update": "1999-08-16 00:00:00"
         }
     ]
 }

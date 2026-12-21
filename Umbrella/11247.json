@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Edenbrook Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 4,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Edenbrook Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "20",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "260 Edgeley Boulevard",
             "TELEPHONE": "905-738-9177",
             "FAX": "(905) 738-8945",
             "WEBSITEURL": "www.edenbrookhomes.com",
             "EMAIL": "office@edenbrookhomes.com",
-            "SUMM_FREEHOLD": 4,
+            "SUMM_FREEHOLD": 2,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 4,
+            "SUMM_TOTAL": 2,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,58 +30,67 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Edgefair Estates Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B32282",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Edgefair Estates Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B32282",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Edenbrook (Aurora) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B61417",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Albright Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B33073",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Edenbrook (Niagara) Inc.",
-            "MEMBEROPERATINGNAME": "Edenbrook (Niagara) Inc.",
-            "MEMBERVBNUM": "B61211",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Milescove Holdings Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B35898",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Sandlily Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B34558",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Sandlily Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B34558",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Spruce View Estates Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B27989",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Aldridge Estates Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B28749",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Albright Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B33073",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Maplefair Estates Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B25345",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Aldridge Estates Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B28749",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Spruce View Estates Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B27989",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Milescove Holdings Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B35898",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Edenbrook (Aurora) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B61417",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Maplefair Estates Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B25345",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Edenbrook (Niagara) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B61211",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -176,15 +185,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Rivertowns In Niagara",
-            "Account Number": "B61211",
-            "Project Status": null,
+            "Condo_Project_Name": "Rivertowns In Niagara",
+            "Account_Number": "B61211",
+            "Project_Status": "Pending",
             "Location": "NIAGARA FALLS",
             "Address": "  Mears Crescent ",
-            "# of Units": 45,
-            "# of Terminations": null,
+            "#_of_Units": 45,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ]
 }

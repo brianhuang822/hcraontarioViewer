@@ -1,45 +1,47 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Beachside Manor",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": 9823.8,
-            "OUTSTANDINGAMTTAB": 0,
-            "BREACH": 9823.8,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 3,
-            "TOTALUNITS": 52,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 134700.28,
+            "UmbrellaName": "Beachside Manor",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 3,
+            "TotalUnits": "1110",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "155750.28",
             "ADDRESS": "565 Rebecca St.",
             "TELEPHONE": "905/510-1932",
             "FAX": "905/845-8096",
             "WEBSITEURL": " ",
             "EMAIL": "joe.crocitto@greenhillhomes.ca",
-            "SUMM_FREEHOLD": 13,
-            "SUMM_CONDO": 39,
-            "SUMM_TOTAL": 52,
+            "SUMM_FREEHOLD": 11,
+            "SUMM_CONDO": 10,
+            "SUMM_TOTAL": 21,
             "SUMM_CC": 3,
             "SUMM_MINOR": 1,
-            "SUMM_MINOR_AMT": 134700.28,
+            "SUMM_MINOR_AMT": 155750.28,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 134700.28
+            "SUMM_TOTAL_CLAIMS": 155750.28
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Green Hill Homes Limited",
-            "MEMBEROPERATINGNAME": "Beachside Manor",
-            "MEMBERVBNUM": "B41704",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Green Hill Homes Limited",
+            "MemberOperatingName": "Beachside Manor",
+            "MemberVBNum": "B41704",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Sagio Investments Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B25544",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Sagio Investments Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B25544",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -222,15 +224,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Princeton Manor",
-            "Account Number": "B25544",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Princeton Manor",
+            "Account_Number": "B25544",
+            "Project_Status": "Completed",
             "Location": "OAKVILLE",
-            "Address": " 70/73 Stewart St./Washington Ave. ",
-            "# of Units": 39,
-            "# of Terminations": null,
+            "Address": "70/73 Stewart St./Washington Ave.",
+            "#_of_Units": 39,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-04-11"
+            "Last_Status_Update": "2017-04-11 00:00:00"
         }
     ]
 }

@@ -1,17 +1,17 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Zanette Group",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 0,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 366.54,
+            "UmbrellaName": "Zanette Group",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "00",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "366.54",
             "ADDRESS": "P.O. Box 10040",
             "TELEPHONE": "807-623-1000",
             "FAX": "807-623-5574",
@@ -20,7 +20,7 @@
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 0,
             "SUMM_TOTAL": 0,
-            "SUMM_CC": 1,
+            "SUMM_CC": 0,
             "SUMM_MINOR": 1,
             "SUMM_MINOR_AMT": 366.54,
             "SUMM_MAJOR": 0,
@@ -30,40 +30,46 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Grenville Investments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B40979",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Grenville Investments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B40979",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "777773 Ontario Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B19193",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "444348 Ontario Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B2984",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Brookside Developers Inc.",
-            "MEMBEROPERATINGNAME": "Brookside Manor Condominiums",
-            "MEMBERVBNUM": "B26768",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "777773 Ontario Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B19193",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "444348 Ontario Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B2984",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "TBCC Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41457",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Design Build (Thunder Bay) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41069",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Brookside Developers Inc.",
+            "MemberOperatingName": "Brookside Manor Condominiums",
+            "MemberVBNum": "B26768",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "TBCC Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41457",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Design Build (Thunder Bay) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41069",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -114,48 +120,48 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Lakeview Suites Condominiums",
-            "Account Number": "B40979",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Lakeview Suites Condominiums",
+            "Account_Number": "B40979",
+            "Project_Status": "Completed",
             "Location": "THUNDER BAY",
             "Address": "375 Adelaide St.",
-            "# of Units": 24,
-            "# of Terminations": null,
+            "#_of_Units": 24,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2014-09-15"
+            "Last_Status_Update": "2014-09-15 00:00:00"
         },
         {
-            "Condo Project Name": "BROOKSIDE MANOR CONDOMINIUMS",
-            "Account Number": "B26768",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "BROOKSIDE MANOR CONDOMINIUMS",
+            "Account_Number": "B26768",
+            "Project_Status": "Completed",
             "Location": "THUNDER BAY",
             "Address": "186 N. Algoma St.",
-            "# of Units": 48,
-            "# of Terminations": null,
+            "#_of_Units": 48,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1998-07-24"
+            "Last_Status_Update": "1998-07-24 00:00:00"
         },
         {
-            "Condo Project Name": null,
-            "Account Number": "B19193",
-            "Project Status": "Completed",
+            "Condo_Project_Name": null,
+            "Account_Number": "B19193",
+            "Project_Status": "Completed",
             "Location": "THUNDER BAY",
             "Address": "800 Gordon St.",
-            "# of Units": 50,
-            "# of Terminations": null,
+            "#_of_Units": 50,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1989-11-24"
+            "Last_Status_Update": "1989-11-24 00:00:00"
         },
         {
-            "Condo Project Name": "444348 CONDO",
-            "Account Number": "B2984",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "444348 CONDO",
+            "Account_Number": "B2984",
+            "Project_Status": "Completed",
             "Location": "THUNDER BAY",
             "Address": "725 S.James St.",
-            "# of Units": 54,
-            "# of Terminations": null,
+            "#_of_Units": 54,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1988-11-09"
+            "Last_Status_Update": "1988-11-09 00:00:00"
         }
     ]
 }

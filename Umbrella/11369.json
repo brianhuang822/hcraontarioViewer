@@ -1,26 +1,26 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Honeyfield Communities",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 611,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Honeyfield Communities",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "685128",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "333 Humberline Drive",
             "TELEPHONE": "416-675-4174",
             "FAX": "416-675-2903",
             "WEBSITEURL": "www.honeyfield.ca",
             "EMAIL": null,
-            "SUMM_FREEHOLD": 552,
-            "SUMM_CONDO": 59,
-            "SUMM_TOTAL": 611,
-            "SUMM_CC": 1,
+            "SUMM_FREEHOLD": 685,
+            "SUMM_CONDO": 128,
+            "SUMM_TOTAL": 813,
+            "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -30,40 +30,46 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Honeyfield Community Limited",
-            "MEMBEROPERATINGNAME": "Honeyfield Community Limited",
-            "MEMBERVBNUM": "B36058",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Honeyfield Communities Inc.",
+            "MemberOperatingName": "Honeyfield Communities Inc.",
+            "MemberVBNum": "B19564",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Honeyfield Communities Inc.",
-            "MEMBEROPERATINGNAME": "Honeyfield Communities Inc.",
-            "MEMBERVBNUM": "B19564",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Honeyfield Village Towns Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48259",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Honeyfield Village Towns Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48259",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Honeyfield Community Limited",
+            "MemberOperatingName": "Honeyfield Community Limited",
+            "MemberVBNum": "B36058",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Honeyfield Big Bay Point Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B61013",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Park Maple Estates Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B27268",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Park Maple Estates Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B27268",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Honeyfield Big Bay Point Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B61013",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Honeyfield BEMP 2 Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48156",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Honeyfield BEMP 2 Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48156",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -268,37 +274,37 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "The Townes II at Deer Springs",
-            "Account Number": "B48259",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Townes II at Deer Springs",
+            "Account_Number": "B48259",
+            "Project_Status": "Completed",
             "Location": "NEW TECUMSETH",
-            "Address": "  Tottenham Rd/3rd Line ",
-            "# of Units": 72,
-            "# of Terminations": null,
+            "Address": "Brandon Crescent",
+            "#_of_Units": 72,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2025-05-26 00:00:00"
         },
         {
-            "Condo Project Name": "The Townes II at Deer Springs",
-            "Account Number": "B48259",
-            "Project Status": "In Progress",
-            "Location": "TOTTENHAM",
-            "Address": "  Tottenham rd ",
-            "# of Units": 58,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "HoneyField Village Towns",
-            "Account Number": "B48259",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "HoneyField Village Towns",
+            "Account_Number": "B48259",
+            "Project_Status": "Completed",
             "Location": "TOTTENHAM",
             "Address": "  Totten Trail/Hughes Lane ",
-            "# of Units": 59,
-            "# of Terminations": null,
+            "#_of_Units": 59,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-05-24"
+            "Last_Status_Update": "2022-05-24 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "The Townes II at Deer Springs",
+            "Account_Number": "B48259",
+            "Project_Status": "In Progress",
+            "Location": "TOTTENHAM",
+            "Address": "Tottenham rd",
+            "#_of_Units": 58,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

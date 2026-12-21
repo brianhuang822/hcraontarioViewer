@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Skale",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 305,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Skale",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "43291",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "1000 Yonge Street",
             "TELEPHONE": "416-710-9898",
             "FAX": "416-444-9667",
             "WEBSITEURL": " ",
             "EMAIL": "info@skale.ca",
-            "SUMM_FREEHOLD": 22,
-            "SUMM_CONDO": 283,
-            "SUMM_TOTAL": 305,
+            "SUMM_FREEHOLD": 43,
+            "SUMM_CONDO": 291,
+            "SUMM_TOTAL": 334,
             "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,52 +30,60 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Towns On Hunt Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B42966",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Skale Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48356",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1181 QSW Development Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46744",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "2309011 Ontario Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B42798",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Skale Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48356",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "BLUFFERS PARK RESIDENCES GP INC., as general partner of and on behalf of BLUFFERS PARK RESIDENCES LP",
+            "MemberOperatingName": "BLUFFERS PARK RESIDENCES GP INC., as general partner of and on behalf of BLUFFERS PARK RESIDENCES LP",
+            "MemberVBNum": "B62113",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2288116 Ontario Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46018",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Skale (15370 Leslie) Inc.",
+            "MemberOperatingName": "Skale (15370 Leslie) Inc.",
+            "MemberVBNum": "B60231",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2583510 Ontario Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46464",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "2288116 Ontario Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46018",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2309011 Ontario Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B42798",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Towns On Hunt Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B42966",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "BLUFFERS PARK RESIDENCES GP INC., as general partner of and on behalf of BLUFFERS PARK RESIDENCES LP",
-            "MEMBEROPERATINGNAME": "BLUFFERS PARK RESIDENCES GP INC., as general partner of and on behalf of BLUFFERS PARK RESIDENCES LP",
-            "MEMBERVBNUM": "B62113",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "1181 QSW Development Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46744",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Skale (15370 Leslie) Inc.",
-            "MEMBEROPERATINGNAME": "Skale (15370 Leslie) Inc.",
-            "MEMBERVBNUM": "B60231",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "2583510 Ontario Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46464",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -280,26 +288,37 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "1181",
-            "Account Number": "B46744",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "1181",
+            "Account_Number": "B46744",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 1181 Queen st W ",
-            "# of Units": 122,
-            "# of Terminations": null,
+            "Address": "200 Sudbury Street",
+            "#_of_Units": 108,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2023-08-09"
+            "Last_Status_Update": "2023-08-09 00:00:00"
         },
         {
-            "Condo Project Name": "The Bluffs",
-            "Account Number": "B46018",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Bluffs",
+            "Account_Number": "B46018",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 2801 Kingston Rd. ",
-            "# of Units": 188,
-            "# of Terminations": null,
+            "Address": "2801 Kingston Rd.",
+            "#_of_Units": 185,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-10-27"
+            "Last_Status_Update": "2021-10-27 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Residences At Bluffers Park",
+            "Account_Number": "B62113",
+            "Project_Status": "In Progress",
+            "Location": "SCARBOROUGH",
+            "Address": "2790& 2800 Kingston Road",
+            "#_of_Units": 551,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

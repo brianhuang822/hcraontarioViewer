@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Hyde Park Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 166,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Hyde Park Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "0221",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "7 King Street East",
             "TELEPHONE": "416-306-2283",
             "FAX": "(416) 368-3731",
             "WEBSITEURL": "www.hydeparkhomes.ca",
             "EMAIL": "freed@hydeparkhomes.com",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 166,
-            "SUMM_TOTAL": 166,
+            "SUMM_CONDO": 221,
+            "SUMM_TOTAL": 221,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,58 +30,67 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Hyde Park Homes (Mitchell) Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B33226",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "HPH (Broadview) Limited",
+            "MemberOperatingName": "HPH Broadview",
+            "MemberVBNum": "B38271",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Hyde Park Homes (Royal York) Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B34054",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Hyde Park Homes Limited",
+            "MemberOperatingName": "Hyde Park Homes",
+            "MemberVBNum": "B28510",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Dovercourt Park Homes Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B31833",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Hyde Park Homes (Mitchell) Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B33226",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Hyde Park Homes (Gerrard) Limited",
-            "MEMBEROPERATINGNAME": "Hyde Park Homes",
-            "MEMBERVBNUM": "B36948",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "HPH (Broadview) Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B40795",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Hyde Park Homes (Lakeshore) Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B42255",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Hyde Park Homes (Lakeshore) Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B42255",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Hyde Park Homes Limited",
-            "MEMBEROPERATINGNAME": "Hyde Park Homes",
-            "MEMBERVBNUM": "B28510",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Hyde Park Homes (Gerrard) Limited",
+            "MemberOperatingName": "Hyde Park Homes",
+            "MemberVBNum": "B36948",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "HPH (Broadview) Limited",
-            "MEMBEROPERATINGNAME": "HPH Broadview",
-            "MEMBERVBNUM": "B38271",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Dovercourt Park Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B31833",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "HPH (79-85 Shuter) GP Limited on behalf",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46774",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Hyde Park Homes (Royal York) Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B34054",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "HPH (Broadview) Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B40795",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "HPH (79-85 Shuter) GP Limited on behalf",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46774",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -176,26 +185,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Riverside Towns",
-            "Account Number": "B40795",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Garden District Condominiums",
+            "Account_Number": "B46774",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": "140-162 Broadview Ave.",
-            "# of Units": 63,
-            "# of Terminations": null,
+            "Address": "47 Mutual St.",
+            "#_of_Units": 234,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2013-11-01"
+            "Last_Status_Update": "2024-06-06 00:00:00"
         },
         {
-            "Condo Project Name": "Garden District Condominiums",
-            "Account Number": "B46774",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Riverside Towns",
+            "Account_Number": "B40795",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 79-85 Shuter St. ",
-            "# of Units": 234,
-            "# of Terminations": null,
+            "Address": "140-162 Broadview Ave.",
+            "#_of_Units": 63,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2013-11-01 00:00:00"
         }
     ]
 }

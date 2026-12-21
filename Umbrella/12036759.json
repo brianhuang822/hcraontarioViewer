@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Sunset Valley Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 26,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Sunset Valley Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "240",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "111 Regina Road",
             "TELEPHONE": "905-856-8882",
             "FAX": "905-856-7188",
             "WEBSITEURL": null,
             "EMAIL": "fgrossi@sunsetvalleyhomes.ca",
-            "SUMM_FREEHOLD": 26,
+            "SUMM_FREEHOLD": 24,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 26,
+            "SUMM_TOTAL": 24,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,16 +30,25 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Son-Bro Developments Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B24922",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Sunset Valley Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B34710",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": "NOTICE OF PROPOSAL TO MAKE A COMPLIANCE ORDER ISSUED"
         },
         {
-            "MEMBERNAME": "Sunset Valley Homes Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B34710",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Sunset Valley Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B34710",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": "COMPLIANCE ORDER ISSUED"
+        },
+        {
+            "MemberName": "Son-Bro Developments Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B24922",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -200,37 +209,37 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Villas of Altona",
-            "Account Number": "B34710",
-            "Project Status": null,
-            "Location": "PICKERING",
-            "Address": " 305 Sparrow Rd. ",
-            "# of Units": 27,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Altona Trails",
-            "Account Number": "B34710",
-            "Project Status": null,
-            "Location": "PICKERING",
-            "Address": "361 Chickadee Crt.",
-            "# of Units": 12,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Sunset Gate",
-            "Account Number": "B34710",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Sunset Gate",
+            "Account_Number": "B34710",
+            "Project_Status": "Completed",
             "Location": "MISSISSAUGA",
             "Address": "3038 Fifth Line",
-            "# of Units": 13,
-            "# of Terminations": null,
+            "#_of_Units": 13,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2008-02-21"
+            "Last_Status_Update": "2008-02-21 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Villas of Altona",
+            "Account_Number": "B34710",
+            "Project_Status": "Pending",
+            "Location": "PICKERING",
+            "Address": " 305 Sparrow Rd. ",
+            "#_of_Units": 27,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Altona Trails",
+            "Account_Number": "B34710",
+            "Project_Status": "Pending",
+            "Location": "PICKERING",
+            "Address": "361 Chickadee Crt.",
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

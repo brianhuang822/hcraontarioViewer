@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Plouffe Developments",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 94,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Plouffe Developments",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "620",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "706 Guelph Line",
             "TELEPHONE": "(905)632-5940",
             "FAX": "(905)632-1707",
             "WEBSITEURL": null,
             "EMAIL": null,
-            "SUMM_FREEHOLD": 94,
+            "SUMM_FREEHOLD": 62,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 94,
+            "SUMM_TOTAL": 62,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,22 +30,25 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Chrisdon Homes Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B26859",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Chrisdon Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B26859",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "852840 Ontario Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B27910",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "852840 Ontario Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B27910",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Chrisdon Homes Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B11655",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Chrisdon Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B11655",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -250,15 +253,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "The Abbey's of Millcroft",
-            "Account Number": "B26859",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Abbey's of Millcroft",
+            "Account_Number": "B26859",
+            "Project_Status": "Completed",
             "Location": "BURLINGTON",
             "Address": "4115 Upper Middle Rd.",
-            "# of Units": 20,
-            "# of Terminations": null,
+            "#_of_Units": 20,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2011-08-03"
+            "Last_Status_Update": "2011-08-03 00:00:00"
         }
     ]
 }

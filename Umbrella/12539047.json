@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Curated Properties",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 2,
-            "TOTALUNITS": 45,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Curated Properties",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 2,
+            "TotalUnits": "0104",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "850 Richmond Street West",
             "TELEPHONE": "416-617-0939",
             "FAX": "416-785-8971",
             "WEBSITEURL": "www.editionrichmond.com",
             "EMAIL": "reudor@gmail.com",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 45,
-            "SUMM_TOTAL": 45,
+            "SUMM_CONDO": 104,
+            "SUMM_TOTAL": 104,
             "SUMM_CC": 2,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,34 +30,39 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Curated Cabin Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B44808",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Annex Loft Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B40076",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Temple Avenue Partners Inc.",
-            "MEMBEROPERATINGNAME": "Temple Avenue Partners Inc.",
-            "MEMBERVBNUM": "B61872",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "850 Richmond Street Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41857",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Annex Loft Homes Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B40076",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Curated Cabin Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B44808",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "850 Richmond Street Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41857",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "109 Erskine Inc.",
+            "MemberOperatingName": "109 Erskine Inc.",
+            "MemberVBNum": "B61043",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "109 Erskine Inc.",
-            "MEMBEROPERATINGNAME": "109 Erskine Inc.",
-            "MEMBERVBNUM": "B61043",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Temple Avenue Partners Inc.",
+            "MemberOperatingName": "Temple Avenue Partners Inc.",
+            "MemberVBNum": "B61872",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -174,48 +179,59 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Cabin",
-            "Account Number": "B44808",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Akra",
+            "Account_Number": "B61043",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 45 Dovercourt Rd. ",
-            "# of Units": 25,
-            "# of Terminations": null,
+            "Address": "109 Erskine Avenue",
+            "#_of_Units": 167,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-11-26"
+            "Last_Status_Update": "2026-10-07 00:00:00"
         },
         {
-            "Condo Project Name": "Edition Richmond",
-            "Account Number": "B41857",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Cabin",
+            "Account_Number": "B44808",
+            "Project_Status": "Completed",
+            "Location": "TORONTO",
+            "Address": "45 Dovercourt Rd.",
+            "#_of_Units": 25,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2020-11-26 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Edition Richmond",
+            "Account_Number": "B41857",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": " 850 Richmond St. W. ",
-            "# of Units": 20,
-            "# of Terminations": null,
+            "#_of_Units": 20,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2015-03-26"
+            "Last_Status_Update": "2015-03-26 00:00:00"
         },
         {
-            "Condo Project Name": "Annex Loft Houses",
-            "Account Number": "B40076",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Annex Loft Houses",
+            "Account_Number": "B40076",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "483 Dupont St.",
-            "# of Units": 24,
-            "# of Terminations": null,
+            "#_of_Units": 24,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2012-06-08"
+            "Last_Status_Update": "2012-06-08 00:00:00"
         },
         {
-            "Condo Project Name": "Akra",
-            "Account Number": "B61043",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Temple",
+            "Account_Number": "B61872",
+            "Project_Status": "In Progress",
             "Location": "TORONTO",
-            "Address": " 109 Erskine Avenue ",
-            "# of Units": 178,
-            "# of Terminations": null,
+            "Address": "8 Temple Ave.",
+            "#_of_Units": 246,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ]
 }

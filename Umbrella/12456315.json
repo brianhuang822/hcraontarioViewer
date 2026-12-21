@@ -1,75 +1,82 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Pegah",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 164,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 5558,
+            "UmbrellaName": "Pegah",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "1443",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "5050 Dufferin Street",
             "TELEPHONE": "416-739-9300",
             "FAX": "416-739-9593",
             "WEBSITEURL": null,
             "EMAIL": "amohtashami@pegah.ca",
-            "SUMM_FREEHOLD": 18,
-            "SUMM_CONDO": 146,
-            "SUMM_TOTAL": 164,
+            "SUMM_FREEHOLD": 14,
+            "SUMM_CONDO": 43,
+            "SUMM_TOTAL": 57,
             "SUMM_CC": 1,
-            "SUMM_MINOR": 1,
-            "SUMM_MINOR_AMT": 5558,
+            "SUMM_MINOR": 0,
+            "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 5558
+            "SUMM_TOTAL_CLAIMS": 0
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Plus Development Group Corp.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41167",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "2341853 Ontario Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B44751",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2341853 Ontario Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B44751",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Format St. Clair Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48917",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Format Earlscourt Inc.",
-            "MEMBEROPERATINGNAME": "Format Earlscourt Inc.",
-            "MEMBERVBNUM": "B60885",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Pegah Construction Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B20137",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2462529 Ontario Inc.",
-            "MEMBEROPERATINGNAME": "2462529 Ontario Inc.",
-            "MEMBERVBNUM": "B61819",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Plus Development Group Corp.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41167",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Pegah Construction Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B32738",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Format Earlscourt Inc.",
+            "MemberOperatingName": "Format Earlscourt Inc.",
+            "MemberVBNum": "B60885",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Format St. Clair Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48917",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Pegah Construction Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B32738",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Pegah Construction Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B20137",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "2462529 Ontario Inc.",
+            "MemberOperatingName": "2462529 Ontario Inc.",
+            "MemberVBNum": "B61819",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -274,59 +281,59 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Kirtling Estates",
-            "Account Number": "B61819",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "3686 Townhomes",
+            "Account_Number": "B48917",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 16 Kirtling Place ",
-            "# of Units": 7,
-            "# of Terminations": null,
+            "Address": "3686-88 St. Clair Ave., East",
+            "#_of_Units": 17,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2023-11-30 00:00:00"
         },
         {
-            "Condo Project Name": "Bayview Ridge Gate",
-            "Account Number": "B44751",
-            "Project Status": null,
-            "Location": "TORONTO",
-            "Address": " 103 &108 Bayview Ridge Gate ",
-            "# of Units": 11,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Earlscourt",
-            "Account Number": "B60885",
-            "Project Status": null,
-            "Location": "TORONTO",
-            "Address": " 1474 St. Clair Ave, W ",
-            "# of Units": 55,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "King + Condos",
-            "Account Number": "B41167",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "King + Condos",
+            "Account_Number": "B41167",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": " 39 Sherbourne St. ",
-            "# of Units": 131,
-            "# of Terminations": null,
+            "#_of_Units": 131,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-05-06"
+            "Last_Status_Update": "2016-05-06 00:00:00"
         },
         {
-            "Condo Project Name": "3686 Townhomes",
-            "Account Number": "B48917",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Kirtling Estates",
+            "Account_Number": "B61819",
+            "Project_Status": "In Progress",
             "Location": "TORONTO",
-            "Address": " 3686-3688 St. Clair Ave., East & Midland Ave. ",
-            "# of Units": 17,
-            "# of Terminations": null,
+            "Address": "16 Kirtling Place",
+            "#_of_Units": 7,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Bayview Ridge Gate",
+            "Account_Number": "B44751",
+            "Project_Status": "Pending",
+            "Location": "TORONTO",
+            "Address": " 103 &108 Bayview Ridge Gate ",
+            "#_of_Units": 11,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Earlscourt",
+            "Account_Number": "B60885",
+            "Project_Status": "Pending",
+            "Location": "TORONTO",
+            "Address": "1474 St. Clair Ave, W",
+            "#_of_Units": 55,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

@@ -1,17 +1,17 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Silverbrook Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 51,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Silverbrook Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "510",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "11 Malden Street",
             "TELEPHONE": "416-771-3999",
             "FAX": "905-961-0897",
@@ -30,28 +30,32 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Broadway Grande Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B38239",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "First Street Residences Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B44096",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Silver Brook Homes Ltd.",
-            "MEMBEROPERATINGNAME": "Silverbrook Homes",
-            "MEMBERVBNUM": "B37231",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Broadway Grande Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B38239",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "First Street Residences Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B44096",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Silver Brook Homes Ltd.",
+            "MemberOperatingName": "Silverbrook Homes",
+            "MemberVBNum": "B37231",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "SBH (Gamble) Estates Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B39302",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "SBH (Gamble) Estates Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B39302",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -124,26 +128,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Enclave On First",
-            "Account Number": "B44096",
-            "Project Status": null,
-            "Location": "ORANGEVILLE",
-            "Address": "60 First St.",
-            "# of Units": 41,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Broadway Grande",
-            "Account Number": "B38239",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Broadway Grande",
+            "Account_Number": "B38239",
+            "Project_Status": "Completed",
             "Location": "ORANGEVILLE",
             "Address": "5 Armstrong St.",
-            "# of Units": 44,
-            "# of Terminations": null,
+            "#_of_Units": 44,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2012-01-26"
+            "Last_Status_Update": "2012-01-26 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Enclave On First",
+            "Account_Number": "B44096",
+            "Project_Status": "Pending",
+            "Location": "ORANGEVILLE",
+            "Address": "60 First St.",
+            "#_of_Units": 41,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

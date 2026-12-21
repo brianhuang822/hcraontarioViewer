@@ -1,26 +1,26 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "ModBox",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 65,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
-            "ADDRESS": "126 York Street, Suite 502",
+            "UmbrellaName": "ModBox",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 2,
+            "TotalUnits": "1254",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
+            "ADDRESS": "126 York Street",
             "TELEPHONE": "613-842-5623",
             "FAX": "613-842-9921",
             "WEBSITEURL": "www.modbox.ca",
             "EMAIL": "info@modbox.ca",
-            "SUMM_FREEHOLD": 11,
+            "SUMM_FREEHOLD": 12,
             "SUMM_CONDO": 54,
-            "SUMM_TOTAL": 65,
-            "SUMM_CC": 1,
+            "SUMM_TOTAL": 66,
+            "SUMM_CC": 2,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -30,28 +30,32 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "The Lake Partnership Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B38690",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "The Lake Partnership Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B26945",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "8276374 Canada Inc.",
-            "MEMBEROPERATINGNAME": "Modbox SCM Development",
-            "MEMBERVBNUM": "B45966",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "ModBox Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B42743",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "The Lake Partnership Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B26945",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "8276374 Canada Inc.",
+            "MemberOperatingName": "Modbox SCM Development",
+            "MemberVBNum": "B45966",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "ModBox Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B42743",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "The Lake Partnership Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B38690",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -234,26 +238,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "The Grid Lofts",
-            "Account Number": "B42743",
-            "Project Status": "Cancelled",
+            "Condo_Project_Name": "The Grid Lofts",
+            "Account_Number": "B42743",
+            "Project_Status": "Cancelled",
             "Location": "OTTAWA",
             "Address": "92 Stonehurst Avenue",
-            "# of Units": 6,
-            "# of Terminations": 1,
+            "#_of_Units": 6,
+            "#_of_Terminations": 1,
             "HCRA_CANCELLATIONREASON": "Other",
-            "Last Status Update": "2022-10-20"
+            "Last_Status_Update": "2022-10-20 00:00:00"
         },
         {
-            "Condo Project Name": "St. Charles Market",
-            "Account Number": "B45966",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "St. Charles Market",
+            "Account_Number": "B45966",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": " 131 - 135 Barrette St. ",
-            "# of Units": 55,
-            "# of Terminations": null,
+            "#_of_Units": 55,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-09-20"
+            "Last_Status_Update": "2021-09-20 00:00:00"
         }
     ]
 }

@@ -1,63 +1,68 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Matthew Kinsella Custom Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 0,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 134010.83,
+            "UmbrellaName": "Matthew Kinsella Custom Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": null,
+            "TotalUnits": null,
+            "CondoCount": null,
+            "TOTAL_CLAIMS": null,
             "ADDRESS": "59 Elm Grove Ave., Unit 1",
             "TELEPHONE": "416-788-4181",
             "FAX": null,
             "WEBSITEURL": null,
             "EMAIL": "revco2000@gmail.com",
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 1,
-            "SUMM_MINOR_AMT": 134010.83,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 134010.83
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Matthew Kinsella Custom Homes Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B36687",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Matthew Kinsella Custom Homes Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B34397",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Matthew Kinsella Custom Homes Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B34397",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Matthew Kinsella Custom Homes Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B36687",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Revco Holdings Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B27335",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Revco Holdings Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B27335",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Matthew Kinsella Custom Homes Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B40797",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Moore Park Estates Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B37377",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Moore Park Estates Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B37377",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Matthew Kinsella Custom Homes Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B40797",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -86,26 +91,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Moore Park Estates",
-            "Account Number": "B37377",
-            "Project Status": null,
-            "Location": "TORONTO",
-            "Address": "200 Moore Ave.",
-            "# of Units": 8,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "TBD",
-            "Account Number": "B40797",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "TBD",
+            "Account_Number": "B40797",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "59 Elm Grove Ave.",
-            "# of Units": 6,
-            "# of Terminations": null,
+            "#_of_Units": 6,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2011-11-01"
+            "Last_Status_Update": "2011-11-01 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Moore Park Estates",
+            "Account_Number": "B37377",
+            "Project_Status": "Pending",
+            "Location": "TORONTO",
+            "Address": "200 Moore Ave.",
+            "#_of_Units": 8,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

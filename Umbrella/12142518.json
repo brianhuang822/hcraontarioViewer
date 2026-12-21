@@ -1,70 +1,72 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Hyde Park in Leaside",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 0,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Hyde Park in Leaside",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": null,
+            "TotalUnits": null,
+            "CondoCount": null,
+            "TOTAL_CLAIMS": null,
             "ADDRESS": "3655 Keele St.",
             "TELEPHONE": "416-919-8530",
             "FAX": null,
             "WEBSITEURL": "www.hydeparkinleaside.com",
             "EMAIL": "ant.ben@rogers.com",
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Aerodrome Holdings Inc.",
-            "MEMBEROPERATINGNAME": "Hyde Park Lofts and Flats",
-            "MEMBERVBNUM": "B36478",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Leaside Eglinton Holdings Inc.",
+            "MemberOperatingName": "Hydepark in Leaside",
+            "MemberVBNum": "B34789",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Leaside Eglinton Holdings Inc.",
-            "MEMBEROPERATINGNAME": "Hydepark in Leaside",
-            "MEMBERVBNUM": "B34789",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Aerodrome Holdings Inc.",
+            "MemberOperatingName": "Hyde Park Lofts and Flats",
+            "MemberVBNum": "B36478",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "HYDE PARK LOFTS AND FLATS",
-            "Account Number": "B36478",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "HYDE PARK LOFTS AND FLATS",
+            "Account_Number": "B36478",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": " 120-132 Aerodrome Cres. ",
-            "# of Units": 45,
-            "# of Terminations": null,
+            "#_of_Units": 45,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2007-12-13"
+            "Last_Status_Update": "2007-12-13 00:00:00"
         },
         {
-            "Condo Project Name": "HUDE PARK IN LEASIDE",
-            "Account Number": "B34789",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "HUDE PARK IN LEASIDE",
+            "Account_Number": "B34789",
+            "Project_Status": "Completed",
             "Location": "EAST YORK",
             "Address": " 50-80 Aerodrome Cres ",
-            "# of Units": 51,
-            "# of Terminations": null,
+            "#_of_Units": 51,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2005-03-30"
+            "Last_Status_Update": "2005-03-30 00:00:00"
         }
     ]
 }

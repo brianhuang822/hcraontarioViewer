@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Broccolini Group",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 411,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Broccolini Group",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "0752",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "2680 Skymark Avenue",
             "TELEPHONE": "613-683-3342",
             "FAX": "613-244-2028",
             "WEBSITEURL": "www.broccolini.com",
             "EMAIL": "derek@broccolini.com",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 411,
-            "SUMM_TOTAL": 411,
+            "SUMM_CONDO": 752,
+            "SUMM_TOTAL": 752,
             "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,34 +30,39 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Broccolini Construction (Ontario) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B35211",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Broccolini Construction (Ontario) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B35211",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Defries Developments Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47554",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Slater Street (Ottawa) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B42375",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Park Towns Developments (Sheppard) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B42999",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Defries Developments Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47554",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Labatt River Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48381",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Park Towns Developments (Sheppard) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B42999",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Slater Street (Ottawa) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B42375",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Labatt River Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48381",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -196,48 +201,48 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "The RIV",
-            "Account Number": "B48381",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The RIV",
+            "Account_Number": "B48381",
+            "Project_Status": "Cancelled",
             "Location": "TORONTO",
             "Address": " 83-97 River St. And 2-4 Labatt Ave. ",
-            "# of Units": 381,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "#_of_Units": 381,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": "Sales threshold not met",
+            "Last_Status_Update": "2024-11-15 00:00:00"
         },
         {
-            "Condo Project Name": "Park Towns",
-            "Account Number": "B42999",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "River and Fifth",
+            "Account_Number": "B47554",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": "780 Sheppard Ave., East",
-            "# of Units": 50,
-            "# of Terminations": null,
+            "Address": "5 Defries St.",
+            "#_of_Units": 580,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-10-16"
+            "Last_Status_Update": "2024-05-27 00:00:00"
         },
         {
-            "Condo Project Name": "The Slater",
-            "Account Number": "B42375",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Park Towns",
+            "Account_Number": "B42999",
+            "Project_Status": "Completed",
+            "Location": "TORONTO",
+            "Address": " 780 Sheppard Ave., East ",
+            "#_of_Units": 50,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2017-10-16 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "The Slater",
+            "Account_Number": "B42375",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": "199 Slater St.",
-            "# of Units": 178,
-            "# of Terminations": null,
+            "#_of_Units": 178,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-05-12"
-        },
-        {
-            "Condo Project Name": "River and Fifth",
-            "Account Number": "B47554",
-            "Project Status": "In Progress",
-            "Location": "TORONTO",
-            "Address": " 1,5,25 Defries St. ",
-            "# of Units": 580,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2017-05-12 00:00:00"
         }
     ]
 }

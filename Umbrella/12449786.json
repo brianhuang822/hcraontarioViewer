@@ -1,45 +1,47 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Four Seasons Garden Luxury Residences",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 17,
-            "TOTALUNITS": 71,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 754999.67,
+            "UmbrellaName": "Four Seasons Garden Luxury Residences",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 5,
+            "TotalUnits": "00",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "754999.68",
             "ADDRESS": "9140 Leslie St., Ste. 408",
             "TELEPHONE": "905-881-4646",
             "FAX": "905-881-9918",
             "WEBSITEURL": "www.fourseasongardens.ca",
             "EMAIL": "cataliadev@bellnet.ca",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 71,
-            "SUMM_TOTAL": 71,
-            "SUMM_CC": 17,
+            "SUMM_CONDO": 0,
+            "SUMM_TOTAL": 0,
+            "SUMM_CC": 5,
             "SUMM_MINOR": 15,
-            "SUMM_MINOR_AMT": 754999.67,
+            "SUMM_MINOR_AMT": 754999.68,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 754999.67
+            "SUMM_TOTAL_CLAIMS": 754999.68
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "2179548 Ontario Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B39872",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "2179548 Ontario Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B39872",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Catalia Development Group Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B39873",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Catalia Development Group Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B39873",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -178,15 +180,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Four Season Gardens Luxury Residence",
-            "Account Number": "B39872",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Four Season Gardens Luxury Residence",
+            "Account_Number": "B39872",
+            "Project_Status": "Completed",
             "Location": "RICHMOND HILL",
-            "Address": "75 Norman Bethune Ave.",
-            "# of Units": 200,
-            "# of Terminations": null,
+            "Address": " 75 Norman Bethune Ave. ",
+            "#_of_Units": 200,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2014-04-14"
+            "Last_Status_Update": "2014-04-14 00:00:00"
         }
     ]
 }

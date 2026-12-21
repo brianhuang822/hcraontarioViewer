@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Homes By John Bruce Robinson",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 358,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Homes By John Bruce Robinson",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "26772",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "2520 Highway 56",
             "TELEPHONE": "905-692-1741",
             "FAX": "905-692-1738",
             "WEBSITEURL": "www.homesbyjohnbrucerobinson.com",
             "EMAIL": "joelle@homesbyjbr.com",
-            "SUMM_FREEHOLD": 213,
-            "SUMM_CONDO": 145,
-            "SUMM_TOTAL": 358,
+            "SUMM_FREEHOLD": 267,
+            "SUMM_CONDO": 72,
+            "SUMM_TOTAL": 339,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,22 +30,25 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "John Bruce Robinson Homes Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47041",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "John Bruce Robinson Properties Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47174",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "John Bruce Robinson Construction Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B40835",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "John Bruce Robinson Construction Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B40835",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "John Bruce Robinson Properties Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47174",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "John Bruce Robinson Homes Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47041",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -316,114 +319,125 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Heritage Place",
-            "Account Number": "B47174",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Heritage Place",
+            "Account_Number": "B47174",
+            "Project_Status": "Completed",
             "Location": "BINBROOK",
-            "Address": " 2620 Binbrook Road ",
-            "# of Units": 12,
-            "# of Terminations": null,
+            "Address": "2620 Binbrook Road",
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2023-11-28"
+            "Last_Status_Update": "2023-11-28 00:00:00"
         },
         {
-            "Condo Project Name": "The Manse",
-            "Account Number": "B47174",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Manse",
+            "Account_Number": "B47174",
+            "Project_Status": "Completed",
             "Location": "GLANBROOK",
             "Address": " 2605 Binbrook Road East ",
-            "# of Units": 36,
-            "# of Terminations": null,
+            "#_of_Units": 36,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-01-13"
+            "Last_Status_Update": "2021-01-13 00:00:00"
         },
         {
-            "Condo Project Name": "Binbrook Heights Adult Lifestyle Condominiums",
-            "Account Number": "B40835",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Binbrook Heights Adult Lifestyle Condominiums",
+            "Account_Number": "B40835",
+            "Project_Status": "Completed",
             "Location": "BINBROOK",
             "Address": "33 Fall Fair Way",
-            "# of Units": 21,
-            "# of Terminations": null,
+            "#_of_Units": 21,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-02-09"
+            "Last_Status_Update": "2016-02-09 00:00:00"
         },
         {
-            "Condo Project Name": "Binbrook Heights Adult Lifestyle Condominiums",
-            "Account Number": "B40835",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Binbrook Heights Adult Lifestyle Condominiums",
+            "Account_Number": "B40835",
+            "Project_Status": "Completed",
             "Location": "BINBROOK",
             "Address": "33 Fall Fair Way",
-            "# of Units": 17,
-            "# of Terminations": null,
+            "#_of_Units": 17,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2015-09-16"
+            "Last_Status_Update": "2015-09-16 00:00:00"
         },
         {
-            "Condo Project Name": "Binbrook Heights Adult Lifestyle Condominiums",
-            "Account Number": "B40835",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Binbrook Heights Adult Lifestyle Condominiums",
+            "Account_Number": "B40835",
+            "Project_Status": "Completed",
             "Location": "BINBROOK",
             "Address": "33 Fall Fair Way",
-            "# of Units": 27,
-            "# of Terminations": null,
+            "#_of_Units": 27,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2015-05-20"
+            "Last_Status_Update": "2015-05-20 00:00:00"
         },
         {
-            "Condo Project Name": "Binbrook Heights Adult Lifestyle Condominiums",
-            "Account Number": "B40835",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Binbrook Heights Adult Lifestyle Condominiums",
+            "Account_Number": "B40835",
+            "Project_Status": "Completed",
             "Location": "BINBROOK",
             "Address": "33 Fall Fair Way",
-            "# of Units": 27,
-            "# of Terminations": null,
+            "#_of_Units": 27,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2014-11-28"
+            "Last_Status_Update": "2014-11-28 00:00:00"
         },
         {
-            "Condo Project Name": "Binbrook Heights Adult Lifestyle Condominiums",
-            "Account Number": "B40835",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Binbrook Heights Adult Lifestyle Condominiums",
+            "Account_Number": "B40835",
+            "Project_Status": "Completed",
             "Location": "HAMILTON",
             "Address": "Murphy Ln./Gaddye Ln.",
-            "# of Units": 18,
-            "# of Terminations": null,
+            "#_of_Units": 18,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2014-04-03"
+            "Last_Status_Update": "2014-04-03 00:00:00"
         },
         {
-            "Condo Project Name": "Binbrook Heights Adult Lifestyle Condominiums",
-            "Account Number": "B40835",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Binbrook Heights Adult Lifestyle Condominiums",
+            "Account_Number": "B40835",
+            "Project_Status": "Completed",
             "Location": "HAMILTON",
             "Address": "33 Fall Fair Way",
-            "# of Units": 20,
-            "# of Terminations": null,
+            "#_of_Units": 20,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2013-10-15"
+            "Last_Status_Update": "2013-10-15 00:00:00"
         },
         {
-            "Condo Project Name": "Binbrook Heights Adult Lifestyle Condominiums",
-            "Account Number": "B40835",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Binbrook Heights Adult Lifestyle Condominiums",
+            "Account_Number": "B40835",
+            "Project_Status": "Completed",
             "Location": "BINBROOK",
             "Address": "Hillgartner Ln. & Gaddye Ln.",
-            "# of Units": 26,
-            "# of Terminations": null,
+            "#_of_Units": 26,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2013-05-03"
+            "Last_Status_Update": "2013-05-03 00:00:00"
         },
         {
-            "Condo Project Name": "Binbrook Heights Adult Lifestyle Condominiums",
-            "Account Number": "B40835",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Binbrook Heights Adult Lifestyle Condominiums",
+            "Account_Number": "B40835",
+            "Project_Status": "Completed",
             "Location": "BINBROOK",
             "Address": "Gaddye Ln.",
-            "# of Units": 18,
-            "# of Terminations": null,
+            "#_of_Units": 18,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2012-04-18"
+            "Last_Status_Update": "2012-04-18 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "The Hive - Back-to-Back Townhouses",
+            "Account_Number": "B47041",
+            "Project_Status": "Pending",
+            "Location": "BINBROOK",
+            "Address": "Tanglewood Drive, Zoe Lane, Lloyd Davies Way",
+            "#_of_Units": 38,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

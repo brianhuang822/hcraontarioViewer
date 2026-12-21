@@ -1,69 +1,75 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Tartan Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": 630865.01,
-            "OUTSTANDINGAMTTAB": 628748.86,
-            "BREACH": 2116.15,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 1931,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 11299.45,
+            "UmbrellaName": "Tartan Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 5,
+            "TotalUnits": "181121",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "719042.44",
             "ADDRESS": "233 Metcalfe Street",
             "TELEPHONE": "613-238-2040",
             "FAX": "613-238-1056",
             "WEBSITEURL": "www.tartanhomes.com",
             "EMAIL": "info@tartanhomes.com",
-            "SUMM_FREEHOLD": 1882,
-            "SUMM_CONDO": 49,
-            "SUMM_TOTAL": 1931,
-            "SUMM_CC": 1,
-            "SUMM_MINOR": 1,
-            "SUMM_MINOR_AMT": 11299.45,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 11299.45
+            "SUMM_FREEHOLD": 1811,
+            "SUMM_CONDO": 21,
+            "SUMM_TOTAL": 1832,
+            "SUMM_CC": 5,
+            "SUMM_MINOR": 2,
+            "SUMM_MINOR_AMT": 34195.2,
+            "SUMM_MAJOR": 13,
+            "SUMM_MAJOR_AMT": 684847.24,
+            "SUMM_TOTAL_CLAIMS": 719042.44
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Tartan Homes Corporation",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B25986",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Tartan Homes Corporation",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B25986",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Tartan Urban Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B35328",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Tartan FCJ Homes Inc.",
+            "MemberOperatingName": "Java at Findlay Creek",
+            "MemberVBNum": "B36712",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Tartan West Urban Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B35326",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Tartan West Urban Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B35326",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Tartan Crestway Developments Inc.",
-            "MEMBEROPERATINGNAME": "Java at Havenlea",
-            "MEMBERVBNUM": "B34262",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Tartan Crestway Developments Inc.",
+            "MemberOperatingName": "Java at Havenlea",
+            "MemberVBNum": "B34262",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Tartan FCJ Homes Inc.",
-            "MEMBEROPERATINGNAME": "Java at Findlay Creek",
-            "MEMBERVBNUM": "B36712",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Tartan Urban Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B35328",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Tartan JTJ Homes Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B35844",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Tartan JTJ Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B35844",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -312,147 +318,147 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "FCJ 3",
-            "Account Number": "B36712",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "FCJ 3",
+            "Account_Number": "B36712",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": "Wood Acres Grove",
-            "# of Units": 24,
-            "# of Terminations": null,
+            "#_of_Units": 24,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-01-26"
+            "Last_Status_Update": "2016-01-26 00:00:00"
         },
         {
-            "Condo Project Name": "FCJ 3",
-            "Account Number": "B36712",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "FCJ 3",
+            "Account_Number": "B36712",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": "Wood Acres Grove",
-            "# of Units": 24,
-            "# of Terminations": null,
+            "#_of_Units": 24,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2015-05-26"
+            "Last_Status_Update": "2015-05-26 00:00:00"
         },
         {
-            "Condo Project Name": "Java at Fraser Fields",
-            "Account Number": "B34262",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Java at Fraser Fields",
+            "Account_Number": "B34262",
+            "Project_Status": "Completed",
             "Location": "NEPEAN",
             "Address": "103/105 Fraser Fields Way",
-            "# of Units": 24,
-            "# of Terminations": null,
+            "#_of_Units": 24,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2012-12-10"
+            "Last_Status_Update": "2012-12-10 00:00:00"
         },
         {
-            "Condo Project Name": "Java at Fraser Fields",
-            "Account Number": "B34262",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Java at Fraser Fields",
+            "Account_Number": "B34262",
+            "Project_Status": "Completed",
             "Location": "NEPEAN",
             "Address": "4020 Stranherd Dr.",
-            "# of Units": 36,
-            "# of Terminations": null,
+            "#_of_Units": 36,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2012-08-20"
+            "Last_Status_Update": "2012-08-20 00:00:00"
         },
         {
-            "Condo Project Name": "Java at Findlay Creek",
-            "Account Number": "B36712",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Java at Findlay Creek",
+            "Account_Number": "B36712",
+            "Project_Status": "Completed",
             "Location": "GLOUCESTER",
             "Address": " 759-A Cedar Creek Dr., ",
-            "# of Units": 36,
-            "# of Terminations": null,
+            "#_of_Units": 36,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2009-12-10"
+            "Last_Status_Update": "2009-12-10 00:00:00"
         },
         {
-            "Condo Project Name": "Java at Jackson Trails",
-            "Account Number": "B35844",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Java at Jackson Trails",
+            "Account_Number": "B35844",
+            "Project_Status": "Completed",
             "Location": "STITTSVILLE",
             "Address": " 1111-1117 Main St. ",
-            "# of Units": 36,
-            "# of Terminations": null,
+            "#_of_Units": 36,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2008-11-18"
+            "Last_Status_Update": "2008-11-18 00:00:00"
         },
         {
-            "Condo Project Name": "Java at Jackson Trails",
-            "Account Number": "B35844",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Java at Jackson Trails",
+            "Account_Number": "B35844",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": "  Block C ",
-            "# of Units": 36,
-            "# of Terminations": null,
+            "#_of_Units": 36,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2008-04-07"
+            "Last_Status_Update": "2008-04-07 00:00:00"
         },
         {
-            "Condo Project Name": "Java at Jackson Trails",
-            "Account Number": "B35844",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Java at Jackson Trails",
+            "Account_Number": "B35844",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": " 1101 Main St. ",
-            "# of Units": 24,
-            "# of Terminations": null,
+            "#_of_Units": 24,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2007-11-20"
+            "Last_Status_Update": "2007-11-20 00:00:00"
         },
         {
-            "Condo Project Name": "JAVA AT HAVENLEA",
-            "Account Number": "B34262",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "JAVA AT HAVENLEA",
+            "Account_Number": "B34262",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": "Crestway Drive",
-            "# of Units": 48,
-            "# of Terminations": null,
+            "#_of_Units": 48,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2006-12-12"
+            "Last_Status_Update": "2006-12-12 00:00:00"
         },
         {
-            "Condo Project Name": "TARTAN URBAN",
-            "Account Number": "B35328",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "TARTAN URBAN",
+            "Account_Number": "B35328",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": " 92 Holland Ave ",
-            "# of Units": 6,
-            "# of Terminations": null,
+            "#_of_Units": 6,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2006-08-11"
+            "Last_Status_Update": "2006-08-11 00:00:00"
         },
         {
-            "Condo Project Name": "JAVA AT HAVENLEA",
-            "Account Number": "B34262",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "JAVA AT HAVENLEA",
+            "Account_Number": "B34262",
+            "Project_Status": "Completed",
             "Location": "NEPEAN",
             "Address": "155/165/17 Waterbridge Dr.",
-            "# of Units": 36,
-            "# of Terminations": null,
+            "#_of_Units": 36,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2006-07-06"
+            "Last_Status_Update": "2006-07-06 00:00:00"
         },
         {
-            "Condo Project Name": "JAVA AT HAVENLEA",
-            "Account Number": "B34262",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "JAVA AT HAVENLEA",
+            "Account_Number": "B34262",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": "Crestway",
-            "# of Units": 60,
-            "# of Terminations": null,
+            "#_of_Units": 60,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2006-03-27"
+            "Last_Status_Update": "2006-03-27 00:00:00"
         },
         {
-            "Condo Project Name": "JAVA AT HAVENLEA",
-            "Account Number": "B34262",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "JAVA AT HAVENLEA",
+            "Account_Number": "B34262",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": "  Waterbridge Dr./Crestway Dr. ",
-            "# of Units": 36,
-            "# of Terminations": null,
+            "#_of_Units": 36,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2005-08-12"
+            "Last_Status_Update": "2005-08-12 00:00:00"
         }
     ]
 }

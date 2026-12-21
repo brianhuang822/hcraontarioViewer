@@ -1,63 +1,68 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Stirling Bridge",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 5,
-            "TOTALUNITS": 7,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 327137.41,
+            "UmbrellaName": "Stirling Bridge",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": null,
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "2725.03",
             "ADDRESS": "579A Lakeshore Rd. E.",
             "TELEPHONE": "416/363-4079",
             "FAX": "416/777-9880",
             "WEBSITEURL": "www.stirlingbridge.ca",
             "EMAIL": "info@stirlingbridge.ca",
-            "SUMM_FREEHOLD": 7,
+            "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 7,
-            "SUMM_CC": 5,
-            "SUMM_MINOR": 40,
-            "SUMM_MINOR_AMT": 327137.41,
+            "SUMM_TOTAL": 0,
+            "SUMM_CC": 1,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 2725.03,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 327137.41
+            "SUMM_TOTAL_CLAIMS": 2725.03
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "2065373 Ontario Inc.",
-            "MEMBEROPERATINGNAME": "Grandview Homes",
-            "MEMBERVBNUM": "B37823",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "694440 Ontario Inc.",
+            "MemberOperatingName": "Elizabeth Landing",
+            "MemberVBNum": "B35843",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Shellard Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B40181",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "1636530 Ontario Corporation",
+            "MemberOperatingName": "Stirling Bridge",
+            "MemberVBNum": "B35464",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Stirling Homes of Kingston Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B39899",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Shellard Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B40181",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "694440 Ontario Inc.",
-            "MEMBEROPERATINGNAME": "Elizabeth Landing",
-            "MEMBERVBNUM": "B35843",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Stirling Homes of Kingston Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B39899",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1636530 Ontario Corporation",
-            "MEMBEROPERATINGNAME": "Stirling Bridge",
-            "MEMBERVBNUM": "B35464",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "2065373 Ontario Inc.",
+            "MemberOperatingName": "Grandview Homes",
+            "MemberVBNum": "B37823",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -218,48 +223,48 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Vantage",
-            "Account Number": "B40181",
-            "Project Status": null,
-            "Location": "BRANTFORD",
-            "Address": "21 Diana Ave.",
-            "# of Units": 138,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Grandview Homes",
-            "Account Number": "B37823",
-            "Project Status": null,
-            "Location": "BRANTFORD",
-            "Address": "1038 Colborne St. E.",
-            "# of Units": 32,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "River Park",
-            "Account Number": "B39899",
-            "Project Status": null,
-            "Location": "KINGSTON",
-            "Address": "645 JohnCounter Blvd.",
-            "# of Units": 144,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "ELIZABETH LANDING",
-            "Account Number": "B35843",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "ELIZABETH LANDING",
+            "Account_Number": "B35843",
+            "Project_Status": "Completed",
             "Location": "LEAMINGTON",
             "Address": " 32 Robson Rd ",
-            "# of Units": 7,
-            "# of Terminations": null,
+            "#_of_Units": 7,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2006-11-29"
+            "Last_Status_Update": "2006-11-29 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Grandview Homes",
+            "Account_Number": "B37823",
+            "Project_Status": "Pending",
+            "Location": "BRANTFORD",
+            "Address": "1038 Colborne St. E.",
+            "#_of_Units": 32,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Vantage",
+            "Account_Number": "B40181",
+            "Project_Status": "Pending",
+            "Location": "BRANTFORD",
+            "Address": "21 Diana Ave.",
+            "#_of_Units": 138,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "River Park",
+            "Account_Number": "B39899",
+            "Project_Status": "Pending",
+            "Location": "KINGSTON",
+            "Address": "645 JohnCounter Blvd.",
+            "#_of_Units": 144,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

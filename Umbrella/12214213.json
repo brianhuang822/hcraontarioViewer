@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Ficmar Construction Group",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 66,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Ficmar Construction Group",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "692",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "1092",
             "TELEPHONE": "705-253-0046",
             "FAX": "705-946-0517",
             "WEBSITEURL": "www.ficmarbuilders.com",
             "EMAIL": "info@ficmarbuilders.com",
-            "SUMM_FREEHOLD": 62,
-            "SUMM_CONDO": 4,
-            "SUMM_TOTAL": 66,
+            "SUMM_FREEHOLD": 69,
+            "SUMM_CONDO": 2,
+            "SUMM_TOTAL": 71,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,22 +30,25 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "2706183 Ontario Inc.",
-            "MEMBEROPERATINGNAME": "2706183 Ontario Inc.",
-            "MEMBERVBNUM": "B60332",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Ficmar Builders Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B37421",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Ficmar Builders Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B37421",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "1584823 Ontario Inc. and Ficmar Builders Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B34184",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1584823 Ontario Inc. and Ficmar Builders Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B34184",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "2706183 Ontario Inc.",
+            "MemberOperatingName": "2706183 Ontario Inc.",
+            "MemberVBNum": "B60332",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -294,26 +297,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "TBD",
-            "Account Number": "B37421",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "TBD",
+            "Account_Number": "B37421",
+            "Project_Status": "Completed",
             "Location": "SAULT STE MARIE",
             "Address": "448 - 452 Second Line W.",
-            "# of Units": 5,
-            "# of Terminations": null,
+            "#_of_Units": 5,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2013-04-23"
+            "Last_Status_Update": "2013-04-23 00:00:00"
         },
         {
-            "Condo Project Name": "TBD",
-            "Account Number": "B37421",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "TBD",
+            "Account_Number": "B37421",
+            "Project_Status": "Completed",
             "Location": "SAULT STE MARIE",
             "Address": "448 - 452 Second Line W.",
-            "# of Units": 4,
-            "# of Terminations": null,
+            "#_of_Units": 4,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2012-06-19"
+            "Last_Status_Update": "2012-06-19 00:00:00"
         }
     ]
 }

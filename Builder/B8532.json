@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B8532",
+            "Account_Number": "B8532",
             "Umbrella": "The Conservatory Group",
-            "Umbrella ID": "1472",
-            "VB_NAME": "Conservatory Const. Co. Ltd.",
+            "Umbrella_ID": "1472",
+            "VB_Name": "Conservatory Const. Co. Ltd.",
             "OPERATINGNAME": null,
             "CITY": "Markham",
-            "HCRA_INITIALLICENSEDATE": "1986-07-16",
+            "HCRA_INITIALLICENSEDATE": "1986-07-16 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-07-28 14:19:35.000 +0000",
-            "Expiry Date": "2024-09-02",
+            "HCRA_LICENSERENEWEDON": "2026-07-31T21:21:31.000Z",
+            "Expiry_Date": "2027-09-02 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "90 Tiverton Court",
             "TELEPHONE": "905-477-7609",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.conservatorygroup.com",
             "EMAIL": "m_papoutsis@hotmail.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -1092,25 +1092,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "CLARK AVENUE",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "CLARK AVENUE",
+            "Project_Status": "Completed",
             "Location": "THORNHILL",
             "Address": "343 Clark Ave.w",
-            "# of Units": 144,
-            "# of Terminations": null,
+            "#_of_Units": 144,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1989-06-23"
+            "Last_Status_Update": "1989-06-23 00:00:00"
         },
         {
-            "Condo Project Name": "CLARK AVENUE",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "CLARK AVENUE",
+            "Project_Status": "Completed",
             "Location": "THORNHILL",
             "Address": "333 Clark Ave.",
-            "# of Units": 161,
-            "# of Terminations": null,
+            "#_of_Units": 161,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1988-11-02"
+            "Last_Status_Update": "1988-11-02 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

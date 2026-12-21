@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Louisville Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 60,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Louisville Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "4215",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "86 Hillside Drive",
             "TELEPHONE": "416-871-4663",
             "FAX": "647/345-8593",
             "WEBSITEURL": "louisvillehomes.ca",
             "EMAIL": "info@louisvillehomes.ca",
-            "SUMM_FREEHOLD": 45,
+            "SUMM_FREEHOLD": 42,
             "SUMM_CONDO": 15,
-            "SUMM_TOTAL": 60,
+            "SUMM_TOTAL": 57,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,22 +30,25 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Lachristo Holdings Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B33883",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Garthwood Homes Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B8502",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Louisville Homes Limited",
-            "MEMBEROPERATINGNAME": "Louisville Homes Limited",
-            "MEMBERVBNUM": "B33882",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Lachristo Holdings Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B33883",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Garthwood Homes Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B8502",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Louisville Homes Limited",
+            "MemberOperatingName": "Louisville Homes Limited",
+            "MemberVBNum": "B33882",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -272,15 +275,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Somerside Residences",
-            "Account Number": "B33882",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Somerside Residences",
+            "Account_Number": "B33882",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "  Somers Ave. ",
-            "# of Units": 17,
-            "# of Terminations": null,
+            "#_of_Units": 17,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-08-26"
+            "Last_Status_Update": "2022-08-26 00:00:00"
         }
     ]
 }

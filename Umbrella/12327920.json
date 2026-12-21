@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Silver Crest Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 27,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Silver Crest Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "70",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "5271 Ruperts Gate Drive",
             "TELEPHONE": "416-989-4403",
             "FAX": "905-814-8183",
             "WEBSITEURL": "www.silvercresthomes.net",
             "EMAIL": "ivanosilvercrest@sympatico.ca",
-            "SUMM_FREEHOLD": 13,
-            "SUMM_CONDO": 14,
-            "SUMM_TOTAL": 27,
+            "SUMM_FREEHOLD": 7,
+            "SUMM_CONDO": 0,
+            "SUMM_TOTAL": 7,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,22 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Silver Park Homes Inc.",
-            "MEMBEROPERATINGNAME": "Silver Park Homes",
-            "MEMBERVBNUM": "B39218",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Silver Crest Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B22914",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Silver Crest Homes Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B22914",
-            "MEMBERLICENCESTATUS": "Licensed"
-        },
-        {
-            "MEMBERNAME": "Eastrose Homes (GMG Build) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B45256",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Silver Park Homes Inc.",
+            "MemberOperatingName": "Silver Park Homes",
+            "MemberVBNum": "B39218",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -248,17 +244,5 @@
             "OBC_WARRANTED_DEFECTS": 0
         }
     ],
-    "umbrellaCondoProjects": [
-        {
-            "Condo Project Name": "Liberty North",
-            "Account Number": "B45256",
-            "Project Status": null,
-            "Location": "BOWMANVILLE",
-            "Address": " 273 Liberty St. N. (Liberty N. And Longworth Ave. ",
-            "# of Units": 22,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        }
-    ]
+    "umbrellaCondoProjects": []
 }

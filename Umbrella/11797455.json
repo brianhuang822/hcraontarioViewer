@@ -1,81 +1,83 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Mercedes Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 0,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Mercedes Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": null,
+            "TotalUnits": null,
+            "CondoCount": null,
+            "TOTAL_CLAIMS": null,
             "ADDRESS": "100 Beddoe St., Unit 85",
             "TELEPHONE": "(905) 572-1801",
             "FAX": "(905) 628-7800",
             "WEBSITEURL": "www.merchomes.com",
             "EMAIL": "lszpirglas@cogeco.ca",
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "770432 Ontario Limited",
-            "MEMBEROPERATINGNAME": "Mercedes Homes",
-            "MEMBERVBNUM": "B17017",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "770432 Ontario Limited",
+            "MemberOperatingName": "Mercedes Homes",
+            "MemberVBNum": "B17017",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Caroga Manor Development Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B11722",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Caroga Manor Development Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B11722",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "LONDONDERRY LANE",
-            "Account Number": "B17017",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "LONDONDERRY LANE",
+            "Account_Number": "B17017",
+            "Project_Status": "Completed",
             "Location": "ANCASTER",
             "Address": "876 Golf Links Rd.",
-            "# of Units": 11,
-            "# of Terminations": null,
+            "#_of_Units": 11,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2000-12-04"
+            "Last_Status_Update": "2000-12-04 00:00:00"
         },
         {
-            "Condo Project Name": "LONDONDERRY LANES",
-            "Account Number": "B17017",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "LONDONDERRY LANES",
+            "Account_Number": "B17017",
+            "Project_Status": "Completed",
             "Location": "ANCASTER",
             "Address": "876 Golf Links Rd.",
-            "# of Units": 12,
-            "# of Terminations": null,
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1999-12-22"
+            "Last_Status_Update": "1999-12-22 00:00:00"
         },
         {
-            "Condo Project Name": null,
-            "Account Number": "B11722",
-            "Project Status": "Completed",
+            "Condo_Project_Name": null,
+            "Account_Number": "B11722",
+            "Project_Status": "Completed",
             "Location": "HAMILTON",
             "Address": "51 Caroga Crt.",
-            "# of Units": 35,
-            "# of Terminations": null,
+            "#_of_Units": 35,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1986-04-17"
+            "Last_Status_Update": "1986-04-17 00:00:00"
         }
     ]
 }

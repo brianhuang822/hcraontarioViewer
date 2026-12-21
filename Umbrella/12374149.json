@@ -1,17 +1,17 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Presidential Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 0,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Presidential Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "00",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "27 Paxtonia Ste. #1",
             "TELEPHONE": "905-761-7727",
             "FAX": "905-761-5655",
@@ -30,71 +30,78 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Presidential Homes (Erskine) Limited",
-            "MEMBEROPERATINGNAME": "Presidential Homes",
-            "MEMBERVBNUM": "B37597",
-            "MEMBERLICENCESTATUS": "Refused"
+            "MemberName": "Presidential Homes (Erskine) Limited",
+            "MemberOperatingName": "Presidential Homes",
+            "MemberVBNum": "B37597",
+            "MemberLicenceStatus": "Refused",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Presidential Estates (McRae) Limited",
-            "MEMBEROPERATINGNAME": "The Townhouses of Leaside",
-            "MEMBERVBNUM": "B35327",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Presidential Estates (Millwood) Limited",
+            "MemberOperatingName": "The Townhouses of Leaside",
+            "MemberVBNum": "B36256",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Exeter Millennium (Eight Spadina Road) Limited",
-            "MEMBEROPERATINGNAME": "Exeter Developments",
-            "MEMBERVBNUM": "B28768",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Presidential Estates (McRae) Limited",
+            "MemberOperatingName": "The Townhouses of Leaside",
+            "MemberVBNum": "B35327",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Presidential Estates (Millwood) Limited",
-            "MEMBEROPERATINGNAME": "The Townhouses of Leaside",
-            "MEMBERVBNUM": "B36256",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Glass House Developments Inc.",
+            "MemberOperatingName": "Jade Lofts",
+            "MemberVBNum": "B34698",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Glass House Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B37947",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Exeter Millennium (Eight Spadina Road) Limited",
+            "MemberOperatingName": "Exeter Developments",
+            "MemberVBNum": "B28768",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Glass House Developments Inc.",
-            "MEMBEROPERATINGNAME": "Jade Lofts",
-            "MEMBERVBNUM": "B34698",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Glass House Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B37947",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Presidential Homes (Erskine) Limited",
-            "MEMBEROPERATINGNAME": "Presidential Homes",
-            "MEMBERVBNUM": "B39113",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Presidential Homes (Erskine) Limited",
+            "MemberOperatingName": "Presidential Homes",
+            "MemberVBNum": "B39113",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "The Glass House",
-            "Account Number": "B37947",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Glass House",
+            "Account_Number": "B37947",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "127 Queen St. E.",
-            "# of Units": 84,
-            "# of Terminations": null,
+            "#_of_Units": 84,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2010-05-19"
+            "Last_Status_Update": "2010-05-19 00:00:00"
         },
         {
-            "Condo Project Name": "Manors of Erskine",
-            "Account Number": "B39113",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Manors of Erskine",
+            "Account_Number": "B39113",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "83 - 99 Erskine Avenue",
-            "# of Units": 9,
-            "# of Terminations": null,
+            "#_of_Units": 9,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2009-11-13"
+            "Last_Status_Update": "2009-11-13 00:00:00"
         }
     ]
 }

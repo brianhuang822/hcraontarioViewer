@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Oxford Green Developments",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 81,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Oxford Green Developments",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "1168",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "PO Box 2985",
             "TELEPHONE": "519-574-3520",
             "FAX": null,
             "WEBSITEURL": " ",
             "EMAIL": "armceachern@gmail.com",
-            "SUMM_FREEHOLD": 12,
-            "SUMM_CONDO": 69,
-            "SUMM_TOTAL": 81,
+            "SUMM_FREEHOLD": 11,
+            "SUMM_CONDO": 68,
+            "SUMM_TOTAL": 79,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Oxford Green Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41451",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Oxford Green Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41451",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Huron Homes Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B33571",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Huron Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B33571",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -200,37 +202,37 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Elora Heights Condominiums",
-            "Account Number": "B41451",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Elora Heights Condominiums",
+            "Account_Number": "B41451",
+            "Project_Status": "Completed",
             "Location": "ELORA",
             "Address": " 19 Stumpf St. ",
-            "# of Units": 36,
-            "# of Terminations": null,
+            "#_of_Units": 36,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-06-02"
+            "Last_Status_Update": "2020-06-02 00:00:00"
         },
         {
-            "Condo Project Name": "Elora Heights Condominiums",
-            "Account Number": "B41451",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Elora Heights Condominiums",
+            "Account_Number": "B41451",
+            "Project_Status": "Completed",
             "Location": "ELORA",
             "Address": " 23 Stumpf St. ",
-            "# of Units": 32,
-            "# of Terminations": null,
+            "#_of_Units": 32,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-08-11"
+            "Last_Status_Update": "2017-08-11 00:00:00"
         },
         {
-            "Condo Project Name": "Woodhill Gardens",
-            "Account Number": "B41451",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Woodhill Gardens",
+            "Account_Number": "B41451",
+            "Project_Status": "Completed",
             "Location": "FERGUS",
             "Address": "760 Woodhill Dr.",
-            "# of Units": 24,
-            "# of Terminations": null,
+            "#_of_Units": 24,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2012-11-21"
+            "Last_Status_Update": "2012-11-21 00:00:00"
         }
     ]
 }

@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "York Trafalgar Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 215,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "York Trafalgar Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "2128",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "1039 Fourth Line",
             "TELEPHONE": "905/878-9396",
             "FAX": "905/878-1886",
             "WEBSITEURL": "www.yorktrafalgar.ca",
             "EMAIL": "ygruehl@yorktrafalgar.com",
-            "SUMM_FREEHOLD": 87,
+            "SUMM_FREEHOLD": 2,
             "SUMM_CONDO": 128,
-            "SUMM_TOTAL": 215,
+            "SUMM_TOTAL": 130,
             "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,28 +30,32 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "York Trafalgar Homes Corp.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41333",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Main Harris (Milton) Corp.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41334",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "First Milton Corp.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B45410",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "York Trafalgar Homes Corp.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41333",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Main Harris (Milton) Corp.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41334",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "First Milton Corp.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B45410",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Bronte Towns (Milton) Corp.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B43774",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Bronte Towns (Milton) Corp.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B43774",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -190,26 +194,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Main Living",
-            "Account Number": "B41334",
-            "Project Status": null,
-            "Location": "MILTON",
-            "Address": "Hampshire Way",
-            "# of Units": 153,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Stax On Main",
-            "Account Number": "B45410",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Stax On Main",
+            "Account_Number": "B45410",
+            "Project_Status": "Completed",
             "Location": "MILTON",
             "Address": " 1200-1210 Main St., E. ",
-            "# of Units": 128,
-            "# of Terminations": null,
+            "#_of_Units": 128,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-03-21"
+            "Last_Status_Update": "2019-03-21 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Main Living",
+            "Account_Number": "B41334",
+            "Project_Status": "Pending",
+            "Location": "MILTON",
+            "Address": "Hampshire Way",
+            "#_of_Units": 153,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

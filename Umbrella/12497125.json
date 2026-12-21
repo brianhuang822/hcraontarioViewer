@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Terra Firma Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 47,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Terra Firma Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "1123",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "592 Annette Street",
             "TELEPHONE": "416-988-9550",
             "FAX": "416/769-0872",
             "WEBSITEURL": "www.terrafirmahomes.com",
             "EMAIL": "sam@terrafirmahomes.com",
             "SUMM_FREEHOLD": 11,
-            "SUMM_CONDO": 36,
-            "SUMM_TOTAL": 47,
+            "SUMM_CONDO": 23,
+            "SUMM_TOTAL": 34,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,28 +30,32 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Baby Point Towns Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B43948",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Baby Point Towns Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B43948",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Deco Towns Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B45324",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Volta Lofts Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41535",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Volta Lofts Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41535",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Terra Firma Homes Corporation",
+            "MemberOperatingName": "Terra Firma Homes",
+            "MemberVBNum": "B31308",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Terra Firma Homes Corporation",
-            "MEMBEROPERATINGNAME": "Terra Firma Homes",
-            "MEMBERVBNUM": "B31308",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Deco Towns Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B45324",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -190,37 +194,37 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Deco Towns",
-            "Account Number": "B45324",
-            "Project Status": null,
-            "Location": "TORONTO",
-            "Address": "283-299 Gilmour Ave.",
-            "# of Units": 9,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Townhouses at Baby Point",
-            "Account Number": "B43948",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Townhouses at Baby Point",
+            "Account_Number": "B43948",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "441 JANE ST",
-            "# of Units": 23,
-            "# of Terminations": null,
+            "#_of_Units": 23,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-11-29"
+            "Last_Status_Update": "2016-11-29 00:00:00"
         },
         {
-            "Condo Project Name": "Volta Lofts",
-            "Account Number": "B41535",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Volta Lofts",
+            "Account_Number": "B41535",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "588 Annette St.",
-            "# of Units": 19,
-            "# of Terminations": null,
+            "#_of_Units": 19,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2014-06-12"
+            "Last_Status_Update": "2014-06-12 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Deco Towns",
+            "Account_Number": "B45324",
+            "Project_Status": "Pending",
+            "Location": "TORONTO",
+            "Address": "283-299 Gilmour Ave.",
+            "#_of_Units": 9,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

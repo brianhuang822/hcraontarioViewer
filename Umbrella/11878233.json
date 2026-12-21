@@ -1,17 +1,17 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Richmark Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": 4146.25,
-            "OUTSTANDINGAMTTAB": 0,
-            "BREACH": 4146.25,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 0,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 68161,
+            "UmbrellaName": "Richmark Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "00",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "480.00",
             "ADDRESS": "PO BOX 142",
             "TELEPHONE": "6132237454",
             "FAX": "6132537575",
@@ -22,36 +22,40 @@
             "SUMM_TOTAL": 0,
             "SUMM_CC": 0,
             "SUMM_MINOR": 1,
-            "SUMM_MINOR_AMT": 68161,
+            "SUMM_MINOR_AMT": 480,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 68161
+            "SUMM_TOTAL_CLAIMS": 480
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Joseph Charles Henry Buckley",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B19670",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Joseph C. Buckley",
+            "MemberOperatingName": "Richmark Homes",
+            "MemberVBNum": "B24796",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Joseph C. Buckley",
-            "MEMBEROPERATINGNAME": "Richmark Homes",
-            "MEMBERVBNUM": "B24796",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Joseph Charles Henry Buckley",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B19670",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Buckley Masonry Co",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B4372",
-            "MEMBERLICENCESTATUS": "Revoked"
+            "MemberName": "Richmark Home Builders Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B32784",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Richmark Home Builders Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B32784",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Buckley Masonry Co",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B4372",
+            "MemberLicenceStatus": "Revoked",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [

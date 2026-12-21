@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Klass Construction",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 3,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Klass Construction",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "01",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "61 Greenwood Dr., Unit 3",
             "TELEPHONE": "519-662-3751",
             "FAX": "519-662-3751",
             "WEBSITEURL": null,
             "EMAIL": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 3,
-            "SUMM_TOTAL": 3,
+            "SUMM_CONDO": 1,
+            "SUMM_TOTAL": 1,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,22 +30,25 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Triple O Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B39631",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "William R. Klassen",
+            "MemberOperatingName": "Klass Konstruction",
+            "MemberVBNum": "B24324",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Pab Construction Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B35229",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Triple O Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B39631",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "William R. Klassen",
-            "MEMBEROPERATINGNAME": "Klass Konstruction",
-            "MEMBERVBNUM": "B24324",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Pab Construction Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B35229",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -96,15 +99,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Greenwood",
-            "Account Number": "B39631",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Greenwood",
+            "Account_Number": "B39631",
+            "Project_Status": "Completed",
             "Location": "NEW HAMBURG",
             "Address": "61 Greenwood Dr.",
-            "# of Units": 3,
-            "# of Terminations": null,
+            "#_of_Units": 3,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-02-10"
+            "Last_Status_Update": "2016-02-10 00:00:00"
         }
     ]
 }

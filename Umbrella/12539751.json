@@ -1,17 +1,17 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Waco Drywall",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 3,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Waco Drywall",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "03",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "1098 Heritage Rd.",
             "TELEPHONE": "905/335-3355",
             "FAX": "905/335-5767",
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "1749739 Ontario Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B42681",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "1749739 Ontario Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B42681",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Waco Drywall Services Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B11486",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Waco Drywall Services Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B11486",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -90,15 +92,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Waterdown Courtyard Condominium",
-            "Account Number": "B42681",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Waterdown Courtyard Condominium",
+            "Account_Number": "B42681",
+            "Project_Status": "Completed",
             "Location": "WATERDOWN",
             "Address": "25 & 31 Main St. S.",
-            "# of Units": 3,
-            "# of Terminations": null,
+            "#_of_Units": 3,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2014-01-03"
+            "Last_Status_Update": "2014-01-03 00:00:00"
         }
     ]
 }

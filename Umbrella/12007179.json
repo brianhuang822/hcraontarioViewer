@@ -1,17 +1,17 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Cityzen Development Group",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 4,
-            "TOTALUNITS": 103,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 5203.06,
+            "UmbrellaName": "Cityzen Development Group",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 4,
+            "TotalUnits": "0103",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "5203.06",
             "ADDRESS": "56 The Esplanade, Ste. 301",
             "TELEPHONE": "416-777-2489 ext. 204",
             "FAX": "416-777-0603",
@@ -30,46 +30,53 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Cityzen (Pine Grove) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B44221",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Cityzen (Pine Grove) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B44221",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Myriad Dominus Construction Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B32985",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Myriad Dominus Construction Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B40338",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Scott & Esplanade Residences Inc.",
-            "MEMBEROPERATINGNAME": "London On The Esplanade",
-            "MEMBERVBNUM": "B35056",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Myriad Dominus Construction Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B32985",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Patricia and Bathurst Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B37949",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Scott & Esplanade Residences Inc.",
+            "MemberOperatingName": "London On The Esplanade",
+            "MemberVBNum": "B35056",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "The Essence Residences Inc.",
-            "MEMBEROPERATINGNAME": "The Essence",
-            "MEMBERVBNUM": "B34250",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Patricia and Bathurst Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B37949",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "The Hemingway Condominium Residences Inc.",
-            "MEMBEROPERATINGNAME": "The Hemingway",
-            "MEMBERVBNUM": "B32476",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "The Hemingway Condominium Residences Inc.",
+            "MemberOperatingName": "The Hemingway",
+            "MemberVBNum": "B32476",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Myriad Dominus Construction Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B40338",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "The Essence Residences Inc.",
+            "MemberOperatingName": "The Essence",
+            "MemberVBNum": "B34250",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -164,48 +171,48 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Riverside In Pine Grove",
-            "Account Number": "B44221",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Riverside In Pine Grove",
+            "Account_Number": "B44221",
+            "Project_Status": "Completed",
             "Location": "VAUGHAN",
             "Address": " 196, 198, 199, 201 Pine Grove Rd. ",
-            "# of Units": 104,
-            "# of Terminations": null,
+            "#_of_Units": 104,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-03-27"
+            "Last_Status_Update": "2019-03-27 00:00:00"
         },
         {
-            "Condo Project Name": "LONDON",
-            "Account Number": "B35056",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "LONDON",
+            "Account_Number": "B35056",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "38/1 The Esplanade/Scott St.",
-            "# of Units": 444,
-            "# of Terminations": null,
+            "#_of_Units": 444,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2009-11-16"
+            "Last_Status_Update": "2009-11-16 00:00:00"
         },
         {
-            "Condo Project Name": "THE ESSENCE",
-            "Account Number": "B34250",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "THE ESSENCE",
+            "Account_Number": "B34250",
+            "Project_Status": "Completed",
             "Location": "ETOBICOKE",
             "Address": " 25 Earlington Ave ",
-            "# of Units": 129,
-            "# of Terminations": null,
+            "#_of_Units": 129,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2007-05-11"
+            "Last_Status_Update": "2007-05-11 00:00:00"
         },
         {
-            "Condo Project Name": "THE HEMINGWAY",
-            "Account Number": "B32476",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "THE HEMINGWAY",
+            "Account_Number": "B32476",
+            "Project_Status": "Completed",
             "Location": "NORTH YORK",
             "Address": "205 The Donway W",
-            "# of Units": 225,
-            "# of Terminations": null,
+            "#_of_Units": 225,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2005-08-12"
+            "Last_Status_Update": "2005-08-12 00:00:00"
         }
     ]
 }

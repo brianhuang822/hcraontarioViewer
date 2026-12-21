@@ -1,26 +1,26 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Desozio Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 2,
-            "TOTALUNITS": 38,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Desozio Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "175",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "1423 Upper Ottawa",
             "TELEPHONE": "905-318-6990",
             "FAX": "905-308-7290",
             "WEBSITEURL": "www.desoziohomes.com",
             "EMAIL": "info@desoziohomes.com",
-            "SUMM_FREEHOLD": 33,
+            "SUMM_FREEHOLD": 17,
             "SUMM_CONDO": 5,
-            "SUMM_TOTAL": 38,
-            "SUMM_CC": 2,
+            "SUMM_TOTAL": 22,
+            "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -30,52 +30,60 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Springbrook Properties Inc.",
-            "MEMBEROPERATINGNAME": "Desozio Homes",
-            "MEMBERVBNUM": "B39362",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Desozio Homes Ltd.",
+            "MemberOperatingName": "Desozio Homes Ltd.",
+            "MemberVBNum": "B33742",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Desozio Homes (Eleanor) Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B35888",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Glanbrook Hills Properties Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B43058",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Harmony on Twenty Properties Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48989",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Desozio Homes (Eleanor) Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B35888",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Glancaster Properties Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41291",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Glancaster Properties Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48550",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Desozio Homes Ltd.",
-            "MEMBEROPERATINGNAME": "Desozio Homes Ltd.",
-            "MEMBERVBNUM": "B33742",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Springbrook Properties Inc.",
+            "MemberOperatingName": "Desozio Homes",
+            "MemberVBNum": "B39362",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Glanbrook Hills Properties Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B43058",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Harmony on Twenty Properties Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48989",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "San Felice Properties Ltd.",
-            "MEMBEROPERATINGNAME": "Desozio Homes",
-            "MEMBERVBNUM": "B37959",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "San Felice Properties Ltd.",
+            "MemberOperatingName": "Desozio Homes",
+            "MemberVBNum": "B37959",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Glancaster Properties Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48550",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Glancaster Properties Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41291",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -236,26 +244,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Harmony on Twenty",
-            "Account Number": "B48989",
-            "Project Status": null,
+            "Condo_Project_Name": "Harmony on Twenty",
+            "Account_Number": "B48989",
+            "Project_Status": "Pending",
             "Location": "HAMILTON",
             "Address": " 9694 Twenty Road West ",
-            "# of Units": 71,
-            "# of Terminations": null,
+            "#_of_Units": 71,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "The Reserves Residences",
-            "Account Number": "B48550",
-            "Project Status": null,
+            "Condo_Project_Name": "The Reserves Residences",
+            "Account_Number": "B48550",
+            "Project_Status": "Pending",
             "Location": "ANCASTER",
             "Address": " 121 Fiddlers Green Road ",
-            "# of Units": 5,
-            "# of Terminations": null,
+            "#_of_Units": 5,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ]
 }

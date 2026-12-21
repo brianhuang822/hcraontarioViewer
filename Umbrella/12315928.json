@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "The Downing Street Group",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 4,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "The Downing Street Group",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "225",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "37 Advance Road",
             "TELEPHONE": "416-248-6206",
             "FAX": "416-248-6209",
             "WEBSITEURL": "www.sawmill-creek.com",
             "EMAIL": "dano@downingstreet.com",
-            "SUMM_FREEHOLD": 4,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 4,
+            "SUMM_FREEHOLD": 2,
+            "SUMM_CONDO": 25,
+            "SUMM_TOTAL": 27,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,34 +30,39 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Golfvest Homes Inc.",
-            "MEMBEROPERATINGNAME": "The Residences of Sawmill Creek",
-            "MEMBERVBNUM": "B36368",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Parliament & Co Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48027",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Golfvest Communities (Sawmill Creek) Inc.",
-            "MEMBEROPERATINGNAME": "The Residences of Sawmill Creek",
-            "MEMBERVBNUM": "B35503",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Golfvest Communities (Sawmill Creek) Inc.",
+            "MemberOperatingName": "The Residences of Sawmill Creek",
+            "MemberVBNum": "B35503",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Parliament & Co Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48027",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Downing Street Homes Inc..",
+            "MemberOperatingName": "Downing Street Fine Homes",
+            "MemberVBNum": "B38725",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Downing Street Homes Inc..",
-            "MEMBEROPERATINGNAME": "Downing Street Fine Homes",
-            "MEMBERVBNUM": "B38725",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Downing Street Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46252",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Downing Street Homes Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46252",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Golfvest Homes Inc.",
+            "MemberOperatingName": "The Residences of Sawmill Creek",
+            "MemberVBNum": "B36368",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -152,59 +157,59 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Residences of Sawmill Creek",
-            "Account Number": "B35503",
-            "Project Status": null,
-            "Location": "CAMLACHIE",
-            "Address": "3790 Lakeshore Road",
-            "# of Units": 7,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "The Residences of Sawmill Creek",
-            "Account Number": "B35503",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Residences of Sawmill Creek",
+            "Account_Number": "B35503",
+            "Project_Status": "Completed",
             "Location": "CAMLACHIE",
             "Address": "3790 Lakeshore Rd.",
-            "# of Units": 3,
-            "# of Terminations": null,
+            "#_of_Units": 3,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2009-03-06"
+            "Last_Status_Update": "2009-03-06 00:00:00"
         },
         {
-            "Condo Project Name": "The Residences of Sawmill Creek",
-            "Account Number": "B35503",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Residences of Sawmill Creek",
+            "Account_Number": "B35503",
+            "Project_Status": "Completed",
             "Location": "CAMLACHIE",
             "Address": "3790 Lakeshore Rd Rr 2",
-            "# of Units": 12,
-            "# of Terminations": null,
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2008-06-23"
+            "Last_Status_Update": "2008-06-23 00:00:00"
         },
         {
-            "Condo Project Name": "The Residences of Sawmill Creek",
-            "Account Number": "B35503",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Residences of Sawmill Creek",
+            "Account_Number": "B35503",
+            "Project_Status": "Completed",
             "Location": "CAMLACHIE",
             "Address": "3790 Lakeshore Rd Rr 2",
-            "# of Units": 32,
-            "# of Terminations": null,
+            "#_of_Units": 32,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2006-06-23"
+            "Last_Status_Update": "2006-06-23 00:00:00"
         },
         {
-            "Condo Project Name": "Warehouse Lofts Toronto",
-            "Account Number": "B48027",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Warehouse Lofts Toronto",
+            "Account_Number": "B48027",
+            "Project_Status": "In Progress",
             "Location": "TORONTO",
-            "Address": " 187 Parliament Street ",
-            "# of Units": 29,
-            "# of Terminations": null,
+            "Address": "187 Parliament Street",
+            "#_of_Units": 29,
+            "#_of_Terminations": 25,
+            "HCRA_CANCELLATIONREASON": "Other",
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Residences of Sawmill Creek",
+            "Account_Number": "B35503",
+            "Project_Status": "Pending",
+            "Location": "CAMLACHIE",
+            "Address": "3790 Lakeshore Road",
+            "#_of_Units": 7,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ]
 }

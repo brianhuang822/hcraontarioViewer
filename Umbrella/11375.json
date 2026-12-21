@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Langendoen Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 13,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Langendoen Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "80",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "P.O. Box 8",
             "TELEPHONE": "(905)687-0501",
             "FAX": "(905)562-3465",
             "WEBSITEURL": null,
             "EMAIL": null,
-            "SUMM_FREEHOLD": 13,
+            "SUMM_FREEHOLD": 8,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 13,
+            "SUMM_TOTAL": 8,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,22 +30,25 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Langendoen Homes Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B28020",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Langendoen Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B28020",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Langendoen Homes Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B18325",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Langendoen Homes Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B18325",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1760018 Ontario Inc.",
-            "MEMBEROPERATINGNAME": "Meadowcreek Homes",
-            "MEMBERVBNUM": "B38781",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "1760018 Ontario Inc.",
+            "MemberOperatingName": "Meadowcreek Homes",
+            "MemberVBNum": "B38781",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -162,15 +165,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Townes On St. Paul",
-            "Account Number": "B38781",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Townes On St. Paul",
+            "Account_Number": "B38781",
+            "Project_Status": "Completed",
             "Location": "NIAGARA FALLS",
             "Address": "2634 St Paul Ave.",
-            "# of Units": 18,
-            "# of Terminations": null,
+            "#_of_Units": 18,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2010-08-12"
+            "Last_Status_Update": "2010-08-12 00:00:00"
         }
     ]
 }

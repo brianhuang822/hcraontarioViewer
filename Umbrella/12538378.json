@@ -1,26 +1,26 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Grid Developments",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 123,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
-            "ADDRESS": "80 Carlton St.",
+            "UmbrellaName": "Grid Developments",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "7120",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
+            "ADDRESS": "80 Carlton Street",
             "TELEPHONE": "416-413-1300",
             "FAX": "416-413-1620",
             "WEBSITEURL": "www.griddevelopments.com",
             "EMAIL": "justin@aykler.com",
             "SUMM_FREEHOLD": 7,
-            "SUMM_CONDO": 116,
-            "SUMM_TOTAL": 123,
-            "SUMM_CC": 1,
+            "SUMM_CONDO": 120,
+            "SUMM_TOTAL": 127,
+            "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -30,34 +30,39 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Urban Fabric Development (Colgate) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B37887",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "1321 Gerrard Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B42108",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Grid (Dupont) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46664",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Grid (Dupont) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46664",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "14 Dewhurst Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B45499",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Urban Fabric Development (Colgate) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B37887",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Grid (Logan) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46163",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Grid (Logan) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46163",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1321 Gerrard Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B42108",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "14 Dewhurst Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B45499",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -284,70 +289,70 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Piano",
-            "Account Number": "B46664",
-            "Project Status": null,
+            "Condo_Project_Name": "The Lofthouse",
+            "Account_Number": "B46163",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": "1025 Dupont St.",
-            "# of Units": 7,
-            "# of Terminations": null,
+            "Address": "495 Logan Ave.",
+            "#_of_Units": 58,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2023-07-24 00:00:00"
         },
         {
-            "Condo Project Name": "The Lofthouse",
-            "Account Number": "B46163",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Sunday School Lofts",
+            "Account_Number": "B45499",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 495 Logan Ave. ",
-            "# of Units": 58,
-            "# of Terminations": null,
+            "Address": "14 Dewhurst Blvd.",
+            "#_of_Units": 32,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2023-07-24"
+            "Last_Status_Update": "2022-04-13 00:00:00"
         },
         {
-            "Condo Project Name": "Sunday School Lofts",
-            "Account Number": "B45499",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "East Village Leslieville",
+            "Account_Number": "B42108",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 14 Dewhurst Blvd. ",
-            "# of Units": 32,
-            "# of Terminations": null,
+            "Address": "1321 Gerrard St., E.",
+            "#_of_Units": 31,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-04-13"
+            "Last_Status_Update": "2018-05-30 00:00:00"
         },
         {
-            "Condo Project Name": "East Village Leslieville",
-            "Account Number": "B42108",
-            "Project Status": "Completed",
-            "Location": "TORONTO",
-            "Address": " 1321 Gerrard St., E. ",
-            "# of Units": 31,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-05-30"
-        },
-        {
-            "Condo Project Name": "Leslieville Lofthouses",
-            "Account Number": "B37887",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Leslieville Lofthouses",
+            "Account_Number": "B37887",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "59 Colgate Ave.",
-            "# of Units": 9,
-            "# of Terminations": null,
+            "#_of_Units": 9,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2013-11-04"
+            "Last_Status_Update": "2013-11-04 00:00:00"
         },
         {
-            "Condo Project Name": "Abode - Building A",
-            "Account Number": "B37887",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Abode - Building A",
+            "Account_Number": "B37887",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "53 Colgate Ave.",
-            "# of Units": 15,
-            "# of Terminations": null,
+            "#_of_Units": 15,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2011-10-26"
+            "Last_Status_Update": "2011-10-26 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Piano",
+            "Account_Number": "B46664",
+            "Project_Status": "Pending",
+            "Location": "TORONTO",
+            "Address": "1025 Dupont St.",
+            "#_of_Units": 7,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

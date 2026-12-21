@@ -1,26 +1,26 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Nathan Reid Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 207,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
-            "ADDRESS": "2781 Townline Road, Rural Road 21",
+            "UmbrellaName": "Nathan Reid Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "8959",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
+            "ADDRESS": "2781 Townline Road",
             "TELEPHONE": "519-249-6540",
-            "FAX": "519/249-1700",
+            "FAX": "519-249-1700",
             "WEBSITEURL": "www.reidhomes.ca",
             "EMAIL": "nathan@reidhomes.ca",
-            "SUMM_FREEHOLD": 112,
-            "SUMM_CONDO": 95,
-            "SUMM_TOTAL": 207,
-            "SUMM_CC": 1,
+            "SUMM_FREEHOLD": 89,
+            "SUMM_CONDO": 59,
+            "SUMM_TOTAL": 148,
+            "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Nathan Reid Homes Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B31264",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Ethanview Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41369",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Ethanview Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41369",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Nathan Reid Homes Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B31264",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -288,59 +290,103 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Lakeview Condos",
-            "Account Number": "B41369",
-            "Project Status": null,
+            "Condo_Project_Name": "Lakeview Condos",
+            "Account_Number": "B41369",
+            "Project_Status": "Completed",
             "Location": "GUELPH",
-            "Address": " 85 Mullin Dr. ",
-            "# of Units": 8,
-            "# of Terminations": null,
+            "Address": "85 Mullin Drive",
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2025-07-24 00:00:00"
         },
         {
-            "Condo Project Name": "Lakeview Condos",
-            "Account Number": "B41369",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Lakeview Condos",
+            "Account_Number": "B41369",
+            "Project_Status": "Completed",
             "Location": "GUELPH",
-            "Address": " 85 Mullin Dr. ",
-            "# of Units": 24,
-            "# of Terminations": null,
+            "Address": "85 Mullin Dr.",
+            "#_of_Units": 8,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-06-29"
+            "Last_Status_Update": "2024-08-12 00:00:00"
         },
         {
-            "Condo Project Name": "Lakeview Place",
-            "Account Number": "B41369",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Lakeview Condos",
+            "Account_Number": "B41369",
+            "Project_Status": "Completed",
+            "Location": "GUELPH",
+            "Address": "85 Mullin Dr.",
+            "#_of_Units": 24,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2023-10-26 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Lakeview Condos",
+            "Account_Number": "B41369",
+            "Project_Status": "Completed",
+            "Location": "GUELPH",
+            "Address": " 85 Mullin Dr. ",
+            "#_of_Units": 24,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2020-06-29 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Lakeview Place",
+            "Account_Number": "B41369",
+            "Project_Status": "Completed",
+            "Location": "GUELPH",
+            "Address": " 15 Carere Cres. ",
+            "#_of_Units": 52,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2014-09-30 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Lakeview Place",
+            "Account_Number": "B41369",
+            "Project_Status": "Completed",
             "Location": "GUELPH",
             "Address": "15 Carere Cres.",
-            "# of Units": 52,
-            "# of Terminations": null,
+            "#_of_Units": 66,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2014-09-30"
+            "Last_Status_Update": "2013-11-08 00:00:00"
         },
         {
-            "Condo Project Name": "Lakeview Place",
-            "Account Number": "B41369",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Lakeview Condos",
+            "Account_Number": "B41369",
+            "Project_Status": "In Progress",
             "Location": "GUELPH",
-            "Address": "15 Carere Cres.",
-            "# of Units": 66,
-            "# of Terminations": null,
+            "Address": "85 Mullin Drive",
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2013-11-08"
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "Lakeview Condos",
-            "Account Number": "B41369",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Lakeview Condos",
+            "Account_Number": "B41369",
+            "Project_Status": "In Progress",
             "Location": "GUELPH",
-            "Address": " 85 Mullin Dr. ",
-            "# of Units": 24,
-            "# of Terminations": null,
+            "Address": "85 Mullin Drive",
+            "#_of_Units": 16,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Lakeview Condos",
+            "Account_Number": "B41369",
+            "Project_Status": "In Progress",
+            "Location": "GUELPH",
+            "Address": "85 Mullin Drive",
+            "#_of_Units": 14,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

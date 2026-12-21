@@ -1,69 +1,68 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Castel Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": 238117.88,
-            "OUTSTANDINGAMTTAB": 4949.5,
-            "BREACH": 233168.38,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 9,
-            "TOTALUNITS": 11,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 298224.4,
+            "UmbrellaName": "Castel Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 6,
+            "TotalUnits": "70",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "198224.40",
             "ADDRESS": "3000 Langstaff Rd. Unit 18",
             "TELEPHONE": "905-738-9779",
             "FAX": "905-738-2168",
             "WEBSITEURL": null,
             "EMAIL": null,
-            "SUMM_FREEHOLD": 11,
+            "SUMM_FREEHOLD": 7,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 11,
-            "SUMM_CC": 9,
-            "SUMM_MINOR": 5,
-            "SUMM_MINOR_AMT": 298224.4,
+            "SUMM_TOTAL": 7,
+            "SUMM_CC": 6,
+            "SUMM_MINOR": 4,
+            "SUMM_MINOR_AMT": 198224.4,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 298224.4
+            "SUMM_TOTAL_CLAIMS": 198224.4
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Castel Homes (Sydel) Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B37574",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Castel Homes (Woodlands) Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B37573",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Allure At The Gates of Clarence Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B44980",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Allure At The Gates of Aurora Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B42058",
+            "MemberLicenceStatus": "Refused",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Allure At The Gates of Aurora Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B42058",
-            "MEMBERLICENCESTATUS": "Refused"
+            "MemberName": "Castel Homes Inc.",
+            "MemberOperatingName": "Castel Homes",
+            "MemberVBNum": "B31324",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Castel Homes (Sydel) Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B40127",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Castel Homes (Sydel) Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B37574",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Castel Homes (Woodlands) Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B37573",
-            "MEMBERLICENCESTATUS": "Expired"
-        },
-        {
-            "MEMBERNAME": "Castel Homes Inc.",
-            "MEMBEROPERATINGNAME": "Castel Homes",
-            "MEMBERVBNUM": "B31324",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Castel Homes (Sydel) Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B40127",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -268,15 +267,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "TBD",
-            "Account Number": "B42058",
-            "Project Status": null,
+            "Condo_Project_Name": "TBD",
+            "Account_Number": "B42058",
+            "Project_Status": "Pending",
             "Location": "AURORA",
             "Address": "13777 Yonge St.",
-            "# of Units": 15,
-            "# of Terminations": null,
+            "#_of_Units": 15,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ]
 }

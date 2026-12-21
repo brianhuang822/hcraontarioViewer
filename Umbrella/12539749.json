@@ -1,26 +1,26 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Garden Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": 6590.13,
-            "OUTSTANDINGAMTTAB": 6590.13,
-            "BREACH": 0,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 2,
-            "TOTALUNITS": 122,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Garden Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "1237",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "35 West Pearce Street",
             "TELEPHONE": "905-882-2320",
             "FAX": null,
             "WEBSITEURL": "https://www.gardenhomes.ca",
             "EMAIL": "ignazio@gardenhomes.ca",
-            "SUMM_FREEHOLD": 122,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 122,
-            "SUMM_CC": 2,
+            "SUMM_FREEHOLD": 123,
+            "SUMM_CONDO": 7,
+            "SUMM_TOTAL": 130,
+            "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -30,58 +30,67 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "518581 Ontario Inc.",
-            "MEMBEROPERATINGNAME": "Garden Homes",
-            "MEMBERVBNUM": "B8223",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Garden Homes (Markham) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B60349",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Garden Homes (Leslie) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B43991",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Garden Homes (Leslie) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B43991",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Carrville Estates Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B35840",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Carrville Estates Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B35840",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Garden Homes (Markham) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B60349",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "518581 Ontario Inc.",
+            "MemberOperatingName": "Garden Homes",
+            "MemberVBNum": "B8223",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Brook Gardens Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B24712",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Brook Gardens Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B24712",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Brook Gardens Developments Inc.",
-            "MEMBEROPERATINGNAME": "Garden Homes",
-            "MEMBERVBNUM": "B33420",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Garden Homes (Bond) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B44372",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2656626 Ontario Limited",
-            "MEMBEROPERATINGNAME": "2656626 Ontario Limited",
-            "MEMBERVBNUM": "B60331",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "2656626 Ontario Limited",
+            "MemberOperatingName": "2656626 Ontario Limited",
+            "MemberVBNum": "B60331",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Garden Homes (Bond) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B44372",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Glora Construction Inc.",
+            "MemberOperatingName": "Garden Homes",
+            "MemberVBNum": "B33421",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Glora Construction Inc.",
-            "MEMBEROPERATINGNAME": "Garden Homes",
-            "MEMBERVBNUM": "B33421",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Brook Gardens Developments Inc.",
+            "MemberOperatingName": "Garden Homes",
+            "MemberVBNum": "B33420",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -242,48 +251,48 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Mill Street Towns",
-            "Account Number": "B60349",
-            "Project Status": null,
-            "Location": "MARKHAM",
-            "Address": " 73 Main Street South ",
-            "# of Units": 13,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Carrville Estates",
-            "Account Number": "B35840",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Carrville Estates",
+            "Account_Number": "B35840",
+            "Project_Status": "Completed",
             "Location": "RICHMOND HILL",
             "Address": "9241 Bathurst St",
-            "# of Units": 8,
-            "# of Terminations": null,
+            "#_of_Units": 8,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2007-01-18"
+            "Last_Status_Update": "2007-01-18 00:00:00"
         },
         {
-            "Condo Project Name": "GARDEN HOMES TIMBERLANE",
-            "Account Number": "B33421",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "GARDEN HOMES TIMBERLANE",
+            "Account_Number": "B33421",
+            "Project_Status": "Completed",
             "Location": "OSHAWA",
             "Address": " 19 Niagara Dr. ",
-            "# of Units": 28,
-            "# of Terminations": null,
+            "#_of_Units": 28,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2005-02-14"
+            "Last_Status_Update": "2005-02-14 00:00:00"
         },
         {
-            "Condo Project Name": "GARDEN LANE",
-            "Account Number": "B33420",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "GARDEN LANE",
+            "Account_Number": "B33420",
+            "Project_Status": "Completed",
             "Location": "NEWMARKET",
             "Address": "  Brook Gdns. Marsh ",
-            "# of Units": 22,
-            "# of Terminations": null,
+            "#_of_Units": 22,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2004-10-07"
+            "Last_Status_Update": "2004-10-07 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Mill Street Towns",
+            "Account_Number": "B60349",
+            "Project_Status": "In Progress",
+            "Location": "MARKHAM",
+            "Address": "73 Main Street South",
+            "#_of_Units": 13,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

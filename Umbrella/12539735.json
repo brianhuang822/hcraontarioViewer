@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Wilson Developments",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 47,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Wilson Developments",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "137",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "245 Kent Street West",
             "TELEPHONE": "705-324-7281",
             "FAX": "705/328-1268",
             "WEBSITEURL": "www.mvwconstruction.com",
             "EMAIL": "mark@mvwconstruction.com",
-            "SUMM_FREEHOLD": 5,
-            "SUMM_CONDO": 42,
-            "SUMM_TOTAL": 47,
+            "SUMM_FREEHOLD": 1,
+            "SUMM_CONDO": 37,
+            "SUMM_TOTAL": 38,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "MVW Construction & Engineering Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B35306",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Wilson Developments (Lindsay) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B40625",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Wilson Developments (Lindsay) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B40625",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "MVW Construction & Engineering Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B35306",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -178,26 +180,37 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "The Railway Lands",
-            "Account Number": "B40625",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Railway Lands",
+            "Account_Number": "B40625",
+            "Project_Status": "Completed",
             "Location": "LINDSAY",
-            "Address": "58 Glenelg St. W.",
-            "# of Units": 38,
-            "# of Terminations": null,
+            "Address": " 58 Glenelg St. W. ",
+            "#_of_Units": 38,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-11-23"
+            "Last_Status_Update": "2018-11-23 00:00:00"
         },
         {
-            "Condo Project Name": "Arbour Court",
-            "Account Number": "B40625",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Arbour Court",
+            "Account_Number": "B40625",
+            "Project_Status": "Completed",
             "Location": "LINDSAY",
             "Address": "35 Green Arbour Way",
-            "# of Units": 8,
-            "# of Terminations": null,
+            "#_of_Units": 8,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2014-02-12"
+            "Last_Status_Update": "2014-02-12 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "20 Green Arbour Way",
+            "Account_Number": "B40625",
+            "Project_Status": "In Progress",
+            "Location": "LINDSAY",
+            "Address": "20 Green Arbour Way",
+            "#_of_Units": 53,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

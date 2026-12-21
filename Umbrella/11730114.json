@@ -1,17 +1,17 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "BW Conn Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 2,
-            "TOTALUNITS": 123,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "BW Conn Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 2,
+            "TotalUnits": "1230",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "58 Clarke Rd",
             "TELEPHONE": "519-537-0685",
             "FAX": "(516)425-0685",
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "BW Conn Homes Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B31552",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Brian Conn",
+            "MemberOperatingName": "Bw Conn Homes",
+            "MemberVBNum": "B22610",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Brian Conn",
-            "MEMBEROPERATINGNAME": "Bw Conn Homes",
-            "MEMBERVBNUM": "B22610",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "BW Conn Homes Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B31552",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -288,15 +290,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "On Eleven King at East",
-            "Account Number": "B31552",
-            "Project Status": null,
+            "Condo_Project_Name": "On Eleven King at East",
+            "Account_Number": "B31552",
+            "Project_Status": "Pending",
             "Location": "INGERSOLL",
             "Address": "111 King St., E.",
-            "# of Units": 22,
-            "# of Terminations": null,
+            "#_of_Units": 22,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ]
 }

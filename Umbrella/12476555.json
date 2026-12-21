@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Will-O Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 107,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Will-O Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "3956",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "PO Box 187",
             "TELEPHONE": "519-214-0163",
             "FAX": "519-214-0268",
             "WEBSITEURL": "www.willohomes.com",
             "EMAIL": "sales@willohomes.com",
             "SUMM_FREEHOLD": 39,
-            "SUMM_CONDO": 68,
-            "SUMM_TOTAL": 107,
+            "SUMM_CONDO": 56,
+            "SUMM_TOTAL": 95,
             "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,34 +30,39 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Will-O Homes Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B17511",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Will-O Homes (2002) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B32500",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Will-O Homes (2002) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B32500",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Will-O Homes (H.D.) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B40319",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Will-O Homes (C.S.) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41551",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Will-O Homes Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B17511",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Will-O Homes (H.D.) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B40319",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Will-O Homes (C.S.) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41551",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Will-O Homes Limited.,",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B13739",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Will-O Homes Limited.,",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B13739",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -284,125 +289,147 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "450 Bridgeport Rd Units 1-8",
-            "Account Number": "B41551",
-            "Project Status": null,
-            "Location": "KITCHENER",
-            "Address": " 450 Bridgeport Rd. E. ",
-            "# of Units": 8,
-            "# of Terminations": null,
+            "Condo_Project_Name": "Creekside Trails",
+            "Account_Number": "B41551",
+            "Project_Status": "Completed",
+            "Location": "CAMBRIDGE",
+            "Address": "800 Myers Rd",
+            "#_of_Units": 16,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2024-10-07 00:00:00"
         },
         {
-            "Condo Project Name": "River Valley",
-            "Account Number": "B41551",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "River Valley",
+            "Account_Number": "B41551",
+            "Project_Status": "Completed",
             "Location": "AYR",
             "Address": "50 Bute St.",
-            "# of Units": 10,
-            "# of Terminations": null,
+            "#_of_Units": 10,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-12-27"
+            "Last_Status_Update": "2017-12-27 00:00:00"
         },
         {
-            "Condo Project Name": "River Valley",
-            "Account Number": "B41551",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "River Valley",
+            "Account_Number": "B41551",
+            "Project_Status": "Completed",
             "Location": "AYR",
             "Address": " 50 Bute St. ",
-            "# of Units": 10,
-            "# of Terminations": null,
+            "#_of_Units": 10,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-10-17"
+            "Last_Status_Update": "2017-10-17 00:00:00"
         },
         {
-            "Condo Project Name": "River Valley",
-            "Account Number": "B41551",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "River Valley",
+            "Account_Number": "B41551",
+            "Project_Status": "Completed",
             "Location": "AYR",
             "Address": "50 Bute St",
-            "# of Units": 13,
-            "# of Terminations": null,
+            "#_of_Units": 13,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-05-26"
+            "Last_Status_Update": "2017-05-26 00:00:00"
         },
         {
-            "Condo Project Name": "Baden Creek",
-            "Account Number": "B41551",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Baden Creek",
+            "Account_Number": "B41551",
+            "Project_Status": "Completed",
             "Location": "BADEN",
             "Address": "192 Brewery St.",
-            "# of Units": 17,
-            "# of Terminations": null,
+            "#_of_Units": 17,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2015-07-21"
+            "Last_Status_Update": "2015-07-21 00:00:00"
         },
         {
-            "Condo Project Name": "Baden Creek",
-            "Account Number": "B41551",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Baden Creek",
+            "Account_Number": "B41551",
+            "Project_Status": "Completed",
             "Location": "BADEN",
             "Address": "190 Brewery St.",
-            "# of Units": 12,
-            "# of Terminations": null,
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2015-01-07"
+            "Last_Status_Update": "2015-01-07 00:00:00"
         },
         {
-            "Condo Project Name": "Country Stone Dr.",
-            "Account Number": "B41551",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Country Stone Dr.",
+            "Account_Number": "B41551",
+            "Project_Status": "Completed",
             "Location": "KITCHENER",
             "Address": "1180 Country Stone Dr.",
-            "# of Units": 24,
-            "# of Terminations": null,
+            "#_of_Units": 24,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2013-10-17"
+            "Last_Status_Update": "2013-10-17 00:00:00"
         },
         {
-            "Condo Project Name": "275 Old Huron",
-            "Account Number": "B41551",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "275 Old Huron",
+            "Account_Number": "B41551",
+            "Project_Status": "Completed",
             "Location": "KITCHENER",
             "Address": "275 Old Huron Rd.",
-            "# of Units": 14,
-            "# of Terminations": null,
+            "#_of_Units": 14,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2013-01-07"
+            "Last_Status_Update": "2013-01-07 00:00:00"
         },
         {
-            "Condo Project Name": "275 Old Huron",
-            "Account Number": "B41551",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "275 Old Huron",
+            "Account_Number": "B41551",
+            "Project_Status": "Completed",
             "Location": "KITCHENER",
             "Address": "275 Old Huron Rd.",
-            "# of Units": 14,
-            "# of Terminations": null,
+            "#_of_Units": 14,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2012-10-22"
+            "Last_Status_Update": "2012-10-22 00:00:00"
         },
         {
-            "Condo Project Name": "Howe Drive",
-            "Account Number": "B40319",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Howe Drive",
+            "Account_Number": "B40319",
+            "Project_Status": "Completed",
             "Location": "KITCHENER",
             "Address": "38 Howe Dr.",
-            "# of Units": 12,
-            "# of Terminations": null,
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2011-05-04"
+            "Last_Status_Update": "2011-05-04 00:00:00"
         },
         {
-            "Condo Project Name": "Howe Drive",
-            "Account Number": "B40319",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Howe Drive",
+            "Account_Number": "B40319",
+            "Project_Status": "Completed",
             "Location": "KITCHENER",
             "Address": "38 Howe Dr.",
-            "# of Units": 12,
-            "# of Terminations": null,
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2011-01-07"
+            "Last_Status_Update": "2011-01-07 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "450 Bridgeport Rd Units 1-8",
+            "Account_Number": "B41551",
+            "Project_Status": "Pending",
+            "Location": "KITCHENER",
+            "Address": " 450 Bridgeport Rd. E. ",
+            "#_of_Units": 8,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Wayne's Crossing",
+            "Account_Number": "B41551",
+            "Project_Status": "Pending",
+            "Location": "CAMBRIDGE",
+            "Address": "10,190-194 Wayne Ave, Pinebush rd",
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

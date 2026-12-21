@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Legend Creek Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 3,
-            "TOTALUNITS": 89,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 39740,
+            "UmbrellaName": "Legend Creek Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 3,
+            "TotalUnits": "039",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "39740.00",
             "ADDRESS": "482 South Service Rd. E., Ste. 105",
             "TELEPHONE": "905-849-1234",
             "FAX": "905-849-3456",
             "WEBSITEURL": "www.legendcreek.com",
             "EMAIL": "info@legendcreek.com",
-            "SUMM_FREEHOLD": 1,
-            "SUMM_CONDO": 88,
-            "SUMM_TOTAL": 89,
+            "SUMM_FREEHOLD": 0,
+            "SUMM_CONDO": 39,
+            "SUMM_TOTAL": 39,
             "SUMM_CC": 3,
             "SUMM_MINOR": 1,
             "SUMM_MINOR_AMT": 39740,
@@ -30,64 +30,74 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "1415475 Ontario Inc.",
-            "MEMBEROPERATINGNAME": "Legend Creek Homes ( Brownstones)",
-            "MEMBERVBNUM": "B31490",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Legend Homes (Coventry) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B38144",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Legend Creek Homes (Upper Middle) Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B38834",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Legend Creek Homes (River Gate) Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B34105",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Legend Creek Homes (Parkview) Ltd",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B36621",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Legend Creek Homes (Terrace) Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B34146",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Legend Creek Homes (Terrace) Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B34146",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Legend Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B16562",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Legend Creek Homes (River Gate) Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B34105",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Legend Creek Homes (Parkview) Ltd",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B36621",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Legend Homes (Coventry) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B38144",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Legend Creek Homes (Bronte Creek) Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B35063",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Legend Homes Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B16562",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Legend Creek Homes (Upper Middle) Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B38834",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Legend Creek Homes (Bronte Creek) Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B35063",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Legend Creek Homes (Ravines) Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B31195",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1324130 Ontario Inc.",
-            "MEMBEROPERATINGNAME": "Legend Creek Developments",
-            "MEMBERVBNUM": "B28384",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "1415475 Ontario Inc.",
+            "MemberOperatingName": "Legend Creek Homes ( Brownstones)",
+            "MemberVBNum": "B31490",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Legend Creek Homes (Ravines) Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B31195",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "1324130 Ontario Inc.",
+            "MemberOperatingName": "Legend Creek Developments",
+            "MemberVBNum": "B28384",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -226,59 +236,59 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "The Balmoral",
-            "Account Number": "B38834",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Balmoral",
+            "Account_Number": "B38834",
+            "Project_Status": "Completed",
             "Location": "OAKVILLE",
             "Address": " 2300 Upper Middle Rd. W. ",
-            "# of Units": 88,
-            "# of Terminations": null,
+            "#_of_Units": 88,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2015-10-08"
+            "Last_Status_Update": "2015-10-08 00:00:00"
         },
         {
-            "Condo Project Name": "The Coventry",
-            "Account Number": "B38144",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Coventry",
+            "Account_Number": "B38144",
+            "Project_Status": "Completed",
             "Location": "OAKVILLE",
             "Address": " 253/261 Church St. ",
-            "# of Units": 12,
-            "# of Terminations": null,
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2009-10-02"
+            "Last_Status_Update": "2009-10-02 00:00:00"
         },
         {
-            "Condo Project Name": "RIVER GATE",
-            "Account Number": "B34105",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "RIVER GATE",
+            "Account_Number": "B34105",
+            "Project_Status": "Completed",
             "Location": "MISSISSAUGA",
             "Address": "6415 Rivergate Place",
-            "# of Units": 27,
-            "# of Terminations": null,
+            "#_of_Units": 27,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2005-08-15"
+            "Last_Status_Update": "2005-08-15 00:00:00"
         },
         {
-            "Condo Project Name": "THE TERRACE",
-            "Account Number": "B34146",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "THE TERRACE",
+            "Account_Number": "B34146",
+            "Project_Status": "Completed",
             "Location": "OAKVILLE",
             "Address": "  Carberry Way ",
-            "# of Units": 22,
-            "# of Terminations": null,
+            "#_of_Units": 22,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2005-07-19"
+            "Last_Status_Update": "2005-07-19 00:00:00"
         },
         {
-            "Condo Project Name": "LEGEND CREEK DEVELOPMENTS",
-            "Account Number": "B28384",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "LEGEND CREEK DEVELOPMENTS",
+            "Account_Number": "B28384",
+            "Project_Status": "Completed",
             "Location": "OAKVILLE",
             "Address": "1270 Montrose Abbey Dr.",
-            "# of Units": 14,
-            "# of Terminations": null,
+            "#_of_Units": 14,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2001-04-10"
+            "Last_Status_Update": "2001-04-10 00:00:00"
         }
     ]
 }

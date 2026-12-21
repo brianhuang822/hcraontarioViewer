@@ -1,26 +1,26 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Arten Development Group",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 4,
-            "TOTALUNITS": 15,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 20924.98,
+            "UmbrellaName": "Arten Development Group",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "00",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "20924.98",
             "ADDRESS": "2162 Major Mackenzie Dr.",
             "TELEPHONE": "905/737-0125",
             "FAX": "905/737-5703",
             "WEBSITEURL": "www.artengroup.com",
             "EMAIL": "dean@artengroup.com",
-            "SUMM_FREEHOLD": 15,
+            "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 15,
-            "SUMM_CC": 4,
+            "SUMM_TOTAL": 0,
+            "SUMM_CC": 0,
             "SUMM_MINOR": 1,
             "SUMM_MINOR_AMT": 20924.98,
             "SUMM_MAJOR": 0,
@@ -30,40 +30,46 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Manors On Hunt & Lucas Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41646",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "1400679 Ontario Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B31047",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Rosehill Suites Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B32635",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Manors On Benson & Hall Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B37881",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Manors On Hunt & Lucas Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B42657",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Weston On The Humber Inc.",
+            "MemberOperatingName": "Riverside",
+            "MemberVBNum": "B32788",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1400679 Ontario Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B31047",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Rosehill Suites Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B32635",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Manors On Benson & Hall Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B37881",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Manors On Hunt & Lucas Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B42657",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Weston On The Humber Inc.",
-            "MEMBEROPERATINGNAME": "Riverside",
-            "MEMBERVBNUM": "B32788",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Manors On Hunt & Lucas Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41646",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -136,26 +142,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "RIVERSIDE CONDO",
-            "Account Number": "B32788",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "RIVERSIDE CONDO",
+            "Account_Number": "B32788",
+            "Project_Status": "Completed",
             "Location": "NORTH YORK",
             "Address": "2464 Weston Rd.",
-            "# of Units": 162,
-            "# of Terminations": null,
+            "#_of_Units": 162,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2007-08-02"
+            "Last_Status_Update": "2007-08-02 00:00:00"
         },
         {
-            "Condo Project Name": "ROSEHILL SUITES",
-            "Account Number": "B32635",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "ROSEHILL SUITES",
+            "Account_Number": "B32635",
+            "Project_Status": "Completed",
             "Location": "RICHMOND HILL",
             "Address": " 35 Hunt Ave ",
-            "# of Units": 33,
-            "# of Terminations": null,
+            "#_of_Units": 33,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2005-07-29"
+            "Last_Status_Update": "2005-07-29 00:00:00"
         }
     ]
 }

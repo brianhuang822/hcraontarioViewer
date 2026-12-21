@@ -1,26 +1,26 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Solotex",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 25,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Solotex",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 2,
+            "TotalUnits": null,
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "3830 Bathurst Street",
             "TELEPHONE": "416-398-1171",
             "FAX": "416-398-1178",
             "WEBSITEURL": null,
             "EMAIL": "pgoldfischer@solotexcorporation.com",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 25,
-            "SUMM_TOTAL": 25,
-            "SUMM_CC": 0,
+            "SUMM_CONDO": 93,
+            "SUMM_TOTAL": 93,
+            "SUMM_CC": 2,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -30,22 +30,25 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "2320 Gerrard Street East Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41038",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "2320 Gerrard Street East Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41038",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1682 Victoria Park Avenue Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46033",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Gerrard Residences Corp.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B38669",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Gerrard Residences Corp.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B38669",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "1682 Victoria Park Avenue Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46033",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -162,37 +165,37 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Upper Beach Towns",
-            "Account Number": "B41038",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Vic Towns",
+            "Account_Number": "B46033",
+            "Project_Status": "Completed",
+            "Location": "NORTH YORK",
+            "Address": "1650-1680 Victoria Park Ave.",
+            "#_of_Units": 147,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2025-09-29 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Upper Beach Towns",
+            "Account_Number": "B41038",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "2316-2320 Gerrard St. E.",
-            "# of Units": 32,
-            "# of Terminations": null,
+            "#_of_Units": 32,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2014-07-16"
+            "Last_Status_Update": "2014-07-16 00:00:00"
         },
         {
-            "Condo Project Name": "TBD",
-            "Account Number": "B38669",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "TBD",
+            "Account_Number": "B38669",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "21-31 Ted Reeve Drive",
-            "# of Units": 28,
-            "# of Terminations": null,
+            "#_of_Units": 28,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2010-05-03"
-        },
-        {
-            "Condo Project Name": "The Vic Towns",
-            "Account Number": "B46033",
-            "Project Status": "In Progress",
-            "Location": "NORTH YORK",
-            "Address": " 1648-1682 Victoria Park Ave. ",
-            "# of Units": 147,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2010-05-03 00:00:00"
         }
     ]
 }

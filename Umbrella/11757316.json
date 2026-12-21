@@ -1,63 +1,68 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Jeffery Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": 78792.04,
-            "OUTSTANDINGAMTTAB": 78792.04,
-            "BREACH": 0,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 10,
-            "TOTALUNITS": 333,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 7449.98,
-            "ADDRESS": "1200 Airport Blvd",
+            "UmbrellaName": "Jeffery Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 10,
+            "TotalUnits": "23737",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "29085.74",
+            "ADDRESS": "1200 Airport Boulevard",
             "TELEPHONE": "905-433-4701",
             "FAX": "905-433-0089",
             "WEBSITEURL": "www.jefferyhomes.com",
             "EMAIL": "Accounting@jefferyhomes.com",
-            "SUMM_FREEHOLD": 297,
-            "SUMM_CONDO": 36,
-            "SUMM_TOTAL": 333,
+            "SUMM_FREEHOLD": 237,
+            "SUMM_CONDO": 37,
+            "SUMM_TOTAL": 274,
             "SUMM_CC": 10,
-            "SUMM_MINOR": 2,
-            "SUMM_MINOR_AMT": 7449.98,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 29085.74,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 7449.98
+            "SUMM_TOTAL_CLAIMS": 29085.74
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Harmony Rd LP",
-            "MEMBEROPERATINGNAME": "Harmony Rd LP",
-            "MEMBERVBNUM": "B60616",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Harmony Rd LP",
+            "MemberOperatingName": "Harmony Rd LP",
+            "MemberVBNum": "B60616",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2659163 Ontario Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48128",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "1000396166 Ontario Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B33943",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Jeffery Homes Limited",
-            "MEMBEROPERATINGNAME": "Jeffery Homes",
-            "MEMBERVBNUM": "B45955",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "1825262 Ontario Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B42458",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1000396166 Ontario Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B33943",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Jeffery Homes Limited",
+            "MemberOperatingName": "Jeffery Homes",
+            "MemberVBNum": "B45955",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1825262 Ontario Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B42458",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "2659163 Ontario Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48128",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -328,15 +333,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "West Scugog Village",
-            "Account Number": "B45955",
-            "Project Status": null,
+            "Condo_Project_Name": "West Scugog Village",
+            "Account_Number": "B45955",
+            "Project_Status": "Pending",
             "Location": "SCUGOG",
             "Address": " 1622 Scugog Street ",
-            "# of Units": 37,
-            "# of Terminations": null,
+            "#_of_Units": 37,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ]
 }

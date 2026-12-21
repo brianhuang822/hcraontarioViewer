@@ -1,45 +1,47 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Tibro Developments",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 1,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Tibro Developments",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": null,
+            "TotalUnits": null,
+            "CondoCount": null,
+            "TOTAL_CLAIMS": null,
             "ADDRESS": "1 Scarsdale Rd., Unit 300",
             "TELEPHONE": "416-426-3415",
             "FAX": "416-444-3429",
             "WEBSITEURL": null,
             "EMAIL": "sarit@tibro.ca",
-            "SUMM_FREEHOLD": 1,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 1,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "1762405 Ontario Ltd.",
-            "MEMBEROPERATINGNAME": "Tibro Developments",
-            "MEMBERVBNUM": "B38653",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "1802484 Ontario Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41156",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1802484 Ontario Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41156",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "1762405 Ontario Ltd.",
+            "MemberOperatingName": "Tibro Developments",
+            "MemberVBNum": "B38653",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -68,15 +70,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "TBD",
-            "Account Number": "B41156",
-            "Project Status": null,
+            "Condo_Project_Name": "TBD",
+            "Account_Number": "B41156",
+            "Project_Status": "Pending",
             "Location": "TORONTO",
             "Address": "292 Merton St.",
-            "# of Units": 12,
-            "# of Terminations": null,
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ]
 }

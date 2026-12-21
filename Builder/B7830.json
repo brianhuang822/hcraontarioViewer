@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B7830",
+            "Account_Number": "B7830",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Avenue Homes Limited",
+            "Umbrella_ID": null,
+            "VB_Name": "Avenue Homes Limited",
             "OPERATINGNAME": null,
             "CITY": "Markham",
-            "HCRA_INITIALLICENSEDATE": "1984-05-10",
+            "HCRA_INITIALLICENSEDATE": "1984-05-10 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-21 13:45:22.000 +0000",
-            "Expiry Date": "2024-05-11",
+            "HCRA_LICENSERENEWEDON": "2026-06-29T22:03:53.000Z",
+            "Expiry_Date": "2027-05-11 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "10148 Warden Avenue",
             "TELEPHONE": "905-887-4818",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.fairglenhomes.com",
             "EMAIL": "cathy.perciasepe@gmail.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 5,
+            "SUMM_FREEHOLD": 4,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 5,
+            "SUMM_TOTAL": 4,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -79,15 +79,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "CARRIAGE HOMES",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "CARRIAGE HOMES",
+            "Project_Status": "Completed",
             "Location": "MARKHAM",
             "Address": "E.J. Lennox Way",
-            "# of Units": 8,
-            "# of Terminations": null,
+            "#_of_Units": 8,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2002-12-18"
+            "Last_Status_Update": "2002-12-18 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

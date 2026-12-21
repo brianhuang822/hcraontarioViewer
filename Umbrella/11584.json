@@ -1,26 +1,26 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Redwood Living",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 501,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Redwood Living",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "3220",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "330 New Huntington Road",
             "TELEPHONE": "905-856-7774",
             "FAX": "905-856-7764",
             "WEBSITEURL": "https://www.redwoodliving.ca",
             "EMAIL": "egold@netcom.ca",
-            "SUMM_FREEHOLD": 501,
+            "SUMM_FREEHOLD": 322,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 501,
-            "SUMM_CC": 1,
+            "SUMM_TOTAL": 322,
+            "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -30,34 +30,39 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "724903 Ontario Inc.",
-            "MEMBEROPERATINGNAME": "Copper Hills",
-            "MEMBERVBNUM": "B37149",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "724903 Ontario Inc.",
+            "MemberOperatingName": "Copper Hills",
+            "MemberVBNum": "B37149",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Prestonvale Heights Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B27868",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Alliston Heights Development Corp.",
+            "MemberOperatingName": "The Estates Of Allis",
+            "MemberVBNum": "B23371",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Preston Homes (Indigo Bay) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41097",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "45 Railroad Street Limited",
+            "MemberOperatingName": "Blade Condominiums",
+            "MemberVBNum": "B39960",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "45 Railroad Street Limited",
-            "MEMBEROPERATINGNAME": "Blade Condominiums",
-            "MEMBERVBNUM": "B39960",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Preston Homes (Indigo Bay) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41097",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Alliston Heights Development Corp.",
-            "MEMBEROPERATINGNAME": "The Estates Of Allis",
-            "MEMBERVBNUM": "B23371",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Prestonvale Heights Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B27868",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -306,15 +311,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Preston Corner",
-            "Account Number": "B27868",
-            "Project Status": null,
+            "Condo_Project_Name": "Preston Corner",
+            "Account_Number": "B27868",
+            "Project_Status": "Pending",
             "Location": "COURTICE",
             "Address": "Bloor St. And Meadowglade Rd.",
-            "# of Units": 66,
-            "# of Terminations": null,
+            "#_of_Units": 66,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ]
 }

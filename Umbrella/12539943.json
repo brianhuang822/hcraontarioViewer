@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Pol Quality Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 172,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Pol Quality Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "87117",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "4905 Line 32",
             "TELEPHONE": "519-393-5200",
             "FAX": "519-393-5205",
             "WEBSITEURL": " ",
             "EMAIL": "jpol@quadro.net",
-            "SUMM_FREEHOLD": 75,
-            "SUMM_CONDO": 97,
-            "SUMM_TOTAL": 172,
+            "SUMM_FREEHOLD": 87,
+            "SUMM_CONDO": 117,
+            "SUMM_TOTAL": 204,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,22 +30,32 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "715343 Ontario Inc.",
-            "MEMBEROPERATINGNAME": "Pol Construction",
-            "MEMBERVBNUM": "B19994",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Country Life Condominiums Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B64593",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "James W. Pol",
-            "MEMBEROPERATINGNAME": "Pol Quality Homes",
-            "MEMBERVBNUM": "B26751",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Pol Quality Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B28210",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Pol Quality Homes Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B28210",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "James W. Pol",
+            "MemberOperatingName": "Pol Quality Homes",
+            "MemberVBNum": "B26751",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "715343 Ontario Inc.",
+            "MemberOperatingName": "Pol Construction",
+            "MemberVBNum": "B19994",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -294,103 +304,136 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Creekside Condominiums",
-            "Account Number": "B28210",
-            "Project Status": "Completed",
-            "Location": "STRATFORD",
-            "Address": " 379 Romeo Street ",
-            "# of Units": 20,
-            "# of Terminations": null,
+            "Condo_Project_Name": "Queenstone Condominiums",
+            "Account_Number": "B28210",
+            "Project_Status": "Completed",
+            "Location": "ST. MARYS",
+            "Address": "428 Queen Street West",
+            "#_of_Units": 25,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2023-07-06"
+            "Last_Status_Update": "2026-10-27 00:00:00"
         },
         {
-            "Condo Project Name": "Creekside Condominiums",
-            "Account Number": "B28210",
-            "Project Status": "Completed",
-            "Location": "STRATFORD",
-            "Address": " 379 Romeo Street ",
-            "# of Units": 10,
-            "# of Terminations": null,
+            "Condo_Project_Name": "Queenstone Condominiums",
+            "Account_Number": "B28210",
+            "Project_Status": "Completed",
+            "Location": "ST. MARYS",
+            "Address": "428 Queen Street West",
+            "#_of_Units": 10,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2023-01-27"
+            "Last_Status_Update": "2025-12-23 00:00:00"
         },
         {
-            "Condo Project Name": "North Haven Condominiums",
-            "Account Number": "B28210",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Creekside Condominiums",
+            "Account_Number": "B28210",
+            "Project_Status": "Completed",
+            "Location": "STRATFORD",
+            "Address": "379 Romeo Street",
+            "#_of_Units": 20,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2023-07-06 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Creekside Condominiums",
+            "Account_Number": "B28210",
+            "Project_Status": "Completed",
+            "Location": "STRATFORD",
+            "Address": "379 Romeo Street",
+            "#_of_Units": 10,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2023-01-27 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "North Haven Condominiums",
+            "Account_Number": "B28210",
+            "Project_Status": "Completed",
             "Location": "STRATFORD",
             "Address": " 3192 Vivian Line 37 (Formerly 3194 Vivian Line 37 ",
-            "# of Units": 14,
-            "# of Terminations": null,
+            "#_of_Units": 14,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-02-28"
+            "Last_Status_Update": "2022-02-28 00:00:00"
         },
         {
-            "Condo Project Name": "North Haven Condominiums",
-            "Account Number": "B28210",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "North Haven Condominiums",
+            "Account_Number": "B28210",
+            "Project_Status": "Completed",
             "Location": "STRATFORD",
             "Address": " 3194 Vivian Line 37 ",
-            "# of Units": 14,
-            "# of Terminations": null,
+            "#_of_Units": 14,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-07-12"
+            "Last_Status_Update": "2021-07-12 00:00:00"
         },
         {
-            "Condo Project Name": "North Haven Condominiums",
-            "Account Number": "B28210",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "North Haven Condominiums",
+            "Account_Number": "B28210",
+            "Project_Status": "Completed",
             "Location": "STRATFORD",
             "Address": " 3205 Vivian Line 37 ",
-            "# of Units": 14,
-            "# of Terminations": null,
+            "#_of_Units": 14,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-05-14"
+            "Last_Status_Update": "2020-05-14 00:00:00"
         },
         {
-            "Condo Project Name": "North Haven Condominiums",
-            "Account Number": "B28210",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "North Haven Condominiums",
+            "Account_Number": "B28210",
+            "Project_Status": "Completed",
             "Location": "STRATFORD",
             "Address": "3199 &3205 Vivian Line 37",
-            "# of Units": 14,
-            "# of Terminations": null,
+            "#_of_Units": 14,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-09-24"
+            "Last_Status_Update": "2019-09-24 00:00:00"
         },
         {
-            "Condo Project Name": "West Gore Condos",
-            "Account Number": "B28210",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "West Gore Condos",
+            "Account_Number": "B28210",
+            "Project_Status": "Completed",
             "Location": "STRATFORD",
             "Address": "589 West Gore St.",
-            "# of Units": 4,
-            "# of Terminations": null,
+            "#_of_Units": 4,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-07-11"
+            "Last_Status_Update": "2017-07-11 00:00:00"
         },
         {
-            "Condo Project Name": "West Gore Condos",
-            "Account Number": "B28210",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "West Gore Condos",
+            "Account_Number": "B28210",
+            "Project_Status": "Completed",
             "Location": "STRATFORD",
             "Address": "589 West Gore St.",
-            "# of Units": 6,
-            "# of Terminations": null,
+            "#_of_Units": 6,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-01-04"
+            "Last_Status_Update": "2017-01-04 00:00:00"
         },
         {
-            "Condo Project Name": "Borden Street Condos",
-            "Account Number": "B28210",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Borden Street Condos",
+            "Account_Number": "B28210",
+            "Project_Status": "Completed",
             "Location": "STRATFORD",
             "Address": "Borden St.",
-            "# of Units": 14,
-            "# of Terminations": null,
+            "#_of_Units": 14,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-10-19"
+            "Last_Status_Update": "2016-10-19 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Country Life Condominiums",
+            "Account_Number": "B64593",
+            "Project_Status": "In Progress",
+            "Location": "MITCHELL",
+            "Address": "95 Rosewood Dr",
+            "#_of_Units": 24,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

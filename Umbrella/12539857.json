@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Veltri and Son",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 24,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Veltri and Son",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "190",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "68 KING ST East",
             "TELEPHONE": "905-623-4172",
             "FAX": "905-623-2257",
             "WEBSITEURL": " ",
             "EMAIL": "construction@veltrigroup.com",
-            "SUMM_FREEHOLD": 24,
+            "SUMM_FREEHOLD": 19,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 24,
+            "SUMM_TOTAL": 19,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,22 +30,25 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Paradise Estates Corporation",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B18426",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Paradise Estates Corporation",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B18426",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Marianna Developments, Div. Of Veltri & Son Ltd.",
-            "MEMBEROPERATINGNAME": "Veltri and Son",
-            "MEMBERVBNUM": "B4280",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Lianna Developments Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B4469",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Lianna Developments Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B4469",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Marianna Developments, Div. Of Veltri & Son Ltd.",
+            "MemberOperatingName": "Veltri and Son",
+            "MemberVBNum": "B4280",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -272,15 +275,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "TBD",
-            "Account Number": "B4280",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "TBD",
+            "Account_Number": "B4280",
+            "Project_Status": "In Progress",
             "Location": "BOWMANVILLE",
             "Address": " 144 Queen St.W. ",
-            "# of Units": 33,
-            "# of Terminations": null,
+            "#_of_Units": 33,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ]
 }

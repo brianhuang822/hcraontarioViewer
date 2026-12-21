@@ -1,26 +1,26 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Saberwood Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 2,
-            "TOTALUNITS": 477,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Saberwood Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 3,
+            "TotalUnits": "33372",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "40 Snidercroft Road",
             "TELEPHONE": "905-761-8690",
             "FAX": "905-761-8691",
             "WEBSITEURL": "www.saberwoodhomes.com",
             "EMAIL": "saberwood@sympatico.ca",
-            "SUMM_FREEHOLD": 439,
-            "SUMM_CONDO": 38,
-            "SUMM_TOTAL": 477,
-            "SUMM_CC": 2,
+            "SUMM_FREEHOLD": 333,
+            "SUMM_CONDO": 72,
+            "SUMM_TOTAL": 405,
+            "SUMM_CC": 3,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -30,34 +30,46 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "1250259 Ontario Ltd.",
-            "MEMBEROPERATINGNAME": "Saberwood Homes",
-            "MEMBERVBNUM": "B26951",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "2047189 Ontario Inc.",
+            "MemberOperatingName": "2047189 Ontario Inc.",
+            "MemberVBNum": "B60960",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Saberwood Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B26008",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "2077060 Ontario Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B43509",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "RF-4 CORP.",
-            "MEMBEROPERATINGNAME": "RF-4 CORP.",
-            "MEMBERVBNUM": "B60663",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Saberwood Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B26008",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2077060 Ontario Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B43509",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "1250259 Ontario Ltd.",
+            "MemberOperatingName": "Saberwood Homes",
+            "MemberVBNum": "B26951",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2047189 Ontario Inc.",
-            "MEMBEROPERATINGNAME": "2047189 Ontario Inc.",
-            "MEMBERVBNUM": "B60960",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "RF-2 Corp.",
+            "MemberOperatingName": "RF-2 Corp",
+            "MemberVBNum": "B64373",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "RF-4 CORP.",
+            "MemberOperatingName": "RF-4 CORP.",
+            "MemberVBNum": "B60663",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -262,37 +274,37 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Heartlake Village",
-            "Account Number": "B43509",
-            "Project Status": null,
-            "Location": "BRAMPTON",
-            "Address": "10234 Heart Lake Rd.",
-            "# of Units": 350,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "First Street Orangeville Towns",
-            "Account Number": "B60663",
-            "Project Status": "In Progress",
-            "Location": "ORANGEVILLE",
-            "Address": " 62-64 First St. ",
-            "# of Units": 40,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
-        },
-        {
-            "Condo Project Name": "On the Mark Markham",
-            "Account Number": "B43509",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "On the Mark Markham",
+            "Account_Number": "B43509",
+            "Project_Status": "In Progress",
             "Location": "MARKHAM",
             "Address": " 0 Markland Street ",
-            "# of Units": 32,
-            "# of Terminations": null,
+            "#_of_Units": 32,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "First Street Orangeville Towns",
+            "Account_Number": "B60663",
+            "Project_Status": "In Progress",
+            "Location": "ORANGEVILLE",
+            "Address": " 62-64 First St. ",
+            "#_of_Units": 40,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Heartlake Village",
+            "Account_Number": "B43509",
+            "Project_Status": "Pending",
+            "Location": "BRAMPTON",
+            "Address": "10234 Heart Lake Rd.",
+            "#_of_Units": 350,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

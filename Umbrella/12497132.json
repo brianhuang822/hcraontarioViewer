@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Hunt Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 192,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
-            "ADDRESS": "PO BOX 20145",
+            "UmbrellaName": "Hunt Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "1600",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
+            "ADDRESS": "PO Box 20145",
             "TELEPHONE": "519-539-2262",
-            "FAX": "519/539-0792",
+            "FAX": "519-539-0792",
             "WEBSITEURL": "www.hunthomes.ca",
             "EMAIL": "steve@hunthomes.ca",
-            "SUMM_FREEHOLD": 192,
+            "SUMM_FREEHOLD": 160,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 192,
+            "SUMM_TOTAL": 160,
             "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Hunt Homes Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41534",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "751486 Ontario Inc.",
+            "MemberOperatingName": "Hunt Homes",
+            "MemberVBNum": "B16328",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "751486 Ontario Inc.",
-            "MEMBEROPERATINGNAME": "Hunt Homes",
-            "MEMBERVBNUM": "B16328",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Hunt Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41534",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -288,26 +290,37 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Rockwood",
-            "Account Number": "B16328",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Rockwood",
+            "Account_Number": "B16328",
+            "Project_Status": "Completed",
             "Location": "WOODSTOCK",
             "Address": " 635-669 Southwood Way ",
-            "# of Units": 6,
-            "# of Terminations": null,
+            "#_of_Units": 6,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2006-12-05"
+            "Last_Status_Update": "2006-12-05 00:00:00"
         },
         {
-            "Condo Project Name": "ROCKWOOD",
-            "Account Number": "B16328",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "ROCKWOOD",
+            "Account_Number": "B16328",
+            "Project_Status": "Completed",
             "Location": "WOODSTOCK",
             "Address": " 635-669 Southwood Way ",
-            "# of Units": 12,
-            "# of Terminations": null,
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2005-12-02"
+            "Last_Status_Update": "2005-12-02 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Anderson Street Condominium",
+            "Account_Number": "B41534",
+            "Project_Status": "In Progress",
+            "Location": "WOODSTOCK",
+            "Address": "19 Anderson Street",
+            "#_of_Units": 3,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

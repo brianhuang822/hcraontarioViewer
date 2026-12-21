@@ -1,71 +1,75 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Maplewood Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 0,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Maplewood Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": null,
+            "TotalUnits": null,
+            "CondoCount": null,
+            "TOTAL_CLAIMS": null,
             "ADDRESS": "2430 Delzotto Avenue",
             "TELEPHONE": "613-822-0731",
             "FAX": "613-822-6631",
             "WEBSITEURL": " ",
             "EMAIL": "anna.code@aable.ca",
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "773873 Ontario Limited",
-            "MEMBEROPERATINGNAME": "Maplewood Homes",
-            "MEMBERVBNUM": "B16268",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Princiotta Tower Incorporated",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B35810",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Princiotta Tower Incorporated",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B35810",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "773873 Ontario Limited",
+            "MemberOperatingName": "773873 Ontario Limited",
+            "MemberVBNum": "B31519",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "773873 Ontario Limited",
-            "MEMBEROPERATINGNAME": "Maplewood Homes",
-            "MEMBERVBNUM": "B31519",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "773873 Ontario Limited",
+            "MemberOperatingName": "Maplewood Homes",
+            "MemberVBNum": "B16268",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Princiotta Tower Incorporated",
-            "MEMBEROPERATINGNAME": "Z6",
-            "MEMBERVBNUM": "B38860",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Princiotta Tower Incorporated",
+            "MemberOperatingName": "Z6",
+            "MemberVBNum": "B38860",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Princiotta Tower",
-            "Account Number": "B38860",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Princiotta Tower",
+            "Account_Number": "B38860",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": "390 Booth St.",
-            "# of Units": 26,
-            "# of Terminations": null,
+            "#_of_Units": 26,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2011-11-30"
+            "Last_Status_Update": "2011-11-30 00:00:00"
         }
     ]
 }

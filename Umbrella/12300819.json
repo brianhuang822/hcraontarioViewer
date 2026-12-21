@@ -1,63 +1,68 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Kantium Development & Construction",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 12,
-            "TOTALUNITS": 171,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 513665.16,
+            "UmbrellaName": "Kantium Development & Construction",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 9,
+            "TotalUnits": "1610",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "520868.83",
             "ADDRESS": "279 Sheppard Ave. W.",
             "TELEPHONE": "416/915-0592",
             "FAX": "416/915-0593",
             "WEBSITEURL": "www.kantium.ca",
             "EMAIL": "samhaji@kantium.ca",
-            "SUMM_FREEHOLD": 164,
-            "SUMM_CONDO": 7,
-            "SUMM_TOTAL": 171,
-            "SUMM_CC": 12,
-            "SUMM_MINOR": 6,
-            "SUMM_MINOR_AMT": 513665.16,
+            "SUMM_FREEHOLD": 161,
+            "SUMM_CONDO": 0,
+            "SUMM_TOTAL": 161,
+            "SUMM_CC": 9,
+            "SUMM_MINOR": 3,
+            "SUMM_MINOR_AMT": 520868.83,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 513665.16
+            "SUMM_TOTAL_CLAIMS": 520868.83
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "520 Steeles Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B38951",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Kantium Development & Construction Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48142",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Kantium Development & Construction Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B32609",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "7 Brighton Place Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41152",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "7 Brighton Place Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41152",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "1010 Dundas East Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B44136",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Kantium Development & Construction Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48142",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "520 Steeles Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B38951",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1010 Dundas East Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B44136",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Kantium Development & Construction Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B32609",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -262,37 +267,37 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Trafalgar Green",
-            "Account Number": "B44136",
-            "Project Status": null,
-            "Location": "WHITBY",
-            "Address": "1010 Dundas St. E.",
-            "# of Units": 160,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "POSH",
-            "Account Number": "B41152",
-            "Project Status": null,
-            "Location": "VAUGHAN",
-            "Address": "7 Brighton Pl.",
-            "# of Units": 54,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Posh Condominium",
-            "Account Number": "B38951",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Posh Condominium",
+            "Account_Number": "B38951",
+            "Project_Status": "Completed",
             "Location": "THORNHILL",
             "Address": " 520 Steeles Ave. W. ",
-            "# of Units": 184,
-            "# of Terminations": null,
+            "#_of_Units": 184,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2012-04-27"
+            "Last_Status_Update": "2012-04-27 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "POSH",
+            "Account_Number": "B41152",
+            "Project_Status": "Pending",
+            "Location": "VAUGHAN",
+            "Address": "7 Brighton Pl.",
+            "#_of_Units": 54,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Trafalgar Green",
+            "Account_Number": "B44136",
+            "Project_Status": "Pending",
+            "Location": "WHITBY",
+            "Address": "1010 Dundas St. E.",
+            "#_of_Units": 160,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

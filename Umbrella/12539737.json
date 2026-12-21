@@ -1,26 +1,26 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Serenity Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 2,
-            "TOTALUNITS": 3,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Serenity Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "00",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "25 Scarsdale Rd., Unit 7",
             "TELEPHONE": "416/551-6220",
             "FAX": "416/551-6776",
             "WEBSITEURL": "www.serenity-homes.ca",
             "EMAIL": null,
-            "SUMM_FREEHOLD": 3,
+            "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 3,
-            "SUMM_CC": 2,
+            "SUMM_TOTAL": 0,
+            "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Serenity Custom Homes Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41405",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Serenity Custom Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41405",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Steven Gaggioli Holdings Ltd.",
-            "MEMBEROPERATINGNAME": "Serenity Homes",
-            "MEMBERVBNUM": "B37925",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Steven Gaggioli Holdings Ltd.",
+            "MemberOperatingName": "Serenity Homes",
+            "MemberVBNum": "B37925",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [

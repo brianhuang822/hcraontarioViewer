@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Capital Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 2,
-            "TOTALUNITS": 185,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 2591.06,
+            "UmbrellaName": "Capital Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 2,
+            "TotalUnits": null,
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "2591.06",
             "ADDRESS": "310 Fairway Road., P.O. Box 45016",
             "TELEPHONE": "519-570-2137",
             "FAX": "519-895-2857",
             "WEBSITEURL": "www.capitalhomes.ca",
             "EMAIL": "sales@capitalhomes.ca",
-            "SUMM_FREEHOLD": 185,
+            "SUMM_FREEHOLD": 149,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 185,
+            "SUMM_TOTAL": 149,
             "SUMM_CC": 2,
             "SUMM_MINOR": 1,
             "SUMM_MINOR_AMT": 2591.06,
@@ -30,46 +30,53 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Capital Homes Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B23753",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Capital Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B19793",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Capital Homes (Ingersoll) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B44783",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Evanstone Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48414",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Capital Homes (S.C.) Inc.",
-            "MEMBEROPERATINGNAME": "Capital Homes",
-            "MEMBERVBNUM": "B35240",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Capital Homes (N.H.) Inc.",
+            "MemberOperatingName": "Capital Homes",
+            "MemberVBNum": "B35814",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Capital Homes Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B19793",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Capital Homes (Ingersoll) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B44783",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Evanstone Homes Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48414",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Capital Homes (S.C.) Inc.",
+            "MemberOperatingName": "Capital Homes",
+            "MemberVBNum": "B35240",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Capital Homes (N.H.) Inc.",
-            "MEMBEROPERATINGNAME": "Capital Homes",
-            "MEMBERVBNUM": "B35814",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Capital Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B23753",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Capital Homes (HH) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B45391",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Capital Homes (HH) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B45391",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -294,5 +301,17 @@
             "OBC_WARRANTED_DEFECTS": 0
         }
     ],
-    "umbrellaCondoProjects": []
+    "umbrellaCondoProjects": [
+        {
+            "Condo_Project_Name": "Bridlewood Estates",
+            "Account_Number": "B48414",
+            "Project_Status": "Pending",
+            "Location": "KITCHENER",
+            "Address": "980 & 1018 Hidden Valley Rd",
+            "#_of_Units": 26,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        }
+    ]
 }

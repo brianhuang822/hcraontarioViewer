@@ -1,82 +1,86 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Hampshire Homes Dundas",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 0,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Hampshire Homes Dundas",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": null,
+            "TotalUnits": null,
+            "CondoCount": null,
+            "TOTAL_CLAIMS": null,
             "ADDRESS": "12 Falconer Dr., Unit 8",
             "TELEPHONE": "905/826-7666",
             "FAX": "905/826-7676",
             "WEBSITEURL": " ",
             "EMAIL": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Barchester Manors Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B27698",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Hampshire Homes Dundas II Limited",
+            "MemberOperatingName": "Huron Ridge Phase II",
+            "MemberVBNum": "B26863",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Hampshire Homes Dundas Limited",
-            "MEMBEROPERATINGNAME": "Huron Ridge",
-            "MEMBERVBNUM": "B26602",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Barchester Manors Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B27698",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Hampshire Homes Dundas II Limited",
-            "MEMBEROPERATINGNAME": "Huron Ridge Phase II",
-            "MEMBERVBNUM": "B26863",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Hampshire Homes Dundas Limited",
+            "MemberOperatingName": "Huron Ridge",
+            "MemberVBNum": "B26602",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Momat Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B24150",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Momat Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B24150",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "HURAN RIDGE - PHASE II",
-            "Account Number": "B26863",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "HURAN RIDGE - PHASE II",
+            "Account_Number": "B26863",
+            "Project_Status": "Completed",
             "Location": "MISSISSAUGA",
             "Address": "800 Dundas St. W.",
-            "# of Units": 41,
-            "# of Terminations": null,
+            "#_of_Units": 41,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2000-12-05"
+            "Last_Status_Update": "2000-12-05 00:00:00"
         },
         {
-            "Condo Project Name": "HURON RIDGE",
-            "Account Number": "B26602",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "HURON RIDGE",
+            "Account_Number": "B26602",
+            "Project_Status": "Completed",
             "Location": "MISSISSAUGA",
             "Address": "840 Dundas St. W.",
-            "# of Units": 25,
-            "# of Terminations": null,
+            "#_of_Units": 25,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1999-06-02"
+            "Last_Status_Update": "1999-06-02 00:00:00"
         }
     ]
 }

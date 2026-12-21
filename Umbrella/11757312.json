@@ -1,24 +1,24 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Tobyn Park Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 93,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Tobyn Park Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "588",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "1831 Walker's Line",
             "TELEPHONE": "416-486-1177",
             "FAX": "416-486-8501",
             "WEBSITEURL": null,
             "EMAIL": null,
-            "SUMM_FREEHOLD": 11,
-            "SUMM_CONDO": 82,
+            "SUMM_FREEHOLD": 5,
+            "SUMM_CONDO": 88,
             "SUMM_TOTAL": 93,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
@@ -30,28 +30,32 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Tobyn Park Homes Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B26801",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Walkers Green Residences Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B42544",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1374233 Ont. Ltd. & 1374234 Ont. Ltd. & 1374235 On",
-            "MEMBEROPERATINGNAME": "Verdi Homes",
-            "MEMBERVBNUM": "B31893",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "1374233 Ont. Ltd. & 1374234 Ont. Ltd. & 1374235 On",
+            "MemberOperatingName": "Verdi Homes",
+            "MemberVBNum": "B31893",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1333815 Ont. Ltd. & 1333817 Ont. Ltd. & 1333818 On",
-            "MEMBEROPERATINGNAME": "Abbey Homes",
-            "MEMBERVBNUM": "B31898",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Tobyn Park Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B26801",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Walkers Green Residences Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B42544",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "1333815 Ont. Ltd. & 1333817 Ont. Ltd. & 1333818 On",
+            "MemberOperatingName": "Abbey Homes",
+            "MemberVBNum": "B31898",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -190,59 +194,59 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Woodland Tray III",
-            "Account Number": "B26801",
-            "Project Status": null,
+            "Condo_Project_Name": "Park City 2",
+            "Account_Number": "B42544",
+            "Project_Status": "Completed",
             "Location": "BURLINGTON",
-            "Address": "4055 Forest Run Ave.",
-            "# of Units": 92,
-            "# of Terminations": null,
+            "Address": "4040 Upper Middle Rd.",
+            "#_of_Units": 91,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2022-10-21 00:00:00"
         },
         {
-            "Condo Project Name": "Park City",
-            "Account Number": "B42544",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Park City",
+            "Account_Number": "B42544",
+            "Project_Status": "Cancelled",
             "Location": "BURLINGTON",
-            "Address": " 4030 Upper Middle Rd. ",
-            "# of Units": 213,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Address": "4030 Upper Middle Rd.",
+            "#_of_Units": 213,
+            "#_of_Terminations": 139,
+            "HCRA_CANCELLATIONREASON": "Zoning/Site Plan approvals not obtained",
+            "Last_Status_Update": "2020-11-29 00:00:00"
         },
         {
-            "Condo Project Name": "Park City 2",
-            "Account Number": "B42544",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "KENSINGTON GATE II",
+            "Account_Number": "B26801",
+            "Project_Status": "Completed",
             "Location": "BURLINGTON",
-            "Address": " 4040 Upper Middle Rd. ",
-            "# of Units": 91,
-            "# of Terminations": null,
+            "Address": "4016 Kilmer Dr.",
+            "#_of_Units": 48,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-10-21"
+            "Last_Status_Update": "2005-10-11 00:00:00"
         },
         {
-            "Condo Project Name": "KENSINGTON GATE II",
-            "Account Number": "B26801",
-            "Project Status": "Completed",
-            "Location": "BURLINGTON",
-            "Address": " 4016 Kilmer Dr. ",
-            "# of Units": 48,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2005-10-11"
-        },
-        {
-            "Condo Project Name": "WOODLAND TRAILS",
-            "Account Number": "B26801",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "WOODLAND TRAILS",
+            "Account_Number": "B26801",
+            "Project_Status": "Completed",
             "Location": "BURLINGTON",
             "Address": "1283 Blanshard Dr.",
-            "# of Units": 40,
-            "# of Terminations": null,
+            "#_of_Units": 40,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2000-09-14"
+            "Last_Status_Update": "2000-09-14 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Woodland Tray III",
+            "Account_Number": "B26801",
+            "Project_Status": "Pending",
+            "Location": "BURLINGTON",
+            "Address": "4055 Forest Run Ave.",
+            "#_of_Units": 92,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

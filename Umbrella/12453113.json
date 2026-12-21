@@ -1,17 +1,17 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Sanmik",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": 691830.43,
-            "OUTSTANDINGAMTTAB": 0,
-            "BREACH": 691830.43,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 2,
-            "TOTALUNITS": 0,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 688977.43,
+            "UmbrellaName": "Sanmik",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "00",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "681477.43",
             "ADDRESS": "10520 Yonge St., Ste. 132, Unit 35B",
             "TELEPHONE": "905-884-9082",
             "FAX": "905-884-8463",
@@ -20,26 +20,28 @@
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 0,
             "SUMM_TOTAL": 0,
-            "SUMM_CC": 2,
-            "SUMM_MINOR": 2,
-            "SUMM_MINOR_AMT": 688977.43,
+            "SUMM_CC": 0,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 681477.43,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 688977.43
+            "SUMM_TOTAL_CLAIMS": 681477.43
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Sanmik Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B40540",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Sanmik Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B40540",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Bond Crescent Homes Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B34785",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Bond Crescent Homes Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B34785",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -134,15 +136,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "The Benson",
-            "Account Number": "B40540",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Benson",
+            "Account_Number": "B40540",
+            "Project_Status": "Completed",
             "Location": "RICHMOND HILL",
             "Address": "10376 Yonge St.",
-            "# of Units": 39,
-            "# of Terminations": null,
+            "#_of_Units": 39,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2012-09-04"
+            "Last_Status_Update": "2012-09-04 00:00:00"
         }
     ]
 }

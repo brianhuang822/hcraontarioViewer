@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Dreamland Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 271,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
-            "ADDRESS": "1310 Kerrisdale Blvd.",
+            "UmbrellaName": "Dreamland Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "2570",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
+            "ADDRESS": "1310 Kerrisdale Boulevard",
             "TELEPHONE": "905-657-4663",
-            "FAX": "905/657-0993",
+            "FAX": "905-657-0993",
             "WEBSITEURL": " ",
             "EMAIL": "jpelosi@dreamlandhomes.ca",
-            "SUMM_FREEHOLD": 271,
+            "SUMM_FREEHOLD": 257,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 271,
+            "SUMM_TOTAL": 257,
             "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,22 +30,25 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Dreamland Homes Orillia Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B43692",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Dreamland Homes Orillia Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B43692",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2252641 Ontario Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47443",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "2252641 Ontario Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47443",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Dreamland Homes Construction Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B7645",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Dreamland Homes Construction Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B7645",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -294,26 +297,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "King's Landing",
-            "Account Number": "B7645",
-            "Project Status": null,
-            "Location": "MOUNT ALBERT",
-            "Address": "19368 Centre Street",
-            "# of Units": 29,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "King's Landing",
-            "Account Number": "B47443",
-            "Project Status": null,
+            "Condo_Project_Name": "King's Landing",
+            "Account_Number": "B47443",
+            "Project_Status": "Pending",
             "Location": "MOUNT ALBERT",
             "Address": " 19368 Centre St. ",
-            "# of Units": 29,
-            "# of Terminations": null,
+            "#_of_Units": 29,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "King's Landing",
+            "Account_Number": "B7645",
+            "Project_Status": "Pending",
+            "Location": "MOUNT ALBERT",
+            "Address": "19368 Centre Street",
+            "#_of_Units": 29,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

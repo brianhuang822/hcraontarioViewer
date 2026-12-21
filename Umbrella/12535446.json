@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Devron Developments",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 363,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 1030.08,
+            "UmbrellaName": "Devron Developments",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "13277",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "1030.08",
             "ADDRESS": "31 Scarsdale Road",
             "TELEPHONE": "416-831-3706",
             "FAX": null,
             "WEBSITEURL": "www.devron.com",
             "EMAIL": "ssafapour@devron.com",
-            "SUMM_FREEHOLD": 16,
-            "SUMM_CONDO": 347,
-            "SUMM_TOTAL": 363,
+            "SUMM_FREEHOLD": 13,
+            "SUMM_CONDO": 277,
+            "SUMM_TOTAL": 290,
             "SUMM_CC": 1,
             "SUMM_MINOR": 1,
             "SUMM_MINOR_AMT": 1030.08,
@@ -30,40 +30,53 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Yonge Grandview Corp.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B45105",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Devgreat Inc.",
+            "MemberOperatingName": "Devgreat Inc.",
+            "MemberVBNum": "B62181",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Devgreat Inc.",
-            "MEMBEROPERATINGNAME": "Devgreat Inc.",
-            "MEMBERVBNUM": "B62181",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Ron Custom Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B32689",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Ron Custom Homes Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B32689",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Avongate Development Holding Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41928",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Devron (YS) Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47263",
-            "MEMBERLICENCESTATUS": "Licensed with Conditions"
+            "MemberName": "Devron (YS) Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47263",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Ron Custom Homes 2000 Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B39941",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Ron Custom Homes 2000 Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B39941",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Avongate Development Holding Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41928",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Yonge Grandview Corp.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B45105",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "1 Marlborough Inc.",
+            "MemberOperatingName": "1 Marlborough Inc.",
+            "MemberVBNum": "B64622",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -290,37 +303,59 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "The Vanguard",
-            "Account Number": "B45105",
-            "Project Status": "Completed",
-            "Location": "MARKHAM",
-            "Address": " 1 Grandview Ave. ",
-            "# of Units": 213,
-            "# of Terminations": null,
+            "Condo_Project_Name": "The Winslow",
+            "Account_Number": "B47263",
+            "Project_Status": "Completed",
+            "Location": "TORONTO",
+            "Address": "1 Strathgowan Avenue",
+            "#_of_Units": 60,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-07-27"
+            "Last_Status_Update": "2024-01-18 00:00:00"
         },
         {
-            "Condo Project Name": "FLO Condominiums",
-            "Account Number": "B41928",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Vanguard",
+            "Account_Number": "B45105",
+            "Project_Status": "Completed",
+            "Location": "MARKHAM",
+            "Address": "1 Grandview Ave.",
+            "#_of_Units": 213,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2021-07-27 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "FLO Condominiums",
+            "Account_Number": "B41928",
+            "Project_Status": "Completed",
             "Location": "NORTH YORK",
             "Address": "28 Avondale Ave.",
-            "# of Units": 94,
-            "# of Terminations": null,
+            "#_of_Units": 94,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-02-23"
+            "Last_Status_Update": "2016-02-23 00:00:00"
         },
         {
-            "Condo Project Name": "The Winslow",
-            "Account Number": "B47263",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "101 Spadina",
+            "Account_Number": "B62181",
+            "Project_Status": "In Progress",
             "Location": "TORONTO",
-            "Address": " 2781 Yonge St. ",
-            "# of Units": 61,
-            "# of Terminations": null,
+            "Address": "101 Spadina Ave",
+            "#_of_Units": 397,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "1 Marlborough",
+            "Account_Number": "B64622",
+            "Project_Status": "In Progress",
+            "Location": "TORONTO",
+            "Address": "Yonge and Marlborough",
+            "#_of_Units": 68,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

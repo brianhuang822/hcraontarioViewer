@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Waverly Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 5,
-            "TOTALUNITS": 309,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 6073.37,
+            "UmbrellaName": "Waverly Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 5,
+            "TotalUnits": "22262",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "6073.37",
             "ADDRESS": "22862 Komoka Road",
             "TELEPHONE": "519-913-0714",
             "FAX": "647-477-7791",
             "WEBSITEURL": "www.waverlyhomes.ca",
             "EMAIL": "admin@waverlyhomes.ca",
-            "SUMM_FREEHOLD": 255,
-            "SUMM_CONDO": 54,
-            "SUMM_TOTAL": 309,
+            "SUMM_FREEHOLD": 222,
+            "SUMM_CONDO": 62,
+            "SUMM_TOTAL": 284,
             "SUMM_CC": 5,
             "SUMM_MINOR": 1,
             "SUMM_MINOR_AMT": 6073.37,
@@ -30,22 +30,25 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Eldorado Homes (London) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B44781",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "2315719 Ontario Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41904",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2315719 Ontario Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41904",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "1307823 Ontario Inc.",
+            "MemberOperatingName": "Waverly Homes",
+            "MemberVBNum": "B27794",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1307823 Ontario Inc.",
-            "MEMBEROPERATINGNAME": "Waverly Homes",
-            "MEMBERVBNUM": "B27794",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Eldorado Homes (London) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B44781",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -294,59 +297,48 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Soleil",
-            "Account Number": "B27794",
-            "Project Status": "In Progress",
-            "Location": "CORUNNA",
-            "Address": "   ",
-            "# of Units": 66,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "1820 Canvas Way Condominiums",
-            "Account Number": "B27794",
-            "Project Status": null,
-            "Location": "LONDON",
-            "Address": " 1820 Canvas Way ",
-            "# of Units": 20,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Eden at Applewood",
-            "Account Number": "B27794",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Eden at Applewood",
+            "Account_Number": "B27794",
+            "Project_Status": "Completed",
             "Location": "LONDON",
             "Address": "  Kleinburg Drive ",
-            "# of Units": 37,
-            "# of Terminations": null,
+            "#_of_Units": 37,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-12-16"
+            "Last_Status_Update": "2020-12-16 00:00:00"
         },
         {
-            "Condo Project Name": "Eden at Applewood",
-            "Account Number": "B27794",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Eden at Applewood",
+            "Account_Number": "B27794",
+            "Project_Status": "Completed",
             "Location": "LONDON",
             "Address": "  Blocks 9 & 11 Plan 33M-749 ",
-            "# of Units": 17,
-            "# of Terminations": null,
+            "#_of_Units": 17,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-03-31"
+            "Last_Status_Update": "2020-03-31 00:00:00"
         },
         {
-            "Condo Project Name": "Coronation Park",
-            "Account Number": "B27794",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Coronation Park",
+            "Account_Number": "B27794",
+            "Project_Status": "Completed",
             "Location": "LONDON",
             "Address": "Coronation Dr.",
-            "# of Units": 16,
-            "# of Terminations": null,
+            "#_of_Units": 16,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2005-12-12"
+            "Last_Status_Update": "2005-12-12 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "1820 Canvas Way Condominiums",
+            "Account_Number": "B27794",
+            "Project_Status": "Pending",
+            "Location": "LONDON",
+            "Address": " 1820 Canvas Way ",
+            "#_of_Units": 20,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

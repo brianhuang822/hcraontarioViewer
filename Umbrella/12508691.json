@@ -1,17 +1,17 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Zen Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 4,
-            "TOTALUNITS": 50,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 3350,
+            "UmbrellaName": "Zen Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 4,
+            "TotalUnits": "050",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "3350.00",
             "ADDRESS": "7300 Warden Ave., Ste.501",
             "TELEPHONE": "416/645-3868",
             "FAX": "416/645-3869",
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Degrassi Development Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41030",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "303 Kingston Ltd.",
+            "MemberOperatingName": "Zen Homes",
+            "MemberVBNum": "B41571",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "303 Kingston Ltd.",
-            "MEMBEROPERATINGNAME": "Zen Homes",
-            "MEMBERVBNUM": "B41571",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Degrassi Development Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41030",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -134,26 +136,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Lofts on Degrassi Park",
-            "Account Number": "B41030",
-            "Project Status": null,
-            "Location": "TORONTO",
-            "Address": "981 - 999 Dundas St. E.",
-            "# of Units": 10,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Beach Club Lofts",
-            "Account Number": "B41571",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Beach Club Lofts",
+            "Account_Number": "B41571",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "60 Haslett Ave.",
-            "# of Units": 50,
-            "# of Terminations": null,
+            "#_of_Units": 50,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-05-19"
+            "Last_Status_Update": "2016-05-19 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Lofts on Degrassi Park",
+            "Account_Number": "B41030",
+            "Project_Status": "Pending",
+            "Location": "TORONTO",
+            "Address": "981 - 999 Dundas St. E.",
+            "#_of_Units": 10,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

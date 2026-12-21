@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "DeNoble Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 2,
-            "TOTALUNITS": 58,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "DeNoble Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 2,
+            "TotalUnits": "622",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "600 Euclid Street",
             "TELEPHONE": "905-666-0006",
             "FAX": "905-666-8083",
             "WEBSITEURL": null,
             "EMAIL": "info@denoblehomes.com",
-            "SUMM_FREEHOLD": 57,
-            "SUMM_CONDO": 1,
-            "SUMM_TOTAL": 58,
+            "SUMM_FREEHOLD": 62,
+            "SUMM_CONDO": 2,
+            "SUMM_TOTAL": 64,
             "SUMM_CC": 2,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,22 +30,25 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Stelar Properties Ltd.",
-            "MEMBEROPERATINGNAME": "DeNoble Homes",
-            "MEMBERVBNUM": "B32001",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "784534 Ontario Inc.",
+            "MemberOperatingName": "DeNoble Homes",
+            "MemberVBNum": "B22308",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "784534 Ontario Inc.",
-            "MEMBEROPERATINGNAME": "DeNoble Homes",
-            "MEMBERVBNUM": "B22308",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Stelar Properties Ltd.",
+            "MemberOperatingName": "DeNoble Homes",
+            "MemberVBNum": "B32001",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "The Inverlynn Estate Ltd.",
-            "MEMBEROPERATINGNAME": "The Inverlynn Estate Ltd.",
-            "MEMBERVBNUM": "B60274",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "The Inverlynn Estate Ltd.",
+            "MemberOperatingName": "The Inverlynn Estate Ltd.",
+            "MemberVBNum": "B60274",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -294,15 +297,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Inverlynn Estate",
-            "Account Number": "B60274",
-            "Project Status": null,
+            "Condo_Project_Name": "Inverlynn Estate",
+            "Account_Number": "B60274",
+            "Project_Status": "Pending",
             "Location": "WHITBY",
             "Address": " 1300 Giffard St. ",
-            "# of Units": 14,
-            "# of Terminations": null,
+            "#_of_Units": 14,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ]
 }

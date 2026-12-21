@@ -1,26 +1,26 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Theberge Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 2,
-            "TOTALUNITS": 189,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Theberge Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "4057",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "1600 Laperriere Avenue",
             "TELEPHONE": "613-421-1515",
             "FAX": "613-695-1944",
             "WEBSITEURL": "www.thebergehomes.com",
             "EMAIL": "joeytheberge@thebergehomes.com",
-            "SUMM_FREEHOLD": 38,
-            "SUMM_CONDO": 151,
-            "SUMM_TOTAL": 189,
-            "SUMM_CC": 2,
+            "SUMM_FREEHOLD": 40,
+            "SUMM_CONDO": 57,
+            "SUMM_TOTAL": 97,
+            "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -30,22 +30,25 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Westwood Hills Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B40641",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Theberge Developments Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B39404",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Theberge Developments (Westboro) Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B39777",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Theberge Developments (Westboro) Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B39777",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Theberge Developments Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B39404",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Westwood Hills Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B40641",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -294,92 +297,92 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Hunt Club Towns",
-            "Account Number": "B39404",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Hunt Club Towns",
+            "Account_Number": "B39404",
+            "Project_Status": "Completed",
+            "Location": "OTTAWA",
+            "Address": "315 Terravita Pvt.",
+            "#_of_Units": 32,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2021-03-09 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Hunt Club Towns",
+            "Account_Number": "B39404",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": " 3700 Downpatrick Rd. ",
-            "# of Units": 32,
-            "# of Terminations": null,
+            "#_of_Units": 14,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-03-09"
+            "Last_Status_Update": "2016-12-08 00:00:00"
         },
         {
-            "Condo Project Name": "Hunt Club Towns",
-            "Account Number": "B39404",
-            "Project Status": "Completed",
-            "Location": "OTTAWA",
-            "Address": "3700 Downpatrick Rd.",
-            "# of Units": 14,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-12-08"
-        },
-        {
-            "Condo Project Name": "Alta Vista Ridge I",
-            "Account Number": "B39404",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Alta Vista Ridge I",
+            "Account_Number": "B39404",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": "1757 Russell Rd.",
-            "# of Units": 24,
-            "# of Terminations": null,
+            "#_of_Units": 24,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2015-05-21"
+            "Last_Status_Update": "2015-05-21 00:00:00"
         },
         {
-            "Condo Project Name": "Alta Vista Ridge II",
-            "Account Number": "B39404",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Alta Vista Ridge II",
+            "Account_Number": "B39404",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": "1757 Russell Rd.",
-            "# of Units": 82,
-            "# of Terminations": null,
+            "#_of_Units": 82,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2014-11-27"
+            "Last_Status_Update": "2014-11-27 00:00:00"
         },
         {
-            "Condo Project Name": "Alta Vista Ridge I",
-            "Account Number": "B39404",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Alta Vista Ridge I",
+            "Account_Number": "B39404",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": "1757 Russell Rd.",
-            "# of Units": 32,
-            "# of Terminations": null,
+            "#_of_Units": 32,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2014-02-14"
+            "Last_Status_Update": "2014-02-14 00:00:00"
         },
         {
-            "Condo Project Name": "Westboro",
-            "Account Number": "B39777",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Westboro",
+            "Account_Number": "B39777",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": "1433 Wellington St. West",
-            "# of Units": 39,
-            "# of Terminations": null,
+            "#_of_Units": 39,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2012-05-18"
+            "Last_Status_Update": "2012-05-18 00:00:00"
         },
         {
-            "Condo Project Name": "West Pines",
-            "Account Number": "B40641",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "West Pines",
+            "Account_Number": "B40641",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": "1220/1210 Pinecrest Rd.",
-            "# of Units": 16,
-            "# of Terminations": null,
+            "#_of_Units": 16,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2011-12-30"
+            "Last_Status_Update": "2011-12-30 00:00:00"
         },
         {
-            "Condo Project Name": "Theberge Developments",
-            "Account Number": "B39404",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Theberge Developments",
+            "Account_Number": "B39404",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": "646 Cummings Ave.",
-            "# of Units": 16,
-            "# of Terminations": null,
+            "#_of_Units": 16,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2010-08-11"
+            "Last_Status_Update": "2010-08-11 00:00:00"
         }
     ]
 }

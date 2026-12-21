@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Medway Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 2,
-            "TOTALUNITS": 124,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Medway Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 2,
+            "TotalUnits": "11415",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "70477 Mollard Line",
             "TELEPHONE": "519-850-0130",
             "FAX": "519-850-7132",
             "WEBSITEURL": "https://www.pittao.com",
             "EMAIL": "medwayhomes@bell.net",
-            "SUMM_FREEHOLD": 121,
-            "SUMM_CONDO": 3,
-            "SUMM_TOTAL": 124,
+            "SUMM_FREEHOLD": 114,
+            "SUMM_CONDO": 15,
+            "SUMM_TOTAL": 129,
             "SUMM_CC": 2,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Medway Homes Inc.",
-            "MEMBEROPERATINGNAME": "Medway Homes Inc.",
-            "MEMBERVBNUM": "B21652",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "M. Pittao Investments Inc.",
+            "MemberOperatingName": "Pittao Estate Homes",
+            "MemberVBNum": "B26936",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "M. Pittao Investments Inc.",
-            "MEMBEROPERATINGNAME": "Pittao Estate Homes",
-            "MEMBERVBNUM": "B26936",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Medway Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B21652",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -310,26 +312,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "South of Main Beach Town Villas",
-            "Account Number": "B21652",
-            "Project Status": null,
-            "Location": "GRAND BEND",
-            "Address": " 2-10 Coastal Crescent ",
-            "# of Units": 72,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Harbourside Condominiums",
-            "Account Number": "B21652",
-            "Project Status": null,
+            "Condo_Project_Name": "Harbourside Condominiums",
+            "Account_Number": "B21652",
+            "Project_Status": "Pending",
             "Location": "LAMBTON",
             "Address": " 56 Sunrise Ln. ",
-            "# of Units": 37,
-            "# of Terminations": null,
+            "#_of_Units": 37,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "South of Main Beach Town Villas",
+            "Account_Number": "B21652",
+            "Project_Status": "Pending",
+            "Location": "GRAND BEND",
+            "Address": " 2-10 Coastal Crescent ",
+            "#_of_Units": 72,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

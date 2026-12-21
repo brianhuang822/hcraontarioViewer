@@ -1,26 +1,26 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Lloyd Manor Estates",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 22,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Lloyd Manor Estates",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "30",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "300 New Toronto St., Ste. 38",
             "TELEPHONE": "416/240-7683",
             "FAX": "416/516-7762",
             "WEBSITEURL": " ",
             "EMAIL": "lloydmanorestates@gmail.com",
-            "SUMM_FREEHOLD": 22,
+            "SUMM_FREEHOLD": 3,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 22,
-            "SUMM_CC": 1,
+            "SUMM_TOTAL": 3,
+            "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Lloyd Manor Estates Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41871",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Gallery Loft Towns Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B38524",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Gallery Loft Towns Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B38524",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Lloyd Manor Estates Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41871",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -134,15 +136,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Gallery Loft Towns",
-            "Account Number": "B38524",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Gallery Loft Towns",
+            "Account_Number": "B38524",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "207 Beverley Street",
-            "# of Units": 8,
-            "# of Terminations": null,
+            "#_of_Units": 8,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2012-07-27"
+            "Last_Status_Update": "2012-07-27 00:00:00"
         }
     ]
 }

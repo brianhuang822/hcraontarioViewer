@@ -1,63 +1,68 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Castle Group Developments",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 230,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 225000,
+            "UmbrellaName": "Castle Group Developments",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "0285",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "6750.00",
             "ADDRESS": "2770 14th Avenue",
             "TELEPHONE": "905-738-9292",
             "FAX": "905-738-4547",
             "WEBSITEURL": null,
-            "EMAIL": "NN@CASTLEGROUP.CA",
+            "EMAIL": "nn@castlegroup.ca",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 230,
-            "SUMM_TOTAL": 230,
-            "SUMM_CC": 0,
+            "SUMM_CONDO": 285,
+            "SUMM_TOTAL": 285,
+            "SUMM_CC": 1,
             "SUMM_MINOR": 1,
-            "SUMM_MINOR_AMT": 225000,
+            "SUMM_MINOR_AMT": 6750,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 225000
+            "SUMM_TOTAL_CLAIMS": 6750
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "The Palm Residences Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B38262",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "HarbourTen10 Residences Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47171",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1566038 Ontario Inc.",
-            "MEMBEROPERATINGNAME": "Tuscany Gates Condominiums",
-            "MEMBERVBNUM": "B34447",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "The Palm Residences Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B38262",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "HarbourTen10 Residences Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47171",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "2299650 Ontario Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B44101",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2299650 Ontario Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B44101",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "1566038 Ontario Inc.",
+            "MemberOperatingName": "Tuscany Gates Condominiums",
+            "MemberVBNum": "B34447",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1540465 Ontario Limited",
-            "MEMBEROPERATINGNAME": "Bellair Gardens",
-            "MEMBERVBNUM": "B33223",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "1540465 Ontario Limited",
+            "MemberOperatingName": "Bellair Gardens",
+            "MemberVBNum": "B33223",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -306,48 +311,59 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Vida at Bayview Village",
-            "Account Number": "B44101",
-            "Project Status": "Completed",
-            "Location": "NORTH YORK",
-            "Address": " 621 Sheppard Ave. E. ",
-            "# of Units": 195,
-            "# of Terminations": null,
+            "Condo_Project_Name": "Harbourten 10 Residences",
+            "Account_Number": "B47171",
+            "Project_Status": "Completed",
+            "Location": "WHITBY",
+            "Address": "1010 Dundas St.",
+            "#_of_Units": 110,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-02-04"
+            "Last_Status_Update": "2024-08-16 00:00:00"
         },
         {
-            "Condo Project Name": "The Palm Residences",
-            "Account Number": "B38262",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Vida at Bayview Village",
+            "Account_Number": "B44101",
+            "Project_Status": "Completed",
+            "Location": "NORTH YORK",
+            "Address": "621 Sheppard Ave. E.",
+            "#_of_Units": 195,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2020-02-04 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "The Palm Residences",
+            "Account_Number": "B38262",
+            "Project_Status": "Completed",
             "Location": "NORTH YORK",
             "Address": "5740 Yonge Street",
-            "# of Units": 216,
-            "# of Terminations": null,
+            "#_of_Units": 216,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2013-07-19"
+            "Last_Status_Update": "2013-07-19 00:00:00"
         },
         {
-            "Condo Project Name": "TUSCANY GATES",
-            "Account Number": "B34447",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "TUSCANY GATES",
+            "Account_Number": "B34447",
+            "Project_Status": "Completed",
             "Location": "MISSISSAUGA",
             "Address": "220 Forum Dr.",
-            "# of Units": 236,
-            "# of Terminations": null,
+            "#_of_Units": 236,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2008-12-17"
+            "Last_Status_Update": "2008-12-17 00:00:00"
         },
         {
-            "Condo Project Name": "Harbourten 10 Residences",
-            "Account Number": "B47171",
-            "Project Status": "In Progress",
-            "Location": "WHITBY",
-            "Address": " 1010 Dundas St. ",
-            "# of Units": 110,
-            "# of Terminations": null,
+            "Condo_Project_Name": "BELLAIR GARDENS",
+            "Account_Number": "B33223",
+            "Project_Status": "Completed",
+            "Location": "NORTH YORK",
+            "Address": " 18 Valley Woods Rd. ",
+            "#_of_Units": 167,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2007-11-13 00:00:00"
         }
     ]
 }

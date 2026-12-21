@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "DHP Contracting",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 128,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "DHP Contracting",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "13331",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "94 Curtis Street",
             "TELEPHONE": "519-633-8820",
             "FAX": "519-633-7033",
             "WEBSITEURL": "www.dhpcontracting.com",
             "EMAIL": "dhp2@rogers.com",
-            "SUMM_FREEHOLD": 123,
-            "SUMM_CONDO": 5,
-            "SUMM_TOTAL": 128,
+            "SUMM_FREEHOLD": 133,
+            "SUMM_CONDO": 31,
+            "SUMM_TOTAL": 164,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "1377537 Ontario Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B42333",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "1377537 Ontario Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B42333",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Dave Sparenberg",
-            "MEMBEROPERATINGNAME": "DHP Contracting",
-            "MEMBERVBNUM": "B24996",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Dave Sparenberg",
+            "MemberOperatingName": "DHP Contracting",
+            "MemberVBNum": "B24996",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -310,15 +312,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "The Clearing at The Ridge Phase 3",
-            "Account Number": "B42333",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Clearing at The Ridge Phase 3",
+            "Account_Number": "B42333",
+            "Project_Status": "In Progress",
             "Location": "ST. THOMAS",
-            "Address": " TBD Talbotgrove Lane  & Glengariff Dr. ",
-            "# of Units": 32,
-            "# of Terminations": null,
+            "Address": "TBD Talbotgrove Lane  & Glengariff Dr.",
+            "#_of_Units": 32,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ]
 }

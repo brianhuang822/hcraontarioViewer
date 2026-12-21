@@ -1,26 +1,26 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Worsley Urban Partners",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 9,
-            "TOTALUNITS": 418,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Worsley Urban Partners",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 8,
+            "TotalUnits": "0398",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "3657 Lake Shore Boulevard West",
             "TELEPHONE": "416-249-8181",
             "FAX": "416/242-6468",
             "WEBSITEURL": " ",
             "EMAIL": "dlongo@longocorp.com",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 418,
-            "SUMM_TOTAL": 418,
-            "SUMM_CC": 9,
+            "SUMM_CONDO": 398,
+            "SUMM_TOTAL": 398,
+            "SUMM_CC": 8,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -30,40 +30,46 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "840 St. Clair Avenue West GP Ltd. as General Partn",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46192",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Worsley Keele Limited",
+            "MemberOperatingName": "Worsley Keele Limited",
+            "MemberVBNum": "B60300",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Worsley Beach Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B40791",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Worsley Dundonald Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B43263",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Worsley Rusholme Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B42005",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "840 St. Clair Avenue West GP Ltd. as General Partn",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46192",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Worsley Dream GP Inc. as general partner of and on behalf of Worsley Dream Roncesvalles Limited Partnership",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46142",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Worsley Rusholme Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B42005",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Worsley Dundonald Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B43263",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Worsley Beach Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B40791",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Worsley Keele Limited",
-            "MEMBEROPERATINGNAME": "Worsley Keele Limited",
-            "MEMBERVBNUM": "B60300",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Worsley Dream GP Inc. as general partner of and on behalf of Worsley Dream Roncesvalles Limited Partnership",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46142",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -312,59 +318,59 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "EIGHT FORTY",
-            "Account Number": "B46192",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "EIGHT FORTY",
+            "Account_Number": "B46192",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": " 840 St. Clair Ave. W. ",
-            "# of Units": 116,
-            "# of Terminations": null,
+            "#_of_Units": 116,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2023-01-05"
+            "Last_Status_Update": "2023-01-05 00:00:00"
         },
         {
-            "Condo Project Name": "The Roncy",
-            "Account Number": "B46142",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Roncy",
+            "Account_Number": "B46142",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 422-430 Roncesvalles Ave. And  76 Howard Park Ave. ",
-            "# of Units": 93,
-            "# of Terminations": null,
+            "Address": "Roncesvalles Ave / Howard Park Ave.",
+            "#_of_Units": 93,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-06-23"
+            "Last_Status_Update": "2022-06-23 00:00:00"
         },
         {
-            "Condo Project Name": "Totem",
-            "Account Number": "B43263",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Totem",
+            "Account_Number": "B43263",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": " 17 Dundonald St. ",
-            "# of Units": 147,
-            "# of Terminations": null,
+            "#_of_Units": 147,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-10-01"
+            "Last_Status_Update": "2019-10-01 00:00:00"
         },
         {
-            "Condo Project Name": "IT Lofts",
-            "Account Number": "B42005",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "IT Lofts",
+            "Account_Number": "B42005",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": "130 Rusholme Rd.",
-            "# of Units": 47,
-            "# of Terminations": null,
+            "Address": " 130 Rusholme Rd. ",
+            "#_of_Units": 47,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-07-27"
+            "Last_Status_Update": "2017-07-27 00:00:00"
         },
         {
-            "Condo Project Name": "KEW Beach Living",
-            "Account Number": "B40791",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "KEW Beach Living",
+            "Account_Number": "B40791",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "66-76 Kippendavie Ave.",
-            "# of Units": 58,
-            "# of Terminations": null,
+            "#_of_Units": 58,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2014-05-21"
+            "Last_Status_Update": "2014-05-21 00:00:00"
         }
     ]
 }

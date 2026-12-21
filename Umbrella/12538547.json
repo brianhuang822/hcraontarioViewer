@@ -1,81 +1,89 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Morex",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 7,
-            "TOTALUNITS": 412,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 6648.36,
+            "UmbrellaName": "Morex",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": 2268046.43,
+            "OutstandingAmtTab": 0,
+            "Breach": 2268046.43,
+            "LowRise": null,
+            "ChargeableConciliation": 18,
+            "TotalUnits": null,
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "2028632.75",
             "ADDRESS": "5451 Highway 7",
             "TELEPHONE": "905-856-3031",
             "FAX": "905-856-2087",
             "WEBSITEURL": " ",
             "EMAIL": "mmorelli@firstavenue.ca",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 412,
-            "SUMM_TOTAL": 412,
-            "SUMM_CC": 7,
-            "SUMM_MINOR": 2,
-            "SUMM_MINOR_AMT": 6648.36,
+            "SUMM_CONDO": 365,
+            "SUMM_TOTAL": 365,
+            "SUMM_CC": 18,
+            "SUMM_MINOR": 10,
+            "SUMM_MINOR_AMT": 2028632.75,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 6648.36
+            "SUMM_TOTAL_CLAIMS": 2028632.75
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Morex Construction Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41844",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "1877299 Ontario Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B44358",
+            "MemberLicenceStatus": "Refused",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Qube Condos Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41843",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "1877299 Ontario Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B45880",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1977366 Ontario Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B61692",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "1977366 Ontario Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B61692",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Bennett Condos Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B45196",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "859 West Condos Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46793",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": "ADMINISTRATIVE PENALTY"
         },
         {
-            "MEMBERNAME": "1877299 Ontario Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B45880",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Bennett Condos Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B45196",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1877299 Ontario Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B44358",
-            "MEMBERLICENCESTATUS": "Refused"
+            "MemberName": "Morex Construction Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41844",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "859 West Condos Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46793",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Wilson West Condos Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B61691",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Wilson West Condos Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B61691",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Qube Condos Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41843",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -302,59 +310,59 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Wilson West Condos",
-            "Account Number": "B61691",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "859 West",
+            "Account_Number": "B46793",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 1184 Wilson Avenue ",
-            "# of Units": 256,
-            "# of Terminations": null,
+            "Address": "859 The Queensway",
+            "#_of_Units": 187,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2024-04-15 00:00:00"
         },
         {
-            "Condo Project Name": "The Bennett on Bayview",
-            "Account Number": "B45196",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Bennett on Bayview",
+            "Account_Number": "B45196",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 3237 Bayview Ave. ",
-            "# of Units": 151,
-            "# of Terminations": null,
+            "Address": "3237 Bayview Ave.",
+            "#_of_Units": 151,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-05-05"
+            "Last_Status_Update": "2020-05-05 00:00:00"
         },
         {
-            "Condo Project Name": "W Towns",
-            "Account Number": "B45880",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "W Towns",
+            "Account_Number": "B45880",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "2059-2069 Weston Rd.",
-            "# of Units": 48,
-            "# of Terminations": null,
+            "#_of_Units": 48,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-11-14"
+            "Last_Status_Update": "2017-11-14 00:00:00"
         },
         {
-            "Condo Project Name": "Qube Condos",
-            "Account Number": "B41843",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Qube Condos",
+            "Account_Number": "B41843",
+            "Project_Status": "Completed",
             "Location": "ETOBICOKE",
             "Address": " 760 Queensway ",
-            "# of Units": 74,
-            "# of Terminations": null,
+            "#_of_Units": 74,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2015-05-29"
+            "Last_Status_Update": "2015-05-29 00:00:00"
         },
         {
-            "Condo Project Name": "859 West",
-            "Account Number": "B46793",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Wilson West Condos",
+            "Account_Number": "B61691",
+            "Project_Status": "In Progress",
             "Location": "TORONTO",
-            "Address": " 859 The Queensway ",
-            "# of Units": 187,
-            "# of Terminations": null,
+            "Address": "1184 Wilson Avenue",
+            "#_of_Units": 256,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ]
 }

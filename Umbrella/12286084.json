@@ -1,69 +1,75 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Suburban Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 82,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 3541.64,
+            "UmbrellaName": "Suburban Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "1884",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "16804.23",
             "ADDRESS": "1133 Lesperance Road",
             "TELEPHONE": "519-735-1800",
             "FAX": null,
             "WEBSITEURL": "www.brottofamilyholdings.com",
             "EMAIL": "clefave@brotto.ca",
-            "SUMM_FREEHOLD": 26,
-            "SUMM_CONDO": 56,
-            "SUMM_TOTAL": 82,
+            "SUMM_FREEHOLD": 18,
+            "SUMM_CONDO": 84,
+            "SUMM_TOTAL": 102,
             "SUMM_CC": 1,
             "SUMM_MINOR": 1,
-            "SUMM_MINOR_AMT": 3541.64,
+            "SUMM_MINOR_AMT": 16804.23,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 3541.64
+            "SUMM_TOTAL_CLAIMS": 16804.23
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Suburban Homes (1991) Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B42777",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Brotto Residential Rentals Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47403",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Suburban Homes (1991) Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B38626",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Suburban Homes (1991) Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B42777",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Brotto Residential Rentals Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47403",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Suburban Homes (1991) Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B40715",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Suburban Homes (1991) Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B40715",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Suburban Homes (1991) Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B20336",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Suburban Construction & Management Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47971",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Suburban Construction & Management Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47971",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Suburban Homes (1991) Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B20336",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Suburban Homes (1991) Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B38626",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -334,37 +340,70 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "The Edgar",
-            "Account Number": "B47971",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Carsten Manor",
+            "Account_Number": "B47971",
+            "Project_Status": "Completed",
+            "Location": "TECUMSEH",
+            "Address": "215 C Lesperance Road",
+            "#_of_Units": 6,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2026-04-20 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Carsten Manor",
+            "Account_Number": "B47971",
+            "Project_Status": "Completed",
+            "Location": "TECUMSEH",
+            "Address": "215A/215B Lesperance Road",
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2025-07-31 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "LA Suites",
+            "Account_Number": "B47971",
+            "Project_Status": "Completed",
+            "Location": "LASALLE",
+            "Address": "1740-A Sprucewood Ave",
+            "#_of_Units": 27,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2024-03-13 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "The Edgar",
+            "Account_Number": "B47971",
+            "Project_Status": "Completed",
             "Location": "WINDSOR",
             "Address": " 7887 Edgar Street ",
-            "# of Units": 36,
-            "# of Terminations": null,
+            "#_of_Units": 36,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-09-14"
+            "Last_Status_Update": "2022-09-14 00:00:00"
         },
         {
-            "Condo Project Name": "The Fairview",
-            "Account Number": "B47403",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Fairview",
+            "Account_Number": "B47403",
+            "Project_Status": "Completed",
             "Location": "WINDSOR",
             "Address": " 480 Fairview Blvd. ",
-            "# of Units": 15,
-            "# of Terminations": null,
+            "#_of_Units": 15,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-07-30"
+            "Last_Status_Update": "2020-07-30 00:00:00"
         },
         {
-            "Condo Project Name": "LA Suites",
-            "Account Number": "B47971",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "LA Towns",
+            "Account_Number": "B47971",
+            "Project_Status": "Pending",
             "Location": "LASALLE",
-            "Address": " 1730 Sprucewood Ave ",
-            "# of Units": 32,
-            "# of Terminations": null,
+            "Address": "1740-B Sprucewood Ave",
+            "#_of_Units": 10,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ]
 }

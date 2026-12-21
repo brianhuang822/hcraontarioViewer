@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Caraszma Developments",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 13,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Caraszma Developments",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "100",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "178 Oakhill Drive",
             "TELEPHONE": "519-753-2303",
             "FAX": "519-753-9959",
             "WEBSITEURL": null,
             "EMAIL": "szasz@rogers.com",
-            "SUMM_FREEHOLD": 13,
+            "SUMM_FREEHOLD": 10,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 13,
+            "SUMM_TOTAL": 10,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,22 +30,25 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "604279 Ontario Ltd.",
-            "MEMBEROPERATINGNAME": "Steven J. Szasz Const.",
-            "MEMBERVBNUM": "B11738",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "604279 Ontario Ltd.",
+            "MemberOperatingName": "Steven J. Szasz Const.",
+            "MemberVBNum": "B11738",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Caraszma Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B26988",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Caraszma Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B26988",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1408044 Ontario Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B32785",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "1408044 Ontario Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B32785",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -250,70 +253,70 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "PARKWAY CIRCLE",
-            "Account Number": "B26988",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "PARKWAY CIRCLE",
+            "Account_Number": "B26988",
+            "Project_Status": "Completed",
             "Location": "BRANTFORD",
-            "Address": " 35 Cobden Crt. ",
-            "# of Units": 33,
-            "# of Terminations": null,
+            "Address": "35 Cobden Crt.",
+            "#_of_Units": 33,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2007-08-23"
+            "Last_Status_Update": "2007-08-23 00:00:00"
         },
         {
-            "Condo Project Name": "PARKWAY PLACE",
-            "Account Number": "B26988",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "PARKWAY PLACE",
+            "Account_Number": "B26988",
+            "Project_Status": "Completed",
             "Location": "BRANTFORD",
             "Address": "385 Park Rd. N.",
-            "# of Units": 42,
-            "# of Terminations": null,
+            "#_of_Units": 42,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2006-01-25"
+            "Last_Status_Update": "2006-01-25 00:00:00"
         },
         {
-            "Condo Project Name": "PARKWAY LANDING",
-            "Account Number": "B26988",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "PARKWAY LANDING",
+            "Account_Number": "B26988",
+            "Project_Status": "Completed",
             "Location": "BRANTFORD",
-            "Address": " 15 Cobden Court ",
-            "# of Units": 32,
-            "# of Terminations": null,
+            "Address": "15 Cobden Court",
+            "#_of_Units": 32,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2004-11-15"
+            "Last_Status_Update": "2004-11-15 00:00:00"
         },
         {
-            "Condo Project Name": "TBD",
-            "Account Number": "B32785",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "TBD",
+            "Account_Number": "B32785",
+            "Project_Status": "Completed",
             "Location": "BRANTFORD",
             "Address": "25 Cobden Crt.",
-            "# of Units": 32,
-            "# of Terminations": null,
+            "#_of_Units": 32,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2003-06-05"
+            "Last_Status_Update": "2003-06-05 00:00:00"
         },
         {
-            "Condo Project Name": "PARKVIEW PLACE ON SOMERSET",
-            "Account Number": "B26988",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "PARKVIEW PLACE ON SOMERSET",
+            "Account_Number": "B26988",
+            "Project_Status": "Completed",
             "Location": "BRANTFORD",
             "Address": "110 Somerset Rd.",
-            "# of Units": 35,
-            "# of Terminations": null,
+            "#_of_Units": 35,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2000-12-14"
+            "Last_Status_Update": "2000-12-14 00:00:00"
         },
         {
-            "Condo Project Name": "ROSEDALE ESTATES",
-            "Account Number": "B26988",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "ROSEDALE ESTATES",
+            "Account_Number": "B26988",
+            "Project_Status": "Completed",
             "Location": "BRANTFORD",
             "Address": "422 Powerline Rd.",
-            "# of Units": 36,
-            "# of Terminations": null,
+            "#_of_Units": 36,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1999-04-07"
+            "Last_Status_Update": "1999-04-07 00:00:00"
         }
     ]
 }

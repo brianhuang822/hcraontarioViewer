@@ -1,88 +1,93 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Radake Industries",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 0,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Radake Industries",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": null,
+            "TotalUnits": null,
+            "CondoCount": null,
+            "TOTAL_CLAIMS": null,
             "ADDRESS": "1316 Dundas St.",
             "TELEPHONE": "905/336-3376",
             "FAX": "905/336-2216",
             "WEBSITEURL": " ",
             "EMAIL": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Lynnpark Homes Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B31832",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Lynnpark Homes Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B25511",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1180201 Ontario Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B26614",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Lynnpark Homes Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B31832",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Lynnpark Homes Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B25511",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "1180201 Ontario Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B26614",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Radake Industries Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B11600",
-            "MEMBERLICENCESTATUS": "Revoked"
+            "MemberName": "Radake Industries Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B11600",
+            "MemberLicenceStatus": "Revoked",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1426733 Ontario Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B32328",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "1426733 Ontario Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B32328",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "MAPLE KEYS SUBDIVISION",
-            "Account Number": "B26614",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "MAPLE KEYS SUBDIVISION",
+            "Account_Number": "B26614",
+            "Project_Status": "Completed",
             "Location": "WATERDOWN",
             "Address": "222 Fellowes Court",
-            "# of Units": 30,
-            "# of Terminations": null,
+            "#_of_Units": 30,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2000-10-04"
+            "Last_Status_Update": "2000-10-04 00:00:00"
         },
         {
-            "Condo Project Name": "MAPLE KEYS SUBDIVISION",
-            "Account Number": "B25511",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "MAPLE KEYS SUBDIVISION",
+            "Account_Number": "B25511",
+            "Project_Status": "In Progress",
             "Location": "WATERDOWN",
             "Address": "224 Fellowes Ct.",
-            "# of Units": 30,
-            "# of Terminations": null,
+            "#_of_Units": 30,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ]
 }

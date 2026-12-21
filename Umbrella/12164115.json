@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Royalton Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 95,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Royalton Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "1480",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "10114 Highway 26",
             "TELEPHONE": "705-446-9000",
             "FAX": "705-446-9001",
             "WEBSITEURL": "www.royaltonhomes.com",
             "EMAIL": "admin@royaltonhomes.com",
-            "SUMM_FREEHOLD": 95,
+            "SUMM_FREEHOLD": 148,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 95,
+            "SUMM_TOTAL": 148,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,46 +30,53 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "2590019 Ontario Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48776",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Cedar Point Group Inc.",
+            "MemberOperatingName": "Cedar Point",
+            "MemberVBNum": "B36042",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Craigleith Waterfront Development Inc",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48022",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Royalton Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B37498",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1521280 Ontario Inc.",
-            "MEMBEROPERATINGNAME": "Royalton Custom Homes",
-            "MEMBERVBNUM": "B32802",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "1521280 Ontario Inc.",
+            "MemberOperatingName": "Royalton Custom Homes",
+            "MemberVBNum": "B32802",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1453435 Ontario Inc.",
-            "MEMBEROPERATINGNAME": "Royalton Homes",
-            "MEMBERVBNUM": "B34848",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Craigleith Waterfront Development Inc",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48022",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Cedar Point Group Inc.",
-            "MEMBEROPERATINGNAME": "Cedar Point",
-            "MEMBERVBNUM": "B36042",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "2590019 Ontario Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48776",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Royalton Homes Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B37498",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "1453435 Ontario Inc.",
+            "MemberOperatingName": "Royalton Homes",
+            "MemberVBNum": "B34848",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2166416 Ontario Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B45313",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "2166416 Ontario Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B45313",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -164,81 +171,81 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Balmoral Village",
-            "Account Number": "B45313",
-            "Project Status": null,
-            "Location": "COLLINGWOOD",
-            "Address": "14 Harbour St.",
-            "# of Units": 61,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Balmoral Village",
-            "Account Number": "B45313",
-            "Project Status": null,
-            "Location": "COLLINGWOOD",
-            "Address": "14 Harbour St.",
-            "# of Units": 35,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "AquaVil Development",
-            "Account Number": "B48022",
-            "Project Status": null,
-            "Location": "BLUE MOUNTAINS",
-            "Address": " 111 Blue Mountain Drive ",
-            "# of Units": 57,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Willow Creek at Blue",
-            "Account Number": "B37498",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Willow Creek at Blue",
+            "Account_Number": "B37498",
+            "Project_Status": "Completed",
             "Location": "Blue Mountains",
             "Address": "689616 Monterra Rd.",
-            "# of Units": 15,
-            "# of Terminations": null,
+            "#_of_Units": 15,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2011-07-12"
+            "Last_Status_Update": "2011-07-12 00:00:00"
         },
         {
-            "Condo Project Name": "Willow Creek at Blue",
-            "Account Number": "B37498",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Willow Creek at Blue",
+            "Account_Number": "B37498",
+            "Project_Status": "Completed",
             "Location": "COLLINGWOOD",
             "Address": "689616 Monterra Rd.",
-            "# of Units": 12,
-            "# of Terminations": null,
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2010-08-26"
+            "Last_Status_Update": "2010-08-26 00:00:00"
         },
         {
-            "Condo Project Name": "The 8th Fairway",
-            "Account Number": "B36042",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The 8th Fairway",
+            "Account_Number": "B36042",
+            "Project_Status": "Completed",
             "Location": "COLLINGWOOD",
             "Address": "  Green Briar Dr. ",
-            "# of Units": 22,
-            "# of Terminations": null,
+            "#_of_Units": 22,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2006-10-05"
+            "Last_Status_Update": "2006-10-05 00:00:00"
         },
         {
-            "Condo Project Name": "CRANBROOKE",
-            "Account Number": "B34848",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "CRANBROOKE",
+            "Account_Number": "B34848",
+            "Project_Status": "Completed",
             "Location": "COLLINGWOOD",
             "Address": " 391 First St ",
-            "# of Units": 15,
-            "# of Terminations": null,
+            "#_of_Units": 15,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2005-04-07"
+            "Last_Status_Update": "2005-04-07 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Balmoral Village",
+            "Account_Number": "B45313",
+            "Project_Status": "Pending",
+            "Location": "COLLINGWOOD",
+            "Address": "14 Harbour St.",
+            "#_of_Units": 61,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "AquaVil Development",
+            "Account_Number": "B48022",
+            "Project_Status": "Pending",
+            "Location": "BLUE MOUNTAINS",
+            "Address": " 111 Blue Mountain Drive ",
+            "#_of_Units": 57,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Balmoral Village",
+            "Account_Number": "B45313",
+            "Project_Status": "Pending",
+            "Location": "COLLINGWOOD",
+            "Address": "14 Harbour St.",
+            "#_of_Units": 35,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

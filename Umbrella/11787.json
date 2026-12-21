@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Shiu Pong Group Of Companies",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 3,
-            "TOTALUNITS": 366,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 60256.7,
+            "UmbrellaName": "Shiu Pong Group Of Companies",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 3,
+            "TotalUnits": "15128",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "60256.70",
             "ADDRESS": "131 Baldwin Street",
             "TELEPHONE": "416-596-8885",
             "FAX": "416-596-1700",
             "WEBSITEURL": "www.shiupong.com",
             "EMAIL": null,
-            "SUMM_FREEHOLD": 14,
-            "SUMM_CONDO": 352,
-            "SUMM_TOTAL": 366,
+            "SUMM_FREEHOLD": 15,
+            "SUMM_CONDO": 128,
+            "SUMM_TOTAL": 143,
             "SUMM_CC": 3,
             "SUMM_MINOR": 1,
             "SUMM_MINOR_AMT": 60256.7,
@@ -30,40 +30,46 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Bay Cumberland Developments Inc.",
-            "MEMBEROPERATINGNAME": "The Maxus",
-            "MEMBERVBNUM": "B28029",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Dragon City Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B8418",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Kennect Haus Developments Limited",
-            "MEMBEROPERATINGNAME": "Kennect Haus Developments Limited",
-            "MEMBERVBNUM": "B61699",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Mapledale Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B9025",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Oceanview Holdings Ltd.",
-            "MEMBEROPERATINGNAME": "Oceanview Holdings Ltd.",
-            "MEMBERVBNUM": "B44603",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Oceanview Holdings Ltd.",
+            "MemberOperatingName": "Oceanview Holdings Ltd.",
+            "MemberVBNum": "B44603",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Mapledale Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B9025",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Shiu Pong Developments Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B27593",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Dragon City Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B8418",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Kennect Haus Developments Limited",
+            "MemberOperatingName": "Kennect Haus Developments Limited",
+            "MemberVBNum": "B61699",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Shiu Pong Developments Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B27593",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Bay Cumberland Developments Inc.",
+            "MemberOperatingName": "The Maxus",
+            "MemberVBNum": "B28029",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -224,114 +230,114 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Six|8 Plus",
-            "Account Number": "B44603",
-            "Project Status": null,
-            "Location": "ETOBICOKE",
-            "Address": "431 Royal York Rd.",
-            "# of Units": 14,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Design Haus",
-            "Account Number": "B27593",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Design Haus",
+            "Account_Number": "B27593",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": " 181 Huron Street ",
-            "# of Units": 124,
-            "# of Terminations": null,
+            "#_of_Units": 124,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-03-31"
+            "Last_Status_Update": "2021-03-31 00:00:00"
         },
         {
-            "Condo Project Name": "Celsius",
-            "Account Number": "B27593",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Celsius",
+            "Account_Number": "B27593",
+            "Project_Status": "Completed",
             "Location": "NORTH YORK",
             "Address": "68 Canterbury Pl.",
-            "# of Units": 228,
-            "# of Terminations": null,
+            "#_of_Units": 228,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2015-06-25"
+            "Last_Status_Update": "2015-06-25 00:00:00"
         },
         {
-            "Condo Project Name": "THE LOTUS",
-            "Account Number": "B27593",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "THE LOTUS",
+            "Account_Number": "B27593",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "8 Scollard St",
-            "# of Units": 155,
-            "# of Terminations": null,
+            "#_of_Units": 155,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2008-11-14"
+            "Last_Status_Update": "2008-11-14 00:00:00"
         },
         {
-            "Condo Project Name": "THE NEVIS",
-            "Account Number": "B27593",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "THE NEVIS",
+            "Account_Number": "B27593",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "80 & 88 Palace Pier Crt.",
-            "# of Units": 159,
-            "# of Terminations": null,
+            "#_of_Units": 159,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2003-06-26"
+            "Last_Status_Update": "2003-06-26 00:00:00"
         },
         {
-            "Condo Project Name": "THE MAXUS",
-            "Account Number": "B28029",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "THE MAXUS",
+            "Account_Number": "B28029",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "80 Cumberland St.",
-            "# of Units": 74,
-            "# of Terminations": null,
+            "#_of_Units": 74,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2002-10-11"
+            "Last_Status_Update": "2002-10-11 00:00:00"
         },
         {
-            "Condo Project Name": "THE RADIUS",
-            "Account Number": "B27593",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "THE RADIUS",
+            "Account_Number": "B27593",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "18 Merton St.",
-            "# of Units": 80,
-            "# of Terminations": null,
+            "#_of_Units": 80,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2001-08-02"
+            "Last_Status_Update": "2001-08-02 00:00:00"
         },
         {
-            "Condo Project Name": "MAPLE WOOD HOMES",
-            "Account Number": "B27593",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "MAPLE WOOD HOMES",
+            "Account_Number": "B27593",
+            "Project_Status": "Completed",
             "Location": "MARKHAM",
             "Address": "4438 14th Ave.",
-            "# of Units": 42,
-            "# of Terminations": null,
+            "#_of_Units": 42,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2001-01-19"
+            "Last_Status_Update": "2001-01-19 00:00:00"
         },
         {
-            "Condo Project Name": "ELLESMERE CONDO",
-            "Account Number": "B9025",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "ELLESMERE CONDO",
+            "Account_Number": "B9025",
+            "Project_Status": "Completed",
             "Location": "SCARBOROUGH",
             "Address": "3050 Ellesmere Road",
-            "# of Units": 331,
-            "# of Terminations": null,
+            "#_of_Units": 331,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1989-08-03"
+            "Last_Status_Update": "1989-08-03 00:00:00"
         },
         {
-            "Condo Project Name": "SPADINA CONDO",
-            "Account Number": "B8418",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "SPADINA CONDO",
+            "Account_Number": "B8418",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "280 Spadina Ave.",
-            "# of Units": 57,
-            "# of Terminations": null,
+            "#_of_Units": 57,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1989-01-04"
+            "Last_Status_Update": "1989-01-04 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Six|8 Plus",
+            "Account_Number": "B44603",
+            "Project_Status": "Pending",
+            "Location": "ETOBICOKE",
+            "Address": "431 Royal York Rd.",
+            "#_of_Units": 14,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Hayhoe Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 1430,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Hayhoe Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "17400",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "1 Barrie Blvd.",
             "TELEPHONE": "519-857-2317",
             "FAX": "519-633-2037",
             "WEBSITEURL": "www.hayhoehomes.com",
             "EMAIL": "tom.looby@hayhoehomes.com",
-            "SUMM_FREEHOLD": 1430,
+            "SUMM_FREEHOLD": 1740,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 1430,
+            "SUMM_TOTAL": 1740,
             "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "H.J. Hayhoe Ltd.",
-            "MEMBEROPERATINGNAME": "Hayhoe Homes",
-            "MEMBERVBNUM": "B14717",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "H.J. Hayhoe Ltd.",
+            "MemberOperatingName": "Hayhoe Homes",
+            "MemberVBNum": "B14717",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Performance Communities Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41062",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Performance Communities Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41062",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -310,70 +312,70 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "WYNDFIELD RIDGE",
-            "Account Number": "B14717",
-            "Project Status": null,
-            "Location": "ST. THOMAS",
-            "Address": "100 Southgate Pkwy",
-            "# of Units": 34,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "WYNDFIELD RIDGE",
-            "Account Number": "B14717",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "WYNDFIELD RIDGE",
+            "Account_Number": "B14717",
+            "Project_Status": "Completed",
             "Location": "ST. THOMAS",
             "Address": "101 Southgate Parkway",
-            "# of Units": 42,
-            "# of Terminations": null,
+            "#_of_Units": 42,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2005-02-11"
+            "Last_Status_Update": "2005-02-11 00:00:00"
         },
         {
-            "Condo Project Name": "TALBOT CHASE",
-            "Account Number": "B14717",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "TALBOT CHASE",
+            "Account_Number": "B14717",
+            "Project_Status": "Completed",
             "Location": "ST. THOMAS",
             "Address": "19 Augusta Cres.",
-            "# of Units": 35,
-            "# of Terminations": null,
+            "#_of_Units": 35,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2002-10-03"
+            "Last_Status_Update": "2002-10-03 00:00:00"
         },
         {
-            "Condo Project Name": "WINDEMERE GATE",
-            "Account Number": "B14717",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "WINDEMERE GATE",
+            "Account_Number": "B14717",
+            "Project_Status": "Completed",
             "Location": "ST THOMAS",
             "Address": "20 Windemere Pl.",
-            "# of Units": 12,
-            "# of Terminations": null,
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2001-03-26"
+            "Last_Status_Update": "2001-03-26 00:00:00"
         },
         {
-            "Condo Project Name": "WINDEMERE GATE",
-            "Account Number": "B14717",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "WINDEMERE GATE",
+            "Account_Number": "B14717",
+            "Project_Status": "Completed",
             "Location": "ST THOMAS",
             "Address": "20 Windemere Gt.",
-            "# of Units": 12,
-            "# of Terminations": null,
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2000-08-03"
+            "Last_Status_Update": "2000-08-03 00:00:00"
         },
         {
-            "Condo Project Name": "MORRISON VILLAGE",
-            "Account Number": "B14717",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "MORRISON VILLAGE",
+            "Account_Number": "B14717",
+            "Project_Status": "Completed",
             "Location": "ST THOMAS",
             "Address": "18 Morrison Dr.",
-            "# of Units": 14,
-            "# of Terminations": null,
+            "#_of_Units": 14,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1999-02-25"
+            "Last_Status_Update": "1999-02-25 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "WYNDFIELD RIDGE",
+            "Account_Number": "B14717",
+            "Project_Status": "Pending",
+            "Location": "ST. THOMAS",
+            "Address": "100 Southgate Pkwy",
+            "#_of_Units": 34,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

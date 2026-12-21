@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Triumph Developments",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 4,
-            "TOTALUNITS": 170,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 31024.19,
+            "UmbrellaName": "Triumph Developments",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 4,
+            "TotalUnits": "091",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "31024.19",
             "ADDRESS": "1 Connie St.",
             "TELEPHONE": "416/534-8877",
             "FAX": "416/534-8863",
             "WEBSITEURL": "www.triumphinc.ca",
             "EMAIL": "mribeiro@triumphinc.ca",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 170,
-            "SUMM_TOTAL": 170,
+            "SUMM_CONDO": 91,
+            "SUMM_TOTAL": 91,
             "SUMM_CC": 4,
             "SUMM_MINOR": 3,
             "SUMM_MINOR_AMT": 31024.19,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "1217856 Ontario Ltd.",
-            "MEMBEROPERATINGNAME": "Roncesvalles Lofts",
-            "MEMBERVBNUM": "B36504",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "1217856 Ontario Ltd.",
+            "MemberOperatingName": "Roncesvalles Lofts",
+            "MemberVBNum": "B36504",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1858793 Ontario Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41640",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "1858793 Ontario Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41640",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -134,37 +136,37 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Phase 2 of Howard Park Residences",
-            "Account Number": "B41640",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Phase 2 of Howard Park Residences",
+            "Account_Number": "B41640",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": " 24-30 Howard Park ",
-            "# of Units": 90,
-            "# of Terminations": null,
+            "#_of_Units": 90,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-02-26"
+            "Last_Status_Update": "2019-02-26 00:00:00"
         },
         {
-            "Condo Project Name": "Howard Park Residence",
-            "Account Number": "B41640",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Howard Park Residence",
+            "Account_Number": "B41640",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "36 Howard Park",
-            "# of Units": 81,
-            "# of Terminations": null,
+            "#_of_Units": 81,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-08-08"
+            "Last_Status_Update": "2017-08-08 00:00:00"
         },
         {
-            "Condo Project Name": "Roncesvalles Lofts",
-            "Account Number": "B36504",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Roncesvalles Lofts",
+            "Account_Number": "B36504",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "25 Ritchie Ave.",
-            "# of Units": 51,
-            "# of Terminations": null,
+            "#_of_Units": 51,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2011-01-14"
+            "Last_Status_Update": "2011-01-14 00:00:00"
         }
     ]
 }

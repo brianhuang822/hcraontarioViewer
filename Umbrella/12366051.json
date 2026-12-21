@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Highmark Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 2,
-            "TOTALUNITS": 264,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Highmark Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 2,
+            "TotalUnits": "90157",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "9000 Keele Street",
             "TELEPHONE": "905-760-2631",
             "FAX": "905-760-1301",
             "WEBSITEURL": "www.highmarkhomes.ca",
             "EMAIL": "info@highmarkhomes.ca",
-            "SUMM_FREEHOLD": 107,
+            "SUMM_FREEHOLD": 90,
             "SUMM_CONDO": 157,
-            "SUMM_TOTAL": 264,
+            "SUMM_TOTAL": 247,
             "SUMM_CC": 2,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,40 +30,46 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Highmark (Orchards) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B40036",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Highmark (Pickering) Inc.",
+            "MemberOperatingName": "Highmark (Pickering) Inc.",
+            "MemberVBNum": "B61061",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2080650 Ontario Inc.",
-            "MEMBEROPERATINGNAME": "Highmark Homes",
-            "MEMBERVBNUM": "B36096",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Highmark (Orchards) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B40036",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Whitby (Brock and Rossland) Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B42848",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "2080650 Ontario Inc.",
+            "MemberOperatingName": "Highmark Homes",
+            "MemberVBNum": "B36096",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2075568 Ontario Inc.",
-            "MEMBEROPERATINGNAME": "Highmark Homes",
-            "MEMBERVBNUM": "B35896",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "2075568 Ontario Inc.",
+            "MemberOperatingName": "Highmark Homes",
+            "MemberVBNum": "B35896",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "The Highmark Group Incorporated",
-            "MEMBEROPERATINGNAME": "Highmark Homes",
-            "MEMBERVBNUM": "B38229",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Whitby (Brock and Rossland) Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B42848",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Highmark (Pickering) Inc.",
-            "MEMBEROPERATINGNAME": "Highmark (Pickering) Inc.",
-            "MEMBERVBNUM": "B61061",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "The Highmark Group Incorporated",
+            "MemberOperatingName": "Highmark Homes",
+            "MemberVBNum": "B38229",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -290,37 +296,37 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "The Highmark",
-            "Account Number": "B61061",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Highmark",
+            "Account_Number": "B61061",
+            "Project_Status": "Cancelled",
             "Location": "PICKERING",
-            "Address": " 1640 Kingston Road ",
-            "# of Units": 346,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Address": "1640 Kingston Road",
+            "#_of_Units": 346,
+            "#_of_Terminations": 61,
+            "HCRA_CANCELLATIONREASON": "Vendor unable to obtain satisfactory financing;Sales threshold not met",
+            "Last_Status_Update": "2025-06-11 00:00:00"
         },
         {
-            "Condo Project Name": "Triumph-Phase Two Condominium",
-            "Account Number": "B42848",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Triumph-Phase Two Condominium",
+            "Account_Number": "B42848",
+            "Project_Status": "Completed",
             "Location": "WHITBY",
             "Address": "  Donald Fleming Way ",
-            "# of Units": 109,
-            "# of Terminations": null,
+            "#_of_Units": 109,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-03-19"
+            "Last_Status_Update": "2020-03-19 00:00:00"
         },
         {
-            "Condo Project Name": "Triumph-Phase One Condominium",
-            "Account Number": "B42848",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Triumph-Phase One Condominium",
+            "Account_Number": "B42848",
+            "Project_Status": "Completed",
             "Location": "WHITBY",
             "Address": "Pallock Hill Way",
-            "# of Units": 48,
-            "# of Terminations": null,
+            "#_of_Units": 48,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-09-11"
+            "Last_Status_Update": "2018-09-11 00:00:00"
         }
     ]
 }

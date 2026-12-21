@@ -1,51 +1,54 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Fedco Construction Group",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": 239111.35,
-            "OUTSTANDINGAMTTAB": 0,
-            "BREACH": 239111.35,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 7,
-            "TOTALUNITS": 62,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 238810.6,
+            "UmbrellaName": "Fedco Construction Group",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": 239111.35,
+            "OutstandingAmtTab": 0,
+            "Breach": 239111.35,
+            "LowRise": null,
+            "ChargeableConciliation": 6,
+            "TotalUnits": "540",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "235031.00",
             "ADDRESS": "185 Goulding Ave.",
             "TELEPHONE": "(416)512-2660",
             "FAX": "(416)512-6585",
             "WEBSITEURL": null,
             "EMAIL": null,
-            "SUMM_FREEHOLD": 62,
+            "SUMM_FREEHOLD": 54,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 62,
-            "SUMM_CC": 7,
-            "SUMM_MINOR": 2,
-            "SUMM_MINOR_AMT": 5799.6,
+            "SUMM_TOTAL": 54,
+            "SUMM_CC": 6,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 2020,
             "SUMM_MAJOR": 2,
             "SUMM_MAJOR_AMT": 233011,
-            "SUMM_TOTAL_CLAIMS": 238810.6
+            "SUMM_TOTAL_CLAIMS": 235031
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Mansoura Development Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B37545",
-            "MEMBERLICENCESTATUS": "Refused"
+            "MemberName": "Mansoura Development Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B37545",
+            "MemberLicenceStatus": "Refused",
+            "RegulatoryAction": "LICENSE REFUSED"
         },
         {
-            "MEMBERNAME": "Fedco Construction Corp.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B27752",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Edmond Farrage",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B21515",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Edmond Farrage",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B21515",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Fedco Construction Corp.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B27752",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -250,15 +253,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Parkhill Towns",
-            "Account Number": "B37545",
-            "Project Status": null,
+            "Condo_Project_Name": "Parkhill Towns",
+            "Account_Number": "B37545",
+            "Project_Status": "Pending",
             "Location": "BARRIE",
             "Address": " 199 Ardagh Rd. ",
-            "# of Units": 47,
-            "# of Terminations": null,
+            "#_of_Units": 47,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ]
 }

@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Wasko",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 72,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Wasko",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "633",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "200 Villagewalk Boulevard",
             "TELEPHONE": "519-657-1048",
             "FAX": "519-473-1456",
             "WEBSITEURL": " ",
             "EMAIL": "colin@wasko.ca",
-            "SUMM_FREEHOLD": 72,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 72,
+            "SUMM_FREEHOLD": 63,
+            "SUMM_CONDO": 3,
+            "SUMM_TOTAL": 66,
             "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,22 +30,32 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "1205 Riverside Inc.",
-            "MEMBEROPERATINGNAME": "1205 Riverside Inc.",
-            "MEMBERVBNUM": "B26074",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Wasko Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B14886",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Wasko Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B14886",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Riverwood Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B26074",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Wasko Homes Incorporated",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B14479",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Four Fourteen Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B64587",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "Wasko Homes Incorporated",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B14479",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -292,5 +302,17 @@
             "OBC_WARRANTED_DEFECTS": 0
         }
     ],
-    "umbrellaCondoProjects": []
+    "umbrellaCondoProjects": [
+        {
+            "Condo_Project_Name": "Old Wonderland Townhomes",
+            "Account_Number": "B26074",
+            "Project_Status": "In Progress",
+            "Location": "LONDON",
+            "Address": " 414-424 Old Wonderland Road ",
+            "#_of_Units": 21,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        }
+    ]
 }

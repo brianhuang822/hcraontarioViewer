@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Karim Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 21,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Karim Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "50",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "365 Woodview Drive",
             "TELEPHONE": "519-979-6917",
             "FAX": "519-979-2613",
             "WEBSITEURL": "www.karimhomes.com",
             "EMAIL": "karimhomes@msn.com",
-            "SUMM_FREEHOLD": 21,
+            "SUMM_FREEHOLD": 5,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 21,
+            "SUMM_TOTAL": 5,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,22 +30,25 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "2434233 Ontario Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B44084",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "1433310 Ontario Ltd.",
+            "MemberOperatingName": "Karim Homes",
+            "MemberVBNum": "B31200",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1775945 Ontario Ltd.",
-            "MEMBEROPERATINGNAME": "Karim Homes - Sarnia Division",
-            "MEMBERVBNUM": "B39401",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "1775945 Ontario Ltd.",
+            "MemberOperatingName": "Karim Homes - Sarnia Division",
+            "MemberVBNum": "B39401",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1433310 Ontario Ltd.",
-            "MEMBEROPERATINGNAME": "Karim Homes",
-            "MEMBERVBNUM": "B31200",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "2434233 Ontario Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B44084",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -162,26 +165,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "TBD",
-            "Account Number": "B31200",
-            "Project Status": null,
+            "Condo_Project_Name": "To be determine",
+            "Account_Number": "B31200",
+            "Project_Status": "Completed",
             "Location": "LONDON",
             "Address": "70 Tanoak Dr.",
-            "# of Units": 48,
-            "# of Terminations": null,
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2007-03-14 00:00:00"
         },
         {
-            "Condo Project Name": "To be determine",
-            "Account Number": "B31200",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "TBD",
+            "Account_Number": "B31200",
+            "Project_Status": "Pending",
             "Location": "LONDON",
-            "Address": " 70 Tanoak Dr. ",
-            "# of Units": 12,
-            "# of Terminations": null,
+            "Address": "70 Tanoak Dr.",
+            "#_of_Units": 48,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2007-03-14"
+            "Last_Status_Update": ""
         }
     ]
 }

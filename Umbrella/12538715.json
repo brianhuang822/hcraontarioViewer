@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Monkhouse Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": 1465.95,
-            "OUTSTANDINGAMTTAB": 0,
-            "BREACH": 1465.95,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 5,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 8648.65,
+            "UmbrellaName": "Monkhouse Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "00",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "8648.65",
             "ADDRESS": "2125 Grenoble Crt.",
             "TELEPHONE": "705/586-5920",
             "FAX": "705/586-5921",
             "WEBSITEURL": "www.monkhousehomes.com",
             "EMAIL": "phil@monkhousehomes.com",
-            "SUMM_FREEHOLD": 5,
+            "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 5,
+            "SUMM_TOTAL": 0,
             "SUMM_CC": 1,
             "SUMM_MINOR": 1,
             "SUMM_MINOR_AMT": 8648.65,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Monkhouse Homes Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B42397",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Monkhouse Homes Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B42397",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Philip C. Monkhouse",
-            "MEMBEROPERATINGNAME": "Monkhouse Homes",
-            "MEMBERVBNUM": "B38063",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Philip C. Monkhouse",
+            "MemberOperatingName": "Monkhouse Homes",
+            "MemberVBNum": "B38063",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [

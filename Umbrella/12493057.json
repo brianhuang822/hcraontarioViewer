@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "J. Corsi Developments",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 62,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "J. Corsi Developments",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "530",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "1360 Kelly Lake Road",
             "TELEPHONE": "705-522-9096",
-            "FAX": "705/523-1160",
+            "FAX": "705-523-1160",
             "WEBSITEURL": "www.jcorsi.com",
             "EMAIL": "rcorsi@jcorsi.com",
-            "SUMM_FREEHOLD": 58,
-            "SUMM_CONDO": 4,
-            "SUMM_TOTAL": 62,
+            "SUMM_FREEHOLD": 53,
+            "SUMM_CONDO": 0,
+            "SUMM_TOTAL": 53,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,10 +30,11 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "J. Corsi Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B25925",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "J. Corsi Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B25925",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -280,5 +281,17 @@
             "OBC_WARRANTED_DEFECTS": 0
         }
     ],
-    "umbrellaCondoProjects": []
+    "umbrellaCondoProjects": [
+        {
+            "Condo_Project_Name": "Corsi Gardens",
+            "Account_Number": "B25925",
+            "Project_Status": "Pending",
+            "Location": "SUDBURY",
+            "Address": "568 Corsi Hill",
+            "#_of_Units": 27,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        }
+    ]
 }

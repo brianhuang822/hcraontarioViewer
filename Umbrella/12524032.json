@@ -1,51 +1,54 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Two Hundred",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": 407736,
-            "OUTSTANDINGAMTTAB": 0,
-            "BREACH": 407736,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 7,
-            "TOTALUNITS": 35,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 425523.78,
+            "UmbrellaName": "Two Hundred",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": 6373.78,
+            "OutstandingAmtTab": 0,
+            "Breach": 6373.78,
+            "LowRise": null,
+            "ChargeableConciliation": 5,
+            "TotalUnits": "024",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "434071.28",
             "ADDRESS": "41 Beech Ave.",
             "TELEPHONE": "416/839-4628",
             "FAX": "416/698-9068",
             "WEBSITEURL": "www.mitchell-lofts.com",
             "EMAIL": "design@mitchell-lofts.com",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 35,
-            "SUMM_TOTAL": 35,
-            "SUMM_CC": 7,
+            "SUMM_CONDO": 24,
+            "SUMM_TOTAL": 24,
+            "SUMM_CC": 5,
             "SUMM_MINOR": 4,
-            "SUMM_MINOR_AMT": 425523.78,
+            "SUMM_MINOR_AMT": 434071.28,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 425523.78
+            "SUMM_TOTAL_CLAIMS": 434071.28
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "One Rainsford Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B38898",
-            "MEMBERLICENCESTATUS": "Refused"
+            "MemberName": "One Rainsford Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B40490",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Two Hundred Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41726",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "One Rainsford Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B38898",
+            "MemberLicenceStatus": "Refused",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "One Rainsford Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B40490",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Two Hundred Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41726",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -206,26 +209,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Two Hundred",
-            "Account Number": "B41726",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Two Hundred",
+            "Account_Number": "B41726",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 200 Woodbine Avenue ",
-            "# of Units": 31,
-            "# of Terminations": null,
+            "Address": "200 Woodbine Avenue",
+            "#_of_Units": 31,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-06-22"
+            "Last_Status_Update": "2021-06-22 00:00:00"
         },
         {
-            "Condo Project Name": "One Rainsford",
-            "Account Number": "B40490",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "One Rainsford",
+            "Account_Number": "B40490",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 1 Rainsford Rd. ",
-            "# of Units": 28,
-            "# of Terminations": null,
+            "Address": "1 Rainsford Rd.",
+            "#_of_Units": 28,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2015-04-01"
+            "Last_Status_Update": "2015-04-01 00:00:00"
         }
     ]
 }

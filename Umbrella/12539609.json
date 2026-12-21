@@ -1,26 +1,26 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Decade Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 10,
-            "TOTALUNITS": 309,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 4889.32,
+            "UmbrellaName": "Decade Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 8,
+            "TotalUnits": "0234",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "4889.32",
             "ADDRESS": "1806 Avenue Rd., Ste. 2",
             "TELEPHONE": "416/781-0623",
             "FAX": "416/352-7484",
             "WEBSITEURL": "www.decadegroup.ca",
             "EMAIL": "jordan@decadegroup.ca",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 309,
-            "SUMM_TOTAL": 309,
-            "SUMM_CC": 10,
+            "SUMM_CONDO": 234,
+            "SUMM_TOTAL": 234,
+            "SUMM_CC": 8,
             "SUMM_MINOR": 2,
             "SUMM_MINOR_AMT": 4889.32,
             "SUMM_MAJOR": 0,
@@ -30,22 +30,25 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "877 Wilson Corporation",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41842",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "855 Wilson Corporation",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B43216",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "855 Wilson Corporation",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B43216",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "690 King Street Corporation",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B44496",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "690 King Street Corporation",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B44496",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "877 Wilson Corporation",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41842",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -206,37 +209,37 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Midtown Lofts",
-            "Account Number": "B44496",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Midtown Lofts",
+            "Account_Number": "B44496",
+            "Project_Status": "Completed",
             "Location": "KITCHENER",
             "Address": " 672-690 King St. W., And 8,12 And 18 Louisa St. ",
-            "# of Units": 138,
-            "# of Terminations": null,
+            "#_of_Units": 138,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-05-16"
+            "Last_Status_Update": "2018-05-16 00:00:00"
         },
         {
-            "Condo Project Name": "Yorkdale Village Phase 2",
-            "Account Number": "B43216",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Yorkdale Village Phase 2",
+            "Account_Number": "B43216",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": "  Wilson Ave., S. ",
-            "# of Units": 96,
-            "# of Terminations": null,
+            "Address": " 855 Wilson Ave. ",
+            "#_of_Units": 96,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-03-17"
+            "Last_Status_Update": "2017-03-17 00:00:00"
         },
         {
-            "Condo Project Name": "Yorkdale Village",
-            "Account Number": "B41842",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Yorkdale Village",
+            "Account_Number": "B41842",
+            "Project_Status": "Completed",
             "Location": "NORTH YORK",
             "Address": "871 & 873 Wilson Park Boulevard",
-            "# of Units": 75,
-            "# of Terminations": null,
+            "#_of_Units": 75,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2015-06-18"
+            "Last_Status_Update": "2015-06-18 00:00:00"
         }
     ]
 }

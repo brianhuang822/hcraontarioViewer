@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Baycrest Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 15,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Baycrest Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "420",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "31 Alma Drive",
             "TELEPHONE": "905-326-3200",
             "FAX": "905-326-3364",
             "WEBSITEURL": "BaycrestHomes.ca",
             "EMAIL": "vince@baycresthomes.ca",
-            "SUMM_FREEHOLD": 15,
+            "SUMM_FREEHOLD": 42,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 15,
+            "SUMM_TOTAL": 42,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,40 +30,46 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "2114902 Ontario Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B38455",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "2114902 Ontario Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B38455",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Land Ridge Developments Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47816",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Bay Castle Homes Ltd.",
+            "MemberOperatingName": "Baycrest Homes",
+            "MemberVBNum": "B36243",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Bay Castle Homes Ltd.",
-            "MEMBEROPERATINGNAME": "Baycrest Homes",
-            "MEMBERVBNUM": "B36243",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Bay Star Homes Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B32829",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Bay Village Homes Limited",
-            "MEMBEROPERATINGNAME": "Baycrest Homes",
-            "MEMBERVBNUM": "B28472",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Beaverton Harbour Estates Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B32674",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Bay Star Homes Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B32829",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Land Ridge Developments Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47816",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Beaverton Harbour Estates Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B32674",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Bay Village Homes Limited",
+            "MemberOperatingName": "Baycrest Homes",
+            "MemberVBNum": "B28472",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -136,26 +142,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "The Mist Condos & Towns",
-            "Account Number": "B47816",
-            "Project Status": null,
+            "Condo_Project_Name": "The Mist Condos & Towns",
+            "Account_Number": "B47816",
+            "Project_Status": "Pending",
             "Location": "NIAGARA FALLS",
             "Address": " 28303 Marineland Parkway ",
-            "# of Units": 122,
-            "# of Terminations": null,
+            "#_of_Units": 42,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "The Mist Condos & Towns",
-            "Account Number": "B47816",
-            "Project Status": null,
-            "Location": "NIAGARA FALLS",
-            "Address": " 28303 Marineland Parkway ",
-            "# of Units": 42,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ]
 }

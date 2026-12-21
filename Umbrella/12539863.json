@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Keogh Construction",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 5,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Keogh Construction",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "20",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "P.O. Box 534",
             "TELEPHONE": "705-435-6461",
             "FAX": "705-434-9082",
             "WEBSITEURL": "www.keoghconstruction.com",
             "EMAIL": "paul@keoghconstruction.com",
-            "SUMM_FREEHOLD": 5,
+            "SUMM_FREEHOLD": 2,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 5,
+            "SUMM_TOTAL": 2,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "1481365 Ontario Inc.",
-            "MEMBEROPERATINGNAME": "Keogh Construction",
-            "MEMBERVBNUM": "B34017",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "1481365 Ontario Inc.",
+            "MemberOperatingName": "Keogh Construction",
+            "MemberVBNum": "B34017",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Paul Keogh",
-            "MEMBEROPERATINGNAME": "Keogh Construction",
-            "MEMBERVBNUM": "B31497",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Paul Keogh",
+            "MemberOperatingName": "Keogh Construction",
+            "MemberVBNum": "B31497",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [

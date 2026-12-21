@@ -1,51 +1,54 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Guizzetti",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 5,
-            "TOTALUNITS": 257,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 2800,
+            "UmbrellaName": "Guizzetti",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 33,
+            "TotalUnits": "0282",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "204157.40",
             "ADDRESS": "50 Minthorn Boulevard",
             "TELEPHONE": "905-597-0200",
             "FAX": "905-597-9362",
             "WEBSITEURL": " ",
             "EMAIL": "stefano@guizzetti.com",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 257,
-            "SUMM_TOTAL": 257,
-            "SUMM_CC": 5,
-            "SUMM_MINOR": 1,
-            "SUMM_MINOR_AMT": 2800,
+            "SUMM_CONDO": 282,
+            "SUMM_TOTAL": 282,
+            "SUMM_CC": 33,
+            "SUMM_MINOR": 25,
+            "SUMM_MINOR_AMT": 204157.4,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 2800
+            "SUMM_TOTAL_CLAIMS": 204157.4
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Grand Genesis Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41315",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "G Group 5220 Yonge Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46747",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "The Borough Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47985",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Grand Genesis Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41315",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "G Group 5220 Yonge Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46747",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "The Borough Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47985",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -140,26 +143,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Grand Genesis",
-            "Account Number": "B41315",
-            "Project Status": "Completed",
-            "Location": "RICHMOND HILL",
-            "Address": " 9088-9090 Yonge St. ",
-            "# of Units": 257,
-            "# of Terminations": null,
+            "Condo_Project_Name": "Ellie Condominiums",
+            "Account_Number": "B46747",
+            "Project_Status": "Completed",
+            "Location": "NORTH YORK",
+            "Address": "15 Ellerslie Avenue",
+            "#_of_Units": 301,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2015-06-18"
+            "Last_Status_Update": "2025-02-19 00:00:00"
         },
         {
-            "Condo Project Name": "Ellie Condominiums",
-            "Account Number": "B46747",
-            "Project Status": "In Progress",
-            "Location": "NORTH YORK",
-            "Address": " 15 Ellerslie Avenue ",
-            "# of Units": 301,
-            "# of Terminations": null,
+            "Condo_Project_Name": "Grand Genesis",
+            "Account_Number": "B41315",
+            "Project_Status": "Completed",
+            "Location": "RICHMOND HILL",
+            "Address": " 9088-9090 Yonge St. ",
+            "#_of_Units": 257,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2015-06-18 00:00:00"
         }
     ]
 }

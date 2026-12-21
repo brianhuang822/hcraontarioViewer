@@ -1,26 +1,26 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Regency Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 0,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Regency Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "10",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "401 Magnetic Drive",
             "TELEPHONE": "416-661-3155",
             "FAX": "416-661-3525",
             "WEBSITEURL": null,
             "EMAIL": "sonterlancorp@hotmail.com",
-            "SUMM_FREEHOLD": 0,
+            "SUMM_FREEHOLD": 1,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
+            "SUMM_TOTAL": 1,
+            "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -30,41 +30,43 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Sonterlan Corporation",
-            "MEMBEROPERATINGNAME": "Regency Homes",
-            "MEMBERVBNUM": "B26250",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Pringle Creek Developments Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B26376",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Pringle Creek Developments Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B26376",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Sonterlan Corporation",
+            "MemberOperatingName": "Regency Homes",
+            "MemberVBNum": "B26250",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "PRINGLE CREEK",
-            "Account Number": "B26376",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "PRINGLE CREEK",
+            "Account_Number": "B26376",
+            "Project_Status": "Completed",
             "Location": "WHITBY",
             "Address": "Salmon Way",
-            "# of Units": 45,
-            "# of Terminations": null,
+            "#_of_Units": 45,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2000-03-15"
+            "Last_Status_Update": "2000-03-15 00:00:00"
         },
         {
-            "Condo Project Name": "PRINGLE CREEK",
-            "Account Number": "B26376",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "PRINGLE CREEK",
+            "Account_Number": "B26376",
+            "Project_Status": "Completed",
             "Location": "WHITBY",
             "Address": "Garden & Dundas Sts.",
-            "# of Units": 49,
-            "# of Terminations": null,
+            "#_of_Units": 49,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1999-05-10"
+            "Last_Status_Update": "1999-05-10 00:00:00"
         }
     ]
 }

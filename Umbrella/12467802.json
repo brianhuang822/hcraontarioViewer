@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "City Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 143,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "City Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "640",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "1333 Boundary Road",
             "TELEPHONE": "905-723-2815",
             "FAX": "905-723-6218",
             "WEBSITEURL": "mycityhome.ca",
             "EMAIL": "cityhomes@rogers.com",
-            "SUMM_FREEHOLD": 143,
+            "SUMM_FREEHOLD": 64,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 143,
+            "SUMM_TOTAL": 64,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,40 +30,46 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Conlin Village Inc.",
-            "MEMBEROPERATINGNAME": "Conlin Village",
-            "MEMBERVBNUM": "B35434",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "2501338 Ontario Limited",
+            "MemberOperatingName": "City Homes - Enniskillen Estates",
+            "MemberVBNum": "B45627",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "J & R Macinnis Bros. Limited",
-            "MEMBEROPERATINGNAME": "J & R Macinnis Bros.",
-            "MEMBERVBNUM": "B27541",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Glenbourne Estates Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B37800",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "673666 Ontario Limited",
-            "MEMBEROPERATINGNAME": "City Homes",
-            "MEMBERVBNUM": "B4573",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "J & R Macinnis Bros. Limited",
+            "MemberOperatingName": "J & R Macinnis Bros.",
+            "MemberVBNum": "B27541",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2501338 Ontario Limited",
-            "MEMBEROPERATINGNAME": "City Homes - Enniskillen Estates",
-            "MEMBERVBNUM": "B45627",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Conlin Village Inc.",
+            "MemberOperatingName": "Conlin Village",
+            "MemberVBNum": "B35434",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1825284 Ontario Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B43711",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "673666 Ontario Limited",
+            "MemberOperatingName": "City Homes",
+            "MemberVBNum": "B4573",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Glenbourne Estates Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B37800",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "1825284 Ontario Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B43711",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -268,26 +274,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Glen Boorne Estates",
-            "Account Number": "B37800",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Glen Boorne Estates",
+            "Account_Number": "B37800",
+            "Project_Status": "Completed",
             "Location": "OSHAWA",
             "Address": " 1070 Glenbourne Dr. ",
-            "# of Units": 23,
-            "# of Terminations": null,
+            "#_of_Units": 23,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2008-10-08"
+            "Last_Status_Update": "2008-10-08 00:00:00"
         },
         {
-            "Condo Project Name": "CONLIN VILLAGE",
-            "Account Number": "B35434",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "CONLIN VILLAGE",
+            "Account_Number": "B35434",
+            "Project_Status": "Completed",
             "Location": "OSHAWA",
             "Address": " 1101&460 Ormond Dr. ",
-            "# of Units": 83,
-            "# of Terminations": null,
+            "#_of_Units": 83,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2007-04-17"
+            "Last_Status_Update": "2007-04-17 00:00:00"
         }
     ]
 }

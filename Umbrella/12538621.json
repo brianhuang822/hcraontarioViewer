@@ -1,81 +1,96 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Blythwood Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": 584.75,
-            "OUTSTANDINGAMTTAB": 0,
-            "BREACH": 584.75,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 3,
-            "TOTALUNITS": 299,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 22458.67,
+            "UmbrellaName": "Blythwood Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 3,
+            "TotalUnits": "26317",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "43566.66",
             "ADDRESS": "7058 Ridgewood Crescent",
             "TELEPHONE": "905-380-9354",
-            "FAX": "9053586858",
+            "FAX": "905-358-6858",
             "WEBSITEURL": "www.blythwoodhomes.ca",
             "EMAIL": "rmills7@cogeco.ca",
-            "SUMM_FREEHOLD": 299,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 299,
+            "SUMM_FREEHOLD": 263,
+            "SUMM_CONDO": 17,
+            "SUMM_TOTAL": 280,
             "SUMM_CC": 3,
-            "SUMM_MINOR": 3,
-            "SUMM_MINOR_AMT": 22458.67,
+            "SUMM_MINOR": 4,
+            "SUMM_MINOR_AMT": 43566.66,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 22458.67
+            "SUMM_TOTAL_CLAIMS": 43566.66
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Strathmore Communities Corp.",
-            "MEMBEROPERATINGNAME": "Brighton By The Bay",
-            "MEMBERVBNUM": "B24901",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Blythwood Homes Vintages Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47339",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Blythwood Homes Oaks Inc.",
-            "MEMBEROPERATINGNAME": "Blythwood Homes Oaks Inc.",
-            "MEMBERVBNUM": "B47341",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Butlers Creek Estates Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B31694",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Tanbark Trail Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B42344",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Blythwood Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B36309",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Blythwood Homes Vintages Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47339",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Strathmore Communities Corp.",
+            "MemberOperatingName": "Brighton By The Bay",
+            "MemberVBNum": "B24901",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Blythwood Homes Virgil Inc.",
-            "MEMBEROPERATINGNAME": "Blythwood Homes Virgil Inc.",
-            "MEMBERVBNUM": "B62703",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Tanbark Trail Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B42344",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Butlers Creek Estates Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B31694",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Ridgeway Estates Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B36307",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Ridgeway Estates Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B36307",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Blythwood Homes Fonthill Inc.",
+            "MemberOperatingName": "Blythwood Homes Fonthill Inc.",
+            "MemberVBNum": "B63930",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Blythwood Homes Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B36309",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Blythwood Homes Oaks Inc.",
+            "MemberOperatingName": "Blythwood Homes Oaks Inc.",
+            "MemberVBNum": "B47341",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "Blythwood Homes Virgil Inc.",
+            "MemberOperatingName": "Blythwood Homes Virgil Inc.",
+            "MemberVBNum": "B62703",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -346,48 +361,48 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "The Oaks Towns Vacant Land Condominium",
-            "Account Number": "B47341",
-            "Project Status": null,
+            "Condo_Project_Name": "The Oaks at Six Mile Creek",
+            "Account_Number": "B47341",
+            "Project_Status": "Pending",
+            "Location": "RIDGEWAY",
+            "Address": "Butternut Crescent",
+            "#_of_Units": 20,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "The Oaks Towns Vacant Land Condominium",
+            "Account_Number": "B47341",
+            "Project_Status": "Pending",
             "Location": "RIDGEWAY",
             "Address": "  Thunder Bay Rd. & Prospect Point Rd.S. ",
-            "# of Units": 25,
-            "# of Terminations": null,
+            "#_of_Units": 25,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "The Vintages Towns Vacant Land Condominium",
-            "Account Number": "B47339",
-            "Project Status": null,
-            "Location": "ST. DAVIDS",
-            "Address": "  Four Mile Creek Rd. & Line 9 Rd. ",
-            "# of Units": 38,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "The Oaks at Six Mile Creek",
-            "Account Number": "B47341",
-            "Project Status": null,
-            "Location": "RIDGEWAY",
-            "Address": "  Butternut Crescent ",
-            "# of Units": 20,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "The Vintages at Four Mile Creek",
-            "Account Number": "B36309",
-            "Project Status": null,
+            "Condo_Project_Name": "The Vintages at Four Mile Creek",
+            "Account_Number": "B36309",
+            "Project_Status": "Pending",
             "Location": "NIAGARA ON THE LAKE",
             "Address": "4 Mile Creek Rd.",
-            "# of Units": 25,
-            "# of Terminations": null,
+            "#_of_Units": 25,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "The Vintages Towns Vacant Land Condominium",
+            "Account_Number": "B47339",
+            "Project_Status": "Pending",
+            "Location": "ST. DAVIDS",
+            "Address": "Four Mile Creek Rd. & Line 9 Rd.",
+            "#_of_Units": 38,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "J&S Associates Construction",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 0,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
-            "ADDRESS": "28 Meadowvale Rd.",
-            "TELEPHONE": "(416)284-1971",
-            "FAX": "(416)284-0082",
+            "UmbrellaName": "J&S Associates Construction",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "16",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
+            "ADDRESS": "28 Meadowvale Road",
+            "TELEPHONE": "416-284-1971",
+            "FAX": "(416) 284-0082",
             "WEBSITEURL": null,
             "EMAIL": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_FREEHOLD": 1,
+            "SUMM_CONDO": 6,
+            "SUMM_TOTAL": 7,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,30 +30,32 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "1144317 Ontario Limited",
-            "MEMBEROPERATINGNAME": "J & S Associates Construction",
-            "MEMBERVBNUM": "B34194",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Joanne Mizzi",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B24242",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Joanne Mizzi",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B24242",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "1144317 Ontario Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B34194",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "None",
-            "Account Number": "B34194",
-            "Project Status": null,
+            "Condo_Project_Name": "None",
+            "Account_Number": "B34194",
+            "Project_Status": "Pending",
             "Location": "PICKERING",
             "Address": "1741 Fairport Rd.",
-            "# of Units": 9,
-            "# of Terminations": null,
+            "#_of_Units": 9,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ]
 }
