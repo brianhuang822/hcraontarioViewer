@@ -8,6 +8,13 @@ Polite, bounded and resumable replacement for the old infinite-loop scraper.
     python scrape.py --time-budget 300    # stop cleanly after 300 minutes (CI)
     python scrape.py --dry-run            # show what would be fetched
 
+Each run also refreshes a capped batch of inactive builders (expired, revoked, ...), oldest
+first, so their records stay current without one huge run (--inactive-per-run).
+
+Safeguards: a builder list much smaller than the last one is not saved (--allow-shrink to
+override), an empty "recent actions" response doesn't wipe the saved one, and an empty
+summary for a record that had one counts as a failed fetch, so the old data is kept.
+
 Raw responses are stored as returned by the API (field names and all) in
 Builder/<id>.json, Umbrella/<id>.json and PDO/<person id>.json (personal
 convictions of a builder's principals, directors and officers);
@@ -66,6 +73,10 @@ PROBLEM_STATUSES = {"Revoked", "Refused", "Suspended", "Cancelled", "NULL/Tarion
 UMBRELLA = "NULL/UMBRELLA"
 TARION_CONVICTION = "NULL/TarionConviction"
 INACTIVE_UNCHANGING = {"Expired", "Revoked", "Refused", "Cancelled", "Resigned"}
+# The list is refused if it shrinks below these shares of the last saved one.
+LIST_MIN_RATIO = 0.9
+LICENSED_MIN_RATIO = 0.8
+SUMMARY_KEYS = ("builderSummary", "umbrellaSummary")
 
 
 def now_iso():
@@ -166,6 +177,36 @@ def read_json(path, default=None):
         return default
 
 
+def write_json_by_line_if_changed(path, data):
+    """A dict as JSON with one key per line, so git diffs show which entries changed."""
+    text = "{\n" + ",\n".join(json.dumps(k) + ":" + json.dumps(v, separators=(",", ":"), ensure_ascii=False)
+                                for k, v in sorted(data.items())) + "\n}\n"
+    try:
+        with open(path, encoding="utf-8") as f:
+            if f.read() == text:
+                return False
+    except OSError:
+        pass
+    with open(path + ".tmp", "w", encoding="utf-8") as f:
+        f.write(text)
+    os.replace(path + ".tmp", path)
+    return True
+
+
+def list_problems(new_rows, old_rows):
+    """Reasons to distrust a freshly fetched builder list, compared with the saved one."""
+    if not old_rows:
+        return []
+    out = []
+    if len(new_rows) < len(old_rows) * LIST_MIN_RATIO:
+        out.append(f"{len(new_rows)} entities vs {len(old_rows)} last time")
+    lic_new = sum(1 for r in new_rows if is_licensed(r.get("LICENSESTATUS") or ""))
+    lic_old = sum(1 for r in old_rows if is_licensed(r.get("LICENSESTATUS") or ""))
+    if lic_old and lic_new < lic_old * LICENSED_MIN_RATIO:
+        out.append(f"{lic_new} licensed vs {lic_old} last time")
+    return out
+
+
 def write_json_if_changed(path, data, indent=4):
     """Atomic write; skip when unchanged. Returns True if the file changed."""
     text = json.dumps(data, indent=indent, ensure_ascii=False)
@@ -249,14 +290,17 @@ def cached_info(entity_path):
     return status, {k for k, v in data.items() if v}, set(data)
 
 
-def plan_entities(builders, manifest, scope, max_age_days, now=None):
+def plan_entities(builders, manifest, scope, max_age_days, now=None, inactive_max_age_days=None, inactive_cap=0):
     """Return a list of (priority, kind, id, folder, endpoints, stamp_keys) to fetch.
 
     stamp_keys are the manifest keys to set to the fetch time once the job succeeds:
     "<Folder>/<id>" for the record itself and "<Folder>/<id>#pdos" for its people list,
     which is tracked separately so people can be refreshed without refetching everything.
+
+    With scope "priority", inactive builders already cached (priority 4) are refreshed once
+    older than inactive_max_age_days, at most inactive_cap per run, oldest first.
     """
-    jobs = []
+    jobs, backlog = [], []
     for b in builders:
         bid = b["ACCOUNTNUMBER"]
         status = b.get("LICENSESTATUS") or ""
@@ -273,7 +317,10 @@ def plan_entities(builders, manifest, scope, max_age_days, now=None):
         if kind == "builder" and exists:
             prev, had_data, present = cached_info(path)
             changed = prev is not None and prev != status and status != TARION_CONVICTION
-        main_due = changed or is_stale(last, key, max_age_days, now)
+        inactive = (kind == "builder" and exists and not changed and not is_licensed(status)
+                    and status != TARION_CONVICTION)
+        age = inactive_max_age_days if (inactive and scope == "priority" and inactive_max_age_days) else max_age_days
+        main_due = changed or is_stale(last, key, age, now)
 
         # People (principals, directors, officers): wanted for licensed builders, so their
         # links can be checked, and for builders with a serious record, so links *to* them
@@ -319,10 +366,14 @@ def plan_entities(builders, manifest, scope, max_age_days, now=None):
             endpoints.append(PDO_KEY)
             stamps.append(pdo_key)
 
+        job = (prio, kind, bid, folder, endpoints, stamps)
         if scope == "priority" and prio == 4 and not pdo_due:
-            # Unchanged, inactive, already cached: low value for buyers. Use --scope all.
+            # Unchanged, inactive, already cached: lower value for buyers, so a few per run.
+            backlog.append((last or "", job))
             continue
-        jobs.append((prio, kind, bid, folder, endpoints, stamps))
+        jobs.append(job)
+    backlog.sort(key=lambda x: (x[0], x[1][2]))
+    jobs += [job for _, job in backlog[:max(0, inactive_cap)]]
     jobs.sort(key=lambda j: (j[0], j[2]))
     return jobs
 
@@ -367,7 +418,11 @@ def fetch_entity(client, kind, bid, folder, endpoints):
     result = dict(existing)
     for key in endpoints:
         api = {**BUILDER_ENDPOINTS, **UMBRELLA_ENDPOINTS, **UNLICENSED_ENDPOINTS}[key]
-        result[key] = client.get(api, {"id": bid})
+        data = client.get(api, {"id": bid})
+        if key in SUMMARY_KEYS and not data and existing.get(key):
+            # A record doesn't lose its summary; treat it as a glitch and keep what we had.
+            raise RuntimeError(f"{api} {bid}: empty summary where one was cached")
+        result[key] = data
     changed = write_json_if_changed(path, result)
     return changed
 
@@ -437,6 +492,12 @@ def main(argv=None):
     ap.add_argument("--person-max-age-days", type=float, default=90,
                     help="refresh personal-conviction records of licensed builders' people older than this (default 90)")
     ap.add_argument("--no-people", action="store_true", help="skip the personal-conviction pass")
+    ap.add_argument("--inactive-per-run", type=int, default=2500,
+                    help="with --scope priority, refresh at most this many inactive builders per run, oldest first (default 2500)")
+    ap.add_argument("--inactive-max-age-days", type=float, default=180,
+                    help="inactive builders are due once older than this (staggered like --max-age-days; default 180)")
+    ap.add_argument("--allow-shrink", action="store_true",
+                    help="save the builder list even if it is much smaller than the last one")
     ap.add_argument("--rps", type=float, default=5, help="max requests per second (default 5)")
     ap.add_argument("--workers", type=int, default=6)
     ap.add_argument("--limit", type=int, default=0, help="max entities (and max people) this run (0 = no limit)")
@@ -455,16 +516,22 @@ def main(argv=None):
         if not isinstance(rows, list) or len(rows) < 1000:
             sys.exit(f"Builder list looks wrong ({type(rows).__name__}, {len(rows) if hasattr(rows, '__len__') else '?'} rows); aborting")
         rows = dedupe_builder_list(rows)
+        problems = list_problems(rows, read_json(BUILDERS_LIST, []) or [])
+        if problems and not args.allow_shrink:
+            sys.exit("Builder list looks wrong (" + "; ".join(problems) + "); not saved. "
+                     "If HCRA really removed them, rerun with --allow-shrink.")
         write_json_if_changed(BUILDERS_LIST, rows)
         history = read_json(STATUS_HISTORY, {}) or {}
         n = update_status_history(history, rows, now_iso()[:10])
-        write_json_if_changed(STATUS_HISTORY, history, indent=None)
+        write_json_by_line_if_changed(STATUS_HISTORY, history)
         print(f"  {n} licence-status changes since the last list", flush=True)
         manifest["_list"] = now_iso()
         print(f"  {len(rows)} entities", flush=True)
         try:
             recent = client.get("builderRecentCharges")
-            if isinstance(recent, list):
+            if isinstance(recent, list) and not recent and read_json(RECENT_ACTIONS, []):
+                print("  recent actions came back empty; keeping the saved list", flush=True)
+            elif isinstance(recent, list):
                 write_json_if_changed(RECENT_ACTIONS, recent)
                 manifest["_recent"] = now_iso()
         except RuntimeError as e:
@@ -472,7 +539,8 @@ def main(argv=None):
         write_json_if_changed(MANIFEST, manifest, indent=None)
 
     builders = read_json(BUILDERS_LIST, [])
-    jobs = plan_entities(builders, manifest, args.scope, args.max_age_days)
+    jobs = plan_entities(builders, manifest, args.scope, args.max_age_days,
+                         inactive_max_age_days=args.inactive_max_age_days, inactive_cap=args.inactive_per_run)
     if args.limit:
         jobs = jobs[: args.limit]
     calls = sum(len(j[4]) for j in jobs)

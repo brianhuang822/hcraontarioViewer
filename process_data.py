@@ -2,7 +2,8 @@
 """Turn the raw HCRA Ontario Builder Directory cache into the static site's data files.
 
 Outputs (all under docs/data/):
-  index.json       one compact row per builder / related-company group (loaded up front)
+  index.json       meta + one compact row per licensed builder and related-company group (loaded first)
+  index-more.json  the same rows for every other builder (expired, revoked, ...), loaded in the background
   d/NN.json        64 detail shards (contact, licence, convictions, notices, people, ...), lazy-loaded
   p/NN.json        64 people shards: each shared or convicted person's builders and convictions
   recent.json      HCRA's recent regulatory actions feed + observed licence-status changes
@@ -10,10 +11,18 @@ Outputs (all under docs/data/):
   insights.json    province-wide figures for the Insights page
   feed.xml         Atom feed of HCRA actions and serious licence-status changes
 
+History it keeps (repo root, appended only when something changes):
+  rating_history.json  each builder's rating, warranty figures and red flags over time
+  condo_history.json   each condo project's status over time
+
+Before writing anything it compares the new figures with the last build and stops with an
+error if the data looks broken (see sanity_problems); pass --force to override.
+
 The rating is this project's own calculation, NOT an HCRA rating. See METHODOLOGY below,
 which is also rendered on the site.
 """
 
+import argparse
 import json
 import math
 import os
@@ -54,6 +63,7 @@ FLAG_BARRED = 128
 # People flags: shown as red flags but NOT scored (see link_people).
 FLAG_LINKED = 256           # shares a principal/director/officer with a builder that has a serious record
 FLAG_PERSON_CONVICTED = 512  # one of its principals/directors/officers has a personal conviction
+FLAG_PHOENIX = 1024         # first licensed after a builder sharing its people had a serious record
 
 SITE_URL = "https://brianhuang822.github.io/hcraontarioViewer/"
 CONTROL_ROLES = ("Principal", "Director", "Officer")   # sales contacts are not linked
@@ -73,6 +83,22 @@ LINK_OWED_MIN = 10000       # small Tarion balances are not treated as a serious
 LINK_SHOW_MAX = 40          # linked builders listed per profile (the total is always given)
 PERSON_BUILDERS_MAX = 150   # builders listed per person
 SERIOUS_STATUS_RE = re.compile(r"Revoked|Refused|Suspended|NOP|Condition|Appeal|Cancelled")
+BARRED_STATUSES = ("Revoked", "Refused", "Suspended")
+
+# ---- history --------------------------------------------------------------------------------
+RATING_HISTORY = "rating_history.json"
+CONDO_HISTORY = "condo_history.json"
+RATING_MOVE_MIN = 0.25      # a rating move this big is recorded even if the inputs didn't change
+CONDO_UNCHANGED_YEARS = 2   # pending/in-progress projects unchanged this long are pointed out
+MOVERS_MIN_HOMES = 50       # Insights "biggest moves": own record of at least this many homes, then and now
+MOVERS_MIN_DELTA = 0.5
+
+# ---- sanity checks before publishing ------------------------------------------------------------
+# A build is refused when a figure falls this far below the last published build: that is
+# far more likely to be a failed fetch or an API change than a real shift in a week.
+SANITY_MIN_RATIO = {"total": 0.9, "licensed": 0.8, "popHomes": 0.7, "projects": 0.8, "persons": 0.8}
+SANITY_MIN_RATED_SHARE = 0.5     # of licensed builders, once there are enough to judge
+SANITY_RATED_SHARE_DROP = 0.15   # max fall in the rated share vs the last build
 
 STATUS_CAPS = {
     "Revoked": 1.0,
@@ -336,9 +362,8 @@ def link_people(people_of, reasons_of, group_of):
     """For each builder, the other builders it shares people with that have a serious record.
 
     Returns {builder id: [(other id, [reason codes], [person ids], same_group), ...]} sorted
-    most serious first. Builders in the same related-company group are still listed (marked),
-    but only links outside the group set FLAG_LINKED, since a big group's own record already
-    covers its members.
+    with links outside the builder's related-company group first, then most serious first.
+    Same-group links are kept and marked: a group sibling's revocation is still worth knowing.
     """
     builders_of = {}
     for bid, people in people_of.items():
@@ -363,6 +388,151 @@ def link_people(people_of, reasons_of, group_of):
         rows.sort(key=lambda r: (r[3], min(order[c] for c in r[1]), -len(r[2]), r[0]))
         links[bid] = rows
     return links, builders_of
+
+
+def problem_date(codes, charges, nops, insolvency, status_hist):
+    """Earliest date by which a builder's serious record (LINK_FLAG_REASONS) is documented.
+
+    Returns (iso date, kind) or None. kind is "conv" (conviction), "ins" (insolvency),
+    "nop" (HCRA proposal to refuse/revoke/suspend) or "revoked"/"refused"/"suspended" (that
+    status was first seen in HCRA's list on that date; the action itself may be older).
+    Every kind is a date the problem had happened by, which is what an "after" test needs.
+    """
+    found = []
+    codes = set(codes)
+    if codes & {"revoked", "refused", "suspended"}:
+        found += [(n["d"], "nop") for n in nops if n["d"]]
+        found += [(d, st.lower()) for st, d in status_hist if st in BARRED_STATUSES][:1]
+    if "insolvency" in codes:
+        found += [(i["d"], "ins") for i in insolvency if i["d"]]
+    if codes & {"convicted", "unlicensed"}:
+        found += [(c["dd"] or c["cd"], "conv") for c in charges if c["s"] == "convicted" and (c["dd"] or c["cd"])]
+    return min(found) if found else None
+
+
+def phoenix_links(first_licensed, rows, dates):
+    """Other ids among link rows whose serious record is dated before this builder was first licensed."""
+    if not first_licensed:
+        return set()
+    return {other for other, codes, _, _ in rows
+            if any(c in LINK_FLAG_REASONS for c in codes)
+            and dates.get(other) and dates[other][0] < first_licensed}
+
+
+# ---- history ----------------------------------------------------------------------------------
+def rating_snapshot(rating, own, flags):
+    """[rating, homes, conciliations, minor, major, owed, flags] or None for an empty record."""
+    own = own or {}
+    row = [rating, own.get("h", 0), own.get("cc", 0), own.get("mi", 0), own.get("ma", 0),
+           int(round(own.get("owed", 0))), flags]
+    return None if rating is None and not any(row[1:]) else row
+
+
+def update_rating_history(history, snaps, on):
+    """Append [date] + snapshot when an entity's inputs or red flags change, or its rating moves
+    by RATING_MOVE_MIN or more (smaller moves are the Ontario average drifting, not news).
+    A second build on the same date replaces that date's entry. Returns the number of entities updated."""
+    n = 0
+    for eid, snap in snaps.items():
+        hist = history.get(eid)
+        if snap is None and not hist:
+            continue
+        if snap is None:
+            snap = [None, 0, 0, 0, 0, 0, 0]
+        if hist:
+            last = hist[-1]
+            if on < last[0]:
+                continue
+            if last[0] == on:
+                prev = hist[-2] if len(hist) > 1 else None
+                hist.pop()
+                if prev and not _rating_changed(prev[1:], snap):
+                    n += 1
+                    continue
+                hist.append([on] + snap)
+                n += 1
+                continue
+            if not _rating_changed(last[1:], snap):
+                continue
+        history.setdefault(eid, []).append([on] + snap)
+        n += 1
+    return n
+
+
+def _rating_changed(old, new):
+    if old[1:] != new[1:]:
+        return True
+    if (old[0] is None) != (new[0] is None):
+        return True
+    return old[0] is not None and abs(old[0] - new[0]) >= RATING_MOVE_MIN - 1e-9
+
+
+def condo_key(name, addr):
+    return f"{name.strip().lower()}|{addr.strip().lower()}"
+
+
+def update_condo_history(history, statuses, on):
+    """history: {project key: [[status, first seen], ...]}; statuses: {key: status}."""
+    n = 0
+    for key, st in statuses.items():
+        hist = history.setdefault(key, [])
+        if hist and hist[-1][1] > on:
+            continue
+        if not hist or hist[-1][0] != st:
+            if hist and hist[-1][1] == on:
+                hist.pop()
+                if hist and hist[-1][0] == st:
+                    continue
+            hist.append([st, on])
+            n += 1
+    return n
+
+
+def dump_by_line(obj, path):
+    """A dict as JSON with one key per line, so weekly git diffs show what changed. Returns True if written."""
+    text = "{\n" + ",\n".join(json.dumps(k) + ":" + json.dumps(v, separators=(",", ":"), ensure_ascii=False)
+                                for k, v in sorted(obj.items())) + "\n}\n"
+    try:
+        with open(path, encoding="utf-8") as f:
+            if f.read() == text:
+                return False
+    except OSError:
+        pass
+    with open(path + ".tmp", "w", encoding="utf-8") as f:
+        f.write(text)
+    os.replace(path + ".tmp", path)
+    return True
+
+
+# ---- sanity checks ------------------------------------------------------------------------------
+class DataCheckError(Exception):
+    pass
+
+
+def sanity_problems(meta, prev):
+    """Reasons to refuse publishing this build, comparing it with the last published meta."""
+    out = []
+    lic = meta.get("licensed") or 0
+    share = (meta.get("ratedLicensed") or 0) / lic if lic else 0
+    if lic >= 1000 and share < SANITY_MIN_RATED_SHARE:
+        out.append(f"only {share:.0%} of licensed builders are rated (expected at least {SANITY_MIN_RATED_SHARE:.0%})")
+    if not prev:
+        return out
+
+    def get(m, k):
+        return (m.get("people") or {}).get(k) if k == "persons" else m.get(k)
+    for k, ratio in SANITY_MIN_RATIO.items():
+        old, new = get(prev, k), get(meta, k)
+        if old and new is not None and new < old * ratio:
+            out.append(f"{k} fell from {old:,} to {new:,} (more than {1 - ratio:.0%})")
+    plic = prev.get("licensed") or 0
+    if plic and lic:
+        pshare = (prev.get("ratedLicensed") or 0) / plic
+        if share < pshare - SANITY_RATED_SHARE_DROP:
+            out.append(f"rated share of licensed builders fell from {pshare:.0%} to {share:.0%}")
+    if (prev.get("listDate") or "") > (meta.get("listDate") or ""):
+        out.append(f"builder list date went backwards ({prev.get('listDate')} -> {meta.get('listDate')})")
+    return out
 
 
 # ---- rating -----------------------------------------------------------------------------------
@@ -494,7 +664,9 @@ def status_label(st):
 
 
 # ---- main -------------------------------------------------------------------------------------
-def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True):
+def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
+    """Build the site data. Raises DataCheckError (and writes nothing) if the result fails the
+    sanity checks against the last published build, unless force is set."""
     today = today or date.today()
     log = print if verbose else (lambda *a, **k: None)
     builders = load_json(os.path.join(root, "builders.json"), [])
@@ -502,12 +674,13 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True):
     log(f"{len(builders)} entities in builders.json")
 
     # Pass 1: load raw data, extract everything.
-    entities = []
+    entities, seen_ids = [], set()
     umbrella_stats, umbrella_members, member_of = {}, {}, {}
     for row in builders:
         eid = text(row.get("ACCOUNTNUMBER"))
-        if not eid:
+        if not eid or eid in seen_ids:   # old lists repeat a few ids
             continue
+        seen_ids.add(eid)
         status = text(row.get("LICENSESTATUS")) or "Unknown"
         kind = "u" if status == UMBRELLA else "x" if status == TARION_CONVICTION else "b"
         folder = "Umbrella" if kind == "u" else "Builder"
@@ -584,6 +757,33 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True):
         f"{len(links):,} builders share people with a builder that has a serious record")
 
     history = load_json(os.path.join(root, "status_history.json"), {}) or {}
+    list_date = (manifest.get("_list") or LEGACY_FETCH_DATE)[:10]
+
+    # When each builder with a serious record had it on record, for the phoenix-pattern flag.
+    pdates = {}
+    for e in entities:
+        codes = reasons_of.get(e["id"])
+        if codes and any(c in LINK_FLAG_REASONS for c in codes):
+            d = problem_date(codes, e["charges"], e["nops"], e["insolvency"], history.get(e["id"]) or [])
+            if d:
+                pdates[e["id"]] = d
+
+    # Condo project statuses over time (written to disk only if the build passes its checks).
+    condo_hist = load_json(os.path.join(root, CONDO_HISTORY), {}) or {}
+    condo_status = {}
+    for e in sorted(entities, key=lambda e: e["k"] == "u"):
+        for c in e["condos"]:
+            if c["n"]:
+                condo_status.setdefault(condo_key(c["n"], c["addr"]), c["st"])
+    condo_changes = update_condo_history(condo_hist, condo_status, list_date)
+    for e in entities:
+        for c in e["condos"]:
+            h = condo_hist.get(condo_key(c["n"], c["addr"])) if c["n"] else None
+            # HCRA gives no date for pending / in-progress projects: say how long we've seen the status.
+            if h and h[-1][0] == c["st"] and not c["d"] and h[-1][1] < list_date:
+                c["sn"] = h[-1][1]
+    rating_hist = load_json(os.path.join(root, RATING_HISTORY), {}) or {}
+    snaps = {}
 
     # Pass 2: rate, build outputs.
     index, shards = [], [dict() for _ in range(SHARDS)]
@@ -601,6 +801,11 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True):
         people = e.get("people") or {}
         if any(any(c["s"] == "convicted" for c in person_charges.get(pid, [])) for pid in people):
             flags |= FLAG_PERSON_CONVICTED
+        first = iso_date(s.get("HCRA_INITIALLICENSEDATE"))
+        phx = phoenix_links(first, lk, pdates) if e["k"] == "b" else set()
+        if phx:
+            flags |= FLAG_PHOENIX
+        snaps[e["id"]] = rating_snapshot(rating, own, flags)
 
         basis_h = breakdown["h"] if breakdown and "h" in breakdown else (own["h"] if own else 0)
         entry = {"id": e["id"], "k": e["k"], "n": text(row.get("NAME")) or "Unknown", "st": e["st"]}
@@ -626,7 +831,6 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True):
             entry["u"] = uid
             if uname:
                 entry["un"] = uname
-        first = iso_date(s.get("HCRA_INITIALLICENSEDATE"))
         if first:
             entry["y"] = int(first[:4])
         if e["k"] == "u":
@@ -667,13 +871,23 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True):
             detail["pp"] = pp
             detail["pfx"] = e.get("pfx", "")
         if lk:
-            detail["lk"] = [[o, ",".join(codes), [people[p]["n"] for p in pids], int(same)]
+            if phx:   # keep the rows behind the phoenix flag within the shown slice
+                lk = sorted(lk, key=lambda r: r[0] not in phx)
+            # [other id, reason codes, shared names, same group, problem on record by, how dated, before our licence]
+            detail["lk"] = [[o, ",".join(codes), [people[p]["n"] for p in pids], int(same),
+                             *pdates.get(o, ("", "")), int(o in phx)]
                             for o, codes, pids, same in lk[:LINK_SHOW_MAX]]
             detail["lkn"] = len(lk)
         hist = history.get(e["id"]) or []
         if len(hist) > 1:
             detail["sh"] = hist
         shards[shard_of(e["id"])][e["id"]] = detail
+
+    # Ratings and warranty figures over time (written to disk only if the build passes its checks).
+    rating_changes = update_rating_history(rating_hist, snaps, list_date)
+    for eid, hist in rating_hist.items():
+        if len(hist) > 1 and eid in snaps:
+            shards[shard_of(eid)][eid]["rh"] = hist
 
     # Recent regulatory actions feed.
     recent = []
@@ -722,14 +936,16 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True):
 
     # Condo projects ("who built my condo?"). Group-level lists repeat their members' projects,
     # so a project is kept once, under the most specific builder that lists it.
-    projects, seen_proj = [], {}
+    # Row: [name, status, city, address, units, builder id, HCRA status date, terminations,
+    #       status unchanged since at least (this site's observation, when HCRA gives no date)]
+    projects, seen_proj = [], set()
     for e in sorted(entities, key=lambda e: e["k"] == "u"):
         for c in e["condos"]:
-            key = (c["n"].lower(), c["addr"].lower())
+            key = condo_key(c["n"], c["addr"])
             if not c["n"] or key in seen_proj:
                 continue
-            seen_proj[key] = True
-            projects.append([c["n"], c["st"], c["loc"], c["addr"], c["u"], e["id"], c["d"], c["term"]])
+            seen_proj.add(key)
+            projects.append([c["n"], c["st"], c["loc"], c["addr"], c["u"], e["id"], c["d"], c["term"], c.get("sn", "")])
     projects.sort(key=lambda p: p[0].lower())
 
     # Summary stats.
@@ -741,7 +957,7 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True):
         status_counts[b["st"]] = status_counts.get(b["st"], 0) + 1
     meta = {
         "generated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-        "listDate": (manifest.get("_list") or LEGACY_FETCH_DATE)[:10],
+        "listDate": list_date,
         "recentDate": (manifest.get("_recent") or "")[:10],
         "oldestFetch": fetch_dates[0] if fetch_dates else "",
         "total": len(index),
@@ -763,12 +979,30 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True):
                       "oldestFetch": min((e["pfx"] for e in entities if e.get("pfx")), default="")}
     meta["projects"] = len(projects)
     meta["historySince"] = min((h[0][1] for h in history.values() if h), default="")
-    insights = build_insights(index, licensed)
+    meta["ratingHistorySince"] = min((h[0][0] for h in rating_hist.values() if h), default="")
+    meta["condoHistorySince"] = min((h[0][1] for h in condo_hist.values() if h), default="")
+    # Licensed builders and groups load first; everything else follows in the background.
+    first_load = [b for b in index if b["k"] == "u" or b["st"].startswith("Licensed")]
+    later_load = [b for b in index if not (b["k"] == "u" or b["st"].startswith("Licensed"))]
+    meta["more"] = len(later_load)
+    insights = build_insights(index, licensed, rating_hist, list_date)
+
+    # Refuse to publish data that looks broken (a failed fetch, an API change) before writing anything.
+    prev = (load_json(os.path.join(out_dir, "index.json"), {}) or {}).get("meta")
+    problems = sanity_problems(meta, prev)
+    if problems:
+        msg = "Data check failed: " + "; ".join(problems)
+        if not force:
+            raise DataCheckError(msg + ". Nothing was written. If the change is real, rerun with --force.")
+        log("WARNING (--force): " + msg)
 
     os.makedirs(os.path.join(out_dir, "d"), exist_ok=True)
     os.makedirs(os.path.join(out_dir, "p"), exist_ok=True)
     dump = lambda obj, p: open(p, "w", encoding="utf-8").write(json.dumps(obj, separators=(",", ":"), ensure_ascii=False))
-    dump({"meta": meta, "b": index}, os.path.join(out_dir, "index.json"))
+    dump({"meta": meta, "b": first_load}, os.path.join(out_dir, "index.json"))
+    dump({"b": later_load}, os.path.join(out_dir, "index-more.json"))
+    dump_by_line(rating_hist, os.path.join(root, RATING_HISTORY))
+    dump_by_line(condo_hist, os.path.join(root, CONDO_HISTORY))
     for i, sh in enumerate(shards):
         dump(sh, os.path.join(out_dir, "d", f"{i:02d}.json"))
     for i, sh in enumerate(pshards):
@@ -781,16 +1015,20 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True):
         f.write(atom_feed(recent, changes, meta["generated"], names_by_id, today))
 
     size = os.path.getsize(os.path.join(out_dir, "index.json")) / 1e6
-    log(f"Wrote {len(index)} entities ({size:.1f} MB index, {SHARDS} detail shards, {len(recent)} recent actions)")
+    size2 = os.path.getsize(os.path.join(out_dir, "index-more.json")) / 1e6
+    log(f"Wrote {len(index)} entities ({len(first_load):,} in a {size:.1f} MB first-load index, {len(later_load):,} "
+        f"in a {size2:.1f} MB background index), {SHARDS} detail shards, {len(recent)} recent actions")
+    log(f"History: {rating_changes:,} rating records and {condo_changes:,} condo statuses changed as of {list_date}")
     log(f"Licensed builders: {len(licensed)}, rated: {len(rated_licensed)}, median rating {meta['medianLicensed']}")
     lic_flags = {name: sum(1 for b in licensed if b.get("f", 0) & bit)
-                 for name, bit in (("linked", FLAG_LINKED), ("personConvicted", FLAG_PERSON_CONVICTED))}
+                 for name, bit in (("linked", FLAG_LINKED), ("personConvicted", FLAG_PERSON_CONVICTED),
+                                   ("phoenix", FLAG_PHOENIX))}
     log(f"Licensed builders with people flags: {lic_flags}; {len(projects):,} condo projects; "
         f"{len(changes):,} serious status changes observed")
     return meta
 
 
-def build_insights(index, licensed):
+def build_insights(index, licensed, rating_hist=None, list_date=""):
     """Province-wide figures for the Insights page (licensed builders unless noted)."""
     rated = [b for b in licensed if "r" in b]
     bins = [0] * 10   # 0.5-wide bins: [0.5,1.0) ... [4.5,5.0]
@@ -798,7 +1036,8 @@ def build_insights(index, licensed):
         bins[min(9, max(0, int((b["r"] - 0.5) / 0.5 + 1e-9)))] += 1
     flag_names = [("owes", FLAG_OWES), ("conditions", FLAG_CONDITIONS), ("convicted", FLAG_CONVICTED),
                   ("insolvent", FLAG_INSOLVENT), ("condo", FLAG_CONDO_CANCELLED), ("nop", FLAG_NOP),
-                  ("charged", FLAG_CHARGED), ("linked", FLAG_LINKED), ("personConvicted", FLAG_PERSON_CONVICTED)]
+                  ("charged", FLAG_CHARGED), ("linked", FLAG_LINKED), ("personConvicted", FLAG_PERSON_CONVICTED),
+                  ("phoenix", FLAG_PHOENIX)]
     flags = [[name, sum(1 for b in licensed if b.get("f", 0) & bit)] for name, bit in flag_names]
     flags.sort(key=lambda x: -x[1])
     by_city = {}
@@ -819,7 +1058,28 @@ def build_insights(index, licensed):
     flagged = sum(1 for b in licensed if b.get("f", 0) & ~FLAG_BARRED)
     return {"ratingBins": bins, "rated": len(rated), "unrated": len(licensed) - len(rated), "flagged": flagged,
             "flags": flags, "cities": cities[:40], "firstLicensed": sorted(years.items()),
-            "confidence": conf, "groupBasis": sum(1 for b in rated if b.get("g"))}
+            "confidence": conf, "groupBasis": sum(1 for b in rated if b.get("g")),
+            "movers": rating_movers(licensed, rating_hist or {}, list_date)}
+
+
+def rating_movers(licensed, rating_hist, list_date, top=10):
+    """How licensed builders' ratings moved since the earliest snapshot, judged only on their own
+    record of MOVERS_MIN_HOMES+ homes both then and now (so small samples don't dominate)."""
+    since = min((h[0][0] for h in rating_hist.values() if h), default="")
+    if not since or since >= list_date:
+        return None
+    rows = []
+    for b in licensed:
+        h = rating_hist.get(b["id"])
+        if not h or h[0][0] != since or h[0][1] is None or b.get("r") is None or b.get("g"):
+            continue
+        if h[0][2] < MOVERS_MIN_HOMES or b["h"] < MOVERS_MIN_HOMES:
+            continue
+        rows.append([b["id"], h[0][1], b["r"], h[0][2], b["h"]])
+    up = sorted((r for r in rows if r[2] - r[1] >= MOVERS_MIN_DELTA), key=lambda r: (r[1] - r[2], -r[4], r[0]))
+    down = sorted((r for r in rows if r[1] - r[2] >= MOVERS_MIN_DELTA), key=lambda r: (r[2] - r[1], -r[4], r[0]))
+    return {"since": since, "n": len(rows), "up": len(up), "down": len(down), "minDelta": MOVERS_MIN_DELTA,
+            "minHomes": MOVERS_MIN_HOMES, "topUp": up[:top], "topDown": down[:top]}
 
 
 def _xml(s):
@@ -872,6 +1132,18 @@ def atom_feed(recent, changes, generated, names_by_id, today, days=120):
     return "\n".join(out) + "\n"
 
 
+def main(argv=None):
+    ap = argparse.ArgumentParser(description="Build docs/data from the raw HCRA cache.")
+    ap.add_argument("--force", action="store_true",
+                    help="publish even if the data checks fail (e.g. HCRA really did delist many builders)")
+    args = ap.parse_args(argv)
+    try:
+        build(force=args.force)
+    except DataCheckError as e:
+        print(f"ERROR: {e}", file=sys.stderr)
+        return 2
+    return 0
+
+
 if __name__ == "__main__":
-    build()
-    sys.exit(0)
+    sys.exit(main())

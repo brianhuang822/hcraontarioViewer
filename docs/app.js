@@ -1,5 +1,6 @@
 /* Ontario Builder Lookup – unofficial viewer for HCRA Ontario Builder Directory data.
-   No dependencies. Data: data/index.json (all rows), data/d/NN.json (lazy detail shards),
+   No dependencies. Data: data/index.json (meta + licensed builders and groups, loaded first),
+   data/index-more.json (every other builder, loaded in the background), data/d/NN.json (lazy detail shards),
    data/p/NN.json (lazy people shards), data/recent.json (HCRA actions + status changes),
    data/projects.json (condo projects), data/insights.json (province-wide figures). */
 'use strict';
@@ -9,7 +10,7 @@ const PAGE = 40;
 const OBD = 'https://obd.hcraontario.ca';
 
 const F = { CONVICTED: 1, CHARGED: 2, CONDITIONS: 4, NOP: 8, INSOLVENT: 16, OWES: 32, CONDO: 64, BARRED: 128,
-  LINKED: 256, PCONV: 512 };
+  LINKED: 256, PCONV: 512, PHOENIX: 1024 };
 // [bit, chip label, severity, icon, filter key, longer description]
 const FLAG_INFO = [
   [F.NOP, 'HCRA proposal', 'bad', '⚑', 'nop', 'HCRA has proposed to refuse, revoke or suspend the licence'],
@@ -21,7 +22,14 @@ const FLAG_INFO = [
   [F.OWES, 'Owes Tarion', 'warn', '⚑', 'owes', 'Owes Tarion for warranty claims it paid'],
   [F.CONDO, 'Cancelled condo', 'warn', '⚑', 'condo', 'Cancelled condo project(s)'],
   [F.LINKED, 'Linked to problem builder', 'warn', '⚭', 'linked', 'Shares a principal, director or officer with a builder that was revoked, refused, suspended, convicted or insolvent'],
+  [F.PHOENIX, 'Licensed after a linked problem', 'warn', '↺', 'phoenix', 'First licensed after a builder sharing one of its principals, directors or officers was revoked, refused, suspended, convicted or insolvent (a "phoenix" pattern; it can be legitimate)'],
 ];
+// How the date of a linked builder's record was established (see problem_date in process_data.py).
+// Status dates are when this site first saw the status in HCRA's list, so the action may be older.
+const PROBLEM_KIND = {
+  conv: 'conviction dated', ins: 'insolvency dated', nop: 'HCRA proposal dated',
+  revoked: "on HCRA's list by", refused: "on HCRA's list by", suspended: "on HCRA's list by",
+};
 const SCORED = F.CONVICTED | F.CHARGED | F.CONDITIONS | F.NOP | F.INSOLVENT | F.OWES | F.CONDO | F.BARRED;
 const LINK_REASONS = {
   revoked: 'licence revoked', refused: 'licence refused', suspended: 'licence suspended',
@@ -62,9 +70,11 @@ const state = {
   all: [], byId: new Map(), filtered: [], shown: 0, meta: null, fuzzy: false,
   f: { ...DEFAULTS }, selected: null, lastFocus: null,
   shards: new Map(), pshards: new Map(), recent: null, projects: null, insights: null,
+  moreLoaded: false, moreReady: null, moreError: '', partial: false,
   pins: loadPins(), watch: loadWatch(),
 };
 const MAX_PINS = 4;
+const STALE_DAYS = 14;   // the refresh is weekly; two missed runs is worth a warning
 
 function loadPins() {
   try {
@@ -208,17 +218,42 @@ function fuzzyMatch(b, tokens) {
 }
 
 // ---------- data ----------
+// Licensed builders and groups come first (small, what most visitors need); every other builder
+// follows in the background. Anything that needs a full list waits on state.moreReady.
+function ingest(rows) {
+  for (const b of rows) {
+    if (state.byId.has(b.id)) continue;
+    b._s = ' ' + normText([b.n, b.op, b.aka, b.c, b.un, b.id].filter(Boolean).join(' | ')) + ' ';
+    b._fc = popcount((b.f || 0) & ~F.BARRED);
+    state.byId.set(b.id, b);
+    state.all.push(b);
+  }
+}
 async function loadIndex() {
   const resp = await fetch('data/index.json');
   if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
   const data = await resp.json();
   state.meta = data.meta;
-  state.all = data.b;
-  for (const b of state.all) {
-    b._s = ' ' + normText([b.n, b.op, b.aka, b.c, b.un, b.id].filter(Boolean).join(' | ')) + ' ';
-    b._fc = popcount((b.f || 0) & ~F.BARRED);
-    state.byId.set(b.id, b);
+  ingest(data.b);
+  state.moreLoaded = !data.meta.more;
+  state.moreReady = state.moreLoaded ? Promise.resolve() : loadMore();
+}
+async function loadMore() {
+  try {
+    const r = await fetch('data/index-more.json');
+    if (!r.ok) throw new Error(`HTTP ${r.status}`);
+    ingest((await r.json()).b);
+  } catch (e) {
+    state.moreError = e.message || 'network error';
   }
+  state.moreLoaded = true;
+}
+// Would the current filters show builders that haven't loaded yet?
+function needsMore(f) {
+  if (state.moreLoaded) return false;
+  if (!['licensed', 'watch', 'groups'].includes(f.st)) return true;
+  const qid = f.q.trim().toUpperCase();
+  return /^[A-Z]?\d{3,}$/.test(qid) && !state.byId.has(qid);
 }
 function loadShard(n) {
   if (!state.shards.has(n)) {
@@ -312,6 +347,7 @@ function applyFilters() {
   sortList(out, f.sort);
   state.filtered = out;
   state.shown = 0;
+  state.partial = needsMore(f);
   renderList(true);
 }
 const byName = (a, b) => a.n.localeCompare(b.n, 'en-CA', { sensitivity: 'base' });
@@ -358,9 +394,10 @@ function renderList(reset) {
   const total = state.filtered.length;
   if (reset) list.innerHTML = '';
   if (!total) {
-    list.innerHTML = `<p class="skeleton">No builders match. Try a different spelling, set Status to "All", or clear the filters.
+    list.innerHTML = state.partial ? '<p class="skeleton">Loading the rest of the builder list…</p>'
+      : `<p class="skeleton">No builders match. Try a different spelling, set Status to "All", or clear the filters.
       Looking for a condo building? Try <a href="#/condos">Condo projects</a>.</p>`;
-    $('#count').textContent = '0 builders';
+    $('#count').textContent = state.partial ? 'Loading…' : '0 builders';
     $('#more').hidden = true;
     return;
   }
@@ -368,7 +405,9 @@ function renderList(reset) {
   list.insertAdjacentHTML('beforeend', slice.map(cardHtml).join(''));
   state.shown += slice.length;
   $('#count').textContent = (state.fuzzy ? 'No exact matches. Close spellings: ' : '') +
-    `${fmtN(total)} builder${total === 1 ? '' : 's'}` + (state.shown < total ? ` · showing ${fmtN(state.shown)}` : '');
+    `${fmtN(total)} builder${total === 1 ? '' : 's'}` + (state.shown < total ? ` · showing ${fmtN(state.shown)}` : '') +
+    (state.partial ? ' · loading inactive builders…' : '') +
+    (state.moreError && !['licensed', 'watch', 'groups'].includes(state.f.st) ? ` · couldn't load inactive builders (${state.moreError})` : '');
   $('#more').hidden = state.shown >= total;
 }
 
@@ -376,6 +415,14 @@ function renderList(reset) {
 function openDetail(id, { focus = true } = {}) {
   const b = state.byId.get(id);
   const panel = $('#detail');
+  if (!b && !state.moreLoaded) {   // probably an inactive builder that hasn't loaded yet
+    state.selected = id;
+    panel.hidden = false;
+    $('#layout').classList.add('with-detail');
+    panel.innerHTML = `<div class="d-head"><h2 id="dTitle" tabindex="-1">Loading…</h2><button class="d-close" type="button" aria-label="Close">✕</button></div>`;
+    state.moreReady.then(() => { if (state.selected === id) { state.selected = null; openDetail(id, { focus }); } });
+    return;
+  }
   if (!b) {
     state.selected = id; // so closing / navigating away clears the "not found" panel
     panel.hidden = false;
@@ -400,7 +447,8 @@ function openDetail(id, { focus = true } = {}) {
   panel.scrollTop = 0;
   if (focus) $('#dTitle').focus({ preventScroll: true });
   document.title = `${b.n} – Ontario Builder Lookup (unofficial)`;
-  loadDetail(id).then(d => {
+  // Linked builders and group members are named from the full list, so wait for it too.
+  Promise.all([loadDetail(id), state.moreReady]).then(([d]) => {
     if (state.selected !== id) return;
     $('#dBody').innerHTML = detailBody(b, d);
   }).catch(err => {
@@ -502,6 +550,12 @@ function explain(b, d) {
   }
   if (b.r == null && sb.adj && sb.adj.length) parts.push(`Red flags: ${sb.adj.map(a => a[0]).join('; ')}.`);
   if ((b.f || 0) & F.LINKED) parts.push(`Shares people with ${fmtN(d.lkn || 0)} builder${d.lkn === 1 ? '' : 's'} that had a serious regulatory record (see People links; not scored).`);
+  if ((b.f || 0) & F.PHOENIX) {
+    const hits = (d.lk || []).filter(r => r[6]);
+    const first = (d.lic || {}).first;
+    const earliest = hits.map(r => r[4]).sort()[0];
+    parts.push(`First licensed${first ? ' ' + fmtDate(first) : ''}, after ${hits.length === 1 ? 'a builder sharing its people' : `${hits.length} builders sharing its people`} already had a serious record on file${earliest ? ` (${hits.length === 1 ? '' : 'the first '}by ${fmtDate(earliest)}; not scored)` : ' (not scored)'}.`);
+  }
   if ((b.f || 0) & F.PCONV) parts.push('A current principal, director or officer has a personal conviction on HCRA\'s record (not scored).');
   if (!((b.f || 0) & ~F.BARRED) && b.r != null) parts.push('No red flags on HCRA\'s record.');
   return parts.map(esc).join(' ');
@@ -546,6 +600,26 @@ function warrantyTable(b, d) {
   return html + `</dl>${groupNote}</section>`;
 }
 
+// Snapshots saved by the weekly refresh whenever the record changed (rating_history.json).
+function historySection(b, d) {
+  if (!d.rh || d.rh.length < 2) return '';
+  const flagNames = f => FLAG_INFO.filter(([bit]) => f & bit).map(([, l]) => l);
+  const rows = d.rh.slice().reverse().map(([on, r, h, cc, mi, ma, owed, f], i, arr) => {
+    const prev = arr[i + 1];
+    const delta = prev && r != null && prev[1] != null ? r - prev[1] : 0;
+    const move = Math.abs(delta) >= 0.05 ? ` <span class="muted">(${delta > 0 ? '+' : '−'}${Math.abs(delta).toFixed(1)})</span>` : '';
+    const fl = flagNames(f || 0);
+    return `<tr><td>${esc(fmtDate(on))}</td><td class="num">${r != null ? r.toFixed(1) + move : 'NR'}</td><td class="num">${fmtN(h)}</td>
+      <td class="num">${fmtN(cc)}</td><td class="num">${fmtN(mi)}</td><td class="num">${fmtN(ma)}</td><td class="num">${owed ? money.format(owed) : '–'}</td>
+      <td>${fl.length ? `<span class="muted">${esc(fl.join(', '))}</span>` : '–'}</td></tr>`;
+  }).join('');
+  return `<section class="d-sec" aria-labelledby="hHist"><h3 id="hHist">Record over time</h3><div class="table-wrap" tabindex="0" role="region" aria-label="Record over time, table (scrolls sideways)"><table class="tbl compact hist">
+    <thead><tr><th scope="col">As of</th><th scope="col" class="num">Rating</th><th scope="col" class="num">Homes</th><th scope="col" class="num">Concil.</th>
+      <th scope="col" class="num">Minor</th><th scope="col" class="num">Major</th><th scope="col" class="num">Owed Tarion</th><th scope="col">Red flags</th></tr></thead>
+    <tbody>${rows}</tbody></table></div>
+    <p class="fetch-note">Copies this site saved when the record changed (company's own figures; the rating may use its group's). The ${esc(fmtDate(d.rh[0][0]))} copy uses today's rating method on the figures as they were then, against that time's Ontario average.</p></section>`;
+}
+
 function listSection(title, items, fn, extra = '') {
   if (!items || !items.length) return '';
   return `<section class="d-sec"><h3>${title} (${items.length})</h3>${extra}${items.map(fn).join('')}</section>`;
@@ -576,6 +650,7 @@ function detailBody(b, d) {
   }
 
   html += warrantyTable(b, d);
+  html += historySection(b, d);
 
   if (d.condos && d.condos.length) {
     html += `<section class="d-sec"><h3>Condo projects (${d.condos.length})</h3><div class="table-wrap"><table class="tbl compact">
@@ -584,7 +659,7 @@ function detailBody(b, d) {
         const cancelled = /cancel/i.test(c.st);
         return `<tr${cancelled ? ' class="hl"' : ''}><td><b>${esc(c.n)}</b><div class="muted">${esc([c.addr, c.loc].filter(Boolean).join(', '))}</div>
           ${c.why ? `<div class="muted">Reason: ${esc(c.why)}</div>` : ''}</td>
-          <td>${esc(c.st || '–')}${c.d ? `<div class="muted">${esc(fmtDate(c.d))}</div>` : ''}</td>
+          <td>${esc(c.st || '–')}${c.d ? `<div class="muted">${esc(fmtDate(c.d))}</div>` : c.sn ? `<div class="muted">unchanged since at least ${esc(fmtDate(c.sn))}</div>` : ''}</td>
           <td class="num">${c.u ? fmtN(c.u) : ''}</td><td class="num">${c.term ? fmtN(c.term) : ''}</td></tr>`;
       }).join('') + `</tbody></table></div></section>`;
   }
@@ -628,9 +703,10 @@ function builderLink(id) {
 }
 function linkedSection(b, d) {
   if (!d.lk || !d.lk.length) return '';
-  const rows = d.lk.map(([id, codes, via, same]) => `<div class="item">
-      <div>${builderLink(id)}${same ? ' <span class="tag-mini" title="Both companies are in the same related-company group">same group</span>' : ''}</div>
-      <div class="muted">${codes.split(',').map(c => esc(LINK_REASONS[c] || c)).join(' · ')}</div>
+  const first = (d.lic || {}).first;
+  const rows = d.lk.map(([id, codes, via, same, pd, pk, hit]) => `<div class="item">
+      <div>${builderLink(id)}${same ? ' <span class="tag-mini" title="Both companies are in the same related-company group">same group</span>' : ''}${hit ? ` <span class="tag-mini warn" title="This record was on file before ${esc(b.n)} was first licensed${first ? ' on ' + esc(fmtDate(first)) : ''}">before this builder was licensed</span>` : ''}</div>
+      <div class="muted">${codes.split(',').map(c => esc(LINK_REASONS[c] || c)).join(' · ')}${pd ? ` · ${esc(PROBLEM_KIND[pk] || 'dated')} ${esc(fmtDate(pd))}` : ''}</div>
       <div class="muted">Shared: ${via.map(esc).join(', ')}</div></div>`).join('');
   const more = d.lkn > d.lk.length ? `<p class="fetch-note">Showing the ${d.lk.length} most serious of ${fmtN(d.lkn)}.</p>` : '';
   return `<section class="d-sec" aria-labelledby="hLinked"><h3 id="hLinked">People links: builders with a serious record (${fmtN(d.lkn)})</h3>
@@ -762,7 +838,8 @@ function watchChanges(id) {
   return out;
 }
 function changedWatchIds() {
-  return state.meta ? Object.keys(state.watch).filter(id => watchChanges(id).length) : [];
+  // Until the full list is in, a watched inactive builder would look "gone".
+  return state.meta && state.moreLoaded ? Object.keys(state.watch).filter(id => watchChanges(id).length) : [];
 }
 function renderWatchBadge() {
   const n = changedWatchIds().length;
@@ -820,29 +897,38 @@ async function showCondos() {
     }
     const counts = new Map();
     for (const p of state.projects) counts.set(p[1] || 'Unknown', (counts.get(p[1] || 'Unknown') || 0) + 1);
+    const still = state.projects.filter(condoUnchanged).length;
     $('#condoStatus').innerHTML = '<option value="">Any status</option>' +
-      [...counts].sort((a, b) => b[1] - a[1]).map(([st, n]) => `<option value="${esc(st)}">${esc(st)} (${fmtN(n)})</option>`).join('');
+      [...counts].sort((a, b) => b[1] - a[1]).map(([st, n]) => `<option value="${esc(st)}">${esc(st)} (${fmtN(n)})</option>`).join('') +
+      (still ? `<option value="__still">Pending or in progress, no change in ${CONDO_STILL_YEARS}+ years (${fmtN(still)})</option>` : '');
     $('#condoIntro').textContent = `${fmtN(state.projects.length)} condo projects HCRA lists against a builder or related-company group. Search a building name, street or city to see who built it.`;
   }
   renderCondos(true);
+}
+// HCRA gives no date for pending / in-progress projects; p[8] is when this site first saw the current status.
+const CONDO_STILL_YEARS = 2;
+function condoUnchanged(p) {
+  if (!p[8] || !/^(Pending|In Progress)/.test(p[1] || '')) return false;
+  const [y, m, d] = state.meta.listDate.split('-');
+  return p[8] <= `${+y - CONDO_STILL_YEARS}-${m}-${d}`;
 }
 function renderCondos(reset) {
   if (!state.projects) return;
   if (reset) {
     const toks = queryTokens($('#condoQ').value);
     const st = $('#condoStatus').value;
-    condoRows = state.projects.filter(p => (!st || (p[1] || 'Unknown') === st) &&
+    condoRows = state.projects.filter(p => (!st || (st === '__still' ? condoUnchanged(p) : (p[1] || 'Unknown') === st)) &&
       toks.every(t => p._s.includes(' ' + t) || (t.length > 3 && p._s.includes(t))));
     condoShown = 0;
     $('#condoTbl tbody').innerHTML = '';
   }
   const slice = condoRows.slice(condoShown, condoShown + CONDO_PAGE);
   $('#condoTbl tbody').insertAdjacentHTML('beforeend', slice.map(p => {
-    const [name, st, city, addr, units, bid, d, term] = p;
+    const [name, st, city, addr, units, bid, d, term, since] = p;
     const b = state.byId.get(bid);
     const cancelled = /cancel/i.test(st);
     return `<tr${cancelled ? ' class="hl"' : ''}><td><b>${esc(name)}</b><div class="muted">${esc([addr, city].filter(Boolean).join(', '))}</div></td>
-      <td>${esc(st || '–')}${d ? `<div class="muted">${esc(fmtDate(d))}</div>` : ''}</td>
+      <td>${esc(st || '–')}${d ? `<div class="muted">${esc(fmtDate(d))}</div>` : since ? `<div class="muted">unchanged since at least ${esc(fmtDate(since))}</div>` : ''}</td>
       <td class="num">${units ? fmtN(units) : ''}${term ? `<div class="muted">${fmtN(term)} terminated</div>` : ''}</td>
       <td>${b ? `<button type="button" class="linkish" data-open="${esc(bid)}">${esc(b.n)}</button><div class="meta">${badge(b.st)}<span>${b.r != null ? b.r.toFixed(1) + '/5' : 'Not rated'}</span></div>` : esc(bid)}</td></tr>`;
   }).join(''));
@@ -887,8 +973,21 @@ function barChart({ id, title, rows, fmtLabel = x => x, horizontal = false, note
     <details class="as-table"><summary>Show as table</summary><table class="tbl compact"><tbody>${tableRows}</tbody></table></details></figure>`;
 }
 const FLAG_NAMES = { owes: 'Owes Tarion', conditions: 'Licence conditions', convicted: 'Convicted', insolvent: 'Insolvency',
-  condo: 'Cancelled condo', nop: 'HCRA proposal pending', charged: 'Open charges', linked: 'Linked to problem builder', personConvicted: 'Director/officer convicted' };
-const FLAG_FILTER = { owes: 'owes', conditions: 'conditions', convicted: 'convicted', insolvent: 'insolvent', condo: 'condo', nop: 'nop', charged: 'charged', linked: 'linked', personConvicted: 'pconv' };
+  condo: 'Cancelled condo', nop: 'HCRA proposal pending', charged: 'Open charges', linked: 'Linked to problem builder', personConvicted: 'Director/officer convicted',
+  phoenix: 'Licensed after a linked problem' };
+const FLAG_FILTER = { owes: 'owes', conditions: 'conditions', convicted: 'convicted', insolvent: 'insolvent', condo: 'condo', nop: 'nop', charged: 'charged', linked: 'linked', personConvicted: 'pconv', phoenix: 'phoenix' };
+function moversHtml(mv) {
+  if (!mv || !mv.n) return '';
+  const table = (title, rows) => `<figure class="chart"><figcaption><b>${esc(title)}</b></figcaption>
+    <div class="table-wrap"><table class="tbl compact"><thead><tr><th scope="col">Builder</th><th scope="col" class="num">${esc(fmtDate(mv.since))}</th><th scope="col" class="num">Now</th><th scope="col" class="num">Homes now</th></tr></thead><tbody>` +
+    (rows.map(([id, r0, r1, , h1]) => `<tr><td>${state.byId.has(id) ? `<button type="button" class="linkish" data-open="${esc(id)}">${esc(nameOf(id))}</button>` : esc(id)}</td>
+      <td class="num">${r0.toFixed(1)}</td><td class="num"><b>${r1.toFixed(1)}</b></td><td class="num">${fmtN(h1)}</td></tr>`).join('') || '<tr><td colspan="4" class="muted">None</td></tr>') +
+    `</tbody></table></div></figure>`;
+  return `<h3>Biggest rating moves since ${esc(fmtDate(mv.since))}</h3>
+    <p class="muted">Of ${fmtN(mv.n)} licensed builders rated on their own record of ${fmtN(mv.minHomes)}+ homes both then and now, <b>${fmtN(mv.up)}</b> rose and <b>${fmtN(mv.down)}</b> fell by ${mv.minDelta.toFixed(1)} points or more.
+      Each rating is relative to the Ontario average at the time, and convictions older than 10 years count for less, so a rating can move without new claims.</p>
+    <div class="chart-grid">${table('Improved most', mv.topUp)}${table('Worsened most', mv.topDown)}</div>`;
+}
 function insightsHtml(i) {
   const bins = i.ratingBins.map((n, k) => [`${(0.5 + k * 0.5).toFixed(1)}${k === 9 ? '–5.0' : '–' + (0.9 + k * 0.5).toFixed(1)}`, n]);
   const years = i.firstLicensed.filter(([y]) => y >= 2000);
@@ -904,6 +1003,7 @@ function insightsHtml(i) {
   html += barChart({ id: 'chFlags', title: 'Red flags among licensed builders', rows: i.flags.map(([k, v]) => [k, v]), fmtLabel: k => FLAG_NAMES[k] || k, horizontal: true, onClick: 'flag',
     note: 'Select a bar to list those builders.' });
   html += `</div>`;
+  html += moversHtml(i.movers);
   html += barChart({ id: 'chYears', title: 'Builders by year first registered or licensed (all statuses)', rows: years, fmtLabel: y => String(y),
     note: 'Includes builders that are no longer licensed.' });
   html += `<h3>Cities with the most licensed builders</h3>
@@ -979,6 +1079,7 @@ async function compareTable(pins) {
     ['Charges / convictions', (b, d) => `${fmtN((d.charges || []).filter(c => c.s === 'charged').length)} / ${fmtN((d.charges || []).filter(c => c.s === 'convicted').length)}`],
     ['Cancelled condo projects', (b, d) => fmtN((d.condos || []).filter(c => /cancel/i.test(c.st)).length)],
     ['Linked builders with a serious record', (b, d) => (d.lkn ? `${fmtN(d.lkn)} <span class="muted">(not scored)</span>` : '0')],
+    ['Licensed after a linked problem', (b) => ((b.f || 0) & F.PHOENIX ? 'Yes <span class="muted">(not scored)</span>' : 'No')],
     ['People with personal convictions', (b, d) => fmtN((d.pp || []).filter(p => p[4]).length)],
     ['First licensed', (b, d) => esc(fmtDate((d.lic || {}).first) || '–')],
     ['Licence expiry', (b, d) => esc(fmtDate((d.lic || {}).exp) || '–')],
@@ -1044,17 +1145,25 @@ function route() {
       if (tabs.scrollWidth > tabs.clientWidth) tabs.scrollLeft = Math.max(0, a.offsetLeft - tabs.offsetLeft - 16);
     } else a.removeAttribute('aria-current');
   }
-  if (view === 'recent') showRecent();
-  if (view === 'condos') showCondos();
-  if (view === 'watch') renderWatch();
+  // These views name builders of any status, so they wait for the full list.
+  const whenComplete = (placeholder, fn) => {
+    if (state.moreLoaded) return fn();
+    placeholder();
+    state.moreReady.then(() => { if (currentView() === view) fn(); });
+  };
+  if (view === 'recent') whenComplete(() => { if (!state.recent) $('#recentTbl tbody').innerHTML = '<tr><td colspan="5" class="skeleton">Loading…</td></tr>'; }, showRecent);
+  if (view === 'condos') whenComplete(() => { if (!state.projects) $('#condoTbl tbody').innerHTML = '<tr><td colspan="4" class="skeleton">Loading condo projects…</td></tr>'; }, showCondos);
+  if (view === 'watch') whenComplete(() => { $('#watchBody').innerHTML = '<p class="skeleton">Loading…</p>'; }, renderWatch);
   if (view === 'insights') showInsights();
   if (view === 'compare') {
-    const ids = (h.match(/^#\/compare\/(.+)$/) || [])[1];
-    if (ids) {
-      state.pins = decodeURIComponent(ids).split(',').filter(id => state.byId.has(id)).slice(0, MAX_PINS);
-      savePins();
-    }
-    renderCompare();
+    whenComplete(() => { $('#compareBody').innerHTML = '<p class="skeleton">Loading…</p>'; }, () => {
+      const ids = (h.match(/^#\/compare\/(.+)$/) || [])[1];
+      if (ids) {
+        state.pins = decodeURIComponent(ids).split(',').filter(id => state.byId.has(id)).slice(0, MAX_PINS);
+        savePins();
+      }
+      renderCompare();
+    });
   }
   const m = h.match(/^#\/b\/(.+)$/);
   if (m) {
@@ -1088,6 +1197,14 @@ function fillMeta() {
   if (m.oldestFetch) $('#oldestFetch').textContent = `as long ago as ${fmtDate(m.oldestFetch)}`;
   $('#genInfo').textContent = `Site data generated ${fmtDate(m.generated.slice(0, 10))} from ${fmtN(m.total)} HCRA directory entries. Ontario averages are from ${fmtN(m.popHomes)} homes under warranty with currently licensed builders.`;
   $('#footDates').textContent = `Builder list as of ${fmtDate(m.listDate)}.`;
+  // The weekly refresh refuses to publish broken data, so a failure shows up as old data: say so.
+  const [ly, lm, ld] = m.listDate.split('-').map(Number);
+  const age = Math.floor((Date.now() - new Date(ly, lm - 1, ld).getTime()) / 86400000);
+  if (age > STALE_DAYS) {
+    const note = $('#staleNotice');
+    note.innerHTML = `<b>This data is ${fmtN(age)} days old</b> (HCRA's list as of ${esc(fmtDate(m.listDate))}). The weekly refresh may have stopped, so licence statuses here could be out of date. Check the <a href="${OBD}/" target="_blank" rel="noopener">official HCRA directory</a> before relying on them.`;
+    note.hidden = false;
+  }
   if (m.people) {
     $('#peopleStats').textContent = `HCRA lists ${fmtN(m.people.persons)} principals, directors and officers; ${fmtN(m.people.shared)} of them are listed at two or more builders.`;
   }
@@ -1201,7 +1318,10 @@ async function init() {
   applyFilters();
   route();
   renderTray();
-  renderWatchBadge();
+  state.moreReady.then(() => {
+    if (state.partial || state.moreError) applyFilters();
+    renderWatchBadge();
+  });
 }
 
 init();
