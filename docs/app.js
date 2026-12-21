@@ -287,6 +287,7 @@ function openDetail(id, { focus = true } = {}) {
   const b = state.byId.get(id);
   const panel = $('#detail');
   if (!b) {
+    state.selected = id; // so closing / navigating away clears the "not found" panel
     panel.hidden = false;
     $('#layout').classList.add('with-detail');
     panel.innerHTML = `<div class="d-head"><h2 id="dTitle" tabindex="-1">Not found</h2><button class="d-close" type="button" aria-label="Close">✕</button></div>
