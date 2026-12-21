@@ -1,26 +1,26 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "JD Development Group",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 151,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "JD Development Group",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 2,
+            "TotalUnits": "0504",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "7100 Woodbine Avenue",
             "TELEPHONE": "905-479-9898",
             "FAX": null,
             "WEBSITEURL": "https://www.jddevelopment.ca",
             "EMAIL": "info@jddevelopment.ca",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 151,
-            "SUMM_TOTAL": 151,
-            "SUMM_CC": 1,
+            "SUMM_CONDO": 504,
+            "SUMM_TOTAL": 504,
+            "SUMM_CC": 2,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -30,46 +30,60 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Lakeside Terrace Ltd.",
-            "MEMBEROPERATINGNAME": "Lakevu Condos",
-            "MEMBERVBNUM": "B46309",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Marydale Property Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B64127",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "45 Agnes GP Corp.",
-            "MEMBEROPERATINGNAME": "45 Agnes GP Corp.",
-            "MEMBERVBNUM": "B60443",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "45 Agnes GP Corp.",
+            "MemberOperatingName": "45 Agnes GP Corp.",
+            "MemberVBNum": "B60443",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2404099 Ontario Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B60347",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "JD Builders Inc.",
+            "MemberOperatingName": "JD Builders Inc.",
+            "MemberVBNum": "B60329",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "JD Builders Inc.",
-            "MEMBEROPERATINGNAME": "JD Builders Inc.",
-            "MEMBERVBNUM": "B60329",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "52 Lakeside Terrace Ltd.",
+            "MemberOperatingName": "52 Lakeside Terrace Ltd.",
+            "MemberVBNum": "B61588",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "JD (Palace Street) Inc.",
-            "MEMBEROPERATINGNAME": "JD (Palace Street) Inc.",
-            "MEMBERVBNUM": "B60666",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "JD (Palace Street) Inc.",
+            "MemberOperatingName": "JD (Palace Street) Inc.",
+            "MemberVBNum": "B60666",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "258 Hespeler Cambridge Inc., as general partner of and on behalf of 258 Hespeler Cambridge Limited Partnership",
-            "MEMBEROPERATINGNAME": "Zen Towns",
-            "MEMBERVBNUM": "B47872",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "2404099 Ontario Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B60347",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "52 Lakeside Terrace Ltd.",
-            "MEMBEROPERATINGNAME": "52 Lakeside Terrace Ltd.",
-            "MEMBERVBNUM": "B61588",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "258 Hespeler Cambridge Inc., as general partner of and on behalf of 258 Hespeler Cambridge Limited Partnership",
+            "MemberOperatingName": "Zen Towns",
+            "MemberVBNum": "B47872",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "Lakeside Terrace Ltd.",
+            "MemberOperatingName": "Lakevu Condos",
+            "MemberVBNum": "B46309",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -120,92 +134,92 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "MW Condos",
-            "Account Number": "B60443",
-            "Project Status": "In Progress",
-            "Location": "MISSISSAUGA",
-            "Address": " 45 Agnes Street ",
-            "# of Units": 312,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "The Markdale",
-            "Account Number": "B60347",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Markdale",
+            "Account_Number": "B60347",
+            "Project_Status": "Completed",
             "Location": "MARKHAM",
-            "Address": " 7200 Markham Road ",
-            "# of Units": 122,
-            "# of Terminations": null,
+            "Address": "Marydale Ave/ Markdale ave/ Denison str",
+            "#_of_Units": 147,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2026-06-18 00:00:00"
         },
         {
-            "Condo Project Name": "LakeVu Condos",
-            "Account Number": "B61588",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Lake Vu Condos Phase 2",
+            "Account_Number": "B46309",
+            "Project_Status": "Completed",
             "Location": "BARRIE",
-            "Address": " 52 Lakeside Terrace ",
-            "# of Units": 176,
-            "# of Terminations": null,
+            "Address": "56 Lakeside Terrace",
+            "#_of_Units": 164,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2024-11-06 00:00:00"
         },
         {
-            "Condo Project Name": "Lake Vu Condos",
-            "Account Number": "B46309",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Lake Vu Condos",
+            "Account_Number": "B46309",
+            "Project_Status": "Completed",
             "Location": "BARRIE",
-            "Address": " 58 Lakeside Terrace ",
-            "# of Units": 151,
-            "# of Terminations": null,
+            "Address": "58 Lakeside Terrace",
+            "#_of_Units": 151,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-08-16"
+            "Last_Status_Update": "2022-08-16 00:00:00"
         },
         {
-            "Condo Project Name": "Verde Living",
-            "Account Number": "B60666",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Verde Living",
+            "Account_Number": "B60666",
+            "Project_Status": "In Progress",
             "Location": "KITCHENER",
-            "Address": " 15 Palace Street ",
-            "# of Units": 266,
-            "# of Terminations": null,
+            "Address": "15 Palace Street",
+            "#_of_Units": 266,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "Lake Vu Condos Phase 2",
-            "Account Number": "B46309",
-            "Project Status": "In Progress",
-            "Location": "BARRIE",
-            "Address": " 56 Lakeside Terrace ",
-            "# of Units": 164,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
-        },
-        {
-            "Condo Project Name": "The Markdale",
-            "Account Number": "B60347",
-            "Project Status": "In Progress",
-            "Location": "MARKHAM",
-            "Address": " 7200 Markham Road ",
-            "# of Units": 147,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
-        },
-        {
-            "Condo Project Name": "Zen Towns",
-            "Account Number": "B47872",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Zen Towns",
+            "Account_Number": "B47872",
+            "Project_Status": "In Progress",
             "Location": "CAMBRIDGE",
             "Address": " 258 Hespeler Road ",
-            "# of Units": 49,
-            "# of Terminations": null,
+            "#_of_Units": 49,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "LakeVu Condos",
+            "Account_Number": "B61588",
+            "Project_Status": "In Progress",
+            "Location": "BARRIE",
+            "Address": "52 Lakeside Terrace",
+            "#_of_Units": 176,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "The Markdale",
+            "Account_Number": "B60347",
+            "Project_Status": "In Progress",
+            "Location": "MARKHAM",
+            "Address": "7200 Markham Road",
+            "#_of_Units": 122,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "MW Condos",
+            "Account_Number": "B60443",
+            "Project_Status": "In Progress",
+            "Location": "MISSISSAUGA",
+            "Address": "45 Agnes Street",
+            "#_of_Units": 312,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

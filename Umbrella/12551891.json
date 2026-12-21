@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Concert",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 1090,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Concert",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": null,
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "20 Wellington Street East",
             "TELEPHONE": "647-789-2050",
             "FAX": null,
             "WEBSITEURL": "www.concertproperties.com",
             "EMAIL": "epedro@concertproperties.com",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 1090,
-            "SUMM_TOTAL": 1090,
+            "SUMM_CONDO": 1487,
+            "SUMM_TOTAL": 1487,
             "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Concert Real Estate Corporation",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B40443",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Sherbourne Residential (Concert) GP Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48289",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Sherbourne Residential (Concert) GP Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48289",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Concert Real Estate Corporation",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B40443",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -222,59 +224,59 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "The Kip District",
-            "Account Number": "B40443",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Sherbourne & Howard",
+            "Account_Number": "B48289",
+            "Project_Status": "Completed",
+            "Location": "TORONTO",
+            "Address": "609 Sherbourne Street",
+            "#_of_Units": 501,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2026-05-04 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "The Kip District -Phase 2",
+            "Account_Number": "B40443",
+            "Project_Status": "Completed",
+            "Location": "TORONTO",
+            "Address": "30 Samuel Wood Way",
+            "#_of_Units": 286,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2023-04-20 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "The Kip District",
+            "Account_Number": "B40443",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "20 Thomas Riley Rd.",
-            "# of Units": 283,
-            "# of Terminations": null,
+            "#_of_Units": 283,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-02-11"
+            "Last_Status_Update": "2019-02-11 00:00:00"
         },
         {
-            "Condo Project Name": "88 Scott",
-            "Account Number": "B40443",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "88 Scott",
+            "Account_Number": "B40443",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 88 Scott St. ",
-            "# of Units": 523,
-            "# of Terminations": null,
+            "Address": "88 Scott St.",
+            "#_of_Units": 523,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-08-10"
+            "Last_Status_Update": "2018-08-10 00:00:00"
         },
         {
-            "Condo Project Name": "The Berczy",
-            "Account Number": "B40443",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Berczy",
+            "Account_Number": "B40443",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "55 Front St. E.",
-            "# of Units": 166,
-            "# of Terminations": null,
+            "#_of_Units": 166,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2013-09-17"
-        },
-        {
-            "Condo Project Name": "The Kip District -Phase 2",
-            "Account Number": "B40443",
-            "Project Status": "In Progress",
-            "Location": "TORONTO",
-            "Address": " 30 Samuel Wood Way ",
-            "# of Units": 286,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
-        },
-        {
-            "Condo Project Name": "Sherbourne & Howard",
-            "Account Number": "B48289",
-            "Project Status": "In Progress",
-            "Location": "TORONTO",
-            "Address": " 603-611 Sherbourne St. & 4-6 Howard St. ",
-            "# of Units": 501,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2013-09-17 00:00:00"
         }
     ]
 }

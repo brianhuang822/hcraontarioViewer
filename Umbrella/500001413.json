@@ -1,26 +1,26 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Muskoka D&M",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 4,
-            "TOTALUNITS": 174,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Muskoka D&M",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 3,
+            "TotalUnits": null,
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "190 Hotchkiss Street",
             "TELEPHONE": "705-644-2631",
             "FAX": "905-237-1500",
             "WEBSITEURL": "https://www.mdmdevelopments.com",
             "EMAIL": "kmarsden@mdmdevelopments.com",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 174,
-            "SUMM_TOTAL": 174,
-            "SUMM_CC": 4,
+            "SUMM_CONDO": 222,
+            "SUMM_TOTAL": 222,
+            "SUMM_CC": 3,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -30,64 +30,74 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "1793951 Ontario Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B40488",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Belle Harbour GP Inc. as general partner of and on behalf of Harbour 25 LP",
+            "MemberOperatingName": "Porta Living",
+            "MemberVBNum": "B61820",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "The Brix LP",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B60172",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Muskoka D&M Corp.",
+            "MemberOperatingName": "MDM Developments",
+            "MemberVBNum": "B38518",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2499109 Ontario Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B45959",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "1793951 Ontario Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B40488",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Muskoka D&M Corp.",
-            "MEMBEROPERATINGNAME": "MDM Developments",
-            "MEMBERVBNUM": "B38518",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "The Brix LP",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B60172",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Belle Harbour GP Inc. as general partner of and on behalf of Harbour 25 LP",
-            "MEMBEROPERATINGNAME": "Porta Living",
-            "MEMBERVBNUM": "B61820",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Muskoka D&M Corp.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B37570",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1872843 Ontario Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B42478",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "1872843 Ontario Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B42478",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Muskoka D&M Corp.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B37570",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "2499109 Ontario Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B45959",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1901351 Ontario Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B45831",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "1793951 Ontario Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B45729",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1793951 Ontario Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B45729",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "1901351 Ontario Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B45831",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2434084 Ontario Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B45960",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "2434084 Ontario Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B45960",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -314,191 +324,180 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Fenelon Lakes Club",
-            "Account Number": "B38518",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Fenelon Lakes Club",
+            "Account_Number": "B38518",
+            "Project_Status": "Completed",
             "Location": "FENELON FALLS",
-            "Address": " 67 West Street N. ",
-            "# of Units": 10,
-            "# of Terminations": null,
+            "Address": "19 West Street N.",
+            "#_of_Units": 10,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2025-04-29 00:00:00"
         },
         {
-            "Condo Project Name": "Porta Condos",
-            "Account Number": "B61820",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Porta Condos",
+            "Account_Number": "B61820",
+            "Project_Status": "Cancelled",
             "Location": "BELLEVILLE",
             "Address": " 25 Bay Bridge Road ",
-            "# of Units": 105,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "#_of_Units": 105,
+            "#_of_Terminations": 31,
+            "HCRA_CANCELLATIONREASON": "Vendor unable to obtain satisfactory financing;Sales threshold not met",
+            "Last_Status_Update": "2024-11-29 00:00:00"
         },
         {
-            "Condo Project Name": "Fenelon Lakes Club",
-            "Account Number": "B38518",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Brix Creemore",
+            "Account_Number": "B60172",
+            "Project_Status": "Completed",
+            "Location": "CREEMORE",
+            "Address": "121 Mary Street",
+            "#_of_Units": 72,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2024-07-16 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Fenelon Lakes Club",
+            "Account_Number": "B38518",
+            "Project_Status": "Completed",
             "Location": "FENELON FALLS",
-            "Address": " 19 West Street N. ",
-            "# of Units": 33,
-            "# of Terminations": null,
+            "Address": "19 West Street N.",
+            "#_of_Units": 33,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2023-12-11"
+            "Last_Status_Update": "2023-12-11 00:00:00"
         },
         {
-            "Condo Project Name": "Fenelon Lakes Club",
-            "Account Number": "B38518",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Fenelon Lakes Club",
+            "Account_Number": "B38518",
+            "Project_Status": "Completed",
             "Location": "FENELON FALLS",
-            "Address": " 67 West Street N. ",
-            "# of Units": 43,
-            "# of Terminations": null,
+            "Address": "West Street",
+            "#_of_Units": 43,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2023-09-08"
+            "Last_Status_Update": "2023-09-08 00:00:00"
         },
         {
-            "Condo Project Name": "The Lighthouse",
-            "Account Number": "B45729",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Lighthouse",
+            "Account_Number": "B45729",
+            "Project_Status": "Completed",
             "Location": "PARRY SOUND",
-            "Address": " 20 Salt Dock Road ",
-            "# of Units": 43,
-            "# of Terminations": null,
+            "Address": "20 Salt Dock Road",
+            "#_of_Units": 43,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-12-05"
+            "Last_Status_Update": "2022-12-05 00:00:00"
         },
         {
-            "Condo Project Name": "Vista Blue",
-            "Account Number": "B45960",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Vista Blue",
+            "Account_Number": "B45960",
+            "Project_Status": "Completed",
             "Location": "TOTTENHAM",
             "Address": " 64 Queen St. ",
-            "# of Units": 62,
-            "# of Terminations": null,
+            "#_of_Units": 62,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-08-04"
+            "Last_Status_Update": "2020-08-04 00:00:00"
         },
         {
-            "Condo Project Name": "The Keystone At Granite Harbour",
-            "Account Number": "B45729",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Keystone At Granite Harbour",
+            "Account_Number": "B45729",
+            "Project_Status": "Completed",
             "Location": "PARRY SOUND",
             "Address": " 11 Salt Dock Rd. ",
-            "# of Units": 32,
-            "# of Terminations": null,
+            "#_of_Units": 32,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-01-29"
+            "Last_Status_Update": "2020-01-29 00:00:00"
         },
         {
-            "Condo Project Name": "Patterson Park",
-            "Account Number": "B45831",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Patterson Park",
+            "Account_Number": "B45831",
+            "Project_Status": "Completed",
             "Location": "BEETON",
             "Address": "43 Dale Drive",
-            "# of Units": 30,
-            "# of Terminations": null,
+            "#_of_Units": 30,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-10-25"
+            "Last_Status_Update": "2018-10-25 00:00:00"
         },
         {
-            "Condo Project Name": "Granite Harbour",
-            "Account Number": "B45729",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Granite Harbour",
+            "Account_Number": "B45729",
+            "Project_Status": "Completed",
             "Location": "PARRY SOUND",
             "Address": "11 Salt Dock Rd.",
-            "# of Units": 32,
-            "# of Terminations": null,
+            "#_of_Units": 32,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-04-12"
+            "Last_Status_Update": "2018-04-12 00:00:00"
         },
         {
-            "Condo Project Name": "Lock 34",
-            "Account Number": "B42478",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Lock 34",
+            "Account_Number": "B42478",
+            "Project_Status": "Completed",
             "Location": "FENELON FALLS",
             "Address": "94 Francis St. W., RR 3",
-            "# of Units": 23,
-            "# of Terminations": null,
+            "#_of_Units": 23,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2014-05-05"
+            "Last_Status_Update": "2014-05-05 00:00:00"
         },
         {
-            "Condo Project Name": "Granite Harbour",
-            "Account Number": "B40488",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Granite Harbour",
+            "Account_Number": "B40488",
+            "Project_Status": "Completed",
             "Location": "PARRY SOUND",
             "Address": "11A Salt Dock Rd.",
-            "# of Units": 28,
-            "# of Terminations": null,
+            "#_of_Units": 28,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2011-09-13"
+            "Last_Status_Update": "2011-09-13 00:00:00"
         },
         {
-            "Condo Project Name": "Granite Springs",
-            "Account Number": "B38518",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Granite Springs",
+            "Account_Number": "B38518",
+            "Project_Status": "Completed",
             "Location": "BRACEBRIDGE",
             "Address": "391B Manitoba Street",
-            "# of Units": 28,
-            "# of Terminations": null,
+            "#_of_Units": 28,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2010-12-08"
+            "Last_Status_Update": "2010-12-08 00:00:00"
         },
         {
-            "Condo Project Name": "\"Cascades\" Granite Springs",
-            "Account Number": "B38518",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "\"Cascades\" Granite Springs",
+            "Account_Number": "B38518",
+            "Project_Status": "Completed",
             "Location": "BRACEBRIDGE",
             "Address": "391C Manitoba Street",
-            "# of Units": 19,
-            "# of Terminations": null,
+            "#_of_Units": 19,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2009-11-20"
+            "Last_Status_Update": "2009-11-20 00:00:00"
         },
         {
-            "Condo Project Name": "Granite Trail",
-            "Account Number": "B37570",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Granite Trail",
+            "Account_Number": "B37570",
+            "Project_Status": "Completed",
             "Location": "GRAVENHURST",
             "Address": " 391 James St W ",
-            "# of Units": 36,
-            "# of Terminations": null,
+            "#_of_Units": 36,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2008-09-19"
+            "Last_Status_Update": "2008-09-19 00:00:00"
         },
         {
-            "Condo Project Name": "Fenelon Lakes Club",
-            "Account Number": "B38518",
-            "Project Status": "In Progress",
-            "Location": "FENELON FALLS",
-            "Address": " 19 West Street N ",
-            "# of Units": 10,
-            "# of Terminations": null,
+            "Condo_Project_Name": "The Breeze",
+            "Account_Number": "B45729",
+            "Project_Status": "In Progress",
+            "Location": "CALLANDER",
+            "Address": "888 Main St South",
+            "#_of_Units": 38,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
-        },
-        {
-            "Condo Project Name": "The Brix Creemore",
-            "Account Number": "B60172",
-            "Project Status": "In Progress",
-            "Location": "CREEMORE",
-            "Address": " 121 Mary Street ",
-            "# of Units": 36,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
-        },
-        {
-            "Condo Project Name": "The Brix Creemore",
-            "Account Number": "B60172",
-            "Project Status": "In Progress",
-            "Location": "CREEMORE",
-            "Address": " 121 Mary Street ",
-            "# of Units": 36,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ]
 }

@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Algonquin Group",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 14,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Algonquin Group",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "111",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "12 Ertler Lane",
             "TELEPHONE": "416-727-6690",
             "FAX": null,
             "WEBSITEURL": " ",
             "EMAIL": "walter@algonquincustomhomes.ca",
-            "SUMM_FREEHOLD": 4,
-            "SUMM_CONDO": 10,
-            "SUMM_TOTAL": 14,
+            "SUMM_FREEHOLD": 1,
+            "SUMM_CONDO": 11,
+            "SUMM_TOTAL": 12,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Ertler Lane Homes Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47805",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Ertler Lane Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47805",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2362889 Ontario Ltd.",
-            "MEMBEROPERATINGNAME": "Algonquin Custom Homes",
-            "MEMBERVBNUM": "B43033",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "2362889 Ontario Ltd.",
+            "MemberOperatingName": "Algonquin Custom Homes",
+            "MemberVBNum": "B43033",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -134,15 +136,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Ertler Lane Homes",
-            "Account Number": "B47805",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Ertler Lane Homes",
+            "Account_Number": "B47805",
+            "Project_Status": "Completed",
             "Location": "HUNTSVILLE",
-            "Address": " 161 Townline Rd. W ",
-            "# of Units": 12,
-            "# of Terminations": null,
+            "Address": " 2-24 Ertler Lane ",
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2022-07-05 00:00:00"
         }
     ]
 }

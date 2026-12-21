@@ -1,17 +1,17 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Elevate Living",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 41,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Elevate Living",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "410",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "800 Niagara Seaway Mall",
             "TELEPHONE": "905-732-7227",
             "FAX": null,
@@ -30,22 +30,46 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "2575115 Ontario Inc. ",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48301",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "1000395289 Ontario Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47005",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1000395289 Ontario Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47005",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Idrakoth Ltd.",
+            "MemberOperatingName": "Idrakoth Ltd.",
+            "MemberVBNum": "B63732",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Summerside Blvd Inc. ",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48295",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Elevate Fourth Developments Ltd.",
+            "MemberOperatingName": "Elevate Fourth Developments Ltd.",
+            "MemberVBNum": "B64672",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "Calabogie Heights LP",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B64884",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "Summerside Blvd Inc. ",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48295",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "2575115 Ontario Inc. ",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48301",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -162,48 +186,59 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Summerside Mews",
-            "Account Number": "B48295",
-            "Project Status": null,
-            "Location": "FONTHILL",
-            "Address": " 120 Meridian Way ",
-            "# of Units": 30,
-            "# of Terminations": null,
+            "Condo_Project_Name": "Warbler Village Block 2",
+            "Account_Number": "B63732",
+            "Project_Status": "In Progress",
+            "Location": "WELLAND",
+            "Address": "205 Lancaster Dr",
+            "#_of_Units": 63,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "Essentialist",
-            "Account Number": "B47005",
-            "Project Status": null,
-            "Location": "ST. CATHARINES",
-            "Address": " 268 Oakdale Ave ",
-            "# of Units": 28,
-            "# of Terminations": null,
+            "Condo_Project_Name": "Ravineside Commons",
+            "Account_Number": "B63732",
+            "Project_Status": "Pending",
+            "Location": "WELLAND",
+            "Address": "16 Seaway Drive",
+            "#_of_Units": 23,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "Aspen Common",
-            "Account Number": "B48301",
-            "Project Status": null,
-            "Location": "ST. CATHARINES",
-            "Address": " 125 Rykert Street ",
-            "# of Units": 10,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Aspen Common",
-            "Account Number": "B47005",
-            "Project Status": null,
+            "Condo_Project_Name": "Aspen Common",
+            "Account_Number": "B47005",
+            "Project_Status": "Pending",
             "Location": "ST. CATHARINES",
             "Address": " 125 Ryker St. ",
-            "# of Units": 10,
-            "# of Terminations": null,
+            "#_of_Units": 10,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Aspen Common",
+            "Account_Number": "B48301",
+            "Project_Status": "Pending",
+            "Location": "ST. CATHARINES",
+            "Address": " 125 Rykert Street ",
+            "#_of_Units": 10,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Summerside Mews",
+            "Account_Number": "B48295",
+            "Project_Status": "Pending",
+            "Location": "FONTHILL",
+            "Address": " 120 Meridian Way ",
+            "#_of_Units": 30,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

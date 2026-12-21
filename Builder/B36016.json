@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B36016",
+            "Account_Number": "B36016",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Greenbelt Construction Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Greenbelt Construction Inc.",
             "OPERATINGNAME": null,
             "CITY": "Waterloo",
-            "HCRA_INITIALLICENSEDATE": "2005-10-11",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-14 16:34:58.000 +0000",
-            "Expiry Date": "2024-10-12",
+            "HCRA_INITIALLICENSEDATE": "2005-10-11 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2024-10-12T05:00:22.000Z",
+            "Expiry_Date": "2024-10-12 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "163 Norman Street",
             "TELEPHONE": "519-465-3275",
@@ -18,18 +18,18 @@
             "WEBSITEURL": " ",
             "EMAIL": "greenbelt.construction@gmail.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -71,5 +71,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

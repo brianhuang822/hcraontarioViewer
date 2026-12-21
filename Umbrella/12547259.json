@@ -1,17 +1,17 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Greenland Group (Canada)",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 910,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Greenland Group (Canada)",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "0910",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "207 Queens Quay West",
             "TELEPHONE": "416-640-0606",
             "FAX": null,
@@ -30,10 +30,11 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Greenland 355 King Street West Development Company Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B44010",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Greenland 355 King Street West Development Company Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B44010",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -106,15 +107,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "King Blue",
-            "Account Number": "B44010",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "King Blue",
+            "Account_Number": "B44010",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": " 115 & 125 Blue Jays Way ",
-            "# of Units": 913,
-            "# of Terminations": null,
+            "#_of_Units": 913,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-12-21"
+            "Last_Status_Update": "2020-12-21 00:00:00"
         }
     ]
 }

@@ -1,17 +1,17 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Belle Vista",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 3,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Belle Vista",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "30",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "34 McCauley Drive",
             "TELEPHONE": "416-417-2698",
             "FAX": null,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Belle Vista Homes Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B44545",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Belle Vista Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B44545",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "AF Group Ltd.",
-            "MEMBEROPERATINGNAME": "AF Group Ltd.",
-            "MEMBERVBNUM": "B61218",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "AF Group Ltd.",
+            "MemberOperatingName": "AF Group Ltd.",
+            "MemberVBNum": "B61218",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [

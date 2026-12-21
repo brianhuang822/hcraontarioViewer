@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Richmond Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 2,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Richmond Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "10",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "1777 Highbury Ave. N., Ste. 9",
             "TELEPHONE": "5196794101",
             "FAX": "5196794101",
             "WEBSITEURL": " ",
             "EMAIL": "john.tilas@sympatico.ca",
-            "SUMM_FREEHOLD": 2,
+            "SUMM_FREEHOLD": 1,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 2,
+            "SUMM_TOTAL": 1,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "1129365 Ontario Inc.",
-            "MEMBEROPERATINGNAME": "Richmond Homes",
-            "MEMBERVBNUM": "B26395",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "1129365 Ontario Inc.",
+            "MemberOperatingName": "Richmond Homes",
+            "MemberVBNum": "B26395",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Crown Developments Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B40170",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Crown Developments Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B40170",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -112,15 +114,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Stoneridge Estates",
-            "Account Number": "B40170",
-            "Project Status": null,
+            "Condo_Project_Name": "Stoneridge Estates",
+            "Account_Number": "B40170",
+            "Project_Status": "Pending",
             "Location": "LONDON",
             "Address": "1777 Highbury Ave. N.",
-            "# of Units": 10,
-            "# of Terminations": null,
+            "#_of_Units": 10,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ]
 }

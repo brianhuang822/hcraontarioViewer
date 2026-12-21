@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Braebury Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 3,
-            "TOTALUNITS": 270,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 12233,
+            "UmbrellaName": "Braebury Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 3,
+            "TotalUnits": "1530",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "12233.00",
             "ADDRESS": "366 King St. E., Ste. 400",
             "TELEPHONE": "(613)546-3400",
             "FAX": "(613)546-4213",
             "WEBSITEURL": "www.braeburyhomes.com",
             "EMAIL": "headoffice@braeburyhomes.com",
-            "SUMM_FREEHOLD": 270,
+            "SUMM_FREEHOLD": 153,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 270,
+            "SUMM_TOTAL": 153,
             "SUMM_CC": 3,
             "SUMM_MINOR": 1,
             "SUMM_MINOR_AMT": 12233,
@@ -30,22 +30,25 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Braebury Homes Corporation",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B3334",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Braebury Development Corporation",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B19250",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1178477 Ontario Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B28734",
-            "MEMBERLICENCESTATUS": "Refused"
+            "MemberName": "1178477 Ontario Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B28734",
+            "MemberLicenceStatus": "Refused",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Braebury Development Corporation",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B19250",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Braebury Homes Corporation",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B3334",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -228,37 +231,37 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "CRESCENT TOWERS",
-            "Account Number": "B3334",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "CRESCENT TOWERS",
+            "Account_Number": "B3334",
+            "Project_Status": "Completed",
             "Location": "KINGSTON",
             "Address": "130 Wright Crescent",
-            "# of Units": 42,
-            "# of Terminations": null,
+            "#_of_Units": 42,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1994-11-10"
+            "Last_Status_Update": "1994-11-10 00:00:00"
         },
         {
-            "Condo Project Name": "CATARAQUI TERRACE",
-            "Account Number": "B3334",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "CATARAQUI TERRACE",
+            "Account_Number": "B3334",
+            "Project_Status": "Completed",
             "Location": "KINGSTON",
             "Address": "675 Davis Drive",
-            "# of Units": 12,
-            "# of Terminations": null,
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1991-08-31"
+            "Last_Status_Update": "1991-08-31 00:00:00"
         },
         {
-            "Condo Project Name": "KINGS GATE",
-            "Account Number": "B19250",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "KINGS GATE",
+            "Account_Number": "B19250",
+            "Project_Status": "Completed",
             "Location": "KINGSTON",
             "Address": "675 Davis Drive",
-            "# of Units": 66,
-            "# of Terminations": null,
+            "#_of_Units": 66,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1991-07-31"
+            "Last_Status_Update": "1991-07-31 00:00:00"
         }
     ]
 }

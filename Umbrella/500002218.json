@@ -1,16 +1,16 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "The Vansickle Project",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": null,
-            "TOTALUNITS": null,
-            "CONDOCOUNT": null,
+            "UmbrellaName": "The Vansickle Project",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": null,
+            "TotalUnits": null,
+            "CondoCount": null,
             "TOTAL_CLAIMS": null,
             "ADDRESS": "9300 Goreway Drive",
             "TELEPHONE": "416-400-9402",
@@ -30,12 +30,36 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Roar Construction Inc.",
-            "MEMBEROPERATINGNAME": "Roar Construction Inc.",
-            "MEMBERVBNUM": "B61671",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Roar Construction Inc.",
+            "MemberOperatingName": "Roar Construction Inc.",
+            "MemberVBNum": "B61671",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [],
-    "umbrellaCondoProjects": []
+    "umbrellaCondoProjects": [
+        {
+            "Condo_Project_Name": "The Vansickle Project",
+            "Account_Number": "B61671",
+            "Project_Status": "Pending",
+            "Location": "ST. CATHARINES",
+            "Address": " 1076 Vansickle Road ",
+            "#_of_Units": 14,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "The Louth Towns",
+            "Account_Number": "B61671",
+            "Project_Status": "Pending",
+            "Location": "ST. CATHARINES",
+            "Address": " 83 Louth Street ",
+            "#_of_Units": 6,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        }
+    ]
 }

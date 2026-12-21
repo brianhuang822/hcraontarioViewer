@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Ledgemark Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 69,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Ledgemark Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "0207",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "206 Main Street",
             "TELEPHONE": "905-479-6446",
             "FAX": "905-479-8368",
             "WEBSITEURL": "livgreen.ca",
             "EMAIL": "katelyn@ledgemarkhomes.com",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 69,
-            "SUMM_TOTAL": 69,
+            "SUMM_CONDO": 207,
+            "SUMM_TOTAL": 207,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,28 +30,32 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "LivGreen 2 (Main St.) Inc.",
-            "MEMBEROPERATINGNAME": "LivGreen 2 (Main St.) Inc.",
-            "MEMBERVBNUM": "B60935",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "LivGreen 2 (Main St.) Inc.",
+            "MemberOperatingName": "LivGreen 2 (Main St.) Inc.",
+            "MemberVBNum": "B60935",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Ledgemark Homes Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46645",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Stiver Lane Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46697",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Stiver Lane Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46697",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "LivGreen Main St. Inc. ",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47632",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "LivGreen Main St. Inc. ",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47632",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Ledgemark Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46645",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -168,37 +172,37 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "LivGreen 2 Main St. Stouffville Condominiums",
-            "Account Number": "B60935",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "LivGreen Main St. Stouffville",
+            "Account_Number": "B47632",
+            "Project_Status": "Completed",
             "Location": "STOUFFVILLE",
-            "Address": " 5945 Main St. ",
-            "# of Units": 166,
-            "# of Terminations": null,
+            "Address": "5917 Main St.",
+            "#_of_Units": 91,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2024-04-10 00:00:00"
         },
         {
-            "Condo Project Name": "Stiverlane",
-            "Account Number": "B46697",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Stiverlane",
+            "Account_Number": "B46697",
+            "Project_Status": "Completed",
             "Location": "UNIONVILLE",
-            "Address": " 208 Main St. ",
-            "# of Units": 14,
-            "# of Terminations": null,
+            "Address": "208 Main St.",
+            "#_of_Units": 14,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-07-27"
+            "Last_Status_Update": "2021-07-27 00:00:00"
         },
         {
-            "Condo Project Name": "LivGreen Main St. Stouffville",
-            "Account Number": "B47632",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "LivGreen 2 Main St. Stouffville Condominiums",
+            "Account_Number": "B60935",
+            "Project_Status": "In Progress",
             "Location": "STOUFFVILLE",
-            "Address": " 5917 Main St. ",
-            "# of Units": 91,
-            "# of Terminations": null,
+            "Address": "5945 Main St.",
+            "#_of_Units": 174,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ]
 }

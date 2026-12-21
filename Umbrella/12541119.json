@@ -1,26 +1,26 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Degagne Construction",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 0,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 80475.21,
+            "UmbrellaName": "Degagne Construction",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 2,
+            "TotalUnits": null,
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "80475.21",
             "ADDRESS": "P.O.Box  507",
             "TELEPHONE": "8072741070",
             "FAX": "807  274 1036",
             "WEBSITEURL": " ",
             "EMAIL": null,
-            "SUMM_FREEHOLD": 0,
+            "SUMM_FREEHOLD": 1,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
+            "SUMM_TOTAL": 1,
+            "SUMM_CC": 2,
             "SUMM_MINOR": 1,
             "SUMM_MINOR_AMT": 71522.34,
             "SUMM_MAJOR": 1,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "736916 Ontario Ltd.",
-            "MEMBEROPERATINGNAME": "DeGagne Construction",
-            "MEMBERVBNUM": "B36271",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "736916 Ontario Ltd.",
+            "MemberOperatingName": "Degagne Construction",
+            "MemberVBNum": "B22954",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "736916 Ontario Ltd.",
-            "MEMBEROPERATINGNAME": "Degagne Construction",
-            "MEMBERVBNUM": "B22954",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "736916 Ontario Ltd.",
+            "MemberOperatingName": "DeGagne Construction",
+            "MemberVBNum": "B36271",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [

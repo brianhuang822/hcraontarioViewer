@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Hallett Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 204,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Hallett Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "3500",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "4900 Palladium Way",
             "TELEPHONE": "905-332-5542",
             "FAX": null,
             "WEBSITEURL": " ",
             "EMAIL": "info@halletthomes.com",
-            "SUMM_FREEHOLD": 204,
+            "SUMM_FREEHOLD": 350,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 204,
+            "SUMM_TOTAL": 350,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,34 +30,60 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Hallett JC Corporation",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48959",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Hallett Sherwood Forrest Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B63929",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Hallett Homes Corporation",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46235",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Hallett Homes Corporation",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46235",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Hallett Trail Corporation",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B43615",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Hallett Millcroft Corporation",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B64242",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Hallett Bronte Green Corporation",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47906",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Hallett Heritage Corporation",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B65099",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Hallett Steeles Corporation",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46088",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Hallett JC Corporation",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48959",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "Hallett Trail Corporation",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B43615",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "Hallett Steeles Corporation",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46088",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "Hallett Bronte Green Corporation",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47906",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -216,5 +242,39 @@
             "OBC_WARRANTED_DEFECTS": 0
         }
     ],
-    "umbrellaCondoProjects": []
+    "umbrellaCondoProjects": [
+        {
+            "Condo_Project_Name": "The Legacy",
+            "Account_Number": "B64242",
+            "Project_Status": "Pending",
+            "Location": "BURLINGTON",
+            "Address": "2155 Country Club Drive",
+            "#_of_Units": 42,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Abacot Hill",
+            "Account_Number": "B63929",
+            "Project_Status": "Pending",
+            "Location": "MISSISSAUGA",
+            "Address": "1720 Sherwood Forrest Circle",
+            "#_of_Units": 41,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "The Legacy",
+            "Account_Number": "B64242",
+            "Project_Status": "Pending",
+            "Location": "BURLINGTON",
+            "Address": "2155 Country Club Drive",
+            "#_of_Units": 47,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        }
+    ]
 }

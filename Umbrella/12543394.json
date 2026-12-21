@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Centennial Construction",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 3,
-            "TOTALUNITS": 556,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Centennial Construction",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 3,
+            "TotalUnits": "588211",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "353 Townline Road",
             "TELEPHONE": "905-708-0123",
             "FAX": null,
             "WEBSITEURL": "https://www.centennialconstruction.ca",
             "EMAIL": "ddilalla@centennialconstruction.ca",
-            "SUMM_FREEHOLD": 511,
-            "SUMM_CONDO": 45,
-            "SUMM_TOTAL": 556,
+            "SUMM_FREEHOLD": 588,
+            "SUMM_CONDO": 211,
+            "SUMM_TOTAL": 799,
             "SUMM_CC": 3,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,22 +30,25 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Centennial Homes (Niagara) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48442",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Centennial Homes (Niagara) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48442",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Centennial Construction And Contracting (Niagara)",
-            "MEMBEROPERATINGNAME": "Centennial Homes Niagara Inc.",
-            "MEMBERVBNUM": "B44674",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Centennial Construction And Contracting (Niagara)",
+            "MemberOperatingName": "Centennial Homes Niagara Inc.",
+            "MemberVBNum": "B44674",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Centennial Concrete (Niagara) Inc.",
-            "MEMBEROPERATINGNAME": "Can-Di Home Builders",
-            "MEMBERVBNUM": "B20397",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Centennial Concrete (Niagara) Inc.",
+            "MemberOperatingName": "Can-Di Home Builders",
+            "MemberVBNum": "B20397",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -294,48 +297,37 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Dorchester Townhomes",
-            "Account Number": "B48442",
-            "Project Status": null,
+            "Condo_Project_Name": "Dorchester Townhomes",
+            "Account_Number": "B48442",
+            "Project_Status": "In Progress",
             "Location": "NIAGARA FALLS",
-            "Address": " 5646 Dorchester Road ",
-            "# of Units": 67,
-            "# of Terminations": null,
+            "Address": "5646 Dorchester Road",
+            "#_of_Units": 67,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "Education Village",
-            "Account Number": "B48442",
-            "Project Status": null,
+            "Condo_Project_Name": "Education Village",
+            "Account_Number": "B48442",
+            "Project_Status": "Pending",
             "Location": "WELLAND",
             "Address": " 160&168 Quaker Rd ",
-            "# of Units": 62,
-            "# of Terminations": null,
+            "#_of_Units": 62,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "Carter Creek Estates",
-            "Account Number": "B44674",
-            "Project Status": null,
+            "Condo_Project_Name": "Carter Creek Estates",
+            "Account_Number": "B44674",
+            "Project_Status": "Pending",
             "Location": "ST. CATHARINES",
             "Address": "60 Canterbury Dr.",
-            "# of Units": 29,
-            "# of Terminations": null,
+            "#_of_Units": 29,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Riverfront Community",
-            "Account Number": "B48442",
-            "Project Status": null,
-            "Location": "NIAGARA FALLS",
-            "Address": "   ",
-            "# of Units": 214,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ]
 }

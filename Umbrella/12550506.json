@@ -1,26 +1,26 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Gairloch Developments",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 142,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Gairloch Developments",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 2,
+            "TotalUnits": null,
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "18 Hook Avenue",
             "TELEPHONE": "647-347-8959",
             "FAX": null,
             "WEBSITEURL": "www.gairloch.ca",
             "EMAIL": "bill@gairloch.ca",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 142,
-            "SUMM_TOTAL": 142,
-            "SUMM_CC": 0,
+            "SUMM_CONDO": 434,
+            "SUMM_TOTAL": 434,
+            "SUMM_CC": 2,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -30,46 +30,53 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Sorauren Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B42635",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Sorauren Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B42635",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "New Dundas Dev GP Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B61290",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "1414 Bayview Dev GP Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47775",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "3200 Dundas Dev GP Inc.",
-            "MEMBEROPERATINGNAME": "3200 Dundas Dev GP Inc.",
-            "MEMBERVBNUM": "B60233",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "3200 Dundas Dev GP Inc.",
+            "MemberOperatingName": "3200 Dundas Dev GP Inc.",
+            "MemberVBNum": "B60233",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Dupont Dev GP Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B60633",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Dupont Dev GP Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B60633",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1414 Bayview Dev GP Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47775",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Harlo Gairloch (Bayview and Eglinton) GP Inc.",
+            "MemberOperatingName": "Harlo Gairloch (Bayview and Eglinton) GP Inc.",
+            "MemberVBNum": "B60232",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Harlo Gairloch (Bayview and Eglinton) GP Inc.",
-            "MEMBEROPERATINGNAME": "Harlo Gairloch (Bayview and Eglinton) GP Inc.",
-            "MEMBERVBNUM": "B60232",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "2639 Dundas Dev GP Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47742",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2639 Dundas Dev GP Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47742",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "New Dundas Dev GP Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B61290",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -120,70 +127,59 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "1718 Bayview",
-            "Account Number": "B60232",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "1718 Bayview",
+            "Account_Number": "B60232",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 1710-1736 BAYVIEW AVE. ",
-            "# of Units": 197,
-            "# of Terminations": null,
+            "Address": "1710-1736 BAYVIEW AVE.",
+            "#_of_Units": 196,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2025-12-17 00:00:00"
         },
         {
-            "Condo Project Name": "3239 - 3251 Dundas",
-            "Account Number": "B61290",
-            "Project Status": null,
+            "Condo_Project_Name": "1414 Bayview",
+            "Account_Number": "B47775",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 3239- 3251 Dundas Street West ",
-            "# of Units": 88,
-            "# of Terminations": null,
+            "Address": "1408-1420 Bayview Ave.",
+            "#_of_Units": 44,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2025-04-08 00:00:00"
         },
         {
-            "Condo Project Name": "Craft",
-            "Account Number": "B60233",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Junction Point",
+            "Account_Number": "B47742",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 3194-3206 Dundas St. W ",
-            "# of Units": 89,
-            "# of Terminations": null,
+            "Address": "2625 Dundas St. W.",
+            "#_of_Units": 111,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2025-01-03 00:00:00"
         },
         {
-            "Condo Project Name": "383 Sorauren",
-            "Account Number": "B42635",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "383 Sorauren",
+            "Account_Number": "B42635",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "383 Sorauren Ave.",
-            "# of Units": 142,
-            "# of Terminations": null,
+            "#_of_Units": 142,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-11-29"
+            "Last_Status_Update": "2016-11-29 00:00:00"
         },
         {
-            "Condo Project Name": "1414 Bayview",
-            "Account Number": "B47775",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Craft",
+            "Account_Number": "B60233",
+            "Project_Status": "In Progress",
             "Location": "TORONTO",
-            "Address": " 1408-1420 Bayview Ave. ",
-            "# of Units": 44,
-            "# of Terminations": null,
+            "Address": "3200 Dundas St. W",
+            "#_of_Units": 89,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
-        },
-        {
-            "Condo Project Name": "Junction Point",
-            "Account Number": "B47742",
-            "Project Status": "In Progress",
-            "Location": "TORONTO",
-            "Address": " 2639 Dundas St. W. ",
-            "# of Units": 111,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ]
 }

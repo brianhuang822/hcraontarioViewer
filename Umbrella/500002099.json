@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Pearl Builders Group",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 0,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Pearl Builders Group",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "120",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "25 Production Road",
             "TELEPHONE": "647-564-5200",
             "FAX": null,
             "WEBSITEURL": null,
             "EMAIL": "Samer@pearlbuilders.com",
-            "SUMM_FREEHOLD": 0,
+            "SUMM_FREEHOLD": 12,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_TOTAL": 12,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,18 +30,46 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Pearl Valley Homes Inc.",
-            "MEMBEROPERATINGNAME": "Pearl Valley Homes Inc.",
-            "MEMBERVBNUM": "B61994",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Pearl Builders Group Ltd.",
+            "MemberOperatingName": "Pearl Homes",
+            "MemberVBNum": "B49017",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Pearl Builders Group Ltd.",
-            "MEMBEROPERATINGNAME": "Pearl Homes",
-            "MEMBERVBNUM": "B49017",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Pearl Valley Homes (Weston) Limited",
+            "MemberOperatingName": "Pearl Valley Homes (Weston) Limited",
+            "MemberVBNum": "B65152",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "Pearl Valley (Mapleview) Ltd.",
+            "MemberOperatingName": "Pearl Valley (Mapleview) Ltd.",
+            "MemberVBNum": "B63359",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "Pearl Valley Homes Inc.",
+            "MemberOperatingName": "Pearl Valley Homes Inc.",
+            "MemberVBNum": "B61994",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [],
-    "umbrellaCondoProjects": []
+    "umbrellaCondoProjects": [
+        {
+            "Condo_Project_Name": "Eston Trails",
+            "Account_Number": "B65152",
+            "Project_Status": "Pending",
+            "Location": "VAUGHAN",
+            "Address": "11211 Weston Road",
+            "#_of_Units": 25,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        }
+    ]
 }

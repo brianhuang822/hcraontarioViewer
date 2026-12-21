@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Growth Social House Novel",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 129,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Growth Social House Novel",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "026",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "1725 Third Street Louth",
-            "TELEPHONE": "905/329-3280",
+            "TELEPHONE": "905-329-3280",
             "FAX": null,
             "WEBSITEURL": " ",
             "EMAIL": "chris@newcastlecommunities.com",
-            "SUMM_FREEHOLD": 7,
-            "SUMM_CONDO": 122,
-            "SUMM_TOTAL": 129,
+            "SUMM_FREEHOLD": 0,
+            "SUMM_CONDO": 26,
+            "SUMM_TOTAL": 26,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,16 +30,11 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Growth Social House Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46897",
-            "MEMBERLICENCESTATUS": "Suspended"
-        },
-        {
-            "MEMBERNAME": "1970175 Ontario Inc.",
-            "MEMBEROPERATINGNAME": "Novel Condominiums",
-            "MEMBERVBNUM": "B47828",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "1970175 Ontario Inc.",
+            "MemberOperatingName": "Novel Condominiums",
+            "MemberVBNum": "B47828",
+            "MemberLicenceStatus": "Cancelled",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -178,37 +173,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "The Clifton Modern Towns",
-            "Account Number": "B46897",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Novel Town Homes",
+            "Account_Number": "B47828",
+            "Project_Status": "Completed",
             "Location": "NIAGARA FALLS",
-            "Address": " 4263 Fourth Ave. ",
-            "# of Units": 50,
-            "# of Terminations": null,
+            "Address": "6591 Montrose Rd.",
+            "#_of_Units": 26,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2023-04-03"
-        },
-        {
-            "Condo Project Name": "Novel Town Homes",
-            "Account Number": "B47828",
-            "Project Status": "Completed",
-            "Location": "NIAGARA FALLS",
-            "Address": " 6591 Montrose Rd. ",
-            "# of Units": 26,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-05-31"
-        },
-        {
-            "Condo Project Name": "The Clifton Modern Towns",
-            "Account Number": "B46897",
-            "Project Status": "In Progress",
-            "Location": "NIAGARA FALLS",
-            "Address": " 4261 Fourth Ave. ",
-            "# of Units": 50,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2022-05-31 00:00:00"
         }
     ]
 }

@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Harmony Bay",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 9,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Harmony Bay",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "70",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "c/o 146 Davenport Road",
             "TELEPHONE": "416-922-4249",
             "FAX": null,
             "WEBSITEURL": "https://www.denbosch.ca",
             "EMAIL": "office@denbosch.ca",
-            "SUMM_FREEHOLD": 9,
+            "SUMM_FREEHOLD": 7,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 9,
+            "SUMM_TOTAL": 7,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Harmony Bay Development Corp.",
-            "MEMBEROPERATINGNAME": "Admirals Gate",
-            "MEMBERVBNUM": "B33672",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Harmony Bay Development Corp.",
+            "MemberOperatingName": "Admirals Gate",
+            "MemberVBNum": "B33672",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "983751 Ontario Limited",
-            "MEMBEROPERATINGNAME": "Den Bosch + Finchley",
-            "MEMBERVBNUM": "B26813",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "983751 Ontario Limited",
+            "MemberOperatingName": "Den Bosch + Finchley",
+            "MemberVBNum": "B26813",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -178,15 +180,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "ADMIRALS GATE",
-            "Account Number": "B33672",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "ADMIRALS GATE",
+            "Account_Number": "B33672",
+            "Project_Status": "Completed",
             "Location": "COLLINGWOOD",
             "Address": " 40 Trott Boulevard ",
-            "# of Units": 34,
-            "# of Terminations": null,
+            "#_of_Units": 34,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2006-10-20"
+            "Last_Status_Update": "2006-10-20 00:00:00"
         }
     ]
 }

@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Brooklyn Group",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 0,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Brooklyn Group",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "14179",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "3410 South Service Road",
             "TELEPHONE": "289-812-7234",
             "FAX": "289-812-7232",
             "WEBSITEURL": "https://www.brooklynconstruction.ca",
             "EMAIL": "marcie@brooklyncontract.com",
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_FREEHOLD": 14,
+            "SUMM_CONDO": 179,
+            "SUMM_TOTAL": 193,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,77 +30,106 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Park and McClung Limited",
-            "MEMBEROPERATINGNAME": "Park and McClung Limited",
-            "MEMBERVBNUM": "B61002",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Woodland Country Estates Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B61136",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "The Ambrose Condos Inc.",
-            "MEMBEROPERATINGNAME": "The Ambrose Condos Inc.",
-            "MEMBERVBNUM": "B60261",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Brooklyn Construction Ltd.",
+            "MemberOperatingName": "Brooklyn Construction Ltd.",
+            "MemberVBNum": "B60523",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Woodland Country Estates Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B61136",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Train Station Lofts Brantford Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B62080",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "86 James St. Holdings Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B61280",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Brooklyn Contracting Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48456",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Thorburn-Crossing M.D. Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B61118",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Elite 688 Brant Holdings Inc.",
+            "MemberOperatingName": "Elite 688 Brant Holdings Inc.",
+            "MemberVBNum": "B63043",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Brooklyn Contracting Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48456",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Fennell M.D. Developments Inc.",
+            "MemberOperatingName": "Fennell M.D. Developments Inc.",
+            "MemberVBNum": "B62969",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "James St. M.D. Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B61123",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "The Ambrose Condos Inc.",
+            "MemberOperatingName": "The Ambrose Condos Inc.",
+            "MemberVBNum": "B60261",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Brooklyn Construction Ltd.",
-            "MEMBEROPERATINGNAME": "Brooklyn Construction Ltd.",
-            "MEMBERVBNUM": "B60523",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Thorburn-Crossing M.D. Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B61118",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "James St. M.D. Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B61123",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "86 James St. Holdings Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B61280",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "Park and McClung Limited",
+            "MemberOperatingName": "Park and McClung Limited",
+            "MemberVBNum": "B61002",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "88 James",
-            "Account Number": "B61280",
-            "Project Status": "In Progress",
-            "Location": "ST. CATHARINES",
-            "Address": " 88 James Street ",
-            "# of Units": 276,
-            "# of Terminations": null,
+            "Condo_Project_Name": "The Ambrose Condos",
+            "Account_Number": "B60261",
+            "Project_Status": "Completed",
+            "Location": "BRANTFORD",
+            "Address": "575 Conklin Road",
+            "#_of_Units": 198,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2025-11-05 00:00:00"
         },
         {
-            "Condo Project Name": "The Ambrose Condos",
-            "Account Number": "B60261",
-            "Project Status": "In Progress",
-            "Location": "BRANTFORD",
-            "Address": " 575 Conklin Road ",
-            "# of Units": 198,
-            "# of Terminations": null,
+            "Condo_Project_Name": "88 James",
+            "Account_Number": "B61280",
+            "Project_Status": "In Progress",
+            "Location": "ST. CATHARINES",
+            "Address": "88 James Street",
+            "#_of_Units": 276,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ]
 }

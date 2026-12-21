@@ -1,65 +1,68 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Fengate",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": null,
-            "TOTALUNITS": null,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": null,
+            "UmbrellaName": "Fengate",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": null,
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "2275 Upper Middle Road East",
             "TELEPHONE": "905-491-6599",
             "FAX": "905-491-6598",
             "WEBSITEURL": "https://fengate.com/businesses/real-estate/",
             "EMAIL": "development-re@fengate.com",
-            "SUMM_FREEHOLD": null,
-            "SUMM_CONDO": null,
-            "SUMM_TOTAL": null,
-            "SUMM_CC": null,
-            "SUMM_MINOR": null,
-            "SUMM_MINOR_AMT": null,
-            "SUMM_MAJOR": null,
-            "SUMM_MAJOR_AMT": null,
-            "SUMM_TOTAL_CLAIMS": null
+            "SUMM_FREEHOLD": 0,
+            "SUMM_CONDO": 368,
+            "SUMM_TOTAL": 368,
+            "SUMM_CC": 0,
+            "SUMM_MINOR": 0,
+            "SUMM_MINOR_AMT": 0,
+            "SUMM_MAJOR": 0,
+            "SUMM_MAJOR_AMT": 0,
+            "SUMM_TOTAL_CLAIMS": 0
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Fengate Hamilton Lands GP Inc.",
-            "MEMBEROPERATINGNAME": "Fengate Hamilton Lands GP Inc.",
-            "MEMBERVBNUM": "B60829",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Fengate Hamilton Lands GP Inc.",
+            "MemberOperatingName": "Fengate Hamilton Lands GP Inc.",
+            "MemberVBNum": "B60829",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Rose Garden Nominee Inc.",
-            "MEMBEROPERATINGNAME": "Rose Garden Nominee Inc.",
-            "MEMBERVBNUM": "B61338",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Rose Garden Nominee Inc.",
+            "MemberOperatingName": "Rose Garden Nominee Inc.",
+            "MemberVBNum": "B61338",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "8-16 Locust Street GP Inc. acting in its capacity on behalf of 8-16 Locust Street LP",
-            "MEMBEROPERATINGNAME": "8-16 Locust Street GP Inc. acting in its capacity on behalf of 8-16 Locust Street LP",
-            "MEMBERVBNUM": "B61767",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "8-18 Locust Street GP Inc. acting in its capacity on behalf of 8-18 Locust Street LP",
+            "MemberOperatingName": "8-18 Locust Street GP Inc. acting in its capacity on behalf of 8-18 Locust Street LP",
+            "MemberVBNum": "B61767",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "75 James",
-            "Account Number": "B60829",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "75 James",
+            "Account_Number": "B60829",
+            "Project_Status": "Completed",
             "Location": "HAMILTON",
-            "Address": " 75 James Street S, 44 Hughson Street S, 9 Jackson St E ",
-            "# of Units": 616,
-            "# of Terminations": null,
+            "Address": "75 James Street S, 44 Hughson Street S, 9 Jackson St E",
+            "#_of_Units": 616,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2026-02-10 00:00:00"
         }
     ]
 }

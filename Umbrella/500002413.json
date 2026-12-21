@@ -1,16 +1,16 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Elite Class",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": null,
-            "TOTALUNITS": null,
-            "CONDOCOUNT": null,
+            "UmbrellaName": "Elite Class",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": null,
+            "TotalUnits": null,
+            "CondoCount": null,
             "TOTAL_CLAIMS": null,
             "ADDRESS": "200 Mostar Street",
             "TELEPHONE": null,
@@ -30,18 +30,32 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "1000112889 Ontario Inc.",
-            "MEMBEROPERATINGNAME": "1000112889 Ontario Inc.",
-            "MEMBERVBNUM": "B62289",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "1000112889 Ontario Inc.",
+            "MemberOperatingName": "1000112889 Ontario Inc.",
+            "MemberVBNum": "B62289",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Elite Class Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B62050",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Elite Class Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B62050",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [],
-    "umbrellaCondoProjects": []
+    "umbrellaCondoProjects": [
+        {
+            "Condo_Project_Name": "Esquire Stouffville",
+            "Account_Number": "B62289",
+            "Project_Status": "Pending",
+            "Location": "WHITCHURCH-STOUFFVILLE",
+            "Address": "6835 Main St.",
+            "#_of_Units": 5,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        }
+    ]
 }

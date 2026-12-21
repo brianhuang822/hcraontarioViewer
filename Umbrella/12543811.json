@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Roca Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 4,
-            "TOTALUNITS": 32,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Roca Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 4,
+            "TotalUnits": "1218",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "24 George Street West",
             "TELEPHONE": "613-422-3737",
             "FAX": "613-422-6837",
             "WEBSITEURL": "www.rocahomes.ca",
             "EMAIL": "accounting@rocahomes.ca",
-            "SUMM_FREEHOLD": 14,
+            "SUMM_FREEHOLD": 12,
             "SUMM_CONDO": 18,
-            "SUMM_TOTAL": 32,
+            "SUMM_TOTAL": 30,
             "SUMM_CC": 4,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Roca Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B37007",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Roca Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B37007",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": "COMPLIANCE ORDER ISSUED"
         },
         {
-            "MEMBERNAME": "Queen Elizabeth Custom Residences Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B44891",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Queen Elizabeth Custom Residences Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B44891",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -288,26 +290,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Queen Elizabeth Custom Residences",
-            "Account Number": "B44891",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Queen Elizabeth Custom Residences",
+            "Account_Number": "B44891",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": "364, 372 Queen Elizabeth Dr. And 1 Fifth Ave.",
-            "# of Units": 18,
-            "# of Terminations": null,
+            "#_of_Units": 18,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-04-30"
+            "Last_Status_Update": "2019-04-30 00:00:00"
         },
         {
-            "Condo Project Name": "Colonel By Condos",
-            "Account Number": "B37007",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Colonel By Condos",
+            "Account_Number": "B37007",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": "858 Colonel By Dr.",
-            "# of Units": 2,
-            "# of Terminations": null,
+            "#_of_Units": 2,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2012-07-04"
+            "Last_Status_Update": "2012-07-04 00:00:00"
         }
     ]
 }

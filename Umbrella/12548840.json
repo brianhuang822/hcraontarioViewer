@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Hirsh Development Group",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 0,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
-            "ADDRESS": "PO Box 147, 97 Joseph St.,",
+            "UmbrellaName": "Hirsh Development Group",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "016",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
+            "ADDRESS": "220 Lakeshore Road E",
             "TELEPHONE": null,
             "FAX": null,
             "WEBSITEURL": " ",
-            "EMAIL": null,
+            "EMAIL": "accounting@hirshdesigns.com",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 16,
+            "SUMM_TOTAL": 16,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,24 +30,43 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Hirsh Luxury Developments Inc.",
-            "MEMBEROPERATINGNAME": "Hirsh Luxury Developments Inc.",
-            "MEMBERVBNUM": "B44848",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Hirsh Luxury Developments Inc.",
+            "MemberOperatingName": "Hirsh Luxury Developments Inc.",
+            "MemberVBNum": "B44848",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "2666418 Ontario Ltd.",
+            "MemberOperatingName": "Hirsh Bespoke Developments",
+            "MemberVBNum": "B64380",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "200 Russell Hill",
-            "Account Number": "B44848",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "200 Russell Hill",
+            "Account_Number": "B44848",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 200 Russell Hill Rd ",
-            "# of Units": 20,
-            "# of Terminations": null,
+            "Address": "200 Russell Hill Rd",
+            "#_of_Units": 20,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2026-03-02 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "One Thelma Avenue",
+            "Account_Number": "B64380",
+            "Project_Status": "In Progress",
+            "Location": "TORONTO",
+            "Address": "1-19 Thelma Avenue",
+            "#_of_Units": 16,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

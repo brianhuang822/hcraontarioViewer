@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "UNIQ Communities",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 6,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "UNIQ Communities",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": null,
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "10877 Keele Street",
             "TELEPHONE": "416-579-6600",
             "FAX": null,
             "WEBSITEURL": "https://uniqcommunities.com",
             "EMAIL": "mikeaferri@hotmail.com",
-            "SUMM_FREEHOLD": 6,
+            "SUMM_FREEHOLD": 75,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 6,
+            "SUMM_TOTAL": 75,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,16 +30,25 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "UNIQ Communities Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B49044",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "MM 27 LTD.",
+            "MemberOperatingName": "MM 27 LTD.",
+            "MemberVBNum": "B65051",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Dufferin Vistas Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B49050",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "UNIQ Communities Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B49044",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "Dufferin Vistas Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B49050",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -88,5 +97,17 @@
             "OBC_WARRANTED_DEFECTS": 0
         }
     ],
-    "umbrellaCondoProjects": []
+    "umbrellaCondoProjects": [
+        {
+            "Condo_Project_Name": "MM27",
+            "Account_Number": "B65051",
+            "Project_Status": "Pending",
+            "Location": "VAUGHAN",
+            "Address": "9829 Highway 27",
+            "#_of_Units": 166,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        }
+    ]
 }

@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Originate",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 0,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Originate",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": null,
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "584 Briar Hill Avenue",
             "TELEPHONE": "647-222-3116",
             "FAX": null,
             "WEBSITEURL": "https://originateinc.ca/",
             "EMAIL": "adam@originate.build",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 174,
+            "SUMM_TOTAL": 174,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,53 +30,64 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Originate Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46878",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Jarvis & Earl Inc.",
+            "MemberOperatingName": "Jarvis & Earl Inc.",
+            "MemberVBNum": "B62836",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Originate (Bathurst & Richmond) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B61585",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Originate Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46878",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "699 Sheppard East Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B60628",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "699 Sheppard East Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B60628",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Yonge and Rosehill Inc.",
-            "MEMBEROPERATINGNAME": "Yonge and Rosehill Inc.",
-            "MEMBERVBNUM": "B62620",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Originate (Bathurst & Richmond) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B61585",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "Yonge and Rosehill Inc.",
+            "MemberOperatingName": "Yonge and Rosehill Inc.",
+            "MemberVBNum": "B62620",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Reside Condos",
-            "Account Number": "B61585",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Reside Condos",
+            "Account_Number": "B61585",
+            "Project_Status": "Cancelled",
             "Location": "TORONTO",
-            "Address": " 627 Richmond St West ",
-            "# of Units": 216,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Address": "627 Richmond St West",
+            "#_of_Units": 216,
+            "#_of_Terminations": 20,
+            "HCRA_CANCELLATIONREASON": "Zoning/Site Plan approvals not obtained;Other",
+            "Last_Status_Update": "2026-02-20 00:00:00"
         },
         {
-            "Condo Project Name": "Six99 Condos",
-            "Account Number": "B60628",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Six99 Condos",
+            "Account_Number": "B60628",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 699 Sheppard Ave. East ",
-            "# of Units": 174,
-            "# of Terminations": null,
+            "Address": "699 Sheppard Ave. East",
+            "#_of_Units": 174,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2025-09-29 00:00:00"
         }
     ]
 }

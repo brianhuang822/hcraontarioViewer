@@ -1,17 +1,17 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Dash Developments",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 60,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Dash Developments",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "060",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "159 Avenue Road",
             "TELEPHONE": "416-222-6175",
             "FAX": null,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "143 Avenue Road GP Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B44753",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Dash (Q&S) Inc.",
+            "MemberOperatingName": "Dash (Q&S) Inc.",
+            "MemberVBNum": "B62759",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Dash (Q&S) Inc.",
-            "MEMBEROPERATINGNAME": "Dash (Q&S) Inc.",
-            "MEMBERVBNUM": "B62759",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "143 Avenue Road GP Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B44753",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -110,5 +112,17 @@
             "OBC_WARRANTED_DEFECTS": 0
         }
     ],
-    "umbrellaCondoProjects": []
+    "umbrellaCondoProjects": [
+        {
+            "Condo_Project_Name": "143 Avenue Road",
+            "Account_Number": "B44753",
+            "Project_Status": "Completed",
+            "Location": "TORONTO",
+            "Address": "143 Avenue Rd.",
+            "#_of_Units": 70,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2020-11-18 00:00:00"
+        }
+    ]
 }

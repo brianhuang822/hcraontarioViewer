@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "170 Preston",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 28,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "170 Preston",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "815",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "197 Preston St.",
             "TELEPHONE": "6132273448",
             "FAX": "6132388902",
             "WEBSITEURL": "www.roofoverhead.ca",
             "EMAIL": "anthony@roofoverhead.ca",
-            "SUMM_FREEHOLD": 13,
+            "SUMM_FREEHOLD": 8,
             "SUMM_CONDO": 15,
-            "SUMM_TOTAL": 28,
+            "SUMM_TOTAL": 23,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Roof Over Head Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41063",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "170 Preston Street Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B44734",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "170 Preston Street Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B44734",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Roof Over Head Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41063",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -178,15 +180,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "170 Preston",
-            "Account Number": "B44734",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "170 Preston",
+            "Account_Number": "B44734",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": "170 Preston St.",
-            "# of Units": 15,
-            "# of Terminations": null,
+            "#_of_Units": 15,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-09-21"
+            "Last_Status_Update": "2017-09-21 00:00:00"
         }
     ]
 }

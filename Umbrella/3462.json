@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Kaneff Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 254,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Kaneff Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "169426",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "8501 Mississauga Road",
             "TELEPHONE": "905-454-0221",
             "FAX": "905-454-4600",
             "WEBSITEURL": "www.kaneff.com",
             "EMAIL": "info@kaneff.com",
-            "SUMM_FREEHOLD": 168,
-            "SUMM_CONDO": 86,
-            "SUMM_TOTAL": 254,
+            "SUMM_FREEHOLD": 169,
+            "SUMM_CONDO": 426,
+            "SUMM_TOTAL": 595,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,28 +30,32 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Kaneff Homes Compass Creek Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B26828",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Kaneff Homes Compass Creek Inc. ",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47114",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Kaneff Homes Compass Creek Inc. ",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47114",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Kaneff Homes Compass Creek Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B26828",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Kaneff Homes Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B8113",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Kaneff Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B8113",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Kaneff Homes Corp.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B24301",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Kaneff Homes Corp.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B24301",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -234,81 +238,81 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "COMPASS CREEK",
-            "Account Number": "B26828",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Keystone by Kaneff",
+            "Account_Number": "B47114",
+            "Project_Status": "Completed",
+            "Location": "MISSISSAUGA",
+            "Address": "202-204 Burnhamthorpe E.",
+            "#_of_Units": 406,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2025-08-14 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "FORESTGATE URBAN TOWNS",
+            "Account_Number": "B24301",
+            "Project_Status": "Completed",
+            "Location": "BRAMPTON",
+            "Address": "Knotsberry Circle (Financial Drive & Mississauga Rd",
+            "#_of_Units": 90,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2024-03-05 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "COMPASS CREEK",
+            "Account_Number": "B26828",
+            "Project_Status": "Completed",
             "Location": "MISSISSAUGA",
             "Address": "200 Burnhamthorpe Rd. E.",
-            "# of Units": 147,
-            "# of Terminations": null,
+            "#_of_Units": 147,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1999-12-16"
+            "Last_Status_Update": "1999-12-16 00:00:00"
         },
         {
-            "Condo Project Name": null,
-            "Account Number": "B8113",
-            "Project Status": "Completed",
+            "Condo_Project_Name": null,
+            "Account_Number": "B8113",
+            "Project_Status": "Completed",
             "Location": "BRAMPTON",
             "Address": "320 Mill St.S.",
-            "# of Units": 140,
-            "# of Terminations": null,
+            "#_of_Units": 140,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1988-05-24"
+            "Last_Status_Update": "1988-05-24 00:00:00"
         },
         {
-            "Condo Project Name": null,
-            "Account Number": "B8113",
-            "Project Status": "Completed",
+            "Condo_Project_Name": null,
+            "Account_Number": "B8113",
+            "Project_Status": "Completed",
             "Location": "BRAMPTON",
             "Address": "310 Mill St. S.",
-            "# of Units": 138,
-            "# of Terminations": null,
+            "#_of_Units": 138,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1988-02-15"
+            "Last_Status_Update": "1988-02-15 00:00:00"
         },
         {
-            "Condo Project Name": null,
-            "Account Number": "B8113",
-            "Project Status": "Completed",
+            "Condo_Project_Name": null,
+            "Account_Number": "B8113",
+            "Project_Status": "Completed",
             "Location": "BRAMPTON",
             "Address": "55 Stornwood Crt.",
-            "# of Units": 107,
-            "# of Terminations": null,
+            "#_of_Units": 107,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1987-03-31"
+            "Last_Status_Update": "1987-03-31 00:00:00"
         },
         {
-            "Condo Project Name": "FORESTGATE URBAN TOWNS",
-            "Account Number": "B24301",
-            "Project Status": "In Progress",
-            "Location": "BRAMPTON",
-            "Address": "  Knotsberry Circle (Financial Drive & Mississauga Rd ",
-            "# of Units": 90,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
-        },
-        {
-            "Condo Project Name": "Keystone by Kaneff",
-            "Account Number": "B47114",
-            "Project Status": "In Progress",
-            "Location": "MISSISSAUGA",
-            "Address": " 202-204 Burnhamthorpe E. ",
-            "# of Units": 406,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
-        },
-        {
-            "Condo Project Name": null,
-            "Account Number": "B8113",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": null,
+            "Account_Number": "B8113",
+            "Project_Status": "In Progress",
             "Location": "BRAMPTON",
             "Address": "330 Elgin St.",
-            "# of Units": 141,
-            "# of Terminations": null,
+            "#_of_Units": 141,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ]
 }

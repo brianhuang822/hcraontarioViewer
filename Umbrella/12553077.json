@@ -1,57 +1,61 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Modeno Homes & Sabrina Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 4,
-            "TOTALUNITS": 18,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Modeno Homes & Sabrina Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": 68262.1,
+            "OutstandingAmtTab": 0,
+            "Breach": 68262.1,
+            "LowRise": null,
+            "ChargeableConciliation": 16,
+            "TotalUnits": "825",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "335205.65",
             "ADDRESS": "30 Eglinton Avenue West",
             "TELEPHONE": "647-405-2251",
             "FAX": null,
             "WEBSITEURL": " ",
             "EMAIL": "hunain@modeno.ca",
-            "SUMM_FREEHOLD": 18,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 18,
-            "SUMM_CC": 4,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_FREEHOLD": 8,
+            "SUMM_CONDO": 25,
+            "SUMM_TOTAL": 33,
+            "SUMM_CC": 16,
+            "SUMM_MINOR": 8,
+            "SUMM_MINOR_AMT": 335205.65,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 335205.65
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "10447889 Canada Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48457",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "10736198 Canada Inc. ",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48889",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "10184110 Canada Inc.",
-            "MEMBEROPERATINGNAME": "10184110 Canada Inc.",
-            "MEMBERVBNUM": "B48440",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "10184110 Canada Inc.",
+            "MemberOperatingName": "10184110 Canada Inc.",
+            "MemberVBNum": "B48440",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": "ADMINISTRATIVE PENALTY"
         },
         {
-            "MEMBERNAME": "10736210 Canada Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47865",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "10447889 Canada Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48457",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "10736198 Canada Inc. ",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48889",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "10736210 Canada Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47865",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -124,15 +128,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Next Gen Towns",
-            "Account Number": "B48457",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Next Gen Towns",
+            "Account_Number": "B48457",
+            "Project_Status": "Completed",
             "Location": "WHITBY",
-            "Address": " 400 & 414 Mary Street East ",
-            "# of Units": 38,
-            "# of Terminations": null,
+            "Address": "Railway Engine House Way",
+            "#_of_Units": 38,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2026-03-20 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "2179 Weston Road and Justice Gdns",
+            "Account_Number": "B47865",
+            "Project_Status": "In Progress",
+            "Location": "TORONTO",
+            "Address": "2179 Weston Road and Justice Gdns",
+            "#_of_Units": 11,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

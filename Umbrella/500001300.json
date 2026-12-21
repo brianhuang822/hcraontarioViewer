@@ -1,45 +1,47 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Kingspound Development",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": null,
-            "TOTALUNITS": null,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": null,
+            "UmbrellaName": "Kingspound Development",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "10",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "33 Bay Street",
             "TELEPHONE": "416-508-2699",
             "FAX": null,
             "WEBSITEURL": "https://www.kingspound.com",
             "EMAIL": "adam.tao@kingspound.com",
-            "SUMM_FREEHOLD": null,
-            "SUMM_CONDO": null,
-            "SUMM_TOTAL": null,
-            "SUMM_CC": null,
-            "SUMM_MINOR": null,
-            "SUMM_MINOR_AMT": null,
-            "SUMM_MAJOR": null,
-            "SUMM_MAJOR_AMT": null,
-            "SUMM_TOTAL_CLAIMS": null
+            "SUMM_FREEHOLD": 1,
+            "SUMM_CONDO": 0,
+            "SUMM_TOTAL": 1,
+            "SUMM_CC": 0,
+            "SUMM_MINOR": 0,
+            "SUMM_MINOR_AMT": 0,
+            "SUMM_MAJOR": 0,
+            "SUMM_MAJOR_AMT": 0,
+            "SUMM_TOTAL_CLAIMS": 0
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Greatmaple Construction & Management Inc.",
-            "MEMBEROPERATINGNAME": "Greatmaple Construction & Management Inc.",
-            "MEMBERVBNUM": "B61070",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Kingspound Development (Kennedy Road) Inc.",
+            "MemberOperatingName": "Kingspound Development (Kennedy Road) Inc.",
+            "MemberVBNum": "B60767",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Kingspound Development (Kennedy Road) Inc.",
-            "MEMBEROPERATINGNAME": "Kingspound Development (Kennedy Road) Inc.",
-            "MEMBERVBNUM": "B60767",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Greatmaple Construction & Management Inc.",
+            "MemberOperatingName": "Greatmaple Construction & Management Inc.",
+            "MemberVBNum": "B61070",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [],

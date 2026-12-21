@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B37264",
+            "Account_Number": "B37264",
             "Umbrella": "Silverthorne Homes",
-            "Umbrella ID": "12197373",
-            "VB_NAME": "2117041 Ontario Inc.",
+            "Umbrella_ID": "12197373",
+            "VB_Name": "2117041 Ontario Inc.",
             "OPERATINGNAME": null,
             "CITY": "Dunnville",
-            "HCRA_INITIALLICENSEDATE": "2006-11-27",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-10-31 18:20:09.000 +0000",
-            "Expiry Date": "2024-11-28",
+            "HCRA_INITIALLICENSEDATE": "2006-11-27 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2025-11-28T06:00:15.000Z",
+            "Expiry_Date": "2025-11-28 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1066 Broad Street East",
             "TELEPHONE": "905-701-5550",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "carolsilverthorne@hotmail.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 65,
-            "SUMM_CONDO": 25,
-            "SUMM_TOTAL": 90,
+            "SUMM_FREEHOLD": 55,
+            "SUMM_CONDO": 13,
+            "SUMM_TOTAL": 68,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -84,55 +84,56 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Dominion Terreces",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Dominion Terreces",
+            "Project_Status": "Completed",
             "Location": "DUNNVILLE",
             "Address": "111 South Cayuga St.",
-            "# of Units": 6,
-            "# of Terminations": null,
+            "#_of_Units": 6,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-02-07"
+            "Last_Status_Update": "2019-02-07 00:00:00"
         },
         {
-            "Condo Project Name": "Dominion Terraces",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Dominion Terraces",
+            "Project_Status": "Completed",
             "Location": "DUNNVILLE",
             "Address": "111 South Cayuga St.",
-            "# of Units": 6,
-            "# of Terminations": null,
+            "#_of_Units": 6,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-07-07"
+            "Last_Status_Update": "2017-07-07 00:00:00"
         },
         {
-            "Condo Project Name": "Dominion Terraces",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Dominion Terraces",
+            "Project_Status": "Completed",
             "Location": "DUNNVILLE",
             "Address": "111 South Cayuga St.",
-            "# of Units": 5,
-            "# of Terminations": null,
+            "#_of_Units": 5,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2015-08-19"
+            "Last_Status_Update": "2015-08-19 00:00:00"
         },
         {
-            "Condo Project Name": "Dominion Terraces",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Dominion Terraces",
+            "Project_Status": "Completed",
             "Location": "DUNNVILLE",
             "Address": "111 South Cayuga St.",
-            "# of Units": 4,
-            "# of Terminations": null,
+            "#_of_Units": 4,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2015-06-02"
+            "Last_Status_Update": "2015-06-02 00:00:00"
         },
         {
-            "Condo Project Name": "Dominion Terraces",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Dominion Terraces",
+            "Project_Status": "Completed",
             "Location": "DUNNVILLE",
             "Address": "111 South Cayuga St.",
-            "# of Units": 4,
-            "# of Terminations": null,
+            "#_of_Units": 4,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2014-06-30"
+            "Last_Status_Update": "2014-06-30 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

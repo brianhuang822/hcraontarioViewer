@@ -1,26 +1,26 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Ikore Developments",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 494,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 7500,
-            "ADDRESS": "101 Westcreek Drive, 2nd Floor",
+            "UmbrellaName": "Ikore Developments",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 2,
+            "TotalUnits": "0695",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "7500.00",
+            "ADDRESS": "101 Westcreek Drive",
             "TELEPHONE": "905-264-2772",
             "FAX": "905-264-7254",
             "WEBSITEURL": " ",
             "EMAIL": "rob@ikore.ca",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 494,
-            "SUMM_TOTAL": 494,
-            "SUMM_CC": 1,
+            "SUMM_CONDO": 695,
+            "SUMM_TOTAL": 695,
+            "SUMM_CC": 2,
             "SUMM_MINOR": 1,
             "SUMM_MINOR_AMT": 7500,
             "SUMM_MAJOR": 0,
@@ -30,34 +30,46 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Ikore Developments Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B44447",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Ikore (Ellesmere) Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B49056",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1461 Lawrence Avenue West Holdings Inc.",
-            "MEMBEROPERATINGNAME": "7 On The Park",
-            "MEMBERVBNUM": "B46367",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Ikore (Major Weston) Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B62300",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Ikore (Major Weston) Ltd.",
-            "MEMBEROPERATINGNAME": "Ikore (Major Weston) Ltd.",
-            "MEMBERVBNUM": "B62300",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Ikore (Emery Creek) Inc.",
+            "MemberOperatingName": "Ikore (Emery Creek) Inc.",
+            "MemberVBNum": "B62213",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2410174 Ontario Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B44446",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "2410174 Ontario Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B44446",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Ikore (Emery Creek) Inc.",
-            "MEMBEROPERATINGNAME": "Ikore (Emery Creek) Inc.",
-            "MEMBERVBNUM": "B62213",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Ikore Developments Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B44447",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "1461 Lawrence Avenue West Holdings Inc.",
+            "MemberOperatingName": "7 On The Park",
+            "MemberVBNum": "B46367",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -196,26 +208,37 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "1461 Lawrence Avenue West",
-            "Account Number": "B46367",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Elle Condominium",
+            "Account_Number": "B49056",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 1461 Lawrence Ave., W. ",
-            "# of Units": 216,
-            "# of Terminations": null,
+            "Address": "1350 Ellesmere Road",
+            "#_of_Units": 250,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-09-29"
+            "Last_Status_Update": "2024-12-16 00:00:00"
         },
         {
-            "Condo Project Name": "Avenue On 7",
-            "Account Number": "B44446",
-            "Project Status": "Completed",
-            "Location": "WOODBRIDGE",
-            "Address": " 4800 Hwy. 7 ",
-            "# of Units": 278,
-            "# of Terminations": null,
+            "Condo_Project_Name": "1461 Lawrence Avenue West",
+            "Account_Number": "B46367",
+            "Project_Status": "Completed",
+            "Location": "TORONTO",
+            "Address": "1461 Lawrence Ave., W.",
+            "#_of_Units": 216,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-04-08"
+            "Last_Status_Update": "2022-09-29 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Avenue On 7",
+            "Account_Number": "B44446",
+            "Project_Status": "Completed",
+            "Location": "WOODBRIDGE",
+            "Address": "4800 Hwy. 7",
+            "#_of_Units": 278,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2019-04-08 00:00:00"
         }
     ]
 }

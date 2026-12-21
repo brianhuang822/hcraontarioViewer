@@ -1,17 +1,17 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Metrics Communities",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 1,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Metrics Communities",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "10",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "8750 Jane Street",
             "TELEPHONE": "905-597-1225",
             "FAX": "905-597-0096",
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Peakview Developments Inc.",
-            "MEMBEROPERATINGNAME": "Peakview Developments Inc.",
-            "MEMBERVBNUM": "B60352",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "2727931 Ontario Inc.",
+            "MemberOperatingName": "Metrics Communities",
+            "MemberVBNum": "B60337",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2727931 Ontario Inc.",
-            "MEMBEROPERATINGNAME": "Metrics Communities",
-            "MEMBERVBNUM": "B60337",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Peakview Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B60352",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [

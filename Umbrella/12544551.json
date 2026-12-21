@@ -1,17 +1,17 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Jones Construction",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 1,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Jones Construction",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "10",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "1415 Scugog Line 12, R.R.2",
             "TELEPHONE": "416/677-5402",
             "FAX": null,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "1585191 Ontario Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B45072",
-            "MEMBERLICENCESTATUS": "Refused"
+            "MemberName": "1585191 Ontario Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B45072",
+            "MemberLicenceStatus": "Refused",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1585191 Ontario Ltd.",
-            "MEMBEROPERATINGNAME": "Jones Construction",
-            "MEMBERVBNUM": "B33977",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "1585191 Ontario Ltd.",
+            "MemberOperatingName": "Jones Construction",
+            "MemberVBNum": "B33977",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [

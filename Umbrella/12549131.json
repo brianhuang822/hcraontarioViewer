@@ -1,17 +1,17 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Allied REIT",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 5,
-            "TOTALUNITS": 132,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 8098.37,
+            "UmbrellaName": "Allied REIT",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 6,
+            "TotalUnits": null,
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "8098.37",
             "ADDRESS": "134 Peter St., Ste 1700",
             "TELEPHONE": "416/977-9002",
             "FAX": null,
@@ -20,7 +20,7 @@
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 132,
             "SUMM_TOTAL": 132,
-            "SUMM_CC": 5,
+            "SUMM_CC": 6,
             "SUMM_MINOR": 5,
             "SUMM_MINOR_AMT": 8098.37,
             "SUMM_MAJOR": 0,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "489-539 King Street West Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47173",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "RA King/Portland Nominee Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46512",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "RA King/Portland Nominee Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46512",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "489-539 King Street West Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47173",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -112,26 +114,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Kingly Condos",
-            "Account Number": "B46512",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Kingly Condos",
+            "Account_Number": "B46512",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 501 Adelaide St. West ",
-            "# of Units": 133,
-            "# of Terminations": null,
+            "Address": "501 Adelaide St. West",
+            "#_of_Units": 133,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-03-17"
+            "Last_Status_Update": "2020-03-17 00:00:00"
         },
         {
-            "Condo Project Name": "489-539 King Street West.",
-            "Account Number": "B47173",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "489-539 King Street West.",
+            "Account_Number": "B47173",
+            "Project_Status": "In Progress",
             "Location": "TORONTO",
-            "Address": " 489-539 King St. W. ",
-            "# of Units": 440,
-            "# of Terminations": null,
+            "Address": "489-539 King St. W.",
+            "#_of_Units": 440,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ]
 }

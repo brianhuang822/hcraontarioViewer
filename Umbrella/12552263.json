@@ -1,26 +1,26 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "NAHID",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 0,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "NAHID",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 5,
+            "TotalUnits": "0120",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "31 Scarsdale Road",
             "TELEPHONE": "416-451-5252",
             "FAX": null,
             "WEBSITEURL": "https://optionsdevelopment.ca",
             "EMAIL": "arjang.zandnia@optionsdevelopment.ca",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
+            "SUMM_CONDO": 120,
+            "SUMM_TOTAL": 120,
+            "SUMM_CC": 5,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -30,53 +30,64 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "615 Kennedy Road Inc.",
-            "MEMBEROPERATINGNAME": "615 Kennedy Road Inc.",
-            "MEMBERVBNUM": "B60188",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "615 Kennedy Road Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B60188",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "800 Broadview Ave Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47552",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "800 Broadview Ave Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47552",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "80 Harbour Inc.",
-            "MEMBEROPERATINGNAME": "80 Harbour Inc.",
-            "MEMBERVBNUM": "B61275",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "1256 Markham Road Limited Partnership",
+            "MemberOperatingName": "1256 Markham Road Limited Partnership",
+            "MemberVBNum": "B63052",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Nahid Corporation",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48224",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "80 Harbour Inc.",
+            "MemberOperatingName": "80 Harbour Inc.",
+            "MemberVBNum": "B61275",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "Nahid Corporation",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48224",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "800 Broadview Avenue Inc.",
-            "Account Number": "B47552",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "800 Broadview Avenue Inc.",
+            "Account_Number": "B47552",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 800 Broadview Ave. ",
-            "# of Units": 33,
-            "# of Terminations": null,
+            "Address": "800 Broadview Ave.",
+            "#_of_Units": 33,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2025-11-18 00:00:00"
         },
         {
-            "Condo Project Name": "Nahid Kennedy",
-            "Account Number": "B60188",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Nahid Kennedy",
+            "Account_Number": "B60188",
+            "Project_Status": "In Progress",
             "Location": "TORONTO",
-            "Address": " 615 Kennedy Road ",
-            "# of Units": 215,
-            "# of Terminations": null,
+            "Address": "615 Kennedy Road",
+            "#_of_Units": 269,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ]
 }

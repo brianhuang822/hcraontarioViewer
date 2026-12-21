@@ -1,39 +1,47 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Springbrook Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": null,
-            "TOTALUNITS": null,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": null,
+            "UmbrellaName": "Springbrook Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "10",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "656 Highvalley Road",
             "TELEPHONE": "647-886-7233",
             "FAX": "905-648-7288",
             "WEBSITEURL": null,
             "EMAIL": "saddiquekhan@hotmail.com",
-            "SUMM_FREEHOLD": null,
-            "SUMM_CONDO": null,
-            "SUMM_TOTAL": null,
-            "SUMM_CC": null,
-            "SUMM_MINOR": null,
-            "SUMM_MINOR_AMT": null,
-            "SUMM_MAJOR": null,
-            "SUMM_MAJOR_AMT": null,
-            "SUMM_TOTAL_CLAIMS": null
+            "SUMM_FREEHOLD": 1,
+            "SUMM_CONDO": 0,
+            "SUMM_TOTAL": 1,
+            "SUMM_CC": 0,
+            "SUMM_MINOR": 0,
+            "SUMM_MINOR_AMT": 0,
+            "SUMM_MAJOR": 0,
+            "SUMM_MAJOR_AMT": 0,
+            "SUMM_TOTAL_CLAIMS": 0
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "1000302130 Ontario Inc.",
-            "MEMBEROPERATINGNAME": "1000302130 Ontario Inc.",
-            "MEMBERVBNUM": "B61738",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "1000302130 Ontario Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B61738",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "Springbrook Associates Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41274",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [],

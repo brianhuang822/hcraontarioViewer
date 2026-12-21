@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "HMA Group",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 0,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "HMA Group",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "20",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "362 Oxford Street East",
             "TELEPHONE": "519-709-8260",
             "FAX": null,
             "WEBSITEURL": null,
             "EMAIL": null,
-            "SUMM_FREEHOLD": 0,
+            "SUMM_FREEHOLD": 2,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_TOTAL": 2,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,16 +30,25 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Effective Holdings Inc.",
-            "MEMBEROPERATINGNAME": "HMA Holdings Inc.",
-            "MEMBERVBNUM": "B60108",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Dahab Homes Inc.",
+            "MemberOperatingName": "Dahab Homes Inc.",
+            "MemberVBNum": "B60532",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Dahab Homes Inc.",
-            "MEMBEROPERATINGNAME": "Dahab Homes Inc.",
-            "MEMBERVBNUM": "B60532",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Effective Holdings Inc.",
+            "MemberOperatingName": "Effective Holdings Inc.",
+            "MemberVBNum": "B60108",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "Backyard Homes Canada Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B63408",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [],

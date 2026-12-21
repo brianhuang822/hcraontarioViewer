@@ -1,57 +1,61 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Kaleido Developments",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": 35689.17,
-            "OUTSTANDINGAMTTAB": 0,
-            "BREACH": 35689.17,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 15,
-            "TOTALUNITS": 74,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 30516.61,
+            "UmbrellaName": "Kaleido Developments",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": 8108431.3,
+            "OutstandingAmtTab": 5373571.42,
+            "Breach": 2734859.88,
+            "LowRise": null,
+            "ChargeableConciliation": 110,
+            "TotalUnits": null,
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "3805936.43",
             "ADDRESS": "595 Cityview Boulevard",
             "TELEPHONE": null,
             "FAX": null,
             "WEBSITEURL": " ",
             "EMAIL": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 74,
-            "SUMM_TOTAL": 74,
-            "SUMM_CC": 15,
-            "SUMM_MINOR": 4,
-            "SUMM_MINOR_AMT": 30516.61,
+            "SUMM_CONDO": 83,
+            "SUMM_TOTAL": 83,
+            "SUMM_CC": 110,
+            "SUMM_MINOR": 48,
+            "SUMM_MINOR_AMT": 3805936.43,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 30516.61
+            "SUMM_TOTAL_CLAIMS": 3805936.43
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Kaleido Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46989",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Landmark-416 Dundas St. Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48984",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Kaleido Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46946",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Kaleido Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46989",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Landmark-416 Dundas St. Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48984",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "665-671 Sheppard Avenue West Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48401",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "665-671 Sheppard Avenue West Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48401",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Kaleido Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46946",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -146,48 +150,48 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Four Sixteen Whitby Condos",
-            "Account Number": "B48984",
-            "Project Status": "Cancelled",
+            "Condo_Project_Name": "Elevate",
+            "Account_Number": "B46946",
+            "Project_Status": "Completed",
+            "Location": "TORONTO",
+            "Address": "485 Logan Ave.",
+            "#_of_Units": 41,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2023-12-20 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Four Sixteen Whitby Condos",
+            "Account_Number": "B48984",
+            "Project_Status": "Cancelled",
             "Location": "WHITBY",
             "Address": " 416 Dundas Street East ",
-            "# of Units": 105,
-            "# of Terminations": null,
+            "#_of_Units": 105,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": "Vendor unable to obtain satisfactory financing",
-            "Last Status Update": "2022-11-21"
+            "Last_Status_Update": "2022-11-21 00:00:00"
         },
         {
-            "Condo Project Name": "Nova Towns",
-            "Account Number": "B46946",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Nova Towns",
+            "Account_Number": "B46946",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 57-63 Finch Ave. W. ",
-            "# of Units": 42,
-            "# of Terminations": null,
+            "Address": "57-63 Finch Ave. W.",
+            "#_of_Units": 42,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-01-24"
+            "Last_Status_Update": "2022-01-24 00:00:00"
         },
         {
-            "Condo Project Name": "Harrington Residences",
-            "Account Number": "B48401",
-            "Project Status": "Cancelled",
+            "Condo_Project_Name": "Harrington Residences",
+            "Account_Number": "B48401",
+            "Project_Status": "Cancelled",
             "Location": "TORONTO",
             "Address": " 665-671 Sheppard Ave. W. ",
-            "# of Units": 65,
-            "# of Terminations": 45,
+            "#_of_Units": 65,
+            "#_of_Terminations": 45,
             "HCRA_CANCELLATIONREASON": "Vendor unable to obtain satisfactory financing",
-            "Last Status Update": "2021-06-02"
-        },
-        {
-            "Condo Project Name": "Elevate",
-            "Account Number": "B46946",
-            "Project Status": "In Progress",
-            "Location": "TORONTO",
-            "Address": " 485 Logan Ave. ",
-            "# of Units": 41,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2021-06-02 00:00:00"
         }
     ]
 }

@@ -1,41 +1,68 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Hanna Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": null,
-            "TOTALUNITS": null,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": null,
+            "UmbrellaName": "Hanna Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "13",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "40000.00",
             "ADDRESS": "126 McGregor Crescent",
             "TELEPHONE": "647-938-0770",
             "FAX": null,
             "WEBSITEURL": null,
             "EMAIL": "mmkenginc@gmail.com",
-            "SUMM_FREEHOLD": null,
-            "SUMM_CONDO": null,
-            "SUMM_TOTAL": null,
-            "SUMM_CC": null,
-            "SUMM_MINOR": null,
-            "SUMM_MINOR_AMT": null,
-            "SUMM_MAJOR": null,
-            "SUMM_MAJOR_AMT": null,
-            "SUMM_TOTAL_CLAIMS": null
+            "SUMM_FREEHOLD": 1,
+            "SUMM_CONDO": 3,
+            "SUMM_TOTAL": 4,
+            "SUMM_CC": 1,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 40000,
+            "SUMM_MAJOR": 0,
+            "SUMM_MAJOR_AMT": 0,
+            "SUMM_TOTAL_CLAIMS": 40000
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "St. Anthony Development Group Ltd.",
-            "MEMBEROPERATINGNAME": "St. Anthony Development Group Ltd.",
-            "MEMBERVBNUM": "B62397",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "St. Anthony Development Group Ltd.",
+            "MemberOperatingName": "St. Anthony Development Group Ltd.",
+            "MemberVBNum": "B62397",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "Hanna Homes Construction Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47113",
+            "MemberLicenceStatus": "Licensed with Conditions",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "2593411 Ontario Inc.",
+            "MemberOperatingName": "2593411 Ontario Inc.",
+            "MemberVBNum": "B62792",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [],
-    "umbrellaCondoProjects": []
+    "umbrellaCondoProjects": [
+        {
+            "Condo_Project_Name": "Chicopee Heights Development",
+            "Account_Number": "B62397",
+            "Project_Status": "Pending",
+            "Location": "KITCHENER",
+            "Address": "99-109 North Hill Place",
+            "#_of_Units": 4,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        }
+    ]
 }

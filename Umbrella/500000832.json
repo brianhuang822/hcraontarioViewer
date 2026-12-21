@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Mondconsult",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 0,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Mondconsult",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "2145",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "400 Creditstone Road",
             "TELEPHONE": "905-669-4080",
             "FAX": "905-669-4550",
             "WEBSITEURL": "https://www.mondconsult.com",
             "EMAIL": "arodan@mondconsult.com",
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_FREEHOLD": 2,
+            "SUMM_CONDO": 145,
+            "SUMM_TOTAL": 147,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,34 +30,39 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "128 Munro Developments Corporation",
-            "MEMBEROPERATINGNAME": "128 Munro Developments Corporation",
-            "MEMBERVBNUM": "B61403",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Mondconsult Management Corp.",
+            "MemberOperatingName": "Mondconsult Management Corp.",
+            "MemberVBNum": "B61528",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Mondconsult Limited",
-            "MEMBEROPERATINGNAME": "Mondconsult Limited",
-            "MEMBERVBNUM": "B47350",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Mondconsult Limited",
+            "MemberOperatingName": "Mondconsult Limited",
+            "MemberVBNum": "B47350",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "595 Old Orchard Grove Corp.",
-            "MEMBEROPERATINGNAME": "595 Old Orchard Grove Corp.",
-            "MEMBERVBNUM": "B61405",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Mond Developments Ltd.",
+            "MemberOperatingName": "Mond Developments Ltd.",
+            "MemberVBNum": "B60651",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Mondconsult Management Corp.",
-            "MEMBEROPERATINGNAME": "Mondconsult Management Corp.",
-            "MEMBERVBNUM": "B61528",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "595 Old Orchard Grove Corp.",
+            "MemberOperatingName": "595 Old Orchard Grove Corp.",
+            "MemberVBNum": "B61405",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Mond Developments Ltd.",
-            "MEMBEROPERATINGNAME": "Mond Developments Ltd.",
-            "MEMBERVBNUM": "B60651",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "128 Munro Developments Corporation",
+            "MemberOperatingName": "128 Munro Developments Corporation",
+            "MemberVBNum": "B61403",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [],

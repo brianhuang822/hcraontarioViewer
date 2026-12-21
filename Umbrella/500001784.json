@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Golf Links Estates",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 100,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Golf Links Estates",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "13121",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "383 Kincardine Avenue",
             "TELEPHONE": "519-386-5800",
             "FAX": null,
             "WEBSITEURL": null,
             "EMAIL": "kelden24@gmail.com",
-            "SUMM_FREEHOLD": 1,
-            "SUMM_CONDO": 99,
-            "SUMM_TOTAL": 100,
+            "SUMM_FREEHOLD": 13,
+            "SUMM_CONDO": 121,
+            "SUMM_TOTAL": 134,
             "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,22 +30,25 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Kelden Development Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B19939",
-            "MEMBERLICENCESTATUS": "Revoked"
+            "MemberName": "Golf Links Estates Ltd.",
+            "MemberOperatingName": "Golf Links Estate Ltd.",
+            "MemberVBNum": "B61618",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Kelden Development Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B45109",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Kelden Development Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B45109",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Golf Links Estates Ltd.",
-            "MEMBEROPERATINGNAME": "Golf Links Estate Ltd.",
-            "MEMBERVBNUM": "B61618",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Kelden Development Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B19939",
+            "MemberLicenceStatus": "Revoked",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -184,103 +187,125 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Windermere Estates",
-            "Account Number": "B45109",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Windermere Estates",
+            "Account_Number": "B45109",
+            "Project_Status": "Completed",
             "Location": "KINCARDINE",
             "Address": " 775 Campbell Ave. ",
-            "# of Units": 12,
-            "# of Terminations": null,
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-09-08"
+            "Last_Status_Update": "2021-09-08 00:00:00"
         },
         {
-            "Condo Project Name": "Troon Estates",
-            "Account Number": "B45109",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Troon Estates",
+            "Account_Number": "B45109",
+            "Project_Status": "Completed",
             "Location": "PORT ELGIN",
             "Address": " 1050 Waterloo St. ",
-            "# of Units": 14,
-            "# of Terminations": null,
+            "#_of_Units": 14,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-08-27"
+            "Last_Status_Update": "2020-08-27 00:00:00"
         },
         {
-            "Condo Project Name": "Troon Estates",
-            "Account Number": "B45109",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Troon Estates",
+            "Account_Number": "B45109",
+            "Project_Status": "Completed",
             "Location": "PORT ELGIN",
             "Address": " 1050 Waterloo St. ",
-            "# of Units": 10,
-            "# of Terminations": null,
+            "#_of_Units": 10,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-04-09"
+            "Last_Status_Update": "2020-04-09 00:00:00"
         },
         {
-            "Condo Project Name": "Troon Estates",
-            "Account Number": "B45109",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Troon Estates",
+            "Account_Number": "B45109",
+            "Project_Status": "Completed",
             "Location": "PORT ELGIN",
             "Address": " 1050 Waterloo St. ",
-            "# of Units": 11,
-            "# of Terminations": null,
+            "#_of_Units": 11,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-11-14"
+            "Last_Status_Update": "2019-11-14 00:00:00"
         },
         {
-            "Condo Project Name": "Grenville Estates",
-            "Account Number": "B45109",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Grenville Estates",
+            "Account_Number": "B45109",
+            "Project_Status": "Completed",
             "Location": "SOUTHAMPTON",
             "Address": "246 Grey St.",
-            "# of Units": 7,
-            "# of Terminations": null,
+            "#_of_Units": 7,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-02-21"
+            "Last_Status_Update": "2019-02-21 00:00:00"
         },
         {
-            "Condo Project Name": "Grenville Estates",
-            "Account Number": "B45109",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Grenville Estates",
+            "Account_Number": "B45109",
+            "Project_Status": "Completed",
             "Location": "SOUTHAMPTON",
             "Address": "246 Grey St.",
-            "# of Units": 14,
-            "# of Terminations": null,
+            "#_of_Units": 14,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-08-30"
+            "Last_Status_Update": "2018-08-30 00:00:00"
         },
         {
-            "Condo Project Name": "Grenville Estates",
-            "Account Number": "B45109",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Grenville Estates",
+            "Account_Number": "B45109",
+            "Project_Status": "Completed",
             "Location": "SOUTHAMPTON",
             "Address": "246 Grey St.",
-            "# of Units": 10,
-            "# of Terminations": null,
+            "#_of_Units": 10,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-05-17"
+            "Last_Status_Update": "2018-05-17 00:00:00"
         },
         {
-            "Condo Project Name": "Grenville Estates",
-            "Account Number": "B45109",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Grenville Estates",
+            "Account_Number": "B45109",
+            "Project_Status": "Completed",
             "Location": "SOUTHAMPTON",
             "Address": "246 Grey St.",
-            "# of Units": 14,
-            "# of Terminations": null,
+            "#_of_Units": 14,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-11-01"
+            "Last_Status_Update": "2017-11-01 00:00:00"
         },
         {
-            "Condo Project Name": "Grenville Estates",
-            "Account Number": "B45109",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Grenville Estates",
+            "Account_Number": "B45109",
+            "Project_Status": "Completed",
             "Location": "SOUTHAMPTON",
             "Address": "224 Grey St. S.",
-            "# of Units": 7,
-            "# of Terminations": null,
+            "#_of_Units": 7,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-06-30"
+            "Last_Status_Update": "2017-06-30 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Fairway Estates",
+            "Account_Number": "B45109",
+            "Project_Status": "Pending",
+            "Location": "KINCARDINE",
+            "Address": "1182 Queen Street",
+            "#_of_Units": 45,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Camden Estates",
+            "Account_Number": "B61618",
+            "Project_Status": "Pending",
+            "Location": "PORT ELGIN",
+            "Address": "1071 Waterloo Street",
+            "#_of_Units": 43,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

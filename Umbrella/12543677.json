@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Lifestyle Custom Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 196,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Lifestyle Custom Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "7202",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "2229 Kingston Road",
             "TELEPHONE": "416-882-1758",
             "FAX": null,
             "WEBSITEURL": " ",
             "EMAIL": null,
-            "SUMM_FREEHOLD": 9,
-            "SUMM_CONDO": 187,
-            "SUMM_TOTAL": 196,
+            "SUMM_FREEHOLD": 7,
+            "SUMM_CONDO": 202,
+            "SUMM_TOTAL": 209,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,46 +30,53 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Merge Condos Limited Partnership",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47983",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Cliffside Village GP Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B61590",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Cliffside Village Limited Partnership",
-            "MEMBEROPERATINGNAME": "LCH Developments",
-            "MEMBERVBNUM": "B62822",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Merge Condos Limited Partnership",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47983",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1825306 Ontario Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B43955",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Park Central Limited Partnership",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B62692",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Lifestyle Custom Homes Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B45733",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "169-175 Church Towns Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B44754",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "169-175 Church Towns Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B44754",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Lifestyle Custom Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B45733",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Park Central Limited Partnership",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B62692",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "1825306 Ontario Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B43955",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Cliffside Village GP Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B61590",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Cliffside Village Limited Partnership",
+            "MemberOperatingName": "LCH Developments",
+            "MemberVBNum": "B62822",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -164,26 +171,37 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "The Merge Condos",
-            "Account Number": "B47983",
-            "Project Status": "Completed",
-            "Location": "TORONTO",
-            "Address": " 90 Glen Everest Road ",
-            "# of Units": 190,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2023-08-25"
+            "Condo_Project_Name": "Cliffside Village Condos",
+            "Account_Number": "B62822",
+            "Project_Status": "Cancelled",
+            "Location": "SCARBOROUGH",
+            "Address": " 2328-2350 Kingston Rd ",
+            "#_of_Units": 199,
+            "#_of_Terminations": 14,
+            "HCRA_CANCELLATIONREASON": "Sales threshold not met",
+            "Last_Status_Update": "2024-10-31 00:00:00"
         },
         {
-            "Condo Project Name": "One6Nine Jones",
-            "Account Number": "B44754",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Merge Condos",
+            "Account_Number": "B47983",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 169 Jones Ave. ",
-            "# of Units": 12,
-            "# of Terminations": null,
+            "Address": "90 Glen Everest Road",
+            "#_of_Units": 190,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-05-09"
+            "Last_Status_Update": "2023-08-25 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "One6Nine Jones",
+            "Account_Number": "B44754",
+            "Project_Status": "Completed",
+            "Location": "TORONTO",
+            "Address": "169 Jones Ave.",
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2019-05-09 00:00:00"
         }
     ]
 }

@@ -1,87 +1,90 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Rise Developments",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 0,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Rise Developments",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 8,
+            "TotalUnits": null,
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "20944.93",
             "ADDRESS": "1962 Yonge Street",
             "TELEPHONE": "647-505-9074",
             "FAX": null,
             "WEBSITEURL": "www.risedev.ca",
             "EMAIL": "ram.dinary@gmail.com",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_CONDO": 93,
+            "SUMM_TOTAL": 93,
+            "SUMM_CC": 8,
+            "SUMM_MINOR": 2,
+            "SUMM_MINOR_AMT": 20944.93,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 20944.93
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "1455 - 1475 O'Connor Development Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48280",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "1455 - 1475 O'Connor Development Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48280",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "123 Maurice Developments Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48574",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "224 Kerr Developments Ltd.",
+            "MemberOperatingName": "224 Kerr Developments Ltd.",
+            "MemberVBNum": "B60661",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "224 Kerr Developments Ltd.",
-            "MEMBEROPERATINGNAME": "224 Kerr Developments Ltd.",
-            "MEMBERVBNUM": "B60661",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "123 Maurice Developments Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48574",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Amsterdam Urban Towns",
-            "Account Number": "B48280",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Berkshire Residences",
+            "Account_Number": "B48574",
+            "Project_Status": "Completed",
+            "Location": "OAKVILLE",
+            "Address": "123 Maurice Dr.",
+            "#_of_Units": 55,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2025-06-26 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Amsterdam Urban Towns",
+            "Account_Number": "B48280",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 1455-1475 O'Connor Drive ",
-            "# of Units": 52,
-            "# of Terminations": null,
+            "Address": "O'Connor Drive",
+            "#_of_Units": 52,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2025-06-04 00:00:00"
         },
         {
-            "Condo Project Name": "Berkshire Residences",
-            "Account Number": "B48574",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Deane",
+            "Account_Number": "B60661",
+            "Project_Status": "In Progress",
             "Location": "OAKVILLE",
-            "Address": " 123 Maurice Dr. ",
-            "# of Units": 55,
-            "# of Terminations": null,
+            "Address": "100 Deane Avenue",
+            "#_of_Units": 123,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
-        },
-        {
-            "Condo Project Name": "The Deane",
-            "Account Number": "B60661",
-            "Project Status": "In Progress",
-            "Location": "OAKVILLE",
-            "Address": " 224 Kerr Street ",
-            "# of Units": 126,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ]
 }

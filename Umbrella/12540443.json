@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Hyde Construction",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 84,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Hyde Construction",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "8433",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "258 Burritt St",
             "TELEPHONE": "519-271-1771",
             "FAX": "519/271-2815",
             "WEBSITEURL": " ",
             "EMAIL": "lisa@hydeconstruction.com",
-            "SUMM_FREEHOLD": 73,
-            "SUMM_CONDO": 11,
-            "SUMM_TOTAL": 84,
+            "SUMM_FREEHOLD": 84,
+            "SUMM_CONDO": 33,
+            "SUMM_TOTAL": 117,
             "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Hyde Construction Limited",
-            "MEMBEROPERATINGNAME": "Hyde Construction Limited",
-            "MEMBERVBNUM": "B21653",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Peter James Hyde",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B18113",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Peter James Hyde",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B18113",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Hyde Construction Limited",
+            "MemberOperatingName": "Hyde Construction Limited",
+            "MemberVBNum": "B21653",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -310,48 +312,70 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "NORTH POINTE ESTATES",
-            "Account Number": "B21653",
-            "Project Status": null,
+            "Condo_Project_Name": "Vivian Village",
+            "Account_Number": "B21653",
+            "Project_Status": "Completed",
+            "Location": "STRATFORD",
+            "Address": "3202 Vivian Line 37",
+            "#_of_Units": 14,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2025-08-11 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Vivian Village",
+            "Account_Number": "B21653",
+            "Project_Status": "Completed",
+            "Location": "STRATFORD",
+            "Address": "3202 Vivian Line 37",
+            "#_of_Units": 14,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2024-10-02 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Vivian Village",
+            "Account_Number": "B21653",
+            "Project_Status": "Completed",
+            "Location": "STRATFORD",
+            "Address": "3202 Vivian Line 37",
+            "#_of_Units": 8,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2024-04-25 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Vivian Village",
+            "Account_Number": "B21653",
+            "Project_Status": "Completed",
+            "Location": "STRATFORD",
+            "Address": "3202 Vivian Line 37",
+            "#_of_Units": 14,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2023-08-18 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Vivian Village",
+            "Account_Number": "B21653",
+            "Project_Status": "In Progress",
+            "Location": "STRATFORD",
+            "Address": "3202 vivian line",
+            "#_of_Units": 14,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "NORTH POINTE ESTATES",
+            "Account_Number": "B21653",
+            "Project_Status": "Pending",
             "Location": "STRATFORD",
             "Address": "North Pointe Dr.",
-            "# of Units": 30,
-            "# of Terminations": null,
+            "#_of_Units": 30,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Vivian Village",
-            "Account Number": "B21653",
-            "Project Status": "Completed",
-            "Location": "STRATFORD",
-            "Address": " 3202 Vivian Line 37 ",
-            "# of Units": 14,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2023-08-18"
-        },
-        {
-            "Condo Project Name": "Vivian Village",
-            "Account Number": "B21653",
-            "Project Status": "In Progress",
-            "Location": "STRATFORD",
-            "Address": " 3202 Vivian Line 37 ",
-            "# of Units": 8,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
-        },
-        {
-            "Condo Project Name": "Vivian Village",
-            "Account Number": "B21653",
-            "Project Status": "In Progress",
-            "Location": "STRATFORD",
-            "Address": " 3202 Vivian Line 37 ",
-            "# of Units": 14,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ]
 }

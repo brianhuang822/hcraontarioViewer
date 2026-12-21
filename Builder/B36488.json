@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B36488",
+            "Account_Number": "B36488",
             "Umbrella": "Concord CityPlace",
-            "Umbrella ID": "12143241",
-            "VB_NAME": "CityPlace Developments Corp.",
+            "Umbrella_ID": "12143241",
+            "VB_Name": "CityPlace Developments Corp.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2006-03-07",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-03-21 20:42:08.000 +0000",
-            "Expiry Date": "2024-03-08",
+            "HCRA_INITIALLICENSEDATE": "2006-03-07 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2025-03-08T06:00:14.000Z",
+            "Expiry_Date": "2025-03-08 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "82 Queens Wharf Road",
             "TELEPHONE": "416-813-0333",
             "FAX": "416-813-0300",
             "WEBSITEURL": " ",
             "EMAIL": "therese.tran@concordadex.com",
-            "ACCOUNTNUMBER": "B36488",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 32,
-            "SUMM_TOTAL": 32,
+            "SUMM_CONDO": 2,
+            "SUMM_TOTAL": 2,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -180,35 +180,36 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Block 29-  Building S and T (Parade 2)",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Block 29-  Building S and T (Parade 2)",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "21/151 Iceboat Terrace/Dan Leckie Way",
-            "# of Units": 921,
-            "# of Terminations": null,
+            "#_of_Units": 921,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2013-03-28"
+            "Last_Status_Update": "2013-03-28 00:00:00"
         },
         {
-            "Condo Project Name": "Block 26W-  Building U & V (Parade 1)",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Block 26W-  Building U & V (Parade 1)",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "15/10 Iceboat TerrCapreol Crt. Fort York Blvd.",
-            "# of Units": 835,
-            "# of Terminations": null,
+            "#_of_Units": 835,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2011-05-27"
+            "Last_Status_Update": "2011-05-27 00:00:00"
         },
         {
-            "Condo Project Name": "Block 26E-  Building Q & R (Luna & Luna Vista",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Block 26E-  Building Q & R (Luna & Luna Vista",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "25 Capreol Crt.",
-            "# of Units": 712,
-            "# of Terminations": null,
+            "#_of_Units": 712,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2010-06-17"
+            "Last_Status_Update": "2010-06-17 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

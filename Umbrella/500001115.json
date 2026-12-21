@@ -1,51 +1,54 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Altona Group",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": 4100.27,
-            "OUTSTANDINGAMTTAB": 4100.27,
-            "BREACH": 0,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 3,
-            "TOTALUNITS": 52,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 2120,
+            "UmbrellaName": "Altona Group",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": 225096.67,
+            "OutstandingAmtTab": 225096.67,
+            "Breach": 0,
+            "LowRise": null,
+            "ChargeableConciliation": 3,
+            "TotalUnits": "630",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "53660.00",
             "ADDRESS": "11 Progress Avenue",
             "TELEPHONE": "416-623-4903",
             "FAX": "416-642-1799",
             "WEBSITEURL": "https://www.altonagroup.com",
             "EMAIL": "info@altonagroup.com",
-            "SUMM_FREEHOLD": 52,
+            "SUMM_FREEHOLD": 63,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 52,
+            "SUMM_TOTAL": 63,
             "SUMM_CC": 3,
             "SUMM_MINOR": 1,
-            "SUMM_MINOR_AMT": 2120,
+            "SUMM_MINOR_AMT": 53660,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 2120
+            "SUMM_TOTAL_CLAIMS": 53660
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Altona (Bathurst) Developments Inc.",
-            "MEMBEROPERATINGNAME": "Altona (Bathurst) Developments Inc.",
-            "MEMBERVBNUM": "B60909",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "6736238 Canada Inc.",
+            "MemberOperatingName": "Altona Custom Homes",
+            "MemberVBNum": "B39871",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Altona (Westland) Developments Inc.",
-            "MEMBEROPERATINGNAME": "Altona (Westland) Developments Inc.",
-            "MEMBERVBNUM": "B60913",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Altona (Westland) Developments Inc.",
+            "MemberOperatingName": "Altona (Westland) Developments Inc.",
+            "MemberVBNum": "B60913",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "6736238 Canada Inc.",
-            "MEMBEROPERATINGNAME": "Altona Custom Homes",
-            "MEMBERVBNUM": "B39871",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Altona (Bathurst) Developments Inc.",
+            "MemberOperatingName": "Altona (Bathurst) Developments Inc.",
+            "MemberVBNum": "B60909",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -250,15 +253,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Richmond Hills Town Manors",
-            "Account Number": "B60909",
-            "Project Status": null,
+            "Condo_Project_Name": "Richmond Hills Town Manors",
+            "Account_Number": "B60909",
+            "Project_Status": "Pending",
             "Location": "RICHMOND HILL",
-            "Address": " 9113&9125 Bathurst Street ",
-            "# of Units": 21,
-            "# of Terminations": null,
+            "Address": "9113&9125 Bathurst Street",
+            "#_of_Units": 21,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ]
 }

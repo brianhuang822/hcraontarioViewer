@@ -1,17 +1,17 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Jarvis Meadows Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 24,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Jarvis Meadows Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "024",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "2151 Main St. N.",
             "TELEPHONE": "905-520-4944",
             "FAX": "905-765-0101",
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "L. & L. McKeen Construction Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B23863",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "L. & L. McKeen Construction Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B23863",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "663947 Ontario Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B44435",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "663947 Ontario Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B44435",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -90,15 +92,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Jarvis Meadows",
-            "Account Number": "B44435",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Jarvis Meadows",
+            "Account_Number": "B44435",
+            "Project_Status": "Completed",
             "Location": "HALDIMAND",
             "Address": "Saunders Dr.",
-            "# of Units": 24,
-            "# of Terminations": null,
+            "#_of_Units": 24,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-04-11"
+            "Last_Status_Update": "2017-04-11 00:00:00"
         }
     ]
 }

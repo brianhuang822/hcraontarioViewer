@@ -1,17 +1,17 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "A&E Group",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 20,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "A&E Group",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "020",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "1615 North Routledge Pk.",
             "TELEPHONE": null,
             "FAX": null,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "2381414 Ontario Inc.",
-            "MEMBEROPERATINGNAME": "Miami Developments",
-            "MEMBERVBNUM": "B46695",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "2381414 Ontario Inc.",
+            "MemberOperatingName": "Miami Developments",
+            "MemberVBNum": "B46695",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2184440 Ontario Limited",
-            "MEMBEROPERATINGNAME": "S.E.M Construction",
-            "MEMBERVBNUM": "B46057",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "2184440 Ontario Limited",
+            "MemberOperatingName": "S.E.M Construction",
+            "MemberVBNum": "B46057",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -90,15 +92,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Lucan Woods",
-            "Account Number": "B46695",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Lucan Woods",
+            "Account_Number": "B46695",
+            "Project_Status": "Completed",
             "Location": "LUCAN",
             "Address": " 263 Butler St ",
-            "# of Units": 23,
-            "# of Terminations": null,
+            "#_of_Units": 23,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-01-07"
+            "Last_Status_Update": "2020-01-07 00:00:00"
         }
     ]
 }

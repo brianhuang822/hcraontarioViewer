@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Build Up Development Co.",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 0,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Build Up Development Co.",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "023",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "1101 Queen Street West",
             "TELEPHONE": "416-722-3431",
             "FAX": null,
             "WEBSITEURL": null,
             "EMAIL": "priscilla@buildupdevco.com",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 23,
+            "SUMM_TOTAL": 23,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,18 +30,39 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Build Up Real Development Co Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48539",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Build Up Oshawa LP",
+            "MemberOperatingName": "Build Up Oshawa LP",
+            "MemberVBNum": "B62528",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Build Up Oshawa LP",
-            "MEMBEROPERATINGNAME": "Build Up Oshawa LP",
-            "MEMBERVBNUM": "B62528",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Build Up Oshawa Inc.",
+            "MemberOperatingName": "Build Up Oshawa Inc.",
+            "MemberVBNum": "B62933",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "Build Up Real Development Co Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48539",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [],
-    "umbrellaCondoProjects": []
+    "umbrellaCondoProjects": [
+        {
+            "Condo_Project_Name": "The Boho Condominiums",
+            "Account_Number": "B48539",
+            "Project_Status": "Completed",
+            "Location": "NIAGARA FALLS",
+            "Address": "7277 Wilson Crescent, 305",
+            "#_of_Units": 27,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2025-01-14 00:00:00"
+        }
+    ]
 }

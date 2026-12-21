@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Tuscany Hill Homes (Springbrook)",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 70,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Tuscany Hill Homes (Springbrook)",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "470",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "2247 Rymal Road East",
             "TELEPHONE": "905-318-5231",
             "FAX": "905-318-3947",
             "WEBSITEURL": "tuscanyhillhomes.ca",
             "EMAIL": "sam_ventresca@hotmail.com",
-            "SUMM_FREEHOLD": 70,
+            "SUMM_FREEHOLD": 47,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 70,
+            "SUMM_TOTAL": 47,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Tuscany Hill Homes Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B28759",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Tuscany Hill Homes Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B28759",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2615027 Ontario Inc.",
-            "MEMBEROPERATINGNAME": "Tuscany Hill Homes (Springbrook)",
-            "MEMBERVBNUM": "B46789",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "2615027 Ontario Inc.",
+            "MemberOperatingName": "Tuscany Hill Homes (Springbrook)",
+            "MemberVBNum": "B46789",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -244,15 +246,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "The Singles At Stonehenge",
-            "Account Number": "B46789",
-            "Project Status": null,
+            "Condo_Project_Name": "The Singles At Stonehenge",
+            "Account_Number": "B46789",
+            "Project_Status": "Pending",
             "Location": "ANCASTER",
             "Address": "215 Stonehenge Dr.",
-            "# of Units": 8,
-            "# of Terminations": null,
+            "#_of_Units": 8,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ]
 }

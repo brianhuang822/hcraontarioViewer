@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B36070",
+            "Account_Number": "B36070",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Alai Developments Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Alai Developments Inc.",
             "OPERATINGNAME": null,
             "CITY": "Markham",
-            "HCRA_INITIALLICENSEDATE": "2005-11-07",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2022-12-01 18:28:40.000 +0000",
-            "Expiry Date": "2023-11-08",
-            "RENL_IN_PROCESS_FLAG": "Y",
+            "HCRA_INITIALLICENSEDATE": "2005-11-07 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2026-06-26T16:01:54.000Z",
+            "Expiry_Date": "2023-11-08 00:00:00",
+            "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "18 Alai Circle",
             "TELEPHONE": "416-917-1250",
             "FAX": "905-477-0582",
             "WEBSITEURL": " ",
             "EMAIL": "alawnlai@softwaregazette.com",
             "ACCOUNTNUMBER": "B36070",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 5,
+            "Total_Outstanding_Amount": 367696.16,
+            "TAB": 701.7,
+            "BREACH": 366994.46,
+            "SUMM_FREEHOLD": 6,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 5,
-            "SUMM_CC": 2,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_TOTAL": 6,
+            "SUMM_CC": 20,
+            "SUMM_MINOR": 11,
+            "SUMM_MINOR_AMT": 591700.1,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 591700.1
         }
     ],
     "builderPDOs": [
@@ -72,15 +72,17 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Alai Garden",
-            "Project Status": null,
+            "Condo_Project_Name": "Alai Garden",
+            "Project_Status": "Pending",
             "Location": "MARKHAM",
             "Address": " 7713 Kennedy Rd. ",
-            "# of Units": 15,
-            "# of Terminations": null,
+            "#_of_Units": 15,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": [],
+    "builderInsolvency": []
 }

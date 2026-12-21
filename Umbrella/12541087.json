@@ -1,59 +1,61 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Signum Construction",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 0,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Signum Construction",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": null,
+            "TotalUnits": null,
+            "CondoCount": null,
+            "TOTAL_CLAIMS": null,
             "ADDRESS": "420 George St., N., Ste. 203",
             "TELEPHONE": "7057419021",
             "FAX": "7057423305",
             "WEBSITEURL": " ",
             "EMAIL": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Kawartha Glen Inc.",
-            "MEMBEROPERATINGNAME": "Kawartha Glen",
-            "MEMBERVBNUM": "B35333",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Kawartha Glen Inc.",
+            "MemberOperatingName": "Kawartha Glen",
+            "MemberVBNum": "B35333",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Signum Construction Peterborough Inc.",
-            "MEMBEROPERATINGNAME": "Signum Construction",
-            "MEMBERVBNUM": "B35332",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Signum Construction Peterborough Inc.",
+            "MemberOperatingName": "Signum Construction",
+            "MemberVBNum": "B35332",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "KAWARTHA GLEN CONDOMINIUMS",
-            "Account Number": "B35333",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "KAWARTHA GLEN CONDOMINIUMS",
+            "Account_Number": "B35333",
+            "Project_Status": "Completed",
             "Location": "PETERBOROUGH",
             "Address": " 869 Clonsilla Ave ",
-            "# of Units": 75,
-            "# of Terminations": null,
+            "#_of_Units": 75,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2009-01-13"
+            "Last_Status_Update": "2009-01-13 00:00:00"
         }
     ]
 }

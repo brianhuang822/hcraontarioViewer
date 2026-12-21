@@ -1,26 +1,26 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Wilson Corp",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 93,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Wilson Corp",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "12636",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "323110 Durham Road East",
             "TELEPHONE": "519-369-4736",
             "FAX": null,
             "WEBSITEURL": "https://mainstreetsuites.ca/",
             "EMAIL": "kevin@wtlandlp.com",
-            "SUMM_FREEHOLD": 93,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 93,
-            "SUMM_CC": 0,
+            "SUMM_FREEHOLD": 126,
+            "SUMM_CONDO": 36,
+            "SUMM_TOTAL": 162,
+            "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "5053745 Ontario Inc.",
-            "MEMBEROPERATINGNAME": "Wilson Developments",
-            "MEMBERVBNUM": "B46794",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "W.T. Land LP",
+            "MemberOperatingName": "W.T. Land LP",
+            "MemberVBNum": "B62215",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "W.T. Land LP",
-            "MEMBEROPERATINGNAME": "W.T. Land LP",
-            "MEMBERVBNUM": "B62215",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "5053745 Ontario Inc.",
+            "MemberOperatingName": "Wilson Developments",
+            "MemberVBNum": "B46794",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -198,5 +200,50 @@
             "OBC_WARRANTED_DEFECTS": 0
         }
     ],
-    "umbrellaCondoProjects": []
+    "umbrellaCondoProjects": [
+        {
+            "Condo_Project_Name": "440 Wellington",
+            "Account_Number": "B46794",
+            "Project_Status": "Completed",
+            "Location": "MOUNT FOREST",
+            "Address": "440 Wellington St E",
+            "#_of_Units": 28,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2025-08-07 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Trailside",
+            "Account_Number": "B46794",
+            "Project_Status": "Pending",
+            "Location": "MOUNT FOREST",
+            "Address": "461 Wellington St, East",
+            "#_of_Units": 26,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Trailside",
+            "Account_Number": "B46794",
+            "Project_Status": "In Progress",
+            "Location": "MOUNT FOREST",
+            "Address": "461 Wellington St East",
+            "#_of_Units": 24,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Edgeview Mildmay",
+            "Account_Number": "B46794",
+            "Project_Status": "Pending",
+            "Location": "MILDMAY",
+            "Address": "66 Absalom St.",
+            "#_of_Units": 25,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        }
+    ]
 }

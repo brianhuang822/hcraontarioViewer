@@ -1,45 +1,47 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Avatar Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 7,
-            "TOTALUNITS": 322,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 3750,
+            "UmbrellaName": "Avatar Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 8,
+            "TotalUnits": "208167",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "52370.38",
             "ADDRESS": "1070 Stone Church Road East",
             "TELEPHONE": "905-574-4866",
             "FAX": null,
             "WEBSITEURL": " ",
             "EMAIL": "adicenzo@dcalawyers.com",
-            "SUMM_FREEHOLD": 204,
-            "SUMM_CONDO": 118,
-            "SUMM_TOTAL": 322,
-            "SUMM_CC": 7,
-            "SUMM_MINOR": 1,
-            "SUMM_MINOR_AMT": 3750,
+            "SUMM_FREEHOLD": 208,
+            "SUMM_CONDO": 167,
+            "SUMM_TOTAL": 375,
+            "SUMM_CC": 8,
+            "SUMM_MINOR": 4,
+            "SUMM_MINOR_AMT": 52370.38,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 3750
+            "SUMM_TOTAL_CLAIMS": 52370.38
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "5000933 Ontario Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46646",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "5000933 Ontario Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46646",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Avatar Homes Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B32285",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Avatar Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B32285",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -200,59 +202,70 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Hampton Park Townes",
-            "Account Number": "B32285",
-            "Project Status": null,
-            "Location": "MOUNT HOPE",
-            "Address": " 205 Thames Way ",
-            "# of Units": 51,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Foothills of Winona",
-            "Account Number": "B46646",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Foothills of Winona",
+            "Account_Number": "B46646",
+            "Project_Status": "Completed",
             "Location": "HAMILTON",
-            "Address": " 1-23 Arietta Lane And 1 - 30 Mockingbird Lane ",
-            "# of Units": 42,
-            "# of Terminations": null,
+            "Address": "40 Zinfandel Dr.",
+            "#_of_Units": 70,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-04-21"
+            "Last_Status_Update": "2023-10-19 00:00:00"
         },
         {
-            "Condo Project Name": "Foothills of Winona",
-            "Account Number": "B46646",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Foothills of Winona",
+            "Account_Number": "B46646",
+            "Project_Status": "Completed",
             "Location": "HAMILTON",
-            "Address": " Units 1-11 1329 Barton St E ",
-            "# of Units": 11,
-            "# of Terminations": null,
+            "Address": "1-23 Arietta Lane And 1 - 30 Mockingbird Lane",
+            "#_of_Units": 42,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-11-18"
+            "Last_Status_Update": "2022-04-21 00:00:00"
         },
         {
-            "Condo Project Name": "SOUTH ABBEY LANE",
-            "Account Number": "B32285",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Foothills of Winona",
+            "Account_Number": "B46646",
+            "Project_Status": "Completed",
+            "Location": "HAMILTON",
+            "Address": "Units 1-11 1329 Barton St E",
+            "#_of_Units": 11,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2021-11-18 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "SOUTH ABBEY LANE",
+            "Account_Number": "B32285",
+            "Project_Status": "Completed",
             "Location": "OAKVILLE",
             "Address": "128 Morden Rd.",
-            "# of Units": 10,
-            "# of Terminations": null,
+            "#_of_Units": 10,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2002-10-28"
+            "Last_Status_Update": "2002-10-28 00:00:00"
         },
         {
-            "Condo Project Name": "Foothills of Winona",
-            "Account Number": "B46646",
-            "Project Status": "In Progress",
-            "Location": "HAMILTON",
-            "Address": " 40 Zinfandel Dr. ",
-            "# of Units": 70,
-            "# of Terminations": null,
+            "Condo_Project_Name": "Hampton Park Townes",
+            "Account_Number": "B32285",
+            "Project_Status": "In Progress",
+            "Location": "MOUNT HOPE",
+            "Address": "205 Thames Way",
+            "#_of_Units": 51,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Foothills of Winona Townes",
+            "Account_Number": "B46646",
+            "Project_Status": "Pending",
+            "Location": "HAMILTON",
+            "Address": "119 Pinot Crescent",
+            "#_of_Units": 79,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

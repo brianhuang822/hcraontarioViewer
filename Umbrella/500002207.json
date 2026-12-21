@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "I-Squared Developments",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 109,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
-            "ADDRESS": null,
+            "UmbrellaName": "I-Squared Developments",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": null,
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
+            "ADDRESS": "3800 Steeles Avenue West",
             "TELEPHONE": null,
             "FAX": null,
             "WEBSITEURL": null,
             "EMAIL": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 109,
-            "SUMM_TOTAL": 109,
+            "SUMM_CONDO": 486,
+            "SUMM_TOTAL": 486,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "I2 Developments (Old Weston) Inc.",
-            "MEMBEROPERATINGNAME": "I2 Developments (Old Weston) Inc.",
-            "MEMBERVBNUM": "B62071",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "I2 Developments (Old Weston) Inc.",
+            "MemberOperatingName": "I2 Developments (Old Weston) Inc.",
+            "MemberVBNum": "B62071",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "I2 Developments (Brampton) Inc.",
-            "MEMBEROPERATINGNAME": "I2 Developments (Brampton) Inc.",
-            "MEMBERVBNUM": "B45873",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "I2 Developments (Brampton) Inc.",
+            "MemberOperatingName": "I2 Developments (Brampton) Inc.",
+            "MemberVBNum": "B45873",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -88,5 +90,39 @@
             "OBC_WARRANTED_DEFECTS": 0
         }
     ],
-    "umbrellaCondoProjects": []
+    "umbrellaCondoProjects": [
+        {
+            "Condo_Project_Name": "Stella Condominiums",
+            "Account_Number": "B45873",
+            "Project_Status": "Completed",
+            "Location": "BRAMPTON",
+            "Address": "225 Malta Ave",
+            "#_of_Units": 290,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2025-02-28 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Southside Townhomes",
+            "Account_Number": "B45873",
+            "Project_Status": "Completed",
+            "Location": "BRAMPTON",
+            "Address": " 200 Malta Ave ",
+            "#_of_Units": 109,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2020-10-30 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Stella 2",
+            "Account_Number": "B45873",
+            "Project_Status": "In Progress",
+            "Location": "BRAMPTON",
+            "Address": "209 Steels Avenue West",
+            "#_of_Units": 462,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        }
+    ]
 }

@@ -1,45 +1,47 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Greentown Developments",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 36,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Greentown Developments",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 3,
+            "TotalUnits": "1751",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "1507.44",
             "ADDRESS": "4711 Yonge Street",
             "TELEPHONE": "416-697-5263",
             "FAX": null,
             "WEBSITEURL": "https://www.greentowndevelopments.com",
             "EMAIL": "david@greentowndevelopments.com",
-            "SUMM_FREEHOLD": 16,
-            "SUMM_CONDO": 20,
-            "SUMM_TOTAL": 36,
-            "SUMM_CC": 1,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_FREEHOLD": 17,
+            "SUMM_CONDO": 51,
+            "SUMM_TOTAL": 68,
+            "SUMM_CC": 3,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 1507.44,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 1507.44
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Black Walnut Estates Corporation",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46228",
-            "MEMBERLICENCESTATUS": "Resigned"
+            "MemberName": "404 and 410 Dundas South Street Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47503",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "404 and 410 Dundas South Street Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47503",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Black Walnut Estates Corporation",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46228",
+            "MemberLicenceStatus": "Resigned",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -134,37 +136,37 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Urban",
-            "Account Number": "B47503",
-            "Project Status": null,
+            "Condo_Project_Name": "URBN Condos",
+            "Account_Number": "B47503",
+            "Project_Status": "Completed",
             "Location": "CAMBRIDGE",
-            "Address": " 404 & 410 Dundas Street South ",
-            "# of Units": 18,
-            "# of Terminations": null,
+            "Address": "408 Dundas Street South",
+            "#_of_Units": 38,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2024-07-30 00:00:00"
         },
         {
-            "Condo Project Name": "Black Walnut Urban Town Residences",
-            "Account Number": "B46228",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Black Walnut Urban Town Residences",
+            "Account_Number": "B46228",
+            "Project_Status": "Completed",
             "Location": "CAMBRIDGE",
             "Address": " 107 Concession St. ",
-            "# of Units": 20,
-            "# of Terminations": null,
+            "#_of_Units": 20,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-04-29"
+            "Last_Status_Update": "2020-04-29 00:00:00"
         },
         {
-            "Condo Project Name": "URBN Condos",
-            "Account Number": "B47503",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Urban",
+            "Account_Number": "B47503",
+            "Project_Status": "Pending",
             "Location": "CAMBRIDGE",
-            "Address": " 408 Dundas Street South ",
-            "# of Units": 38,
-            "# of Terminations": null,
+            "Address": " 404 & 410 Dundas Street South ",
+            "#_of_Units": 18,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ]
 }

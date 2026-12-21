@@ -1,26 +1,26 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Schout Building Group",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 37,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Schout Building Group",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "20",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "12 Amberdale Way",
             "TELEPHONE": "519-662-1001",
             "FAX": "519-634-8007",
             "WEBSITEURL": null,
             "EMAIL": null,
-            "SUMM_FREEHOLD": 37,
+            "SUMM_FREEHOLD": 2,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 37,
-            "SUMM_CC": 1,
+            "SUMM_TOTAL": 2,
+            "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -30,46 +30,53 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Citadel Homes Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B37860",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Academy Gardens (Baden) Inc.",
+            "MemberOperatingName": "Academy Gardens",
+            "MemberVBNum": "B38994",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Academy Gardens (Baden) Inc.",
-            "MEMBEROPERATINGNAME": "Academy Gardens",
-            "MEMBERVBNUM": "B38994",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Schout Building Corporation",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B20944",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Stonecroft Corporation",
-            "MEMBEROPERATINGNAME": "Stonecroft in New Hamburg",
-            "MEMBERVBNUM": "B32718",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Schout Corporation",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B22335",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Schout Building Corporation",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B20944",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Stonecroft Corporation",
+            "MemberOperatingName": "Stonecroft in New Hamburg",
+            "MemberVBNum": "B32718",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Stonecroft Homes Inc.",
-            "MEMBEROPERATINGNAME": "Stonecroft Homes",
-            "MEMBERVBNUM": "B32796",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Coachman's Lane Developments Ltd.",
+            "MemberOperatingName": "Forest Park Homes",
+            "MemberVBNum": "B31724",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Coachman's Lane Developments Ltd.",
-            "MEMBEROPERATINGNAME": "Forest Park Homes",
-            "MEMBERVBNUM": "B31724",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Citadel Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B37860",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Schout Corporation",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B22335",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Stonecroft Homes Inc.",
+            "MemberOperatingName": "Stonecroft Homes",
+            "MemberVBNum": "B32796",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -164,103 +171,103 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "STONECROFT",
-            "Account Number": "B32718",
-            "Project Status": null,
-            "Location": "NEW HAMBURG",
-            "Address": "Stonecroft Way/Devonshire Dr",
-            "# of Units": 67,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Stonecroft in New Hamburg",
-            "Account Number": "B32718",
-            "Project Status": null,
-            "Location": "NEW HAMBURG",
-            "Address": "159 Stonecroft Way",
-            "# of Units": 34,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Stonecroft in New Hamburg",
-            "Account Number": "B32718",
-            "Project Status": null,
-            "Location": "NEW HAMBURG",
-            "Address": "159 Stonecroft Way",
-            "# of Units": 54,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Stonecroft In New Hamburg",
-            "Account Number": "B32718",
-            "Project Status": null,
-            "Location": "NEW HAMBURG",
-            "Address": "1 Stonecroft Way",
-            "# of Units": 75,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Academy Gardens",
-            "Account Number": "B38994",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Academy Gardens",
+            "Account_Number": "B38994",
+            "Project_Status": "Completed",
             "Location": "BADEN",
             "Address": "Snyders Rd.",
-            "# of Units": 18,
-            "# of Terminations": null,
+            "#_of_Units": 18,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2010-11-10"
+            "Last_Status_Update": "2010-11-10 00:00:00"
         },
         {
-            "Condo Project Name": "STONECROFT IN NEW HAMBURG",
-            "Account Number": "B32718",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "STONECROFT IN NEW HAMBURG",
+            "Account_Number": "B32718",
+            "Project_Status": "Completed",
             "Location": "NEW HAMBURG",
             "Address": "Stonecroft Way",
-            "# of Units": 48,
-            "# of Terminations": null,
+            "#_of_Units": 48,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2002-12-10"
+            "Last_Status_Update": "2002-12-10 00:00:00"
         },
         {
-            "Condo Project Name": "FOREST PARK PLACE PHASE III",
-            "Account Number": "B22335",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "FOREST PARK PLACE PHASE III",
+            "Account_Number": "B22335",
+            "Project_Status": "Completed",
             "Location": "NEW HAMBURG",
             "Address": "20 Forrest Ave. W.",
-            "# of Units": 7,
-            "# of Terminations": null,
+            "#_of_Units": 7,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1995-01-30"
+            "Last_Status_Update": "1995-01-30 00:00:00"
         },
         {
-            "Condo Project Name": "FOREST PARK PLACE PHASE 2",
-            "Account Number": "B22335",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "FOREST PARK PLACE PHASE 2",
+            "Account_Number": "B22335",
+            "Project_Status": "Completed",
             "Location": "NEW HAMBURG",
             "Address": "20 Forrest Ave. W.",
-            "# of Units": 9,
-            "# of Terminations": null,
+            "#_of_Units": 9,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1994-05-05"
+            "Last_Status_Update": "1994-05-05 00:00:00"
         },
         {
-            "Condo Project Name": "FOREST PARK HOMES INC.",
-            "Account Number": "B22335",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "FOREST PARK HOMES INC.",
+            "Account_Number": "B22335",
+            "Project_Status": "Completed",
             "Location": "NEW HAMBURG",
             "Address": "20 Forest Ave. W.",
-            "# of Units": 3,
-            "# of Terminations": null,
+            "#_of_Units": 3,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1993-08-31"
+            "Last_Status_Update": "1993-08-31 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Stonecroft In New Hamburg",
+            "Account_Number": "B32718",
+            "Project_Status": "Pending",
+            "Location": "NEW HAMBURG",
+            "Address": "1 Stonecroft Way",
+            "#_of_Units": 75,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Stonecroft in New Hamburg",
+            "Account_Number": "B32718",
+            "Project_Status": "Pending",
+            "Location": "NEW HAMBURG",
+            "Address": "159 Stonecroft Way",
+            "#_of_Units": 54,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "STONECROFT",
+            "Account_Number": "B32718",
+            "Project_Status": "Pending",
+            "Location": "NEW HAMBURG",
+            "Address": "Stonecroft Way/Devonshire Dr",
+            "#_of_Units": 67,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Stonecroft in New Hamburg",
+            "Account_Number": "B32718",
+            "Project_Status": "Pending",
+            "Location": "NEW HAMBURG",
+            "Address": "159 Stonecroft Way",
+            "#_of_Units": 34,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

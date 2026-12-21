@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B17599",
+            "Account_Number": "B17599",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "The Hedbern Development Corp.",
+            "Umbrella_ID": null,
+            "VB_Name": "The Hedbern Development Corp.",
             "OPERATINGNAME": "Hedbern Homes",
             "CITY": "Innisfil",
-            "HCRA_INITIALLICENSEDATE": "1989-04-10",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-06 18:47:21.000 +0000",
-            "Expiry Date": "2024-04-11",
+            "HCRA_INITIALLICENSEDATE": "1989-04-10 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2025-04-11T05:00:13.000Z",
+            "Expiry_Date": "2025-04-11 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1833 Quantz Crescent",
             "TELEPHONE": "705-721-4612",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.hedbernhomes.com",
             "EMAIL": "bstill@hedbernhomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 64,
-            "SUMM_CONDO": 14,
-            "SUMM_TOTAL": 78,
+            "SUMM_FREEHOLD": 58,
+            "SUMM_CONDO": 7,
+            "SUMM_TOTAL": 65,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -72,25 +72,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Elmwood Condominiums",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Elmwood Condominiums",
+            "Project_Status": "Completed",
             "Location": "ELMVALE",
             "Address": "19A Yonge St. N.",
-            "# of Units": 24,
-            "# of Terminations": null,
+            "#_of_Units": 24,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2013-11-28"
+            "Last_Status_Update": "2013-11-28 00:00:00"
         },
         {
-            "Condo Project Name": "Elmwood Condominiums",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Elmwood Condominiums",
+            "Project_Status": "Completed",
             "Location": "ELMVALE",
             "Address": "19 B Yonge Street North",
-            "# of Units": 24,
-            "# of Terminations": null,
+            "#_of_Units": 24,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2009-12-22"
+            "Last_Status_Update": "2009-12-22 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

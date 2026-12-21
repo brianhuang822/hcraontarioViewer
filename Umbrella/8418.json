@@ -1,26 +1,26 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Kenmore Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 3,
-            "TOTALUNITS": 707,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
-            "ADDRESS": "236 Glenridge Avenue",
+            "UmbrellaName": "Kenmore Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 2,
+            "TotalUnits": "6220",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
+            "ADDRESS": "Suite 333, 4025 Dorchester Road",
             "TELEPHONE": "905-684-2317",
             "FAX": "905-684-0003",
             "WEBSITEURL": "www.kenmorehomes.ca",
-            "EMAIL": "kenmore@bellnet.ca",
-            "SUMM_FREEHOLD": 707,
+            "EMAIL": "info@kenmorehomes.ca",
+            "SUMM_FREEHOLD": 622,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 707,
-            "SUMM_CC": 3,
+            "SUMM_TOTAL": 622,
+            "SUMM_CC": 2,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -30,52 +30,67 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Kenmore Homes (1987) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B12740",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Kenmore Homes (Niagara Region) Inc.",
+            "MemberOperatingName": "Kenmore Homes (Niagara Region) Inc.",
+            "MemberVBNum": "B63577",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Kenmore Homes (K-W) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B25499",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Kenmore Homes (K-W) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B25499",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Kenmore Homes (Niagara Falls) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B35583",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Kenmore Developments Waterloo Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B37862",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Southwood Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B27799",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Kenmore Homes (Niagara) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B31611",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Kenmore Developments Waterloo Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B37862",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Southwood Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B27799",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Kenmore Homes (Waterloo Region) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B34385",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Kenmore Homes (1987) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B12740",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Kenmore Homes (Niagara) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B31611",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Kenmore Homes (Niagara Falls) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B35583",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Kenmore Homes (London) Inc.",
-            "MEMBEROPERATINGNAME": "Kenmore Homes (London) Inc.",
-            "MEMBERVBNUM": "B28475",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Kenmore Homes (London) Inc.",
+            "MemberOperatingName": "Kenmore Homes (London) Inc.",
+            "MemberVBNum": "B28475",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "Kenmore Homes (Waterloo Region) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B34385",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -346,158 +361,158 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Clair Glen",
-            "Account Number": "B37862",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Clair Glen",
+            "Account_Number": "B37862",
+            "Project_Status": "Completed",
             "Location": "WATERLOO",
             "Address": "555 Chablis Dr.",
-            "# of Units": 12,
-            "# of Terminations": null,
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2011-12-09"
+            "Last_Status_Update": "2011-12-09 00:00:00"
         },
         {
-            "Condo Project Name": "Clair Glen",
-            "Account Number": "B37862",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Clair Glen",
+            "Account_Number": "B37862",
+            "Project_Status": "Completed",
             "Location": "WATERLOO",
             "Address": "555 Chablis Dr.",
-            "# of Units": 11,
-            "# of Terminations": null,
+            "#_of_Units": 11,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2011-09-22"
+            "Last_Status_Update": "2011-09-22 00:00:00"
         },
         {
-            "Condo Project Name": "Clair Glen",
-            "Account Number": "B37862",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Clair Glen",
+            "Account_Number": "B37862",
+            "Project_Status": "Completed",
             "Location": "WATERLOO",
             "Address": "555 Chablis Dr.",
-            "# of Units": 16,
-            "# of Terminations": null,
+            "#_of_Units": 16,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2011-02-22"
+            "Last_Status_Update": "2011-02-22 00:00:00"
         },
         {
-            "Condo Project Name": "MOUNT FOREST VILLAS",
-            "Account Number": "B12740",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "MOUNT FOREST VILLAS",
+            "Account_Number": "B12740",
+            "Project_Status": "Completed",
             "Location": "NIAGARA FALLS",
             "Address": "2684 Mewburn Rd.",
-            "# of Units": 21,
-            "# of Terminations": null,
+            "#_of_Units": 21,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1999-12-21"
+            "Last_Status_Update": "1999-12-21 00:00:00"
         },
         {
-            "Condo Project Name": "GREYSTONE-ON-THE-LAKE",
-            "Account Number": "B12740",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "GREYSTONE-ON-THE-LAKE",
+            "Account_Number": "B12740",
+            "Project_Status": "Completed",
             "Location": "NIAGARA ON THE LAKE",
             "Address": "222 Ricardo St.",
-            "# of Units": 12,
-            "# of Terminations": null,
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1999-12-20"
+            "Last_Status_Update": "1999-12-20 00:00:00"
         },
         {
-            "Condo Project Name": "ABBEY WOODS",
-            "Account Number": "B25499",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "ABBEY WOODS",
+            "Account_Number": "B25499",
+            "Project_Status": "Completed",
             "Location": "WATERLOO",
             "Address": "180 Old Abbey Rd.",
-            "# of Units": 17,
-            "# of Terminations": null,
+            "#_of_Units": 17,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1998-12-01"
+            "Last_Status_Update": "1998-12-01 00:00:00"
         },
         {
-            "Condo Project Name": "ABBEY WOODS",
-            "Account Number": "B25499",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "ABBEY WOODS",
+            "Account_Number": "B25499",
+            "Project_Status": "Completed",
             "Location": "WATERLOO",
             "Address": "180 Old Abbey Road",
-            "# of Units": 10,
-            "# of Terminations": null,
+            "#_of_Units": 10,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1997-12-18"
+            "Last_Status_Update": "1997-12-18 00:00:00"
         },
         {
-            "Condo Project Name": "WESTGATE",
-            "Account Number": "B25499",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "WESTGATE",
+            "Account_Number": "B25499",
+            "Project_Status": "Completed",
             "Location": "KITCHENER",
             "Address": "6 Westwood Dr.",
-            "# of Units": 20,
-            "# of Terminations": null,
+            "#_of_Units": 20,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1997-12-08"
+            "Last_Status_Update": "1997-12-08 00:00:00"
         },
         {
-            "Condo Project Name": "WINSTON GLEN",
-            "Account Number": "B12740",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "WINSTON GLEN",
+            "Account_Number": "B12740",
+            "Project_Status": "Completed",
             "Location": "ST CATHARINES",
             "Address": "121 Glen Morris Dr. Ph.3",
-            "# of Units": 16,
-            "# of Terminations": null,
+            "#_of_Units": 16,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1997-04-16"
+            "Last_Status_Update": "1997-04-16 00:00:00"
         },
         {
-            "Condo Project Name": "WINSTON GLEN",
-            "Account Number": "B12740",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "WINSTON GLEN",
+            "Account_Number": "B12740",
+            "Project_Status": "Completed",
             "Location": "ST CATHARINES",
             "Address": "121 Glen Morris Drive Ph 2",
-            "# of Units": 21,
-            "# of Terminations": null,
+            "#_of_Units": 21,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1996-11-04"
+            "Last_Status_Update": "1996-11-04 00:00:00"
         },
         {
-            "Condo Project Name": "WINSTON GLEN",
-            "Account Number": "B12740",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "WINSTON GLEN",
+            "Account_Number": "B12740",
+            "Project_Status": "Completed",
             "Location": "ST CATHARINES",
             "Address": "121 Glen Morris Dr. Phase 1",
-            "# of Units": 10,
-            "# of Terminations": null,
+            "#_of_Units": 10,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1996-06-14"
+            "Last_Status_Update": "1996-06-14 00:00:00"
         },
         {
-            "Condo Project Name": "ON-THE-HENLEY",
-            "Account Number": "B12740",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "ON-THE-HENLEY",
+            "Account_Number": "B12740",
+            "Project_Status": "Completed",
             "Location": "ST CATHARINES",
             "Address": "88 Lakeport Road",
-            "# of Units": 20,
-            "# of Terminations": null,
+            "#_of_Units": 20,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1995-07-28"
+            "Last_Status_Update": "1995-07-28 00:00:00"
         },
         {
-            "Condo Project Name": "ON-THE-HENLEY",
-            "Account Number": "B12740",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "ON-THE-HENLEY",
+            "Account_Number": "B12740",
+            "Project_Status": "Completed",
             "Location": "ST CATHARINES",
             "Address": "88 Lakeport Road",
-            "# of Units": 19,
-            "# of Terminations": null,
+            "#_of_Units": 19,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1995-02-08"
+            "Last_Status_Update": "1995-02-08 00:00:00"
         },
         {
-            "Condo Project Name": "MATTHEWS GLEN",
-            "Account Number": "B12740",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "MATTHEWS GLEN",
+            "Account_Number": "B12740",
+            "Project_Status": "Completed",
             "Location": "NIAGARA ON THE LAKE",
             "Address": "443 Nassau Street",
-            "# of Units": 30,
-            "# of Terminations": null,
+            "#_of_Units": 30,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1993-08-03"
+            "Last_Status_Update": "1993-08-03 00:00:00"
         }
     ]
 }

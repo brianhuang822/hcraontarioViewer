@@ -1,41 +1,61 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Pine Ridge Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": null,
-            "TOTALUNITS": null,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": null,
-            "ADDRESS": null,
+            "UmbrellaName": "Pine Ridge Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "410",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
+            "ADDRESS": "2 Hawk Street Po Box 119",
             "TELEPHONE": null,
             "FAX": null,
             "WEBSITEURL": null,
-            "EMAIL": null,
-            "SUMM_FREEHOLD": null,
-            "SUMM_CONDO": null,
-            "SUMM_TOTAL": null,
-            "SUMM_CC": null,
-            "SUMM_MINOR": null,
-            "SUMM_MINOR_AMT": null,
-            "SUMM_MAJOR": null,
-            "SUMM_MAJOR_AMT": null,
-            "SUMM_TOTAL_CLAIMS": null
+            "EMAIL": "eric@pineridgehomes.ca",
+            "SUMM_FREEHOLD": 4,
+            "SUMM_CONDO": 10,
+            "SUMM_TOTAL": 14,
+            "SUMM_CC": 0,
+            "SUMM_MINOR": 0,
+            "SUMM_MINOR_AMT": 0,
+            "SUMM_MAJOR": 0,
+            "SUMM_MAJOR_AMT": 0,
+            "SUMM_TOTAL_CLAIMS": 0
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Pine Ridge Homes Inc.",
-            "MEMBEROPERATINGNAME": "Pine Ridge Homes Inc.",
-            "MEMBERVBNUM": "B62371",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Bowman Framing Inc.",
+            "MemberOperatingName": "Bowman Framing Inc.",
+            "MemberVBNum": "B61580",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "Pine Ridge Homes Inc.",
+            "MemberOperatingName": "Pine Ridge Homes Inc.",
+            "MemberVBNum": "B62371",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [],
-    "umbrellaCondoProjects": []
+    "umbrellaCondoProjects": [
+        {
+            "Condo_Project_Name": "Pine Ridge Crossing",
+            "Account_Number": "B62371",
+            "Project_Status": "In Progress",
+            "Location": "ELMIRA",
+            "Address": "29 Weymouth St",
+            "#_of_Units": 22,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        }
+    ]
 }

@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Great West Developments",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 598,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
-            "ADDRESS": "218 - 200 Cachet Woods Court",
+            "UmbrellaName": "Great West Developments",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "5210",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
+            "ADDRESS": "200 Cachet Woods Court",
             "TELEPHONE": "905-887-5859",
             "FAX": "905-887-5869",
             "WEBSITEURL": null,
             "EMAIL": "gwdinc@bellnet.ca",
-            "SUMM_FREEHOLD": 598,
+            "SUMM_FREEHOLD": 521,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 598,
+            "SUMM_TOTAL": 521,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,40 +30,46 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Kradler Investments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B27963",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Calexico Holdings Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B16927",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Calexico Holdings Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B16927",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Macklingate Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B9077",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Fenelmore Properties Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B16928",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Fenelmore Properties Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B16928",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Southoak Estates Inc.",
-            "MEMBEROPERATINGNAME": "Great West/Castle Rock",
-            "MEMBERVBNUM": "B31016",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Southoak Estates Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B31016",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Mintlane Estates Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B23740",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Kradler Investments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B27963",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Macklingate Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B9077",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Mintlane Estates Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B23740",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -290,81 +296,81 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Golden Mills Phase 22",
-            "Account Number": "B31016",
-            "Project Status": null,
-            "Location": "MARKHAM",
-            "Address": "Denison & Markham Rds.",
-            "# of Units": 58,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Fair Tree on the Pond",
-            "Account Number": "B16927",
-            "Project Status": null,
-            "Location": "MARKHAM",
-            "Address": "  Denison Street & Kirkham Drive ",
-            "# of Units": 131,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "THE GATES OF ELMCREEK",
-            "Account Number": "B23740",
-            "Project Status": null,
-            "Location": "MISSISSAUGA",
-            "Address": "7035 Rexwood Rd.",
-            "# of Units": 135,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "WEST HIGHLAND",
-            "Account Number": "B27963",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "WEST HIGHLAND",
+            "Account_Number": "B27963",
+            "Project_Status": "Completed",
             "Location": "SCARBOROUGH",
             "Address": "1075 Ellesmere Rd.",
-            "# of Units": 135,
-            "# of Terminations": null,
+            "#_of_Units": 135,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2000-05-09"
+            "Last_Status_Update": "2000-05-09 00:00:00"
         },
         {
-            "Condo Project Name": "BAYVIEW HEIGHTS",
-            "Account Number": "B23740",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "BAYVIEW HEIGHTS",
+            "Account_Number": "B23740",
+            "Project_Status": "Completed",
             "Location": "RICHMOND HILL",
             "Address": "50 Rubin Street",
-            "# of Units": 27,
-            "# of Terminations": null,
+            "#_of_Units": 27,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1994-09-21"
+            "Last_Status_Update": "1994-09-21 00:00:00"
         },
         {
-            "Condo Project Name": null,
-            "Account Number": "B9077",
-            "Project Status": "Completed",
+            "Condo_Project_Name": null,
+            "Account_Number": "B9077",
+            "Project_Status": "Completed",
             "Location": "WILLOWDALE",
             "Address": "3541 Yonge St.",
-            "# of Units": 11,
-            "# of Terminations": null,
+            "#_of_Units": 11,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1990-07-16"
+            "Last_Status_Update": "1990-07-16 00:00:00"
         },
         {
-            "Condo Project Name": "Fair Tree on the Forest",
-            "Account Number": "B16927",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Fair Tree on the Forest",
+            "Account_Number": "B16927",
+            "Project_Status": "In Progress",
             "Location": "MARKHAM",
             "Address": "   ",
-            "# of Units": 59,
-            "# of Terminations": null,
+            "#_of_Units": 59,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "THE GATES OF ELMCREEK",
+            "Account_Number": "B23740",
+            "Project_Status": "Pending",
+            "Location": "MISSISSAUGA",
+            "Address": "7035 Rexwood Rd.",
+            "#_of_Units": 135,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Golden Mills Phase 22",
+            "Account_Number": "B31016",
+            "Project_Status": "Pending",
+            "Location": "MARKHAM",
+            "Address": "Denison & Markham Rds.",
+            "#_of_Units": 58,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Fair Tree on the Pond",
+            "Account_Number": "B16927",
+            "Project_Status": "Pending",
+            "Location": "MARKHAM",
+            "Address": "  Denison Street & Kirkham Drive ",
+            "#_of_Units": 131,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

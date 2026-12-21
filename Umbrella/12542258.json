@@ -1,26 +1,26 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Gemterra Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 28,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Gemterra Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 2,
+            "TotalUnits": "31301",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "7755 Warden Avenue",
             "TELEPHONE": "905-415-8595",
             "FAX": "905-415-8592",
             "WEBSITEURL": "www.gemterra.com",
             "EMAIL": "yanw@gemterra.com",
-            "SUMM_FREEHOLD": 28,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 28,
-            "SUMM_CC": 0,
+            "SUMM_FREEHOLD": 31,
+            "SUMM_CONDO": 301,
+            "SUMM_TOTAL": 332,
+            "SUMM_CC": 2,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -30,16 +30,32 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Gemterra Construction Corporation",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B43985",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Gemterra (Woodbine) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48299",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Gemterra (Woodbine) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48299",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Gemterra Construction Corporation",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B43985",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "Gemterra (Cowdray) Inc.",
+            "MemberOperatingName": "Gemterra (Cowdray) Inc.",
+            "MemberVBNum": "B63654",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "Gemterra Developments Corporation",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41593",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -90,15 +106,37 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Mill House By Gemterra",
-            "Account Number": "B48299",
-            "Project Status": null,
+            "Condo_Project_Name": "JOY Condos",
+            "Account_Number": "B41593",
+            "Project_Status": "Completed",
+            "Location": "SCARBOROUGH",
+            "Address": "195-215 Bonis Ave.",
+            "#_of_Units": 282,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2018-04-23 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "LOVE Condos",
+            "Account_Number": "B41593",
+            "Project_Status": "Completed",
+            "Location": "SCARBOROUGH",
+            "Address": "175 - 185 Bonis Ave.",
+            "#_of_Units": 296,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2015-05-26 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Mill House By Gemterra",
+            "Account_Number": "B48299",
+            "Project_Status": "Pending",
             "Location": "MARKHAM",
             "Address": " 9064-9110 Woodbine Ave. ",
-            "# of Units": 33,
-            "# of Terminations": null,
+            "#_of_Units": 33,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ]
 }

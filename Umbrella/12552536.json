@@ -1,26 +1,26 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Sunny Communities",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 195,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Sunny Communities",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "22215",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "25 Brodie Drive",
             "TELEPHONE": null,
             "FAX": null,
             "WEBSITEURL": " ",
             "EMAIL": null,
-            "SUMM_FREEHOLD": 195,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 195,
-            "SUMM_CC": 0,
+            "SUMM_FREEHOLD": 222,
+            "SUMM_CONDO": 15,
+            "SUMM_TOTAL": 237,
+            "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -30,40 +30,60 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Sunny Communities (Grand Ridge Estates) Inc.",
-            "MEMBEROPERATINGNAME": "Sunny Communities (Grand Ridge Estates) Inc.",
-            "MEMBERVBNUM": "B62064",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Sunny Communities Corporation",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47876",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Sunny Communities (Elgin Mills) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B62340",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Sunny Communities (Riverlea) Inc.",
+            "MemberOperatingName": "Sunny Communities (Riverlea) Inc.",
+            "MemberVBNum": "B60901",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Sunny Communities (Riverlea) Inc.",
-            "MEMBEROPERATINGNAME": "Sunny Communities (Riverlea) Inc.",
-            "MEMBERVBNUM": "B60901",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Sunny Communities (Grand Ridge Estates) Inc.",
+            "MemberOperatingName": "Sunny Communities (Grand Ridge Estates) Inc.",
+            "MemberVBNum": "B62064",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Sunny Communities Corporation",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47876",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Sunny Communities (King Bond) Inc.",
+            "MemberOperatingName": "Sunny Communities (King Bond) Inc.",
+            "MemberVBNum": "B64779",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "66 Main St Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B60577",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Sunny Communities (Markham Gold) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B45165",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Sunny Communities (Markham Gold) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B45165",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Sunny Communities (Elgin Mills) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B62340",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "66 Main St Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B60577",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "Oxford Communities (Richmond Hill) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B63303",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -114,26 +134,59 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "The Townmanors of Brownsville",
-            "Account Number": "B60577",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Townmanors of Brownsville",
+            "Account_Number": "B60577",
+            "Project_Status": "In Progress",
             "Location": "SCHOMBERG",
-            "Address": " 66 Main St. ",
-            "# of Units": 24,
-            "# of Terminations": null,
+            "Address": "Joseph Hollingshead Lane /Margaret Coburn Place",
+            "#_of_Units": 24,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "Markham Gold",
-            "Account Number": "B45165",
-            "Project Status": null,
+            "Condo_Project_Name": "Auden Grand Towns",
+            "Account_Number": "B62340",
+            "Project_Status": "In Progress",
+            "Location": "RICHMOND HILL",
+            "Address": "1080 Elgin Mills Road East",
+            "#_of_Units": 80,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Bond",
+            "Account_Number": "B64779",
+            "Project_Status": "In Progress",
+            "Location": "RICHMOND HILL",
+            "Address": "115-119 Bond Crescent",
+            "#_of_Units": 42,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Bond",
+            "Account_Number": "B64779",
+            "Project_Status": "In Progress",
+            "Location": "RICHMOND HILL",
+            "Address": "301-349 King Road",
+            "#_of_Units": 69,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Markham Gold",
+            "Account_Number": "B45165",
+            "Project_Status": "Pending",
             "Location": "MARKHAM",
             "Address": "5899 Major Mackenzie Dr., E. & 9900 Markham Rd.",
-            "# of Units": 195,
-            "# of Terminations": null,
+            "#_of_Units": 195,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ]
 }

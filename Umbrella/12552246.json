@@ -1,26 +1,26 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Cairnwood Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 121,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Cairnwood Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "1470",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "331 Major Street",
             "TELEPHONE": "905-941-5066",
             "FAX": null,
             "WEBSITEURL": "https://www.cairnwood.ca",
             "EMAIL": "info@cairnwood.ca",
-            "SUMM_FREEHOLD": 121,
+            "SUMM_FREEHOLD": 147,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 121,
-            "SUMM_CC": 0,
+            "SUMM_TOTAL": 147,
+            "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Cairnwood Properties Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B43142",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Cairnwood Properties Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B43142",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Cairnwood Developments Inc.",
-            "MEMBEROPERATINGNAME": "Cairnwood Developments Inc.",
-            "MEMBERVBNUM": "B48410",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Cairnwood Developments Inc.",
+            "MemberOperatingName": "Cairnwood Developments Inc.",
+            "MemberVBNum": "B48410",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -288,15 +290,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Broadway Lane",
-            "Account Number": "B48410",
-            "Project Status": null,
+            "Condo_Project_Name": "Broadway Lane",
+            "Account_Number": "B48410",
+            "Project_Status": "Pending",
             "Location": "WELLAND",
             "Address": " 170 Broadway Lane ",
-            "# of Units": 37,
-            "# of Terminations": null,
+            "#_of_Units": 37,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ]
 }

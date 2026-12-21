@@ -1,17 +1,17 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Fernwood",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 38,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 13500,
+            "UmbrellaName": "Fernwood",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "038",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "13500.00",
             "ADDRESS": "5556 5th Line",
             "TELEPHONE": "519/362-0543",
             "FAX": null,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Fernwood Developments (Ontario) Corporation",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B31492",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Fernwood Developments (Ontario) Corporation",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B31492",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Fernwood Developments (Ontario) Corporation",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B44126",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Fernwood Developments (Ontario) Corporation",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B44126",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -112,26 +114,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "The Schoolhouse",
-            "Account Number": "B44126",
-            "Project Status": "Completed \u2013 Legal Proceeding",
+            "Condo_Project_Name": "The Schoolhouse",
+            "Account_Number": "B44126",
+            "Project_Status": "Completed – Legal Proceeding",
             "Location": "BARRIE",
             "Address": "240-252 Penetanguishine Rd.",
-            "# of Units": 30,
-            "# of Terminations": null,
+            "#_of_Units": 30,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-03-09"
+            "Last_Status_Update": "2018-03-09 00:00:00"
         },
         {
-            "Condo Project Name": "The Schoolhouse",
-            "Account Number": "B44126",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Schoolhouse",
+            "Account_Number": "B44126",
+            "Project_Status": "Completed",
             "Location": "BARRIE",
             "Address": "240, 242 244, 246, 248, 250, 252 Penetanguishene Rd.",
-            "# of Units": 32,
-            "# of Terminations": null,
+            "#_of_Units": 32,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-10-24"
+            "Last_Status_Update": "2016-10-24 00:00:00"
         }
     ]
 }

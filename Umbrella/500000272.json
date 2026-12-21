@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Slate Asset Management",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 137,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Slate Asset Management",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "0147",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "121 King Street West",
             "TELEPHONE": null,
             "FAX": null,
             "WEBSITEURL": null,
             "EMAIL": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 137,
-            "SUMM_TOTAL": 137,
+            "SUMM_CONDO": 147,
+            "SUMM_TOTAL": 147,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,22 +30,25 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "2720 Dundas Junction GP Inc. in its capacity as general partner of and on behalf of 2720 Dundas Junction L.P.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47274",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Corktown GP Inc. as general partner of and on behalf of Corktown L.P.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B61287",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Corktown GP Inc. as general partner of and on behalf of Corktown L.P.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B61287",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "2720 Dundas Junction GP Inc. in its capacity as general partner of and on behalf of 2720 Dundas Junction L.P.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47274",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1 Delisle Ave GP Inc. in its capacity as general partner of and on behalf of 1 Delisle Ave L.P.",
-            "MEMBEROPERATINGNAME": "1 Delisle Ave GP Inc. in its capacity as general partner of and on behalf of 1 Delisle Ave L.P.",
-            "MEMBERVBNUM": "B60177",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "1 Delisle Ave GP Inc. in its capacity as general partner of and on behalf of 1 Delisle Ave L.P.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B60177",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -96,37 +99,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Corktown",
-            "Account Number": "B61287",
-            "Project Status": "In Progress",
-            "Location": "HAMILTON",
-            "Address": " 221-225 John Street South ",
-            "# of Units": 372,
-            "# of Terminations": null,
+            "Condo_Project_Name": "Junction House",
+            "Account_Number": "B47274",
+            "Project_Status": "Completed",
+            "Location": "TORONTO",
+            "Address": "2720 Dundas Street West",
+            "#_of_Units": 151,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2023-10-30 00:00:00"
         },
         {
-            "Condo Project Name": "One Delisle",
-            "Account Number": "B60177",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "One Delisle",
+            "Account_Number": "B60177",
+            "Project_Status": "In Progress",
             "Location": "TORONTO",
-            "Address": " 1 Delisle Ave ",
-            "# of Units": 371,
-            "# of Terminations": null,
+            "Address": "1 Delisle Ave",
+            "#_of_Units": 371,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
-        },
-        {
-            "Condo Project Name": "Junction House",
-            "Account Number": "B47274",
-            "Project Status": "In Progress",
-            "Location": "TORONTO",
-            "Address": " 2720 Dundas Street West ",
-            "# of Units": 151,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ]
 }

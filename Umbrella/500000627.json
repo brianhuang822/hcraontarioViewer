@@ -1,17 +1,17 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Wyview Group",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 3,
-            "TOTALUNITS": 451,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Wyview Group",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": 1461.88,
+            "OutstandingAmtTab": 1461.88,
+            "Breach": 0,
+            "LowRise": null,
+            "ChargeableConciliation": 3,
+            "TotalUnits": "72379",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "2450.00",
             "ADDRESS": "625 Cochrane Drive",
             "TELEPHONE": "905-604-8077",
             "FAX": "905-604-5077",
@@ -21,31 +21,34 @@
             "SUMM_CONDO": 379,
             "SUMM_TOTAL": 451,
             "SUMM_CC": 3,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 2450,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 2450
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "2725599 Ontario Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B60776",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "2725599 Ontario Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B60776",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2577336 Ontario Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B49002",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "2577336 Ontario Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B49002",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2426483 Ontario Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B44354",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "2426483 Ontario Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B44354",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -162,37 +165,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Forestville Villages Phase 1 Townhouse",
-            "Account Number": "B60776",
-            "Project Status": null,
-            "Location": "WHITCHURCH-STOUFFVILLE",
-            "Address": " 11776 Highway 48 ",
-            "# of Units": 97,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Unionville Gardens",
-            "Account Number": "B44354",
-            "Project Status": null,
-            "Location": "MARKHAM",
-            "Address": "3972 Hwy. 7 E.",
-            "# of Units": 72,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Unionville Gardens",
-            "Account Number": "B44354",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Unionville Gardens",
+            "Account_Number": "B44354",
+            "Project_Status": "Completed",
             "Location": "MARKHAM",
             "Address": " 268 & 278 Buchanan Dr. ",
-            "# of Units": 379,
-            "# of Terminations": null,
+            "#_of_Units": 379,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-09-24"
+            "Last_Status_Update": "2020-09-24 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Unionville Gardens",
+            "Account_Number": "B44354",
+            "Project_Status": "Pending",
+            "Location": "MARKHAM",
+            "Address": "3972 Hwy. 7 E.",
+            "#_of_Units": 72,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

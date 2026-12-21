@@ -1,51 +1,54 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Westin Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 3,
-            "TOTALUNITS": 364,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 32351.48,
+            "UmbrellaName": "Westin Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": 47274.47,
+            "OutstandingAmtTab": 0,
+            "Breach": 47274.47,
+            "LowRise": null,
+            "ChargeableConciliation": 3,
+            "TotalUnits": "2020",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "69725.25",
             "ADDRESS": "2235 Canal Rd.",
             "TELEPHONE": "9057750881",
             "FAX": "9057757897",
             "WEBSITEURL": "www.westinhomes.ca",
             "EMAIL": "vcipponeri@westinhomes.ca",
-            "SUMM_FREEHOLD": 364,
+            "SUMM_FREEHOLD": 202,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 364,
+            "SUMM_TOTAL": 202,
             "SUMM_CC": 3,
             "SUMM_MINOR": 2,
-            "SUMM_MINOR_AMT": 32351.48,
+            "SUMM_MINOR_AMT": 69725.25,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 32351.48
+            "SUMM_TOTAL_CLAIMS": 69725.25
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Belart Homes Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B37168",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Belart Homes Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B37168",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Westin Homes Ltd.",
-            "MEMBEROPERATINGNAME": "Westin Homes",
-            "MEMBERVBNUM": "B32039",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Wilbak Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B24742",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Wilbak Homes Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B24742",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Westin Homes Ltd.",
+            "MemberOperatingName": "Westin Homes",
+            "MemberVBNum": "B32039",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -316,26 +319,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "LORD SIMCOE APARTMENT",
-            "Account Number": "B32039",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "LORD SIMCOE APARTMENT",
+            "Account_Number": "B32039",
+            "Project_Status": "Completed",
             "Location": "BRADFORD",
             "Address": " 112 Simcoe Rd ",
-            "# of Units": 45,
-            "# of Terminations": null,
+            "#_of_Units": 45,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2007-01-16"
+            "Last_Status_Update": "2007-01-16 00:00:00"
         },
         {
-            "Condo Project Name": "THORNTON VILLAGE TOWNHOUSES",
-            "Account Number": "B32039",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "THORNTON VILLAGE TOWNHOUSES",
+            "Account_Number": "B32039",
+            "Project_Status": "Completed",
             "Location": "BRADFORD",
             "Address": "  Village Green Ln. ",
-            "# of Units": 21,
-            "# of Terminations": null,
+            "#_of_Units": 21,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2004-01-15"
+            "Last_Status_Update": "2004-01-15 00:00:00"
         }
     ]
 }

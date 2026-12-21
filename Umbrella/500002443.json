@@ -1,51 +1,68 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Arkfield Development",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": null,
-            "TOTALUNITS": null,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": null,
+            "UmbrellaName": "Arkfield Development",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": null,
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "75 Scarsdale Road",
             "TELEPHONE": "647-242-9869",
             "FAX": null,
             "WEBSITEURL": null,
             "EMAIL": "rjalalpour@a1development.ca",
-            "SUMM_FREEHOLD": null,
-            "SUMM_CONDO": null,
-            "SUMM_TOTAL": null,
-            "SUMM_CC": null,
-            "SUMM_MINOR": null,
-            "SUMM_MINOR_AMT": null,
-            "SUMM_MAJOR": null,
-            "SUMM_MAJOR_AMT": null,
-            "SUMM_TOTAL_CLAIMS": null
+            "SUMM_FREEHOLD": 25,
+            "SUMM_CONDO": 0,
+            "SUMM_TOTAL": 25,
+            "SUMM_CC": 0,
+            "SUMM_MINOR": 0,
+            "SUMM_MINOR_AMT": 0,
+            "SUMM_MAJOR": 0,
+            "SUMM_MAJOR_AMT": 0,
+            "SUMM_TOTAL_CLAIMS": 0
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Duncan Hill Homes Inc.",
-            "MEMBEROPERATINGNAME": "Duncan Hill Homes Inc.",
-            "MEMBERVBNUM": "B62353",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Arkfield Everpine Residences GP Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B65320",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Lakeview Modern Residences Inc.",
-            "MEMBEROPERATINGNAME": "Lakeview Modern Residences Inc.",
-            "MEMBERVBNUM": "B62482",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Lakeview Modern Residences Inc.",
+            "MemberOperatingName": "Lakeview Modern Residences Inc.",
+            "MemberVBNum": "B62482",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "15006082 Canada Corporation",
-            "MEMBEROPERATINGNAME": "15006082 Canada Corporation",
-            "MEMBERVBNUM": "B62245",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Bathurst Manor GP Inc.",
+            "MemberOperatingName": "Wilbrook Towns",
+            "MemberVBNum": "B65252",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "Duncan Hill Homes Inc.",
+            "MemberOperatingName": "Duncan Hill Homes Inc.",
+            "MemberVBNum": "B62353",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "Arkcon Inc.",
+            "MemberOperatingName": "15006082 Canada Corporation",
+            "MemberVBNum": "B62245",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [],

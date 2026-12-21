@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Brock View Group",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 7,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Brock View Group",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "90",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "27 Chicora Avenue",
             "TELEPHONE": "289-257-0046",
             "FAX": null,
             "WEBSITEURL": " ",
             "EMAIL": "bvpmoffice@gmail.com",
-            "SUMM_FREEHOLD": 7,
+            "SUMM_FREEHOLD": 9,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 7,
+            "SUMM_TOTAL": 9,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,22 +30,32 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Brock View Building Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48113",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Brock View Building Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48113",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Brock View Cottages Inc.",
-            "MEMBEROPERATINGNAME": "Brock View Cottages Inc.",
-            "MEMBERVBNUM": "B61314",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Brock View Homes Inc. ",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48187",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Brock View Homes Inc. ",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48187",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "1000226178 Ontario Inc.",
+            "MemberOperatingName": "1000226178 Ontario Inc.",
+            "MemberVBNum": "B63623",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "Brock View Cottages Inc.",
+            "MemberOperatingName": "Brock View Cottages Inc.",
+            "MemberVBNum": "B61314",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -96,15 +106,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Princeton Common",
-            "Account Number": "B48187",
-            "Project Status": null,
+            "Condo_Project_Name": "Hibbard",
+            "Account_Number": "B61314",
+            "Project_Status": "In Progress",
+            "Location": "RIDGEWAY",
+            "Address": "3819 Hibbard St.",
+            "#_of_Units": 19,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Princeton Common",
+            "Account_Number": "B48187",
+            "Project_Status": "Pending",
             "Location": "ST. CATHARINES",
             "Address": " 427 Geneva St. ",
-            "# of Units": 6,
-            "# of Terminations": null,
+            "#_of_Units": 6,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ]
 }

@@ -1,26 +1,26 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Build North Construction",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 6,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Build North Construction",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": null,
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "943 Notre Dame Avenue",
             "TELEPHONE": "705-524-1622",
             "FAX": "705-524-3636",
             "WEBSITEURL": " ",
             "EMAIL": "anthonynutt@buildnorth.ca",
-            "SUMM_FREEHOLD": 6,
+            "SUMM_FREEHOLD": 7,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 6,
-            "SUMM_CC": 0,
+            "SUMM_TOTAL": 7,
+            "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Build North Construction Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B2477",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Build North Construction Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B2477",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Build North Construction Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B42826",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Build North Construction Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B42826",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [

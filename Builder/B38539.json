@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B38539",
+            "Account_Number": "B38539",
             "Umbrella": "Sacco Homes",
-            "Umbrella ID": "12481571",
-            "VB_NAME": "1736194 Ontario Limited",
+            "Umbrella_ID": "12481571",
+            "VB_Name": "1736194 Ontario Limited",
             "OPERATINGNAME": null,
             "CITY": "Niagara Falls",
-            "HCRA_INITIALLICENSEDATE": "2008-06-12",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-07 17:16:20.000 +0000",
-            "Expiry Date": "2024-06-13",
+            "HCRA_INITIALLICENSEDATE": "2008-06-12 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2025-06-13T05:00:06.000Z",
+            "Expiry_Date": "2025-06-13 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "4530 Drummond Road",
             "TELEPHONE": "905-354-0461",
             "FAX": "905-357-4148",
             "WEBSITEURL": " ",
             "EMAIL": "accounting@kandupools.com",
-            "ACCOUNTNUMBER": "B38539",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 64,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": 44,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 64,
+            "SUMM_TOTAL": 44,
             "SUMM_CC": 2,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -124,15 +124,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Towns of Mt. Carmel",
-            "Project Status": null,
+            "Condo_Project_Name": "Towns of Mt. Carmel",
+            "Project_Status": "Pending",
             "Location": "NIAGARA FALLS",
             "Address": "3232 Montrose Rd.",
-            "# of Units": 70,
-            "# of Terminations": null,
+            "#_of_Units": 70,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

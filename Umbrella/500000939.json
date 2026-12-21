@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Polocorp",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 110,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Polocorp",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "0164",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "379 Queen Street South",
             "TELEPHONE": "519-745-3249",
             "FAX": null,
             "WEBSITEURL": "https://www.polocorpinc.com",
             "EMAIL": "nicole@polocorpinc.com",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 110,
-            "SUMM_TOTAL": 110,
+            "SUMM_CONDO": 164,
+            "SUMM_TOTAL": 164,
             "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Polocorp Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B60750",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Barra On Queen Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B45902",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Barra On Queen Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B45902",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Polocorp Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B60750",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -112,26 +114,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Viva Towns",
-            "Account Number": "B60750",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Viva Towns",
+            "Account_Number": "B60750",
+            "Project_Status": "Completed",
             "Location": "KITCHENER",
-            "Address": " 19-41 Mill Street ",
-            "# of Units": 106,
-            "# of Terminations": null,
+            "Address": "31 Mill Street",
+            "#_of_Units": 106,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2025-12-03 00:00:00"
         },
         {
-            "Condo Project Name": "Barra on Queen",
-            "Account Number": "B45902",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Barra on Queen",
+            "Account_Number": "B45902",
+            "Project_Status": "Completed",
             "Location": "KITCHENER",
             "Address": " 399-411 Queen St. S. And 168-180 Benton St. ",
-            "# of Units": 110,
-            "# of Terminations": null,
+            "#_of_Units": 110,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-07-09"
+            "Last_Status_Update": "2020-07-09 00:00:00"
         }
     ]
 }

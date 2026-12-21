@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "CTN Developments",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 120,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "CTN Developments",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "0243",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "1315 Finch Avenue West",
             "TELEPHONE": "416-848-4848",
             "FAX": "416-398-1485",
             "WEBSITEURL": " ",
             "EMAIL": "michael@ctndevelopments.com",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 120,
-            "SUMM_TOTAL": 120,
+            "SUMM_CONDO": 243,
+            "SUMM_TOTAL": 243,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,22 +30,25 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "CTN Jane Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47994",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "CTN Build Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47011",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "CTN King Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46263",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "CTN King Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46263",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "CTN Build Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47011",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "CTN Jane Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47994",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -74,26 +77,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Yorkwoods Condos",
-            "Account Number": "B47994",
-            "Project Status": "In Progress",
-            "Location": "NORTH YORK",
-            "Address": " 2839 Jane St. ",
-            "# of Units": 190,
-            "# of Terminations": null,
+            "Condo_Project_Name": "ONE28",
+            "Account_Number": "B46263",
+            "Project_Status": "Completed",
+            "Location": "WATERLOO",
+            "Address": "128 King St. N.",
+            "#_of_Units": 120,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2022-10-20 00:00:00"
         },
         {
-            "Condo Project Name": "ONE28",
-            "Account Number": "B46263",
-            "Project Status": "Completed",
-            "Location": "WATERLOO",
-            "Address": " 128 King St. N. ",
-            "# of Units": 120,
-            "# of Terminations": null,
+            "Condo_Project_Name": "Yorkwoods Condos",
+            "Account_Number": "B47994",
+            "Project_Status": "In Progress",
+            "Location": "NORTH YORK",
+            "Address": "2825 Jane St.",
+            "#_of_Units": 190,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-10-20"
+            "Last_Status_Update": ""
         }
     ]
 }

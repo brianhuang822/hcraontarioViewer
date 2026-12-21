@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Quadcam Development Group",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 557,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Quadcam Development Group",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "0513",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "77 Woodstream Boulevard",
             "TELEPHONE": "905-850-8883",
             "FAX": "905-850-5567",
             "WEBSITEURL": "https://www.quadcam.ca",
             "EMAIL": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 557,
-            "SUMM_TOTAL": 557,
+            "SUMM_CONDO": 513,
+            "SUMM_TOTAL": 513,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,28 +30,32 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Vista Parc Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41618",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "The Westmount Boutique Residences Inc. as general partner of and on behalf of The Westmount Boutique Residences Limited Partnership",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48698",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2800 Keele Residences Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B43621",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Vista Parc Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41618",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "East 3220 Residences Inc., as general partner of and on behalf of East 3220 Residences Limited Partnership",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46254",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "2800 Keele Residences Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B43621",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "The Westmount Boutique Residences Inc. as general partner of and on behalf of The Westmount Boutique Residences Limited Partnership",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48698",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "East 3220 Residences Inc., as general partner of and on behalf of East 3220 Residences Limited Partnership",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46254",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -234,48 +238,48 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "East 3220 Residences",
-            "Account Number": "B46254",
-            "Project Status": "Completed",
-            "Location": "SCARBOROUGH",
-            "Address": " 3220 Sheppard East ",
-            "# of Units": 234,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-06-14"
-        },
-        {
-            "Condo Project Name": "The 2800 Condominium Residences",
-            "Account Number": "B43621",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Westmount Boutique Residences",
+            "Account_Number": "B48698",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": "2800 Keele St.",
-            "# of Units": 214,
-            "# of Terminations": null,
+            "Address": "700 Sheppard Ave. W.",
+            "#_of_Units": 133,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-02-09"
+            "Last_Status_Update": "2025-09-23 00:00:00"
         },
         {
-            "Condo Project Name": "Vista Parc",
-            "Account Number": "B41618",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "East 3220 Residences",
+            "Account_Number": "B46254",
+            "Project_Status": "Completed",
+            "Location": "SCARBOROUGH",
+            "Address": "3220 Sheppard East",
+            "#_of_Units": 234,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2022-06-14 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "The 2800 Condominium Residences",
+            "Account_Number": "B43621",
+            "Project_Status": "Completed",
+            "Location": "TORONTO",
+            "Address": " 2800 Keele St. ",
+            "#_of_Units": 214,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2018-02-09 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Vista Parc",
+            "Account_Number": "B41618",
+            "Project_Status": "Completed",
             "Location": "WOODBRIDGE",
             "Address": "4700 Highway 7",
-            "# of Units": 122,
-            "# of Terminations": null,
+            "#_of_Units": 122,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2015-01-21"
-        },
-        {
-            "Condo Project Name": "The Westmount Boutique Residences",
-            "Account Number": "B48698",
-            "Project Status": "In Progress",
-            "Location": "TORONTO",
-            "Address": " 700, 702, 714 & 716 Sheppard Ave. W. ",
-            "# of Units": 134,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2015-01-21 00:00:00"
         }
     ]
 }

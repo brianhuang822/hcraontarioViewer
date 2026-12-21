@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Distrikt",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 58,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Distrikt",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "17669",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "90 Wingold Avenue",
             "TELEPHONE": null,
             "FAX": null,
             "WEBSITEURL": " ",
             "EMAIL": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 58,
-            "SUMM_TOTAL": 58,
+            "SUMM_FREEHOLD": 17,
+            "SUMM_CONDO": 669,
+            "SUMM_TOTAL": 686,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,28 +30,32 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Islington Village Towns Developments Inc.",
-            "MEMBEROPERATINGNAME": "Islington Village Towns Developments Inc.",
-            "MEMBERVBNUM": "B61298",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "407 Dundas GP Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47822",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "3064 Trafalgar Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B61752",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "393 Dundas GP Inc.",
+            "MemberOperatingName": "393 Dundas GP Inc.",
+            "MemberVBNum": "B47901",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "393 Dundas GP Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47901",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Islington Village Towns Developments Inc.",
+            "MemberOperatingName": "Islington Village Towns Developments Inc.",
+            "MemberVBNum": "B61298",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "407 Dundas GP Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47822",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "3064 Trafalgar Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B61752",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -102,37 +106,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Islington Village",
-            "Account Number": "B61298",
-            "Project Status": "In Progress",
-            "Location": "ETOBICOKE",
-            "Address": "  Burnhamthorpe Rd and Burnhamthorpe Cres ",
-            "# of Units": 76,
-            "# of Terminations": null,
+            "Condo_Project_Name": "Distrikt Trailside 2.0",
+            "Account_Number": "B47901",
+            "Project_Status": "Completed",
+            "Location": "OAKVILLE",
+            "Address": "395 Dundas St. W.",
+            "#_of_Units": 364,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2025-01-22 00:00:00"
         },
         {
-            "Condo Project Name": "Distrikt Trailside 1",
-            "Account Number": "B47822",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Distrikt Trailside 1",
+            "Account_Number": "B47822",
+            "Project_Status": "Completed",
             "Location": "OAKVILLE",
-            "Address": " 407 Dundas St. W. ",
-            "# of Units": 319,
-            "# of Terminations": null,
+            "Address": "405 Dundas St. W.",
+            "#_of_Units": 319,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
-        },
-        {
-            "Condo Project Name": "Distrikt Trailside 2.0",
-            "Account Number": "B47901",
-            "Project Status": "In Progress",
-            "Location": "OAKVILLE",
-            "Address": " 393 Dundas St. W. ",
-            "# of Units": 364,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2024-03-27 00:00:00"
         }
     ]
 }

@@ -1,17 +1,17 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Jain Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 2,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Jain Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "20",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "5000 Yonge Street",
             "TELEPHONE": "416-469-1109",
             "FAX": "416-469-1109",
@@ -30,40 +30,46 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Atriacon Management Inc.",
-            "MEMBEROPERATINGNAME": "Atriacon Management Inc.",
-            "MEMBERVBNUM": "B61834",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Kimberley Court Developments Inc.",
+            "MemberOperatingName": "Kimberley Court",
+            "MemberVBNum": "B38449",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Richmond & Mary Development Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B62029",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Parliament Building Group Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B40105",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Senlac Holdings Corp.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B44285",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Parliament Building Group Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B38450",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Parliament Building Group Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B40105",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Atriacon Management Inc.",
+            "MemberOperatingName": "Atriacon Management Inc.",
+            "MemberVBNum": "B61834",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Kimberley Court Developments Inc.",
-            "MEMBEROPERATINGNAME": "Kimberley Court",
-            "MEMBERVBNUM": "B38449",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Richmond & Mary Development Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B62029",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Parliament Building Group Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B38450",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Senlac Holdings Corp.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B44285",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -114,26 +120,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Kimberley Court",
-            "Account Number": "B38449",
-            "Project Status": null,
+            "Condo_Project_Name": "Kimberley Court",
+            "Account_Number": "B38449",
+            "Project_Status": "Pending",
             "Location": "TORONTO",
             "Address": "16-18 Kimberly Ave.",
-            "# of Units": 8,
-            "# of Terminations": null,
+            "#_of_Units": 8,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "TBD",
-            "Account Number": "B44285",
-            "Project Status": null,
+            "Condo_Project_Name": "TBD",
+            "Account_Number": "B44285",
+            "Project_Status": "Pending",
             "Location": "TORONTO",
             "Address": "20 Senlac Rd.",
-            "# of Units": 2,
-            "# of Terminations": null,
+            "#_of_Units": 2,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ]
 }

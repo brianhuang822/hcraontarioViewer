@@ -1,93 +1,103 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Rose Corporation, The",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 14,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Rose Corporation, The",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": 32761.64,
+            "OutstandingAmtTab": 0,
+            "Breach": 32761.64,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "14201",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "36063.37",
             "ADDRESS": "156 Duncan Mill Road",
             "TELEPHONE": "416-449-3535",
             "FAX": null,
             "WEBSITEURL": null,
             "EMAIL": "andrew@rosecorp.com",
             "SUMM_FREEHOLD": 14,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 14,
-            "SUMM_CC": 0,
+            "SUMM_CONDO": 201,
+            "SUMM_TOTAL": 215,
+            "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_MAJOR": 2,
+            "SUMM_MAJOR_AMT": 36063.37,
+            "SUMM_TOTAL_CLAIMS": 36063.37
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Enscor Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B23860",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Enscor Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B23860",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "The Rose Corporation",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B9292",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "The Rose Corporation",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B8408",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "The Rose Of Bayfield Glen Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B16250",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Deerfield 2 GP Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48291",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "The Rose Corporation (Developments)",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46905",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "The Davis Residences Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47585",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Symphony Place Corp.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B8800",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "King George Town Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46177",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "The Palisades Club Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B34747",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Symphony Place Corp.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B8800",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "The Davis Residences Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47585",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "The Palisades Club Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B34747",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "King George Town Homes Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46177",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "The Rose Corporation (Developments)",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46905",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "The Rose Corporation",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B8408",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "The Rose Corporation",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B9292",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Deerfield 2 GP Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48291",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "The Rose Of Bayfield Glen Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B16250",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -138,59 +148,59 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "THE PALISADES CLUB",
-            "Account Number": "B34747",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Davis - Residences at Bakerfield",
+            "Account_Number": "B48291",
+            "Project_Status": "Completed",
+            "Location": "NEWMARKET",
+            "Address": "185 Deerfield Rd.",
+            "#_of_Units": 219,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2024-05-01 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "THE PALISADES CLUB",
+            "Account_Number": "B34747",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": " 100 Isabella St ",
-            "# of Units": 33,
-            "# of Terminations": null,
+            "#_of_Units": 33,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2007-07-05"
+            "Last_Status_Update": "2007-07-05 00:00:00"
         },
         {
-            "Condo Project Name": "SYMPHONY PLACE",
-            "Account Number": "B8800",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "SYMPHONY PLACE",
+            "Account_Number": "B8800",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "71 Simcoe St.",
-            "# of Units": 85,
-            "# of Terminations": null,
+            "#_of_Units": 85,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1991-01-02"
+            "Last_Status_Update": "1991-01-02 00:00:00"
         },
         {
-            "Condo Project Name": "BAYFIELD LANE",
-            "Account Number": "B16250",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "BAYFIELD LANE",
+            "Account_Number": "B16250",
+            "Project_Status": "Completed",
             "Location": "BARRIE",
             "Address": "*",
-            "# of Units": 66,
-            "# of Terminations": null,
+            "#_of_Units": 66,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1990-10-12"
+            "Last_Status_Update": "1990-10-12 00:00:00"
         },
         {
-            "Condo Project Name": "UNKNOWN",
-            "Account Number": "B23860",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "UNKNOWN",
+            "Account_Number": "B23860",
+            "Project_Status": "In Progress",
             "Location": "TORONTO",
             "Address": "71 Simcoe St.",
-            "# of Units": 2,
-            "# of Terminations": null,
+            "#_of_Units": 2,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
-        },
-        {
-            "Condo Project Name": "The Davis - Residences at Bakerfield",
-            "Account Number": "B48291",
-            "Project Status": "In Progress",
-            "Location": "NEWMARKET",
-            "Address": " 175 Deerfield Rd. ",
-            "# of Units": 219,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ]
 }

@@ -1,45 +1,40 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "DeHaan Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 160,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 156380.27,
+            "UmbrellaName": "DeHaan Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "05",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "P.O. Box 142",
-            "TELEPHONE": "905/892-6518",
-            "FAX": "905/892-8809",
+            "TELEPHONE": "905-892-6518",
+            "FAX": "905-892-8809",
             "WEBSITEURL": "www.dehaanhomes.ca",
             "EMAIL": "arie.dehaan@dehaanhomes.ca",
-            "SUMM_FREEHOLD": 131,
-            "SUMM_CONDO": 29,
-            "SUMM_TOTAL": 160,
-            "SUMM_CC": 1,
-            "SUMM_MINOR": 2,
-            "SUMM_MINOR_AMT": 156380.27,
+            "SUMM_FREEHOLD": 0,
+            "SUMM_CONDO": 5,
+            "SUMM_TOTAL": 5,
+            "SUMM_CC": 0,
+            "SUMM_MINOR": 0,
+            "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 156380.27
+            "SUMM_TOTAL_CLAIMS": 0
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "DeHaan Homes Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B25059",
-            "MEMBERLICENCESTATUS": "Licensed"
-        },
-        {
-            "MEMBERNAME": "Juri Holdings Inc. and DeHaan Homes",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48651",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Juri Holdings Inc. and DeHaan Homes",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48651",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -288,81 +283,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Early Dawn Estates",
-            "Account Number": "B25059",
-            "Project Status": null,
-            "Location": "LINCOLN",
-            "Address": "3545 Campden Rd.",
-            "# of Units": 14,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Canboro Place",
-            "Account Number": "B25059",
-            "Project Status": null,
-            "Location": "FONTHILL",
-            "Address": " 190 Canboro Road ",
-            "# of Units": 14,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Lakeland Landing",
-            "Account Number": "B25059",
-            "Project Status": null,
-            "Location": "GRIMSBY",
-            "Address": "61 Lake St.",
-            "# of Units": 10,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Crossings on the Twenty",
-            "Account Number": "B25059",
-            "Project Status": "Completed",
-            "Location": "SMITHVILLE",
-            "Address": " 6288 Townline Rd. ",
-            "# of Units": 24,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-11-29"
-        },
-        {
-            "Condo Project Name": "TBD",
-            "Account Number": "B48651",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "TBD",
+            "Account_Number": "B48651",
+            "Project_Status": "Completed",
             "Location": "DUNNVILLE",
             "Address": " 152 Cross St. ",
-            "# of Units": 5,
-            "# of Terminations": null,
+            "#_of_Units": 5,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-08-29"
-        },
-        {
-            "Condo Project Name": "MAPLE CREEK LANDING",
-            "Account Number": "B25059",
-            "Project Status": "Completed",
-            "Location": "DUNNVILLE",
-            "Address": " 1041 Pine St ",
-            "# of Units": 16,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2007-10-12"
-        },
-        {
-            "Condo Project Name": "MAPLE CREEK LANDING",
-            "Account Number": "B25059",
-            "Project Status": "Completed",
-            "Location": "DUNNVILLE",
-            "Address": " 1041 Pine St. ",
-            "# of Units": 17,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2006-08-14"
+            "Last_Status_Update": "2019-08-29 00:00:00"
         }
     ]
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B38343",
+            "Account_Number": "B38343",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Habitat for Humanity South Georgian Bay",
+            "Umbrella_ID": null,
+            "VB_Name": "Habitat for Humanity South Georgian Bay",
             "OPERATINGNAME": null,
             "CITY": "Collingwood",
-            "HCRA_INITIALLICENSEDATE": "2008-02-27",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2024-01-24 16:56:28.000 +0000",
-            "Expiry Date": "2025-02-28",
+            "HCRA_INITIALLICENSEDATE": "2008-02-27 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2025-02-28T06:00:45.000Z",
+            "Expiry_Date": "2025-02-28 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "155 Sandford Fleming Drive",
             "TELEPHONE": "705-446-9542",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.habitatgeorgianbay.ca",
             "EMAIL": "robert@habitathuronia.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 9,
+            "SUMM_FREEHOLD": 7,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 9,
+            "SUMM_TOTAL": 7,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -106,5 +106,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

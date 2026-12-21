@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B22896",
+            "Account_Number": "B22896",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "1006057 Ontario Limited",
+            "Umbrella_ID": null,
+            "VB_Name": "1006057 Ontario Limited",
             "OPERATINGNAME": "Niagara Olympia Homes",
             "CITY": "Niagara Falls",
-            "HCRA_INITIALLICENSEDATE": "1993-09-22",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-06 19:53:59.000 +0000",
-            "Expiry Date": "2024-09-23",
+            "HCRA_INITIALLICENSEDATE": "1993-09-22 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2024-09-23T05:00:25.000Z",
+            "Expiry_Date": "2024-09-23 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "5629 Swayze Drive",
             "TELEPHONE": "905-651-1243",
             "FAX": null,
             "WEBSITEURL": null,
             "EMAIL": "niagaraolympia@gmail.com",
-            "ACCOUNTNUMBER": "B22896",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 1,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 63,
-            "SUMM_TOTAL": 64,
+            "SUMM_TOTAL": 63,
             "SUMM_CC": 0,
             "SUMM_MINOR": 1,
             "SUMM_MINOR_AMT": 32370.5,
@@ -93,15 +93,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Retirement Condos",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Retirement Condos",
+            "Project_Status": "Completed",
             "Location": "NIAGARA FALLS",
             "Address": "4644 Pettit Ave.",
-            "# of Units": 70,
-            "# of Terminations": null,
+            "#_of_Units": 70,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-02-10"
+            "Last_Status_Update": "2017-02-10 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

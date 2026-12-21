@@ -1,17 +1,17 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Landmark Development",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": 13828.95,
-            "OUTSTANDINGAMTTAB": 13828.95,
-            "BREACH": 0,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 3,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Landmark Development",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "12",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "51 Brookfield Street",
             "TELEPHONE": "416/564-7563",
             "FAX": null,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Landmark Building Corporation",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B44733",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Landmark Lippincott Corporation",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B45739",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Landmark Lippincott Corporation",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B45739",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Landmark Building Corporation",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B44733",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -90,15 +92,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "188 Lippincott",
-            "Account Number": "B45739",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "188 Lippincott",
+            "Account_Number": "B45739",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": " 188 Lippincott Street ",
-            "# of Units": 2,
-            "# of Terminations": null,
+            "#_of_Units": 2,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-09-12"
+            "Last_Status_Update": "2017-09-12 00:00:00"
         }
     ]
 }

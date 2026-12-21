@@ -1,17 +1,17 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Siteline Communities",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 77,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Siteline Communities",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "3839",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "20 Cachet Woods Crt., Ste. 1",
             "TELEPHONE": "905/927-9100",
             "FAX": "905/927-9266",
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Siteline (9211 Bayview Ave) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B43753",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Allen & Lawrence Townhouse Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B42411",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Allen & Lawrence Townhouse Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B42411",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Siteline (9211 Bayview Ave) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B43753",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -112,26 +114,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Esta Gardens",
-            "Account Number": "B43753",
-            "Project Status": null,
-            "Location": "RICHMOND HILL",
-            "Address": "9211 Bayview Ave.",
-            "# of Units": 38,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "LA Courtyards",
-            "Account Number": "B42411",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "LA Courtyards",
+            "Account_Number": "B42411",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "639 - 645 Lawrence Ave. W.",
-            "# of Units": 39,
-            "# of Terminations": null,
+            "#_of_Units": 39,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-11-01"
+            "Last_Status_Update": "2017-11-01 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Esta Gardens",
+            "Account_Number": "B43753",
+            "Project_Status": "Pending",
+            "Location": "RICHMOND HILL",
+            "Address": "9211 Bayview Ave.",
+            "#_of_Units": 38,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Consolidated Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 18,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Consolidated Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "150",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "P.O. Box 215",
             "TELEPHONE": "905-778-1818",
             "FAX": "905-778-0877",
             "WEBSITEURL": " ",
             "EMAIL": "chl@atpgroup.ca",
-            "SUMM_FREEHOLD": 18,
+            "SUMM_FREEHOLD": 15,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 18,
+            "SUMM_TOTAL": 15,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "2146552 Ontario Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B45498",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "2146552 Ontario Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B45498",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Consolidated Homes Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B9343",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Consolidated Homes Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B9343",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -198,17 +200,5 @@
             "OBC_WARRANTED_DEFECTS": 0
         }
     ],
-    "umbrellaCondoProjects": [
-        {
-            "Condo Project Name": "Circle Lake Condominium",
-            "Account Number": "B45498",
-            "Project Status": "In Progress",
-            "Location": "NORTH BAY",
-            "Address": " 714-730 Wallace Road ",
-            "# of Units": 9,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
-        }
-    ]
+    "umbrellaCondoProjects": []
 }

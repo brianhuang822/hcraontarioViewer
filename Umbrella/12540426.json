@@ -1,26 +1,26 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Mahabir Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 112,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
-            "ADDRESS": "P.O. Box 849",
-            "TELEPHONE": "905/690-7962",
+            "UmbrellaName": "Mahabir Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "1064",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
+            "ADDRESS": "PO Box 849",
+            "TELEPHONE": "905-630-5091",
             "FAX": null,
             "WEBSITEURL": " ",
-            "EMAIL": "dinesh-mahabir@hotmail.com",
+            "EMAIL": "dinesh@hawkridgehomes.ca",
             "SUMM_FREEHOLD": 10,
-            "SUMM_CONDO": 102,
-            "SUMM_TOTAL": 112,
-            "SUMM_CC": 0,
+            "SUMM_CONDO": 64,
+            "SUMM_TOTAL": 74,
+            "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -30,22 +30,25 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Hawk Ridge Homes Inc.",
-            "MEMBEROPERATINGNAME": "Hawk Ridge Homes Inc.",
-            "MEMBERVBNUM": "B42433",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Mahabir Homes Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B9083",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Stonehaven Homes Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B23953",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Hawk Ridge Homes Inc.",
+            "MemberOperatingName": "Hawk Ridge Homes Inc.",
+            "MemberVBNum": "B42433",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Mahabir Homes Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B9083",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Stonehaven Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B23953",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -184,37 +187,37 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Rockhaven Lane",
-            "Account Number": "B42433",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "5 Hamilton St. Condominiums",
+            "Account_Number": "B42433",
+            "Project_Status": "Completed",
+            "Location": "WATERDOWN",
+            "Address": "5 Hamilton St.",
+            "#_of_Units": 74,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2023-11-28 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Rockhaven Lane",
+            "Account_Number": "B42433",
+            "Project_Status": "Completed",
             "Location": "WATERDOWN",
             "Address": "170 Rockhaven Ln.",
-            "# of Units": 40,
-            "# of Terminations": null,
+            "#_of_Units": 40,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2015-06-08"
+            "Last_Status_Update": "2015-06-08 00:00:00"
         },
         {
-            "Condo Project Name": null,
-            "Account Number": "B9083",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": null,
+            "Account_Number": "B9083",
+            "Project_Status": "In Progress",
             "Location": "HAMILTON",
             "Address": "280 Limeridge Rd e",
-            "# of Units": 26,
-            "# of Terminations": null,
+            "#_of_Units": 26,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
-        },
-        {
-            "Condo Project Name": "5 Hamilton St. Condominiums",
-            "Account Number": "B42433",
-            "Project Status": "In Progress",
-            "Location": "WATERDOWN",
-            "Address": " 5 Hamilton St. ",
-            "# of Units": 74,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ]
 }

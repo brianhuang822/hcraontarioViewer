@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Elite Living Realty",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 0,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Elite Living Realty",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "06",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "12 Gallagher Crescent",
             "TELEPHONE": null,
             "FAX": null,
             "WEBSITEURL": null,
             "EMAIL": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 6,
+            "SUMM_TOTAL": 6,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,18 +30,32 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Lakeview Townhomes (Barrie) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48351",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Lakeview Townhomes (Barrie) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48351",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "481 Yonge Developments Inc.",
-            "MEMBEROPERATINGNAME": "481 Yonge Developments Inc.",
-            "MEMBERVBNUM": "B62007",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "481 Yonge Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B62007",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [],
-    "umbrellaCondoProjects": []
+    "umbrellaCondoProjects": [
+        {
+            "Condo_Project_Name": "Lakeview Townhomes Barrie",
+            "Account_Number": "B48351",
+            "Project_Status": "In Progress",
+            "Location": "BARRIE",
+            "Address": "1 MILBURN",
+            "#_of_Units": 14,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        }
+    ]
 }

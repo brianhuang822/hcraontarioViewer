@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Carringwood Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 64,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Carringwood Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "430",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "101 Regent Street",
             "TELEPHONE": "905-787-0031",
             "FAX": "289-317-1335",
             "WEBSITEURL": "carringwoodhomes.ca",
             "EMAIL": "ldowney@carringwoodhomes.ca",
-            "SUMM_FREEHOLD": 64,
+            "SUMM_FREEHOLD": 43,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 64,
+            "SUMM_TOTAL": 43,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,16 +30,25 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Woodbridge Crossing Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B43512",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "2761689 Ontario Inc.",
+            "MemberOperatingName": "2761689 Ontario Inc.",
+            "MemberVBNum": "B64928",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Hillview Estates Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47283",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Hillview Estates Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47283",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "Woodbridge Crossing Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B43512",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -178,26 +187,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "TBD",
-            "Account Number": "B43512",
-            "Project Status": null,
-            "Location": "WOODBRIDGE",
-            "Address": "10 Porter Ave. West",
-            "# of Units": 53,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Woodbridge Crossing",
-            "Account Number": "B43512",
-            "Project Status": null,
+            "Condo_Project_Name": "Woodbridge Crossing",
+            "Account_Number": "B43512",
+            "Project_Status": "Pending",
             "Location": "VAUGHAN",
             "Address": "8100 Kipling Ave.",
-            "# of Units": 10,
-            "# of Terminations": null,
+            "#_of_Units": 10,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "TBD",
+            "Account_Number": "B43512",
+            "Project_Status": "Pending",
+            "Location": "WOODBRIDGE",
+            "Address": "10 Porter Ave. West",
+            "#_of_Units": 53,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

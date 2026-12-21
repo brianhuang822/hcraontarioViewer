@@ -1,45 +1,40 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Mildon Construction",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 3,
-            "TOTALUNITS": 45,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 12057.13,
+            "UmbrellaName": "Mildon Construction",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "10",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "131 Harris Road",
             "TELEPHONE": "519-652-1954",
             "FAX": "519-652-1954",
             "WEBSITEURL": " ",
             "EMAIL": "emilpattyn@gmail.com",
-            "SUMM_FREEHOLD": 44,
-            "SUMM_CONDO": 1,
-            "SUMM_TOTAL": 45,
-            "SUMM_CC": 3,
-            "SUMM_MINOR": 2,
-            "SUMM_MINOR_AMT": 12057.13,
+            "SUMM_FREEHOLD": 1,
+            "SUMM_CONDO": 0,
+            "SUMM_TOTAL": 1,
+            "SUMM_CC": 0,
+            "SUMM_MINOR": 0,
+            "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 12057.13
+            "SUMM_TOTAL_CLAIMS": 0
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Mildon Homes Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B14850",
-            "MEMBERLICENCESTATUS": "Licensed"
-        },
-        {
-            "MEMBERNAME": "Mildon Construction Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B43390",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Mildon Construction Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B43390",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -220,17 +215,5 @@
             "OBC_WARRANTED_DEFECTS": 0
         }
     ],
-    "umbrellaCondoProjects": [
-        {
-            "Condo Project Name": "Southgrove Meadows",
-            "Account Number": "B14850",
-            "Project Status": null,
-            "Location": "STRATHROY",
-            "Address": " 159 Collins Way ",
-            "# of Units": 13,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        }
-    ]
+    "umbrellaCondoProjects": []
 }

@@ -1,57 +1,61 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Wilkinson Group of Companies",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 16,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Wilkinson Group of Companies",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 35,
+            "TotalUnits": "160314",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "164021.83",
             "ADDRESS": "37 Polson Street",
             "TELEPHONE": "416-449-4441",
             "FAX": "416-449-4442",
             "WEBSITEURL": "www.wilkinsonsonconstruction.ca",
             "EMAIL": "jeff@wilkinsonconstruction.ca",
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 16,
-            "SUMM_TOTAL": 16,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_FREEHOLD": 160,
+            "SUMM_CONDO": 314,
+            "SUMM_TOTAL": 474,
+            "SUMM_CC": 35,
+            "SUMM_MINOR": 23,
+            "SUMM_MINOR_AMT": 164021.83,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 164021.83
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Wilkinson Developments Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B39122",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Wilkinson Construction Services Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B44367",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Wilkinson Manderley Inc.",
-            "MEMBEROPERATINGNAME": "Wilkinson Manderley Inc.",
-            "MEMBERVBNUM": "B61715",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Wilkinson Manderley Inc.",
+            "MemberOperatingName": "Wilkinson Manderley Inc.",
+            "MemberVBNum": "B61715",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Wilkinson Broadview Inc.",
-            "MEMBEROPERATINGNAME": "Wilkinson Broadview Inc.",
-            "MEMBERVBNUM": "B61927",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Wilkinson Developments Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B39122",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Wilkinson Construction Services Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B44367",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Wilkinson Broadview Inc.",
+            "MemberOperatingName": "Wilkinson Broadview Inc.",
+            "MemberVBNum": "B61927",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -80,26 +84,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "NOTTINGHILL",
-            "Account Number": "B44367",
-            "Project Status": null,
-            "Location": "CAMBRIDGE",
-            "Address": " 825-875 Main Street ",
-            "# of Units": 96,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Hunt Club Terrace",
-            "Account Number": "B39122",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Hunt Club Terrace",
+            "Account_Number": "B39122",
+            "Project_Status": "Completed",
             "Location": "SCARBOROUGH",
             "Address": "2A Queensbury Ave.",
-            "# of Units": 16,
-            "# of Terminations": null,
+            "#_of_Units": 16,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-10-18"
+            "Last_Status_Update": "2017-10-18 00:00:00"
         }
     ]
 }

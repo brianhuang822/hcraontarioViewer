@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Barrie Waterfront Developments",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 144,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Barrie Waterfront Developments",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": null,
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "8 Dovercourt Road",
             "TELEPHONE": "487-120-0416",
             "FAX": null,
             "WEBSITEURL": " ",
             "EMAIL": "gary@silverbergrealestate.com",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 144,
-            "SUMM_TOTAL": 144,
+            "SUMM_CONDO": 249,
+            "SUMM_TOTAL": 249,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Triangle West Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B40211",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Barrie Waterfront Developments Holdings Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48194",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Barrie Waterfront Developments Holdings Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48194",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Triangle West Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B40211",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -68,26 +70,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Debut",
-            "Account Number": "B48194",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Debut",
+            "Account_Number": "B48194",
+            "Project_Status": "Completed",
             "Location": "BARRIE",
-            "Address": "  35-37 Mary St. & 39-67 Dunlop St. ",
-            "# of Units": 280,
-            "# of Terminations": null,
+            "Address": "35-37 Mary St. & 39-67 Dunlop St.",
+            "#_of_Units": 280,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2025-08-26 00:00:00"
         },
         {
-            "Condo Project Name": "Art Condominiums",
-            "Account Number": "B40211",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Art Condominiums",
+            "Account_Number": "B40211",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "8 Dovercourt Rd.",
-            "# of Units": 153,
-            "# of Terminations": null,
+            "#_of_Units": 153,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2013-07-09"
+            "Last_Status_Update": "2013-07-09 00:00:00"
         }
     ]
 }

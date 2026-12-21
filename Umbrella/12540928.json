@@ -1,17 +1,17 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Grand Manor by Market Lane",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 3,
-            "TOTALUNITS": 58,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Grand Manor by Market Lane",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 3,
+            "TotalUnits": "058",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "140 Woodbridge Ave., Ste. AU8",
             "TELEPHONE": "9058563223",
             "FAX": "9058517868",
@@ -30,28 +30,32 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Grand Manor Development Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B44198",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Grand Manor by Market Lane Inc.",
+            "MemberOperatingName": "Grand Manor Development Inc.",
+            "MemberVBNum": "B35878",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Grand Manor Development Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B35881",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Grand Manor by Market Lane Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B44199",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Grand Manor by Market Lane Inc.",
-            "MEMBEROPERATINGNAME": "Grand Manor Development Inc.",
-            "MEMBERVBNUM": "B35878",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Grand Manor Development Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B44198",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Grand Manor by Market Lane Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B44199",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Grand Manor Development Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B35881",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -124,26 +128,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Grand Manor",
-            "Account Number": "B44199",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Grand Manor",
+            "Account_Number": "B44199",
+            "Project_Status": "Completed",
             "Location": "VAUGHAN",
             "Address": "112-116 Woodbridge Ave.",
-            "# of Units": 58,
-            "# of Terminations": null,
+            "#_of_Units": 58,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-10-05"
+            "Last_Status_Update": "2018-10-05 00:00:00"
         },
         {
-            "Condo Project Name": "Grand Manor",
-            "Account Number": "B35878",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Grand Manor",
+            "Account_Number": "B35878",
+            "Project_Status": "Completed",
             "Location": "WOODBRIDGE",
             "Address": " 160 Woodbridge Ave. ",
-            "# of Units": 56,
-            "# of Terminations": null,
+            "#_of_Units": 56,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2007-11-22"
+            "Last_Status_Update": "2007-11-22 00:00:00"
         }
     ]
 }

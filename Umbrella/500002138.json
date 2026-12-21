@@ -1,39 +1,47 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Tami Group",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": null,
-            "TOTALUNITS": null,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": null,
-            "ADDRESS": "1 Taggart Street, Unit 1",
+            "UmbrellaName": "Tami Group",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "0421",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
+            "ADDRESS": "1 Taggart Street",
             "TELEPHONE": "519-827-4617",
             "FAX": "519-766-4019",
             "WEBSITEURL": null,
             "EMAIL": "ntami@tambro.com",
-            "SUMM_FREEHOLD": null,
-            "SUMM_CONDO": null,
-            "SUMM_TOTAL": null,
-            "SUMM_CC": null,
-            "SUMM_MINOR": null,
-            "SUMM_MINOR_AMT": null,
-            "SUMM_MAJOR": null,
-            "SUMM_MAJOR_AMT": null,
-            "SUMM_TOTAL_CLAIMS": null
+            "SUMM_FREEHOLD": 0,
+            "SUMM_CONDO": 421,
+            "SUMM_TOTAL": 421,
+            "SUMM_CC": 1,
+            "SUMM_MINOR": 0,
+            "SUMM_MINOR_AMT": 0,
+            "SUMM_MAJOR": 0,
+            "SUMM_MAJOR_AMT": 0,
+            "SUMM_TOTAL_CLAIMS": 0
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Tambro Contracting Inc.",
-            "MEMBEROPERATINGNAME": "Tambro Contracting Inc.",
-            "MEMBERVBNUM": "B62051",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Tambro Construction Ltd.",
+            "MemberOperatingName": "Country Place Homes",
+            "MemberVBNum": "B24105",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "Tambro Contracting Inc.",
+            "MemberOperatingName": "Tambro Contracting Inc.",
+            "MemberVBNum": "B62051",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [],

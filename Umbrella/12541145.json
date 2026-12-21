@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Toma Valley Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 9,
-            "TOTALUNITS": 111,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 60000,
-            "ADDRESS": "8707 dufferin st, Suite 324",
-            "TELEPHONE": "18888478662",
-            "FAX": "18883920657",
+            "UmbrellaName": "Toma Valley Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 9,
+            "TotalUnits": "0109",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "60000.00",
+            "ADDRESS": "8707 Dufferin Street",
+            "TELEPHONE": "1-888-847-8662",
+            "FAX": "1-888-392-0657",
             "WEBSITEURL": " ",
             "EMAIL": "allen@metrolydevelopments.com",
-            "SUMM_FREEHOLD": 2,
+            "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 109,
-            "SUMM_TOTAL": 111,
+            "SUMM_TOTAL": 109,
             "SUMM_CC": 9,
             "SUMM_MINOR": 8,
             "SUMM_MINOR_AMT": 60000,
@@ -30,28 +30,32 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "2457667 Ontario Inc.",
-            "MEMBEROPERATINGNAME": "2457667 Ontario Inc.",
-            "MEMBERVBNUM": "B44965",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Toma Valley Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B42267",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Toma Valley Homes Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B42267",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Allen Peter Toma",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B42266",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Metroly Developments Corp.",
-            "MEMBEROPERATINGNAME": "Metroly Developments Corp.",
-            "MEMBERVBNUM": "B62015",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "2457667 Ontario Inc.",
+            "MemberOperatingName": "2457667 Ontario Inc.",
+            "MemberVBNum": "B44965",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Allen Peter Toma",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B42266",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Metroly Developments Corp.",
+            "MemberOperatingName": "Metroly Developments Corp.",
+            "MemberVBNum": "B62015",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -168,15 +172,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "The 6ixth",
-            "Account Number": "B44965",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The 6ixth",
+            "Account_Number": "B44965",
+            "Project_Status": "Completed",
             "Location": "OAKVILLE",
-            "Address": " 3060-3072 Sixth Line ",
-            "# of Units": 109,
-            "# of Terminations": null,
+            "Address": "3060-3072 Sixth Line",
+            "#_of_Units": 109,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-11-04"
+            "Last_Status_Update": "2020-11-04 00:00:00"
         }
     ]
 }

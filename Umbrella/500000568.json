@@ -1,45 +1,47 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Arianna Developments",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 6,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 10900,
+            "UmbrellaName": "Arianna Developments",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 2,
+            "TotalUnits": "79",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "20751.53",
             "ADDRESS": "145 Traders Boulevard East, Unit 20",
             "TELEPHONE": "416-857-0893",
             "FAX": null,
             "WEBSITEURL": "https://2154walkersline.com/",
             "EMAIL": "info@2154walkersline.com",
-            "SUMM_FREEHOLD": 6,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 6,
-            "SUMM_CC": 1,
-            "SUMM_MINOR": 1,
-            "SUMM_MINOR_AMT": 10900,
+            "SUMM_FREEHOLD": 7,
+            "SUMM_CONDO": 9,
+            "SUMM_TOTAL": 16,
+            "SUMM_CC": 2,
+            "SUMM_MINOR": 2,
+            "SUMM_MINOR_AMT": 20751.53,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 10900
+            "SUMM_TOTAL_CLAIMS": 20751.53
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Starchitect Consulting & Construction Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47148",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Starchitect Consulting & Construction Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47148",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Madan-Arianna Developments Inc.",
-            "MEMBEROPERATINGNAME": "Madan-Arianna Developments Inc.",
-            "MEMBERVBNUM": "B60099",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Madan-Arianna Developments Inc.",
+            "MemberOperatingName": "Madan-Arianna Developments Inc.",
+            "MemberVBNum": "B60099",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -134,15 +136,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "2154 Walkers Line",
-            "Account Number": "B60099",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "2154 Walkers Line",
+            "Account_Number": "B60099",
+            "Project_Status": "Completed",
             "Location": "BURLINGTON",
-            "Address": " 2154 Walkers Line ",
-            "# of Units": 9,
-            "# of Terminations": null,
+            "Address": "Carter Common",
+            "#_of_Units": 9,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2025-04-23 00:00:00"
         }
     ]
 }

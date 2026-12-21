@@ -1,26 +1,26 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Melchers Custom Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 223,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Melchers Custom Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 2,
+            "TotalUnits": "2630",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "22662 Komoka Road",
             "TELEPHONE": "519-473-4149",
             "FAX": "519-473-8371",
             "WEBSITEURL": "www.melchersconstruction.com",
             "EMAIL": "chris@melchersconstruction.com",
-            "SUMM_FREEHOLD": 223,
+            "SUMM_FREEHOLD": 263,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 223,
-            "SUMM_CC": 1,
+            "SUMM_TOTAL": 263,
+            "SUMM_CC": 2,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Melchers Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B43800",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Melchers Construction Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B26820",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Melchers Construction Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B26820",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Melchers Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B43800",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -310,15 +312,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Parkview Heights",
-            "Account Number": "B43800",
-            "Project Status": null,
+            "Condo_Project_Name": "Parkview Heights",
+            "Account_Number": "B43800",
+            "Project_Status": "Pending",
             "Location": "KOMOKA",
             "Address": "10038 Oxbow Dr.",
-            "# of Units": 17,
-            "# of Terminations": null,
+            "#_of_Units": 17,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ]
 }

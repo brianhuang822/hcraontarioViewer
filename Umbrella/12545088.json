@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Golden Falcon Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 245,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Golden Falcon Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "28541",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "1 Valleybrook Drive",
             "TELEPHONE": "647-748-4044",
             "FAX": "647-748-4144",
             "WEBSITEURL": "www.goldenfalconhomes.com",
             "EMAIL": "jennifer@goldenfalconhomes.com",
-            "SUMM_FREEHOLD": 245,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 245,
+            "SUMM_FREEHOLD": 285,
+            "SUMM_CONDO": 41,
+            "SUMM_TOTAL": 326,
             "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,46 +30,53 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Millcreek Development Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46019",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Millcreek Development Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46019",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2500564 Ontario Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46853",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "12931109 Canada Inc.",
+            "MemberOperatingName": "12931109 Canada Inc.",
+            "MemberVBNum": "B60679",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "GOLDEN FALCON HOMES DEVELOPMENT INC.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48159",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "2370527 Ontario Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B45523",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2370527 Ontario Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B45523",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "2500564 Ontario Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46853",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "12931109 Canada Inc.",
-            "MEMBEROPERATINGNAME": "12931109 Canada Inc.",
-            "MEMBERVBNUM": "B60679",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Golden Falcon Homes Inc.",
+            "MemberOperatingName": "Golden Falcon Homes",
+            "MemberVBNum": "B38473",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1000022227 Ontario Limited",
-            "MEMBEROPERATINGNAME": "1000022227 Ontario Limited",
-            "MEMBERVBNUM": "B62752",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "1000022227 Ontario Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B62752",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Golden Falcon Homes Inc.",
-            "MEMBEROPERATINGNAME": "Golden Falcon Homes",
-            "MEMBERVBNUM": "B38473",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "GOLDEN FALCON HOMES DEVELOPMENT INC.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48159",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -296,37 +303,37 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "135 Mandrake",
-            "Account Number": "B60679",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "135 Mandrake",
+            "Account_Number": "B60679",
+            "Project_Status": "Completed",
             "Location": "AJAX",
-            "Address": " 135 Mandrake ",
-            "# of Units": 42,
-            "# of Terminations": null,
+            "Address": "184 -188 Angus Drive",
+            "#_of_Units": 42,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2024-11-14 00:00:00"
         },
         {
-            "Condo Project Name": "Taunton Gate",
-            "Account Number": "B46853",
-            "Project Status": null,
-            "Location": "WHITBY",
-            "Address": "4070 Garrard Road",
-            "# of Units": 14,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Garden Street Village",
-            "Account Number": "B45523",
-            "Project Status": null,
+            "Condo_Project_Name": "Garden Street Village",
+            "Account_Number": "B45523",
+            "Project_Status": "Pending",
             "Location": "WHITBY",
             "Address": "500 Garden Street",
-            "# of Units": 38,
-            "# of Terminations": null,
+            "#_of_Units": 38,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Taunton Gate",
+            "Account_Number": "B46853",
+            "Project_Status": "Pending",
+            "Location": "WHITBY",
+            "Address": "4070 Garrard Road",
+            "#_of_Units": 14,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

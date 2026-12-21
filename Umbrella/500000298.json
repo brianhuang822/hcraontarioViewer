@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "TGA General Contracting and Restoration",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 119,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "TGA General Contracting and Restoration",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "0104",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "31 Densley Avenue",
             "TELEPHONE": "416-247-7474",
             "FAX": "416-247-6309",
             "WEBSITEURL": "https://www.galadevelopments.com",
             "EMAIL": "johnnyg@tga.ca",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 119,
-            "SUMM_TOTAL": 119,
+            "SUMM_CONDO": 104,
+            "SUMM_TOTAL": 104,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "TGA General Contracting & Restoration Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41508",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "The Danny Developments Inc.",
+            "MemberOperatingName": "The Danny Developments Inc.",
+            "MemberVBNum": "B60215",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "The Danny Developments Inc.",
-            "MEMBEROPERATINGNAME": "The Danny Developments Inc.",
-            "MEMBERVBNUM": "B60215",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "TGA General Contracting & Restoration Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41508",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -68,15 +70,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Danny Danforth Condominiums",
-            "Account Number": "B60215",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Danny Danforth Condominiums",
+            "Account_Number": "B60215",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 2359 Danforth Avenue ",
-            "# of Units": 140,
-            "# of Terminations": null,
+            "Address": "2369 Danforth Avenue",
+            "#_of_Units": 104,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2023-12-11"
+            "Last_Status_Update": "2023-12-11 00:00:00"
         }
     ]
 }

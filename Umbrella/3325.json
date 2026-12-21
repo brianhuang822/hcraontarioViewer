@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Rinaldi Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 669,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Rinaldi Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "62011",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "1 Breckenridge Boulevard",
             "TELEPHONE": "905-688-1283",
             "FAX": "905-934-1849",
             "WEBSITEURL": null,
             "EMAIL": null,
-            "SUMM_FREEHOLD": 666,
-            "SUMM_CONDO": 3,
-            "SUMM_TOTAL": 669,
+            "SUMM_FREEHOLD": 620,
+            "SUMM_CONDO": 11,
+            "SUMM_TOTAL": 631,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,22 +30,25 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "895066 Ontario Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B12794",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "895066 Ontario Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B12794",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Rinaldi Homes (Niagara) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41698",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Rinaldi Homes Inc. (joint Venture)",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B23533",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Rinaldi Homes Inc. (joint Venture)",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B23533",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Rinaldi Homes (Niagara) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41698",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -294,92 +297,92 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "The Orchard",
-            "Account Number": "B41698",
-            "Project Status": null,
-            "Location": "ST. CATHARINES",
-            "Address": " 45 Simpson Road ",
-            "# of Units": 28,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Mill Creek at Shorthills",
-            "Account Number": "B41698",
-            "Project Status": null,
-            "Location": "ST. CATHARINES",
-            "Address": "30 Power Glen Rd.",
-            "# of Units": 28,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Drapers Creek",
-            "Account Number": "B41698",
-            "Project Status": null,
-            "Location": "WELLAND",
-            "Address": "194 Clare Ave.",
-            "# of Units": 17,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Optimist Village",
-            "Account Number": "B41698",
-            "Project Status": null,
-            "Location": "NIAGARA FALLS",
-            "Address": "7276 Optimist Ln.",
-            "# of Units": 16,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "TBD",
-            "Account Number": "B12794",
-            "Project Status": null,
-            "Location": "ST. CATHARINES",
-            "Address": "215 Vansickle Rd.",
-            "# of Units": 20,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Village West",
-            "Account Number": "B41698",
-            "Project Status": null,
-            "Location": "ST. CATHARINES",
-            "Address": "215 Vansicle Rd.",
-            "# of Units": 18,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "KAITLIN COURT CONDOMINIUMS",
-            "Account Number": "B23533",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "KAITLIN COURT CONDOMINIUMS",
+            "Account_Number": "B23533",
+            "Project_Status": "Completed",
             "Location": "NIAGARA FALLS",
             "Address": "3364 Montrose Rd.",
-            "# of Units": 27,
-            "# of Terminations": null,
+            "#_of_Units": 27,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1992-10-19"
+            "Last_Status_Update": "1992-10-19 00:00:00"
         },
         {
-            "Condo Project Name": "Fonthill Abbey",
-            "Account Number": "B41698",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Fonthill Abbey",
+            "Account_Number": "B41698",
+            "Project_Status": "In Progress",
             "Location": "FONTHILL",
-            "Address": "  Crimson Terrace ",
-            "# of Units": 16,
-            "# of Terminations": null,
+            "Address": "Crimson Terrace",
+            "#_of_Units": 16,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "TBD",
+            "Account_Number": "B12794",
+            "Project_Status": "Pending",
+            "Location": "ST. CATHARINES",
+            "Address": "215 Vansickle Rd.",
+            "#_of_Units": 20,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Village West",
+            "Account_Number": "B41698",
+            "Project_Status": "Pending",
+            "Location": "ST. CATHARINES",
+            "Address": "215 Vansicle Rd.",
+            "#_of_Units": 18,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Optimist Village",
+            "Account_Number": "B41698",
+            "Project_Status": "Pending",
+            "Location": "NIAGARA FALLS",
+            "Address": "7276 Optimist Ln.",
+            "#_of_Units": 16,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "The Orchard",
+            "Account_Number": "B41698",
+            "Project_Status": "Pending",
+            "Location": "ST. CATHARINES",
+            "Address": " 45 Simpson Road ",
+            "#_of_Units": 28,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Drapers Creek",
+            "Account_Number": "B41698",
+            "Project_Status": "Pending",
+            "Location": "WELLAND",
+            "Address": "194 Clare Ave.",
+            "#_of_Units": 17,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Mill Creek at Shorthills",
+            "Account_Number": "B41698",
+            "Project_Status": "Pending",
+            "Location": "ST. CATHARINES",
+            "Address": "30 Power Glen Rd.",
+            "#_of_Units": 28,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

@@ -1,26 +1,26 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Corebridge",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 41,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Corebridge",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 2,
+            "TotalUnits": "4145",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "28 South Unionville Avenue",
             "TELEPHONE": "905-604-5991",
             "FAX": "416-800-9201",
             "WEBSITEURL": " ",
             "EMAIL": null,
             "SUMM_FREEHOLD": 41,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 41,
-            "SUMM_CC": 1,
+            "SUMM_CONDO": 45,
+            "SUMM_TOTAL": 86,
+            "SUMM_CC": 2,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -30,28 +30,32 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Joy Square Corporation",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46180",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Corebridge Construction Corporation",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B45542",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Corebridge Construction Corporation",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B45542",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Suevilia Development Corporation",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B45898",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Suevilia Development Corporation",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B45898",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Corebridge Homes Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46009",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Corebridge Homes Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46009",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Joy Square Corporation",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46180",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -168,15 +172,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Joy Square",
-            "Account Number": "B46180",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Joy Square",
+            "Account_Number": "B46180",
+            "Project_Status": "In Progress",
             "Location": "STOUFFVILLE",
-            "Address": " 5827 Main St. ",
-            "# of Units": 75,
-            "# of Terminations": null,
+            "Address": "5827 Main St.",
+            "#_of_Units": 75,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ]
 }

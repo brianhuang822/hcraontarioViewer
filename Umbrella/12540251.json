@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Lesic Designs",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 11,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Lesic Designs",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "80",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "320 Edgewater Crescent",
             "TELEPHONE": "519-496-9229",
             "FAX": "519-748-9229",
             "WEBSITEURL": "www.dlesic.com",
             "EMAIL": "dlesicdesigns@sympatico.ca",
-            "SUMM_FREEHOLD": 11,
+            "SUMM_FREEHOLD": 8,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 11,
+            "SUMM_TOTAL": 8,
             "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "D. Lesic Designs Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B39006",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Donny Lesic",
+            "MemberOperatingName": "D. Lesic Designs",
+            "MemberVBNum": "B38004",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Donny Lesic",
-            "MEMBEROPERATINGNAME": "D. Lesic Designs",
-            "MEMBERVBNUM": "B38004",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "D. Lesic Designs Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B39006",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -178,15 +180,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "TBD",
-            "Account Number": "B39006",
-            "Project Status": null,
+            "Condo_Project_Name": "TBD",
+            "Account_Number": "B39006",
+            "Project_Status": "Pending",
             "Location": "KITCHENER",
             "Address": "258 Edgewater Cres., Unit 15",
-            "# of Units": 1,
-            "# of Terminations": null,
+            "#_of_Units": 1,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ]
 }

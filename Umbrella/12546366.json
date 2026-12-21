@@ -1,26 +1,26 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "M City Condominiums",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 1523,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "M City Condominiums",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 4,
+            "TotalUnits": "02461",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "333 Bloor Street East",
             "TELEPHONE": "416-935-2666",
             "FAX": "416-935-3557",
             "WEBSITEURL": "www.mcitycondos.com",
             "EMAIL": "john.anderton@rci.rogers.com",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 1523,
-            "SUMM_TOTAL": 1523,
-            "SUMM_CC": 0,
+            "SUMM_CONDO": 2461,
+            "SUMM_TOTAL": 2461,
+            "SUMM_CC": 4,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -30,40 +30,46 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Rogers M City V Development Limited",
-            "MEMBEROPERATINGNAME": "Rogers M City V Development Limited",
-            "MEMBERVBNUM": "B61076",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Rogers M City VI Development Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B62108",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Rogers M City I Development Limited",
-            "MEMBEROPERATINGNAME": "Rogers M City I Development Limited",
-            "MEMBERVBNUM": "B45911",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Rogers M City IV Development Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48346",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Rogers M City VI Development Limited",
-            "MEMBEROPERATINGNAME": "Rogers M City VI Development Limited",
-            "MEMBERVBNUM": "B62108",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Rogers M City I Development Limited",
+            "MemberOperatingName": "Rogers M City I Development Limited",
+            "MemberVBNum": "B45911",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Rogers M City IV Development Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48346",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Rogers M City III Development Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47215",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Rogers M City III Development Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47215",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Rogers M City II Development Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46119",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Rogers M City II Development Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46119",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Rogers M City V Development Limited",
+            "MemberOperatingName": "Rogers M City V Development Limited",
+            "MemberVBNum": "B61076",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -114,59 +120,48 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "M City Condominium - Phase 4",
-            "Account Number": "B48346",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "M City Condominiums - Phase 6",
+            "Account_Number": "B62108",
+            "Project_Status": "Cancelled",
             "Location": "MISSISSAUGA",
-            "Address": " 3981 Redmond Road ",
-            "# of Units": 954,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Address": "3900 Confederation Parkway",
+            "#_of_Units": 825,
+            "#_of_Terminations": 304,
+            "HCRA_CANCELLATIONREASON": "Sales threshold not met",
+            "Last_Status_Update": "2026-07-17 00:00:00"
         },
         {
-            "Condo Project Name": "M City Condominiums - Phase 5",
-            "Account Number": "B61076",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "M City Condominiums - Phase II",
+            "Account_Number": "B46119",
+            "Project_Status": "Completed",
             "Location": "MISSISSAUGA",
-            "Address": " 3880 Fitzroy Street ",
-            "# of Units": 430,
-            "# of Terminations": null,
+            "Address": "3883 Quartz road",
+            "#_of_Units": 793,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2024-06-25 00:00:00"
         },
         {
-            "Condo Project Name": "M City Condominiums - Phase II",
-            "Account Number": "B46119",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "M City",
+            "Account_Number": "B45911",
+            "Project_Status": "Completed",
             "Location": "MISSISSAUGA",
-            "Address": " 3980 Confederation Pkwy. ",
-            "# of Units": 793,
-            "# of Terminations": null,
+            "Address": "3900 Confederation Pky.",
+            "#_of_Units": 781,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2024-06-17 00:00:00"
         },
         {
-            "Condo Project Name": "M City Condominiums Phase III",
-            "Account Number": "B47215",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "M City Condominiums Phase III",
+            "Account_Number": "B47215",
+            "Project_Status": "In Progress",
             "Location": "MISSISSAUGA",
-            "Address": " 3980 Confederation Pkwy. ",
-            "# of Units": 948,
-            "# of Terminations": null,
+            "Address": "448 Burnhamthorpe Road West",
+            "#_of_Units": 948,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
-        },
-        {
-            "Condo Project Name": "M City",
-            "Account Number": "B45911",
-            "Project Status": "In Progress",
-            "Location": "MISSISSAUGA",
-            "Address": " 3980 Confederation Pky. ",
-            "# of Units": 781,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ]
 }

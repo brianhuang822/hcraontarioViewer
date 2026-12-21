@@ -1,17 +1,17 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Arcan Land",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 0,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Arcan Land",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "00",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "5080 Timberlea Blvd., Ste. 201",
             "TELEPHONE": "9056252171",
             "FAX": "9056252171",
@@ -20,7 +20,7 @@
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 0,
             "SUMM_TOTAL": 0,
-            "SUMM_CC": 1,
+            "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Arcan Land Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B30782",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Arcan Land Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B40226",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Arcan Land Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B40226",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Arcan Land Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B30782",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -68,15 +70,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Thompson Square",
-            "Account Number": "B40226",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Thompson Square",
+            "Account_Number": "B40226",
+            "Project_Status": "Completed",
             "Location": "MILTON",
             "Address": "Thompson and Derry Rds.",
-            "# of Units": 40,
-            "# of Terminations": null,
+            "#_of_Units": 40,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2012-03-05"
+            "Last_Status_Update": "2012-03-05 00:00:00"
         }
     ]
 }

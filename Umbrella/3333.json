@@ -1,82 +1,86 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Merrick Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 0,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Merrick Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": null,
+            "TotalUnits": null,
+            "CondoCount": null,
+            "TOTAL_CLAIMS": null,
             "ADDRESS": "23 Lesmill Rd.",
             "TELEPHONE": "(416)446-1303",
             "FAX": "(416)446-2966",
             "WEBSITEURL": "www.merrick-homes.com",
             "EMAIL": "info@merrick-homes.com",
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Bsrj Homes Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B16638",
-            "MEMBERLICENCESTATUS": "Revoked"
+            "MemberName": "Merrick Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B8162",
+            "MemberLicenceStatus": "Revoked",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Merrick Homes (Oakville) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B11911",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Bsrj Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B16638",
+            "MemberLicenceStatus": "Revoked",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Merrick (The Oaks) Devs. Inc. & Yorkhill (The Oaks",
-            "MEMBEROPERATINGNAME": "The Oaks",
-            "MEMBERVBNUM": "B18289",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Merrick Homes (Oakville) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B11911",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Merrick Homes Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B8162",
-            "MEMBERLICENCESTATUS": "Revoked"
+            "MemberName": "Merrick (The Oaks) Devs. Inc. & Yorkhill (The Oaks",
+            "MemberOperatingName": "The Oaks",
+            "MemberVBNum": "B18289",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "VILLAGES OF MORRISON",
-            "Account Number": "B18289",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "VILLAGES OF MORRISON",
+            "Account_Number": "B18289",
+            "Project_Status": "Completed",
             "Location": "OAKVILLE",
             "Address": "2414 Munn'S Avenue_& Chester",
-            "# of Units": 31,
-            "# of Terminations": null,
+            "#_of_Units": 31,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1997-07-15"
+            "Last_Status_Update": "1997-07-15 00:00:00"
         },
         {
-            "Condo Project Name": "OAKS,THE",
-            "Account Number": "B18289",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "OAKS,THE",
+            "Account_Number": "B18289",
+            "Project_Status": "Completed",
             "Location": "OAKVILLE",
             "Address": "2191 Sixth Line",
-            "# of Units": 76,
-            "# of Terminations": null,
+            "#_of_Units": 76,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1991-01-04"
+            "Last_Status_Update": "1991-01-04 00:00:00"
         }
     ]
 }

@@ -1,17 +1,17 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Arcons Group",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 48,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Arcons Group",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "480",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "91 Soleil Boulevard",
             "TELEPHONE": "416-458-5036",
             "FAX": "905-604-0304",
@@ -20,7 +20,7 @@
             "SUMM_FREEHOLD": 48,
             "SUMM_CONDO": 0,
             "SUMM_TOTAL": 48,
-            "SUMM_CC": 1,
+            "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "ASA Development Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47072",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "ASA Development Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47072",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Arcons Construction Management Corp.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B44948",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Arcons Construction Management Corp.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B44948",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -156,15 +158,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Corner Stone Towns Lefroy",
-            "Account Number": "B47072",
-            "Project Status": null,
+            "Condo_Project_Name": "Harvie Road",
+            "Account_Number": "B47072",
+            "Project_Status": "Pending",
+            "Location": "BARRIE",
+            "Address": " 108 Harvie Road ",
+            "#_of_Units": 20,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Corner Stone Towns Lefroy",
+            "Account_Number": "B47072",
+            "Project_Status": "Pending",
             "Location": "INNISFIL",
             "Address": " 1053 20 Sideroad ",
-            "# of Units": 18,
-            "# of Terminations": null,
+            "#_of_Units": 18,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ]
 }

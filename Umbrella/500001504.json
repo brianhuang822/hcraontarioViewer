@@ -1,45 +1,47 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Lakeside Building",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 7,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Lakeside Building",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": 71284.01,
+            "OutstandingAmtTab": 1461.88,
+            "Breach": 69822.13,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": null,
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "61402.54",
             "ADDRESS": "77 Bond Street West",
             "TELEPHONE": "705-308-7621",
             "FAX": null,
             "WEBSITEURL": "https://www.lakesidebuilding.ca",
             "EMAIL": "dave@lakesidebuilding.ca",
-            "SUMM_FREEHOLD": 7,
+            "SUMM_FREEHOLD": 9,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 7,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_TOTAL": 9,
+            "SUMM_CC": 1,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 61402.54,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 61402.54
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Skycon Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41866",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Skycon Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41866",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Lakeside Building Corporation",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B61176",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Lakeside Building Corporation",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B61176",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [

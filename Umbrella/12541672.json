@@ -1,27 +1,27 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Resolve Group",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": 5419963.69,
-            "OUTSTANDINGAMTTAB": 0,
-            "BREACH": 5419963.69,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 19,
-            "TOTALUNITS": 94,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 6406214.76,
+            "UmbrellaName": "Resolve Group",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": 3419963.69,
+            "OutstandingAmtTab": 0,
+            "Breach": 3419963.69,
+            "LowRise": null,
+            "ChargeableConciliation": 16,
+            "TotalUnits": "08",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "6406214.76",
             "ADDRESS": "897 Corydon Ave., Ste. 200",
             "TELEPHONE": "204/594-1430",
             "FAX": null,
             "WEBSITEURL": " ",
             "EMAIL": "gisele.macdonald@resolvegroup.ca",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 94,
-            "SUMM_TOTAL": 94,
-            "SUMM_CC": 19,
-            "SUMM_MINOR": 10,
+            "SUMM_CONDO": 8,
+            "SUMM_TOTAL": 8,
+            "SUMM_CC": 16,
+            "SUMM_MINOR": 8,
             "SUMM_MINOR_AMT": 6406214.76,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
@@ -30,22 +30,25 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Aurora Condominiums LP by its General Partner",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B43813",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Aurora Condominiums LP by its General Partner",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B43813",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Allure Condominiums LP by its General Partner",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B43814",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "1778691 Ontario Inc",
+            "MemberOperatingName": "Resolve Group",
+            "MemberVBNum": "B40778",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1778691 Ontario Inc",
-            "MEMBEROPERATINGNAME": "Resolve Group",
-            "MEMBERVBNUM": "B40778",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Allure Condominiums LP by its General Partner",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B43814",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -228,26 +231,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Vue On The Water - Aurora",
-            "Account Number": "B43813",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Vue On The Water - Aurora",
+            "Account_Number": "B43813",
+            "Project_Status": "Completed",
             "Location": "THUNDER BAY",
-            "Address": "2260 Sleeping Giant Pkwy.",
-            "# of Units": 48,
-            "# of Terminations": null,
+            "Address": " 2260 Sleeping Giant Pkwy. ",
+            "#_of_Units": 48,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-05-18"
+            "Last_Status_Update": "2016-05-18 00:00:00"
         },
         {
-            "Condo Project Name": "Vue On The Water - Allure",
-            "Account Number": "B43814",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Vue On The Water - Allure",
+            "Account_Number": "B43814",
+            "Project_Status": "Completed",
             "Location": "THUNDER BAY",
-            "Address": "2280 Sleeping Giant Pkwy",
-            "# of Units": 51,
-            "# of Terminations": null,
+            "Address": " 2280 Sleeping Giant Pkwy ",
+            "#_of_Units": 51,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2015-07-27"
+            "Last_Status_Update": "2015-07-27 00:00:00"
         }
     ]
 }

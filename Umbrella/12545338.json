@@ -1,51 +1,54 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "MOD Developments",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": 2100.16,
-            "OUTSTANDINGAMTTAB": 2100.16,
-            "BREACH": 0,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 981,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "MOD Developments",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "01488",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "5969.11",
             "ADDRESS": "1106 Richmond Street West",
             "TELEPHONE": "637-295-2285",
             "FAX": "647-748-2822",
             "WEBSITEURL": "https://www.moddevelopments.com",
             "EMAIL": "kmcdemrott@moddevelopments.com",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 981,
-            "SUMM_TOTAL": 981,
+            "SUMM_CONDO": 1488,
+            "SUMM_TOTAL": 1488,
             "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 5969.11,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 5969.11
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "MOD Developments (Charles) LP by its general partner MOD Developments (Charles) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47557",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "MOD Developments (197 Yonge) LP",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41885",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Woodcliffe MOD Developments (St. Andrew's) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B45783",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "MOD Developments (Charles) LP by its general partner MOD Developments (Charles) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47557",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "MOD Developments (197 Yonge) LP",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41885",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Woodcliffe MOD Developments (St. Andrew's) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B45783",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -118,37 +121,37 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Waterworks",
-            "Account Number": "B45783",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "55C",
+            "Account_Number": "B47557",
+            "Project_Status": "Completed",
+            "Location": "TORONTO",
+            "Address": "55 Charles St. E.",
+            "#_of_Units": 565,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2024-07-18 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Waterworks",
+            "Account_Number": "B45783",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": " 505 Richmond St. W. ",
-            "# of Units": 290,
-            "# of Terminations": null,
+            "#_of_Units": 290,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-09-27"
+            "Last_Status_Update": "2021-09-27 00:00:00"
         },
         {
-            "Condo Project Name": "Massey Tower",
-            "Account Number": "B41885",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Massey Tower",
+            "Account_Number": "B41885",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 197 Yonge St. ",
-            "# of Units": 697,
-            "# of Terminations": null,
+            "Address": "197 Yonge St.",
+            "#_of_Units": 697,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-10-09"
-        },
-        {
-            "Condo Project Name": "55C",
-            "Account Number": "B47557",
-            "Project Status": "In Progress",
-            "Location": "TORONTO",
-            "Address": " 55-63 Charles St. E. ",
-            "# of Units": 565,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2019-10-09 00:00:00"
         }
     ]
 }

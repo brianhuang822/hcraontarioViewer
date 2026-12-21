@@ -1,30 +1,30 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B36141",
+            "Account_Number": "B36141",
             "Umbrella": "Marshall Homes",
-            "Umbrella ID": "11919345",
-            "VB_NAME": "Port 32 Inc.",
+            "Umbrella_ID": "11919345",
+            "VB_Name": "Port 32 Inc.",
             "OPERATINGNAME": null,
             "CITY": "Pickering",
-            "HCRA_INITIALLICENSEDATE": "2005-10-24",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-17 15:40:35.000 +0000",
-            "Expiry Date": "2024-03-31",
+            "HCRA_INITIALLICENSEDATE": "2005-10-24 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2025-03-31T05:00:16.000Z",
+            "Expiry_Date": "2025-03-31 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1295 Wharf Street",
             "TELEPHONE": "905-420-1500",
             "FAX": "905-420-1600",
             "WEBSITEURL": "www.port32.com",
             "EMAIL": "sue@marshallhomes.ca",
-            "ACCOUNTNUMBER": "B36141",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 58,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": 22,
             "SUMM_CONDO": 48,
-            "SUMM_TOTAL": 106,
-            "SUMM_CC": 0,
+            "SUMM_TOTAL": 70,
+            "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -125,15 +125,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Port 32 Towns",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Port 32 Towns",
+            "Project_Status": "Completed",
             "Location": "Kawartha Lakes",
-            "Address": "  Lakewood Crescent ",
-            "# of Units": 48,
-            "# of Terminations": null,
+            "Address": "Lakewood Crescent",
+            "#_of_Units": 48,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2023-03-02"
+            "Last_Status_Update": "2023-03-02 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

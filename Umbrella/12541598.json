@@ -1,39 +1,40 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Mazenga Building Group",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": 11469.88,
-            "OUTSTANDINGAMTTAB": 11469.88,
-            "BREACH": 0,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 13,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 4050.75,
+            "UmbrellaName": "Mazenga Building Group",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 7,
+            "TotalUnits": "2796",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "9798.16",
             "ADDRESS": "287 Macpherson Avenue",
-            "TELEPHONE": "416/483-4105",
+            "TELEPHONE": "416-483-4105",
             "FAX": null,
             "WEBSITEURL": " ",
             "EMAIL": "info@mazenga.com",
-            "SUMM_FREEHOLD": 13,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 13,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 1,
-            "SUMM_MINOR_AMT": 4050.75,
+            "SUMM_FREEHOLD": 27,
+            "SUMM_CONDO": 96,
+            "SUMM_TOTAL": 123,
+            "SUMM_CC": 7,
+            "SUMM_MINOR": 2,
+            "SUMM_MINOR_AMT": 9798.16,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 4050.75
+            "SUMM_TOTAL_CLAIMS": 9798.16
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Mazenga Building Group Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41801",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Mazenga Building Group Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41801",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -192,5 +193,17 @@
             "OBC_WARRANTED_DEFECTS": 0
         }
     ],
-    "umbrellaCondoProjects": []
+    "umbrellaCondoProjects": [
+        {
+            "Condo_Project_Name": "NOTTINGHILL",
+            "Account_Number": "B41801",
+            "Project_Status": "Pending",
+            "Location": "CAMBRIDGE",
+            "Address": "825-875 Main Street",
+            "#_of_Units": 96,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        }
+    ]
 }

@@ -1,17 +1,17 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Craigleigh Custom Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 2,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 2492.56,
+            "UmbrellaName": "Craigleigh Custom Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "20",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "2492.56",
             "ADDRESS": "18500 Horseshoe Hill Road",
             "TELEPHONE": "647-836-6195",
             "FAX": null,
@@ -20,7 +20,7 @@
             "SUMM_FREEHOLD": 2,
             "SUMM_CONDO": 0,
             "SUMM_TOTAL": 2,
-            "SUMM_CC": 1,
+            "SUMM_CC": 0,
             "SUMM_MINOR": 1,
             "SUMM_MINOR_AMT": 2492.56,
             "SUMM_MAJOR": 0,
@@ -30,28 +30,32 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Craigleigh Custom Homes Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B40732",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Craigleigh Custom Homes Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B45803",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Diamond Contracting Ltd.",
-            "MEMBEROPERATINGNAME": "Diamond Contracting",
-            "MEMBERVBNUM": "B31719",
-            "MEMBERLICENCESTATUS": "Refused"
+            "MemberName": "Craigleigh Custom Homes Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B38376",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Craigleigh Custom Homes Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B45803",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Diamond Contracting Ltd.",
+            "MemberOperatingName": "Diamond Contracting",
+            "MemberVBNum": "B31719",
+            "MemberLicenceStatus": "Refused",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Craigleigh Custom Homes Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B38376",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Craigleigh Custom Homes Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B40732",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [

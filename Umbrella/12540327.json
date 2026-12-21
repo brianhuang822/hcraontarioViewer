@@ -1,26 +1,26 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Paul Daoust Construction",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 0,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 9328.52,
+            "UmbrellaName": "Paul Daoust Construction",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 11,
+            "TotalUnits": "0109",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "9328.52",
             "ADDRESS": "560 Lacolle Way, Ste. 101",
             "TELEPHONE": "6135901694202",
             "FAX": "613/590-1695",
             "WEBSITEURL": "www.dc.ca",
             "EMAIL": "jean@dc.ca",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
+            "SUMM_CONDO": 109,
+            "SUMM_TOTAL": 109,
+            "SUMM_CC": 11,
             "SUMM_MINOR": 2,
             "SUMM_MINOR_AMT": 9328.52,
             "SUMM_MAJOR": 0,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Paul Daoust Construction & Associates Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41322",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Paul Daoust Construction & Associates Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41322",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Paul Daoust Construction Canada Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B33860",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Paul Daoust Construction Canada Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B33860",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -68,15 +70,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Strathcona on the Park",
-            "Account Number": "B33860",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Strathcona on the Park",
+            "Account_Number": "B33860",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": "417-421 Laurier Ave. E.",
-            "# of Units": 8,
-            "# of Terminations": null,
+            "#_of_Units": 8,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2010-11-02"
+            "Last_Status_Update": "2010-11-02 00:00:00"
         }
     ]
 }

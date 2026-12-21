@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Prica",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 427,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Prica",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "0428",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "388 Phillip St.",
             "TELEPHONE": "519/340-0171",
             "FAX": "519/886-1164",
             "WEBSITEURL": " ",
             "EMAIL": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 427,
-            "SUMM_TOTAL": 427,
+            "SUMM_CONDO": 428,
+            "SUMM_TOTAL": 428,
             "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "PGCM One Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46334",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Condos2Own Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46332",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Condos2Own Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46332",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "PGCM One Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46334",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -112,26 +114,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "77 Leland",
-            "Account Number": "B46332",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "77 Leland",
+            "Account_Number": "B46332",
+            "Project_Status": "Completed",
             "Location": "HAMILTON",
             "Address": " 71-77 Leland St. ",
-            "# of Units": 124,
-            "# of Terminations": null,
+            "#_of_Units": 124,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-09-25"
+            "Last_Status_Update": "2020-09-25 00:00:00"
         },
         {
-            "Condo Project Name": "258 Sunview",
-            "Account Number": "B46332",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "258 Sunview",
+            "Account_Number": "B46332",
+            "Project_Status": "Completed",
             "Location": "WATERLOO",
             "Address": " 258 Sunview ",
-            "# of Units": 304,
-            "# of Terminations": null,
+            "#_of_Units": 304,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-12-20"
+            "Last_Status_Update": "2018-12-20 00:00:00"
         }
     ]
 }

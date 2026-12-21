@@ -1,51 +1,47 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "JRB Group",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 17,
-            "TOTALUNITS": 17,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 86694.41,
-            "ADDRESS": "594 Chartwell Rd., Suite 2",
-            "TELEPHONE": "905/338-8305",
-            "FAX": "905/338-9438",
+            "UmbrellaName": "JRB Group",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": null,
+            "TotalUnits": null,
+            "CondoCount": null,
+            "TOTAL_CLAIMS": null,
+            "ADDRESS": "594 Chartwell Road",
+            "TELEPHONE": "905-338-8305",
+            "FAX": "905-338-9438",
             "WEBSITEURL": "www.jrb.ca",
             "EMAIL": "jbowman@jrb.ca",
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 17,
-            "SUMM_TOTAL": 17,
-            "SUMM_CC": 17,
-            "SUMM_MINOR": 11,
-            "SUMM_MINOR_AMT": 86694.41,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 86694.41
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "JRB Design-Build Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B45692",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "JRB & Company Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B34009",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "JRB & Company Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B34009",
-            "MEMBERLICENCESTATUS": "Expired"
-        },
-        {
-            "MEMBERNAME": "JRB - 331 Sheddon Holdings Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B45694",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "JRB Design-Build Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B45692",
+            "MemberLicenceStatus": "Licensed with Conditions",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -160,17 +156,5 @@
             "OBC_WARRANTED_DEFECTS": 0
         }
     ],
-    "umbrellaCondoProjects": [
-        {
-            "Condo Project Name": "331 Sheddon Avenue",
-            "Account Number": "B45694",
-            "Project Status": "Completed",
-            "Location": "OAKVILLE",
-            "Address": " 333-339 Sheddon Ave. ",
-            "# of Units": 20,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-06-24"
-        }
-    ]
+    "umbrellaCondoProjects": []
 }

@@ -1,51 +1,54 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Coventry Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 14,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Coventry Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": null,
+            "TotalUnits": null,
+            "CondoCount": null,
+            "TOTAL_CLAIMS": null,
             "ADDRESS": "1315 Lawrence Ave. E., Ste. 308",
             "TELEPHONE": "416/385-3648",
             "FAX": "416/385-0667",
             "WEBSITEURL": "www.coventryhomes.ca",
             "EMAIL": "jgoulding@me.com",
-            "SUMM_FREEHOLD": 14,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 14,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Coventry Homes Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B39967",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Coventry Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B43050",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Coventry Homes Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B43050",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Coventry Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B39967",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Coventry Homes Inc.",
-            "MEMBEROPERATINGNAME": "Coventry Homes",
-            "MEMBERVBNUM": "B34500",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Coventry Homes Inc.",
+            "MemberOperatingName": "Coventry Homes",
+            "MemberVBNum": "B34500",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -96,15 +99,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Danforth's Crossings",
-            "Account Number": "B43050",
-            "Project Status": null,
+            "Condo_Project_Name": "Danforth's Crossings",
+            "Account_Number": "B43050",
+            "Project_Status": "Pending",
             "Location": "TORONTO",
             "Address": "27 Leyton Ave.",
-            "# of Units": 14,
-            "# of Terminations": null,
+            "#_of_Units": 14,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ]
 }

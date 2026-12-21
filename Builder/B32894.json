@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B32894",
+            "Account_Number": "B32894",
             "Umbrella": "Kenalex Development",
-            "Umbrella ID": "8561",
-            "VB_NAME": "914542 Ontario Inc.",
+            "Umbrella_ID": "8561",
+            "VB_Name": "914542 Ontario Inc.",
             "OPERATINGNAME": "914542 Ontario Inc.",
             "CITY": "North Bay",
-            "HCRA_INITIALLICENSEDATE": "2022-10-06",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-18 16:56:16.000 +0000",
-            "Expiry Date": "2024-10-07",
+            "HCRA_INITIALLICENSEDATE": "2022-10-06 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2025-10-07T05:00:05.000Z",
+            "Expiry_Date": "2025-10-07 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1017 Jet Avenue",
             "TELEPHONE": "705-476-1544",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.kenalex.ca",
             "EMAIL": "cbibby@kenalex.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 4,
+            "SUMM_FREEHOLD": 3,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 4,
+            "SUMM_TOTAL": 3,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -258,5 +258,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,17 +1,17 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Glen Orchard Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 8,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Glen Orchard Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "08",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "6415 Northwest Dr., Unit 38",
             "TELEPHONE": "(905) 677-7207",
             "FAX": "(905) 677-7307",
@@ -30,34 +30,39 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Bezic Development Limited & Glen Orchard Homes Ltd",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B9362",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Bezic Developments Limited",
+            "MemberOperatingName": "Glen Orchard Homes",
+            "MemberVBNum": "B7736",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Bezic Developments Limited",
-            "MEMBEROPERATINGNAME": "Glen Orchard Homes",
-            "MEMBERVBNUM": "B7736",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Kingston Beach Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B45794",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Kingston Beach Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B45794",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Bezic Development Limited & Glen Orchard Homes Ltd",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B9362",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Glen Orchard Homes (Glenhampton) Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B27876",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Glen Orchard Homes (Glenhampton) Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B27876",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Glen Orchard Homes (Treetop II) Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B28130",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Glen Orchard Homes (Treetop II) Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B28130",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -108,26 +113,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "The Winthorpe Modern",
-            "Account Number": "B45794",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Winthorpe Modern",
+            "Account_Number": "B45794",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "715 Kingston Rd.",
-            "# of Units": 8,
-            "# of Terminations": null,
+            "#_of_Units": 8,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-04-21"
+            "Last_Status_Update": "2017-04-21 00:00:00"
         },
         {
-            "Condo Project Name": "HILLRIDGE",
-            "Account Number": "B7736",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "HILLRIDGE",
+            "Account_Number": "B7736",
+            "Project_Status": "Completed",
             "Location": "OAKVILLE",
             "Address": "2303 Hillridge Court",
-            "# of Units": 21,
-            "# of Terminations": null,
+            "#_of_Units": 21,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1997-09-30"
+            "Last_Status_Update": "1997-09-30 00:00:00"
         }
     ]
 }

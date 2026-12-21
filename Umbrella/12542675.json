@@ -1,17 +1,17 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "DMN Enterprises",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 3,
-            "TOTALUNITS": 1,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 126957.86,
+            "UmbrellaName": "DMN Enterprises",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": 82996.6,
+            "OutstandingAmtTab": 1901.96,
+            "Breach": 81094.64,
+            "LowRise": null,
+            "ChargeableConciliation": 2,
+            "TotalUnits": "10",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "122265.13",
             "ADDRESS": "1885 Wilson Ave., Ste. 206",
             "TELEPHONE": "416/275-6166",
             "FAX": "416/746-2088",
@@ -20,32 +20,35 @@
             "SUMM_FREEHOLD": 1,
             "SUMM_CONDO": 0,
             "SUMM_TOTAL": 1,
-            "SUMM_CC": 3,
-            "SUMM_MINOR": 5,
-            "SUMM_MINOR_AMT": 126957.86,
+            "SUMM_CC": 2,
+            "SUMM_MINOR": 2,
+            "SUMM_MINOR_AMT": 122265.13,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 126957.86
+            "SUMM_TOTAL_CLAIMS": 122265.13
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "La Villa Homes Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B37893",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Goldstar Park Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B31422",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Goldstar Park Homes Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B31422",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "La Villa Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B37893",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "DMN Enterprises Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B44292",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "DMN Enterprises Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B44292",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [

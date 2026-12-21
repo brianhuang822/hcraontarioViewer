@@ -1,110 +1,115 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Amsep Corporation",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 0,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Amsep Corporation",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": null,
+            "TotalUnits": null,
+            "CondoCount": null,
+            "TOTAL_CLAIMS": null,
             "ADDRESS": "3101 Bathurst St., Ste. 406",
             "TELEPHONE": "(416)787-0626",
             "FAX": null,
             "WEBSITEURL": null,
             "EMAIL": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Amsep (webb) Corporation",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B16406",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "399349 Ontario Ltd",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B8011",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "399349 Ontario Ltd",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B8011",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "The Moksem Corporation",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B8077",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Amsep Corporation",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B8876",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Amsep Corporation",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B8876",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "The Moksem Corporation",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B8077",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Amsep (webb) Corporation",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B16406",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "399349 Ont.Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B4873",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "399349 Ont.Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B4873",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "ODYSSEY, THE",
-            "Account Number": "B16406",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "ODYSSEY, THE",
+            "Account_Number": "B16406",
+            "Project_Status": "Completed",
             "Location": "MISSISSAUGA",
             "Address": "250 Webb Dr.",
-            "# of Units": 265,
-            "# of Terminations": null,
+            "#_of_Units": 265,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1990-10-15"
+            "Last_Status_Update": "1990-10-15 00:00:00"
         },
         {
-            "Condo Project Name": "THE CALIFORNIAN",
-            "Account Number": "B8876",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "THE CALIFORNIAN",
+            "Account_Number": "B8876",
+            "Project_Status": "Completed",
             "Location": "MISSISSAUGA",
             "Address": "50 Kingsbridge Road",
-            "# of Units": 249,
-            "# of Terminations": null,
+            "#_of_Units": 249,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1989-05-25"
+            "Last_Status_Update": "1989-05-25 00:00:00"
         },
         {
-            "Condo Project Name": "FYFESHIRE CONDO",
-            "Account Number": "B8077",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "FYFESHIRE CONDO",
+            "Account_Number": "B8077",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "96 Fyfeshire",
-            "# of Units": 36,
-            "# of Terminations": null,
+            "#_of_Units": 36,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1986-06-24"
+            "Last_Status_Update": "1986-06-24 00:00:00"
         },
         {
-            "Condo Project Name": "ST. CLAIR CONDO",
-            "Account Number": "B4873",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "ST. CLAIR CONDO",
+            "Account_Number": "B4873",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "349 St.Clair W.",
-            "# of Units": 39,
-            "# of Terminations": null,
+            "#_of_Units": 39,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1977-02-14"
+            "Last_Status_Update": "1977-02-14 00:00:00"
         }
     ]
 }

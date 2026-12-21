@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Lakewood Developments",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 64,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Lakewood Developments",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "0379",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "2504 Binder Crescent",
             "TELEPHONE": "519-737-1292",
             "FAX": "519-737-7007",
             "WEBSITEURL": "www.petcon.net",
             "EMAIL": "info@petcon.net",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 64,
-            "SUMM_TOTAL": 64,
+            "SUMM_CONDO": 379,
+            "SUMM_TOTAL": 379,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,46 +30,53 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Sunnyside Realty Development Inc.",
-            "MEMBEROPERATINGNAME": "Sunnyside Realty Development Inc.",
-            "MEMBERVBNUM": "B60214",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Petretta Construction Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B44646",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Circa 21 Development Corp.",
-            "MEMBEROPERATINGNAME": "Circa 21 Development Corp.",
-            "MEMBERVBNUM": "B60906",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Circa 21 Development Corp.",
+            "MemberOperatingName": "Circa 21 Development Corp.",
+            "MemberVBNum": "B60906",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Stella Luxe Development Corporation",
-            "MEMBEROPERATINGNAME": "Stella Luxe Development Corporation",
-            "MEMBERVBNUM": "B60054",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Lakewood Development Inc.",
+            "MemberOperatingName": "Lakewood Condominiums",
+            "MemberVBNum": "B34918",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Lakewood Development Inc.",
-            "MEMBEROPERATINGNAME": "Lakewood Condominiums",
-            "MEMBERVBNUM": "B34918",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "2593430 Ontario Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47135",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Petretta Construction Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B34919",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Petretta Construction Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B34919",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2593430 Ontario Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47135",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Stella Luxe Development Corporation",
+            "MemberOperatingName": "Stella Luxe Development Corporation",
+            "MemberVBNum": "B60054",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Petretta Construction Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B44646",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Sunnyside Realty Development Inc.",
+            "MemberOperatingName": "Sunnyside Realty Development Inc.",
+            "MemberVBNum": "B60214",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -142,26 +149,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Harbour Club Condominium",
-            "Account Number": "B47135",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Harbour Club Condominium",
+            "Account_Number": "B47135",
+            "Project_Status": "Completed",
             "Location": "TECUMSEH",
-            "Address": " 14400 Tecumseh Rd. ",
-            "# of Units": 64,
-            "# of Terminations": null,
+            "Address": "14400 Tecumseh Rd.",
+            "#_of_Units": 64,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2023-01-05"
+            "Last_Status_Update": "2023-01-05 00:00:00"
         },
         {
-            "Condo Project Name": "LAKEWOOD CONDOMINIUMS",
-            "Account Number": "B34918",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "LAKEWOOD CONDOMINIUMS",
+            "Account_Number": "B34918",
+            "Project_Status": "Completed",
             "Location": "TECUMSEH",
             "Address": " 200 Manning Rd. ",
-            "# of Units": 59,
-            "# of Terminations": null,
+            "#_of_Units": 59,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2006-02-17"
+            "Last_Status_Update": "2006-02-17 00:00:00"
         }
     ]
 }

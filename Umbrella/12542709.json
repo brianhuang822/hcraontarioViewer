@@ -1,57 +1,75 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Dream Maker Developments",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 2,
-            "TOTALUNITS": 76,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Dream Maker Developments",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 4,
+            "TotalUnits": "2156",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "218272.48",
             "ADDRESS": "16 McAdam Avenue",
             "TELEPHONE": "955-533-7326",
             "FAX": "905-553-7325",
             "WEBSITEURL": "http://dreambuilding.ca/",
             "EMAIL": "info@dreamto.ca",
-            "SUMM_FREEHOLD": 20,
+            "SUMM_FREEHOLD": 21,
             "SUMM_CONDO": 56,
-            "SUMM_TOTAL": 76,
-            "SUMM_CC": 2,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_TOTAL": 77,
+            "SUMM_CC": 4,
+            "SUMM_MINOR": 3,
+            "SUMM_MINOR_AMT": 218272.48,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 218272.48
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Dream Maker Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B43317",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "9315055 Canada Corp.",
+            "MemberOperatingName": "9315055 Canada Corp.",
+            "MemberVBNum": "B44861",
+            "MemberLicenceStatus": "Licensed - NOP to Refuse a License",
+            "RegulatoryAction": "NOTICE OF PROPOSAL TO MAKE A COMPLIANCE ORDER ISSUED"
         },
         {
-            "MEMBERNAME": "9315055 Canada Corp.",
-            "MEMBEROPERATINGNAME": "9315055 Canada Corp.",
-            "MEMBERVBNUM": "B44861",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Dream Maker Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B43317",
+            "MemberLicenceStatus": "Licensed - NOP to Refuse a License",
+            "RegulatoryAction": "NOTICE OF PROPOSAL TO MAKE A COMPLIANCE ORDER ISSUED"
         },
         {
-            "MEMBERNAME": "10268054 Canada Corp.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46824",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Dream Maker Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B43317",
+            "MemberLicenceStatus": "Licensed - NOP to Refuse a License",
+            "RegulatoryAction": "PROPOSED LICENSE REFUSAL"
         },
         {
-            "MEMBERNAME": "9183183 Canada Corp.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B44368",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "9315055 Canada Corp.",
+            "MemberOperatingName": "9315055 Canada Corp.",
+            "MemberVBNum": "B44861",
+            "MemberLicenceStatus": "Licensed - NOP to Refuse a License",
+            "RegulatoryAction": "PROPOSED LICENSE REFUSAL"
+        },
+        {
+            "MemberName": "10268054 Canada Corp.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46824",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "9183183 Canada Corp.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B44368",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -190,37 +208,37 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Dream Residences @ Altona Woods",
-            "Account Number": "B44861",
-            "Project Status": null,
+            "Condo_Project_Name": "Dream Residences at Yorkdale",
+            "Account_Number": "B43317",
+            "Project_Status": "Completed",
+            "Location": "NORTH YORK",
+            "Address": "16 McAdam Ave.",
+            "#_of_Units": 87,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2017-05-29 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "H1",
+            "Account_Number": "B44861",
+            "Project_Status": "In Progress",
+            "Location": "NORTH YORK",
+            "Address": "1 Heathcote Ave.",
+            "#_of_Units": 6,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Dream Residences @ Altona Woods",
+            "Account_Number": "B44861",
+            "Project_Status": "Pending",
             "Location": "PICKERING",
             "Address": "283-299 Finch Ave.",
-            "# of Units": 23,
-            "# of Terminations": null,
+            "#_of_Units": 23,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "H1",
-            "Account Number": "B44861",
-            "Project Status": "In Progress",
-            "Location": "NORTH YORK",
-            "Address": " 1 Heathcote Ave. ",
-            "# of Units": 6,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Dream Residences at Yorkdale",
-            "Account Number": "B43317",
-            "Project Status": "Completed",
-            "Location": "NORTH YORK",
-            "Address": " 16 McAdam Ave. ",
-            "# of Units": 87,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-05-29"
+            "Last_Status_Update": ""
         }
     ]
 }

@@ -1,26 +1,26 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Habib Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 2,
-            "TOTALUNITS": 306,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 3750,
+            "UmbrellaName": "Habib Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "24240",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "3750.00",
             "ADDRESS": "5335 Outer Drive",
             "TELEPHONE": "519-808-2199",
             "FAX": "519-966-6096",
             "WEBSITEURL": "www.habibhomes.com",
             "EMAIL": "ap@hddevelopmentgroup.com",
-            "SUMM_FREEHOLD": 266,
+            "SUMM_FREEHOLD": 242,
             "SUMM_CONDO": 40,
-            "SUMM_TOTAL": 306,
-            "SUMM_CC": 2,
+            "SUMM_TOTAL": 282,
+            "SUMM_CC": 1,
             "SUMM_MINOR": 1,
             "SUMM_MINOR_AMT": 3750,
             "SUMM_MAJOR": 0,
@@ -30,22 +30,25 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "5042667 Ontario Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48929",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "5042667 Ontario Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48929",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1722912 Ontario Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B44284",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "1722912 Ontario Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B44284",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1433311 Ontario Ltd.",
-            "MEMBEROPERATINGNAME": "HD Development Group",
-            "MEMBERVBNUM": "B31199",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "1433311 Ontario Ltd.",
+            "MemberOperatingName": "HD Development Group",
+            "MemberVBNum": "B31199",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -316,15 +319,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Trinity Gate Condominiums",
-            "Account Number": "B48929",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Trinity Gate Condominiums",
+            "Account_Number": "B48929",
+            "Project_Status": "Completed",
             "Location": "WINDSOR",
-            "Address": " 4785 Walker Road ",
-            "# of Units": 58,
-            "# of Terminations": null,
+            "Address": "4785 Walker Road",
+            "#_of_Units": 58,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2023-08-29"
+            "Last_Status_Update": "2023-08-29 00:00:00"
         }
     ]
 }

@@ -1,20 +1,20 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Sullivan",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 1,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Sullivan",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "10",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "236 Madawaska Boulevard",
             "TELEPHONE": "613-623-6584",
-            "FAX": "613/623-2227",
+            "FAX": "613-623-2227",
             "WEBSITEURL": "www.sullivan.ca",
             "EMAIL": "khisko@sullivan.ca",
             "SUMM_FREEHOLD": 1,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "M. Sullivan & Son Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B21747",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "M. Sullivan & Son Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B21747",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "M. Sullivan & Son Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46408",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "M. Sullivan & Son Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46408",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [

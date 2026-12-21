@@ -1,17 +1,17 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Forme Development Group",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": 60343.61,
-            "OUTSTANDINGAMTTAB": 4621.49,
-            "BREACH": 55722.12,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 3,
-            "TOTALUNITS": 35,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 190031.63,
+            "UmbrellaName": "Forme Development Group",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 4,
+            "TotalUnits": null,
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "190031.63",
             "ADDRESS": "7100 Woodbine Ave., Ste. 206",
             "TELEPHONE": "905/604-5766",
             "FAX": "905/604-5768",
@@ -20,8 +20,8 @@
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 35,
             "SUMM_TOTAL": 35,
-            "SUMM_CC": 3,
-            "SUMM_MINOR": 3,
+            "SUMM_CC": 4,
+            "SUMM_MINOR": 2,
             "SUMM_MINOR_AMT": 190031.63,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
@@ -30,34 +30,39 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Time Development 250 Danforth Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B44382",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Time Development 250 Danforth Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B44382",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Time Development Construction Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B44099",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "3310 Kingston Development Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B45139",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2358825 Ontario Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B43140",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "1296 Kennedy Development Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B45107",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1296 Kennedy Development Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B45107",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "2358825 Ontario Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B43140",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "3310 Kingston Development Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B45139",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Time Development Construction Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B44099",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -130,59 +135,59 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Kennedy Gardens",
-            "Account Number": "B45107",
-            "Project Status": "Cancelled",
-            "Location": "TORONTO",
-            "Address": "1296 Kennedy Rd.",
-            "# of Units": 68,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Danforth Square",
-            "Account Number": "B44382",
-            "Project Status": "Cancelled",
-            "Location": "TORONTO",
-            "Address": "250 Danforth Rd.",
-            "# of Units": 70,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Danforth Square",
-            "Account Number": "B44382",
-            "Project Status": "Cancelled",
-            "Location": "TORONTO",
-            "Address": "250 Danforth Rd.",
-            "# of Units": 178,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Opal Urban",
-            "Account Number": "B45139",
-            "Project Status": "Cancelled",
-            "Location": "TORONTO",
-            "Address": "3310,3312, Kingston",
-            "# of Units": 101,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Birchmount Gardens",
-            "Account Number": "B43140",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Birchmount Gardens",
+            "Account_Number": "B43140",
+            "Project_Status": "Completed",
             "Location": "SCARBOROUGH",
             "Address": " 1483/1485 Birchmount Rd. ",
-            "# of Units": 35,
-            "# of Terminations": null,
+            "#_of_Units": 35,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-11-15"
+            "Last_Status_Update": "2018-11-15 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Opal Urban",
+            "Account_Number": "B45139",
+            "Project_Status": "Cancelled",
+            "Location": "TORONTO",
+            "Address": "3310,3312, Kingston",
+            "#_of_Units": 101,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": null
+        },
+        {
+            "Condo_Project_Name": "Danforth Square",
+            "Account_Number": "B44382",
+            "Project_Status": "Cancelled",
+            "Location": "TORONTO",
+            "Address": " 250 Danforth Rd. ",
+            "#_of_Units": 178,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": null
+        },
+        {
+            "Condo_Project_Name": "Kennedy Gardens",
+            "Account_Number": "B45107",
+            "Project_Status": "Cancelled",
+            "Location": "TORONTO",
+            "Address": "1296 Kennedy Rd.",
+            "#_of_Units": 68,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": null
+        },
+        {
+            "Condo_Project_Name": "Danforth Square",
+            "Account_Number": "B44382",
+            "Project_Status": "Cancelled",
+            "Location": "TORONTO",
+            "Address": " 250 Danforth Rd. ",
+            "#_of_Units": 70,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": null
         }
     ]
 }

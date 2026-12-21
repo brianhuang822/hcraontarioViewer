@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Greystone",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 234,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Greystone",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "0275",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "8 Crescent Road",
             "TELEPHONE": "705-789-1418",
             "FAX": "705-789-8543",
             "WEBSITEURL": "www.graniteharbour.ca; www.greystoneconstruction.ca",
             "EMAIL": "greystone@greystoneconstruction.ca",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 234,
-            "SUMM_TOTAL": 234,
+            "SUMM_CONDO": 275,
+            "SUMM_TOTAL": 275,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,34 +30,39 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "1802367 Ontario Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41350",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "1901364 Ontario Inc. ",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47756",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Greystone Project Management Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B28356",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "1802367 Ontario Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41350",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1793951 Ontario Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B45729",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "1793951 Ontario Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B40488",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1901364 Ontario Inc. ",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47756",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "1793951 Ontario Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B45729",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1793951 Ontario Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B40488",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Greystone Project Management Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B28356",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -262,125 +267,147 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "The Alexander",
-            "Account Number": "B47756",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Emily Condominium",
+            "Account_Number": "B47756",
+            "Project_Status": "Completed",
             "Location": "HUNTSVILLE",
-            "Address": " 18 Campus Trail ",
-            "# of Units": 39,
-            "# of Terminations": null,
+            "Address": "20 Campus Trail",
+            "#_of_Units": 39,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2023-10-06"
+            "Last_Status_Update": "2024-10-02 00:00:00"
         },
         {
-            "Condo Project Name": "The Lighthouse",
-            "Account Number": "B45729",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Alexander",
+            "Account_Number": "B47756",
+            "Project_Status": "Completed",
+            "Location": "HUNTSVILLE",
+            "Address": "18 Campus Trail",
+            "#_of_Units": 39,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2023-10-06 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "The Lighthouse",
+            "Account_Number": "B45729",
+            "Project_Status": "Completed",
             "Location": "PARRY SOUND",
-            "Address": " 20 Salt Dock Road ",
-            "# of Units": 43,
-            "# of Terminations": null,
+            "Address": "20 Salt Dock Road",
+            "#_of_Units": 43,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-12-05"
+            "Last_Status_Update": "2022-12-05 00:00:00"
         },
         {
-            "Condo Project Name": "The Tom",
-            "Account Number": "B47756",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Tom",
+            "Account_Number": "B47756",
+            "Project_Status": "Completed",
             "Location": "HUNTSVILLE",
             "Address": " 23 Campus Trail ",
-            "# of Units": 30,
-            "# of Terminations": null,
+            "#_of_Units": 30,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-08-06"
+            "Last_Status_Update": "2021-08-06 00:00:00"
         },
         {
-            "Condo Project Name": "The Keystone At Granite Harbour",
-            "Account Number": "B45729",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Keystone At Granite Harbour",
+            "Account_Number": "B45729",
+            "Project_Status": "Completed",
             "Location": "PARRY SOUND",
             "Address": " 11 Salt Dock Rd. ",
-            "# of Units": 32,
-            "# of Terminations": null,
+            "#_of_Units": 32,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-01-29"
+            "Last_Status_Update": "2020-01-29 00:00:00"
         },
         {
-            "Condo Project Name": "Wallings Way",
-            "Account Number": "B41350",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Wallings Way",
+            "Account_Number": "B41350",
+            "Project_Status": "Completed",
             "Location": "HALIBURTON",
             "Address": "75 Wallings Rd.",
-            "# of Units": 21,
-            "# of Terminations": null,
+            "#_of_Units": 21,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-06-10"
+            "Last_Status_Update": "2019-06-10 00:00:00"
         },
         {
-            "Condo Project Name": "Granite Harbour",
-            "Account Number": "B45729",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Granite Harbour",
+            "Account_Number": "B45729",
+            "Project_Status": "Completed",
             "Location": "PARRY SOUND",
             "Address": "11 Salt Dock Rd.",
-            "# of Units": 32,
-            "# of Terminations": null,
+            "#_of_Units": 32,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-04-12"
+            "Last_Status_Update": "2018-04-12 00:00:00"
         },
         {
-            "Condo Project Name": "The Newcastle Condominium",
-            "Account Number": "B41350",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Newcastle Condominium",
+            "Account_Number": "B41350",
+            "Project_Status": "Completed",
             "Location": "MINDEN",
             "Address": "9 Newcastle St.",
-            "# of Units": 15,
-            "# of Terminations": null,
+            "#_of_Units": 15,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-02-01"
+            "Last_Status_Update": "2017-02-01 00:00:00"
         },
         {
-            "Condo Project Name": "Granite View",
-            "Account Number": "B41350",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Granite View",
+            "Account_Number": "B41350",
+            "Project_Status": "Completed",
             "Location": "HALIBURTON",
             "Address": "4 Lake Ave.",
-            "# of Units": 24,
-            "# of Terminations": null,
+            "#_of_Units": 24,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2015-07-28"
+            "Last_Status_Update": "2015-07-28 00:00:00"
         },
         {
-            "Condo Project Name": "Granite Cove",
-            "Account Number": "B41350",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Granite Cove",
+            "Account_Number": "B41350",
+            "Project_Status": "Completed",
             "Location": "HALIBURTON",
             "Address": "1 Park St.",
-            "# of Units": 30,
-            "# of Terminations": null,
+            "#_of_Units": 30,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2012-11-13"
+            "Last_Status_Update": "2012-11-13 00:00:00"
         },
         {
-            "Condo Project Name": "Granite Harbour",
-            "Account Number": "B40488",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Granite Harbour",
+            "Account_Number": "B40488",
+            "Project_Status": "Completed",
             "Location": "PARRY SOUND",
             "Address": "11A Salt Dock Rd.",
-            "# of Units": 28,
-            "# of Terminations": null,
+            "#_of_Units": 28,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2011-09-13"
+            "Last_Status_Update": "2011-09-13 00:00:00"
         },
         {
-            "Condo Project Name": "The Emily Condominium",
-            "Account Number": "B47756",
-            "Project Status": "In Progress",
-            "Location": "HUNTSVILLE",
-            "Address": " 20 Campus Trail ",
-            "# of Units": 39,
-            "# of Terminations": null,
+            "Condo_Project_Name": "The Breeze",
+            "Account_Number": "B45729",
+            "Project_Status": "In Progress",
+            "Location": "CALLANDER",
+            "Address": "888 Main St South",
+            "#_of_Units": 38,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "The Lawren",
+            "Account_Number": "B47756",
+            "Project_Status": "In Progress",
+            "Location": "HUNTSVILLE",
+            "Address": "14 campus trail",
+            "#_of_Units": 37,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

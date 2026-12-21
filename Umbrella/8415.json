@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Thornwood Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 24,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Thornwood Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "60",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "4305 Fairview Street",
             "TELEPHONE": "289-288-0295",
             "FAX": "289-288-0299",
             "WEBSITEURL": null,
             "EMAIL": "info@thornwoodhomes.net",
-            "SUMM_FREEHOLD": 24,
+            "SUMM_FREEHOLD": 6,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 24,
+            "SUMM_TOTAL": 6,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,28 +30,25 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "1008338 Ontario Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B24215",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "967686 Ontario Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B24580",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Lincoln Meadows Investments Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B24213",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "1008338 Ontario Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B24215",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1441813 Ontario Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B31622",
-            "MEMBERLICENCESTATUS": "Expired"
-        },
-        {
-            "MEMBERNAME": "967686 Ontario Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B24580",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Lincoln Meadows Investments Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B24213",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -146,169 +143,158 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Nelson St.",
-            "Account Number": "B24580",
-            "Project Status": null,
-            "Location": "OAKVILLE",
-            "Address": "120 Nelson St.",
-            "# of Units": 6,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Pearl St.",
-            "Account Number": "B24580",
-            "Project Status": null,
-            "Location": "BURLINGTON",
-            "Address": "389-399 Pearl St.",
-            "# of Units": 20,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "OAK ST",
-            "Account Number": "B24580",
-            "Project Status": null,
-            "Location": "YORK",
-            "Address": "21 Oak St.",
-            "# of Units": 99,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Ontario St.",
-            "Account Number": "B24580",
-            "Project Status": null,
-            "Location": "BURLINGTON",
-            "Address": "1335 Ontario St.",
-            "# of Units": 14,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Sovereign St",
-            "Account Number": "B24580",
-            "Project Status": null,
-            "Location": "OAKVILLE",
-            "Address": "Sovereign St.",
-            "# of Units": 4,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "SHERWOOD ON THE GREEN",
-            "Account Number": "B31622",
-            "Project Status": null,
-            "Location": "BURLINGTON",
-            "Address": "5080 Fairview St.",
-            "# of Units": 24,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "TUCK FOREST",
-            "Account Number": "B24580",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "TUCK FOREST",
+            "Account_Number": "B24580",
+            "Project_Status": "Completed",
             "Location": "BURLINGTON",
             "Address": "3480 Upper Middle Rd.",
-            "# of Units": 16,
-            "# of Terminations": null,
+            "#_of_Units": 16,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2000-11-29"
+            "Last_Status_Update": "2000-11-29 00:00:00"
         },
         {
-            "Condo Project Name": "TUCK FOREST",
-            "Account Number": "B24580",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "TUCK FOREST",
+            "Account_Number": "B24580",
+            "Project_Status": "Completed",
             "Location": "BURLINGTON",
             "Address": "3480 Upper Middle Rd.",
-            "# of Units": 16,
-            "# of Terminations": null,
+            "#_of_Units": 16,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2000-01-19"
+            "Last_Status_Update": "2000-01-19 00:00:00"
         },
         {
-            "Condo Project Name": "TUCK FOREST",
-            "Account Number": "B24580",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "TUCK FOREST",
+            "Account_Number": "B24580",
+            "Project_Status": "Completed",
             "Location": "BURLINGTON",
             "Address": "3480 Upper Middle Rd.",
-            "# of Units": 25,
-            "# of Terminations": null,
+            "#_of_Units": 25,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1999-11-12"
+            "Last_Status_Update": "1999-11-12 00:00:00"
         },
         {
-            "Condo Project Name": "TUCK FOREST",
-            "Account Number": "B24580",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "TUCK FOREST",
+            "Account_Number": "B24580",
+            "Project_Status": "Completed",
             "Location": "BURLINGTON",
             "Address": "3480 Upper Middle Rd.",
-            "# of Units": 10,
-            "# of Terminations": null,
+            "#_of_Units": 10,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1999-09-17"
+            "Last_Status_Update": "1999-09-17 00:00:00"
         },
         {
-            "Condo Project Name": "TUCK FOREST",
-            "Account Number": "B24580",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "TUCK FOREST",
+            "Account_Number": "B24580",
+            "Project_Status": "Completed",
             "Location": "BURLINGTON",
             "Address": "3480 Upper Middle Rd.",
-            "# of Units": 20,
-            "# of Terminations": null,
+            "#_of_Units": 20,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1999-06-14"
+            "Last_Status_Update": "1999-06-14 00:00:00"
         },
         {
-            "Condo Project Name": "BARBOUR ESTATES",
-            "Account Number": "B24580",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "BARBOUR ESTATES",
+            "Account_Number": "B24580",
+            "Project_Status": "Completed",
             "Location": "BURLINGTON",
             "Address": "3243 New St.",
-            "# of Units": 13,
-            "# of Terminations": null,
+            "#_of_Units": 13,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1999-05-03"
+            "Last_Status_Update": "1999-05-03 00:00:00"
         },
         {
-            "Condo Project Name": "TUCK'S FOREST",
-            "Account Number": "B24580",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "TUCK'S FOREST",
+            "Account_Number": "B24580",
+            "Project_Status": "Completed",
             "Location": "BURLINGTON",
             "Address": "3480 Upper Middle Rd.",
-            "# of Units": 36,
-            "# of Terminations": null,
+            "#_of_Units": 36,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1999-02-05"
+            "Last_Status_Update": "1999-02-05 00:00:00"
         },
         {
-            "Condo Project Name": "THORNWOOD",
-            "Account Number": "B24580",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "THORNWOOD",
+            "Account_Number": "B24580",
+            "Project_Status": "Completed",
             "Location": "BURLINGTON",
             "Address": "2435 Woodward Ave.",
-            "# of Units": 11,
-            "# of Terminations": null,
+            "#_of_Units": 11,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1997-01-03"
+            "Last_Status_Update": "1997-01-03 00:00:00"
         },
         {
-            "Condo Project Name": "THORNWOOD",
-            "Account Number": "B24580",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "THORNWOOD",
+            "Account_Number": "B24580",
+            "Project_Status": "Completed",
             "Location": "BURLINGTON",
             "Address": "2435 Woodward Avenue",
-            "# of Units": 11,
-            "# of Terminations": null,
+            "#_of_Units": 11,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1996-06-10"
+            "Last_Status_Update": "1996-06-10 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Sovereign St",
+            "Account_Number": "B24580",
+            "Project_Status": "Pending",
+            "Location": "OAKVILLE",
+            "Address": "Sovereign St.",
+            "#_of_Units": 4,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "OAK ST",
+            "Account_Number": "B24580",
+            "Project_Status": "Pending",
+            "Location": "YORK",
+            "Address": "21 Oak St.",
+            "#_of_Units": 99,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Ontario St.",
+            "Account_Number": "B24580",
+            "Project_Status": "Pending",
+            "Location": "BURLINGTON",
+            "Address": "1335 Ontario St.",
+            "#_of_Units": 14,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Pearl St.",
+            "Account_Number": "B24580",
+            "Project_Status": "Pending",
+            "Location": "BURLINGTON",
+            "Address": "389-399 Pearl St.",
+            "#_of_Units": 20,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Nelson St.",
+            "Account_Number": "B24580",
+            "Project_Status": "Pending",
+            "Location": "OAKVILLE",
+            "Address": "120 Nelson St.",
+            "#_of_Units": 6,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }
