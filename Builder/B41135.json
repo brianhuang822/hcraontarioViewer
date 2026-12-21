@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B41135",
+            "Account_Number": "B41135",
             "Umbrella": "EBC Group",
-            "Umbrella ID": "12398455",
-            "VB_NAME": "Pace Developments Inc.",
+            "Umbrella_ID": "12398455",
+            "VB_Name": "Pace Developments Inc.",
             "OPERATINGNAME": null,
             "CITY": "RICHMOND HILL",
-            "HCRA_INITIALLICENSEDATE": "2011-10-14",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-18 15:43:24.000 +0000",
-            "Expiry Date": "2024-10-15",
+            "HCRA_INITIALLICENSEDATE": "2011-10-14 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2025-10-15T05:00:43.000Z",
+            "Expiry_Date": "2025-10-15 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "30 Wertheim Crt., Unit 3, Bldg. A",
             "TELEPHONE": "905-731-5069",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.pacedevelopments.com",
             "EMAIL": "ramen@pacedev.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 93,
+            "SUMM_FREEHOLD": 50,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 93,
+            "SUMM_TOTAL": 50,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -199,15 +199,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Julien Court",
-            "Project Status": null,
+            "Condo_Project_Name": "Julien Court",
+            "Project_Status": "Pending",
             "Location": "VAUGHAN",
             "Address": " 8969, 9873 9877,9881,9885,9887,9889,9891 Keele St. ",
-            "# of Units": 15,
-            "# of Terminations": null,
+            "#_of_Units": 15,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

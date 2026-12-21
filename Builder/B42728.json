@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B42728",
+            "Account_Number": "B42728",
             "Umbrella": "Grandfield Homes",
-            "Umbrella ID": "12539239",
-            "VB_NAME": "Grandfield Homes (Kenton) Limited",
+            "Umbrella_ID": "12539239",
+            "VB_Name": "Grandfield Homes (Kenton) Limited",
             "OPERATINGNAME": null,
             "CITY": "Markham",
-            "HCRA_INITIALLICENSEDATE": "2013-05-28",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-16 15:55:42.000 +0000",
-            "Expiry Date": "2024-05-29",
+            "HCRA_INITIALLICENSEDATE": "2013-05-28 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2025-05-22T18:06:51.000Z",
+            "Expiry_Date": "2024-05-29 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "7800 Woodbine Avenue",
             "TELEPHONE": "905-470-1188",
             "FAX": "905-470-6188",
-            "WEBSITEURL": "www.grandfieldhomes.com",
+            "WEBSITEURL": "https://www.grandfieldhomes.com",
             "EMAIL": "info@grandfieldhomes.com",
-            "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
-            "TAB": null,
-            "BREACH": null,
+            "ACCOUNTNUMBER": "B42728",
+            "Total_Outstanding_Amount": 0,
+            "TAB": 0,
+            "BREACH": 0,
             "SUMM_FREEHOLD": 15,
             "SUMM_CONDO": 0,
             "SUMM_TOTAL": 15,
-            "SUMM_CC": 4,
-            "SUMM_MINOR": 2,
-            "SUMM_MINOR_AMT": 59460,
+            "SUMM_CC": 9,
+            "SUMM_MINOR": 4,
+            "SUMM_MINOR_AMT": 266109.35,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 59460
+            "SUMM_TOTAL_CLAIMS": 266109.35
         }
     ],
     "builderPDOs": [
@@ -112,5 +112,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

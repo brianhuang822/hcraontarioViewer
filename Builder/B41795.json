@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B41795",
+            "Account_Number": "B41795",
             "Umbrella": "Mansouri Living",
-            "Umbrella ID": "11628141",
-            "VB_NAME": "Summercove Estates Inc.",
+            "Umbrella_ID": "11628141",
+            "VB_Name": "Summercove Estates Inc.",
             "OPERATINGNAME": null,
             "CITY": "Richmond Hill",
-            "HCRA_INITIALLICENSEDATE": "2012-03-30",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-07-07 20:10:01.000 +0000",
-            "Expiry Date": "2024-08-28",
+            "HCRA_INITIALLICENSEDATE": "2012-03-30 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2026-08-28T05:00:11.000Z",
+            "Expiry_Date": "2026-08-28 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "30 Wertheim Court",
             "TELEPHONE": "416-247-7667",
-            "FAX": "905/886-6073",
+            "FAX": "905-886-6073",
             "WEBSITEURL": "www.theperry.com",
             "EMAIL": "info@mansouriliving.com",
             "ACCOUNTNUMBER": "B41795",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "Total_Outstanding_Amount": 41934.26,
+            "TAB": 27093.99,
+            "BREACH": 14840.27,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 39,
             "SUMM_TOTAL": 39,
             "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 121416.03,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 121416.03
         }
     ],
     "builderPDOs": [
@@ -309,15 +309,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Perry",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Perry",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 128 Pears Ave. ",
-            "# of Units": 42,
-            "# of Terminations": null,
+            "Address": "128 Pears Ave.",
+            "#_of_Units": 42,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-01-07"
+            "Last_Status_Update": "2020-01-07 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

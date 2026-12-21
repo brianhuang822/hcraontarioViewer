@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B42407",
+            "Account_Number": "B42407",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Bellefield Custom Homes Ltd.",
+            "Umbrella_ID": null,
+            "VB_Name": "Bellefield Custom Homes Ltd.",
             "OPERATINGNAME": "Bellefield Custom Homes Ltd.",
             "CITY": "Amherstview",
-            "HCRA_INITIALLICENSEDATE": "2012-10-19",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-17 17:25:21.000 +0000",
-            "Expiry Date": "2024-03-18",
+            "HCRA_INITIALLICENSEDATE": "2012-10-19 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2025-03-18T05:00:10.000Z",
+            "Expiry_Date": "2025-03-18 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "207 MacDougall Drive",
             "TELEPHONE": "613-453-8150",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "https://bellefieldcustomhomes.com",
             "EMAIL": "info@bellefieldcustomhomes.com",
             "ACCOUNTNUMBER": "B42407",
-            "Total Outstanding Amount": 1500,
-            "TAB": 1500,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 32,
+            "Total_Outstanding_Amount": 174578.81,
+            "TAB": 0,
+            "BREACH": 174578.81,
+            "SUMM_FREEHOLD": 23,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 32,
-            "SUMM_CC": 1,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_TOTAL": 23,
+            "SUMM_CC": 4,
+            "SUMM_MINOR": 3,
+            "SUMM_MINOR_AMT": 192706.05,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 192706.05
         }
     ],
     "builderPDOs": [
@@ -74,7 +74,8 @@
     "builderConditions": [
         {
             "HCRA_DESCRIPTION": "Condition met on April 13, 2023.\n\nBellefield Custom Homes Ltd. must apply to enrol 115 Hineman Street, Kingston and 1251 Carfa Crescent, Kingston with the Tarion Warranty Corporation before April 14, 2023.",
-            "HCRA_EFFECTIVEDATE": "2023-03-17 04:00:00.000 +0000"
+            "HCRA_EFFECTIVEDATE": "2023-03-17T04:00:00.000Z"
         }
-    ]
+    ],
+    "builderNOPs": []
 }

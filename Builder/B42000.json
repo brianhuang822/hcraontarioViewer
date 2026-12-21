@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B42000",
+            "Account_Number": "B42000",
             "Umbrella": "RT Construction",
-            "Umbrella ID": "500001155",
-            "VB_NAME": "Sweetwater Homes Ltd.",
+            "Umbrella_ID": "500001155",
+            "VB_Name": "Sweetwater Homes Ltd.",
             "OPERATINGNAME": null,
-            "CITY": "Prescott",
-            "HCRA_INITIALLICENSEDATE": "2012-05-30",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-26 18:31:40.000 +0000",
-            "Expiry Date": "2024-05-31",
+            "CITY": "Elizabethtown",
+            "HCRA_INITIALLICENSEDATE": "2012-05-30 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2025-05-31T05:00:21.000Z",
+            "Expiry_Date": "2025-05-31 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
-            "ADDRESS": "205 Churchill Road West",
+            "ADDRESS": "419 Fernbank Road",
             "TELEPHONE": "613-258-0088",
             "FAX": "613-258-8890",
             "WEBSITEURL": "www.sweetwaterhomes.ca",
             "EMAIL": "info@sweetwaterhomes.ca",
-            "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
-            "TAB": null,
-            "BREACH": null,
-            "SUMM_FREEHOLD": 23,
-            "SUMM_CONDO": 8,
-            "SUMM_TOTAL": 31,
-            "SUMM_CC": 2,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "ACCOUNTNUMBER": "B42000",
+            "Total_Outstanding_Amount": 0,
+            "TAB": 0,
+            "BREACH": 0,
+            "SUMM_FREEHOLD": 17,
+            "SUMM_CONDO": 4,
+            "SUMM_TOTAL": 21,
+            "SUMM_CC": 3,
+            "SUMM_MINOR": 2,
+            "SUMM_MINOR_AMT": 159504.13,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 159504.13
         }
     ],
     "builderPDOs": [
@@ -77,15 +77,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Meadow Creek Luxury Condominiums",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Meadow Creek Luxury Condominiums",
+            "Project_Status": "Completed",
             "Location": "BROCKVILLE",
             "Address": "1109 Millwood Ave.",
-            "# of Units": 12,
-            "# of Terminations": null,
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-05-04"
+            "Last_Status_Update": "2016-05-04 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

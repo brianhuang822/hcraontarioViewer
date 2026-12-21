@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B42743",
+            "Account_Number": "B42743",
             "Umbrella": "ModBox",
-            "Umbrella ID": "12539078",
-            "VB_NAME": "ModBox Inc.",
+            "Umbrella_ID": "12539078",
+            "VB_Name": "ModBox Inc.",
             "OPERATINGNAME": null,
             "CITY": "Ottawa",
-            "HCRA_INITIALLICENSEDATE": "2013-03-26",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-25 20:24:26.000 +0000",
-            "Expiry Date": "2024-03-27",
+            "HCRA_INITIALLICENSEDATE": "2013-03-26 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2026-03-27T05:00:10.000Z",
+            "Expiry_Date": "2026-03-27 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "94 Beechwood Avenue",
             "TELEPHONE": "613-842-5623",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.modbox.ca",
             "EMAIL": "nancy@modbox.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 5,
+            "SUMM_FREEHOLD": 2,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 5,
+            "SUMM_TOTAL": 2,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -122,15 +122,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Grid Lofts",
-            "Project Status": "Cancelled",
+            "Condo_Project_Name": "The Grid Lofts",
+            "Project_Status": "Cancelled",
             "Location": "OTTAWA",
             "Address": "92 Stonehurst Avenue",
-            "# of Units": 6,
-            "# of Terminations": 1,
+            "#_of_Units": 6,
+            "#_of_Terminations": 1,
             "HCRA_CANCELLATIONREASON": "Other",
-            "Last Status Update": "2022-10-20"
+            "Last_Status_Update": "2022-10-20 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,26 +1,26 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B42445",
+            "Account_Number": "B42445",
             "Umbrella": "Tridel",
-            "Umbrella ID": "796",
-            "VB_NAME": "The Residences Of Ten York Inc.",
+            "Umbrella_ID": "796",
+            "VB_Name": "The Residences Of Ten York Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2012-10-26",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-27 19:24:57.000 +0000",
-            "Expiry Date": "2024-10-27",
+            "HCRA_INITIALLICENSEDATE": "2012-10-26 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2026-10-27T05:00:51.000Z",
+            "Expiry_Date": "2026-10-27 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "4800 Dufferin Street",
             "TELEPHONE": "416-661-9290",
             "FAX": "416-661-8923",
             "WEBSITEURL": "www.tridel.com",
             "EMAIL": "cmak@tridel.com",
-            "ACCOUNTNUMBER": "B42445",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 694,
             "SUMM_TOTAL": 694,
@@ -1285,15 +1285,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Ten York",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Ten York",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 10 York St. ",
-            "# of Units": 694,
-            "# of Terminations": null,
+            "Address": "10 York St.",
+            "#_of_Units": 694,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-03-27"
+            "Last_Status_Update": "2019-03-27 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

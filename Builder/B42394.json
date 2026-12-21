@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B42394",
+            "Account_Number": "B42394",
             "Umbrella": "Fernbrook Homes",
-            "Umbrella ID": "1478",
-            "VB_NAME": "Fernbrook Homes (Widdicombe) Limited",
+            "Umbrella_ID": "1478",
+            "VB_Name": "Fernbrook Homes (Widdicombe) Limited",
             "OPERATINGNAME": null,
             "CITY": "Concord",
-            "HCRA_INITIALLICENSEDATE": "2012-11-07",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-07-07 15:54:45.000 +0000",
-            "Expiry Date": "2024-07-02",
+            "HCRA_INITIALLICENSEDATE": "2012-11-07 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2024-07-02T05:00:24.000Z",
+            "Expiry_Date": "2024-07-02 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "222 Highway 7 West",
             "TELEPHONE": "416-667-0447",
             "FAX": "416-667-8747",
             "WEBSITEURL": "www.fernbrookhomes.com",
             "EMAIL": "bpoon@fernbrookhomes.com",
-            "ACCOUNTNUMBER": "B42394",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 89,
-            "SUMM_CONDO": 133,
-            "SUMM_TOTAL": 222,
+            "SUMM_CONDO": 39,
+            "SUMM_TOTAL": 128,
             "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -2058,15 +2058,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "W & E",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "W & E",
+            "Project_Status": "Completed",
             "Location": "ETOBICOKE",
             "Address": " 4800 Eglinton Ave. W. ",
-            "# of Units": 135,
-            "# of Terminations": null,
+            "#_of_Units": 135,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-02-26"
+            "Last_Status_Update": "2016-02-26 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

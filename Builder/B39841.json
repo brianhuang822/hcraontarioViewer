@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B39841",
+            "Account_Number": "B39841",
             "Umbrella": "Summit View Homes",
-            "Umbrella ID": "12019160",
-            "VB_NAME": "Summit View Homes Group Inc.",
+            "Umbrella_ID": "12019160",
+            "VB_Name": "Summit View Homes Group Inc.",
             "OPERATINGNAME": null,
             "CITY": "Richmond Hill",
-            "HCRA_INITIALLICENSEDATE": "2009-08-20",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-06 19:50:00.000 +0000",
-            "Expiry Date": "2024-05-01",
+            "HCRA_INITIALLICENSEDATE": "2009-08-20 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2025-05-01T05:00:06.000Z",
+            "Expiry_Date": "2025-05-01 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1 West Pearce Street",
             "TELEPHONE": "905-886-8287",
             "FAX": "905-886-7283",
             "WEBSITEURL": "www.summitviewhomes.com",
             "EMAIL": "summitview@summitviewhomes.com",
-            "ACCOUNTNUMBER": "B39841",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 143,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": 65,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 143,
+            "SUMM_TOTAL": 65,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -181,25 +181,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Summit Eglinton",
-            "Project Status": null,
-            "Location": "MISSISSAUGA",
-            "Address": "Armdale Rd., Preston Meadow Ave.,Thornwood Dr.",
-            "# of Units": 30,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Highland Park",
-            "Project Status": null,
+            "Condo_Project_Name": "Highland Park",
+            "Project_Status": "Pending",
             "Location": "MISSISSAUGA",
             "Address": "841-997 Francine Cres.",
-            "# of Units": 70,
-            "# of Terminations": null,
+            "#_of_Units": 70,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Summit Eglinton",
+            "Project_Status": "Pending",
+            "Location": "MISSISSAUGA",
+            "Address": "Armdale Rd., Preston Meadow Ave.,Thornwood Dr.",
+            "#_of_Units": 30,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

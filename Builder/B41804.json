@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B41804",
+            "Account_Number": "B41804",
             "Umbrella": "Madison Homes",
-            "Umbrella ID": "11757137",
-            "VB_NAME": "Madison Homes Cornell Rouge Limited",
+            "Umbrella_ID": "11757137",
+            "VB_Name": "Madison Homes Cornell Rouge Limited",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2012-01-26",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2024-01-16 22:14:57.000 +0000",
-            "Expiry Date": "2025-01-27",
+            "HCRA_INITIALLICENSEDATE": "2012-01-26 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2026-01-27T06:01:07.000Z",
+            "Expiry_Date": "2026-01-27 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "369 Rimrock Road",
             "TELEPHONE": "416-661-4000",
             "FAX": "416-661-4229",
             "WEBSITEURL": "http://www.madisongroup.ca",
             "EMAIL": "jeff@madisongroup.ca",
-            "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
-            "TAB": null,
-            "BREACH": null,
-            "SUMM_FREEHOLD": 375,
+            "ACCOUNTNUMBER": "B41804",
+            "Total_Outstanding_Amount": 0,
+            "TAB": 0,
+            "BREACH": 0,
+            "SUMM_FREEHOLD": 356,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 375,
+            "SUMM_TOTAL": 356,
             "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 25812.15,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 25812.15
         }
     ],
     "builderPDOs": [
@@ -373,5 +373,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

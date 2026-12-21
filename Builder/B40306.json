@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B40306",
+            "Account_Number": "B40306",
             "Umbrella": "Great Gulf Homes",
-            "Umbrella ID": "1487",
-            "VB_NAME": "Tuscany Ridge Development Inc.",
+            "Umbrella_ID": "1487",
+            "VB_Name": "Tuscany Ridge Development Inc.",
             "OPERATINGNAME": "Tuscany Ridge Development Inc.",
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2010-03-23",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-26 20:21:35.000 +0000",
-            "Expiry Date": "2024-03-24",
+            "HCRA_INITIALLICENSEDATE": "2010-03-23 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2025-03-24T05:00:19.000Z",
+            "Expiry_Date": "2025-03-24 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "351 King Street East",
             "TELEPHONE": "416-449-1340",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "https://www.greatgulf.com",
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 788,
-            "SUMM_TOTAL": 788,
+            "SUMM_CONDO": 789,
+            "SUMM_TOTAL": 789,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -1159,15 +1159,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "ONE BLOOR",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "ONE BLOOR",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": "1 Bloor St., East",
-            "# of Units": 789,
-            "# of Terminations": null,
+            "Address": " 1 Bloor St., East ",
+            "#_of_Units": 789,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-03-14"
+            "Last_Status_Update": "2017-03-14 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

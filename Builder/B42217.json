@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B42217",
+            "Account_Number": "B42217",
             "Umbrella": "IN8 Developments",
-            "Umbrella ID": "12538430",
-            "VB_NAME": "In8 (Sage II) Developments Inc.",
+            "Umbrella_ID": "12538430",
+            "VB_Name": "In8 (Sage II) Developments Inc.",
             "OPERATINGNAME": null,
             "CITY": "Waterloo",
-            "HCRA_INITIALLICENSEDATE": "2012-08-08",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-14 14:54:15.000 +0000",
-            "Expiry Date": "2024-08-09",
+            "HCRA_INITIALLICENSEDATE": "2012-08-08 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2026-08-09T05:00:07.000Z",
+            "Expiry_Date": "2026-08-09 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "3-180 Columbia St W",
             "TELEPHONE": "416-880-7310",
             "FAX": "647-317-3405",
             "WEBSITEURL": "www.sagecondos.ca",
             "EMAIL": "darryl@sagecondos.ca",
-            "ACCOUNTNUMBER": "B42217",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 216,
-            "SUMM_TOTAL": 216,
+            "SUMM_CONDO": 30,
+            "SUMM_TOTAL": 30,
             "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -307,15 +307,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Sage II",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Sage II",
+            "Project_Status": "Completed",
             "Location": "WATERLOO",
-            "Address": " 318 Spruce St. ",
-            "# of Units": 217,
-            "# of Terminations": null,
+            "Address": "318 Spruce St.",
+            "#_of_Units": 217,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-12-15"
+            "Last_Status_Update": "2016-12-15 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

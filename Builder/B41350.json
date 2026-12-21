@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B41350",
+            "Account_Number": "B41350",
             "Umbrella": "Greystone",
-            "Umbrella ID": "12545227",
-            "VB_NAME": "1802367 Ontario Inc.",
+            "Umbrella_ID": "12545227",
+            "VB_Name": "1802367 Ontario Inc.",
             "OPERATINGNAME": null,
             "CITY": "Huntsville",
-            "HCRA_INITIALLICENSEDATE": "2011-09-06",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-07-20 16:31:24.000 +0000",
-            "Expiry Date": "2024-09-07",
+            "HCRA_INITIALLICENSEDATE": "2011-09-06 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2024-09-07T05:00:05.000Z",
+            "Expiry_Date": "2024-09-07 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "8 Crescent Road",
             "TELEPHONE": "705-789-1418",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "pat@greystoneconstruction.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 60,
-            "SUMM_TOTAL": 60,
+            "SUMM_CONDO": 40,
+            "SUMM_TOTAL": 40,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -113,45 +113,46 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Wallings Way",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Wallings Way",
+            "Project_Status": "Completed",
             "Location": "HALIBURTON",
             "Address": "75 Wallings Rd.",
-            "# of Units": 21,
-            "# of Terminations": null,
+            "#_of_Units": 21,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-06-10"
+            "Last_Status_Update": "2019-06-10 00:00:00"
         },
         {
-            "Condo Project Name": "The Newcastle Condominium",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Newcastle Condominium",
+            "Project_Status": "Completed",
             "Location": "MINDEN",
             "Address": "9 Newcastle St.",
-            "# of Units": 15,
-            "# of Terminations": null,
+            "#_of_Units": 15,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-02-01"
+            "Last_Status_Update": "2017-02-01 00:00:00"
         },
         {
-            "Condo Project Name": "Granite View",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Granite View",
+            "Project_Status": "Completed",
             "Location": "HALIBURTON",
             "Address": "4 Lake Ave.",
-            "# of Units": 24,
-            "# of Terminations": null,
+            "#_of_Units": 24,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2015-07-28"
+            "Last_Status_Update": "2015-07-28 00:00:00"
         },
         {
-            "Condo Project Name": "Granite Cove",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Granite Cove",
+            "Project_Status": "Completed",
             "Location": "HALIBURTON",
             "Address": "1 Park St.",
-            "# of Units": 30,
-            "# of Terminations": null,
+            "#_of_Units": 30,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2012-11-13"
+            "Last_Status_Update": "2012-11-13 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B43416",
+            "Account_Number": "B43416",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Downsview Homes Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Downsview Homes Inc.",
             "OPERATINGNAME": "Downsview Homes Inc.",
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2014-04-09",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-03-23 14:10:42.000 +0000",
-            "Expiry Date": "2024-04-10",
+            "HCRA_INITIALLICENSEDATE": "2014-04-09 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2026-04-10T05:00:07.000Z",
+            "Expiry_Date": "2026-04-10 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "66 Wellington Street West",
             "TELEPHONE": "416-637-1225",
             "FAX": null,
             "WEBSITEURL": "https://www.mattamyhomes.com",
             "EMAIL": "renee.medeiros@mattamycorp.com",
-            "ACCOUNTNUMBER": "B43416",
-            "Total Outstanding Amount": 2650.83,
-            "TAB": 2650.83,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 382,
-            "SUMM_CONDO": 637,
-            "SUMM_TOTAL": 1019,
+            "SUMM_CONDO": 639,
+            "SUMM_TOTAL": 1021,
             "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 2700,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 2700
         }
     ],
     "builderPDOs": [
@@ -79,65 +79,66 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Parkside Towns in Downsview Park -Classic Towns",
-            "Project Status": null,
-            "Location": "TORONTO",
-            "Address": "  Corner Of Downsview Park Blvd. & Stanley Green Blvd ",
-            "# of Units": 38,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "The Neighbourhoolds of Downsview Park",
-            "Project Status": null,
-            "Location": "TORONTO",
-            "Address": "Downsview Park",
-            "# of Units": 101,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "The Neighbourhoolds of Downsview Park",
-            "Project Status": null,
-            "Location": "TORONTO",
-            "Address": "  Downsview Park ",
-            "# of Units": 214,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Saturday in Downsview Park",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Saturday in Downsview Park",
+            "Project_Status": "Completed",
             "Location": "DOWNSVIEW",
             "Address": " 50 - 60 George Butchart Drive ",
-            "# of Units": 421,
-            "# of Terminations": null,
+            "#_of_Units": 421,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-07-04"
+            "Last_Status_Update": "2022-07-04 00:00:00"
         },
         {
-            "Condo Project Name": "Parkside Towns in Downsview Park -Urban Towns",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Parkside Towns in Downsview Park -Urban Towns",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": " 155 Downsview Park Blvd. & Stanley Green Blvd. ",
-            "# of Units": 42,
-            "# of Terminations": null,
+            "#_of_Units": 42,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-06-23"
+            "Last_Status_Update": "2022-06-23 00:00:00"
         },
         {
-            "Condo Project Name": "The Neighbourhoods of Downsview Park",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Neighbourhoods of Downsview Park",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 161-189 William Duncan Road ",
-            "# of Units": 176,
-            "# of Terminations": null,
+            "Address": "161-189 William Duncan Road",
+            "#_of_Units": 176,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-05-18"
+            "Last_Status_Update": "2018-05-18 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Parkside Towns in Downsview Park -Classic Towns",
+            "Project_Status": "Pending",
+            "Location": "TORONTO",
+            "Address": "  Corner Of Downsview Park Blvd. & Stanley Green Blvd ",
+            "#_of_Units": 38,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "The Neighbourhoolds of Downsview Park",
+            "Project_Status": "Pending",
+            "Location": "TORONTO",
+            "Address": "  Downsview Park ",
+            "#_of_Units": 214,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "The Neighbourhoolds of Downsview Park",
+            "Project_Status": "Pending",
+            "Location": "TORONTO",
+            "Address": "Downsview Park",
+            "#_of_Units": 101,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }
