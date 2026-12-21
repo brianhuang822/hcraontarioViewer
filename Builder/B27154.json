@@ -34,32 +34,32 @@
     ],
     "builderPDOs": [
         {
-            "TOUNIQUENUMBER": "343561",
-            "TO": "Diane Adamek",
-            "Relationship Type": "Principal",
-            "STATUS": "Active",
-            "PDO_CONTACT_INFO": "705-790-9111"
-        },
-        {
-            "TOUNIQUENUMBER": "343561",
-            "TO": "Diane Adamek",
-            "Relationship Type": "Officer",
-            "STATUS": "Active",
-            "PDO_CONTACT_INFO": "705-790-9111"
-        },
-        {
             "TOUNIQUENUMBER": "343562",
             "TO": "Andrew Adamek",
-            "Relationship Type": "Principal",
+            "Relationship_Type": "Director",
             "STATUS": "Active",
             "PDO_CONTACT_INFO": "705-728-7278"
         },
         {
             "TOUNIQUENUMBER": "343562",
             "TO": "Andrew Adamek",
-            "Relationship Type": "Director",
+            "Relationship_Type": "Principal",
             "STATUS": "Active",
             "PDO_CONTACT_INFO": "705-728-7278"
+        },
+        {
+            "TOUNIQUENUMBER": "343561",
+            "TO": "Diane Adamek",
+            "Relationship_Type": "Principal",
+            "STATUS": "Active",
+            "PDO_CONTACT_INFO": "705-790-9111"
+        },
+        {
+            "TOUNIQUENUMBER": "343561",
+            "TO": "Diane Adamek",
+            "Relationship_Type": "Officer",
+            "STATUS": "Active",
+            "PDO_CONTACT_INFO": "705-790-9111"
         }
     ],
     "builderConvictions": [],

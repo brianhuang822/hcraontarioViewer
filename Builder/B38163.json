@@ -34,25 +34,25 @@
     ],
     "builderPDOs": [
         {
-            "TOUNIQUENUMBER": "100582731",
-            "TO": "William Egi",
-            "Relationship Type": "Officer",
-            "STATUS": "Active",
-            "PDO_CONTACT_INFO": "905-709-3200"
-        },
-        {
-            "TOUNIQUENUMBER": "100582731",
-            "TO": "William Egi",
-            "Relationship Type": "Director",
-            "STATUS": "Active",
-            "PDO_CONTACT_INFO": "905-709-3200"
-        },
-        {
             "TOUNIQUENUMBER": "100685918",
             "TO": "Christiana Egi",
-            "Relationship Type": "Principal",
+            "Relationship_Type": "Principal",
             "STATUS": "Active",
             "PDO_CONTACT_INFO": null
+        },
+        {
+            "TOUNIQUENUMBER": "100582731",
+            "TO": "William Egi",
+            "Relationship_Type": "Director",
+            "STATUS": "Active",
+            "PDO_CONTACT_INFO": "905-709-3200"
+        },
+        {
+            "TOUNIQUENUMBER": "100582731",
+            "TO": "William Egi",
+            "Relationship_Type": "Officer",
+            "STATUS": "Active",
+            "PDO_CONTACT_INFO": "905-709-3200"
         }
     ],
     "builderConvictions": [],

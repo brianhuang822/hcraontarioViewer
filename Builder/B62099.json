@@ -34,32 +34,32 @@
     ],
     "builderPDOs": [
         {
-            "TOUNIQUENUMBER": "600013988",
-            "TO": "Mark Sanchez",
-            "Relationship Type": "Director",
-            "STATUS": "Active",
-            "PDO_CONTACT_INFO": "647-457-1510"
-        },
-        {
-            "TOUNIQUENUMBER": "600013988",
-            "TO": "Mark Sanchez",
-            "Relationship Type": "Officer",
-            "STATUS": "Active",
-            "PDO_CONTACT_INFO": "647-457-1510"
-        },
-        {
             "TOUNIQUENUMBER": "12294127",
             "TO": "Christopher Harhay",
-            "Relationship Type": "Officer",
+            "Relationship_Type": "Director",
             "STATUS": "Active",
             "PDO_CONTACT_INFO": "416-626-7141"
         },
         {
             "TOUNIQUENUMBER": "12294127",
             "TO": "Christopher Harhay",
-            "Relationship Type": "Director",
+            "Relationship_Type": "Officer",
             "STATUS": "Active",
             "PDO_CONTACT_INFO": "416-626-7141"
+        },
+        {
+            "TOUNIQUENUMBER": "600013988",
+            "TO": "Mark Sanchez",
+            "Relationship_Type": "Officer",
+            "STATUS": "Active",
+            "PDO_CONTACT_INFO": "647-457-1510"
+        },
+        {
+            "TOUNIQUENUMBER": "600013988",
+            "TO": "Mark Sanchez",
+            "Relationship_Type": "Director",
+            "STATUS": "Active",
+            "PDO_CONTACT_INFO": "647-457-1510"
         }
     ],
     "builderConvictions": [],

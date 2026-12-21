@@ -34,32 +34,32 @@
     ],
     "builderPDOs": [
         {
-            "TOUNIQUENUMBER": "100303242",
-            "TO": "Regina Lavender",
-            "Relationship Type": "Director",
-            "STATUS": "Active",
-            "PDO_CONTACT_INFO": "905-725-5032"
-        },
-        {
-            "TOUNIQUENUMBER": "100303242",
-            "TO": "Regina Lavender",
-            "Relationship Type": "Officer",
-            "STATUS": "Active",
-            "PDO_CONTACT_INFO": "905-725-5032"
-        },
-        {
             "TOUNIQUENUMBER": "100302384",
             "TO": "Ryan Lavender",
-            "Relationship Type": "Director",
+            "Relationship_Type": "Officer",
             "STATUS": "Active",
             "PDO_CONTACT_INFO": "905-725-7227"
         },
         {
             "TOUNIQUENUMBER": "100302384",
             "TO": "Ryan Lavender",
-            "Relationship Type": "Officer",
+            "Relationship_Type": "Director",
             "STATUS": "Active",
             "PDO_CONTACT_INFO": "905-725-7227"
+        },
+        {
+            "TOUNIQUENUMBER": "100303242",
+            "TO": "Regina Lavender",
+            "Relationship_Type": "Officer",
+            "STATUS": "Active",
+            "PDO_CONTACT_INFO": "905-725-5032"
+        },
+        {
+            "TOUNIQUENUMBER": "100303242",
+            "TO": "Regina Lavender",
+            "Relationship_Type": "Director",
+            "STATUS": "Active",
+            "PDO_CONTACT_INFO": "905-725-5032"
         }
     ],
     "builderConvictions": [],

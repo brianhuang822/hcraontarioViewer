@@ -34,18 +34,18 @@
     ],
     "builderPDOs": [
         {
-            "TOUNIQUENUMBER": "100608965",
-            "TO": "Laura McElligott",
-            "Relationship Type": "Director",
-            "STATUS": "Active",
-            "PDO_CONTACT_INFO": "613-261-3391"
-        },
-        {
             "TOUNIQUENUMBER": "100608950",
             "TO": "Paul McElligott",
-            "Relationship Type": "Principal",
+            "Relationship_Type": "Principal",
             "STATUS": "Active",
             "PDO_CONTACT_INFO": "613-255-4813"
+        },
+        {
+            "TOUNIQUENUMBER": "100608965",
+            "TO": "Laura McElligott",
+            "Relationship_Type": "Director",
+            "STATUS": "Active",
+            "PDO_CONTACT_INFO": "613-261-3391"
         }
     ],
     "builderConvictions": [],

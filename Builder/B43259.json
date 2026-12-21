@@ -34,32 +34,32 @@
     ],
     "builderPDOs": [
         {
-            "TOUNIQUENUMBER": "12140621",
-            "TO": "Marc Muzzo",
-            "Relationship Type": "Officer",
-            "STATUS": "Active",
-            "PDO_CONTACT_INFO": "905-326-4000"
-        },
-        {
-            "TOUNIQUENUMBER": "12140621",
-            "TO": "Marc Muzzo",
-            "Relationship Type": "Director",
-            "STATUS": "Active",
-            "PDO_CONTACT_INFO": "905-326-4000"
-        },
-        {
             "TOUNIQUENUMBER": "310854",
             "TO": "David Feldman",
-            "Relationship Type": "Officer",
+            "Relationship_Type": "Officer",
             "STATUS": "Active",
             "PDO_CONTACT_INFO": "416-486-1961"
         },
         {
             "TOUNIQUENUMBER": "310854",
             "TO": "David Feldman",
-            "Relationship Type": "Director",
+            "Relationship_Type": "Director",
             "STATUS": "Active",
             "PDO_CONTACT_INFO": "416-486-1961"
+        },
+        {
+            "TOUNIQUENUMBER": "12140621",
+            "TO": "Marc Muzzo",
+            "Relationship_Type": "Director",
+            "STATUS": "Active",
+            "PDO_CONTACT_INFO": "905-326-4000"
+        },
+        {
+            "TOUNIQUENUMBER": "12140621",
+            "TO": "Marc Muzzo",
+            "Relationship_Type": "Officer",
+            "STATUS": "Active",
+            "PDO_CONTACT_INFO": "905-326-4000"
         }
     ],
     "builderConvictions": [],

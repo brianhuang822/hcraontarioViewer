@@ -34,30 +34,23 @@
     ],
     "builderPDOs": [
         {
-            "TOUNIQUENUMBER": "302816",
-            "TO": "Cesare Berardi",
-            "Relationship Type": "Officer",
-            "STATUS": "Active",
-            "PDO_CONTACT_INFO": "519-756-5434"
-        },
-        {
-            "TOUNIQUENUMBER": "302816",
-            "TO": "Cesare Berardi",
-            "Relationship Type": "Director",
-            "STATUS": "Active",
-            "PDO_CONTACT_INFO": "519-756-5434"
-        },
-        {
             "TOUNIQUENUMBER": "100156007",
             "TO": "Robert Berardi",
-            "Relationship Type": "Principal",
+            "Relationship_Type": "Officer",
             "STATUS": "Active",
             "PDO_CONTACT_INFO": "519-755-6205"
         },
         {
             "TOUNIQUENUMBER": "100156007",
             "TO": "Robert Berardi",
-            "Relationship Type": "Officer",
+            "Relationship_Type": "Principal",
+            "STATUS": "Active",
+            "PDO_CONTACT_INFO": "519-755-6205"
+        },
+        {
+            "TOUNIQUENUMBER": "100156007",
+            "TO": "Robert Berardi",
+            "Relationship_Type": "Director",
             "STATUS": "Active",
             "PDO_CONTACT_INFO": "519-755-6205"
         }

@@ -34,32 +34,32 @@
     ],
     "builderPDOs": [
         {
-            "TOUNIQUENUMBER": "308927",
-            "TO": "Carlo DiCarlo",
-            "Relationship Type": "Officer",
-            "STATUS": "Active",
-            "PDO_CONTACT_INFO": "905-664-9495"
-        },
-        {
-            "TOUNIQUENUMBER": "308927",
-            "TO": "Carlo DiCarlo",
-            "Relationship Type": "Director",
-            "STATUS": "Active",
-            "PDO_CONTACT_INFO": "905-664-9495"
-        },
-        {
             "TOUNIQUENUMBER": "12213244",
             "TO": "Giancarlo DiCarlo",
-            "Relationship Type": "Director",
+            "Relationship_Type": "Officer",
             "STATUS": "Active",
             "PDO_CONTACT_INFO": "905-681-0589"
         },
         {
             "TOUNIQUENUMBER": "12213244",
             "TO": "Giancarlo DiCarlo",
-            "Relationship Type": "Officer",
+            "Relationship_Type": "Director",
             "STATUS": "Active",
             "PDO_CONTACT_INFO": "905-681-0589"
+        },
+        {
+            "TOUNIQUENUMBER": "308927",
+            "TO": "Carlo DiCarlo",
+            "Relationship_Type": "Director",
+            "STATUS": "Active",
+            "PDO_CONTACT_INFO": "905-664-9495"
+        },
+        {
+            "TOUNIQUENUMBER": "308927",
+            "TO": "Carlo DiCarlo",
+            "Relationship_Type": "Officer",
+            "STATUS": "Active",
+            "PDO_CONTACT_INFO": "905-664-9495"
         }
     ],
     "builderConvictions": [],

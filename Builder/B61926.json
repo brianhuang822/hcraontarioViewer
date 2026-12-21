@@ -34,32 +34,32 @@
     ],
     "builderPDOs": [
         {
-            "TOUNIQUENUMBER": "600014096",
-            "TO": "Randy Loranger",
-            "Relationship Type": "Officer",
-            "STATUS": "Active",
-            "PDO_CONTACT_INFO": "707-927-7193"
-        },
-        {
-            "TOUNIQUENUMBER": "600014096",
-            "TO": "Randy Loranger",
-            "Relationship Type": "Director",
-            "STATUS": "Active",
-            "PDO_CONTACT_INFO": "707-927-7193"
-        },
-        {
             "TOUNIQUENUMBER": "600011576",
             "TO": "Daniel Eggert",
-            "Relationship Type": "Director",
+            "Relationship_Type": "Officer",
             "STATUS": "Active",
             "PDO_CONTACT_INFO": "780-884-5739"
         },
         {
             "TOUNIQUENUMBER": "600011576",
             "TO": "Daniel Eggert",
-            "Relationship Type": "Officer",
+            "Relationship_Type": "Director",
             "STATUS": "Active",
             "PDO_CONTACT_INFO": "780-884-5739"
+        },
+        {
+            "TOUNIQUENUMBER": "600014096",
+            "TO": "Randy Loranger",
+            "Relationship_Type": "Officer",
+            "STATUS": "Active",
+            "PDO_CONTACT_INFO": "707-927-7193"
+        },
+        {
+            "TOUNIQUENUMBER": "600014096",
+            "TO": "Randy Loranger",
+            "Relationship_Type": "Director",
+            "STATUS": "Active",
+            "PDO_CONTACT_INFO": "707-927-7193"
         }
     ],
     "builderConvictions": [],

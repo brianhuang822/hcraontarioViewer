@@ -34,32 +34,32 @@
     ],
     "builderPDOs": [
         {
-            "TOUNIQUENUMBER": "100632933",
-            "TO": "Stu Tessmer",
-            "Relationship Type": "Officer",
-            "STATUS": "Active",
-            "PDO_CONTACT_INFO": "519-801-1144"
-        },
-        {
-            "TOUNIQUENUMBER": "100632933",
-            "TO": "Stu Tessmer",
-            "Relationship Type": "Director",
-            "STATUS": "Active",
-            "PDO_CONTACT_INFO": "519-801-1144"
-        },
-        {
             "TOUNIQUENUMBER": "100204203",
             "TO": "Christopher D. Teahen",
-            "Relationship Type": "Director",
+            "Relationship_Type": "Officer",
             "STATUS": "Active",
             "PDO_CONTACT_INFO": "519-275-2557"
         },
         {
             "TOUNIQUENUMBER": "100204203",
             "TO": "Christopher D. Teahen",
-            "Relationship Type": "Officer",
+            "Relationship_Type": "Director",
             "STATUS": "Active",
             "PDO_CONTACT_INFO": "519-275-2557"
+        },
+        {
+            "TOUNIQUENUMBER": "100632933",
+            "TO": "Stu Tessmer",
+            "Relationship_Type": "Director",
+            "STATUS": "Active",
+            "PDO_CONTACT_INFO": "519-801-1144"
+        },
+        {
+            "TOUNIQUENUMBER": "100632933",
+            "TO": "Stu Tessmer",
+            "Relationship_Type": "Officer",
+            "STATUS": "Active",
+            "PDO_CONTACT_INFO": "519-801-1144"
         }
     ],
     "builderConvictions": [],

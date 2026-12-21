@@ -34,39 +34,39 @@
     ],
     "builderPDOs": [
         {
-            "TOUNIQUENUMBER": "100657495",
-            "TO": "Frank Vogel",
-            "Relationship Type": "Director",
-            "STATUS": "Active",
-            "PDO_CONTACT_INFO": "+31 65 028 7531"
-        },
-        {
-            "TOUNIQUENUMBER": "100657495",
-            "TO": "Frank Vogel",
-            "Relationship Type": "Officer",
-            "STATUS": "Active",
-            "PDO_CONTACT_INFO": "+31 65 028 7531"
-        },
-        {
             "TOUNIQUENUMBER": "100657500",
             "TO": "Edward Lea",
-            "Relationship Type": "Officer",
+            "Relationship_Type": "Director",
             "STATUS": "Active",
             "PDO_CONTACT_INFO": "705-721-6874"
         },
         {
             "TOUNIQUENUMBER": "100657500",
             "TO": "Edward Lea",
-            "Relationship Type": "Director",
+            "Relationship_Type": "Officer",
             "STATUS": "Active",
             "PDO_CONTACT_INFO": "705-721-6874"
         },
         {
             "TOUNIQUENUMBER": "12206354",
             "TO": "Tino Zarcone",
-            "Relationship Type": "Officer",
+            "Relationship_Type": "Officer",
             "STATUS": "Active",
             "PDO_CONTACT_INFO": "705-770-4322"
+        },
+        {
+            "TOUNIQUENUMBER": "100657495",
+            "TO": "Frank Vogel",
+            "Relationship_Type": "Director",
+            "STATUS": "Active",
+            "PDO_CONTACT_INFO": "31 65 028 7531"
+        },
+        {
+            "TOUNIQUENUMBER": "100657495",
+            "TO": "Frank Vogel",
+            "Relationship_Type": "Officer",
+            "STATUS": "Active",
+            "PDO_CONTACT_INFO": "31 65 028 7531"
         }
     ],
     "builderConvictions": [],

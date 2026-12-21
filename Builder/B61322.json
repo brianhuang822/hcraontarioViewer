@@ -34,32 +34,32 @@
     ],
     "builderPDOs": [
         {
-            "TOUNIQUENUMBER": "600010772",
-            "TO": "Timothy Kennedy",
-            "Relationship Type": "Officer",
-            "STATUS": "Active",
-            "PDO_CONTACT_INFO": "416-554-6627"
-        },
-        {
-            "TOUNIQUENUMBER": "600010772",
-            "TO": "Timothy Kennedy",
-            "Relationship Type": "Director",
-            "STATUS": "Active",
-            "PDO_CONTACT_INFO": "416-554-6627"
-        },
-        {
             "TOUNIQUENUMBER": "600005319",
             "TO": "William Kennedy",
-            "Relationship Type": "Officer",
+            "Relationship_Type": "Director",
             "STATUS": "Active",
             "PDO_CONTACT_INFO": "778-865-5552"
         },
         {
             "TOUNIQUENUMBER": "600005319",
             "TO": "William Kennedy",
-            "Relationship Type": "Director",
+            "Relationship_Type": "Officer",
             "STATUS": "Active",
             "PDO_CONTACT_INFO": "778-865-5552"
+        },
+        {
+            "TOUNIQUENUMBER": "600010772",
+            "TO": "Timothy Kennedy",
+            "Relationship_Type": "Director",
+            "STATUS": "Active",
+            "PDO_CONTACT_INFO": "416-554-6627"
+        },
+        {
+            "TOUNIQUENUMBER": "600010772",
+            "TO": "Timothy Kennedy",
+            "Relationship_Type": "Officer",
+            "STATUS": "Active",
+            "PDO_CONTACT_INFO": "416-554-6627"
         }
     ],
     "builderConvictions": [],

@@ -34,32 +34,32 @@
     ],
     "builderPDOs": [
         {
-            "TOUNIQUENUMBER": "600005878",
-            "TO": "Finley McEwen",
-            "Relationship Type": "Officer",
-            "STATUS": "Active",
-            "PDO_CONTACT_INFO": "416-628-9980"
-        },
-        {
-            "TOUNIQUENUMBER": "600005878",
-            "TO": "Finley McEwen",
-            "Relationship Type": "Director",
-            "STATUS": "Active",
-            "PDO_CONTACT_INFO": "416-628-9980"
-        },
-        {
             "TOUNIQUENUMBER": "344824",
             "TO": "Paul McArthur",
-            "Relationship Type": "Officer",
+            "Relationship_Type": "Director",
             "STATUS": "Active",
             "PDO_CONTACT_INFO": "416-821-3910"
         },
         {
             "TOUNIQUENUMBER": "344824",
             "TO": "Paul McArthur",
-            "Relationship Type": "Director",
+            "Relationship_Type": "Officer",
             "STATUS": "Active",
             "PDO_CONTACT_INFO": "416-821-3910"
+        },
+        {
+            "TOUNIQUENUMBER": "600005878",
+            "TO": "Finley McEwen",
+            "Relationship_Type": "Director",
+            "STATUS": "Active",
+            "PDO_CONTACT_INFO": "416-628-9980"
+        },
+        {
+            "TOUNIQUENUMBER": "600005878",
+            "TO": "Finley McEwen",
+            "Relationship_Type": "Officer",
+            "STATUS": "Active",
+            "PDO_CONTACT_INFO": "416-628-9980"
         }
     ],
     "builderConvictions": [],

@@ -34,32 +34,32 @@
     ],
     "builderPDOs": [
         {
-            "TOUNIQUENUMBER": "100643592",
-            "TO": "Simon Lowe",
-            "Relationship Type": "Officer",
-            "STATUS": "Active",
-            "PDO_CONTACT_INFO": "905-465-5079"
-        },
-        {
-            "TOUNIQUENUMBER": "100643592",
-            "TO": "Simon Lowe",
-            "Relationship Type": "Director",
-            "STATUS": "Active",
-            "PDO_CONTACT_INFO": "905-465-5079"
-        },
-        {
             "TOUNIQUENUMBER": "100505792",
             "TO": "Jordan Butler",
-            "Relationship Type": "Officer",
+            "Relationship_Type": "Director",
             "STATUS": "Active",
             "PDO_CONTACT_INFO": "416-564-6637"
         },
         {
             "TOUNIQUENUMBER": "100505792",
             "TO": "Jordan Butler",
-            "Relationship Type": "Director",
+            "Relationship_Type": "Officer",
             "STATUS": "Active",
             "PDO_CONTACT_INFO": "416-564-6637"
+        },
+        {
+            "TOUNIQUENUMBER": "100643592",
+            "TO": "Simon Lowe",
+            "Relationship_Type": "Director",
+            "STATUS": "Active",
+            "PDO_CONTACT_INFO": "905-465-5079"
+        },
+        {
+            "TOUNIQUENUMBER": "100643592",
+            "TO": "Simon Lowe",
+            "Relationship_Type": "Officer",
+            "STATUS": "Active",
+            "PDO_CONTACT_INFO": "905-465-5079"
         }
     ],
     "builderConvictions": [],

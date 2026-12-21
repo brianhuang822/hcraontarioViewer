@@ -34,32 +34,32 @@
     ],
     "builderPDOs": [
         {
-            "TOUNIQUENUMBER": "328103",
-            "TO": "Karl Reyneveld",
-            "Relationship Type": "Director",
-            "STATUS": "Active",
-            "PDO_CONTACT_INFO": "519-535-1727"
-        },
-        {
-            "TOUNIQUENUMBER": "328103",
-            "TO": "Karl Reyneveld",
-            "Relationship Type": "Officer",
-            "STATUS": "Active",
-            "PDO_CONTACT_INFO": "519-535-1727"
-        },
-        {
             "TOUNIQUENUMBER": "340054",
             "TO": "Patricia Reyneveld",
-            "Relationship Type": "Officer",
+            "Relationship_Type": "Director",
             "STATUS": "Active",
             "PDO_CONTACT_INFO": null
         },
         {
             "TOUNIQUENUMBER": "340054",
             "TO": "Patricia Reyneveld",
-            "Relationship Type": "Director",
+            "Relationship_Type": "Officer",
             "STATUS": "Active",
             "PDO_CONTACT_INFO": null
+        },
+        {
+            "TOUNIQUENUMBER": "328103",
+            "TO": "Karl Reyneveld",
+            "Relationship_Type": "Director",
+            "STATUS": "Active",
+            "PDO_CONTACT_INFO": "519-535-1727"
+        },
+        {
+            "TOUNIQUENUMBER": "328103",
+            "TO": "Karl Reyneveld",
+            "Relationship_Type": "Officer",
+            "STATUS": "Active",
+            "PDO_CONTACT_INFO": "519-535-1727"
         }
     ],
     "builderConvictions": [],

@@ -34,25 +34,25 @@
     ],
     "builderPDOs": [
         {
-            "TOUNIQUENUMBER": "12252345",
-            "TO": "David Reid",
-            "Relationship Type": "Director",
-            "STATUS": "Active",
-            "PDO_CONTACT_INFO": "519-897-1241"
-        },
-        {
-            "TOUNIQUENUMBER": "12252345",
-            "TO": "David Reid",
-            "Relationship Type": "Officer",
-            "STATUS": "Active",
-            "PDO_CONTACT_INFO": "519-897-1241"
-        },
-        {
             "TOUNIQUENUMBER": "12377396",
             "TO": "Lisa Reid",
-            "Relationship Type": "Officer",
+            "Relationship_Type": "Officer",
             "STATUS": "Active",
             "PDO_CONTACT_INFO": "519-897-6978"
+        },
+        {
+            "TOUNIQUENUMBER": "12252345",
+            "TO": "David Reid",
+            "Relationship_Type": "Officer",
+            "STATUS": "Active",
+            "PDO_CONTACT_INFO": "519-897-1241"
+        },
+        {
+            "TOUNIQUENUMBER": "12252345",
+            "TO": "David Reid",
+            "Relationship_Type": "Director",
+            "STATUS": "Active",
+            "PDO_CONTACT_INFO": "519-897-1241"
         }
     ],
     "builderConvictions": [],

@@ -34,46 +34,39 @@
     ],
     "builderPDOs": [
         {
-            "TOUNIQUENUMBER": "12267245",
-            "TO": "Lynn Checchia",
-            "Relationship Type": "Principal",
-            "STATUS": "Active",
-            "PDO_CONTACT_INFO": "905-818-0063"
-        },
-        {
-            "TOUNIQUENUMBER": "12267245",
-            "TO": "Lynn Checchia",
-            "Relationship Type": "Director",
-            "STATUS": "Active",
-            "PDO_CONTACT_INFO": "905-818-0063"
-        },
-        {
-            "TOUNIQUENUMBER": "12267245",
-            "TO": "Lynn Checchia",
-            "Relationship Type": "Officer",
-            "STATUS": "Active",
-            "PDO_CONTACT_INFO": "905-818-0063"
-        },
-        {
             "TOUNIQUENUMBER": "12257892",
             "TO": "John Checchia",
-            "Relationship Type": "Principal",
+            "Relationship_Type": "Principal",
             "STATUS": "Active",
             "PDO_CONTACT_INFO": "905-981-7096"
         },
         {
             "TOUNIQUENUMBER": "12257892",
             "TO": "John Checchia",
-            "Relationship Type": "Director",
+            "Relationship_Type": "Officer",
             "STATUS": "Active",
             "PDO_CONTACT_INFO": "905-981-7096"
         },
         {
             "TOUNIQUENUMBER": "12257892",
             "TO": "John Checchia",
-            "Relationship Type": "Officer",
+            "Relationship_Type": "Director",
             "STATUS": "Active",
             "PDO_CONTACT_INFO": "905-981-7096"
+        },
+        {
+            "TOUNIQUENUMBER": "12267245",
+            "TO": "Lynn Checchia",
+            "Relationship_Type": "Officer",
+            "STATUS": "Active",
+            "PDO_CONTACT_INFO": "905-818-0063"
+        },
+        {
+            "TOUNIQUENUMBER": "12267245",
+            "TO": "Lynn Checchia",
+            "Relationship_Type": "Principal",
+            "STATUS": "Active",
+            "PDO_CONTACT_INFO": "905-818-0063"
         }
     ],
     "builderConvictions": [],

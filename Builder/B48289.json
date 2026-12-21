@@ -34,32 +34,32 @@
     ],
     "builderPDOs": [
         {
-            "TOUNIQUENUMBER": "100642000",
-            "TO": "John Dooling",
-            "Relationship Type": "Director",
-            "STATUS": "Active",
-            "PDO_CONTACT_INFO": "604-688-9460"
-        },
-        {
-            "TOUNIQUENUMBER": "100642000",
-            "TO": "John Dooling",
-            "Relationship Type": "Officer",
-            "STATUS": "Active",
-            "PDO_CONTACT_INFO": "604-688-9460"
-        },
-        {
             "TOUNIQUENUMBER": "600012913",
             "TO": "Matthew Czech",
-            "Relationship Type": "Director",
+            "Relationship_Type": "Director",
             "STATUS": "Active",
             "PDO_CONTACT_INFO": "604-602-3706"
         },
         {
             "TOUNIQUENUMBER": "600012913",
             "TO": "Matthew Czech",
-            "Relationship Type": "Officer",
+            "Relationship_Type": "Officer",
             "STATUS": "Active",
             "PDO_CONTACT_INFO": "604-602-3706"
+        },
+        {
+            "TOUNIQUENUMBER": "100642000",
+            "TO": "John Dooling",
+            "Relationship_Type": "Officer",
+            "STATUS": "Active",
+            "PDO_CONTACT_INFO": "604-688-9460"
+        },
+        {
+            "TOUNIQUENUMBER": "100642000",
+            "TO": "John Dooling",
+            "Relationship_Type": "Director",
+            "STATUS": "Active",
+            "PDO_CONTACT_INFO": "604-688-9460"
         }
     ],
     "builderConvictions": [],

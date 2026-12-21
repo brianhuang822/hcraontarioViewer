@@ -34,37 +34,37 @@
     ],
     "builderPDOs": [
         {
-            "TOUNIQUENUMBER": "600006559",
-            "TO": "George Brancato",
-            "Relationship Type": "Officer",
-            "STATUS": "Active",
-            "PDO_CONTACT_INFO": "613-298-0037"
-        },
-        {
             "TOUNIQUENUMBER": "600006664",
             "TO": "Douglas McCausland",
-            "Relationship Type": "Officer",
+            "Relationship_Type": "Officer",
             "STATUS": "Active",
             "PDO_CONTACT_INFO": "613-794-1777"
         },
         {
+            "TOUNIQUENUMBER": "600006559",
+            "TO": "George Brancato",
+            "Relationship_Type": "Officer",
+            "STATUS": "Active",
+            "PDO_CONTACT_INFO": "613-298-0037"
+        },
+        {
             "TOUNIQUENUMBER": "340408",
             "TO": "Lindsay Nicol",
-            "Relationship Type": "Director",
+            "Relationship_Type": "Officer",
             "STATUS": "Active",
             "PDO_CONTACT_INFO": "613-729-5004"
         },
         {
             "TOUNIQUENUMBER": "340408",
             "TO": "Lindsay Nicol",
-            "Relationship Type": "Officer",
+            "Relationship_Type": "Director",
             "STATUS": "Active",
             "PDO_CONTACT_INFO": "613-729-5004"
         },
         {
             "TOUNIQUENUMBER": "340408",
             "TO": "Lindsay Nicol",
-            "Relationship Type": "Principal",
+            "Relationship_Type": "Principal",
             "STATUS": "Active",
             "PDO_CONTACT_INFO": "613-729-5004"
         }

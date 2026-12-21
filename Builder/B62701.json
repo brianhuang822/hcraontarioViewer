@@ -34,32 +34,32 @@
     ],
     "builderPDOs": [
         {
-            "TOUNIQUENUMBER": "600015997",
-            "TO": "Alvaro Rodriguez",
-            "Relationship Type": "Principal",
-            "STATUS": "Active",
-            "PDO_CONTACT_INFO": "647-205-4602"
-        },
-        {
-            "TOUNIQUENUMBER": "600015997",
-            "TO": "Alvaro Rodriguez",
-            "Relationship Type": "Director",
-            "STATUS": "Active",
-            "PDO_CONTACT_INFO": "647-205-4602"
-        },
-        {
             "TOUNIQUENUMBER": "600015890",
             "TO": "Joshua Oladehinde",
-            "Relationship Type": "Director",
+            "Relationship_Type": "Principal",
             "STATUS": "Active",
             "PDO_CONTACT_INFO": "647-857-9225"
         },
         {
             "TOUNIQUENUMBER": "600015890",
             "TO": "Joshua Oladehinde",
-            "Relationship Type": "Principal",
+            "Relationship_Type": "Director",
             "STATUS": "Active",
             "PDO_CONTACT_INFO": "647-857-9225"
+        },
+        {
+            "TOUNIQUENUMBER": "600015997",
+            "TO": "Alvaro Rodriguez",
+            "Relationship_Type": "Principal",
+            "STATUS": "Active",
+            "PDO_CONTACT_INFO": "647-205-4602"
+        },
+        {
+            "TOUNIQUENUMBER": "600015997",
+            "TO": "Alvaro Rodriguez",
+            "Relationship_Type": "Director",
+            "STATUS": "Active",
+            "PDO_CONTACT_INFO": "647-205-4602"
         }
     ],
     "builderConvictions": [],

@@ -34,32 +34,32 @@
     ],
     "builderPDOs": [
         {
-            "TOUNIQUENUMBER": "12508065",
-            "TO": "Daniel Booy",
-            "Relationship Type": "Director",
-            "STATUS": "Active",
-            "PDO_CONTACT_INFO": "519-384-2579"
-        },
-        {
-            "TOUNIQUENUMBER": "12508065",
-            "TO": "Daniel Booy",
-            "Relationship Type": "Officer",
-            "STATUS": "Active",
-            "PDO_CONTACT_INFO": "519-384-2579"
-        },
-        {
             "TOUNIQUENUMBER": "100425121",
             "TO": "Michael Kennedy",
-            "Relationship Type": "Officer",
+            "Relationship_Type": "Officer",
             "STATUS": "Active",
             "PDO_CONTACT_INFO": "519-521-2101"
         },
         {
             "TOUNIQUENUMBER": "100425121",
             "TO": "Michael Kennedy",
-            "Relationship Type": "Director",
+            "Relationship_Type": "Director",
             "STATUS": "Active",
             "PDO_CONTACT_INFO": "519-521-2101"
+        },
+        {
+            "TOUNIQUENUMBER": "12508065",
+            "TO": "Daniel Booy",
+            "Relationship_Type": "Officer",
+            "STATUS": "Active",
+            "PDO_CONTACT_INFO": "519-384-2579"
+        },
+        {
+            "TOUNIQUENUMBER": "12508065",
+            "TO": "Daniel Booy",
+            "Relationship_Type": "Director",
+            "STATUS": "Active",
+            "PDO_CONTACT_INFO": "519-384-2579"
         }
     ],
     "builderConvictions": [],
