@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47774",
+            "Account_Number": "B47774",
             "Umbrella": "Sterling Group",
-            "Umbrella ID": "12550417",
-            "VB_NAME": "Sterling Homes (Westbury Rd) Inc.",
+            "Umbrella_ID": "12550417",
+            "VB_Name": "Sterling Homes (Westbury Rd) Inc.",
             "OPERATINGNAME": null,
             "CITY": "Concord",
-            "HCRA_INITIALLICENSEDATE": "2019-07-29",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-07-29 04:00:00.000 +0000",
-            "Expiry Date": "2024-07-30",
+            "HCRA_INITIALLICENSEDATE": "2019-07-29 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2026-07-30T05:00:10.000Z",
+            "Expiry_Date": "2026-07-30 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "20 Rivermede Road",
             "TELEPHONE": "905-669-8399",
@@ -18,13 +18,13 @@
             "WEBSITEURL": "http://www.sterlinggroupcorp.com",
             "EMAIL": "pfederico@sterlinggroupcorp.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 74,
+            "SUMM_FREEHOLD": 79,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 74,
-            "SUMM_CC": 0,
+            "SUMM_TOTAL": 79,
+            "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -100,5 +100,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

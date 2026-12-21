@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44240",
+            "Account_Number": "B44240",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Peris Construction Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Peris Construction Inc.",
             "OPERATINGNAME": null,
             "CITY": "Rockland",
-            "HCRA_INITIALLICENSEDATE": "2015-02-04",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2024-01-10 14:53:23.000 +0000",
-            "Expiry Date": "2025-02-05",
+            "HCRA_INITIALLICENSEDATE": "2015-02-04 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2025-02-05T06:00:25.000Z",
+            "Expiry_Date": "2025-02-05 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "445 Sterling Avenue",
             "TELEPHONE": "819-923-6910",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "http://perisconstruction.com",
             "EMAIL": "c.peris@bell.net",
             "ACCOUNTNUMBER": "B44240",
-            "Total Outstanding Amount": 125925.29,
+            "Total_Outstanding_Amount": 0,
             "TAB": 0,
-            "BREACH": 125925.29,
+            "BREACH": 0,
             "SUMM_FREEHOLD": 6,
             "SUMM_CONDO": 0,
             "SUMM_TOTAL": 6,
-            "SUMM_CC": 7,
-            "SUMM_MINOR": 5,
-            "SUMM_MINOR_AMT": 108724.46,
+            "SUMM_CC": 8,
+            "SUMM_MINOR": 4,
+            "SUMM_MINOR_AMT": 264712.27,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 108724.46
+            "SUMM_TOTAL_CLAIMS": 264712.27
         }
     ],
     "builderPDOs": [
@@ -71,5 +71,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

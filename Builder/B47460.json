@@ -1,24 +1,24 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47460",
+            "Account_Number": "B47460",
             "Umbrella": "Context",
-            "Umbrella ID": "11848069",
-            "VB_NAME": "New Lawrence Heights 2 Inc.",
+            "Umbrella_ID": "11848069",
+            "VB_Name": "New Lawrence Heights 2 Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2019-03-01",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2024-01-10 21:03:11.000 +0000",
-            "Expiry Date": "2025-03-02",
+            "HCRA_INITIALLICENSEDATE": "2019-03-01 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2026-03-02T06:00:38.000Z",
+            "Expiry_Date": "2026-03-02 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
-            "ADDRESS": "229 Yonge Street",
+            "ADDRESS": "46 Sherbourne Street",
             "TELEPHONE": "416-863-0202",
             "FAX": "416-863-9696",
             "WEBSITEURL": "www.context.ca",
             "EMAIL": "mail@context.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -340,15 +340,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The New Lawrence Heights",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The New Lawrence Heights",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 1-87 Bredonhill Crt. ",
-            "# of Units": 18,
-            "# of Terminations": null,
+            "Address": "88 Turtle Island",
+            "#_of_Units": 18,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2024-07-04 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

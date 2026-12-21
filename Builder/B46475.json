@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46475",
+            "Account_Number": "B46475",
             "Umbrella": "Times Group",
-            "Umbrella ID": "11737292",
-            "VB_NAME": "Times 4502 Inc.",
+            "Umbrella_ID": "11737292",
+            "VB_Name": "Times 4502 Inc.",
             "OPERATINGNAME": null,
             "CITY": "Markham",
-            "HCRA_INITIALLICENSEDATE": "2017-09-25",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-20 17:58:59.000 +0000",
-            "Expiry Date": "2024-07-11",
+            "HCRA_INITIALLICENSEDATE": "2017-09-25 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2024-07-11T05:00:03.000Z",
+            "Expiry_Date": "2024-07-11 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "3985 Highway 7 East, Suite 202",
             "TELEPHONE": "905-940-6286",
@@ -18,13 +18,13 @@
             "WEBSITEURL": "https://www.timesgroupcorp.com",
             "EMAIL": "emily@timesgroupcorp.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 768,
             "SUMM_TOTAL": 768,
-            "SUMM_CC": 0,
+            "SUMM_CC": 2,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -426,15 +426,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Pavilia Towers",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Pavilia Towers",
+            "Project_Status": "Completed",
             "Location": "MARKHAM",
-            "Address": "  12 And 38 Gandhi Lane ",
-            "# of Units": 768,
-            "# of Terminations": null,
+            "Address": "Gandhi Lane",
+            "#_of_Units": 768,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2023-10-10 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

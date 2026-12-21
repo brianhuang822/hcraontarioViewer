@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47213",
+            "Account_Number": "B47213",
             "Umbrella": "Crown Communities",
-            "Umbrella ID": "12550953",
-            "VB_NAME": "Sheppard & Faywood Developments Inc.",
+            "Umbrella_ID": "12550953",
+            "VB_Name": "Sheppard & Faywood Developments Inc.",
             "OPERATINGNAME": null,
             "CITY": "King City",
-            "HCRA_INITIALLICENSEDATE": "2018-11-16",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-28 19:31:05.000 +0000",
-            "Expiry Date": "2024-11-17",
+            "HCRA_INITIALLICENSEDATE": "2018-11-16 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2026-11-17T06:00:30.000Z",
+            "Expiry_Date": "2026-11-17 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "7 Country Club Drive",
             "TELEPHONE": "416-347-1882",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.thecrowncommunities.com",
             "EMAIL": "may@thecrowncommunities.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 78,
-            "SUMM_TOTAL": 78,
+            "SUMM_CONDO": 153,
+            "SUMM_TOTAL": 153,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -110,15 +110,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Greenwich Village",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Greenwich Village",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 847 ... Sheppard Ave. W. ",
-            "# of Units": 153,
-            "# of Terminations": null,
+            "Address": "Sheppard Ave. W.",
+            "#_of_Units": 153,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2024-04-04 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

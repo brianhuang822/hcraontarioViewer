@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60841",
+            "Account_Number": "B60841",
             "Umbrella": "DAND Developments",
-            "Umbrella ID": "500001038",
-            "VB_NAME": "2823251 Ontario Inc.",
+            "Umbrella_ID": "500001038",
+            "VB_Name": "2823251 Ontario Ltd.",
             "OPERATINGNAME": null,
             "CITY": "Orillia",
-            "HCRA_INITIALLICENSEDATE": "2021-12-09",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-10-18 16:17:36.000 +0000",
-            "Expiry Date": "2024-12-10",
+            "HCRA_INITIALLICENSEDATE": "2021-12-09 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2025-12-10T06:00:19.000Z",
+            "Expiry_Date": "2025-12-10 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "366 Tallwood Drive",
             "TELEPHONE": "416-276-2805",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "https://www.dandconstruction.ca",
             "EMAIL": "davidchalmers@rogers.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": null,
-            "SUMM_CONDO": null,
-            "SUMM_TOTAL": null,
-            "SUMM_CC": null,
-            "SUMM_MINOR": null,
-            "SUMM_MINOR_AMT": null,
-            "SUMM_MAJOR": null,
-            "SUMM_MAJOR_AMT": null,
-            "SUMM_TOTAL_CLAIMS": null
+            "SUMM_FREEHOLD": 1,
+            "SUMM_CONDO": 0,
+            "SUMM_TOTAL": 1,
+            "SUMM_CC": 0,
+            "SUMM_MINOR": 0,
+            "SUMM_MINOR_AMT": 0,
+            "SUMM_MAJOR": 0,
+            "SUMM_MAJOR_AMT": 0,
+            "SUMM_TOTAL_CLAIMS": 0
         }
     ],
     "builderPDOs": [
@@ -90,5 +90,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47553",
+            "Account_Number": "B47553",
             "Umbrella": "New Horizon Homes",
-            "Umbrella ID": "12260953",
-            "VB_NAME": "NHDG (Utopia) Inc.",
+            "Umbrella_ID": "12260953",
+            "VB_Name": "NHDG (Utopia) Inc.",
             "OPERATINGNAME": null,
             "CITY": "Burlington",
-            "HCRA_INITIALLICENSEDATE": "2020-02-28",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-03-10 19:36:05.000 +0000",
-            "Expiry Date": "2024-02-29",
+            "HCRA_INITIALLICENSEDATE": "2020-02-28 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2024-02-29T06:00:07.000Z",
+            "Expiry_Date": "2024-02-29 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "3170 Harvester Road",
             "TELEPHONE": "905-777-0000",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "nhdg.ca",
             "EMAIL": "daisy@nhdg.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -422,15 +422,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Utopia",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Utopia",
+            "Project_Status": "Completed",
             "Location": "BEAMSVILLE",
-            "Address": " 5055 Greenlane Rd. ",
-            "# of Units": 276,
-            "# of Terminations": null,
+            "Address": "5055 Greenlane Rd.",
+            "#_of_Units": 276,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-09-09"
+            "Last_Status_Update": "2022-09-09 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

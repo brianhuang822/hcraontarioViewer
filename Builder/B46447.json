@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46447",
+            "Account_Number": "B46447",
             "Umbrella": "Valery Homes",
-            "Umbrella ID": "11690512",
-            "VB_NAME": "Valstar Homes (Oakville Sixth Line) Inc.",
+            "Umbrella_ID": "11690512",
+            "VB_Name": "Valstar Homes (Oakville Sixth Line) Inc.",
             "OPERATINGNAME": null,
             "CITY": "Hamilton",
-            "HCRA_INITIALLICENSEDATE": "2017-08-17",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-15 23:17:44.000 +0000",
-            "Expiry Date": "2024-08-02",
+            "HCRA_INITIALLICENSEDATE": "2017-08-17 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2026-08-02T05:00:42.000Z",
+            "Expiry_Date": "2026-08-02 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "2140 King Street East",
             "TELEPHONE": "905-547-5056",
             "FAX": "905 547 5083",
             "WEBSITEURL": "www.valeryhomes.com",
             "EMAIL": "ron@valeryhomes.com",
-            "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
-            "TAB": null,
-            "BREACH": null,
+            "ACCOUNTNUMBER": "B46447",
+            "Total_Outstanding_Amount": 0,
+            "TAB": 0,
+            "BREACH": 0,
             "SUMM_FREEHOLD": 98,
             "SUMM_CONDO": 0,
             "SUMM_TOTAL": 98,
             "SUMM_CC": 1,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 11873.43,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 11873.43
         }
     ],
     "builderPDOs": [
@@ -270,5 +270,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

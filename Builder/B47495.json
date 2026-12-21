@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47495",
+            "Account_Number": "B47495",
             "Umbrella": "Crystal Homes",
-            "Umbrella ID": "11345",
-            "VB_NAME": "Crystal Homes (Deerpath) Corporation",
+            "Umbrella_ID": "11345",
+            "VB_Name": "Crystal Homes (Deerpath) Corporation",
             "OPERATINGNAME": "Crystal Homes (Deerpath) Corporation",
             "CITY": "Burlington",
-            "HCRA_INITIALLICENSEDATE": "2019-03-18",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-11-01 18:58:50.000 +0000",
-            "Expiry Date": "2024-03-19",
+            "HCRA_INITIALLICENSEDATE": "2019-03-18 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2024-10-29T22:10:36.000Z",
+            "Expiry_Date": "2024-03-19 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "2031 James Street",
             "TELEPHONE": "289-337-3486",
@@ -18,7 +18,7 @@
             "WEBSITEURL": null,
             "EMAIL": "wendyxue@crystalhomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 56,
@@ -228,15 +228,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "164 and 168 Deerpath Drive",
-            "Project Status": null,
+            "Condo_Project_Name": "164 and 168 Deerpath Drive",
+            "Project_Status": "Pending",
             "Location": "GUELPH",
-            "Address": " 164 Deerpath Drive ",
-            "# of Units": 57,
-            "# of Terminations": null,
+            "Address": "164 Deerpath Drive",
+            "#_of_Units": 57,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

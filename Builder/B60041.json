@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60041",
+            "Account_Number": "B60041",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Das Custom Homes Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Das Custom Homes Inc.",
             "OPERATINGNAME": "Das Custom Homes",
             "CITY": "Oakville",
-            "HCRA_INITIALLICENSEDATE": "2021-06-01",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-26 17:49:52.000 +0000",
-            "Expiry Date": "2024-06-02",
+            "HCRA_INITIALLICENSEDATE": "2021-06-01 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2026-10-22T14:28:49.000Z",
+            "Expiry_Date": "2026-06-02 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "3154 Hines Drive",
             "TELEPHONE": "437-219-4313",
             "FAX": null,
             "WEBSITEURL": null,
             "EMAIL": "dascustomhomes@gmail.com",
-            "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
-            "TAB": null,
-            "BREACH": null,
-            "SUMM_FREEHOLD": 0,
+            "ACCOUNTNUMBER": "B60041",
+            "Total_Outstanding_Amount": 130640.91,
+            "TAB": 0,
+            "BREACH": 130640.91,
+            "SUMM_FREEHOLD": 4,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_TOTAL": 4,
+            "SUMM_CC": 2,
+            "SUMM_MINOR": 2,
+            "SUMM_MINOR_AMT": 111706.63,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 111706.63
         }
     ],
     "builderPDOs": [
@@ -92,5 +92,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

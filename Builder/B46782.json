@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46782",
+            "Account_Number": "B46782",
             "Umbrella": "Sierra Homes",
-            "Umbrella ID": "12001595",
-            "VB_NAME": "492 Eglinton Avenue East Ltd.",
+            "Umbrella_ID": "12001595",
+            "VB_Name": "492 Eglinton Avenue East Ltd.",
             "OPERATINGNAME": "492 Eglinton Avenue East Ltd.",
             "CITY": "North York",
-            "HCRA_INITIALLICENSEDATE": "2018-04-18",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-18 14:58:20.000 +0000",
-            "Expiry Date": "2024-04-19",
+            "HCRA_INITIALLICENSEDATE": "2018-04-18 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2026-04-19T05:00:28.000Z",
+            "Expiry_Date": "2026-04-19 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1090 Don Mills Road",
             "TELEPHONE": "416-642-0032",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.sierra.ca",
             "EMAIL": "leigh@sierra.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -199,15 +199,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Cardiff",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Cardiff",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 492 Eglinton Avenue ",
-            "# of Units": 92,
-            "# of Terminations": null,
+            "Address": "1 Cardiff Road / Eglinton Ave East",
+            "#_of_Units": 92,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-12-22"
+            "Last_Status_Update": "2022-12-22 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

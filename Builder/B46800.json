@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46800",
+            "Account_Number": "B46800",
             "Umbrella": "Wycliffe Management Services",
-            "Umbrella ID": "3497",
-            "VB_NAME": "Wycliffe Clark Limited",
+            "Umbrella_ID": "3497",
+            "VB_Name": "Wycliffe Clark Limited",
             "OPERATINGNAME": null,
             "CITY": "Thornhill",
-            "HCRA_INITIALLICENSEDATE": "2018-05-23",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-23 16:56:38.000 +0000",
-            "Expiry Date": "2024-05-24",
+            "HCRA_INITIALLICENSEDATE": "2018-05-23 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2025-06-26T13:27:37.000Z",
+            "Expiry_Date": "2024-05-24 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "34 Doncaster Avenue",
             "TELEPHONE": "905-881-3040",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.wycliffehomes.com",
             "EMAIL": "dart@wycliffehomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 79,
@@ -393,15 +393,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Wycliffe the Promenade",
-            "Project Status": null,
+            "Condo_Project_Name": "Wycliffe the Promenade",
+            "Project_Status": "Pending",
             "Location": "THORNHILL",
             "Address": "Bathurst St. And Clark",
-            "# of Units": 82,
-            "# of Terminations": null,
+            "#_of_Units": 82,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

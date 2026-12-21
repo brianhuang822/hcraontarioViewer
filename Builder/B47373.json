@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47373",
+            "Account_Number": "B47373",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Inmino Longbranch Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Inmino Longbranch Inc.",
             "OPERATINGNAME": null,
             "CITY": "North York",
-            "HCRA_INITIALLICENSEDATE": "2019-03-15",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-11 14:50:44.000 +0000",
-            "Expiry Date": "2024-03-16",
+            "HCRA_INITIALLICENSEDATE": "2019-03-15 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2024-03-16T05:00:12.000Z",
+            "Expiry_Date": "2024-03-16 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "908-505 Consumers Road",
             "TELEPHONE": "647-352-2286",
@@ -18,18 +18,18 @@
             "WEBSITEURL": " ",
             "EMAIL": "ryddey.jia@inmino.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 28,
             "SUMM_TOTAL": 28,
             "SUMM_CC": 9,
-            "SUMM_MINOR": 1,
-            "SUMM_MINOR_AMT": 18586.05,
+            "SUMM_MINOR": 4,
+            "SUMM_MINOR_AMT": 32395.2,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 18586.05
+            "SUMM_TOTAL_CLAIMS": 32395.2
         }
     ],
     "builderPDOs": [
@@ -79,15 +79,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "LONGHAVEN TOWNS",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "LONGHAVEN TOWNS",
+            "Project_Status": "Completed",
             "Location": "ETOBICOKE",
-            "Address": " 28 Marina Ave. ",
-            "# of Units": 28,
-            "# of Terminations": null,
+            "Address": "28 Marina Ave.",
+            "#_of_Units": 28,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-07-12"
+            "Last_Status_Update": "2022-07-12 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

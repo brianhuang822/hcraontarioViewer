@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46482",
+            "Account_Number": "B46482",
             "Umbrella": "Geranium Homes",
-            "Umbrella ID": "1484",
-            "VB_NAME": "Altona Home Construction Inc.",
+            "Umbrella_ID": "1484",
+            "VB_Name": "Altona Home Construction Inc.",
             "OPERATINGNAME": null,
             "CITY": "Markham",
-            "HCRA_INITIALLICENSEDATE": "2020-03-16",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-03-22 17:16:02.000 +0000",
-            "Expiry Date": "2024-03-17",
+            "HCRA_INITIALLICENSEDATE": "2020-03-16 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2024-03-17T05:00:16.000Z",
+            "Expiry_Date": "2024-03-17 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "3190 Steeles Avenue East",
             "TELEPHONE": "905-477-1177",
@@ -18,7 +18,7 @@
             "WEBSITEURL": null,
             "EMAIL": "rachelg@geranium.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 22,
@@ -894,15 +894,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Asprey Towns",
-            "Project Status": null,
+            "Condo_Project_Name": "Asprey Towns",
+            "Project_Status": "Pending",
             "Location": "PICKERING",
             "Address": "Altona Rd. And Twyn Rivers Dr.",
-            "# of Units": 22,
-            "# of Terminations": null,
+            "#_of_Units": 22,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

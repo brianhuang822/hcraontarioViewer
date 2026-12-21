@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B61398",
+            "Account_Number": "B61398",
             "Umbrella": "Metropia",
-            "Umbrella ID": "12545204",
-            "VB_NAME": "YSC Development Corp.",
+            "Umbrella_ID": "12545204",
+            "VB_Name": "YSC Development Corp.",
             "OPERATINGNAME": "YSC Development Corp.",
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2022-08-18",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-20 04:14:04.000 +0000",
-            "Expiry Date": "2024-08-19",
+            "HCRA_INITIALLICENSEDATE": "2022-08-18 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2026-04-21T21:32:21.000Z",
+            "Expiry_Date": "2025-08-19 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "2300 Yonge Street",
             "TELEPHONE": "416-486-4242",
@@ -18,7 +18,7 @@
             "WEBSITEURL": null,
             "EMAIL": "si@metropia.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -194,15 +194,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Hill",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Hill",
+            "Project_Status": "Cancelled",
             "Location": "TORONTO",
-            "Address": " 1406-1428 Yonge Street ",
-            "# of Units": 580,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Address": "1406-1428 Yonge Street",
+            "#_of_Units": 580,
+            "#_of_Terminations": 33,
+            "HCRA_CANCELLATIONREASON": "Sales threshold not met;Other",
+            "Last_Status_Update": "2024-12-11 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

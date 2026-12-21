@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47388",
-            "Umbrella": "Collecdev",
-            "Umbrella ID": "12549943",
-            "VB_NAME": "Collecdev (Tippett) LP by its General Partner Collecdev (Tippett) GP Inc.",
+            "Account_Number": "B47388",
+            "Umbrella": "Collecdev Markee",
+            "Umbrella_ID": "12549943",
+            "VB_Name": "Collecdev (Tippett) LP by its General Partner Collecdev (Tippett) GP Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2019-03-26",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-21 19:51:15.000 +0000",
-            "Expiry Date": "2024-03-27",
+            "HCRA_INITIALLICENSEDATE": "2019-03-26 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2025-03-27T05:00:05.000Z",
+            "Expiry_Date": "2025-03-27 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "365 Bloor Street East",
             "TELEPHONE": "416-640-6000",
@@ -18,13 +18,13 @@
             "WEBSITEURL": "www.collecdev.com",
             "EMAIL": "home@collecdev.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 338,
-            "SUMM_TOTAL": 338,
-            "SUMM_CC": 0,
+            "SUMM_CONDO": 340,
+            "SUMM_TOTAL": 340,
+            "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -155,15 +155,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Tretti",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Tretti",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 30 Tippett Rd. ",
-            "# of Units": 340,
-            "# of Terminations": null,
+            "Address": "30 Tretti Way",
+            "#_of_Units": 340,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2023-09-05 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

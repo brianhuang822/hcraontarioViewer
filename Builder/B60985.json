@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60985",
+            "Account_Number": "B60985",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Strawberry Fields Residences (Chacon) Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Strawberry Fields Residences (Chacon) Inc.",
             "OPERATINGNAME": "Strawberry Fields Residences (Chacon) Inc.",
             "CITY": "Brampton",
-            "HCRA_INITIALLICENSEDATE": "2022-03-02",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-03-22 18:11:19.000 +0000",
-            "Expiry Date": "2024-03-03",
+            "HCRA_INITIALLICENSEDATE": "2022-03-02 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2025-03-03T06:00:50.000Z",
+            "Expiry_Date": "2025-03-03 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "25 Sun Pac Boulevard",
             "TELEPHONE": "905-789-7800",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "https://www.chacondevelopments.com",
             "EMAIL": "info@chacondevelopments.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -72,15 +72,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Strawberry Fields Residences",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Strawberry Fields Residences",
+            "Project_Status": "In Progress",
             "Location": "CALEDON",
-            "Address": " 12530 Kennedy Road ",
-            "# of Units": 158,
-            "# of Terminations": null,
+            "Address": "12530 Kennedy Road",
+            "#_of_Units": 158,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

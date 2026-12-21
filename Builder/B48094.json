@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48094",
+            "Account_Number": "B48094",
             "Umbrella": "Sunfield Homes",
-            "Umbrella ID": "3491",
-            "VB_NAME": "Sunfield Investments (McMurchy) Inc.",
+            "Umbrella_ID": "3491",
+            "VB_Name": "Sunfield Investments (McMurchy) Inc.",
             "OPERATINGNAME": null,
             "CITY": "Woodbridge",
-            "HCRA_INITIALLICENSEDATE": "2020-11-30",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-10-13 15:20:54.000 +0000",
-            "Expiry Date": "2024-12-01",
+            "HCRA_INITIALLICENSEDATE": "2020-11-30 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2026-12-01T06:00:33.000Z",
+            "Expiry_Date": "2026-12-01 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "120 Whitmore Road",
             "TELEPHONE": "905-851-2424",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.sunfieldhomes.com",
             "EMAIL": "rina@sunfieldhomes.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -324,15 +324,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Ridgehill Townhomes",
-            "Project Status": null,
+            "Condo_Project_Name": "Ridgehill Townhomes",
+            "Project_Status": "Pending",
             "Location": "BRAMPTON",
-            "Address": " 57 McMurchy Ave. ",
-            "# of Units": 15,
-            "# of Terminations": null,
+            "Address": "57 McMurchy Ave.",
+            "#_of_Units": 15,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

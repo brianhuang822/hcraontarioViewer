@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B62097",
+            "Account_Number": "B62097",
             "Umbrella": "Treasure Hill",
-            "Umbrella ID": "12045635",
-            "VB_NAME": "TH (Kleinburg) Developments Corp.",
+            "Umbrella_ID": "12045635",
+            "VB_Name": "TH (Kleinburg) Developments Corp.",
             "OPERATINGNAME": "TH (Kleinburg) Developments Corp.",
             "CITY": "Vaughan",
-            "HCRA_INITIALLICENSEDATE": "2023-04-06",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-06 19:01:34.000 +0000",
-            "Expiry Date": "2024-04-07",
+            "HCRA_INITIALLICENSEDATE": "2023-04-06 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2026-04-07T05:00:24.000Z",
+            "Expiry_Date": "2026-04-07 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "101 Bradwick Drive",
             "TELEPHONE": "416-987-5500",
-            "FAX": "9053263600",
+            "FAX": "905-326-3600",
             "WEBSITEURL": "https://treasurehill.com",
-            "EMAIL": "joyceb@treasurehill.com",
+            "EMAIL": "tarion@treasurehill.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": null,
-            "SUMM_CONDO": null,
-            "SUMM_TOTAL": null,
-            "SUMM_CC": null,
-            "SUMM_MINOR": null,
-            "SUMM_MINOR_AMT": null,
-            "SUMM_MAJOR": null,
-            "SUMM_MAJOR_AMT": null,
-            "SUMM_TOTAL_CLAIMS": null
+            "SUMM_FREEHOLD": 0,
+            "SUMM_CONDO": 28,
+            "SUMM_TOTAL": 28,
+            "SUMM_CC": 0,
+            "SUMM_MINOR": 0,
+            "SUMM_MINOR_AMT": 0,
+            "SUMM_MAJOR": 0,
+            "SUMM_MAJOR_AMT": 0,
+            "SUMM_TOTAL_CLAIMS": 0
         }
     ],
     "builderPDOs": [
@@ -982,15 +982,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "TH (Kleinburg) Developments",
-            "Project Status": null,
+            "Condo_Project_Name": "TH (Kleinburg) Developments",
+            "Project_Status": "In Progress",
             "Location": "KLEINBURG",
-            "Address": "  Kipling Ave & Teston Road ",
-            "# of Units": 28,
-            "# of Terminations": null,
+            "Address": "Kipling Ave & Teston Road",
+            "#_of_Units": 28,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

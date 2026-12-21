@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46421",
+            "Account_Number": "B46421",
             "Umbrella": "CedarOak Homes",
-            "Umbrella ID": "12544590",
-            "VB_NAME": "Cawkers Creek Corporation",
+            "Umbrella_ID": "12544590",
+            "VB_Name": "Cawkers Creek Corporation",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2017-10-24",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-21 04:04:01.000 +0000",
-            "Expiry Date": "2024-10-25",
+            "HCRA_INITIALLICENSEDATE": "2017-10-24 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2026-10-25T05:00:12.000Z",
+            "Expiry_Date": "2026-10-25 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "23 Lesmill Road",
             "TELEPHONE": "416-291-9036",
@@ -18,8 +18,8 @@
             "WEBSITEURL": "www.cedaroakhomes.ca",
             "EMAIL": "dmbrand@cedaroakhomes.ca",
             "ACCOUNTNUMBER": "B46421",
-            "Total Outstanding Amount": 23000,
-            "TAB": 23000,
+            "Total_Outstanding_Amount": 0,
+            "TAB": 0,
             "BREACH": 0,
             "SUMM_FREEHOLD": 137,
             "SUMM_CONDO": 0,
@@ -126,5 +126,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60373",
+            "Account_Number": "B60373",
             "Umbrella": "Urbanquest Group of Companies",
-            "Umbrella ID": "12540984",
-            "VB_NAME": "2816315 Ontario Limited",
+            "Umbrella_ID": "12540984",
+            "VB_Name": "2816315 Ontario Limited",
             "OPERATINGNAME": "2816315 Ontario Limited",
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2021-07-12",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-19 13:32:27.000 +0000",
-            "Expiry Date": "2024-07-13",
+            "HCRA_INITIALLICENSEDATE": "2021-07-12 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2025-07-13T05:00:08.000Z",
+            "Expiry_Date": "2025-07-13 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1 Old Park Road",
             "TELEPHONE": null,
@@ -18,18 +18,18 @@
             "WEBSITEURL": null,
             "EMAIL": "glen@urbanquestinc.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -115,15 +115,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Wenderly Woods",
-            "Project Status": null,
+            "Condo_Project_Name": "Wenderly Woods",
+            "Project_Status": "Pending",
             "Location": "TORONTO",
             "Address": " 111 Wenderly Dr. and 746-748 Marlee Ave. ",
-            "# of Units": 10,
-            "# of Terminations": null,
+            "#_of_Units": 10,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

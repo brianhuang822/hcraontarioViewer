@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47647",
+            "Account_Number": "B47647",
             "Umbrella": "Pine Glen",
-            "Umbrella ID": "12547355",
-            "VB_NAME": "Pine Glen Thorold Inc.",
+            "Umbrella_ID": "12547355",
+            "VB_Name": "Pine Glen Thorold Inc.",
             "OPERATINGNAME": null,
             "CITY": "Oakville",
-            "HCRA_INITIALLICENSEDATE": "2019-10-22",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-05 14:49:53.000 +0000",
-            "Expiry Date": "2024-10-23",
+            "HCRA_INITIALLICENSEDATE": "2019-10-22 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2024-10-23T05:00:03.000Z",
+            "Expiry_Date": "2024-10-23 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "2345 Wyecroft Road",
             "TELEPHONE": "905-827-1117",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.pineglen.ca",
             "EMAIL": "jenna@pineglen.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 72,
+            "SUMM_FREEHOLD": 106,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 72,
+            "SUMM_TOTAL": 106,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -100,5 +100,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

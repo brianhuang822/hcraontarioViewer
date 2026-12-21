@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60026",
+            "Account_Number": "B60026",
             "Umbrella": "Paradise Homes",
-            "Umbrella ID": "3478",
-            "VB_NAME": "PD Bayly Ajax (Homes) Inc.",
+            "Umbrella_ID": "3478",
+            "VB_Name": "PD Bayly Ajax (Homes) Inc.",
             "OPERATINGNAME": "PD Bayly Ajax (Homes) Inc.",
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2021-03-17",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-07 20:07:31.000 +0000",
-            "Expiry Date": "2024-03-18",
+            "HCRA_INITIALLICENSEDATE": "2021-03-17 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2025-03-18T05:00:26.000Z",
+            "Expiry_Date": "2025-03-18 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1 Herons Hill Way",
             "TELEPHONE": "416-756-1972",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "http://paradisedevelopments.com",
             "EMAIL": "info@paradisedevelopments.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 12,
-            "SUMM_CONDO": 59,
-            "SUMM_TOTAL": 71,
+            "SUMM_FREEHOLD": 17,
+            "SUMM_CONDO": 87,
+            "SUMM_TOTAL": 104,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -649,25 +649,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "ATOWNS",
-            "Project Status": null,
+            "Condo_Project_Name": "ATOWNS",
+            "Project_Status": "Completed",
             "Location": "AJAX",
-            "Address": "  Bayly Street East & Salem Road South ",
-            "# of Units": 63,
-            "# of Terminations": null,
+            "Address": "Salem Road South",
+            "#_of_Units": 24,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2024-03-07 00:00:00"
         },
         {
-            "Condo Project Name": "ATOWNS",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "ATOWNS",
+            "Project_Status": "Pending",
             "Location": "AJAX",
-            "Address": "  Bayly Street East And Salem Road South ",
-            "# of Units": 24,
-            "# of Terminations": null,
+            "Address": "Bayly Street East & Salem Road South",
+            "#_of_Units": 63,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

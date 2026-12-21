@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B45639",
+            "Account_Number": "B45639",
             "Umbrella": "Greenpark Homes",
-            "Umbrella ID": "1489",
-            "VB_NAME": "Genazzano Highrises Inc.",
+            "Umbrella_ID": "1489",
+            "VB_Name": "Genazzano Highrises Inc.",
             "OPERATINGNAME": "Genazzano Highrises Inc.",
             "CITY": "Concord",
-            "HCRA_INITIALLICENSEDATE": "2016-09-29",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-01 21:18:47.000 +0000",
-            "Expiry Date": "2024-05-26",
+            "HCRA_INITIALLICENSEDATE": "2016-09-29 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2025-05-26T05:00:29.000Z",
+            "Expiry_Date": "2025-05-26 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "8700 Dufferin Street",
             "TELEPHONE": "416-661-5329",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "https://www.greenparkgroup.ca/",
             "EMAIL": "saversa@greenpark.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 554,
-            "SUMM_TOTAL": 554,
+            "SUMM_CONDO": 586,
+            "SUMM_TOTAL": 586,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -3774,15 +3774,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Charisma Condominiums",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Charisma Condominiums",
+            "Project_Status": "Completed",
             "Location": "VAUGHAN",
-            "Address": " 9000 Jane St. ",
-            "# of Units": 586,
-            "# of Terminations": null,
+            "Address": "9000 Jane St.",
+            "#_of_Units": 586,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2023-10-18 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

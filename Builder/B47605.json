@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47605",
+            "Account_Number": "B47605",
             "Umbrella": "North Drive Investments",
-            "Umbrella ID": "12542480",
-            "VB_NAME": "NDI (36 Birch Avenue) Inc.",
+            "Umbrella_ID": "12542480",
+            "VB_Name": "NDI (36 Birch Avenue) Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2019-09-20",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-07-28 15:23:19.000 +0000",
-            "Expiry Date": "2024-09-21",
+            "HCRA_INITIALLICENSEDATE": "2019-09-20 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2025-09-21T05:00:46.000Z",
+            "Expiry_Date": "2025-09-21 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1988 Bloor Street West",
             "TELEPHONE": "647-328-5291",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.northdrive.ca",
             "EMAIL": "tmorassutti@northdrive.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 20,
-            "SUMM_TOTAL": 20,
+            "SUMM_CONDO": 27,
+            "SUMM_TOTAL": 27,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -165,15 +165,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "36 Birch",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "36 Birch",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 26-40 Birch Ave. ",
-            "# of Units": 27,
-            "# of Terminations": null,
+            "Address": "26-40 Birch Ave.",
+            "#_of_Units": 27,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-10-27"
+            "Last_Status_Update": "2022-10-27 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

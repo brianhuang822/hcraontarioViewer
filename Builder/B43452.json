@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B43452",
+            "Account_Number": "B43452",
             "Umbrella": "Sorbara Group of Companies",
-            "Umbrella ID": "11906283",
-            "VB_NAME": "5200 Yonge G.P. Inc.",
+            "Umbrella_ID": "11906283",
+            "VB_Name": "5200 Yonge G.P. Inc.",
             "OPERATINGNAME": null,
             "CITY": "Vaughan",
-            "HCRA_INITIALLICENSEDATE": "2014-02-25",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2024-01-26 22:56:43.000 +0000",
-            "Expiry Date": "2025-02-26",
+            "HCRA_INITIALLICENSEDATE": "2014-02-25 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2025-02-26T06:00:31.000Z",
+            "Expiry_Date": "2025-02-26 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "3700 Steeles Avenue West",
             "TELEPHONE": "905-850-6154",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.sorbara.com",
             "EMAIL": "mshaw@sorbara.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -451,15 +451,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Beacon Condos",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Beacon Condos",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 5180 Yonge St. ",
-            "# of Units": 372,
-            "# of Terminations": null,
+            "Address": "5180 Yonge St.",
+            "#_of_Units": 372,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-09-27"
+            "Last_Status_Update": "2019-09-27 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

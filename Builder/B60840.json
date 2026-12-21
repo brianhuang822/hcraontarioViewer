@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60840",
+            "Account_Number": "B60840",
             "Umbrella": "Reserve Properties",
-            "Umbrella ID": "12447920",
-            "VB_NAME": "409 Brant Street Ltd.",
+            "Umbrella_ID": "12447920",
+            "VB_Name": "409 Brant Street Ltd.",
             "OPERATINGNAME": "409 Brant Street Ltd.",
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2021-12-09",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-10-18 18:14:33.000 +0000",
-            "Expiry Date": "2024-12-10",
+            "HCRA_INITIALLICENSEDATE": "2021-12-09 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2026-12-10T06:00:06.000Z",
+            "Expiry_Date": "2026-12-10 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "110 Eglinton Avenue East",
             "TELEPHONE": "416-440-2904",
@@ -18,7 +18,7 @@
             "WEBSITEURL": null,
             "EMAIL": "jeff@reserveinvest.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -165,17 +165,7 @@
             "MEMBERLICENCESTATUS": "Licensed"
         }
     ],
-    "builderCondoProjects": [
-        {
-            "Condo Project Name": "James Square",
-            "Project Status": "In Progress",
-            "Location": "BURLINGTON",
-            "Address": " 409 Brant Street ",
-            "# of Units": 201,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        }
-    ],
-    "builderConditions": []
+    "builderCondoProjects": [],
+    "builderConditions": [],
+    "builderNOPs": []
 }

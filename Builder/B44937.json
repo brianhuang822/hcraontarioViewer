@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44937",
+            "Account_Number": "B44937",
             "Umbrella": "Concord CityPlace",
-            "Umbrella ID": "12143241",
-            "VB_NAME": "Concord Lakeshore Limited",
+            "Umbrella_ID": "12143241",
+            "VB_Name": "Concord Lakeshore Limited",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2015-10-29",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-10-11 20:52:16.000 +0000",
-            "Expiry Date": "2024-10-30",
+            "HCRA_INITIALLICENSEDATE": "2015-10-29 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2024-10-30T05:00:06.000Z",
+            "Expiry_Date": "2024-10-30 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "82 Queens Wharf Road",
             "TELEPHONE": "416-813-0333",
@@ -18,13 +18,13 @@
             "WEBSITEURL": "www.concordadex.com",
             "EMAIL": "wendy.shum@concordadex.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 886,
             "SUMM_TOTAL": 886,
-            "SUMM_CC": 0,
+            "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -173,15 +173,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Lakefront",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Lakefront",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 17 Bathurst St. ",
-            "# of Units": 886,
-            "# of Terminations": null,
+            "Address": "Bathurst St.",
+            "#_of_Units": 886,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-05-10"
+            "Last_Status_Update": "2021-05-10 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

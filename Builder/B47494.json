@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47494",
+            "Account_Number": "B47494",
             "Umbrella": "Insoho Developments",
-            "Umbrella ID": "11913469",
-            "VB_NAME": "Warden Birch Properties Inc.",
+            "Umbrella_ID": "11913469",
+            "VB_Name": "Warden Birch Properties Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2019-03-13",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-06 19:59:34.000 +0000",
-            "Expiry Date": "2024-03-14",
+            "HCRA_INITIALLICENSEDATE": "2019-03-13 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2026-03-14T05:00:13.000Z",
+            "Expiry_Date": "2026-03-14 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "4141 Yonge Street",
             "TELEPHONE": "416-920-8880",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.insohodevelopments.com",
             "EMAIL": "ron@insohodevelopments.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 24,
+            "SUMM_FREEHOLD": 25,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 24,
+            "SUMM_TOTAL": 25,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -264,15 +264,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "We 26",
-            "Project Status": null,
+            "Condo_Project_Name": "We 26",
+            "Project_Status": "Pending",
             "Location": "SCARBOROUGH",
             "Address": " 971-979 Warden Ave. ",
-            "# of Units": 26,
-            "# of Terminations": null,
+            "#_of_Units": 26,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

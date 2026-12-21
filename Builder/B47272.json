@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47272",
+            "Account_Number": "B47272",
             "Umbrella": "Chestnut Hill Developments",
-            "Umbrella ID": "9627",
-            "VB_NAME": "Universal City Two Developments Inc.",
+            "Umbrella_ID": "9627",
+            "VB_Name": "Universal City Two Developments Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2018-10-26",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-12 14:37:39.000 +0000",
-            "Expiry Date": "2024-10-27",
+            "HCRA_INITIALLICENSEDATE": "2018-10-26 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2025-10-27T05:00:46.000Z",
+            "Expiry_Date": "2025-10-27 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "150 Ferrand Drive",
             "TELEPHONE": "416-499-9995",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.chestnuthilldevelopments.com",
             "EMAIL": "mark.gossin@chestnuthillhomes.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 140,
-            "SUMM_TOTAL": 140,
+            "SUMM_CONDO": 320,
+            "SUMM_TOTAL": 320,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -482,15 +482,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Universal City Condominiums",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Universal City Condominiums",
+            "Project_Status": "Completed",
             "Location": "PICKERING",
-            "Address": " 1455 Celebration Drive ",
-            "# of Units": 336,
-            "# of Terminations": null,
+            "Address": "1455 Celebration Drive",
+            "#_of_Units": 336,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2024-02-21 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

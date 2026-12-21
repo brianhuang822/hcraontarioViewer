@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B43843",
+            "Account_Number": "B43843",
             "Umbrella": "Tridel",
-            "Umbrella ID": "796",
-            "VB_NAME": "The Residences Of Islington Terrace Inc.",
+            "Umbrella_ID": "796",
+            "VB_Name": "The Residences Of Islington Terrace Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2014-07-21",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-20 13:51:49.000 +0000",
-            "Expiry Date": "2024-07-22",
+            "HCRA_INITIALLICENSEDATE": "2014-07-21 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2026-07-22T05:00:29.000Z",
+            "Expiry_Date": "2026-07-22 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "4800 Dufferin Street",
             "TELEPHONE": "416-661-9290",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.tridel.com",
             "EMAIL": "cmak@tridel.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 1215,
-            "SUMM_TOTAL": 1215,
+            "SUMM_CONDO": 1218,
+            "SUMM_TOTAL": 1218,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -1243,35 +1243,36 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Bloor Promenade",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Bloor Promenade",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 5 Mabelle Ave. ",
-            "# of Units": 396,
-            "# of Terminations": null,
+            "Address": "5 Mabelle Ave.",
+            "#_of_Units": 396,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-10-20"
+            "Last_Status_Update": "2022-10-20 00:00:00"
         },
         {
-            "Condo Project Name": "Bloorvista At Islington Terrace",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Bloorvista At Islington Terrace",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": " 9 Mabelle  Ave. ",
-            "# of Units": 392,
-            "# of Terminations": null,
+            "#_of_Units": 392,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-01-04"
+            "Last_Status_Update": "2021-01-04 00:00:00"
         },
         {
-            "Condo Project Name": "Islington Terrace",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Islington Terrace",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 7 Mabelle Ave. ",
-            "# of Units": 430,
-            "# of Terminations": null,
+            "Address": "7 Mabelle Ave.",
+            "#_of_Units": 430,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-06-02"
+            "Last_Status_Update": "2020-06-02 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

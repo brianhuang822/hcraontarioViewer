@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44815",
+            "Account_Number": "B44815",
             "Umbrella": "Concord CityPlace",
-            "Umbrella ID": "12143241",
-            "VB_NAME": "The Clover On Yonge Inc.",
+            "Umbrella_ID": "12143241",
+            "VB_Name": "The Clover On Yonge Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2021-03-01",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-03-24 00:48:30.000 +0000",
-            "Expiry Date": "2024-03-02",
+            "HCRA_INITIALLICENSEDATE": "2021-03-01 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2025-03-02T06:00:58.000Z",
+            "Expiry_Date": "2025-03-02 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "82 Queens Wharf Road",
             "TELEPHONE": "416-813-0333",
@@ -18,12 +18,12 @@
             "WEBSITEURL": null,
             "EMAIL": "thecloveronyonge@concordadex.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 521,
-            "SUMM_TOTAL": 521,
+            "SUMM_CONDO": 523,
+            "SUMM_TOTAL": 523,
             "SUMM_CC": 4,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -194,15 +194,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Clover On Yonge",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Clover On Yonge",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 1 and 3 Gloucester Street ",
-            "# of Units": 523,
-            "# of Terminations": null,
+            "Address": "1 and 3 Gloucester Street",
+            "#_of_Units": 523,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-09-30"
+            "Last_Status_Update": "2022-09-30 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

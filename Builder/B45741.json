@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B45741",
+            "Account_Number": "B45741",
             "Umbrella": "Urban Capital Property Group",
-            "Umbrella ID": "11742466",
-            "VB_NAME": "4208 Dundas Development GP Inc.",
+            "Umbrella_ID": "11742466",
+            "VB_Name": "4208 Dundas Development GP Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2016-10-24",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-11 21:00:08.000 +0000",
-            "Expiry Date": "2024-10-25",
+            "HCRA_INITIALLICENSEDATE": "2016-10-24 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2024-10-25T05:00:18.000Z",
+            "Expiry_Date": "2024-10-25 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "17 Nelson Street",
             "TELEPHONE": "416-304-0431",
             "FAX": "416-304-0736",
             "WEBSITEURL": "www.urbancapital.ca",
             "EMAIL": "reeve@urbancapital.ca",
-            "ACCOUNTNUMBER": "B45741",
-            "Total Outstanding Amount": 15086.55,
-            "TAB": 0,
-            "BREACH": 15086.55,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 409,
-            "SUMM_TOTAL": 409,
+            "SUMM_CONDO": 413,
+            "SUMM_TOTAL": 413,
             "SUMM_CC": 6,
             "SUMM_MINOR": 6,
             "SUMM_MINOR_AMT": 42900,
@@ -355,35 +355,36 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Kingsway By The River - Condominium Lofts",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Kingsway By The River - Condominium Lofts",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 4208-4214 Dundas St., W. ",
-            "# of Units": 137,
-            "# of Terminations": null,
+            "Address": "Dundas St., W.",
+            "#_of_Units": 137,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-10-25"
+            "Last_Status_Update": "2022-10-25 00:00:00"
         },
         {
-            "Condo Project Name": "Kingsway By The River - Condominium Towns",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Kingsway By The River - Condominium Towns",
+            "Project_Status": "Completed",
             "Location": "ETOBICOKE",
-            "Address": " 10 & 15 Brin Dr. ",
-            "# of Units": 80,
-            "# of Terminations": null,
+            "Address": "10 & 15 Brin Dr.",
+            "#_of_Units": 80,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-06-29"
+            "Last_Status_Update": "2022-06-29 00:00:00"
         },
         {
-            "Condo Project Name": "Kingsway By The River - Condominium Tower",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Kingsway By The River - Condominium Tower",
+            "Project_Status": "Completed",
             "Location": "ETOBICOKE",
-            "Address": " 20 Brin Drive ",
-            "# of Units": 197,
-            "# of Terminations": null,
+            "Address": "20 Brin Drive",
+            "#_of_Units": 197,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-03-25"
+            "Last_Status_Update": "2022-03-25 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B43505",
+            "Account_Number": "B43505",
             "Umbrella": "Plazacorp Investments",
-            "Umbrella ID": "10076",
-            "VB_NAME": "1 Yorkville Inc.",
+            "Umbrella_ID": "10076",
+            "VB_Name": "1 Yorkville Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2014-02-21",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2024-01-08 17:16:59.000 +0000",
-            "Expiry Date": "2025-02-22",
+            "HCRA_INITIALLICENSEDATE": "2014-02-21 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2026-02-22T06:01:13.000Z",
+            "Expiry_Date": "2026-02-22 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "10 Wanless Avenue",
             "TELEPHONE": "416-481-2222",
             "FAX": "416-481-8000",
             "WEBSITEURL": "www.pureplaza.com",
             "EMAIL": "aeizenman@plazacorp.com",
-            "ACCOUNTNUMBER": "B43505",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 546,
-            "SUMM_TOTAL": 546,
+            "SUMM_CONDO": 553,
+            "SUMM_TOTAL": 553,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -451,15 +451,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "One Yorkville",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "One Yorkville",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 1 Yorkville Ave. ",
-            "# of Units": 555,
-            "# of Terminations": null,
+            "Address": "1 Yorkville Ave.",
+            "#_of_Units": 555,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-04-01"
+            "Last_Status_Update": "2021-04-01 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

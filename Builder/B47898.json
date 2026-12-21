@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47898",
+            "Account_Number": "B47898",
             "Umbrella": "Rivermill Homes",
-            "Umbrella ID": "11898986",
-            "VB_NAME": "Dormer Bond Inc.",
+            "Umbrella_ID": "11898986",
+            "VB_Name": "Dormer Bond Inc.",
             "OPERATINGNAME": null,
             "CITY": "Concord",
-            "HCRA_INITIALLICENSEDATE": "2019-10-25",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-10-31 19:29:11.000 +0000",
-            "Expiry Date": "2024-10-26",
+            "HCRA_INITIALLICENSEDATE": "2019-10-25 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2026-10-26T05:00:15.000Z",
+            "Expiry_Date": "2026-10-26 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "14 Connie Crescent",
             "TELEPHONE": "905-761-9465",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.rivermillhomes.com",
             "EMAIL": "jkatzman@rogers.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 119,
-            "SUMM_TOTAL": 119,
+            "SUMM_CONDO": 120,
+            "SUMM_TOTAL": 120,
             "SUMM_CC": 3,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_MINOR": 2,
+            "SUMM_MINOR_AMT": 11812.93,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 11812.93
         }
     ],
     "builderPDOs": [
@@ -244,15 +244,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Bond on Yonge Urban Towns",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Bond on Yonge Urban Towns",
+            "Project_Status": "Completed",
             "Location": "RICHMOND HILL",
-            "Address": " 12850-90 Yonge St. ",
-            "# of Units": 120,
-            "# of Terminations": null,
+            "Address": "Phelps Lane / Sayers Lane / Bond Cres / Yonge St",
+            "#_of_Units": 120,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2023-07-21"
+            "Last_Status_Update": "2023-07-21 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

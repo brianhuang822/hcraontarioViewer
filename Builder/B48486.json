@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48486",
+            "Account_Number": "B48486",
             "Umbrella": "Canvas Developments",
-            "Umbrella ID": "12544341",
-            "VB_NAME": "2179912 Ontario Inc.",
+            "Umbrella_ID": "12544341",
+            "VB_Name": "2179912 Ontario Inc.",
             "OPERATINGNAME": null,
             "CITY": "Vaughan",
-            "HCRA_INITIALLICENSEDATE": "2020-08-24",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-07-31 15:09:02.000 +0000",
-            "Expiry Date": "2024-08-25",
+            "HCRA_INITIALLICENSEDATE": "2020-08-24 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2025-08-25T05:00:06.000Z",
+            "Expiry_Date": "2025-08-25 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "100 Strada Drive",
             "TELEPHONE": "905-264-8001",
@@ -18,13 +18,13 @@
             "WEBSITEURL": "www.canvasdevelopments.ca",
             "EMAIL": "albert@canvasdevelopments.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 14,
             "SUMM_CONDO": 0,
             "SUMM_TOTAL": 14,
-            "SUMM_CC": 0,
+            "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -138,5 +138,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48385",
+            "Account_Number": "B48385",
             "Umbrella": "Metropia",
-            "Umbrella ID": "12545204",
-            "VB_NAME": "Metropia (Notion Road) Development Inc.",
+            "Umbrella_ID": "12545204",
+            "VB_Name": "Metropia (Notion Road) Development Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2020-09-09",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-18 17:22:15.000 +0000",
-            "Expiry Date": "2024-09-10",
+            "HCRA_INITIALLICENSEDATE": "2020-09-09 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2025-09-10T05:00:19.000Z",
+            "Expiry_Date": "2025-09-10 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "2300 Yonge Street",
             "TELEPHONE": "416-486-4242",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "si@metropia.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 130,
+            "SUMM_TOTAL": 130,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -187,15 +187,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Citywalk Towns",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Citywalk Towns",
+            "Project_Status": "Completed",
             "Location": "PICKERING",
-            "Address": " 1856 Notion Road ",
-            "# of Units": 130,
-            "# of Terminations": null,
+            "Address": "1856 Notion Road",
+            "#_of_Units": 130,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2024-12-05 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

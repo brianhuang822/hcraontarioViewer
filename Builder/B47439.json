@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47439",
+            "Account_Number": "B47439",
             "Umbrella": "Michaelton Group",
-            "Umbrella ID": "500001378",
-            "VB_NAME": "Michaelton Homes Ltd.",
+            "Umbrella_ID": "500001378",
+            "VB_Name": "Michaelton Homes Ltd.",
             "OPERATINGNAME": null,
             "CITY": "London",
-            "HCRA_INITIALLICENSEDATE": "2021-05-10",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-18 18:28:46.000 +0000",
-            "Expiry Date": "2024-05-11",
+            "HCRA_INITIALLICENSEDATE": "2021-05-10 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2026-05-11T05:00:06.000Z",
+            "Expiry_Date": "2026-05-11 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "PO Box. 28047 Oakridge R.O.",
             "TELEPHONE": "519-777-2060",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "michaeltonhomes.ca",
             "EMAIL": "michaeltonhomes@gmail.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 5,
             "SUMM_CONDO": 0,
             "SUMM_TOTAL": 5,
-            "SUMM_CC": 2,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_CC": 3,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 2602.92,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 2602.92
         }
     ],
     "builderPDOs": [
@@ -125,5 +125,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

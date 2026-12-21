@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B43612",
+            "Account_Number": "B43612",
             "Umbrella": "Jaydan Homes",
-            "Umbrella ID": "12541427",
-            "VB_NAME": "Jean-Pierre Brouwez",
+            "Umbrella_ID": "12541427",
+            "VB_Name": "Jean-Pierre Brouwez",
             "OPERATINGNAME": "Jaydan Homes Design & Build",
             "CITY": "UXBRIDGE",
-            "HCRA_INITIALLICENSEDATE": "2021-11-04",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2021-11-04 04:15:41.000 +0000",
-            "Expiry Date": "2022-11-05",
-            "RENL_IN_PROCESS_FLAG": "Y",
+            "HCRA_INITIALLICENSEDATE": "2021-11-04 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2022-11-05T04:00:00.000Z",
+            "Expiry_Date": "2022-11-05 00:00:00",
+            "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "24 Wilson St.",
             "TELEPHONE": "905/718-6670",
             "FAX": null,
             "WEBSITEURL": "jaydanhomes.com",
             "EMAIL": "jbrouwez@hotmail.com",
-            "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
-            "TAB": null,
-            "BREACH": null,
-            "SUMM_FREEHOLD": 2,
+            "ACCOUNTNUMBER": "B43612",
+            "Total_Outstanding_Amount": 311672.74,
+            "TAB": 0,
+            "BREACH": 311672.74,
+            "SUMM_FREEHOLD": 3,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 2,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL": 3,
+            "SUMM_CC": 7,
+            "SUMM_MINOR": 4,
+            "SUMM_MINOR_AMT": 193945.45,
+            "SUMM_MAJOR": 1,
+            "SUMM_MAJOR_AMT": 79173.54,
+            "SUMM_TOTAL_CLAIMS": 273118.99
         }
     ],
     "builderPDOs": [
@@ -81,5 +81,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

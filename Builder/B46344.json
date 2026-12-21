@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46344",
+            "Account_Number": "B46344",
             "Umbrella": "Sierra Homes",
-            "Umbrella ID": "12001595",
-            "VB_NAME": "1177 Danforth Avenue Ltd.",
+            "Umbrella_ID": "12001595",
+            "VB_Name": "1177 Danforth Avenue Ltd.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2017-09-05",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-07-14 16:54:17.000 +0000",
-            "Expiry Date": "2024-09-06",
+            "HCRA_INITIALLICENSEDATE": "2017-09-05 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2024-09-06T05:00:06.000Z",
+            "Expiry_Date": "2024-09-06 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1090 Don Mills Road",
             "TELEPHONE": "416-642-0032",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.sierra.ca",
             "EMAIL": "leigh@sierra.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -185,15 +185,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Platform Condos",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Platform Condos",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": " 630 Greenwood Ave ",
-            "# of Units": 92,
-            "# of Terminations": null,
+            "#_of_Units": 92,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-03-19"
+            "Last_Status_Update": "2021-03-19 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

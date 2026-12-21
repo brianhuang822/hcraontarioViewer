@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44438",
+            "Account_Number": "B44438",
             "Umbrella": "Aspen Ridge Homes",
-            "Umbrella ID": "3304",
-            "VB_NAME": "Jackes (ARH) Developments Ltd.",
+            "Umbrella_ID": "3304",
+            "VB_Name": "Jackes (ARH) Developments Ltd.",
             "OPERATINGNAME": null,
             "CITY": "Concord",
-            "HCRA_INITIALLICENSEDATE": "2015-05-07",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-03-24 15:31:58.000 +0000",
-            "Expiry Date": "2024-04-02",
+            "HCRA_INITIALLICENSEDATE": "2015-05-07 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2025-04-02T05:00:11.000Z",
+            "Expiry_Date": "2025-04-02 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "29 Floral Parkway",
             "TELEPHONE": "905-669-9292",
             "FAX": "905-669-9297",
             "WEBSITEURL": "http://www.aspenridgehomes.com",
             "EMAIL": "info@aspenridgehomes.com",
-            "ACCOUNTNUMBER": "B44438",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 108,
-            "SUMM_TOTAL": 108,
+            "SUMM_CONDO": 109,
+            "SUMM_TOTAL": 109,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -508,15 +508,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Jack",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Jack",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 6 Jackes Ave. ",
-            "# of Units": 109,
-            "# of Terminations": null,
+            "Address": "6 Jackes Ave.",
+            "#_of_Units": 109,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-09-16"
+            "Last_Status_Update": "2020-09-16 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

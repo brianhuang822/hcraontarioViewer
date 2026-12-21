@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48346",
+            "Account_Number": "B48346",
             "Umbrella": "M City Condominiums",
-            "Umbrella ID": "12546366",
-            "VB_NAME": "Rogers M City IV Development Limited",
+            "Umbrella_ID": "12546366",
+            "VB_Name": "Rogers M City IV Development Limited",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2020-12-16",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-11-16 18:59:03.000 +0000",
-            "Expiry Date": "2024-12-17",
+            "HCRA_INITIALLICENSEDATE": "2020-12-16 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2026-12-17T06:00:17.000Z",
+            "Expiry_Date": "2026-12-17 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "333 Bloor Street East",
             "TELEPHONE": "416-935-2666",
@@ -18,18 +18,18 @@
             "WEBSITEURL": " ",
             "EMAIL": "john.anderton@rci.rogers.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -165,17 +165,7 @@
             "MEMBERLICENCESTATUS": "Licensed"
         }
     ],
-    "builderCondoProjects": [
-        {
-            "Condo Project Name": "M City Condominium - Phase 4",
-            "Project Status": "In Progress",
-            "Location": "MISSISSAUGA",
-            "Address": " 3981 Redmond Road ",
-            "# of Units": 954,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        }
-    ],
-    "builderConditions": []
+    "builderCondoProjects": [],
+    "builderConditions": [],
+    "builderNOPs": []
 }

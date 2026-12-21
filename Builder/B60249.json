@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60249",
+            "Account_Number": "B60249",
             "Umbrella": "Mansouri Living",
-            "Umbrella ID": "11628141",
-            "VB_NAME": "1430518 Ontario Limited",
+            "Umbrella_ID": "11628141",
+            "VB_Name": "1430518 Ontario Limited",
             "OPERATINGNAME": "1430518 Ontario Limited",
             "CITY": "Richmond Hill",
-            "HCRA_INITIALLICENSEDATE": "2021-06-14",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-09 15:05:59.000 +0000",
-            "Expiry Date": "2024-06-15",
+            "HCRA_INITIALLICENSEDATE": "2021-06-14 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2026-06-15T05:00:37.000Z",
+            "Expiry_Date": "2026-06-15 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "30 Wertheim Court",
             "TELEPHONE": "905-881-1026",
             "FAX": null,
             "WEBSITEURL": "http://www.mansouriliving.com",
             "EMAIL": "info@mansouriliving.com",
-            "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
-            "TAB": null,
-            "BREACH": null,
+            "ACCOUNTNUMBER": "B60249",
+            "Total_Outstanding_Amount": 0,
+            "TAB": 0,
+            "BREACH": 0,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 0,
             "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_CC": 7,
+            "SUMM_MINOR": 2,
+            "SUMM_MINOR_AMT": 200000,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 200000
         }
     ],
     "builderPDOs": [
@@ -295,15 +295,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "North On Bayview",
-            "Project Status": null,
+            "Condo_Project_Name": "North On Bayview",
+            "Project_Status": "Pending",
             "Location": "RICHMOND HILL",
-            "Address": "  Elgin Mills Road East ",
-            "# of Units": 48,
-            "# of Terminations": null,
+            "Address": "Elgin Mills Road East",
+            "#_of_Units": 48,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

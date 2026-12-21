@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47853",
+            "Account_Number": "B47853",
             "Umbrella": "Trulife Developments Inc.",
-            "Umbrella ID": "12553145",
-            "VB_NAME": "The Summit GP Inc.",
+            "Umbrella_ID": "12553145",
+            "VB_Name": "The Summit GP Inc.",
             "OPERATINGNAME": null,
             "CITY": "Markham",
-            "HCRA_INITIALLICENSEDATE": "2020-10-09",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2024-01-05 17:15:25.000 +0000",
-            "Expiry Date": "2024-10-10",
+            "HCRA_INITIALLICENSEDATE": "2020-10-09 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2026-10-10T05:00:37.000Z",
+            "Expiry_Date": "2026-10-10 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "200 Town Centre Boulevard",
             "TELEPHONE": "905-883-8881",
             "FAX": null,
             "WEBSITEURL": "www.trulifedevelopments.com",
             "EMAIL": "david@trulifedevelopments.com",
-            "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
-            "TAB": null,
-            "BREACH": null,
+            "ACCOUNTNUMBER": "B47853",
+            "Total_Outstanding_Amount": 97903.17,
+            "TAB": 0,
+            "BREACH": 97903.17,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_CONDO": 17,
+            "SUMM_TOTAL": 17,
+            "SUMM_CC": 8,
+            "SUMM_MINOR": 3,
+            "SUMM_MINOR_AMT": 83713.7,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 83713.7
         }
     ],
     "builderPDOs": [
@@ -118,5 +118,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

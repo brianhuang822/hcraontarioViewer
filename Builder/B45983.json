@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B45983",
+            "Account_Number": "B45983",
             "Umbrella": "Plazacorp Investments",
-            "Umbrella ID": "10076",
-            "VB_NAME": "Holly Dunfield Residences Corp.",
+            "Umbrella_ID": "10076",
+            "VB_Name": "Holly Dunfield Residences Corp.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2017-03-09",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-30 21:00:14.000 +0000",
-            "Expiry Date": "2024-03-10",
+            "HCRA_INITIALLICENSEDATE": "2017-03-09 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2026-03-10T05:00:06.000Z",
+            "Expiry_Date": "2026-03-10 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "10 Wanless Avenue",
             "TELEPHONE": "416-481-2222",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.pureplaza.com",
             "EMAIL": "phoebe@plazacorp.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 237,
-            "SUMM_TOTAL": 237,
+            "SUMM_CONDO": 483,
+            "SUMM_TOTAL": 483,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -479,15 +479,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Plaza Midtown",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Plaza Midtown",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 25 Holly Street  & 50 Dunfield Ave. ",
-            "# of Units": 545,
-            "# of Terminations": null,
+            "Address": "25 Holly Street  & 50 Dunfield Ave.",
+            "#_of_Units": 545,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2024-03-04 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

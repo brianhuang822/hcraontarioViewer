@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B45174",
+            "Account_Number": "B45174",
             "Umbrella": "Tridel",
-            "Umbrella ID": "796",
-            "VB_NAME": "Residences of Form Inc.",
+            "Umbrella_ID": "796",
+            "VB_Name": "Residences of Form Inc.",
             "OPERATINGNAME": "Residences of Form Inc.",
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2016-03-11",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-03-20 18:10:49.000 +0000",
-            "Expiry Date": "2024-03-12",
+            "HCRA_INITIALLICENSEDATE": "2016-03-11 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2026-03-12T05:00:06.000Z",
+            "Expiry_Date": "2026-03-12 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "4800 Dufferin Street",
             "TELEPHONE": "416-661-9290",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.tridel.com",
             "EMAIL": "CMak@Tridel.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -1271,15 +1271,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "FORM",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "FORM",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 50 McCaul St. ",
-            "# of Units": 189,
-            "# of Terminations": null,
+            "Address": "50 McCaul St.",
+            "#_of_Units": 189,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-10-05"
+            "Last_Status_Update": "2020-10-05 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

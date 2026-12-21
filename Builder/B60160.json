@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60160",
+            "Account_Number": "B60160",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "O'Shanter Development Company Ltd.",
+            "Umbrella_ID": null,
+            "VB_Name": "O'Shanter Development Company Ltd.",
             "OPERATINGNAME": "O'Shanter Development Company Ltd.",
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2021-05-26",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-05 19:03:41.000 +0000",
-            "Expiry Date": "2024-05-27",
+            "HCRA_INITIALLICENSEDATE": "2021-05-26 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2026-05-27T05:00:23.000Z",
+            "Expiry_Date": "2026-05-27 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "245 Carlaw Avenue",
             "TELEPHONE": null,
@@ -18,7 +18,7 @@
             "WEBSITEURL": "http://www.oshanter.com",
             "EMAIL": "hermann@oshanter.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -79,15 +79,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Deer Park Crossing",
-            "Project Status": null,
+            "Condo_Project_Name": "Deer Park Crossing",
+            "Project_Status": "Pending",
             "Location": "TORONTO",
             "Address": "  Lascelles Blvd ",
-            "# of Units": 10,
-            "# of Terminations": null,
+            "#_of_Units": 10,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

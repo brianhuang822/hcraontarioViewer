@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48683",
+            "Account_Number": "B48683",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "739-787 Conlin Road Ltd.",
+            "Umbrella_ID": null,
+            "VB_Name": "739-787 Conlin Road Ltd.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2020-10-28",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-09 00:40:53.000 +0000",
-            "Expiry Date": "2024-10-29",
+            "HCRA_INITIALLICENSEDATE": "2020-10-28 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2025-10-29T05:00:28.000Z",
+            "Expiry_Date": "2025-10-29 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "55 St. Clair Avenue West",
             "TELEPHONE": "416-461-6100",
@@ -18,12 +18,12 @@
             "WEBSITEURL": null,
             "EMAIL": "lhum@stafford.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 65,
+            "SUMM_FREEHOLD": 114,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 65,
+            "SUMM_TOTAL": 114,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -79,15 +79,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Greenhill",
-            "Project Status": null,
+            "Condo_Project_Name": "Greenhill",
+            "Project_Status": "Pending",
             "Location": "OSHAWA",
             "Address": " 739 Conlin Road ",
-            "# of Units": 115,
-            "# of Terminations": null,
+            "#_of_Units": 115,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

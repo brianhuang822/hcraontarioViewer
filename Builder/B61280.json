@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B61280",
+            "Account_Number": "B61280",
             "Umbrella": "Brooklyn Group",
-            "Umbrella ID": "500001131",
-            "VB_NAME": "86 James St. Holdings Inc.",
+            "Umbrella_ID": "500001131",
+            "VB_Name": "86 James St. Holdings Inc.",
             "OPERATINGNAME": null,
             "CITY": "Burlington",
-            "HCRA_INITIALLICENSEDATE": "2022-06-02",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-12-22 19:44:55.000 +0000",
-            "Expiry Date": "2024-06-03",
+            "HCRA_INITIALLICENSEDATE": "2022-06-02 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2026-06-03T05:00:23.000Z",
+            "Expiry_Date": "2026-06-03 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "3410 South Service Road",
             "TELEPHONE": "289-816-1024",
@@ -18,7 +18,7 @@
             "WEBSITEURL": null,
             "EMAIL": "a.mirza@elitemdgroup.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -191,15 +191,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "88 James",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "88 James",
+            "Project_Status": "In Progress",
             "Location": "ST. CATHARINES",
-            "Address": " 88 James Street ",
-            "# of Units": 276,
-            "# of Terminations": null,
+            "Address": "88 James Street",
+            "#_of_Units": 276,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

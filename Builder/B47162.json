@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47162",
+            "Account_Number": "B47162",
             "Umbrella": "Palumbo Homes",
-            "Umbrella ID": "3371",
-            "VB_NAME": "West Coronation Developments Inc.",
+            "Umbrella_ID": "3371",
+            "VB_Name": "West Coronation Developments Inc.",
             "OPERATINGNAME": "West Coronation Developments Inc.",
             "CITY": "London",
-            "HCRA_INITIALLICENSEDATE": "2018-08-28",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-08-04 20:31:28.000 +0000",
-            "Expiry Date": "2024-08-29",
+            "HCRA_INITIALLICENSEDATE": "2018-08-28 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2025-08-29T05:00:05.000Z",
+            "Expiry_Date": "2025-08-29 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1055 Sarnia Road",
             "TELEPHONE": "519-439-4142",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "https://palumbohomes.ca",
             "EMAIL": "manager@palumbohomes.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -175,15 +175,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "499 West",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "499 West",
+            "Project_Status": "Completed",
             "Location": "LONDON",
             "Address": " 499 Sophia Cres. ",
-            "# of Units": 43,
-            "# of Terminations": null,
+            "#_of_Units": 43,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-09-04"
+            "Last_Status_Update": "2020-09-04 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

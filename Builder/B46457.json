@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46457",
+            "Account_Number": "B46457",
             "Umbrella": "Gemstone Group",
-            "Umbrella ID": "12546928",
-            "VB_NAME": "Gemstone Construction Corporation",
+            "Umbrella_ID": "12546928",
+            "VB_Name": "Gemstone Construction Corporation",
             "OPERATINGNAME": null,
             "CITY": "Ottawa",
-            "HCRA_INITIALLICENSEDATE": "2017-08-25",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-07-19 19:01:48.000 +0000",
-            "Expiry Date": "2024-08-26",
+            "HCRA_INITIALLICENSEDATE": "2017-08-25 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2024-08-26T05:00:21.000Z",
+            "Expiry_Date": "2024-08-26 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "252 Argyle Avenue",
             "TELEPHONE": "613-248-8999",
@@ -18,13 +18,13 @@
             "WEBSITEURL": "www.gemstonecorporation.com",
             "EMAIL": "neil@gemstonecorporation.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
+            "SUMM_FREEHOLD": 7,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
+            "SUMM_TOTAL": 7,
+            "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -90,5 +90,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

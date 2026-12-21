@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60222",
+            "Account_Number": "B60222",
             "Umbrella": "Arista Homes",
-            "Umbrella ID": "3305",
-            "VB_NAME": "Arista Homes (Jubilee Towns) Inc.",
+            "Umbrella_ID": "3305",
+            "VB_Name": "Arista Homes (Jubilee Towns) Inc.",
             "OPERATINGNAME": "Arista Homes (Jubilee Towns) Inc.",
             "CITY": "Vaughan",
-            "HCRA_INITIALLICENSEDATE": "2021-05-25",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-12 19:38:36.000 +0000",
-            "Expiry Date": "2024-05-26",
+            "HCRA_INITIALLICENSEDATE": "2021-05-25 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2025-05-05T13:11:15.000Z",
+            "Expiry_Date": "2024-05-26 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "600 Applewood Crescent",
             "TELEPHONE": "905-660-5000",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "http://www.aristahomes.com",
             "EMAIL": "amontanaro@aristahomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 49,
-            "SUMM_TOTAL": 49,
+            "SUMM_CONDO": 65,
+            "SUMM_TOTAL": 65,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -569,15 +569,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Jubilee Towns",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Jubilee Towns",
+            "Project_Status": "In Progress",
             "Location": "RICHMOND HILL",
             "Address": "  Leslie and Elgin Mills ",
-            "# of Units": 65,
-            "# of Terminations": null,
+            "#_of_Units": 65,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

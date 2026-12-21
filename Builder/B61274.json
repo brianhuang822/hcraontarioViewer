@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B61274",
+            "Account_Number": "B61274",
             "Umbrella": "Menkes Developments",
-            "Umbrella ID": "3322",
-            "VB_NAME": "Elektra Residences Inc.",
+            "Umbrella_ID": "3322",
+            "VB_Name": "Elektra Residences Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2022-04-13",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-18 13:48:50.000 +0000",
-            "Expiry Date": "2024-04-14",
+            "HCRA_INITIALLICENSEDATE": "2022-04-13 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2026-04-14T05:00:21.000Z",
+            "Expiry_Date": "2026-04-14 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "4711 Yonge Street",
             "TELEPHONE": "416-491-2222",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "https://www.menkes.com",
             "EMAIL": "mark.karam@menkes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -988,15 +988,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Elektra",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Elektra",
+            "Project_Status": "In Progress",
             "Location": "TORONTO",
-            "Address": " 212-218 Dundas Street East ",
-            "# of Units": 522,
-            "# of Terminations": null,
+            "Address": "212-218 Dundas Street East",
+            "#_of_Units": 522,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

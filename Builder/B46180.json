@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46180",
+            "Account_Number": "B46180",
             "Umbrella": "Corebridge",
-            "Umbrella ID": "12545451",
-            "VB_NAME": "Joy Square Corporation",
+            "Umbrella_ID": "12545451",
+            "VB_Name": "Joy Square Corporation",
             "OPERATINGNAME": null,
             "CITY": "Markham",
-            "HCRA_INITIALLICENSEDATE": "2017-05-31",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-09 03:47:34.000 +0000",
-            "Expiry Date": "2024-06-01",
+            "HCRA_INITIALLICENSEDATE": "2017-05-31 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2025-08-31T00:23:42.000Z",
+            "Expiry_Date": "2025-06-01 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "28 South Unionville Avenue",
             "TELEPHONE": "905-604-5991",
@@ -18,13 +18,13 @@
             "WEBSITEURL": " ",
             "EMAIL": "jtran@corebridge.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 30,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 30,
-            "SUMM_CC": 0,
+            "SUMM_CONDO": 45,
+            "SUMM_TOTAL": 75,
+            "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -129,15 +129,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Joy Square",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Joy Square",
+            "Project_Status": "In Progress",
             "Location": "STOUFFVILLE",
-            "Address": " 5827 Main St. ",
-            "# of Units": 75,
-            "# of Terminations": null,
+            "Address": "5827 Main St.",
+            "#_of_Units": 75,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

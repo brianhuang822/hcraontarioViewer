@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44609",
+            "Account_Number": "B44609",
             "Umbrella": "Laurier Homes",
-            "Umbrella ID": "1495",
-            "VB_NAME": "Kingston Cornell Developments Inc.",
+            "Umbrella_ID": "1495",
+            "VB_Name": "Kingston Cornell Developments Inc.",
             "OPERATINGNAME": null,
             "CITY": "Concord",
-            "HCRA_INITIALLICENSEDATE": "2015-10-30",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-10-04 19:05:55.000 +0000",
-            "Expiry Date": "2024-10-31",
+            "HCRA_INITIALLICENSEDATE": "2015-10-30 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2025-10-31T05:00:32.000Z",
+            "Expiry_Date": "2025-10-31 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "150 Connie Crescent",
             "TELEPHONE": "905-738-2009",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.laurierhomes.com",
             "EMAIL": "arubinoff@laurierhomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 40,
-            "SUMM_TOTAL": 40,
+            "SUMM_CONDO": 42,
+            "SUMM_TOTAL": 42,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -301,15 +301,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Upper Beach Club",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Upper Beach Club",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 1400 Kingston Rd. ",
-            "# of Units": 42,
-            "# of Terminations": null,
+            "Address": "1400 Kingston Rd.",
+            "#_of_Units": 42,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-07-28"
+            "Last_Status_Update": "2022-07-28 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

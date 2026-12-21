@@ -1,24 +1,24 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B61633",
+            "Account_Number": "B61633",
             "Umbrella": "Parkville Greens Belleville",
-            "Umbrella ID": "12552302",
-            "VB_NAME": "46 On Main Markham Inc.",
+            "Umbrella_ID": "12552302",
+            "VB_Name": "46 On Main Markham Inc.",
             "OPERATINGNAME": "46 On Main Markham Inc.",
             "CITY": "Etobicoke",
-            "HCRA_INITIALLICENSEDATE": "2022-09-02",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-07-17 15:20:05.000 +0000",
-            "Expiry Date": "2024-09-03",
+            "HCRA_INITIALLICENSEDATE": "2022-09-02 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2026-09-03T05:00:54.000Z",
+            "Expiry_Date": "2026-09-03 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "11 Dansk Court",
             "TELEPHONE": "416-675-2280",
             "FAX": null,
             "WEBSITEURL": null,
-            "EMAIL": "leti@mgicorp.ca",
+            "EMAIL": "leti@eringate.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -117,15 +117,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "46 On Main Markham",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "46 On Main Markham",
+            "Project_Status": "In Progress",
             "Location": "MARKHAM",
-            "Address": " 46 Main Street North ",
-            "# of Units": 61,
-            "# of Terminations": null,
+            "Address": "46 Main Street North",
+            "#_of_Units": 61,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

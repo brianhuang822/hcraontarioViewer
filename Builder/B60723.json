@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60723",
+            "Account_Number": "B60723",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "2855157 Ontario Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "2855157 Ontario Inc.",
             "OPERATINGNAME": "Tartan Developments Custom Home Division",
             "CITY": "London",
-            "HCRA_INITIALLICENSEDATE": "2021-11-18",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-11-01 14:06:05.000 +0000",
-            "Expiry Date": "2024-11-19",
+            "HCRA_INITIALLICENSEDATE": "2021-11-18 00:00:00",
+            "LICENCE_STATUS": "Refused",
+            "HCRA_LICENSERENEWEDON": "2025-02-18T05:00:00.000Z",
+            "Expiry_Date": "2024-11-19 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "14 McLeod Crescent",
             "TELEPHONE": "226-402-0078",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "http://www.tartandevelopments.com",
             "EMAIL": "info@tartandevelopments.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -78,5 +78,33 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": [
+        {
+            "NOP_ID": "154",
+            "LICENCE_NUMBER": "B60723",
+            "VB_IN_COMPLIANCE": "false",
+            "LICENCE_ACTION": "NOP Not to Renew",
+            "STATUS_REASON": "Refused",
+            "LICENSE_STATUS_DISPLAY_OBD": "Refused",
+            "LICENSE_STATUS_SEQ": "3",
+            "LIC_ACTN_RNK": "1",
+            "DUE_DATE": "2025-01-28T00:00:00.000Z",
+            "COMPLETED_BY": null,
+            "CREATED_ON_DATE": "2025-11-25T00:00:00.000Z",
+            "SHOW_ON_OBD_FLAG": "true",
+            "LIC_JOIN_FLAG": "true",
+            "DATE_ISSUED": "2025-01-28T00:00:00.000Z",
+            "PROFILE_BANNER": "LICENSE REFUSED",
+            "CUSTOMER_VALUE": "2855157 Ontario Inc.",
+            "OBD_HEADER_VALUE": "NOTICE TO REFUSE",
+            "ACTION_VALUE": "NOP Not to Renew",
+            "DOCUMENT_NAME": "Notice of Proposal to Refuse to Renew",
+            "SHAREPOINT_URL": "https://hcraontario.sharepoint.com/:b:/s/CRMProdPublic/IQD3E-LS6RBeRb4aKPABigSgAbLAIQU63xmx2zJ_u5Y-3pM",
+            "SYS_CREATION_USERID": "sqladminuser",
+            "SYS_CREATION_TS": "2026-12-20T05:05:46.527Z",
+            "SYS_LAST_MODIFIED_USERID": "sqladminuser",
+            "SYS_LAST_MODIFIED_TS": "2026-12-20T05:05:46.527Z"
+        }
+    ]
 }

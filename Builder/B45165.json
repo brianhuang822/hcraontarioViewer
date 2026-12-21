@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B45165",
+            "Account_Number": "B45165",
             "Umbrella": "Sunny Communities",
-            "Umbrella ID": "12552536",
-            "VB_NAME": "Sunny Communities (Markham Gold) Inc.",
+            "Umbrella_ID": "12552536",
+            "VB_Name": "Sunny Communities (Markham Gold) Inc.",
             "OPERATINGNAME": null,
             "CITY": "Richmond Hill",
-            "HCRA_INITIALLICENSEDATE": "2016-06-24",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-05 15:20:04.000 +0000",
-            "Expiry Date": "2024-06-25",
+            "HCRA_INITIALLICENSEDATE": "2016-06-24 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2024-06-25T05:00:09.000Z",
+            "Expiry_Date": "2024-06-25 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "Unit 1 - 25 Brodie Drive",
             "TELEPHONE": "905-415-6966",
@@ -18,13 +18,13 @@
             "WEBSITEURL": "https://sunnycommunities.com/",
             "EMAIL": "Emily.li@sunnycommunities.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 195,
             "SUMM_CONDO": 0,
             "SUMM_TOTAL": 195,
-            "SUMM_CC": 0,
+            "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -188,15 +188,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Markham Gold",
-            "Project Status": null,
+            "Condo_Project_Name": "Markham Gold",
+            "Project_Status": "Pending",
             "Location": "MARKHAM",
             "Address": "5899 Major Mackenzie Dr., E. & 9900 Markham Rd.",
-            "# of Units": 195,
-            "# of Terminations": null,
+            "#_of_Units": 195,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

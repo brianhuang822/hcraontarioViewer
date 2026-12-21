@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47339",
+            "Account_Number": "B47339",
             "Umbrella": "Blythwood Homes",
-            "Umbrella ID": "12538621",
-            "VB_NAME": "Blythwood Homes Vintages Inc.",
+            "Umbrella_ID": "12538621",
+            "VB_Name": "Blythwood Homes Vintages Inc.",
             "OPERATINGNAME": null,
             "CITY": "Niagara Falls",
-            "HCRA_INITIALLICENSEDATE": "2019-02-13",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-02-24 15:19:18.000 +0000",
-            "Expiry Date": "2024-02-14",
+            "HCRA_INITIALLICENSEDATE": "2019-02-13 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2024-02-14T06:00:05.000Z",
+            "Expiry_Date": "2024-02-14 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "7058 Ridgewood Crescent",
             "TELEPHONE": "289-296-4495",
@@ -18,18 +18,18 @@
             "WEBSITEURL": null,
             "EMAIL": "rob@blythwoodhomes.ca",
             "ACCOUNTNUMBER": "B47339",
-            "Total Outstanding Amount": 584.75,
+            "Total_Outstanding_Amount": 0,
             "TAB": 0,
-            "BREACH": 584.75,
+            "BREACH": 0,
             "SUMM_FREEHOLD": 55,
             "SUMM_CONDO": 0,
             "SUMM_TOTAL": 55,
             "SUMM_CC": 0,
-            "SUMM_MINOR": 2,
-            "SUMM_MINOR_AMT": 7651.05,
+            "SUMM_MINOR": 3,
+            "SUMM_MINOR_AMT": 28759.04,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 7651.05
+            "SUMM_TOTAL_CLAIMS": 28759.04
         }
     ],
     "builderPDOs": [
@@ -170,15 +170,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Vintages Towns Vacant Land Condominium",
-            "Project Status": null,
+            "Condo_Project_Name": "The Vintages Towns Vacant Land Condominium",
+            "Project_Status": "Pending",
             "Location": "ST. DAVIDS",
-            "Address": "  Four Mile Creek Rd. & Line 9 Rd. ",
-            "# of Units": 38,
-            "# of Terminations": null,
+            "Address": "Four Mile Creek Rd. & Line 9 Rd.",
+            "#_of_Units": 38,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

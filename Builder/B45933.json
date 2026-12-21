@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B45933",
+            "Account_Number": "B45933",
             "Umbrella": "Tridel",
-            "Umbrella ID": "796",
-            "VB_NAME": "Residences Of Via Bloor Inc.",
+            "Umbrella_ID": "796",
+            "VB_Name": "Residences Of Via Bloor Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2017-01-30",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2024-01-16 18:19:23.000 +0000",
-            "Expiry Date": "2025-01-31",
+            "HCRA_INITIALLICENSEDATE": "2017-01-30 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2026-01-31T06:00:33.000Z",
+            "Expiry_Date": "2026-01-31 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "4800 Dufferin Street",
             "TELEPHONE": "416-661-9290",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "https://www.tridel.com",
             "EMAIL": "CMak@Tridel.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 755,
-            "SUMM_TOTAL": 755,
+            "SUMM_CONDO": 760,
+            "SUMM_TOTAL": 760,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -1243,25 +1243,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Via Bloor - Tower 2",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Via Bloor - Tower 2",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 585 Bloor St., E. ",
-            "# of Units": 388,
-            "# of Terminations": null,
+            "Address": "585 Bloor St., E.",
+            "#_of_Units": 388,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2023-03-07"
+            "Last_Status_Update": "2023-03-07 00:00:00"
         },
         {
-            "Condo Project Name": "Via Bloor - Tower 1",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Via Bloor - Tower 1",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 575 Bloor St., E. ",
-            "# of Units": 372,
-            "# of Terminations": null,
+            "Address": "575 Bloor St., E.",
+            "#_of_Units": 372,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-10-28"
+            "Last_Status_Update": "2022-10-28 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

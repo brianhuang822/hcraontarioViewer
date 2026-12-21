@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46018",
+            "Account_Number": "B46018",
             "Umbrella": "Skale",
-            "Umbrella ID": "12539468",
-            "VB_NAME": "2288116 Ontario Inc.",
+            "Umbrella_ID": "12539468",
+            "VB_Name": "2288116 Ontario Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2017-03-20",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-03-24 18:33:00.000 +0000",
-            "Expiry Date": "2024-03-21",
+            "HCRA_INITIALLICENSEDATE": "2017-03-20 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2026-03-21T05:00:15.000Z",
+            "Expiry_Date": "2026-03-21 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1000 Yonge Street",
             "TELEPHONE": "416-710-9898",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.skale.ca",
             "EMAIL": "info@skale.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -170,15 +170,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Bluffs",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Bluffs",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 2801 Kingston Rd. ",
-            "# of Units": 188,
-            "# of Terminations": null,
+            "Address": "2801 Kingston Rd.",
+            "#_of_Units": 185,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-10-27"
+            "Last_Status_Update": "2021-10-27 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B61794",
+            "Account_Number": "B61794",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Haveli Riverside Developments Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Haveli Riverside Developments Inc.",
             "OPERATINGNAME": null,
             "CITY": "Mississauga",
-            "HCRA_INITIALLICENSEDATE": "2022-11-23",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-10-16 19:02:01.000 +0000",
-            "Expiry Date": "2024-11-24",
+            "HCRA_INITIALLICENSEDATE": "2022-11-23 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2025-11-24T06:00:21.000Z",
+            "Expiry_Date": "2025-11-24 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "2001 Drew Road",
             "TELEPHONE": "416-712-5142",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "https://www.havelidevelopments.com/",
             "EMAIL": "heera@havelidevelopments.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -93,15 +93,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Kingsway on Riverside",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Kingsway on Riverside",
+            "Project_Status": "Cancelled",
             "Location": "WELLAND",
-            "Address": " 215 Riverside Drive ",
-            "# of Units": 28,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Address": "215 Riverside Drive",
+            "#_of_Units": 28,
+            "#_of_Terminations": 6,
+            "HCRA_CANCELLATIONREASON": "Vendor unable to obtain satisfactory financing;Sales threshold not met",
+            "Last_Status_Update": "2025-03-10 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

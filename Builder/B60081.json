@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60081",
+            "Account_Number": "B60081",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Incan Builders Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Incan Builders Inc.",
             "OPERATINGNAME": "Incan Builders Inc.",
             "CITY": "Calgary",
-            "HCRA_INITIALLICENSEDATE": "2021-08-27",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-08-01 02:22:28.000 +0000",
-            "Expiry Date": "2024-08-28",
+            "HCRA_INITIALLICENSEDATE": "2021-08-27 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2024-08-28T05:00:08.000Z",
+            "Expiry_Date": "2024-08-28 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "91 Aspen Summit Court South West",
             "TELEPHONE": "780-715-7158",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "https://www.incangroup.com",
             "EMAIL": "incanltd@gmail.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -71,5 +71,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

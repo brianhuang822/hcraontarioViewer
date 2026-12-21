@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48340",
+            "Account_Number": "B48340",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "La Pue International Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "La Pue International Inc.",
             "OPERATINGNAME": null,
             "CITY": "Niagara Falls",
-            "HCRA_INITIALLICENSEDATE": "2020-10-05",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-10-12 02:16:22.000 +0000",
-            "Expiry Date": "2024-10-06",
+            "HCRA_INITIALLICENSEDATE": "2020-10-05 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2026-09-04T15:25:10.000Z",
+            "Expiry_Date": "2024-10-06 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "6158 Allendale Avenue",
             "TELEPHONE": "647-705-9810",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "lapueinternational.com",
             "EMAIL": "lapueinternational@gmail.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -63,27 +63,28 @@
             "MEMBERLICENCESTATUS": null
         }
     ],
-    "builderCondoProjects": [
+    "builderCondoProjects": [],
+    "builderConditions": [],
+    "builderNOPs": [],
+    "builderInsolvency": [
         {
-            "Condo Project Name": "The Stanley District",
-            "Project Status": "In Progress",
-            "Location": "NIAGARA FALLS",
-            "Address": " 5510 Ferry St. ",
-            "# of Units": 65,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "The Stanley District",
-            "Project Status": "In Progress",
-            "Location": "NIAGARA FALLS",
-            "Address": " 5510 Ferry St. ",
-            "# of Units": 435,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "ACCOUNT": "La Pue International Inc.",
+            "LICENSE_NUMBER": "B48340",
+            "LICENSE_STATUS": "Expired",
+            "OBD_BANNER_POSTED": "Yes",
+            "DOCUMENT_NAME": "Receivership Order",
+            "DOC_SHAREPOINT_URL": "https://hcraontario.sharepoint.com/:b:/s/CRMProdPublic/IQDft23RLQ2QRrCfI5PpPLJGASSVdhxT69Hmtkb_1xA-W30",
+            "CRM_FLAG_ADDED": "Yes",
+            "RELATED_ENTITIES": "No",
+            "INSOLVENCY_PROCEEDING_TYPE": "Receivership",
+            "INSOLVENCY_FIRM": "KSV Advisory",
+            "PROJECT_NAMES": null,
+            "INSPECTION_OPENED": "Yes",
+            "DECISION_DATE": "2023-10-19",
+            "DATE_HCRA_INFORMED": "2024-03-19",
+            "INSOLVENCY_POSTED_DATE": null,
+            "INSOLVENCY_DISSOLVED_DATE": "2026-07-24T04:00:00.000Z",
+            "OBD_INTEGRATION_FIELD": "{\"Account\":\"La Pue International Inc.\",\"licenceNumber\":null,\"obdBannerPosted\":\"Yes\",\"DocumentName\":\"Receivership Order\",\"documentSharepointUrl\":\"https://hcraontario.sharepoint.com/:b:/s/CRMProdPublic/IQDft23RLQ2QRrCfI5PpPLJGASSVdhxT69Hmtkb_1xA-W30\"}"
         }
-    ],
-    "builderConditions": []
+    ]
 }

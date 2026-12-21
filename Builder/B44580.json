@@ -1,26 +1,26 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44580",
+            "Account_Number": "B44580",
             "Umbrella": "Lindvest",
-            "Umbrella ID": "12540791",
-            "VB_NAME": "Donmeg Developments Limited",
+            "Umbrella_ID": "12540791",
+            "VB_Name": "Donmeg Developments Limited",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2015-07-29",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-12 22:41:36.000 +0000",
-            "Expiry Date": "2024-07-30",
+            "HCRA_INITIALLICENSEDATE": "2015-07-29 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2024-07-30T05:00:13.000Z",
+            "Expiry_Date": "2024-07-30 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "3625 Dufferin Street",
             "TELEPHONE": "416-635-7575",
             "FAX": "416-630-3095",
             "WEBSITEURL": "www.lindvest.com",
             "EMAIL": "mklugmann@lindvest.com",
-            "ACCOUNTNUMBER": "B44580",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 655,
             "SUMM_TOTAL": 655,
@@ -467,15 +467,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Sonic",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Sonic",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 2 & 6 Sonic Way ",
-            "# of Units": 655,
-            "# of Terminations": null,
+            "Address": "2 & 6 Sonic Way",
+            "#_of_Units": 655,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-11-25"
+            "Last_Status_Update": "2020-11-25 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }
