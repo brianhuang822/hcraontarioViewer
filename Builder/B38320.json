@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B38320",
+            "Account_Number": "B38320",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "HDNL Development Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "HDNL Development Inc.",
             "OPERATINGNAME": null,
             "CITY": "Ottawa",
-            "HCRA_INITIALLICENSEDATE": "2021-09-08",
+            "HCRA_INITIALLICENSEDATE": "2021-09-08 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-07-26 16:15:03.000 +0000",
-            "Expiry Date": "2024-09-09",
+            "HCRA_LICENSERENEWEDON": "2026-07-24T14:36:42.000Z",
+            "Expiry_Date": "2027-09-09 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "277 Crestview Road",
             "TELEPHONE": "613-749-9600",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "https://www.hdnl.ca",
             "EMAIL": "denislaporte@hdnl.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
+            "SUMM_FREEHOLD": 1,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_TOTAL": 1,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -71,5 +71,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

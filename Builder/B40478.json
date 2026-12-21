@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B40478",
+            "Account_Number": "B40478",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "677443 Ontario Limited",
+            "Umbrella_ID": null,
+            "VB_Name": "677443 Ontario Limited",
             "OPERATINGNAME": "MS Developments",
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2010-09-29",
+            "HCRA_INITIALLICENSEDATE": "2010-09-29 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-08-29 13:47:04.000 +0000",
-            "Expiry Date": "2024-09-30",
+            "HCRA_LICENSERENEWEDON": "2026-08-11T12:22:15.000Z",
+            "Expiry_Date": "2027-09-30 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "44A Dufflaw Road",
             "TELEPHONE": "416-821-5392",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.victorialake.ca",
             "EMAIL": "markfuerst@sympatico.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 19,
@@ -79,25 +79,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Victoria Lake Vacation Homes",
-            "Project Status": null,
+            "Condo_Project_Name": "Victoria Lake Vacation Homes",
+            "Project_Status": "Pending",
             "Location": "KIRKFIELD",
             "Address": "3006 Victoria Rd.",
-            "# of Units": 31,
-            "# of Terminations": null,
+            "#_of_Units": 31,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "Victoria Lake Vacation Homes",
-            "Project Status": null,
+            "Condo_Project_Name": "Victoria Lake Vacation Homes",
+            "Project_Status": "Pending",
             "Location": "KIRKFIELD",
             "Address": "3006 Victoria Rd.",
-            "# of Units": 44,
-            "# of Terminations": null,
+            "#_of_Units": 44,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

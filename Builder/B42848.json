@@ -1,26 +1,26 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B42848",
+            "Account_Number": "B42848",
             "Umbrella": "Highmark Homes",
-            "Umbrella ID": "12366051",
-            "VB_NAME": "Whitby (Brock and Rossland) Developments Inc.",
+            "Umbrella_ID": "12366051",
+            "VB_Name": "Whitby (Brock and Rossland) Developments Inc.",
             "OPERATINGNAME": null,
             "CITY": "Concord",
-            "HCRA_INITIALLICENSEDATE": "2013-04-19",
+            "HCRA_INITIALLICENSEDATE": "2013-04-19 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-10-25 17:05:15.000 +0000",
-            "Expiry Date": "2024-12-02",
+            "HCRA_LICENSERENEWEDON": "2026-10-19T13:55:52.000Z",
+            "Expiry_Date": "2027-12-02 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "9000 Keele Street",
             "TELEPHONE": "905-760-2631",
             "FAX": "905-760-1301",
             "WEBSITEURL": "www.highmarkhomes.ca",
             "EMAIL": "joseph@highmarkhomes.ca",
-            "ACCOUNTNUMBER": "B42848",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 60,
             "SUMM_CONDO": 157,
             "SUMM_TOTAL": 217,
@@ -139,25 +139,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Triumph-Phase Two Condominium",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Triumph-Phase Two Condominium",
+            "Project_Status": "Completed",
             "Location": "WHITBY",
             "Address": "  Donald Fleming Way ",
-            "# of Units": 109,
-            "# of Terminations": null,
+            "#_of_Units": 109,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-03-19"
+            "Last_Status_Update": "2020-03-19 00:00:00"
         },
         {
-            "Condo Project Name": "Triumph-Phase One Condominium",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Triumph-Phase One Condominium",
+            "Project_Status": "Completed",
             "Location": "WHITBY",
             "Address": "Pallock Hill Way",
-            "# of Units": 48,
-            "# of Terminations": null,
+            "#_of_Units": 48,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-09-11"
+            "Last_Status_Update": "2018-09-11 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

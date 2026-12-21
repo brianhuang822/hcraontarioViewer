@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B38661",
+            "Account_Number": "B38661",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Amexon Property Development Corporation",
+            "Umbrella_ID": null,
+            "VB_Name": "Amexon Property Development Corporation",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2008-05-29",
+            "HCRA_INITIALLICENSEDATE": "2008-05-29 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-08-08 13:39:18.000 +0000",
-            "Expiry Date": "2024-05-30",
+            "HCRA_LICENSERENEWEDON": "2026-07-14T13:36:08.000Z",
+            "Expiry_Date": "2027-05-30 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1000 Finch Avenue West",
             "TELEPHONE": "416-467-1893",
@@ -18,13 +18,13 @@
             "WEBSITEURL": null,
             "EMAIL": "aevans@amexon.com",
             "ACCOUNTNUMBER": "B38661",
-            "Total Outstanding Amount": 0,
+            "Total_Outstanding_Amount": 0,
             "TAB": 0,
             "BREACH": 0,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 447,
-            "SUMM_TOTAL": 447,
-            "SUMM_CC": 7,
+            "SUMM_CONDO": 676,
+            "SUMM_TOTAL": 676,
+            "SUMM_CC": 8,
             "SUMM_MINOR": 1,
             "SUMM_MINOR_AMT": 1529.47,
             "SUMM_MAJOR": 0,
@@ -93,55 +93,56 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Residences at Central Park - East Tower",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Residences at Central Park",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 1206 Sheppard Avenue East ",
-            "# of Units": 393,
-            "# of Terminations": null,
+            "Address": "29 Green Trail Court",
+            "#_of_Units": 322,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2026-07-24 00:00:00"
         },
         {
-            "Condo Project Name": "The Residences of U Avenue",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Residences of U Avenue",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 480-488 University Ave. ",
-            "# of Units": 453,
-            "# of Terminations": null,
+            "Address": "480-488 University Ave.",
+            "#_of_Units": 453,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-04-16"
+            "Last_Status_Update": "2020-04-16 00:00:00"
         },
         {
-            "Condo Project Name": "South Beach Condos + Lofts",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "South Beach Condos + Lofts",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "90 Park Lawn Rd.",
-            "# of Units": 313,
-            "# of Terminations": null,
+            "#_of_Units": 313,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2013-01-16"
+            "Last_Status_Update": "2013-01-16 00:00:00"
         },
         {
-            "Condo Project Name": "South Beach Condos + Lofts",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "South Beach Condos + Lofts",
+            "Project_Status": "Completed",
             "Location": "ETOBICOKE",
             "Address": "88 Park Lawn Rd.",
-            "# of Units": 313,
-            "# of Terminations": null,
+            "#_of_Units": 313,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2012-06-07"
+            "Last_Status_Update": "2012-06-07 00:00:00"
         },
         {
-            "Condo Project Name": "The Residences at Central Park",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Residences at Central Park - East Tower",
+            "Project_Status": "In Progress",
             "Location": "TORONTO",
-            "Address": " 1200 Sheppard Avenue East ",
-            "# of Units": 322,
-            "# of Terminations": null,
+            "Address": "1206 Sheppard Avenue East",
+            "#_of_Units": 393,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

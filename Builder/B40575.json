@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B40575",
+            "Account_Number": "B40575",
             "Umbrella": "Van El",
-            "Umbrella ID": "12428440",
-            "VB_NAME": "2168987 Ontario Inc.",
-            "OPERATINGNAME": "Van El",
+            "Umbrella_ID": "12428440",
+            "VB_Name": "2168987 Ontario Inc.",
+            "OPERATINGNAME": "Van El Homes",
             "CITY": "Brantford",
-            "HCRA_INITIALLICENSEDATE": "2010-07-12",
+            "HCRA_INITIALLICENSEDATE": "2010-07-12 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-05 15:36:12.000 +0000",
-            "Expiry Date": "2024-07-13",
+            "HCRA_LICENSERENEWEDON": "2026-11-10T21:06:50.000Z",
+            "Expiry_Date": "2027-07-13 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "360 Oakhill Drive",
             "TELEPHONE": "519-717-6096",
@@ -18,13 +18,13 @@
             "WEBSITEURL": "www.vanel.ca",
             "EMAIL": "lori@vanel.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 19,
+            "SUMM_FREEHOLD": 26,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 19,
-            "SUMM_CC": 0,
+            "SUMM_TOTAL": 26,
+            "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -91,15 +91,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "McAlister Mills",
-            "Project Status": null,
+            "Condo_Project_Name": "McAlister Mills",
+            "Project_Status": "Pending",
             "Location": "TORONTO",
             "Address": "501 Burtch Rd.",
-            "# of Units": 7,
-            "# of Terminations": null,
+            "#_of_Units": 7,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B38380",
+            "Account_Number": "B38380",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Greycliff Homes Ltd.",
+            "Umbrella_ID": null,
+            "VB_Name": "Greycliff Homes Ltd.",
             "OPERATINGNAME": null,
             "CITY": "CONCORD",
-            "HCRA_INITIALLICENSEDATE": "2008-03-25",
+            "HCRA_INITIALLICENSEDATE": "2008-03-25 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-03-25 04:00:00.000 +0000",
-            "Expiry Date": "2024-03-26",
+            "HCRA_LICENSERENEWEDON": "2026-02-06T21:27:41.000Z",
+            "Expiry_Date": "2027-03-26 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "3000 Langstaff Rd., Unit 7",
             "TELEPHONE": "905-660-4341",
             "FAX": "905-660-4348",
             "WEBSITEURL": "www.greycliffhomes.com",
             "EMAIL": "tina@newempiredesignbuild.com",
-            "ACCOUNTNUMBER": "B38380",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 149,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": 73,
             "SUMM_CONDO": 20,
-            "SUMM_TOTAL": 169,
-            "SUMM_CC": 8,
-            "SUMM_MINOR": 2,
-            "SUMM_MINOR_AMT": 10734,
+            "SUMM_TOTAL": 93,
+            "SUMM_CC": 3,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 9825,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 10734
+            "SUMM_TOTAL_CLAIMS": 9825
         }
     ],
     "builderPDOs": [
@@ -93,35 +93,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Greycliffe Homes 21 Diana",
-            "Project Status": null,
-            "Location": "BRANTFORD",
-            "Address": "21 Diana Ave.",
-            "# of Units": 11,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "20 McConkey Cres.",
-            "Project Status": null,
-            "Location": "BRANTFORD",
-            "Address": "20 McConkey Cres.",
-            "# of Units": 116,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Terra Verde",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Terra Verde",
+            "Project_Status": "Completed",
             "Location": "KINGSTON",
             "Address": " 1005/1015 Terra Verde Way ",
-            "# of Units": 22,
-            "# of Terminations": null,
+            "#_of_Units": 22,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-03-24"
+            "Last_Status_Update": "2020-03-24 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Villa D'este",
+            "Project_Status": "Pending",
+            "Location": "KINGSTON",
+            "Address": "1500-1531 Appian Way",
+            "#_of_Units": 32,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

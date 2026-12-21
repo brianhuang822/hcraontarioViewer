@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B41534",
+            "Account_Number": "B41534",
             "Umbrella": "Hunt Homes",
-            "Umbrella ID": "12497132",
-            "VB_NAME": "Hunt Homes Inc.",
+            "Umbrella_ID": "12497132",
+            "VB_Name": "Hunt Homes Inc.",
             "OPERATINGNAME": null,
             "CITY": "Woodstock",
-            "HCRA_INITIALLICENSEDATE": "2011-08-24",
+            "HCRA_INITIALLICENSEDATE": "2011-08-24 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-07-31 20:46:15.000 +0000",
-            "Expiry Date": "2024-08-25",
+            "HCRA_LICENSERENEWEDON": "2026-07-16T11:52:52.000Z",
+            "Expiry_Date": "2027-08-25 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "313 Tecumseh Street",
             "TELEPHONE": "519-539-2262",
-            "FAX": "519/539-0792",
+            "FAX": "519-539-0792",
             "WEBSITEURL": "www.hunthomes.ca",
             "EMAIL": "maryann@hunthomes.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 138,
+            "SUMM_FREEHOLD": 139,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 138,
+            "SUMM_TOTAL": 139,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -89,6 +89,18 @@
             "MEMBERLICENCESTATUS": "Licensed"
         }
     ],
-    "builderCondoProjects": [],
-    "builderConditions": []
+    "builderCondoProjects": [
+        {
+            "Condo_Project_Name": "Anderson Street Condominium",
+            "Project_Status": "In Progress",
+            "Location": "WOODSTOCK",
+            "Address": "19 Anderson Street",
+            "#_of_Units": 3,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        }
+    ],
+    "builderConditions": [],
+    "builderNOPs": []
 }

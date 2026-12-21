@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B43163",
+            "Account_Number": "B43163",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Mikmada Homes Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Mikmada Homes Inc.",
             "OPERATINGNAME": null,
             "CITY": "Burlington",
-            "HCRA_INITIALLICENSEDATE": "2014-02-28",
+            "HCRA_INITIALLICENSEDATE": "2014-02-28 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2024-01-19 14:42:52.000 +0000",
-            "Expiry Date": "2025-03-01",
+            "HCRA_LICENSERENEWEDON": "2026-01-27T16:24:46.000Z",
+            "Expiry_Date": "2027-03-01 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "PO Box 220",
             "TELEPHONE": "905-336-7335",
@@ -18,13 +18,13 @@
             "WEBSITEURL": "www.mikmadahomes.com",
             "EMAIL": "info@mikmadahomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 98,
+            "SUMM_FREEHOLD": 80,
             "SUMM_CONDO": 78,
-            "SUMM_TOTAL": 176,
-            "SUMM_CC": 1,
+            "SUMM_TOTAL": 158,
+            "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -79,25 +79,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Gemstone",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Gemstone",
+            "Project_Status": "Completed",
             "Location": "WATERDOWN",
             "Address": " 383 Dundas St. E. ",
-            "# of Units": 36,
-            "# of Terminations": null,
+            "#_of_Units": 36,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-08-31"
+            "Last_Status_Update": "2022-08-31 00:00:00"
         },
         {
-            "Condo Project Name": "Gemstone",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Gemstone",
+            "Project_Status": "Completed",
             "Location": "WATERDOWN",
             "Address": " 383 Dundas St. E. ",
-            "# of Units": 43,
-            "# of Terminations": null,
+            "#_of_Units": 43,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-10-21"
+            "Last_Status_Update": "2021-10-21 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,24 +1,24 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B39637",
+            "Account_Number": "B39637",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Jarnel Contracting Ltd.",
+            "Umbrella_ID": null,
+            "VB_Name": "Jarnel Contracting Ltd.",
             "OPERATINGNAME": null,
             "CITY": "Keewatin",
-            "HCRA_INITIALLICENSEDATE": "2009-05-22",
+            "HCRA_INITIALLICENSEDATE": "2009-05-22 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-09 19:54:17.000 +0000",
-            "Expiry Date": "2024-05-23",
+            "HCRA_LICENSERENEWEDON": "2026-06-29T13:28:27.000Z",
+            "Expiry_Date": "2027-05-23 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1458 Huron Street",
             "TELEPHONE": "807-547-3116",
             "FAX": "807-547-3129",
             "WEBSITEURL": "www.jarnelcontracting.ca",
-            "EMAIL": "lee@jarnel.ca",
+            "EMAIL": "rob@jarnel.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 2,
@@ -70,6 +70,18 @@
             "MEMBERLICENCESTATUS": null
         }
     ],
-    "builderCondoProjects": [],
-    "builderConditions": []
+    "builderCondoProjects": [
+        {
+            "Condo_Project_Name": "Rocky Heights Condos",
+            "Project_Status": "In Progress",
+            "Location": "KENORA",
+            "Address": "Rocky Heights Road",
+            "#_of_Units": 6,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        }
+    ],
+    "builderConditions": [],
+    "builderNOPs": []
 }

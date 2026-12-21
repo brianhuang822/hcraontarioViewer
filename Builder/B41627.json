@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B41627",
+            "Account_Number": "B41627",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Sanmike Construction Limited",
+            "Umbrella_ID": null,
+            "VB_Name": "Sanmike Construction Limited",
             "OPERATINGNAME": "St. Regis Homes",
             "CITY": "North York",
-            "HCRA_INITIALLICENSEDATE": "2011-11-01",
+            "HCRA_INITIALLICENSEDATE": "2011-11-01 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-11 15:13:31.000 +0000",
-            "Expiry Date": "2024-11-02",
+            "HCRA_LICENSERENEWEDON": "2026-10-08T18:10:42.000Z",
+            "Expiry_Date": "2027-11-02 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "25 Sable Street",
             "TELEPHONE": "416-787-6633",
             "FAX": "416-231-2068",
             "WEBSITEURL": "www.stregishomes.ca",
             "EMAIL": "jacqueline@stregishomes.ca",
-            "ACCOUNTNUMBER": "B41627",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 67,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": 6,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 67,
+            "SUMM_TOTAL": 6,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -100,15 +100,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Mission Hill On Bayview",
-            "Project Status": null,
+            "Condo_Project_Name": "Mission Hill On Bayview",
+            "Project_Status": "Pending",
             "Location": "RICHMOND HILL",
             "Address": "10665 Bayview Ave.",
-            "# of Units": 65,
-            "# of Terminations": null,
+            "#_of_Units": 65,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

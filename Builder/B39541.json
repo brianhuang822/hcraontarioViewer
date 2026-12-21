@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B39541",
+            "Account_Number": "B39541",
             "Umbrella": "Brigil Homes",
-            "Umbrella ID": "11990816",
-            "VB_NAME": "3223701 Canada Inc.",
+            "Umbrella_ID": "11990816",
+            "VB_Name": "3223701 Canada Inc.",
             "OPERATINGNAME": "Brigil Construction",
-            "CITY": "GATINEAU",
-            "HCRA_INITIALLICENSEDATE": "2009-04-22",
-            "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2020-10-27 13:30:01.000 +0000",
-            "Expiry Date": null,
+            "CITY": "Ottawa",
+            "HCRA_INITIALLICENSEDATE": "2026-08-21 00:00:00",
+            "LICENCE_STATUS": "Licensed",
+            "HCRA_LICENSERENEWEDON": "2026-08-21T18:47:31.000Z",
+            "Expiry_Date": "2027-08-22 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
-            "ADDRESS": "98 Rue Lois",
+            "ADDRESS": "8865 Jeanne-d'Arc Boulevard North",
             "TELEPHONE": "819-243-7392",
             "FAX": "819-243-5126",
             "WEBSITEURL": "www.brigil.com",
-            "EMAIL": "slacroix@brigil.com",
+            "EMAIL": "melissadesjardins@brigil.com",
             "ACCOUNTNUMBER": "B39541",
-            "Total Outstanding Amount": 0,
+            "Total_Outstanding_Amount": 0,
             "TAB": 0,
             "BREACH": 0,
-            "SUMM_FREEHOLD": 170,
-            "SUMM_CONDO": 52,
-            "SUMM_TOTAL": 222,
-            "SUMM_CC": 11,
-            "SUMM_MINOR": 3,
-            "SUMM_MINOR_AMT": 14340.12,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 14340.12
+            "SUMM_FREEHOLD": 112,
+            "SUMM_CONDO": 48,
+            "SUMM_TOTAL": 160,
+            "SUMM_CC": 10,
+            "SUMM_MINOR": 2,
+            "SUMM_MINOR_AMT": 13340.12,
+            "SUMM_MAJOR": 1,
+            "SUMM_MAJOR_AMT": 84181.27,
+            "SUMM_TOTAL_CLAIMS": 97521.39
         }
     ],
     "builderPDOs": [
@@ -187,35 +187,36 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Heritage Hills",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Heritage Hills",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": "122,126 Battersea Cr. And 25 Earlton Private",
-            "# of Units": 28,
-            "# of Terminations": null,
+            "#_of_Units": 28,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-01-08"
+            "Last_Status_Update": "2016-01-08 00:00:00"
         },
         {
-            "Condo Project Name": "Petries Landing II",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Petries Landing II",
+            "Project_Status": "Completed",
             "Location": "ORLEANS",
-            "Address": " Prestige Cir.",
-            "# of Units": 40,
-            "# of Terminations": null,
+            "Address": "Prestige Cir.",
+            "#_of_Units": 40,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2014-09-26"
+            "Last_Status_Update": "2014-09-26 00:00:00"
         },
         {
-            "Condo Project Name": "Petrie's Landing II",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Petrie's Landing II",
+            "Project_Status": "Completed",
             "Location": "ORLEANS",
             "Address": "North Service Rd",
-            "# of Units": 40,
-            "# of Terminations": null,
+            "#_of_Units": 40,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2012-10-22"
+            "Last_Status_Update": "2012-10-22 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

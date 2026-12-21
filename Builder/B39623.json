@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B39623",
+            "Account_Number": "B39623",
             "Umbrella": "Zeina Custom Homes",
-            "Umbrella ID": "12545295",
-            "VB_NAME": "1376412 Ontario Limited",
+            "Umbrella_ID": "12545295",
+            "VB_Name": "1376412 Ontario Limited",
             "OPERATINGNAME": null,
             "CITY": "Ancaster",
-            "HCRA_INITIALLICENSEDATE": "2009-12-23",
+            "HCRA_INITIALLICENSEDATE": "2009-12-23 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-10-31 14:21:56.000 +0000",
-            "Expiry Date": "2024-12-24",
+            "HCRA_LICENSERENEWEDON": "2026-12-10T20:26:51.000Z",
+            "Expiry_Date": "2027-12-24 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "27 Legend Court",
             "TELEPHONE": "905-921-0020",
@@ -18,18 +18,18 @@
             "WEBSITEURL": " ",
             "EMAIL": "info@zeinahomes.ca",
             "ACCOUNTNUMBER": "B39623",
-            "Total Outstanding Amount": 0,
+            "Total_Outstanding_Amount": 8771.25,
             "TAB": 0,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 87,
+            "BREACH": 8771.25,
+            "SUMM_FREEHOLD": 66,
             "SUMM_CONDO": 2,
-            "SUMM_TOTAL": 89,
+            "SUMM_TOTAL": 68,
             "SUMM_CC": 1,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_MINOR": 3,
+            "SUMM_MINOR_AMT": 36460,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 36460
         }
     ],
     "builderPDOs": [
@@ -84,25 +84,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Alayche Towns",
-            "Project Status": "In Progress",
-            "Location": "WELLAND",
-            "Address": " 144A Thorold Rd. ",
-            "# of Units": 16,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Summerside Mews",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Summerside Mews",
+            "Project_Status": "In Progress",
             "Location": "FONTHILL",
             "Address": " 19-39 Wellspring Way ",
-            "# of Units": 6,
-            "# of Terminations": null,
+            "#_of_Units": 6,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Alayche Towns",
+            "Project_Status": "In Progress",
+            "Location": "WELLAND",
+            "Address": " 144A Thorold Rd. ",
+            "#_of_Units": 16,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

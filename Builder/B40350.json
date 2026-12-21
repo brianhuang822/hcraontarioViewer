@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B40350",
+            "Account_Number": "B40350",
             "Umbrella": "Riverview",
-            "Umbrella ID": "12539404",
-            "VB_NAME": "Pinevest Homes Inc.",
-            "OPERATINGNAME": null,
+            "Umbrella_ID": "12539404",
+            "VB_Name": "Pinevest Homes Inc.",
+            "OPERATINGNAME": "Pinevest Homes Inc.",
             "CITY": "Paris",
-            "HCRA_INITIALLICENSEDATE": "2010-05-26",
+            "HCRA_INITIALLICENSEDATE": "2010-05-26 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-10-03 15:53:58.000 +0000",
-            "Expiry Date": "2024-05-27",
+            "HCRA_LICENSERENEWEDON": "2026-08-28T16:39:56.000Z",
+            "Expiry_Date": "2027-05-27 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1 Grand River Street North",
             "TELEPHONE": "519-442-1786",
             "FAX": "519-442-5138",
             "WEBSITEURL": "www.pinevesthomes.com",
-            "EMAIL": "brad@pinevest.ca",
+            "EMAIL": "ben@pinevest.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 64,
-            "SUMM_CONDO": 12,
-            "SUMM_TOTAL": 76,
+            "SUMM_FREEHOLD": 69,
+            "SUMM_CONDO": 20,
+            "SUMM_TOTAL": 89,
             "SUMM_CC": 1,
             "SUMM_MINOR": 1,
             "SUMM_MINOR_AMT": 3100,
@@ -174,45 +174,46 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Cedars",
-            "Project Status": null,
-            "Location": "PARIS",
-            "Address": "59 Cedar St.(is At The Cross Of Rest Acres Rd.in Paris",
-            "# of Units": 23,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "The Groves",
-            "Project Status": null,
-            "Location": "PARIS",
-            "Address": "23 Cedar Street",
-            "# of Units": 25,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Highland Ridge",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Highland Ridge",
+            "Project_Status": "Completed",
             "Location": "PARIS",
             "Address": "244 Dundas St. W.",
-            "# of Units": 9,
-            "# of Terminations": null,
+            "#_of_Units": 9,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2014-03-27"
+            "Last_Status_Update": "2014-03-27 00:00:00"
         },
         {
-            "Condo Project Name": "TBD",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "TBD",
+            "Project_Status": "Completed",
             "Location": "ST. GEORGE BRANT",
             "Address": "26 Reid St.",
-            "# of Units": 8,
-            "# of Terminations": null,
+            "#_of_Units": 8,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2012-12-14"
+            "Last_Status_Update": "2012-12-14 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "The Cedars",
+            "Project_Status": "Pending",
+            "Location": "PARIS",
+            "Address": "59 Cedar St.(is At The Cross Of Rest Acres Rd.in Paris",
+            "#_of_Units": 23,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "The Groves",
+            "Project_Status": "Pending",
+            "Location": "PARIS",
+            "Address": "23 Cedar Street",
+            "#_of_Units": 25,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

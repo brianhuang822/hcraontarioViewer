@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B38963",
+            "Account_Number": "B38963",
             "Umbrella": "Pinewood Group",
-            "Umbrella ID": "12539719",
-            "VB_NAME": "Niagara Innovative Living Inc.",
+            "Umbrella_ID": "12539719",
+            "VB_Name": "Niagara Innovative Living Inc.",
             "OPERATINGNAME": null,
             "CITY": "Niagara Falls",
-            "HCRA_INITIALLICENSEDATE": "2008-08-12",
+            "HCRA_INITIALLICENSEDATE": "2008-08-12 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2024-01-16 16:45:18.000 +0000",
-            "Expiry Date": "2024-08-13",
+            "HCRA_LICENSERENEWEDON": "2026-10-23T19:45:17.000Z",
+            "Expiry_Date": "2027-08-13 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "2125 Fruitbelt Parkway",
             "TELEPHONE": "905-262-2000",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "http://www.niagarainnovativeliving.ca",
             "EMAIL": "office@niagarainnovativeliving.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 104,
-            "SUMM_TOTAL": 104,
+            "SUMM_CONDO": 61,
+            "SUMM_TOTAL": 61,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -178,55 +178,56 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Coveteur",
-            "Project Status": null,
-            "Location": "ST. CATHARINES",
-            "Address": " 2 Arbour Vale Common ",
-            "# of Units": 41,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Mapleview Terrace",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Mapleview Terrace",
+            "Project_Status": "Completed",
             "Location": "WELLAND",
             "Address": " 529 South Pelham Rd. ",
-            "# of Units": 33,
-            "# of Terminations": null,
+            "#_of_Units": 33,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-07-06"
+            "Last_Status_Update": "2020-07-06 00:00:00"
         },
         {
-            "Condo Project Name": "Wood St. Condo's",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Wood St. Condo's",
+            "Project_Status": "Completed",
             "Location": "ST. CATHARINES",
             "Address": "14&16 Wood St.",
-            "# of Units": 27,
-            "# of Terminations": null,
+            "#_of_Units": 27,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-04-05"
+            "Last_Status_Update": "2018-04-05 00:00:00"
         },
         {
-            "Condo Project Name": "Walkers Creek Condominium",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Walkers Creek Condominium",
+            "Project_Status": "Completed",
             "Location": "ST. CATHARINES",
-            "Address": " 379 Scott St. ",
-            "# of Units": 44,
-            "# of Terminations": null,
+            "Address": "379 Scott St.",
+            "#_of_Units": 44,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2014-11-10"
+            "Last_Status_Update": "2014-11-10 00:00:00"
         },
         {
-            "Condo Project Name": "Stamford Village Condominiums",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Stamford Village Condominiums",
+            "Project_Status": "Completed",
             "Location": "NIAGARA FALLS",
             "Address": "2799 St. Paul Ave.",
-            "# of Units": 39,
-            "# of Terminations": null,
+            "#_of_Units": 39,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2008-10-30"
+            "Last_Status_Update": "2008-10-30 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Coveteur",
+            "Project_Status": "In Progress",
+            "Location": "ST. CATHARINES",
+            "Address": "2 Arbour Vale Common",
+            "#_of_Units": 41,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

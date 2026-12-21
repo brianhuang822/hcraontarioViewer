@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B38374",
+            "Account_Number": "B38374",
             "Umbrella": "Mattamy Homes",
-            "Umbrella ID": "3337",
-            "VB_NAME": "Mattamy (Half Moon Bay) Limited",
-            "OPERATINGNAME": "Half Moon Bay",
+            "Umbrella_ID": "3337",
+            "VB_Name": "Mattamy (Half Moon Bay) Limited",
+            "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2008-02-19",
+            "HCRA_INITIALLICENSEDATE": "2008-02-19 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2024-01-03 19:43:51.000 +0000",
-            "Expiry Date": "2025-02-20",
+            "HCRA_LICENSERENEWEDON": "2026-04-14T12:14:06.000Z",
+            "Expiry_Date": "2027-02-20 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "66 Wellington Street West",
             "TELEPHONE": "416-637-0900",
             "FAX": "613-831-9060",
             "WEBSITEURL": "www.mattamyhomes.com",
             "EMAIL": "renee.medeiros@mattamycorp.com",
-            "ACCOUNTNUMBER": "B38374",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 553,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": 647,
             "SUMM_CONDO": 226,
-            "SUMM_TOTAL": 779,
+            "SUMM_TOTAL": 873,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -2001,35 +2001,36 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Half Moon Bay West - Phase 3",
-            "Project Status": null,
+            "Condo_Project_Name": "Half Moon Bay West - Phase 5",
+            "Project_Status": "Completed",
+            "Location": "NEPEAN",
+            "Address": "2290 Watercolours Way",
+            "#_of_Units": 72,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2021-08-16 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Half Moon Bay North",
+            "Project_Status": "Completed",
+            "Location": "OTTAWA",
+            "Address": "Watercolours Way / Walleye Private",
+            "#_of_Units": 60,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2021-01-25 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Half Moon Bay West - Phase 3",
+            "Project_Status": "Pending",
             "Location": "OTTAWA",
             "Address": " 3345 Borrisokane Rd. ",
-            "# of Units": 94,
-            "# of Terminations": null,
+            "#_of_Units": 94,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Half Moon Bay West - Phase 5",
-            "Project Status": "Completed",
-            "Location": "NEPEAN",
-            "Address": " 2290 Watercolours Way ",
-            "# of Units": 72,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-08-16"
-        },
-        {
-            "Condo Project Name": "Half Moon Bay North",
-            "Project Status": "Completed",
-            "Location": "OTTAWA",
-            "Address": "2444 Watercolours Way",
-            "# of Units": 60,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-01-25"
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

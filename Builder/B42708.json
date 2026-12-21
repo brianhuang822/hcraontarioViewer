@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B42708",
+            "Account_Number": "B42708",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Leahy Excavations Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Leahy Excavations Inc.",
             "OPERATINGNAME": null,
             "CITY": "Otonabee",
-            "HCRA_INITIALLICENSEDATE": "2013-04-16",
+            "HCRA_INITIALLICENSEDATE": "2013-04-16 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-03-29 19:18:08.000 +0000",
-            "Expiry Date": "2024-04-17",
+            "HCRA_LICENSERENEWEDON": "2026-05-26T14:19:31.000Z",
+            "Expiry_Date": "2027-04-17 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "2187 Keene Road",
             "TELEPHONE": "705-740-4356",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "info@leahyexcavationsinc.ca",
             "EMAIL": "leahyexcavation@nexicom.net",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 12,
+            "SUMM_FREEHOLD": 8,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 12,
+            "SUMM_TOTAL": 8,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -72,15 +72,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Village at Locks",
-            "Project Status": null,
+            "Condo_Project_Name": "Village at Locks",
+            "Project_Status": "Pending",
             "Location": "PETERBOROUGH",
             "Address": "Brinton Dr.",
-            "# of Units": 4,
-            "# of Terminations": null,
+            "#_of_Units": 4,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

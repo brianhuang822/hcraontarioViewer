@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B41204",
+            "Account_Number": "B41204",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Solid Construction Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Solid Construction Inc.",
             "OPERATINGNAME": null,
             "CITY": "Kenora",
-            "HCRA_INITIALLICENSEDATE": "2011-05-06",
+            "HCRA_INITIALLICENSEDATE": "2011-05-06 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-05 19:31:10.000 +0000",
-            "Expiry Date": "2024-05-07",
+            "HCRA_LICENSERENEWEDON": "2026-07-08T14:55:52.000Z",
+            "Expiry_Date": "2027-05-07 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "61 Taillieu Road",
             "TELEPHONE": "807-466-1111",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.solidconstruction.ca",
             "EMAIL": "dan@solidconstruction.ca",
             "ACCOUNTNUMBER": "B41204",
-            "Total Outstanding Amount": 63632.5,
+            "Total_Outstanding_Amount": 0,
             "TAB": 0,
-            "BREACH": 63632.5,
-            "SUMM_FREEHOLD": 2,
+            "BREACH": 0,
+            "SUMM_FREEHOLD": 1,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 2,
+            "SUMM_TOTAL": 1,
             "SUMM_CC": 2,
             "SUMM_MINOR": 1,
             "SUMM_MINOR_AMT": 61860,
@@ -71,5 +71,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

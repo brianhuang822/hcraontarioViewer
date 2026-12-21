@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B40640",
+            "Account_Number": "B40640",
             "Umbrella": "Pratt Homes Barrie",
-            "Umbrella ID": "12434587",
-            "VB_NAME": "H. Hansen Development Inc.",
+            "Umbrella_ID": "12434587",
+            "VB_Name": "H. Hansen Development Inc.",
             "OPERATINGNAME": null,
             "CITY": "Barrie",
-            "HCRA_INITIALLICENSEDATE": "2010-08-13",
+            "HCRA_INITIALLICENSEDATE": "2010-08-13 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-08-22 20:03:40.000 +0000",
-            "Expiry Date": "2024-09-01",
+            "HCRA_LICENSERENEWEDON": "2026-07-16T11:53:03.000Z",
+            "Expiry_Date": "2027-09-01 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "35 Worsley Street",
             "TELEPHONE": "705-792-3883",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.pratthomes.ca",
             "EMAIL": "khansen@pratthomes.ca",
             "ACCOUNTNUMBER": "B40640",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
+            "Total_Outstanding_Amount": 841.85,
+            "TAB": 841.85,
             "BREACH": 0,
-            "SUMM_FREEHOLD": 675,
-            "SUMM_CONDO": 12,
-            "SUMM_TOTAL": 687,
+            "SUMM_FREEHOLD": 778,
+            "SUMM_CONDO": 0,
+            "SUMM_TOTAL": 778,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -77,25 +77,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Ardagh Bluffs",
-            "Project Status": null,
-            "Location": "BARRIE",
-            "Address": "271 Townline Rd.",
-            "# of Units": 25,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Southwoods",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Southwoods",
+            "Project_Status": "Completed",
             "Location": "BARRIE",
             "Address": "Harvie Rd. And Veteran's Dr.",
-            "# of Units": 88,
-            "# of Terminations": null,
+            "#_of_Units": 88,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2013-01-23"
+            "Last_Status_Update": "2013-01-23 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Ardagh Bluffs",
+            "Project_Status": "Pending",
+            "Location": "BARRIE",
+            "Address": "271 Townline Rd.",
+            "#_of_Units": 25,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

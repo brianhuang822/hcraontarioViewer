@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B41052",
+            "Account_Number": "B41052",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Hillside Partners Limited Partnership (GP) Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Hillside Partners Limited Partnership (GP) Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2011-03-21",
+            "HCRA_INITIALLICENSEDATE": "2011-03-21 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-03-28 01:39:50.000 +0000",
-            "Expiry Date": "2024-03-22",
+            "HCRA_LICENSERENEWEDON": "2026-01-27T17:04:14.000Z",
+            "Expiry_Date": "2027-03-22 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "20 Bay Street",
             "TELEPHONE": "647-244-8182",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.treetopsliving.com",
             "EMAIL": "gregory@clubleisure.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 24,
-            "SUMM_TOTAL": 24,
+            "SUMM_CONDO": 49,
+            "SUMM_TOTAL": 49,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -79,65 +79,66 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "TreeTops",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "TreeTops",
+            "Project_Status": "Completed",
             "Location": "HUNTSVILLE",
-            "Address": "  Treetops Lane ",
-            "# of Units": 24,
-            "# of Terminations": null,
+            "Address": "9/11/13 Treetops Lane",
+            "#_of_Units": 30,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2026-03-10 00:00:00"
         },
         {
-            "Condo Project Name": "TreeTops",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Treetops",
+            "Project_Status": "Completed",
             "Location": "HUNTSVILLE",
-            "Address": "  Treetops Lane ",
-            "# of Units": 18,
-            "# of Terminations": null,
+            "Address": "2 Treetops Lane",
+            "#_of_Units": 6,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2025-03-27 00:00:00"
         },
         {
-            "Condo Project Name": "TreeTops",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Phase 2 of Treetops",
+            "Project_Status": "Completed",
             "Location": "HUNTSVILLE",
-            "Address": "  Treetops Lane ",
-            "# of Units": 6,
-            "# of Terminations": null,
+            "Address": "1-9 Tree Tops Ln.",
+            "#_of_Units": 18,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2020-01-22 00:00:00"
         },
         {
-            "Condo Project Name": "TreeTops-Brentwood",
-            "Project Status": "In Progress",
-            "Location": "HUNTSVILLE",
-            "Address": "  Tree Tops Lane, ",
-            "# of Units": 12,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Phase 2 of Treetops",
-            "Project Status": "Completed",
-            "Location": "HUNTSVILLE",
-            "Address": " 1-9 Tree Tops Ln. ",
-            "# of Units": 18,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-01-22"
-        },
-        {
-            "Condo Project Name": "Treetops",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Treetops",
+            "Project_Status": "Completed",
             "Location": "HUNTSVILLE",
             "Address": "1280 Deerhurst Dr.",
-            "# of Units": 6,
-            "# of Terminations": null,
+            "#_of_Units": 6,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2014-02-13"
+            "Last_Status_Update": "2014-02-13 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "TreeTops",
+            "Project_Status": "In Progress",
+            "Location": "HUNTSVILLE",
+            "Address": "9 Treetops Lane",
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "TreeTops-Brentwood",
+            "Project_Status": "In Progress",
+            "Location": "HUNTSVILLE",
+            "Address": "16 Tree Tops Lane,",
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

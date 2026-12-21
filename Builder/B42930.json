@@ -1,30 +1,30 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B42930",
+            "Account_Number": "B42930",
             "Umbrella": "Riverview",
-            "Umbrella ID": "12539404",
-            "VB_NAME": "Pinevest Homes (Riverview) Inc.",
+            "Umbrella_ID": "12539404",
+            "VB_Name": "Pinevest Homes (Riverview) Inc.",
             "OPERATINGNAME": null,
             "CITY": "Paris",
-            "HCRA_INITIALLICENSEDATE": "2013-07-19",
+            "HCRA_INITIALLICENSEDATE": "2013-07-19 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-25 20:51:19.000 +0000",
-            "Expiry Date": "2024-07-20",
+            "HCRA_LICENSERENEWEDON": "2026-09-18T19:44:56.000Z",
+            "Expiry_Date": "2027-07-20 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1 Grand River Street North",
             "TELEPHONE": "519-442-1786",
             "FAX": "519-442-5438",
             "WEBSITEURL": "www.pinevesthomes.com",
-            "EMAIL": "brad@pinevest.ca",
-            "ACCOUNTNUMBER": "B42930",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 42,
+            "EMAIL": "ben@pinevest.ca",
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": 21,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 42,
-            "SUMM_CC": 1,
+            "SUMM_TOTAL": 21,
+            "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -160,15 +160,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Riverview",
-            "Project Status": null,
+            "Condo_Project_Name": "Riverview",
+            "Project_Status": "Pending",
             "Location": "PARIS",
             "Address": "158 Willow St.",
-            "# of Units": 23,
-            "# of Terminations": null,
+            "#_of_Units": 23,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "The Pines",
+            "Project_Status": "Pending",
+            "Location": "BRANTFORD",
+            "Address": "72 Johnson Road",
+            "#_of_Units": 18,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }
