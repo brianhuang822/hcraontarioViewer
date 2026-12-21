@@ -375,7 +375,8 @@ function ratingSection(b, d) {
     html += `<span class="tot"><b>Rating</b> (clamped 0.5–5)</span><span class="v tot">${sb.final.toFixed(1)}</span></div>`;
     html += rrBars(sb);
   } else if (sb && sb.adj && sb.adj.length) {
-    html += `<div class="breakdown">` + sb.adj.map(([l, v]) => `<span>${esc(l)}</span><span class="v neg">${v ? '−' + Math.abs(v).toFixed(2) : ''}</span>`).join('') + `</div>`;
+    html += `<p class="fetch-note">Red flags that would count against a rating:</p><div class="breakdown" style="margin-top:4px">` +
+      sb.adj.map(([l, v]) => `<span>${esc(l)}</span><span class="v neg">${v ? '−' + Math.abs(v).toFixed(2) : ''}</span>`).join('') + `</div>`;
   }
   return html + `</section>`;
 }
@@ -545,16 +546,24 @@ async function renderCompare() {
     return;
   }
   host.innerHTML = '<p class="skeleton">Loading…</p>';
+  try {
+    host.innerHTML = await compareTable(pins);
+  } catch (e) {
+    host.innerHTML = `<p class="error">Couldn't build the comparison (${esc(e.message)}).</p>`;
+  }
+  $('#compareShare').dataset.url = location.origin + location.pathname + '#/compare/' + encodeURIComponent(pins.join(','));
+}
+async function compareTable(pins) {
   const rows = await Promise.all(pins.map(async id => [state.byId.get(id), await loadDetail(id).catch(() => ({}))]));
   const flagsText = f => FLAG_INFO.filter(([bit]) => f & bit).map(([, l]) => l);
   const defs = [
     ['Licence status', (b) => badge(b.st)],
     ['Rating', (b) => `${scoreRing(b)} <div>${ratingLabel(b.r)}${b.r != null ? ` · ${['low', 'medium', 'high'][b.cf]} confidence` : ''}</div>`],
     ['Record used', (b) => (b.r == null ? '–' : b.g ? `Group: ${esc(b.un || '')}` : 'Own')],
-    ['Homes under warranty', (b, d) => (d.sb ? fmtN(d.sb.h) + (d.sb.basis === 'g' ? ' (group)' : '') : fmtN(b.h))],
-    ['Conciliations / 100 homes', (b, d) => (d.sb ? `${per100(d.sb.cc, d.sb.h)} <span class="muted">(${d.sb.rr.cc.toFixed(2)}× avg)</span>` : '–')],
-    ['Minor claims / 100 homes', (b, d) => (d.sb ? `${per100(d.sb.mi, d.sb.h)} <span class="muted">(${d.sb.rr.mi.toFixed(2)}× avg)</span>` : '–')],
-    ['Major claims / 100 homes', (b, d) => (d.sb ? `${per100(d.sb.ma, d.sb.h)} <span class="muted">(${d.sb.rr.ma.toFixed(2)}× avg)</span>` : '–')],
+    ['Homes under warranty', (b, d) => (d.sb && d.sb.rr ? fmtN(d.sb.h) + (d.sb.basis === 'g' ? ' (group)' : '') : fmtN(b.h))],
+    ['Conciliations / 100 homes', (b, d) => (d.sb && d.sb.rr ? `${per100(d.sb.cc, d.sb.h)} <span class="muted">(${d.sb.rr.cc.toFixed(2)}× avg)</span>` : '–')],
+    ['Minor claims / 100 homes', (b, d) => (d.sb && d.sb.rr ? `${per100(d.sb.mi, d.sb.h)} <span class="muted">(${d.sb.rr.mi.toFixed(2)}× avg)</span>` : '–')],
+    ['Major claims / 100 homes', (b, d) => (d.sb && d.sb.rr ? `${per100(d.sb.ma, d.sb.h)} <span class="muted">(${d.sb.rr.ma.toFixed(2)}× avg)</span>` : '–')],
     ['Owed to Tarion', (b, d) => {
       if (d.sb && d.sb.owed) return money.format(d.sb.owed) + (d.sb.owedBy === 'g' ? ' <span class="muted">(group)</span>' : '');
       return money.format((d.own && d.own.owed) || 0);
@@ -573,10 +582,7 @@ async function renderCompare() {
       <div class="muted">${esc(b.id)}</div><button type="button" class="chip" data-pin="${esc(b.id)}">Remove</button></th>`).join('') +
     `</tr></thead><tbody>`;
   for (const [label, fn] of defs) html += `<tr><th scope="row">${label}</th>${rows.map(([b, d]) => `<td>${fn(b, d)}</td>`).join('')}</tr>`;
-  html += `</tbody></table></div>`;
-  host.innerHTML = html;
-  const share = location.origin + location.pathname + '#/compare/' + encodeURIComponent(pins.join(','));
-  $('#compareShare').dataset.url = share;
+  return html + `</tbody></table></div>`;
 }
 
 // ---------- CSV export ----------

@@ -33,6 +33,8 @@ BASE_SCORE = 3.5            # an exactly-average warranty record
 POINTS_PER_DOUBLING = 1.5   # each doubling (halving) of the issue rate costs (earns) this much
 MIN_OWN_HOMES = 25          # below this, prefer the related-group record when it is larger
 RECENT_YEARS = 10
+CONDO_BASE = 0.5            # any cancelled condo project ...
+CONDO_SHARE = 1.0           # ... plus this times the share of the builder's condo projects cancelled
 OWED_BIG = 25000            # owed to Tarion at/above this AND ...
 OWED_BIG_PER_HOME = 50      # ... at least this per home under warranty costs -1.0 instead of -0.5
 
@@ -344,8 +346,11 @@ def rate_entity(status, own, group, charges, conditions, nops, insolvency, condo
         flags |= FLAG_CONDO_CANCELLED
         full = sum(1 for c in cancelled if c["st"].lower() == "cancelled")
         partial = len(cancelled) - full
-        delta = -min(0.75 * full + 0.5 * partial, 1.5)
-        adj.append([f"{len(cancelled)} cancelled condo project(s)", delta])
+        # Scale by the share of this builder's condo projects that were cancelled, so 2 of 174
+        # projects isn't punished like 2 of 2. Partial cancellations count half.
+        share = min(1.0, (full + 0.5 * partial) / max(len(condos), 1))
+        delta = -min(CONDO_BASE + CONDO_SHARE * share, CONDO_BASE + CONDO_SHARE)
+        adj.append([f"{len(cancelled)} of {len(condos)} condo project(s) cancelled", round(delta, 2)])
     if status in STATUS_CAPS:
         flags |= FLAG_BARRED
 
@@ -550,6 +555,7 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True):
         "params": {"priorEvents": PRIOR_EVENTS, "weights": METRIC_WEIGHTS, "base": BASE_SCORE,
                    "perDoubling": POINTS_PER_DOUBLING, "minOwnHomes": MIN_OWN_HOMES,
                    "recentYears": RECENT_YEARS, "owedBig": OWED_BIG, "owedBigPerHome": OWED_BIG_PER_HOME,
+                   "condoBase": CONDO_BASE, "condoShare": CONDO_SHARE,
                    "shards": SHARDS},
     }
 

@@ -161,6 +161,14 @@ def test_flags_without_rating_still_reported():
     assert rating is None and flags & pdm.FLAG_CHARGED and sb["adj"]
 
 
+def test_cancelled_condo_penalty_scales_with_share():
+    base, _, _, _ = rate(own=stats(h=3000))
+    few, _, _, _ = rate(own=stats(h=3000), condos=[{"st": "Cancelled"}] * 2 + [{"st": "Completed"}] * 172)
+    all_, _, _, _ = rate(own=stats(h=3000), condos=[{"st": "Cancelled"}] * 2)
+    assert base - few == pytest.approx(0.5, abs=0.06)
+    assert base - all_ == pytest.approx(1.5, abs=0.06)
+
+
 def test_cancelled_condo_penalty_is_capped():
     condos = [{"st": "Cancelled"}] * 5
     base, _, _, _ = rate(own=stats(h=3000))
