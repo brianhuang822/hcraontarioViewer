@@ -4,9 +4,18 @@ Live site: **https://brianhuang822.github.io/hcraontarioViewer/** (the path is c
 
 A static, dependency-free site for looking up Ontario new-home builders. It covers licence status,
 Tarion warranty record, convictions, HCRA Notices of Proposal, licence conditions, insolvency and
-cancelled condo projects, plus a transparent rating calculated from those numbers. You can compare up
-to 4 builders side by side (with a shareable link), export any filtered list to CSV, and browse HCRA's
-recent regulatory actions.
+cancelled condo projects, plus a transparent rating calculated from those numbers. It also offers:
+
+- **People links:** builders that share a principal, director or officer (matched on HCRA's own person
+  ID) with a builder that was revoked, refused, suspended, convicted or insolvent, and principals,
+  directors or officers with personal convictions. Shown as red flags, **not scored**.
+- **Who built this condo?:** search all ~7,900 condo projects HCRA lists, by building, street or city.
+- **Watchlist:** follow builders on your device and see what changed (status, rating, red flags) since
+  your last visit. Stored in `localStorage` only.
+- **Licence status history:** changes observed since the January 2024 snapshot, plus an
+  [Atom feed](https://brianhuang822.github.io/hcraontarioViewer/feed.xml) of HCRA actions and licence changes.
+- **Insights:** rating distribution, red flags, and figures by city.
+- **Compare** up to 4 builders (shareable link), **CSV export**, typo-tolerant search, and print-friendly profiles.
 
 > Not affiliated with or endorsed by the Home Construction Regulatory Authority (HCRA) or Tarion.
 > All data comes from the [HCRA Ontario Builder Directory](https://obd.hcraontario.ca/), whose terms
@@ -18,19 +27,21 @@ recent regulatory actions.
 | Piece | What it does |
 |---|---|
 | `scrape.py` | Fetches the builder list and per-builder/group records from the OBD API. Polite (default 5 req/s, retries with backoff, circuit breaker), resumable, time-boxed, and it only rewrites files whose content changed. |
-| `Builder/`, `Umbrella/`, `PDO/` | Raw API responses (as returned, field names and all). `PDO/` is the 2024 director/officer cache; the new scraper doesn't add to it. |
+| `Builder/`, `Umbrella/`, `PDO/` | Raw API responses (as returned, field names and all). `Builder/<id>.json` → `builderPDOs` lists a builder's principals/directors/officers. `PDO/<person id>.json` holds that person's personal charges and convictions. |
 | `builders.json` | The full directory list (deduplicated). |
-| `fetch_manifest.json` | When each record was last fetched; drives refresh scheduling and the "fetched on" dates in the UI. |
+| `fetch_manifest.json` | When each record was last fetched (`Builder/<id>`, `Builder/<id>#pdos` for its people list, `PDO/<person id>`); drives refresh scheduling and the "fetched on" dates in the UI. Each record gets a stable refresh age between half and all of `--max-age-days`, so refreshes spread across weekly runs. |
+| `status_history.json` | Licence status of every builder each time it changed, as first observed (seeded from the January 2024 snapshot). |
 | `recent_actions.json` | HCRA's recent regulatory actions feed. |
 | `process_data.py` | Normalises the raw data (the API renamed many fields between 2024 and 2026), rates every entity and writes `docs/data/`. |
-| `docs/` | The site: `index.html`, `app.js`, `style.css`, `data/index.json` (all rows, ~1.2 MB gzipped), `data/d/NN.json` (64 lazily loaded detail shards), `data/recent.json`. |
+| `docs/` | The site: `index.html`, `app.js`, `style.css`, `feed.xml`, `data/index.json` (all rows, ~1.2 MB gzipped), `data/d/NN.json` (64 lazily loaded detail shards), `data/p/NN.json` (people shards), `data/recent.json`, `data/projects.json`, `data/insights.json`. |
 | `tests/` | `pytest` suite for normalisation, rating rules, scraper planning, and the Python/JS shard-hash match. |
 | `.github/workflows/refresh-data.yml` | Weekly scheduled refresh → rebuild → test → commit → request a Pages build. |
 
 ## Running it locally
 
 ```bash
-python scrape.py                 # builder list + licensed/new/changed builders + groups (~2 h for a full pass)
+python scrape.py                 # builder list + licensed/new/changed builders + groups + licensed builders' people
+python scrape.py --no-people     # skip the personal-conviction pass
 python scrape.py --dry-run       # show what would be fetched
 python scrape.py --scope all     # also refresh long-inactive builders (much longer)
 python process_data.py           # rebuild docs/data
@@ -55,7 +66,17 @@ Full write-up on the site under "How ratings work".
    Notices of Proposal, money owed to Tarion and cancelled condo projects subtract points. Active
    insolvency caps the score at 1.5. Revoked, refused or suspended caps it at 1.0.
 
+People links and personal convictions are shown as red flags but never change the score: a shared
+director isn't evidence of anything by itself, and HCRA already weighs officers' and directors' past
+conduct when it grants a licence (New Home Construction Licensing Act, 2017, s. 38).
+
 Parameters are constants at the top of `process_data.py` and are published in `docs/data/index.json → meta.params`.
+
+## Privacy
+
+People data is limited to what HCRA publishes on builder profiles (name, role) and HCRA's personal
+conviction records. Contact details (`PDO_CONTACT_INFO`) and sales contacts are dropped, and the site has
+no search by person name. A person appears only in the context of a builder's profile.
 
 ## Deployment
 

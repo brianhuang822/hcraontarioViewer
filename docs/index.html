@@ -4,10 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ontario Builder Lookup (unofficial) – warranty &amp; regulatory records</title>
-<meta name="description" content="Unofficial lookup of Ontario new-home builders: licence status, Tarion warranty record, convictions, HCRA notices and cancelled condo projects, built from public HCRA Ontario Builder Directory data.">
+<meta name="description" content="Unofficial lookup of Ontario new-home builders: licence status, Tarion warranty record, convictions, HCRA notices, links between builders through shared directors, and who built which condo, from public HCRA Ontario Builder Directory data.">
 <meta name="color-scheme" content="light dark">
 <link rel="stylesheet" href="style.css">
 <link rel="preload" href="data/index.json" as="fetch" crossorigin>
+<link rel="alternate" type="application/atom+xml" title="HCRA actions and licence changes (unofficial)" href="feed.xml">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -19,9 +20,12 @@
     </div>
     <nav class="tabs" aria-label="Views">
       <a href="#/" data-view="search">Search</a>
-      <a href="#/recent" data-view="recent">Recent HCRA actions</a>
+      <a href="#/condos" data-view="condos">Condo projects</a>
+      <a href="#/recent" data-view="recent">HCRA actions</a>
+      <a href="#/watch" data-view="watch">Watchlist</a>
       <a href="#/compare" data-view="compare">Compare</a>
-      <a href="#/about" data-view="about">How ratings work</a>
+      <a href="#/insights" data-view="insights">Insights</a>
+      <a href="#/about" data-view="about">How it works</a>
     </nav>
   </div>
 </header>
@@ -42,6 +46,8 @@
     <div class="kpi"><span class="kpi-label">Median rating, licensed</span><span class="kpi-value" id="kMedian">–</span></div>
     <div class="kpi"><span class="kpi-label">HCRA builder list as of</span><span class="kpi-value" id="kDate">–</span></div>
   </section>
+
+  <p class="watch-notice" id="watchNotice" role="status" hidden></p>
 
   <!-- SEARCH -->
   <section id="view-search" class="view" aria-labelledby="searchHeading">
@@ -89,7 +95,22 @@
           <input id="fCity" list="cityList" autocomplete="off" placeholder="Any">
           <datalist id="cityList"></datalist>
         </label>
-        <label class="check"><input type="checkbox" id="fFlags"> Red flags only</label>
+        <label>Red flags
+          <select id="fFlags">
+            <option value="">Any</option>
+            <option value="any">Has a red flag</option>
+            <option value="none">No red flags</option>
+            <option value="nop">HCRA proposal pending</option>
+            <option value="insolvent">Insolvency</option>
+            <option value="convicted">Convicted</option>
+            <option value="pconv">Director/officer convicted</option>
+            <option value="linked">Linked to problem builder</option>
+            <option value="charged">Open charges</option>
+            <option value="conditions">Licence conditions</option>
+            <option value="owes">Owes Tarion</option>
+            <option value="condo">Cancelled condo</option>
+          </select>
+        </label>
       </div>
       <div class="sortbar" role="group" aria-label="Sort by">
         <span class="muted">Sort</span>
@@ -117,11 +138,32 @@
     </div>
   </section>
 
+  <!-- CONDOS -->
+  <section id="view-condos" class="view panel" hidden aria-labelledby="condoHeading">
+    <div class="prose">
+      <h2 id="condoHeading">Who built this condo?</h2>
+      <p class="muted" id="condoIntro">Search HCRA's condo project list by building name, street or city.</p>
+    </div>
+    <div class="condo-controls" role="search">
+      <label class="inline-filter">Search <input id="condoQ" type="search" autocomplete="off" placeholder="Building, street, city or builder…"></label>
+      <label class="inline-filter">Status <select id="condoStatus"><option value="">Any status</option></select></label>
+      <span class="muted" id="condoCount" aria-live="polite"></span>
+    </div>
+    <div class="table-wrap">
+      <table class="tbl" id="condoTbl">
+        <thead><tr><th scope="col">Project</th><th scope="col">Status</th><th scope="col" class="num">Units</th><th scope="col">Builder</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <button type="button" id="condoMore" class="more" hidden>Show more</button>
+  </section>
+
   <!-- RECENT -->
   <section id="view-recent" class="view" hidden aria-labelledby="recentHeading">
     <div class="prose">
       <h2 id="recentHeading">Recent HCRA regulatory actions</h2>
       <p class="muted" id="recentIntro">Notices of Proposal and orders from HCRA's own "recent charges and actions" list. Each document link opens HCRA's official copy.</p>
+      <p class="muted"><a href="feed.xml">Subscribe to the Atom/RSS feed</a> to get new actions and licence changes in a feed reader.</p>
       <label class="inline-filter">Filter <input id="recentQ" type="search" placeholder="Builder or action…"></label>
     </div>
     <div class="table-wrap">
@@ -130,6 +172,33 @@
         <tbody></tbody>
       </table>
     </div>
+    <div class="prose">
+      <h3>Licence status changes</h3>
+      <p class="muted"><span id="changesNote"></span> The date range is between the last two times this site checked HCRA's list. The first range is wide because tracking started from a January 2024 snapshot.</p>
+    </div>
+    <div class="table-wrap">
+      <table class="tbl" id="changesTbl">
+        <thead><tr><th scope="col">Changed between</th><th scope="col">Builder</th><th scope="col">From</th><th scope="col">To</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- WATCHLIST -->
+  <section id="view-watch" class="view panel" hidden aria-labelledby="watchHeading">
+    <div class="prose">
+      <h2 id="watchHeading">Watchlist</h2>
+    </div>
+    <div id="watchBody"></div>
+  </section>
+
+  <!-- INSIGHTS -->
+  <section id="view-insights" class="view panel" hidden aria-labelledby="insightsHeading">
+    <div class="prose">
+      <h2 id="insightsHeading">Ontario at a glance</h2>
+      <p class="muted">Province-wide figures from the same data as the ratings. Currently licensed builders only, unless noted.</p>
+    </div>
+    <div id="insightsBody"></div>
   </section>
 
   <!-- COMPARE -->
@@ -177,7 +246,11 @@
       </tbody>
     </table>
 
-    <h3>4. Confidence</h3>
+    <h3>4. People links and personal convictions (shown, not scored)</h3>
+    <p>HCRA publishes each builder's principals, directors and officers with its own ID for each person. This site uses that ID, never name matching, to find builders that share people. A builder is flagged <strong>Linked to problem builder</strong> when it shares someone with a builder whose licence was revoked, refused or suspended, that was convicted under Ontario new-home law, that was convicted of building without a licence, or that went through an insolvency proceeding. Links to builders with a pending HCRA proposal or that owe Tarion $10,000 or more are listed but don't set the flag. <strong>Director/officer convicted</strong> means a current principal, director or officer has a personal conviction on HCRA's record. <span id="peopleStats"></span></p>
+    <p>These flags <strong>don't change the rating</strong>. A link isn't wrongdoing, and HCRA's records don't say why each licence was refused or revoked. HCRA itself must consider the past conduct of an applicant's officers, directors and interested persons before granting a licence (New Home Construction Licensing Act, 2017, s. 38). Use the links to ask better questions, and read the linked builder's official profile. Sales contacts aren't included, and phone numbers aren't published here.</p>
+
+    <h3>5. Confidence</h3>
     <p>Low under 50 homes under warranty, medium under 500, high at 500 and up. A low-confidence rating near 3.5 mostly means "not enough history to tell".</p>
 
     <h3>Limits you should know</h3>
@@ -187,13 +260,19 @@
       <li>Group records mix many companies. A good group record doesn't guarantee every project company.</li>
       <li>Most active builders are refreshed regularly. Some long-inactive builders' details were last fetched <span id="oldestFetch">earlier</span>, and each profile shows its own fetch date.</li>
       <li>Things HCRA doesn't publish aren't here: online reviews, lawsuits, delays, quality of finishes.</li>
+      <li>Licence status history starts from a January 2024 snapshot of HCRA's list. Each later change is dated to the week this site first saw it.</li>
     </ul>
+
+    <h3>Watchlist and feed</h3>
+    <p>The watchlist lives only in your browser (local storage), and nothing about you is sent anywhere. The <a href="feed.xml">Atom/RSS feed</a> lists HCRA's recent actions and licence changes of the kind shown under HCRA actions.</p>
 
     <h3>Source and terms</h3>
     <p>All data comes from the <a href="https://obd.hcraontario.ca/" rel="noopener" target="_blank">HCRA Ontario Builder Directory</a> and is shown for personal, non-commercial use. This site isn't affiliated with or endorsed by HCRA or Tarion. Names, statuses and figures are shown as HCRA publishes them. Only the ratings are calculated here. Spotted an error? Check the official profile. HCRA's data wins.</p>
     <p class="muted" id="genInfo"></p>
   </section>
 </main>
+
+<div id="tip" class="tip" role="tooltip" hidden></div>
 
 <aside id="tray" class="tray" hidden aria-label="Compare selection">
   <span id="trayCount"></span>

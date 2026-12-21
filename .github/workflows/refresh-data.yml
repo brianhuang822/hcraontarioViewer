@@ -1,8 +1,10 @@
 name: Refresh HCRA data
 
 # Weekly: refreshes the builder list, anything new or with a changed licence status, and any
-# licensed builder / related-company group not fetched in the last 27 days (so each is refreshed
-# about monthly). Then rebuilds docs/data, runs the tests and commits. Runs only on the default branch.
+# licensed builder / related-company group due for a refresh (each gets a stable age between 14 and
+# 27 days, so the load spreads across runs), plus licensed builders' principals/directors/officers
+# and, every ~90 days, their personal-conviction records. Then rebuilds docs/data, runs the tests
+# and commits. Runs only on the default branch.
 on:
   schedule:
     - cron: "41 7 * * 1"   # Mondays 07:41 UTC (02:41 Toronto)
@@ -14,7 +16,7 @@ on:
         type: choice
         options: [priority, all]
       max_age_days:
-        description: "Skip entities fetched more recently than this many days"
+        description: "Refresh entities older than this many days (each gets a stable age between half and all of it)"
         default: "27"
 
 permissions:
@@ -56,7 +58,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A builders.json fetch_manifest.json recent_actions.json Builder Umbrella docs/data
+          git add -A builders.json fetch_manifest.json recent_actions.json status_history.json Builder Umbrella PDO docs/data docs/feed.xml
           if git diff --cached --quiet; then
             echo "No data changes."
             echo "pushed=false" >> "$GITHUB_OUTPUT"

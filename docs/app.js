@@ -1,22 +1,33 @@
 /* Ontario Builder Lookup – unofficial viewer for HCRA Ontario Builder Directory data.
    No dependencies. Data: data/index.json (all rows), data/d/NN.json (lazy detail shards),
-   data/recent.json (HCRA recent actions feed). */
+   data/p/NN.json (lazy people shards), data/recent.json (HCRA actions + status changes),
+   data/projects.json (condo projects), data/insights.json (province-wide figures). */
 'use strict';
 
 const SHARDS = 64;
 const PAGE = 40;
 const OBD = 'https://obd.hcraontario.ca';
 
-const F = { CONVICTED: 1, CHARGED: 2, CONDITIONS: 4, NOP: 8, INSOLVENT: 16, OWES: 32, CONDO: 64, BARRED: 128 };
+const F = { CONVICTED: 1, CHARGED: 2, CONDITIONS: 4, NOP: 8, INSOLVENT: 16, OWES: 32, CONDO: 64, BARRED: 128,
+  LINKED: 256, PCONV: 512 };
+// [bit, chip label, severity, icon, filter key, longer description]
 const FLAG_INFO = [
-  [F.NOP, 'HCRA proposal', 'bad', '⚑'],
-  [F.INSOLVENT, 'Insolvency', 'bad', '⚑'],
-  [F.CONVICTED, 'Convicted', 'bad', '⚑'],
-  [F.CHARGED, 'Charged', 'warn', '⚑'],
-  [F.CONDITIONS, 'Conditions', 'warn', '⚑'],
-  [F.OWES, 'Owes Tarion', 'warn', '⚑'],
-  [F.CONDO, 'Cancelled condo', 'warn', '⚑'],
+  [F.NOP, 'HCRA proposal', 'bad', '⚑', 'nop', 'HCRA has proposed to refuse, revoke or suspend the licence'],
+  [F.INSOLVENT, 'Insolvency', 'bad', '⚑', 'insolvent', 'An insolvency proceeding is ongoing'],
+  [F.CONVICTED, 'Convicted', 'bad', '⚑', 'convicted', 'Convicted under Ontario new-home law'],
+  [F.PCONV, 'Director/officer convicted', 'bad', '⚑', 'pconv', 'A current principal, director or officer has a personal conviction'],
+  [F.CHARGED, 'Charged', 'warn', '⚑', 'charged', 'Charge(s) not yet resolved'],
+  [F.CONDITIONS, 'Conditions', 'warn', '⚑', 'conditions', 'Conditions on the licence'],
+  [F.OWES, 'Owes Tarion', 'warn', '⚑', 'owes', 'Owes Tarion for warranty claims it paid'],
+  [F.CONDO, 'Cancelled condo', 'warn', '⚑', 'condo', 'Cancelled condo project(s)'],
+  [F.LINKED, 'Linked to problem builder', 'warn', '⚭', 'linked', 'Shares a principal, director or officer with a builder that was revoked, refused, suspended, convicted or insolvent'],
 ];
+const SCORED = F.CONVICTED | F.CHARGED | F.CONDITIONS | F.NOP | F.INSOLVENT | F.OWES | F.CONDO | F.BARRED;
+const LINK_REASONS = {
+  revoked: 'licence revoked', refused: 'licence refused', suspended: 'licence suspended',
+  unlicensed: 'convicted of building without a licence', convicted: 'convicted under new-home law',
+  insolvency: 'insolvency proceeding', nop: 'HCRA proposal pending', owes: 'owes Tarion $10k+',
+};
 
 const STATUS_TEXT = {
   'Licensed': 'Currently licensed by HCRA to build and/or sell new homes in Ontario.',
@@ -48,10 +59,10 @@ const STATUS_GROUPS = {
 const DEFAULTS = { q: '', st: 'licensed', r: '', h: '0', city: '', fl: '', sort: 'rating-desc' };
 
 const state = {
-  all: [], byId: new Map(), filtered: [], shown: 0, meta: null,
+  all: [], byId: new Map(), filtered: [], shown: 0, meta: null, fuzzy: false,
   f: { ...DEFAULTS }, selected: null, lastFocus: null,
-  shards: new Map(), recent: null,
-  pins: loadPins(),
+  shards: new Map(), pshards: new Map(), recent: null, projects: null, insights: null,
+  pins: loadPins(), watch: loadWatch(),
 };
 const MAX_PINS = 4;
 
@@ -64,6 +75,17 @@ function loadPins() {
 function savePins() {
   try { localStorage.setItem('obl.pins', JSON.stringify(state.pins)); } catch { /* private mode */ }
   renderTray();
+}
+// Watchlist: {id: {r, st, f, t}} – a snapshot of what the builder looked like when last seen.
+function loadWatch() {
+  try {
+    const v = JSON.parse(localStorage.getItem('obl.watch') || '{}');
+    return v && typeof v === 'object' && !Array.isArray(v) ? v : {};
+  } catch { return {}; }
+}
+function saveWatch() {
+  try { localStorage.setItem('obl.watch', JSON.stringify(state.watch)); } catch { /* private mode */ }
+  renderWatchBadge();
 }
 
 // ---------- utils ----------
@@ -134,7 +156,7 @@ function confDots(cf) {
 function flagChips(f) {
   if (!f) return '';
   return FLAG_INFO.filter(([bit]) => f & bit)
-    .map(([, label, sev, icon]) => `<span class="flag f-${sev}"><i aria-hidden="true">${icon}</i>${label}</span>`).join('');
+    .map(([, label, sev, icon, , desc]) => `<span class="flag f-${sev}" title="${esc(desc)}"><i aria-hidden="true">${icon}</i>${label}</span>`).join('');
 }
 function officialUrl(b) {
   const id = encodeURIComponent(b.id);
@@ -144,6 +166,47 @@ function officialUrl(b) {
 }
 function homesOf(b) { return Math.max(b.h || 0, b.gh || 0); }
 
+// ---------- search text ----------
+// Legal-form words and punctuation don't help find a builder: "Mattamy Homes Ltd." == "mattamy homes".
+const STOP = new Set(['inc', 'incorporated', 'ltd', 'limited', 'ltee', 'corp', 'corporation', 'co', 'company', 'llc', 'the', 'and', 'of']);
+function normText(s) {
+  return String(s || '').normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
+    .replace(/&/g, ' and ').replace(/['’`]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+}
+function queryTokens(q) {
+  const toks = normText(q).split(' ').filter(Boolean);
+  const kept = toks.filter(t => !STOP.has(t));
+  return kept.length ? kept : toks;
+}
+function editDistanceWithin(a, b, max) {
+  if (Math.abs(a.length - b.length) > max) return false;
+  let prev = Array.from({ length: b.length + 1 }, (_, i) => i);
+  for (let i = 1; i <= a.length; i++) {
+    const cur = [i];
+    let rowMin = i;
+    for (let j = 1; j <= b.length; j++) {
+      cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+      if (cur[j] < rowMin) rowMin = cur[j];
+    }
+    if (rowMin > max) return false;
+    prev = cur;
+  }
+  return prev[b.length] <= max;
+}
+function wordsOf(b) {
+  if (!b._w) b._w = [...new Set(normText([b.n, b.op, b.aka, b.un].filter(Boolean).join(' ')).split(' ').filter(t => t.length > 2 && !STOP.has(t)))];
+  return b._w;
+}
+// Typo-tolerant match: every query word is within 1 edit (2 for long words) of some name word, or a prefix of one.
+function fuzzyMatch(b, tokens) {
+  const words = wordsOf(b);
+  return tokens.every(t => {
+    if (t.length < 4) return words.some(w => w.startsWith(t));
+    const max = t.length >= 8 ? 2 : 1;
+    return words.some(w => w.startsWith(t) || editDistanceWithin(t, w.slice(0, t.length + max), max));
+  });
+}
+
 // ---------- data ----------
 async function loadIndex() {
   const resp = await fetch('data/index.json');
@@ -152,7 +215,7 @@ async function loadIndex() {
   state.meta = data.meta;
   state.all = data.b;
   for (const b of state.all) {
-    b._s = [b.n, b.op, b.aka, b.c, b.un, b.id].filter(Boolean).join(' \u0001 ').toLowerCase();
+    b._s = ' ' + normText([b.n, b.op, b.aka, b.c, b.un, b.id].filter(Boolean).join(' | ')) + ' ';
     b._fc = popcount((b.f || 0) & ~F.BARRED);
     state.byId.set(b.id, b);
   }
@@ -165,6 +228,15 @@ function loadShard(n) {
     state.shards.set(n, p);
   }
   return state.shards.get(n);
+}
+function loadPeopleShard(n) {
+  if (!state.pshards.has(n)) {
+    const p = fetch(`data/p/${String(n).padStart(2, '0')}.json`)
+      .then(r => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json(); })
+      .catch(e => { state.pshards.delete(n); throw e; });
+    state.pshards.set(n, p);
+  }
+  return state.pshards.get(n);
 }
 async function loadDetail(id) {
   const shard = await loadShard(shardOf(id));
@@ -189,43 +261,59 @@ function syncControls() {
   $('#fRating').value = state.f.r;
   $('#fHomes').value = state.f.h;
   $('#fCity').value = state.f.city;
-  $('#fFlags').checked = state.f.fl === '1';
+  $('#fFlags').value = state.f.fl === '1' ? 'any' : state.f.fl;
   for (const c of $$('.chip[data-sort]')) c.setAttribute('aria-pressed', String(c.dataset.sort === state.f.sort));
 }
 
+function flagTest(fl) {
+  if (!fl) return null;
+  if (fl === '1' || fl === 'any') return b => (b.f || 0) & ~F.BARRED;
+  if (fl === 'none') return b => !((b.f || 0) & ~F.BARRED);
+  const info = FLAG_INFO.find(x => x[4] === fl);
+  return info ? b => (b.f || 0) & info[0] : null;
+}
 function applyFilters() {
   const f = state.f;
-  const tokens = f.q.trim().toLowerCase().split(/\s+/).filter(Boolean);
+  const tokens = queryTokens(f.q);
   const qid = f.q.trim().toUpperCase();
   const stFn = STATUS_GROUPS[f.st] || STATUS_GROUPS.all;
   const city = f.city.trim().toLowerCase();
   const minH = +f.h || 0;
+  const flFn = flagTest(f.fl);
   // A licence-number search ignores the status filter so "B12345" always finds the builder.
   const exact = state.byId.get(qid);
-  const out = [];
-  for (const b of state.all) {
-    if (!exact && !stFn(b.st)) continue;
-    if (exact && b !== exact) continue;
-    if (tokens.length && !tokens.every(t => b._s.includes(t))) continue;
-    if (city && (b.c || '').toLowerCase() !== city) continue;
-    if (minH && homesOf(b) < minH) continue;
-    if (f.fl === '1' && !b.f) continue;
+  const passes = b => {
+    if (!exact && !stFn(b.st)) return false;
+    if (exact && b !== exact) return false;
+    if (city && (b.c || '').toLowerCase() !== city) return false;
+    if (minH && homesOf(b) < minH) return false;
+    if (flFn && !flFn(b)) return false;
     if (f.r) {
       const r = b.r;
-      if (f.r === 'rated' && r == null) continue;
-      if (f.r === 'own' && (r == null || b.g)) continue;
-      if (f.r === 'unrated' && r != null) continue;
-      if (f.r === 'lt3' && !(r != null && r < 3)) continue;
-      if ((f.r === '4' || f.r === '3') && !(r != null && r >= +f.r)) continue;
+      if (f.r === 'rated' && r == null) return false;
+      if (f.r === 'own' && (r == null || b.g)) return false;
+      if (f.r === 'unrated' && r != null) return false;
+      if (f.r === 'lt3' && !(r != null && r < 3)) return false;
+      if ((f.r === '4' || f.r === '3') && !(r != null && r >= +f.r)) return false;
     }
-    out.push(b);
+    return true;
+  };
+  let out = [];
+  for (const b of state.all) {
+    if (tokens.length && !exact && !tokens.every(t => b._s.includes(' ' + t) || (t.length > 3 && b._s.includes(t)))) continue;
+    if (passes(b)) out.push(b);
+  }
+  // Nothing found: try close spellings before giving up.
+  state.fuzzy = false;
+  if (!out.length && tokens.length && !exact && tokens.some(t => t.length >= 4)) {
+    out = state.all.filter(b => passes(b) && fuzzyMatch(b, tokens));
+    state.fuzzy = out.length > 0;
   }
   sortList(out, f.sort);
   state.filtered = out;
   state.shown = 0;
   renderList(true);
 }
-
 const byName = (a, b) => a.n.localeCompare(b.n, 'en-CA', { sensitivity: 'base' });
 function sortList(arr, sort) {
   const rated = (a, b, dir) => {
@@ -270,7 +358,8 @@ function renderList(reset) {
   const total = state.filtered.length;
   if (reset) list.innerHTML = '';
   if (!total) {
-    list.innerHTML = `<p class="skeleton">No builders match. Try a different spelling, set Status to "All", or clear the filters.</p>`;
+    list.innerHTML = `<p class="skeleton">No builders match. Try a different spelling, set Status to "All", or clear the filters.
+      Looking for a condo building? Try <a href="#/condos">Condo projects</a>.</p>`;
     $('#count').textContent = '0 builders';
     $('#more').hidden = true;
     return;
@@ -278,7 +367,8 @@ function renderList(reset) {
   const slice = state.filtered.slice(state.shown, state.shown + PAGE);
   list.insertAdjacentHTML('beforeend', slice.map(cardHtml).join(''));
   state.shown += slice.length;
-  $('#count').textContent = `${fmtN(total)} builder${total === 1 ? '' : 's'}` + (state.shown < total ? ` · showing ${fmtN(state.shown)}` : '');
+  $('#count').textContent = (state.fuzzy ? 'No exact matches. Close spellings: ' : '') +
+    `${fmtN(total)} builder${total === 1 ? '' : 's'}` + (state.shown < total ? ` · showing ${fmtN(state.shown)}` : '');
   $('#more').hidden = state.shown >= total;
 }
 
@@ -341,11 +431,17 @@ function detailHead(b) {
       <a class="btn primary" href="${officialUrl(b)}" target="_blank" rel="noopener">Official HCRA profile ↗</a>
       <button type="button" class="btn" data-copy>Copy link</button>
       ${pinButton(b.id)}
+      ${watchButton(b.id)}
+      <button type="button" class="btn" data-print>Print</button>
     </div>
     <button type="button" class="d-close" aria-label="Close details">✕</button>
   </div>`;
 }
 
+function watchButton(id) {
+  const on = !!state.watch[id];
+  return `<button type="button" class="btn" data-watch="${esc(id)}" aria-pressed="${on}" title="Remember this builder on this device and show what changed next time">${on ? '★ Watching' : '☆ Watch'}</button>`;
+}
 function pinButton(id) {
   const on = state.pins.includes(id);
   return `<button type="button" class="btn" data-pin="${esc(id)}" aria-pressed="${on}">${on ? '✓ In compare' : '+ Compare'}</button>`;
@@ -366,6 +462,7 @@ function ratingSection(b, d) {
   const conf = b.r != null ? ` · ${['Low', 'Medium', 'High'][b.cf]} confidence` : '';
   let html = `<section class="d-sec" aria-labelledby="hRating"><h3 id="hRating">Rating (this site's calculation)</h3>
     <div class="rating-row">${scoreRing(b, true)}<div><div class="label">${ratingLabel(b.r)}${conf}</div><div class="basis">${basis}</div></div></div>`;
+  if (d) html += `<p class="summary"><b>In short:</b> ${explain(b, d)}</p>`;
   if (sb && sb.ws != null) {
     const rows = [[`Warranty record vs Ontario average${sb.basis === 'g' ? ' (group)' : ''}`, sb.ws]];
     for (const [label, delta] of sb.adj || []) rows.push([label, delta]);
@@ -379,6 +476,35 @@ function ratingSection(b, d) {
       sb.adj.map(([l, v]) => `<span>${esc(l)}</span><span class="v neg">${v ? '−' + Math.abs(v).toFixed(2) : ''}</span>`).join('') + `</div>`;
   }
   return html + `</section>`;
+}
+
+// A plain-English reading of the rating and red flags.
+function explain(b, d) {
+  const sb = d.sb || {};
+  const parts = [];
+  if (b.r == null) {
+    parts.push(b.k === 'u' ? 'No homes under warranty across this group, so there is no warranty record to rate.'
+      : 'Not rated: no homes under Tarion warranty for this company or a related group.');
+  } else {
+    const who = sb.basis === 'g' ? `its related group's record (${fmtN(sb.h)} homes)` : `its own record (${fmtN(sb.h)} homes)`;
+    let rate = '';
+    if (sb.rrc) {
+      const x = sb.rrc;
+      rate = x < 0.9 ? `, with about ${(1 / x).toFixed(x < 0.5 ? 0 : 1)}× fewer warranty problems than the Ontario average`
+        : x > 1.1 ? `, with about ${x.toFixed(x > 2 ? 0 : 1)}× the Ontario average rate of warranty problems`
+          : ', with warranty problems close to the Ontario average';
+    }
+    parts.push(`${b.r.toFixed(1)} out of 5 (${ratingLabel(b.r).toLowerCase()}) based on ${who}${rate}.`);
+    const neg = (sb.adj || []).filter(a => a[1] < 0).map(a => a[0]);
+    if (neg.length) parts.push(`Lowered for: ${neg.join('; ')}.`);
+    if (sb.cap) parts.push(`Capped at ${sb.cap[1].toFixed(1)} (${sb.cap[0]}).`);
+    if (b.cf === 0) parts.push('Low confidence: too few homes to say much.');
+  }
+  if (b.r == null && sb.adj && sb.adj.length) parts.push(`Red flags: ${sb.adj.map(a => a[0]).join('; ')}.`);
+  if ((b.f || 0) & F.LINKED) parts.push(`Shares people with ${fmtN(d.lkn || 0)} builder${d.lkn === 1 ? '' : 's'} that had a serious regulatory record (see People links; not scored).`);
+  if ((b.f || 0) & F.PCONV) parts.push('A current principal, director or officer has a personal conviction on HCRA\'s record (not scored).');
+  if (!((b.f || 0) & ~F.BARRED) && b.r != null) parts.push('No red flags on HCRA\'s record.');
+  return parts.map(esc).join(' ');
 }
 
 function rrBars(sb) {
@@ -438,6 +564,7 @@ function detailBody(b, d) {
       <div><b>${esc(i.type || 'Insolvency proceeding')}</b>${i.firm ? ` · ${esc(i.firm)}` : ''}</div>
       ${i.proj ? `<div class="muted">Projects: ${esc(i.proj)}</div>` : ''}
       ${safeUrl(i.url) ? `<a href="${esc(safeUrl(i.url))}" target="_blank" rel="noopener">HCRA document ↗</a>` : ''}</div>`);
+  html += linkedSection(b, d);
   html += listSection('Licence conditions', d.conditions, c => `<div class="item">
       ${c.d ? `<div class="when">Effective ${esc(fmtDate(c.d))}</div>` : ''}<div class="pre">${esc(c.t)}</div></div>`);
   if (d.charges && d.charges.length) {
@@ -472,6 +599,8 @@ function detailBody(b, d) {
       }).join('') + `</ul></section>`;
   }
 
+  html += peopleSection(b, d);
+
   const lic = d.lic || {};
   const kv = [];
   if (lic.first) kv.push(['First licensed', fmtDate(lic.first)]);
@@ -481,10 +610,83 @@ function detailBody(b, d) {
   if (d.em) kv.push(['Email', `<a href="mailto:${esc(d.em)}">${esc(d.em)}</a>`]);
   if (safeUrl(d.web)) kv.push(['Website', `<a href="${esc(safeUrl(d.web))}" target="_blank" rel="noopener nofollow">${esc(d.web.replace(/^https?:\/\//, ''))}</a>`]);
   if (b.un && b.k !== 'u') kv.push(['Related group', `<button type="button" class="linkish" data-open="${esc(b.u)}">${esc(b.un)}</button>`]);
+  if (d.sh && d.sh.length > 1) {
+    kv.push(['Status history', d.sh.map(([st, seen], i) => `${badge(st)} <span class="muted">${i ? 'first seen' : 'seen'} ${esc(fmtDate(seen))}</span>`).join('<br>') +
+      `<div class="muted">As observed in HCRA's builder list by this site. A change happened some time after the previous date.</div>`]);
+  }
   if (kv.length) html += `<section class="d-sec"><h3>Licence & contact</h3><dl class="kv">${kv.map(([k, v]) => `<dt>${k}</dt><dd>${k.startsWith('First') || k.startsWith('Licence') ? esc(v) : v}</dd>`).join('')}</dl></section>`;
 
   html += `<p class="fetch-note">Details fetched from HCRA on ${esc(fmtDate(d.fx) || 'an unknown date')}. HCRA's official profile is always the authority.</p>`;
   return html;
+}
+
+// ---------- people ----------
+function nameOf(id) { const o = state.byId.get(id); return o ? o.n : id; }
+function builderLink(id) {
+  const o = state.byId.get(id);
+  return o ? `<button type="button" class="linkish" data-open="${esc(id)}">${esc(o.n)}</button> ${badge(o.st)}` : esc(id);
+}
+function linkedSection(b, d) {
+  if (!d.lk || !d.lk.length) return '';
+  const rows = d.lk.map(([id, codes, via, same]) => `<div class="item">
+      <div>${builderLink(id)}${same ? ' <span class="tag-mini" title="Both companies are in the same related-company group">same group</span>' : ''}</div>
+      <div class="muted">${codes.split(',').map(c => esc(LINK_REASONS[c] || c)).join(' · ')}</div>
+      <div class="muted">Shared: ${via.map(esc).join(', ')}</div></div>`).join('');
+  const more = d.lkn > d.lk.length ? `<p class="fetch-note">Showing the ${d.lk.length} most serious of ${fmtN(d.lkn)}.</p>` : '';
+  return `<section class="d-sec" aria-labelledby="hLinked"><h3 id="hLinked">People links: builders with a serious record (${fmtN(d.lkn)})</h3>
+    <p class="fetch-note" style="margin-top:0">These companies share a principal, director or officer with this builder, matched on HCRA's own person ID. A link isn't wrongdoing, and records like refusals can have many causes. It's a prompt to ask questions. HCRA also weighs officers' and directors' past conduct when it grants a licence. <b>Not included in the rating.</b></p>
+    ${rows}${more}</section>`;
+}
+function peopleSection(b, d) {
+  if (!d.pp || !d.pp.length) return '';
+  const rows = d.pp.map(([pid, name, roles, others, conv, charged]) => {
+    const notes = [];
+    if (conv) notes.push(`<span class="flag f-bad"><i aria-hidden="true">⚑</i>${conv} personal conviction${conv === 1 ? '' : 's'}</span>`);
+    if (charged) notes.push(`<span class="flag f-warn"><i aria-hidden="true">⚑</i>${charged} open charge${charged === 1 ? '' : 's'}</span>`);
+    const more = others || conv || charged;
+    return `<li><div class="p-row"><span><b>${esc(name)}</b> <span class="muted">${esc(roles)}</span></span>
+      <span class="p-side">${notes.join(' ')}${others ? `<span class="muted">${fmtN(others)} other builder${others === 1 ? '' : 's'}</span>` : ''}
+      ${more ? `<button type="button" class="btn small" data-person="${esc(pid)}" aria-expanded="false" aria-controls="pp-${esc(pid)}">Show</button>` : ''}</span></div>
+      <div class="p-more" id="pp-${esc(pid)}" hidden></div></li>`;
+  }).join('');
+  return `<section class="d-sec" aria-labelledby="hPeople"><h3 id="hPeople">Principals, directors & officers (${d.pp.length})</h3>
+    <ul class="people">${rows}</ul>
+    <p class="fetch-note">Names and roles as published by HCRA${d.pfx ? `, fetched ${esc(fmtDate(d.pfx))}` : ''}. Contact details are left out. "Other builders" counts every company HCRA lists the same person ID under, active or not.</p></section>`;
+}
+async function togglePerson(btn) {
+  const pid = btn.dataset.person;
+  const box = document.getElementById('pp-' + pid);
+  if (!box) return;
+  const open = btn.getAttribute('aria-expanded') === 'true';
+  btn.setAttribute('aria-expanded', String(!open));
+  btn.textContent = open ? 'Show' : 'Hide';
+  box.hidden = open;
+  if (open || box.dataset.loaded) return;
+  box.innerHTML = '<p class="skeleton">Loading…</p>';
+  try {
+    const shard = await loadPeopleShard(shardOf(pid));
+    const p = shard[pid];
+    if (!p) { box.innerHTML = '<p class="muted">No other builders or personal record.</p>'; return; }
+    const current = state.selected;
+    const list = p.b.filter(([id]) => id !== current);
+    let html = '';
+    if (list.length) {
+      html += `<div class="muted">Also listed at${p.bn ? ` (${fmtN(list.length)} of ${fmtN(p.bn - 1)})` : ''}:</div><ul class="members">` +
+        list.map(([id, roles]) => `<li><span>${state.byId.has(id) ? `<button type="button" class="linkish" data-open="${esc(id)}">${esc(nameOf(id))}</button>` : esc(id)} <span class="muted">${esc(roles)}</span></span>
+          ${state.byId.has(id) ? badge(state.byId.get(id).st) : ''}</li>`).join('') + '</ul>';
+    }
+    if (p.cv && p.cv.length) {
+      html += `<div class="muted" style="margin-top:8px">Personal charges and convictions (HCRA record):</div><div class="table-wrap"><table class="tbl compact">
+        <thead><tr><th scope="col">Charged</th><th scope="col">Offence</th><th scope="col">Outcome</th><th scope="col" class="num">Fine</th></tr></thead><tbody>` +
+        p.cv.map(c => `<tr${c.s === 'convicted' ? ' class="hl"' : ''}><td>${esc(fmtDate(c.cd))}</td><td>${esc(c.t)}</td>
+          <td>${esc(c.dt || (c.s === 'charged' ? 'Not yet resolved' : ''))}${c.dd ? `<div class="muted">${esc(fmtDate(c.dd))}</div>` : ''}</td>
+          <td class="num">${c.fine ? money.format(c.fine) : ''}</td></tr>`).join('') + '</tbody></table></div>';
+    }
+    box.innerHTML = html || '<p class="muted">No other builders or personal record.</p>';
+    box.dataset.loaded = '1';
+  } catch (e) {
+    box.innerHTML = `<p class="error">Couldn't load (${esc(e.message)}).</p>`;
+  }
 }
 
 // ---------- recent actions ----------
@@ -512,6 +714,16 @@ async function loadRecent() {
 }
 function renderRecent() {
   const q = $('#recentQ').value.trim().toLowerCase();
+  const changes = (state.recent.changes || []).filter(c => !q || `${c.n} ${c.id} ${c.from} ${c.to}`.toLowerCase().includes(q));
+  $('#changesTbl tbody').innerHTML = changes.slice(0, 300).map(c => {
+    const known = state.byId.get(c.id);
+    const who = known ? `<button type="button" class="linkish" data-open="${esc(c.id)}">${esc(c.n)}</button>` : esc(c.n);
+    return `<tr><td>${esc(fmtDate(c.since))} – ${esc(fmtDate(c.d))}</td><td>${who}<div class="muted">${esc(c.id)}</div></td>
+      <td>${badge(c.from)}</td><td>${badge(c.to)}</td></tr>`;
+  }).join('') || '<tr><td colspan="4" class="skeleton">No matching changes.</td></tr>';
+  $('#changesNote').textContent = state.recent.changesTotal
+    ? `${fmtN(state.recent.changesTotal)} changes involving revocations, refusals, suspensions, HCRA proposals, conditions or cancellations, tracked since ${fmtDate(state.recent.historySince)}.`
+    : '';
   const items = state.recent.items.filter(i => !q || `${i.n} ${i.id} ${i.a} ${i.h} ${i.st}`.toLowerCase().includes(q));
   $('#recentTbl tbody').innerHTML = items.map(i => {
     const known = state.byId.get(i.id);
@@ -519,6 +731,200 @@ function renderRecent() {
     return `<tr><td>${esc(fmtDate(i.d))}</td><td>${who}<div class="muted">${esc(i.id)}</div></td><td>${esc(i.h)}${i.a && i.a !== i.h ? `<div class="muted">${esc(i.a)}</div>` : ''}</td>
       <td>${i.st ? badge(i.st) : ''}</td><td>${safeUrl(i.url) ? `<a href="${esc(safeUrl(i.url))}" target="_blank" rel="noopener">${esc(i.doc || 'Document')} ↗</a>` : ''}</td></tr>`;
   }).join('') || '<tr><td colspan="5" class="skeleton">No matching actions.</td></tr>';
+}
+
+// ---------- watchlist ----------
+function snapshot(b) { return { r: b.r ?? null, st: b.st, f: b.f || 0, t: state.meta.listDate }; }
+function toggleWatch(id) {
+  if (state.watch[id]) delete state.watch[id];
+  else {
+    const b = state.byId.get(id);
+    if (!b) return;
+    state.watch[id] = snapshot(b);
+  }
+  saveWatch();
+  for (const btn of $$(`[data-watch="${CSS.escape(id)}"]`)) btn.outerHTML = watchButton(id);
+  if (currentView() === 'watch') renderWatch();
+}
+function watchChanges(id) {
+  const w = state.watch[id];
+  const b = state.byId.get(id);
+  if (!b) return ["No longer in HCRA's builder list"];
+  const out = [];
+  if (w.st !== b.st) out.push(`Licence status: ${statusLabel(w.st)} → ${statusLabel(b.st)}`);
+  const rr = v => (v == null ? 'not rated' : v.toFixed(1));
+  if ((w.r ?? null) !== (b.r ?? null)) out.push(`Rating: ${rr(w.r)} → ${rr(b.r)}`);
+  const now = b.f || 0, then = w.f || 0;
+  for (const [bit, label] of FLAG_INFO) {
+    if (now & bit && !(then & bit)) out.push(`New red flag: ${label}`);
+    if (then & bit && !(now & bit)) out.push(`Red flag cleared: ${label}`);
+  }
+  return out;
+}
+function changedWatchIds() {
+  return state.meta ? Object.keys(state.watch).filter(id => watchChanges(id).length) : [];
+}
+function renderWatchBadge() {
+  const n = changedWatchIds().length;
+  const tab = $('.tabs a[data-view="watch"]');
+  if (tab) tab.innerHTML = 'Watchlist' + (n ? ` <span class="pill" aria-label="${n} changed">${n}</span>` : '');
+  const note = $('#watchNotice');
+  if (note) {
+    note.hidden = !n;
+    note.innerHTML = n ? `<b>${n} builder${n === 1 ? '' : 's'} on your watchlist changed</b> since you last looked. <a href="#/watch">See what changed</a>` : '';
+  }
+}
+function renderWatch() {
+  const host = $('#watchBody');
+  const ids = Object.keys(state.watch);
+  if (!ids.length) {
+    host.innerHTML = `<p class="muted">You're not watching any builders. Open a builder and choose <b>☆ Watch</b>. Your list stays in this browser only, and nothing is sent anywhere. Next time you visit, you'll see what changed: licence status, rating and red flags.</p>`;
+    return;
+  }
+  const rows = ids.map(id => [id, watchChanges(id)]).sort((a, b) => b[1].length - a[1].length || nameOf(a[0]).localeCompare(nameOf(b[0])));
+  host.innerHTML = `<p class="muted">Watching ${fmtN(ids.length)} builder${ids.length === 1 ? '' : 's'} on this device.
+      ${rows.some(r => r[1].length) ? '<button type="button" class="btn small" id="seenAll">Mark all as seen</button>' : ''}</p>` +
+    rows.map(([id, ch]) => {
+      const b = state.byId.get(id);
+      const w = state.watch[id];
+      return `<div class="watch-item${ch.length ? ' changed' : ''}">
+        ${b ? cardHtml(b) : `<p><b>${esc(id)}</b></p>`}
+        <div class="watch-note">${ch.length ? `<ul>${ch.map(c => `<li>${esc(c)}</li>`).join('')}</ul>` : `<span class="muted">No change since ${esc(fmtDate(w.t))}.</span>`}
+          <span class="watch-actions">${ch.length ? `<button type="button" class="btn small" data-seen="${esc(id)}">Mark as seen</button>` : ''}
+          <button type="button" class="btn small" data-watch="${esc(id)}">Stop watching</button></span></div></div>`;
+    }).join('');
+}
+function markSeen(ids) {
+  for (const id of ids) { const b = state.byId.get(id); if (b) state.watch[id] = snapshot(b); else delete state.watch[id]; }
+  saveWatch();
+  renderWatch();
+}
+
+// ---------- condo projects ----------
+const CONDO_PAGE = 100;
+let condoShown = 0, condoRows = [];
+async function showCondos() {
+  if (!state.projects) {
+    $('#condoTbl tbody').innerHTML = '<tr><td colspan="4" class="skeleton">Loading condo projects…</td></tr>';
+    try {
+      const r = await fetch('data/projects.json');
+      if (!r.ok) throw new Error(`HTTP ${r.status}`);
+      state.projects = await r.json();
+    } catch (e) {
+      $('#condoTbl tbody').innerHTML = `<tr><td colspan="4" class="error">Couldn't load condo projects (${esc(e.message)}).</td></tr>`;
+      return;
+    }
+    for (const p of state.projects) {
+      const b = state.byId.get(p[5]);
+      p._s = ' ' + normText([p[0], p[2], p[3], b && b.n, b && b.op, b && b.un].filter(Boolean).join(' | ')) + ' ';
+    }
+    const counts = new Map();
+    for (const p of state.projects) counts.set(p[1] || 'Unknown', (counts.get(p[1] || 'Unknown') || 0) + 1);
+    $('#condoStatus').innerHTML = '<option value="">Any status</option>' +
+      [...counts].sort((a, b) => b[1] - a[1]).map(([st, n]) => `<option value="${esc(st)}">${esc(st)} (${fmtN(n)})</option>`).join('');
+    $('#condoIntro').textContent = `${fmtN(state.projects.length)} condo projects HCRA lists against a builder or related-company group. Search a building name, street or city to see who built it.`;
+  }
+  renderCondos(true);
+}
+function renderCondos(reset) {
+  if (!state.projects) return;
+  if (reset) {
+    const toks = queryTokens($('#condoQ').value);
+    const st = $('#condoStatus').value;
+    condoRows = state.projects.filter(p => (!st || (p[1] || 'Unknown') === st) &&
+      toks.every(t => p._s.includes(' ' + t) || (t.length > 3 && p._s.includes(t))));
+    condoShown = 0;
+    $('#condoTbl tbody').innerHTML = '';
+  }
+  const slice = condoRows.slice(condoShown, condoShown + CONDO_PAGE);
+  $('#condoTbl tbody').insertAdjacentHTML('beforeend', slice.map(p => {
+    const [name, st, city, addr, units, bid, d, term] = p;
+    const b = state.byId.get(bid);
+    const cancelled = /cancel/i.test(st);
+    return `<tr${cancelled ? ' class="hl"' : ''}><td><b>${esc(name)}</b><div class="muted">${esc([addr, city].filter(Boolean).join(', '))}</div></td>
+      <td>${esc(st || '–')}${d ? `<div class="muted">${esc(fmtDate(d))}</div>` : ''}</td>
+      <td class="num">${units ? fmtN(units) : ''}${term ? `<div class="muted">${fmtN(term)} terminated</div>` : ''}</td>
+      <td>${b ? `<button type="button" class="linkish" data-open="${esc(bid)}">${esc(b.n)}</button><div class="meta">${badge(b.st)}<span>${b.r != null ? b.r.toFixed(1) + '/5' : 'Not rated'}</span></div>` : esc(bid)}</td></tr>`;
+  }).join(''));
+  condoShown += slice.length;
+  if (!condoRows.length) $('#condoTbl tbody').innerHTML = '<tr><td colspan="4" class="skeleton">No matching condo projects.</td></tr>';
+  $('#condoCount').textContent = `${fmtN(condoRows.length)} project${condoRows.length === 1 ? '' : 's'}` + (condoShown < condoRows.length ? ` · showing ${fmtN(condoShown)}` : '');
+  $('#condoMore').hidden = condoShown >= condoRows.length;
+}
+
+// ---------- insights ----------
+async function showInsights() {
+  const host = $('#insightsBody');
+  if (!state.insights) {
+    host.innerHTML = '<p class="skeleton">Loading…</p>';
+    try {
+      const r = await fetch('data/insights.json');
+      if (!r.ok) throw new Error(`HTTP ${r.status}`);
+      state.insights = await r.json();
+    } catch (e) {
+      host.innerHTML = `<p class="error">Couldn't load insights (${esc(e.message)}).</p>`;
+      return;
+    }
+  }
+  host.innerHTML = insightsHtml(state.insights);
+}
+// Single-series bar chart in plain HTML: bars in the accent colour, values in text ink,
+// a tooltip on hover/focus, and the same numbers in a table for screen readers and copying.
+function barChart({ id, title, rows, fmtLabel = x => x, horizontal = false, note = '', onClick = null }) {
+  const max = Math.max(1, ...rows.map(r => r[1]));
+  const tableRows = rows.map(([k, v]) => `<tr><th scope="row">${esc(fmtLabel(k))}</th><td class="num">${fmtN(v)}</td></tr>`).join('');
+  const bars = rows.map(([k, v]) => {
+    const pct = (v / max) * 100;
+    const label = `${fmtLabel(k)}: ${fmtN(v)}`;
+    const attrs = `class="bar-hit" tabindex="0" data-tip="${esc(label)}" aria-label="${esc(label)}" role="${onClick ? 'button' : 'img'}"${onClick ? ` data-chart-click="${esc(onClick)}" data-key="${esc(k)}"` : ''}`;
+    return horizontal
+      ? `<div class="hbar-row"><span class="hbar-label">${esc(fmtLabel(k))}</span><span ${attrs}><span class="hbar" style="width:${pct.toFixed(1)}%"></span></span><span class="hbar-val">${fmtN(v)}</span></div>`
+      : `<span ${attrs} style="--h:${pct.toFixed(1)}%"><span class="vbar"></span></span>`;
+  }).join('');
+  const axis = horizontal ? '' : `<div class="vaxis" aria-hidden="true">${rows.map(([k]) => `<span>${esc(fmtLabel(k))}</span>`).join('')}</div>`;
+  return `<figure class="chart" id="${id}"><figcaption><b>${esc(title)}</b>${note ? `<span class="muted"> ${note}</span>` : ''}</figcaption>
+    <div class="${horizontal ? 'hbars' : 'vbars'}" role="group" aria-label="${esc(title)}">${bars}</div>${axis}
+    <details class="as-table"><summary>Show as table</summary><table class="tbl compact"><tbody>${tableRows}</tbody></table></details></figure>`;
+}
+const FLAG_NAMES = { owes: 'Owes Tarion', conditions: 'Licence conditions', convicted: 'Convicted', insolvent: 'Insolvency',
+  condo: 'Cancelled condo', nop: 'HCRA proposal pending', charged: 'Open charges', linked: 'Linked to problem builder', personConvicted: 'Director/officer convicted' };
+const FLAG_FILTER = { owes: 'owes', conditions: 'conditions', convicted: 'convicted', insolvent: 'insolvent', condo: 'condo', nop: 'nop', charged: 'charged', linked: 'linked', personConvicted: 'pconv' };
+function insightsHtml(i) {
+  const bins = i.ratingBins.map((n, k) => [`${(0.5 + k * 0.5).toFixed(1)}${k === 9 ? '–5.0' : '–' + (0.9 + k * 0.5).toFixed(1)}`, n]);
+  const years = i.firstLicensed.filter(([y]) => y >= 2000);
+  const m = state.meta;
+  let html = `<div class="kpis mini">
+      <div class="kpi"><span class="kpi-label">With at least one red flag</span><span class="kpi-value">${fmtN(i.flagged)} <small class="muted">(${Math.round((i.flagged / (i.rated + i.unrated)) * 100)}%)</small></span></div>
+      <div class="kpi"><span class="kpi-label">Not rated (no warranty record)</span><span class="kpi-value">${fmtN(i.unrated)}</span></div>
+      <div class="kpi"><span class="kpi-label">Rated on a group record</span><span class="kpi-value">${fmtN(i.groupBasis)}</span></div>
+      <div class="kpi"><span class="kpi-label">High-confidence ratings (500+ homes)</span><span class="kpi-value">${fmtN(i.confidence.high)}</span></div>
+    </div>`;
+  html += `<div class="chart-grid">`;
+  html += barChart({ id: 'chRatings', title: 'Ratings of licensed builders', rows: bins, note: `Median ${m.medianLicensed.toFixed(1)}. The spike at 3.5 is small builders with too little history to move far from average.` });
+  html += barChart({ id: 'chFlags', title: 'Red flags among licensed builders', rows: i.flags.map(([k, v]) => [k, v]), fmtLabel: k => FLAG_NAMES[k] || k, horizontal: true, onClick: 'flag',
+    note: 'Select a bar to list those builders.' });
+  html += `</div>`;
+  html += barChart({ id: 'chYears', title: 'Builders by year first registered or licensed (all statuses)', rows: years, fmtLabel: y => String(y),
+    note: 'Includes builders that are no longer licensed.' });
+  html += `<h3>Cities with the most licensed builders</h3>
+    <div class="table-wrap"><table class="tbl" id="cityTbl"><thead><tr><th scope="col">City (head office)</th><th scope="col" class="num">Licensed</th>
+      <th scope="col" class="num">Rated</th><th scope="col" class="num">Median rating</th><th scope="col" class="num">With red flags</th><th scope="col" class="num">Homes under warranty</th></tr></thead><tbody>` +
+    i.cities.map(([c, n, rated, med, flagged, homes]) => `<tr><td><a href="?city=${encodeURIComponent(c)}#/" data-city="${esc(c)}">${esc(c)}</a></td><td class="num">${fmtN(n)}</td>
+      <td class="num">${fmtN(rated)}</td><td class="num">${med != null ? med.toFixed(1) : '–'}</td>
+      <td class="num">${fmtN(flagged)} <span class="muted">(${Math.round((flagged / n) * 100)}%)</span></td><td class="num">${fmtN(homes)}</td></tr>`).join('') +
+    `</tbody></table></div><p class="fetch-note">City is the builder's head-office city from HCRA, not where it builds.</p>`;
+  return html;
+}
+function chartTip(e) {
+  const tip = $('#tip');
+  const t = e.target.closest && e.target.closest('[data-tip]');
+  if (!t) { tip.hidden = true; return; }
+  tip.textContent = t.dataset.tip;
+  tip.hidden = false;
+  const r = t.getBoundingClientRect();
+  const x = e.clientX ?? (r.left + r.width / 2), y = e.clientY ?? r.top;
+  tip.style.left = Math.min(window.innerWidth - tip.offsetWidth - 8, Math.max(8, x + 12)) + 'px';
+  tip.style.top = Math.max(8, y - tip.offsetHeight - 10) + 'px';
 }
 
 // ---------- compare ----------
@@ -572,6 +978,8 @@ async function compareTable(pins) {
     ['HCRA notices', (b, d) => fmtN((d.nops || []).length)],
     ['Charges / convictions', (b, d) => `${fmtN((d.charges || []).filter(c => c.s === 'charged').length)} / ${fmtN((d.charges || []).filter(c => c.s === 'convicted').length)}`],
     ['Cancelled condo projects', (b, d) => fmtN((d.condos || []).filter(c => /cancel/i.test(c.st)).length)],
+    ['Linked builders with a serious record', (b, d) => (d.lkn ? `${fmtN(d.lkn)} <span class="muted">(not scored)</span>` : '0')],
+    ['People with personal convictions', (b, d) => fmtN((d.pp || []).filter(p => p[4]).length)],
     ['First licensed', (b, d) => esc(fmtDate((d.lic || {}).first) || '–')],
     ['Licence expiry', (b, d) => esc(fmtDate((d.lic || {}).exp) || '–')],
     ['City', (b) => esc(b.c || '–')],
@@ -608,18 +1016,34 @@ function downloadCsv() {
   setTimeout(() => URL.revokeObjectURL(a.href), 1000);
 }
 
+// Jump to the search view with a fresh set of filters (used by Insights links).
+function applyPreset(preset) {
+  state.f = { ...DEFAULTS, ...preset };
+  syncControls();
+  writeUrl();
+  applyFilters();
+  go('#/');
+  window.scrollTo(0, 0);
+}
+
 // ---------- routing ----------
+const VIEWS = ['search', 'condos', 'recent', 'watch', 'compare', 'insights', 'about'];
+function currentView() {
+  const h = location.hash || '#/';
+  const m = h.match(/^#\/(condos|recent|watch|compare|insights|about)\b/);
+  return m ? m[1] : 'search';
+}
 function route() {
   const h = location.hash || '#/';
-  let view = 'search';
-  if (h.startsWith('#/recent')) view = 'recent';
-  else if (h.startsWith('#/about')) view = 'about';
-  else if (h.startsWith('#/compare')) view = 'compare';
-  for (const v of ['search', 'recent', 'about', 'compare']) $(`#view-${v}`).hidden = v !== view;
+  const view = currentView();
+  for (const v of VIEWS) $(`#view-${v}`).hidden = v !== view;
   for (const a of $$('.tabs a')) {
     if (a.dataset.view === view) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
   }
   if (view === 'recent') showRecent();
+  if (view === 'condos') showCondos();
+  if (view === 'watch') renderWatch();
+  if (view === 'insights') showInsights();
   if (view === 'compare') {
     const ids = (h.match(/^#\/compare\/(.+)$/) || [])[1];
     if (ids) {
@@ -660,6 +1084,9 @@ function fillMeta() {
   if (m.oldestFetch) $('#oldestFetch').textContent = `as long ago as ${fmtDate(m.oldestFetch)}`;
   $('#genInfo').textContent = `Site data generated ${fmtDate(m.generated.slice(0, 10))} from ${fmtN(m.total)} HCRA directory entries. Ontario averages are from ${fmtN(m.popHomes)} homes under warranty with currently licensed builders.`;
   $('#footDates').textContent = `Builder list as of ${fmtDate(m.listDate)}.`;
+  if (m.people) {
+    $('#peopleStats').textContent = `HCRA lists ${fmtN(m.people.persons)} principals, directors and officers; ${fmtN(m.people.shared)} of them are listed at two or more builders.`;
+  }
   const cities = new Map();
   for (const b of state.all) if (b.c && b.st.startsWith('Licensed')) cities.set(b.c, (cities.get(b.c) || 0) + 1);
   $('#cityList').innerHTML = [...cities.entries()].filter(([, n]) => n >= 2).sort((a, b) => b[1] - a[1]).slice(0, 400)
@@ -678,7 +1105,7 @@ function bind() {
   onChange('#fStatus', 'st');
   onChange('#fRating', 'r');
   onChange('#fHomes', 'h');
-  onChange('#fFlags', 'fl', el => (el.checked ? '1' : ''));
+  onChange('#fFlags', 'fl');
   $('#fCity').addEventListener('change', e => { state.f.city = e.target.value; writeUrl(); applyFilters(); });
   $('.sortbar').addEventListener('click', e => {
     const c = e.target.closest('.chip[data-sort]');
@@ -719,6 +1146,19 @@ function bind() {
         .then(() => { share.textContent = 'Link copied'; }, () => { window.prompt('Copy this link:', url); });
       return;
     }
+    const person = e.target.closest('[data-person]');
+    if (person) return togglePerson(person);
+    const watch = e.target.closest('[data-watch]');
+    if (watch) return toggleWatch(watch.dataset.watch);
+    const seen = e.target.closest('[data-seen]');
+    if (seen) return markSeen([seen.dataset.seen]);
+    if (e.target.closest('#seenAll')) return markSeen(Object.keys(state.watch));
+    if (e.target.closest('[data-print]')) return window.print();
+    if (e.target.closest('#condoMore')) return renderCondos(false);
+    const bar = e.target.closest('[data-chart-click="flag"]');
+    if (bar) return applyPreset({ fl: FLAG_FILTER[bar.dataset.key] || 'any' });
+    const cityLink = e.target.closest('[data-city]');
+    if (cityLink) { e.preventDefault(); return applyPreset({ city: cityLink.dataset.city }); }
     const copy = e.target.closest('[data-copy]');
     if (copy) {
       const url = location.href;
@@ -731,6 +1171,14 @@ function bind() {
     if (e.key === '/' && document.activeElement === document.body) { e.preventDefault(); $('#q').focus(); }
   });
   $('#recentQ').addEventListener('input', () => state.recent && renderRecent());
+  let ct;
+  $('#condoQ').addEventListener('input', () => { clearTimeout(ct); ct = setTimeout(() => renderCondos(true), 160); });
+  $('#condoStatus').addEventListener('change', () => renderCondos(true));
+  for (const ev of ['mousemove', 'focusin']) document.addEventListener(ev, e => { if (e.target.closest && e.target.closest('.chart')) chartTip(e); else if (!$('#tip').hidden) $('#tip').hidden = true; });
+  document.addEventListener('keydown', e => {
+    const bar = e.target.closest && e.target.closest('[data-chart-click]');
+    if (bar && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); bar.click(); }
+  });
   window.addEventListener('popstate', () => { route(); renderTray(); });
   window.addEventListener('hashchange', () => { route(); renderTray(); });
 }
@@ -749,6 +1197,7 @@ async function init() {
   applyFilters();
   route();
   renderTray();
+  renderWatchBadge();
 }
 
 init();
