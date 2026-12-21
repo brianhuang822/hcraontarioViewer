@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47976",
+            "Account_Number": "B47976",
             "Umbrella": "Branthaven Homes",
-            "Umbrella ID": "11374",
-            "VB_NAME": "BC Trafalgar Inc.",
+            "Umbrella_ID": "11374",
+            "VB_Name": "BC Trafalgar Inc.",
             "OPERATINGNAME": null,
             "CITY": "Burlington",
-            "HCRA_INITIALLICENSEDATE": "2020-01-21",
+            "HCRA_INITIALLICENSEDATE": "2020-01-21 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2024-01-11 19:35:04.000 +0000",
-            "Expiry Date": "2025-01-22",
+            "HCRA_LICENSERENEWEDON": "2026-03-05T13:48:28.000Z",
+            "Expiry_Date": "2027-01-22 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "720 Oval Court",
             "TELEPHONE": "905-333-8364",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "https://www.branthaven.com/contact/",
             "EMAIL": "dputica@branthaven.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 267,
-            "SUMM_TOTAL": 267,
+            "SUMM_CONDO": 618,
+            "SUMM_TOTAL": 618,
             "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 394.37,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 394.37
         }
     ],
     "builderPDOs": [
@@ -580,25 +580,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Upper West Side Condos",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Upper West Side Condos - Phase II",
+            "Project_Status": "Completed",
             "Location": "OAKVILLE",
-            "Address": " 3200 William Coltson Ave. ",
-            "# of Units": 266,
-            "# of Terminations": null,
+            "Address": "3220 William Coltson Avenue",
+            "#_of_Units": 356,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2024-06-10 00:00:00"
         },
         {
-            "Condo Project Name": "Upper West Side Condos - Phase II",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Upper West Side Condos",
+            "Project_Status": "Completed",
             "Location": "OAKVILLE",
-            "Address": " 3220 William Coltson Avenue ",
-            "# of Units": 356,
-            "# of Terminations": null,
+            "Address": "3200 William Coltson Ave.",
+            "#_of_Units": 266,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2023-06-28 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

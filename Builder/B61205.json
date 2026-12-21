@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B61205",
+            "Account_Number": "B61205",
             "Umbrella": "HIP Developments",
-            "Umbrella ID": "12538605",
-            "VB_NAME": "HIP Queensland Inc.",
+            "Umbrella_ID": "12538605",
+            "VB_Name": "HIP Queensland Inc.",
             "OPERATINGNAME": "HIP Queensland Inc.",
             "CITY": "Waterloo",
-            "HCRA_INITIALLICENSEDATE": "2022-04-01",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-03 15:57:31.000 +0000",
-            "Expiry Date": "2024-04-02",
+            "HCRA_INITIALLICENSEDATE": "2022-04-01 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2026-04-02T05:00:37.000Z",
+            "Expiry_Date": "2026-04-02 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "700 Rupert Street",
             "TELEPHONE": "519-886-8855",
@@ -18,7 +18,7 @@
             "WEBSITEURL": null,
             "EMAIL": "christine@hipdevelopments.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -232,15 +232,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Queensland",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Queensland",
+            "Project_Status": "Cancelled",
             "Location": "STRATFORD",
-            "Address": " 30 Queensland Road ",
-            "# of Units": 151,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Address": "30 Queensland Road",
+            "#_of_Units": 151,
+            "#_of_Terminations": 5,
+            "HCRA_CANCELLATIONREASON": "Other",
+            "Last_Status_Update": "2025-05-01 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

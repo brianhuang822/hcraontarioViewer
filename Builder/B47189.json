@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47189",
+            "Account_Number": "B47189",
             "Umbrella": "Graywood Group",
-            "Umbrella ID": "12544934",
-            "VB_NAME": "462 Developments Inc.",
+            "Umbrella_ID": "12544934",
+            "VB_Name": "462 Developments Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2018-09-13",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-12-14 15:20:20.000 +0000",
-            "Expiry Date": "2023-09-14",
+            "HCRA_INITIALLICENSEDATE": "2018-09-13 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2026-09-14T05:00:44.000Z",
+            "Expiry_Date": "2026-09-14 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "M4W 3C7",
             "TELEPHONE": "416-964-1800",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "alterra.com",
             "EMAIL": "dorothy@alterra.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 272,
-            "SUMM_TOTAL": 272,
+            "SUMM_CONDO": 285,
+            "SUMM_TOTAL": 285,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -263,15 +263,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Wonder Condos",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Wonder Condos",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 462 Eastern Ave.( And Booth Ave. ",
-            "# of Units": 285,
-            "# of Terminations": null,
+            "Address": "462 Eastern Ave.( And Booth Ave.",
+            "#_of_Units": 285,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2023-07-12"
+            "Last_Status_Update": "2023-07-12 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

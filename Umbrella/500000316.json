@@ -1,17 +1,17 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Lincoln Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 1,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Lincoln Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "10",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "592 Mill Street South",
             "TELEPHONE": "905-441-2911",
             "FAX": null,
@@ -30,16 +30,25 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Crystal Yaki and Mike Yaki",
-            "MEMBEROPERATINGNAME": "Lincoln Homes",
-            "MEMBERVBNUM": "B60236",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "LincolnHomesCanada Inc.",
+            "MemberOperatingName": "Lincoln Homes",
+            "MemberVBNum": "B48071",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "LincolnHomesCanada Inc.",
-            "MEMBEROPERATINGNAME": "Lincoln Homes",
-            "MEMBERVBNUM": "B48071",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "TT9 Inc.",
+            "MemberOperatingName": "TT9 Inc.",
+            "MemberVBNum": "B62987",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "Crystal Yaki and Mike Yaki",
+            "MemberOperatingName": "Lincoln Homes",
+            "MemberVBNum": "B60236",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [

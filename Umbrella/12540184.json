@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Loon Call Communities",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 282,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Loon Call Communities",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "4080",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "909 Davenport Road",
             "TELEPHONE": "416-504-2243",
             "FAX": "416-352-1446",
             "WEBSITEURL": "www.looncall.ca",
             "EMAIL": "suresh@looncall.ca",
-            "SUMM_FREEHOLD": 282,
+            "SUMM_FREEHOLD": 408,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 282,
+            "SUMM_TOTAL": 408,
             "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,22 +30,25 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Stone Rogers Development Corporation",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B25976",
-            "MEMBERLICENCESTATUS": "Refused"
+            "MemberName": "Marstone Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B27171",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "LCDG Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41643",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Stone Rogers Development Corporation",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B25976",
+            "MemberLicenceStatus": "Refused",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Marstone Homes Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B27171",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "LCDG Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41643",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -294,15 +297,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "BY THE BLUFFS",
-            "Account Number": "B27171",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "BY THE BLUFFS",
+            "Account_Number": "B27171",
+            "Project_Status": "Completed",
             "Location": "SCARBOROUGH",
             "Address": "50 Markham Rd.",
-            "# of Units": 18,
-            "# of Terminations": null,
+            "#_of_Units": 18,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1999-11-10"
+            "Last_Status_Update": "1999-11-10 00:00:00"
         }
     ]
 }

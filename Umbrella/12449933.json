@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Colony Park Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 64,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 5046.6,
+            "UmbrellaName": "Colony Park Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "474",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "5046.60",
             "ADDRESS": "450 Bowes Road",
             "TELEPHONE": "905-738-8821",
             "FAX": "905-738-6991",
             "WEBSITEURL": "www.colonyparkhomes.ca",
             "EMAIL": "info@colonyparkhomes.ca",
-            "SUMM_FREEHOLD": 64,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 64,
+            "SUMM_FREEHOLD": 47,
+            "SUMM_CONDO": 4,
+            "SUMM_TOTAL": 51,
             "SUMM_CC": 1,
             "SUMM_MINOR": 1,
             "SUMM_MINOR_AMT": 5046.6,
@@ -30,28 +30,32 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "260 Burton Street Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B40892",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Bomar 2 Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B45398",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Bomar 2 Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B45398",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Bomir General Contracting Co. Ltd.",
+            "MemberOperatingName": "Aventura Homes",
+            "MemberVBNum": "B23397",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Bomir General Contracting Co. Ltd.",
-            "MEMBEROPERATINGNAME": "Aventura Homes",
-            "MEMBERVBNUM": "B23397",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "260 Burton Street Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B40892",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Bomar 3 Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48694",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Bomar 3 Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48694",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -234,37 +238,37 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "260 Burton Street",
-            "Account Number": "B40892",
-            "Project Status": null,
-            "Location": "BARRIE",
-            "Address": "260 Burton Ave.",
-            "# of Units": 26,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Bedford Estates",
-            "Account Number": "B45398",
-            "Project Status": null,
+            "Condo_Project_Name": "Bedford Estates",
+            "Account_Number": "B45398",
+            "Project_Status": "Pending",
             "Location": "BARRIE",
             "Address": "650 Big Bay Point Road",
-            "# of Units": 41,
-            "# of Terminations": null,
+            "#_of_Units": 41,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "Ravenscraig",
-            "Account Number": "B48694",
-            "Project Status": null,
+            "Condo_Project_Name": "Ravenscraig",
+            "Account_Number": "B48694",
+            "Project_Status": "Pending",
             "Location": "COOKSTOWN",
             "Address": " 34 King Street S. ",
-            "# of Units": 16,
-            "# of Terminations": null,
+            "#_of_Units": 16,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "260 Burton Street",
+            "Account_Number": "B40892",
+            "Project_Status": "Pending",
+            "Location": "BARRIE",
+            "Address": "260 Burton Ave.",
+            "#_of_Units": 26,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

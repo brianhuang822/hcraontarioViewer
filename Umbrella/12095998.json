@@ -1,45 +1,47 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Hardrock Group of Companies",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 0,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Hardrock Group of Companies",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": null,
+            "TotalUnits": null,
+            "CondoCount": null,
+            "TOTAL_CLAIMS": null,
             "ADDRESS": "5289 Hwy. 7, Unit 7, P.O. Box 56569",
             "TELEPHONE": "905-669-5151",
             "FAX": "905-669-1498",
             "WEBSITEURL": null,
             "EMAIL": "lou@quadrainc.ca",
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 1,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Woodbridge Gates Inc.",
-            "MEMBEROPERATINGNAME": "Woodbridge Gates",
-            "MEMBERVBNUM": "B35618",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "The Bloorington Inc.",
+            "MemberOperatingName": "Kingswood On Bloor",
+            "MemberVBNum": "B33033",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "The Bloorington Inc.",
-            "MEMBEROPERATINGNAME": "Kingswood On Bloor",
-            "MEMBERVBNUM": "B33033",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Woodbridge Gates Inc.",
+            "MemberOperatingName": "Woodbridge Gates",
+            "MemberVBNum": "B35618",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -68,26 +70,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Renaissance Court at Woodbridge Gates",
-            "Account Number": "B35618",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Renaissance Court at Woodbridge Gates",
+            "Account_Number": "B35618",
+            "Project_Status": "Completed",
             "Location": "WOODBRIDGE",
             "Address": "281 Woodbridge Ave.",
-            "# of Units": 233,
-            "# of Terminations": null,
+            "#_of_Units": 233,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2011-10-06"
+            "Last_Status_Update": "2011-10-06 00:00:00"
         },
         {
-            "Condo Project Name": "THE BLOORINGTON",
-            "Account Number": "B33033",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "THE BLOORINGTON",
+            "Account_Number": "B33033",
+            "Project_Status": "Completed",
             "Location": "ETOBICOKE",
             "Address": " 3391 Bloor St W ",
-            "# of Units": 143,
-            "# of Terminations": null,
+            "#_of_Units": 143,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2008-05-09"
+            "Last_Status_Update": "2008-05-09 00:00:00"
         }
     ]
 }

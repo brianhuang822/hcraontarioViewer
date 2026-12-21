@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B41649",
-            "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Sier Developments Corporation",
+            "Account_Number": "B41649",
+            "Umbrella": "Sier Cumberland Group",
+            "Umbrella_ID": "500003816",
+            "VB_Name": "Sier Developments Corporation",
             "OPERATINGNAME": "Reis Design Build",
             "CITY": "London",
-            "HCRA_INITIALLICENSEDATE": "2011-11-11",
+            "HCRA_INITIALLICENSEDATE": "2011-11-11 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-11-11 05:00:00.000 +0000",
-            "Expiry Date": "2024-11-12",
+            "HCRA_LICENSERENEWEDON": "2026-12-18T20:18:49.000Z",
+            "Expiry_Date": "2027-11-12 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "49 Sunningdale Road East",
             "TELEPHONE": "519-476-1862",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.reisdesignbuild.com",
             "EMAIL": "david@reisdesignbuild.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 27,
+            "SUMM_FREEHOLD": 38,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 27,
-            "SUMM_CC": 1,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_TOTAL": 38,
+            "SUMM_CC": 0,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 13372.25,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 13372.25
         }
     ],
     "builderPDOs": [
@@ -72,15 +72,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Woodholme Park",
-            "Project Status": null,
+            "Condo_Project_Name": "Woodholme Park",
+            "Project_Status": "Pending",
             "Location": "LONDON",
             "Address": "49 Woodholme Pl.",
-            "# of Units": 2,
-            "# of Terminations": null,
+            "#_of_Units": 2,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

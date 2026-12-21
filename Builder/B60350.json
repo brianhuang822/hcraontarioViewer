@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60350",
+            "Account_Number": "B60350",
             "Umbrella": "Nexus Homes",
-            "Umbrella ID": "500000513",
-            "VB_NAME": "Montelena Development Corporation",
+            "Umbrella_ID": "500000513",
+            "VB_Name": "Montelena Development Corporation",
             "OPERATINGNAME": "Montelena Development Corporation",
             "CITY": "Hamilton",
-            "HCRA_INITIALLICENSEDATE": "2021-07-08",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-11-14 20:20:24.000 +0000",
-            "Expiry Date": "2024-07-09",
+            "HCRA_INITIALLICENSEDATE": "2021-07-08 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2026-07-09T05:00:30.000Z",
+            "Expiry_Date": "2026-07-09 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1070 Stone Church Road East",
             "TELEPHONE": null,
@@ -18,18 +18,18 @@
             "WEBSITEURL": null,
             "EMAIL": "lgomez@nexusdevelopments.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 23,
-            "SUMM_TOTAL": 23,
+            "SUMM_CONDO": 24,
+            "SUMM_TOTAL": 24,
             "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 4100,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 4100
         }
     ],
     "builderPDOs": [
@@ -89,15 +89,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Montelena",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Montelena",
+            "Project_Status": "Completed",
             "Location": "HAMILTON",
-            "Address": " 527 Shaver Road And 629 Garner Road West ",
-            "# of Units": 24,
-            "# of Terminations": null,
+            "Address": "527 Shaver Road And 629 Garner Road West",
+            "#_of_Units": 24,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-10-18"
+            "Last_Status_Update": "2022-10-18 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,57 +1,61 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Edzar Developments",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 187,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
-            "ADDRESS": "P.O. Box 220",
+            "UmbrellaName": "Edzar Developments",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 3,
+            "TotalUnits": "0241",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "5585.88",
+            "ADDRESS": "PO Box 220",
             "TELEPHONE": "705-887-0202",
             "FAX": null,
             "WEBSITEURL": " ",
-            "EMAIL": "JGREIG@EDZARGROUP.COM",
+            "EMAIL": "jgreig@edzargroup.com",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 187,
-            "SUMM_TOTAL": 187,
-            "SUMM_CC": 1,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_CONDO": 241,
+            "SUMM_TOTAL": 241,
+            "SUMM_CC": 3,
+            "SUMM_MINOR": 2,
+            "SUMM_MINOR_AMT": 5585.88,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 5585.88
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Kingston Road Development Corporation",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41307",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Kingston Road Development Corporation",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41307",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "The Towns on Fenelon Green Limited",
-            "MEMBEROPERATINGNAME": "The Towns on Fenelon Green Limited",
-            "MEMBERVBNUM": "B61139",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "The Lanes Residences Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B44761",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "The Lanes Residences Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B44761",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "The Moorings on Cameron Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B60279",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "The Moorings on Cameron Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B60279",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "The Towns on Fenelon Green Limited",
+            "MemberOperatingName": "The Towns on Fenelon Green Limited",
+            "MemberVBNum": "B61139",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -146,37 +150,37 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "THE LANES RESIDENCES",
-            "Account Number": "B44761",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Moorings on Cameron",
+            "Account_Number": "B60279",
+            "Project_Status": "Completed",
+            "Location": "FENELON FALLS",
+            "Address": "99 Louisa Street",
+            "#_of_Units": 57,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2025-11-28 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "THE LANES RESIDENCES",
+            "Account_Number": "B44761",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": " 1401 O'Connor Dr. ",
-            "# of Units": 142,
-            "# of Terminations": null,
+            "#_of_Units": 142,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-08-20"
+            "Last_Status_Update": "2021-08-20 00:00:00"
         },
         {
-            "Condo Project Name": "The Glen",
-            "Account Number": "B41307",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Glen",
+            "Account_Number": "B41307",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": " 580 Kingston Rd. ",
-            "# of Units": 45,
-            "# of Terminations": null,
+            "#_of_Units": 45,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-09-26"
-        },
-        {
-            "Condo Project Name": "The Moorings on Cameron",
-            "Account Number": "B60279",
-            "Project Status": "In Progress",
-            "Location": "FENELON FALLS",
-            "Address": " 99 Louisa Street ",
-            "# of Units": 57,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2016-09-26 00:00:00"
         }
     ]
 }

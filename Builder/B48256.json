@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48256",
+            "Account_Number": "B48256",
             "Umbrella": "Glenview Homes (Ottawa)",
-            "Umbrella ID": "12542690",
-            "VB_NAME": "Glenview Homes (Innes) Ltd.",
+            "Umbrella_ID": "12542690",
+            "VB_Name": "Glenview Homes (Innes) Ltd.",
             "OPERATINGNAME": "Glenview Homes",
             "CITY": "Ottawa",
-            "HCRA_INITIALLICENSEDATE": "2020-07-13",
+            "HCRA_INITIALLICENSEDATE": "2020-07-13 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-05 19:15:07.000 +0000",
-            "Expiry Date": "2024-07-14",
+            "HCRA_LICENSERENEWEDON": "2026-09-11T15:50:32.000Z",
+            "Expiry_Date": "2027-07-14 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "190 O'Connor Street",
             "TELEPHONE": "613-748-3700",
@@ -18,13 +18,13 @@
             "WEBSITEURL": "www.glenview.ca",
             "EMAIL": "jlabelle@glenview.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 47,
+            "SUMM_FREEHOLD": 282,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 47,
-            "SUMM_CC": 0,
+            "SUMM_TOTAL": 282,
+            "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -196,6 +196,18 @@
             "MEMBERLICENCESTATUS": "Licensed"
         }
     ],
-    "builderCondoProjects": [],
-    "builderConditions": []
+    "builderCondoProjects": [
+        {
+            "Condo_Project_Name": "The Commons",
+            "Project_Status": "Pending",
+            "Location": "ORLEANS",
+            "Address": "Innes Road",
+            "#_of_Units": 98,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        }
+    ],
+    "builderConditions": [],
+    "builderNOPs": []
 }

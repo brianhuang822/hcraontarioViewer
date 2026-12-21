@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B12136",
+            "Account_Number": "B12136",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Multani Custom Homes Ltd.",
+            "Umbrella_ID": null,
+            "VB_Name": "Multani Custom Homes Ltd.",
             "OPERATINGNAME": null,
             "CITY": "Brantford",
-            "HCRA_INITIALLICENSEDATE": "1987-11-16",
+            "HCRA_INITIALLICENSEDATE": "1987-11-16 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-05 14:21:17.000 +0000",
-            "Expiry Date": "2024-10-29",
+            "HCRA_LICENSERENEWEDON": "2026-09-14T18:29:26.000Z",
+            "Expiry_Date": "2027-10-29 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "29 Jamieson Court",
             "TELEPHONE": "519-759-3636",
             "FAX": "519-759-4456",
             "WEBSITEURL": "multanihomes.ca",
             "EMAIL": "info@multanihomes.ca",
-            "ACCOUNTNUMBER": "B12136",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 81,
-            "SUMM_CONDO": 42,
-            "SUMM_TOTAL": 123,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": 29,
+            "SUMM_CONDO": 104,
+            "SUMM_TOTAL": 133,
             "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -72,65 +72,66 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Rose City Gardens",
-            "Project Status": null,
-            "Location": "WELLAND",
-            "Address": " 201 Ontario Road ",
-            "# of Units": 106,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Dufferin Condominiums",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Dufferin Condominiums",
+            "Project_Status": "Completed",
             "Location": "NORWICH",
             "Address": "105 Dufferin St.",
-            "# of Units": 9,
-            "# of Terminations": null,
+            "#_of_Units": 9,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-12-13"
+            "Last_Status_Update": "2018-12-13 00:00:00"
         },
         {
-            "Condo Project Name": "Dufferin Condominiums",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Dufferin Condominiums",
+            "Project_Status": "Completed",
             "Location": "NORWICH",
             "Address": "105 Dufferin St.",
-            "# of Units": 7,
-            "# of Terminations": null,
+            "#_of_Units": 7,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-09-05"
+            "Last_Status_Update": "2018-09-05 00:00:00"
         },
         {
-            "Condo Project Name": "Woodway Trail",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Woodway Trail",
+            "Project_Status": "Completed",
             "Location": "SIMCOE",
             "Address": "194 Donly Dr. S.",
-            "# of Units": 13,
-            "# of Terminations": null,
+            "#_of_Units": 13,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-03-29"
+            "Last_Status_Update": "2017-03-29 00:00:00"
         },
         {
-            "Condo Project Name": "Woodway Trail",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Woodway Trail",
+            "Project_Status": "Completed",
             "Location": "SIMCOE",
             "Address": "194 Donly Dr. S.",
-            "# of Units": 13,
-            "# of Terminations": null,
+            "#_of_Units": 13,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-05-25"
+            "Last_Status_Update": "2016-05-25 00:00:00"
         },
         {
-            "Condo Project Name": "Armour Heights",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Armour Heights",
+            "Project_Status": "Completed",
             "Location": "BRANTFORD",
             "Address": "12 Brantwood Park Rd.",
-            "# of Units": 13,
-            "# of Terminations": null,
+            "#_of_Units": 13,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2009-01-21"
+            "Last_Status_Update": "2009-01-21 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Rose City Gardens",
+            "Project_Status": "Pending",
+            "Location": "WELLAND",
+            "Address": "201 Ontario Road",
+            "#_of_Units": 76,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

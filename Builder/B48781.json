@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48781",
+            "Account_Number": "B48781",
             "Umbrella": "Liberty Development",
-            "Umbrella ID": "11687838",
-            "VB_NAME": "5031677 Ontario Inc. in its capacity as general partner of and on behalf of 9781 Markham Road Phase 1 Limited Partnership",
+            "Umbrella_ID": "11687838",
+            "VB_Name": "5031677 Ontario Inc. in its capacity as general partner of and on behalf of 9781 Markham Road Phase 1 Limited Partnership",
             "OPERATINGNAME": null,
             "CITY": "Markham",
-            "HCRA_INITIALLICENSEDATE": "2021-01-04",
+            "HCRA_INITIALLICENSEDATE": "2021-01-04 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-11-09 20:14:34.000 +0000",
-            "Expiry Date": "2025-01-05",
+            "HCRA_LICENSERENEWEDON": "2025-12-04T19:24:32.000Z",
+            "Expiry_Date": "2027-01-05 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "3601 Highway 7 East",
             "TELEPHONE": "905-350-0100",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "libertydevelopment.ca",
             "EMAIL": "tarionadministrator@libertydevelopment.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 529,
+            "SUMM_TOTAL": 529,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -475,15 +475,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "9781 Markham Road",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "9781 Markham Road",
+            "Project_Status": "In Progress",
             "Location": "MARKHAM",
-            "Address": " 9781 Markham Rd. ",
-            "# of Units": 543,
-            "# of Terminations": null,
+            "Address": "9751 Markham Rd./Anderson Ave.",
+            "#_of_Units": 548,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

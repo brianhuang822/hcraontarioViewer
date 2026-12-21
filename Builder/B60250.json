@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60250",
+            "Account_Number": "B60250",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "1014542 Ontario Limited",
+            "Umbrella_ID": null,
+            "VB_Name": "1014542 Ontario Limited",
             "OPERATINGNAME": "TRP Construction General Contractors",
             "CITY": "Burlington",
-            "HCRA_INITIALLICENSEDATE": "2021-06-11",
+            "HCRA_INITIALLICENSEDATE": "2021-06-11 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-19 18:44:29.000 +0000",
-            "Expiry Date": "2024-06-12",
+            "HCRA_LICENSERENEWEDON": "2026-07-27T19:12:00.000Z",
+            "Expiry_Date": "2027-06-12 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "3050 Harvester Road",
             "TELEPHONE": "905-336-1041",
             "FAX": "905-336-9564",
             "WEBSITEURL": "http://www.trpconstruction.ca",
             "EMAIL": "mattp@trpconstruction.ca",
-            "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
-            "TAB": null,
-            "BREACH": null,
+            "ACCOUNTNUMBER": "B60250",
+            "Total_Outstanding_Amount": 0,
+            "TAB": 0,
+            "BREACH": 0,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_CONDO": 117,
+            "SUMM_TOTAL": 117,
+            "SUMM_CC": 4,
+            "SUMM_MINOR": 4,
+            "SUMM_MINOR_AMT": 30000,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 30000
         }
     ],
     "builderPDOs": [
@@ -86,15 +86,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Alice Block",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Alice Block",
+            "Project_Status": "Completed",
             "Location": "GUELPH",
-            "Address": " 120 Huron Street ",
-            "# of Units": 117,
-            "# of Terminations": null,
+            "Address": "120 Huron Street",
+            "#_of_Units": 117,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2024-06-19 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

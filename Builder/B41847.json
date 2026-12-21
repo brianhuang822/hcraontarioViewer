@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B41847",
+            "Account_Number": "B41847",
             "Umbrella": "Chelten",
-            "Umbrella ID": "12543969",
-            "VB_NAME": "Chelten Developments Inc.",
+            "Umbrella_ID": "12543969",
+            "VB_Name": "Chelten Developments Inc.",
             "OPERATINGNAME": null,
             "CITY": "Waterdown",
-            "HCRA_INITIALLICENSEDATE": "2012-05-03",
+            "HCRA_INITIALLICENSEDATE": "2012-05-03 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-25 16:56:37.000 +0000",
-            "Expiry Date": "2024-05-04",
+            "HCRA_LICENSERENEWEDON": "2026-07-23T14:21:28.000Z",
+            "Expiry_Date": "2027-05-04 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "296 Dundas Street East",
             "TELEPHONE": "905-689-2218",
@@ -18,12 +18,12 @@
             "WEBSITEURL": null,
             "EMAIL": "marcel@cheltenhomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 6,
-            "SUMM_CONDO": 1,
-            "SUMM_TOTAL": 7,
+            "SUMM_FREEHOLD": 8,
+            "SUMM_CONDO": 0,
+            "SUMM_TOTAL": 8,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -84,15 +84,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "St. Thomas Mews",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "St. Thomas Mews",
+            "Project_Status": "Completed",
             "Location": "WATERDOWN",
             "Address": "40 & 44 Flamboro St.",
-            "# of Units": 19,
-            "# of Terminations": null,
+            "#_of_Units": 19,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2014-03-25"
+            "Last_Status_Update": "2014-03-25 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

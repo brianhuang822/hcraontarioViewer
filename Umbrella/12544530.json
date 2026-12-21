@@ -1,17 +1,17 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Haven Development",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": 23390,
-            "OUTSTANDINGAMTTAB": 0,
-            "BREACH": 23390,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 62,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 20495,
+            "UmbrellaName": "Haven Development",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 2,
+            "TotalUnits": "062",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "20495.00",
             "ADDRESS": "1275 Finch Avenue West",
             "TELEPHONE": "905-851-1010",
             "FAX": "289/371-3305",
@@ -20,7 +20,7 @@
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 62,
             "SUMM_TOTAL": 62,
-            "SUMM_CC": 1,
+            "SUMM_CC": 2,
             "SUMM_MINOR": 1,
             "SUMM_MINOR_AMT": 20495,
             "SUMM_MAJOR": 0,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "400 East Mall GP Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B45031",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "400 East Mall GP Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B45031",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "625 Sheppard Bayview Village GP Inc.",
-            "MEMBEROPERATINGNAME": "Haven Developments",
-            "MEMBERVBNUM": "B45034",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "625 Sheppard Bayview Village GP Inc.",
+            "MemberOperatingName": "Haven Developments",
+            "MemberVBNum": "B45034",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -112,26 +114,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "400 East mall",
-            "Account Number": "B45031",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "400 East mall",
+            "Account_Number": "B45031",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": " 400 East Mall ",
-            "# of Units": 62,
-            "# of Terminations": null,
+            "#_of_Units": 62,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-03-10"
+            "Last_Status_Update": "2022-03-10 00:00:00"
         },
         {
-            "Condo Project Name": "Six25BV",
-            "Account Number": "B45034",
-            "Project Status": "Cancelled",
+            "Condo_Project_Name": "Six25BV",
+            "Account_Number": "B45034",
+            "Project_Status": "Cancelled",
             "Location": "TORONTO",
             "Address": "625 Sheppard Ave. E.",
-            "# of Units": 142,
-            "# of Terminations": 108,
+            "#_of_Units": 142,
+            "#_of_Terminations": 108,
             "HCRA_CANCELLATIONREASON": "Vendor unable to obtain satisfactory financing",
-            "Last Status Update": "2019-07-10"
+            "Last_Status_Update": "2019-07-10 00:00:00"
         }
     ]
 }

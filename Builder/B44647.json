@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44647",
+            "Account_Number": "B44647",
             "Umbrella": "Mizrahi Design Build",
-            "Umbrella ID": "12487135",
-            "VB_NAME": "Mizrahi (128 Hazelton) Inc.",
+            "Umbrella_ID": "12487135",
+            "VB_Name": "Mizrahi (128 Hazelton) Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2015-08-27",
+            "HCRA_INITIALLICENSEDATE": "2015-08-27 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-07-26 19:54:28.000 +0000",
-            "Expiry Date": "2024-08-28",
+            "HCRA_LICENSERENEWEDON": "2015-08-27T04:00:00.000Z",
+            "Expiry_Date": "2024-08-28 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "125 Hazelton Avenue",
             "TELEPHONE": "416-818-5288",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.mizrahidevelopments.ca",
             "EMAIL": "sam@mizrahidevelopments.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 12,
-            "SUMM_TOTAL": 12,
+            "SUMM_CONDO": 13,
+            "SUMM_TOTAL": 13,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -139,15 +139,37 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "128 Hazelton",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "128 Hazelton",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 126, 128 Hazelton Ave. ",
-            "# of Units": 19,
-            "# of Terminations": null,
+            "Address": "126, 128 Hazelton Ave.",
+            "#_of_Units": 19,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2023-02-15"
+            "Last_Status_Update": "2023-02-15 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": [],
+    "builderInsolvency": [
+        {
+            "ACCOUNT": "Mizrahi (128 Hazelton) Inc.",
+            "LICENSE_NUMBER": "B44647",
+            "LICENSE_STATUS": "Licensed",
+            "OBD_BANNER_POSTED": "Yes",
+            "DOCUMENT_NAME": "Receivership Order",
+            "DOC_SHAREPOINT_URL": "https://hcraontario.sharepoint.com/:b:/s/CRMProdPublic/IQCkFlH3jvo1RqVvq-nr2p_xAZGwUsR5YYBs8zdwDolOW9g",
+            "CRM_FLAG_ADDED": "Yes",
+            "RELATED_ENTITIES": "Yes",
+            "INSOLVENCY_PROCEEDING_TYPE": "Receivership",
+            "INSOLVENCY_FIRM": "KSV Advisory",
+            "PROJECT_NAMES": null,
+            "INSPECTION_OPENED": "No",
+            "DECISION_DATE": "2024-06-04",
+            "DATE_HCRA_INFORMED": "2023-10-19",
+            "INSOLVENCY_POSTED_DATE": null,
+            "INSOLVENCY_DISSOLVED_DATE": null,
+            "OBD_INTEGRATION_FIELD": "{\"Account\":\"Mizrahi (128 Hazelton) Inc.\",\"licenceNumber\":\"B44647\",\"obdBannerPosted\":\"Yes\",\"DocumentName\":\"Receivership Order\",\"documentSharepointUrl\":\"https://hcraontario.sharepoint.com/:b:/s/CRMProdPublic/IQCkFlH3jvo1RqVvq-nr2p_xAZGwUsR5YYBs8zdwDolOW9g\"}"
+        }
+    ]
 }

@@ -1,39 +1,47 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Coho Village Phase III",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 4,
-            "TOTALUNITS": 39,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 7500,
+            "UmbrellaName": "Coho Village Phase III",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 12,
+            "TotalUnits": null,
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "31032.64",
             "ADDRESS": "350 Fisher Mills Road",
             "TELEPHONE": "519-835-8433",
             "FAX": null,
             "WEBSITEURL": "https://CoHoVillage.com",
             "EMAIL": "info@CoHoVillage.com",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 39,
-            "SUMM_TOTAL": 39,
-            "SUMM_CC": 4,
-            "SUMM_MINOR": 1,
-            "SUMM_MINOR_AMT": 7500,
+            "SUMM_CONDO": 100,
+            "SUMM_TOTAL": 100,
+            "SUMM_CC": 12,
+            "SUMM_MINOR": 4,
+            "SUMM_MINOR_AMT": 31032.64,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 7500
+            "SUMM_TOTAL_CLAIMS": 31032.64
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "5030652 Ontario Inc.",
-            "MEMBEROPERATINGNAME": "Double J Construction",
-            "MEMBERVBNUM": "B48469",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Silver Heights Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B43804",
+            "MemberLicenceStatus": "Licensed with Conditions",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "5030652 Ontario Inc.",
+            "MemberOperatingName": "Double J Construction",
+            "MemberVBNum": "B48469",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -104,5 +112,28 @@
             "OBC_WARRANTED_DEFECTS": 0
         }
     ],
-    "umbrellaCondoProjects": []
+    "umbrellaCondoProjects": [
+        {
+            "Condo_Project_Name": "COHO Village Phase II",
+            "Account_Number": "B43804",
+            "Project_Status": "Completed",
+            "Location": "CAMBRIDGE",
+            "Address": "Fisher Mills Rd.",
+            "#_of_Units": 64,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2026-04-14 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Coho Village",
+            "Account_Number": "B43804",
+            "Project_Status": "Completed",
+            "Location": "CAMBRIDGE",
+            "Address": "350 Fisher Mills Rd.",
+            "#_of_Units": 40,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2017-09-19 00:00:00"
+        }
+    ]
 }

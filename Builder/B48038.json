@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48038",
+            "Account_Number": "B48038",
             "Umbrella": "Flato Developments",
-            "Umbrella ID": "12305941",
-            "VB_NAME": "Southgate Meadows Inc.",
+            "Umbrella_ID": "12305941",
+            "VB_Name": "Southgate Meadows Inc.",
             "OPERATINGNAME": null,
             "CITY": "Markham",
-            "HCRA_INITIALLICENSEDATE": "2020-03-05",
+            "HCRA_INITIALLICENSEDATE": "2020-03-05 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-03-23 15:25:13.000 +0000",
-            "Expiry Date": "2024-03-16",
+            "HCRA_LICENSERENEWEDON": "2026-04-28T18:13:25.000Z",
+            "Expiry_Date": "2027-03-16 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "3621 Highway 7 East",
             "TELEPHONE": "905-479-9292",
             "FAX": "905-479-9165",
             "WEBSITEURL": " ",
             "EMAIL": "patricia@flatogroup.com",
-            "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
-            "TAB": null,
-            "BREACH": null,
-            "SUMM_FREEHOLD": 149,
+            "ACCOUNTNUMBER": "B48038",
+            "Total_Outstanding_Amount": 4819.2,
+            "TAB": 0,
+            "BREACH": 4819.2,
+            "SUMM_FREEHOLD": 179,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 149,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_TOTAL": 179,
+            "SUMM_CC": 1,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 355780.32,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 355780.32
         }
     ],
     "builderPDOs": [
@@ -383,5 +383,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Orchard Hill Condominiums",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 22,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Orchard Hill Condominiums",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "020",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "45 Dominion Street",
             "TELEPHONE": "705-924-2632",
             "FAX": "705-924-3385",
             "WEBSITEURL": "www.orchardhillcondos.ca",
             "EMAIL": "brycea@alleninsurance.ca",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 22,
-            "SUMM_TOTAL": 22,
+            "SUMM_CONDO": 20,
+            "SUMM_TOTAL": 20,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "1881566 Ontario Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B40958",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "1881566 Ontario Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B40958",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1881566 Ontario Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B40957",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "1881566 Ontario Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B40957",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -200,92 +202,103 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Orchard Hill Condos",
-            "Account Number": "B40957",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Orchard Hill II",
+            "Account_Number": "B40957",
+            "Project_Status": "Completed",
             "Location": "WARKWORTH",
-            "Address": " 70 Percy St. ",
-            "# of Units": 4,
-            "# of Terminations": null,
+            "Address": "Orchard Way",
+            "#_of_Units": 4,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-02-08"
+            "Last_Status_Update": "2025-04-03 00:00:00"
         },
         {
-            "Condo Project Name": "Orchard Hill Condos",
-            "Account Number": "B40957",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Orchard Hill Condos",
+            "Account_Number": "B40957",
+            "Project_Status": "Completed",
             "Location": "WARKWORTH",
             "Address": " 70 Percy St. ",
-            "# of Units": 4,
-            "# of Terminations": null,
+            "#_of_Units": 4,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-06-01"
+            "Last_Status_Update": "2022-02-08 00:00:00"
         },
         {
-            "Condo Project Name": "Orchard Hill Condominiums",
-            "Account Number": "B40957",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Orchard Hill Condos",
+            "Account_Number": "B40957",
+            "Project_Status": "Completed",
+            "Location": "WARKWORTH",
+            "Address": " 70 Percy St. ",
+            "#_of_Units": 4,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2021-06-01 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Orchard Hill Condominiums",
+            "Account_Number": "B40957",
+            "Project_Status": "Completed",
             "Location": "WARKWORTH",
             "Address": "69 Orchard Way",
-            "# of Units": 4,
-            "# of Terminations": null,
+            "#_of_Units": 4,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-02-21"
+            "Last_Status_Update": "2018-02-21 00:00:00"
         },
         {
-            "Condo Project Name": "Orchard Hill Condominiums",
-            "Account Number": "B40957",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Orchard Hill Condominiums",
+            "Account_Number": "B40957",
+            "Project_Status": "Completed",
             "Location": "WARKWORTH",
             "Address": "70 Percy St.",
-            "# of Units": 3,
-            "# of Terminations": null,
+            "#_of_Units": 3,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-12-19"
+            "Last_Status_Update": "2016-12-19 00:00:00"
         },
         {
-            "Condo Project Name": "Orchard Hill Condominiums",
-            "Account Number": "B40957",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Orchard Hill Condominiums",
+            "Account_Number": "B40957",
+            "Project_Status": "Completed",
             "Location": "WARKWORTH",
             "Address": "70 Percy St.",
-            "# of Units": 4,
-            "# of Terminations": null,
+            "#_of_Units": 4,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2015-08-06"
+            "Last_Status_Update": "2015-08-06 00:00:00"
         },
         {
-            "Condo Project Name": "Orchard Hill Condos",
-            "Account Number": "B40957",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Orchard Hill Condos",
+            "Account_Number": "B40957",
+            "Project_Status": "Completed",
             "Location": "WARKWORTH",
             "Address": "70 Percy St.",
-            "# of Units": 3,
-            "# of Terminations": null,
+            "#_of_Units": 3,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2012-03-06"
+            "Last_Status_Update": "2012-03-06 00:00:00"
         },
         {
-            "Condo Project Name": "Orchard Hill Condos",
-            "Account Number": "B40958",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Orchard Hill Condos",
+            "Account_Number": "B40958",
+            "Project_Status": "Completed",
             "Location": "WARKWORTH",
             "Address": "70 Percy St.",
-            "# of Units": 4,
-            "# of Terminations": null,
+            "#_of_Units": 4,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2012-03-06"
+            "Last_Status_Update": "2012-03-06 00:00:00"
         },
         {
-            "Condo Project Name": "Orchard Hill Condominiums",
-            "Account Number": "B40957",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Orchard Hill II",
+            "Account_Number": "B40957",
+            "Project_Status": "In Progress",
             "Location": "WARKWORTH",
-            "Address": " 70 Percy Street ",
-            "# of Units": 4,
-            "# of Terminations": null,
+            "Address": "Orchard Way",
+            "#_of_Units": 4,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ]
 }

@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B26074",
+            "Account_Number": "B26074",
             "Umbrella": "Wasko",
-            "Umbrella ID": "12539707",
-            "VB_NAME": "1205 Riverside Inc.",
-            "OPERATINGNAME": "1205 Riverside Inc.",
+            "Umbrella_ID": "12539707",
+            "VB_Name": "Riverwood Inc.",
+            "OPERATINGNAME": null,
             "CITY": "London",
-            "HCRA_INITIALLICENSEDATE": "1997-03-03",
+            "HCRA_INITIALLICENSEDATE": "1997-03-03 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-06 13:58:27.000 +0000",
-            "Expiry Date": "2024-03-04",
+            "HCRA_LICENSERENEWEDON": "2026-11-11T17:29:22.000Z",
+            "Expiry_Date": "2027-03-04 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
-            "ADDRESS": "303-200 Villagewalk Boulevard",
+            "ADDRESS": "200 Villagewalk Boulevard",
             "TELEPHONE": "519-657-1048",
             "FAX": null,
             "WEBSITEURL": "https://www.wasko.ca",
             "EMAIL": "info@waskodevelopments.com",
-            "ACCOUNTNUMBER": "B26074",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 23,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 23,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": 22,
+            "SUMM_CONDO": 3,
+            "SUMM_TOTAL": 25,
             "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -101,6 +101,18 @@
             "MEMBERLICENCESTATUS": "Licensed"
         }
     ],
-    "builderCondoProjects": [],
-    "builderConditions": []
+    "builderCondoProjects": [
+        {
+            "Condo_Project_Name": "Old Wonderland Townhomes",
+            "Project_Status": "In Progress",
+            "Location": "LONDON",
+            "Address": " 414-424 Old Wonderland Road ",
+            "#_of_Units": 21,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        }
+    ],
+    "builderConditions": [],
+    "builderNOPs": []
 }

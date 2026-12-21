@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "M5V Developments",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 54,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "M5V Developments",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": null,
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "10504 Islington Avenue",
             "TELEPHONE": "416-986-5800",
             "FAX": null,
             "WEBSITEURL": "m5vinc.com",
             "EMAIL": "sherard@m5vinc.com",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 54,
-            "SUMM_TOTAL": 54,
+            "SUMM_CONDO": 110,
+            "SUMM_TOTAL": 110,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,22 +30,67 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "M5V The Niagara Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47769",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "12778602 Canada Inc.",
+            "MemberOperatingName": "12778602 Canada Inc.",
+            "MemberVBNum": "B63254",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "M5V The Niagara 2 Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48228",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "M5V Lone Pine Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B63962",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "M5V The Niagara 111 Inc.",
-            "MEMBEROPERATINGNAME": "M5V The Niagara 111 Inc.",
-            "MEMBERVBNUM": "B62021",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "M5V The Niagara 2 Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48228",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "M5V The Lundy Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B64302",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "3280199 Ontario Inc.",
+            "MemberOperatingName": "3280199 Ontario Inc.",
+            "MemberVBNum": "B63134",
+            "MemberLicenceStatus": "Cancelled",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "M5V The Niagara Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47769",
+            "MemberLicenceStatus": "Cancelled",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "M5V Construction Management Inc.",
+            "MemberOperatingName": "M5V Construction Management Inc.",
+            "MemberVBNum": "B64518",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "M5V Developments Inc.",
+            "MemberOperatingName": "M5V Developments Inc.",
+            "MemberVBNum": "B64517",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "1001232308 Ontario Inc.",
+            "MemberOperatingName": "1001232308 Ontario Inc.",
+            "MemberVBNum": "B62021",
+            "MemberLicenceStatus": "Cancelled",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -74,26 +119,81 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "The Niagara",
-            "Account Number": "B47769",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Niagara II",
+            "Account_Number": "B48228",
+            "Project_Status": "Completed",
             "Location": "NIAGARA FALLS",
-            "Address": " 6063 &6091 Mcleod Rd. ",
-            "# of Units": 54,
-            "# of Terminations": null,
+            "Address": "6622 And 6600 McLeod Road",
+            "#_of_Units": 60,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-08-11"
+            "Last_Status_Update": "2025-11-28 00:00:00"
         },
         {
-            "Condo Project Name": "The Niagara II",
-            "Account Number": "B48228",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Niagara",
+            "Account_Number": "B47769",
+            "Project_Status": "Completed",
             "Location": "NIAGARA FALLS",
-            "Address": "  6622 And 6600 McLeod Road ",
-            "# of Units": 60,
-            "# of Terminations": null,
+            "Address": " 6063 &6091 Mcleod Rd. ",
+            "#_of_Units": 54,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2022-08-11 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "The Niagara Phase 3",
+            "Account_Number": "B64517",
+            "Project_Status": "In Progress",
+            "Location": "NIAGARA FALLS",
+            "Address": "5946 McLeod Road",
+            "#_of_Units": 108,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Le Falls",
+            "Account_Number": "B64517",
+            "Project_Status": "Pending",
+            "Location": "NIAGARA FALLS",
+            "Address": "7640 & 186 Kalar Road",
+            "#_of_Units": 113,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "The Lundy Lofts",
+            "Account_Number": "B64302",
+            "Project_Status": "Pending",
+            "Location": "NIAGARA FALLS",
+            "Address": "8885 &8911 Lundy’s Lane",
+            "#_of_Units": 234,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "The Muskoka",
+            "Account_Number": "B63962",
+            "Project_Status": "Pending",
+            "Location": "GEORGIAN BAY",
+            "Address": "Lone Pine Rd",
+            "#_of_Units": 22,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "The Niagara Phase 4",
+            "Account_Number": "B64517",
+            "Project_Status": "Pending",
+            "Location": "NIAGARA FALLS",
+            "Address": "6065 McLeod Road",
+            "#_of_Units": 39,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

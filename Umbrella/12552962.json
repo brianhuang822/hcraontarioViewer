@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Maramel Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 53,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Maramel Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "573",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "200 Ronson Drive",
             "TELEPHONE": "416-243-9019",
             "FAX": "416-243-7192",
             "WEBSITEURL": "www.maramelhomes.com",
             "EMAIL": "mmelchior@coram.com",
-            "SUMM_FREEHOLD": 53,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 53,
+            "SUMM_FREEHOLD": 57,
+            "SUMM_CONDO": 3,
+            "SUMM_TOTAL": 60,
             "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Tupelo Investments Limited",
-            "MEMBEROPERATINGNAME": "Maramel Homes",
-            "MEMBERVBNUM": "B44534",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Scone Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48831",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Scone Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48831",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Tupelo Investments Limited",
+            "MemberOperatingName": "Maramel Homes",
+            "MemberVBNum": "B44534",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -134,26 +136,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Shelburne Towns",
-            "Account Number": "B48831",
-            "Project Status": null,
+            "Condo_Project_Name": "Shelburne Towns",
+            "Account_Number": "B48831",
+            "Project_Status": "Pending",
             "Location": "SHELBURNE",
-            "Address": "  Gordon Street And First Avenue ",
-            "# of Units": 38,
-            "# of Terminations": null,
+            "Address": "Gordon Street And First Avenue",
+            "#_of_Units": 38,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "MOD Townes",
-            "Account Number": "B44534",
-            "Project Status": null,
+            "Condo_Project_Name": "MOD Townes",
+            "Account_Number": "B44534",
+            "Project_Status": "Pending",
             "Location": "MISSISSAUGA",
             "Address": "Blanefield Road",
-            "# of Units": 24,
-            "# of Terminations": null,
+            "#_of_Units": 24,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ]
 }

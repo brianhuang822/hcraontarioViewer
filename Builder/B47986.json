@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47986",
+            "Account_Number": "B47986",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Amalfi Ridge Group Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Amalfi Ridge Group Inc.",
             "OPERATINGNAME": null,
             "CITY": "Concord",
-            "HCRA_INITIALLICENSEDATE": "2020-10-09",
+            "HCRA_INITIALLICENSEDATE": "2020-10-09 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2022-10-24 18:19:20.000 +0000",
-            "Expiry Date": "2023-10-10",
+            "HCRA_LICENSERENEWEDON": "2025-10-30T16:12:40.000Z",
+            "Expiry_Date": "2026-10-10 00:00:00",
             "RENL_IN_PROCESS_FLAG": "Y",
             "ADDRESS": "3120 Rutherford Road",
-            "TELEPHONE": "416-704-3252",
+            "TELEPHONE": "416-477-9827",
             "FAX": null,
-            "WEBSITEURL": " ",
-            "EMAIL": "rnicolini@king-station.com",
-            "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
-            "TAB": null,
-            "BREACH": null,
-            "SUMM_FREEHOLD": 0,
+            "WEBSITEURL": null,
+            "EMAIL": "info@amalfiridge.com",
+            "ACCOUNTNUMBER": "B47986",
+            "Total_Outstanding_Amount": 19418.42,
+            "TAB": 0,
+            "BREACH": 19418.42,
+            "SUMM_FREEHOLD": 60,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_TOTAL": 60,
+            "SUMM_CC": 10,
+            "SUMM_MINOR": 6,
+            "SUMM_MINOR_AMT": 51838.56,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 51838.56
         }
     ],
     "builderPDOs": [
@@ -72,15 +72,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Amalfi Ridge",
-            "Project Status": null,
+            "Condo_Project_Name": "Amalfi Ridge",
+            "Project_Status": "Pending",
             "Location": "CALEDON",
             "Address": " 0 King Street West ",
-            "# of Units": 60,
-            "# of Terminations": null,
+            "#_of_Units": 60,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

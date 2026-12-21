@@ -1,59 +1,61 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Pearle Developments",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 0,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Pearle Developments",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": 6481.37,
+            "OutstandingAmtTab": 0,
+            "Breach": 6481.37,
+            "LowRise": null,
+            "ChargeableConciliation": 5,
+            "TotalUnits": "0136",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "18412.60",
             "ADDRESS": "6520 Wellington Road 7",
             "TELEPHONE": "519-588-8631",
             "FAX": null,
             "WEBSITEURL": null,
             "EMAIL": "sally@eloramill.ca",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_CONDO": 136,
+            "SUMM_TOTAL": 136,
+            "SUMM_CC": 5,
+            "SUMM_MINOR": 4,
+            "SUMM_MINOR_AMT": 18412.6,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 18412.6
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Elora South Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47150",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Pearle Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B60642",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Pearle Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B60642",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Elora South Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47150",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Elora Mills Condominiums",
-            "Account Number": "B47150",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Elora Mills Condominiums",
+            "Account_Number": "B47150",
+            "Project_Status": "Completed",
             "Location": "ELORA",
-            "Address": " 6523 Wellington Rd. 7 ",
-            "# of Units": 136,
-            "# of Terminations": null,
+            "Address": "6523 Wellington Rd. 7",
+            "#_of_Units": 136,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2024-11-06 00:00:00"
         }
     ]
 }

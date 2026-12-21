@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47653",
+            "Account_Number": "B47653",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "1821154 Ontario Ltd.",
+            "Umbrella_ID": null,
+            "VB_Name": "1821154 Ontario Ltd.",
             "OPERATINGNAME": null,
             "CITY": "Oakville",
-            "HCRA_INITIALLICENSEDATE": "2019-10-25",
+            "HCRA_INITIALLICENSEDATE": "2019-10-25 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-01 18:41:50.000 +0000",
-            "Expiry Date": "2024-10-26",
+            "HCRA_LICENSERENEWEDON": "2026-08-28T12:20:40.000Z",
+            "Expiry_Date": "2027-10-26 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
-            "ADDRESS": "2030 Bristol Circle",
+            "ADDRESS": "2381 Bristol Circle",
             "TELEPHONE": "416-896-5800",
             "FAX": null,
             "WEBSITEURL": " ",
             "EMAIL": "khalid@lakeviewdevelopment.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 94,
-            "SUMM_TOTAL": 94,
+            "SUMM_CONDO": 313,
+            "SUMM_TOTAL": 313,
             "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -72,25 +72,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Grand Bell 2",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Grand Bell Suites",
+            "Project_Status": "Completed",
             "Location": "BRANTFORD",
-            "Address": " 33 and 43 Erie Ave. ",
-            "# of Units": 222,
-            "# of Terminations": null,
+            "Address": "7 Erie Ave.",
+            "#_of_Units": 96,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2023-06-26 00:00:00"
         },
         {
-            "Condo Project Name": "Grand Bell Suites",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Grand Bell 2",
+            "Project_Status": "In Progress",
             "Location": "BRANTFORD",
-            "Address": " 7 Erie Ave. ",
-            "# of Units": 96,
-            "# of Terminations": null,
+            "Address": "33 and 43 Erie Ave.",
+            "#_of_Units": 226,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2023-06-26"
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

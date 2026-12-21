@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B22847",
+            "Account_Number": "B22847",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Collier Homes Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Collier Homes Inc.",
             "OPERATINGNAME": null,
             "CITY": "St. Thomas",
-            "HCRA_INITIALLICENSEDATE": "1993-04-01",
+            "HCRA_INITIALLICENSEDATE": "1993-04-01 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-05 18:28:32.000 +0000",
-            "Expiry Date": "2024-04-02",
+            "HCRA_LICENSERENEWEDON": "2026-05-25T19:13:59.000Z",
+            "Expiry_Date": "2027-04-02 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
-            "ADDRESS": "42372 John Wise Line",
+            "ADDRESS": "19 Royal Dornoch Drive",
             "TELEPHONE": "519-633-9642",
             "FAX": "519-633-6790",
             "WEBSITEURL": "www.collierhomes.ca",
             "EMAIL": "info@collierhomes.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 216,
-            "SUMM_CONDO": 2,
-            "SUMM_TOTAL": 218,
+            "SUMM_FREEHOLD": 212,
+            "SUMM_CONDO": 13,
+            "SUMM_TOTAL": 225,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -93,15 +93,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Shawside Development",
-            "Project Status": null,
+            "Condo_Project_Name": "Shawside Development",
+            "Project_Status": "Pending",
             "Location": "ST. THOMAS",
-            "Address": " 35 Old Course Rd. ",
-            "# of Units": 17,
-            "# of Terminations": null,
+            "Address": "35 Old Course Rd.",
+            "#_of_Units": 17,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

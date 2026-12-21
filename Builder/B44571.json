@@ -1,26 +1,26 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44571",
+            "Account_Number": "B44571",
             "Umbrella": "Pine Valley",
-            "Umbrella ID": "12543889",
-            "VB_NAME": "Pine Valley Estates Ltd.",
+            "Umbrella_ID": "12543889",
+            "VB_Name": "Pine Valley Estates Ltd.",
             "OPERATINGNAME": null,
             "CITY": "Mississauga",
-            "HCRA_INITIALLICENSEDATE": "2016-05-02",
+            "HCRA_INITIALLICENSEDATE": "2016-05-02 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-15 19:20:01.000 +0000",
-            "Expiry Date": "2024-05-03",
+            "HCRA_LICENSERENEWEDON": "2026-03-06T13:06:28.000Z",
+            "Expiry_Date": "2027-05-03 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "2444 Haines Road",
             "TELEPHONE": "905-277-5050",
             "FAX": "905-270-0256",
             "WEBSITEURL": "http://pinevalleyestatesltd.com",
             "EMAIL": "mpiazza@pinevalleyestatesltd.com",
-            "ACCOUNTNUMBER": "B44571",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 95,
             "SUMM_CONDO": 0,
             "SUMM_TOTAL": 95,
@@ -144,6 +144,18 @@
             "MEMBERLICENCESTATUS": "Licensed"
         }
     ],
-    "builderCondoProjects": [],
-    "builderConditions": []
+    "builderCondoProjects": [
+        {
+            "Condo_Project_Name": "Avenue",
+            "Project_Status": "Pending",
+            "Location": "WASAGA BEACH",
+            "Address": "61 Ansley Road",
+            "#_of_Units": 50,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        }
+    ],
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B42276",
+            "Account_Number": "B42276",
             "Umbrella": "Mattamy Homes",
-            "Umbrella ID": "3337",
-            "VB_NAME": "Mattamy (Preserve) Limited",
+            "Umbrella_ID": "3337",
+            "VB_Name": "Mattamy (Preserve) Limited",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2012-07-30",
+            "HCRA_INITIALLICENSEDATE": "2012-07-30 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-13 14:28:28.000 +0000",
-            "Expiry Date": "2024-07-31",
+            "HCRA_LICENSERENEWEDON": "2026-09-17T18:12:26.000Z",
+            "Expiry_Date": "2027-07-31 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "66 Wellington Street West",
             "TELEPHONE": "416-637-0900",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.mattamyhomes.com",
             "EMAIL": "renee.medeiros@mattamycorp.com",
             "ACCOUNTNUMBER": "B42276",
-            "Total Outstanding Amount": 0.01,
+            "Total_Outstanding_Amount": 0,
             "TAB": 0,
-            "BREACH": 0.01,
-            "SUMM_FREEHOLD": 1712,
+            "BREACH": 0,
+            "SUMM_FREEHOLD": 930,
             "SUMM_CONDO": 113,
-            "SUMM_TOTAL": 1825,
+            "SUMM_TOTAL": 1043,
             "SUMM_CC": 0,
             "SUMM_MINOR": 2,
             "SUMM_MINOR_AMT": 9174.27,
@@ -2008,25 +2008,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Creekshore Common",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Creekshore Common",
+            "Project_Status": "Completed",
             "Location": "OAKVILLE",
             "Address": "3028 Creekshore Common",
-            "# of Units": 88,
-            "# of Terminations": null,
+            "#_of_Units": 88,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-05-07"
+            "Last_Status_Update": "2018-05-07 00:00:00"
         },
         {
-            "Condo Project Name": "Munn's Condo",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Munn's Condo",
+            "Project_Status": "Completed",
             "Location": "OAKVILLE",
             "Address": "3125-3169 Riverpath Common & 3193-3201 Carding Mill Tr.",
-            "# of Units": 25,
-            "# of Terminations": null,
+            "#_of_Units": 25,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-02-22"
+            "Last_Status_Update": "2018-02-22 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

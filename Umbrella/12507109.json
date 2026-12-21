@@ -1,26 +1,26 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Skyline Ontario Development Group",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 4,
-            "TOTALUNITS": 222,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 7500,
+            "UmbrellaName": "Skyline Ontario Development Group",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 3,
+            "TotalUnits": "1217",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "7500.00",
             "ADDRESS": "Skyline Investments Inc., 36 King St. E., Ste. 700",
             "TELEPHONE": "416/368-2565",
             "FAX": "416/368-2572",
             "WEBSITEURL": "www.skylineinvestments.com",
             "EMAIL": "michaels@skylineinvestments.com",
-            "SUMM_FREEHOLD": 5,
+            "SUMM_FREEHOLD": 1,
             "SUMM_CONDO": 217,
-            "SUMM_TOTAL": 222,
-            "SUMM_CC": 4,
+            "SUMM_TOTAL": 218,
+            "SUMM_CC": 3,
             "SUMM_MINOR": 1,
             "SUMM_MINOR_AMT": 7500,
             "SUMM_MAJOR": 0,
@@ -30,34 +30,39 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Skyline Cosmopolitan Ltd.",
-            "MEMBEROPERATINGNAME": "The Cosmopolitan",
-            "MEMBERVBNUM": "B31567",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Skyline Cosmopolitan Ltd.",
+            "MemberOperatingName": "The Cosmopolitan",
+            "MemberVBNum": "B31567",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Skyline Valley Lodge Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47871",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Skyline Executive Acquisitions Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41579",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Skyline Executive Acquisitions Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41579",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Skyline Valley Lodge Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47871",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Skyline Esplanade Corporation",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B43810",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Skyline Edge Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48636",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Skyline Edge Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48636",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Skyline Esplanade Corporation",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B43810",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -262,48 +267,48 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Valley Lodge",
-            "Account Number": "B47871",
-            "Project Status": null,
-            "Location": "ORO-MEDONTE",
-            "Address": " 20 Horseshoe Valley Blvd. ",
-            "# of Units": 67,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Lakeside Lodge",
-            "Account Number": "B43810",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Lakeside Lodge",
+            "Account_Number": "B43810",
+            "Project_Status": "Completed",
             "Location": "HUNTSVILLE",
             "Address": "25 Pen Lake Point Rd.",
-            "# of Units": 150,
-            "# of Terminations": null,
+            "#_of_Units": 150,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-11-04"
+            "Last_Status_Update": "2019-11-04 00:00:00"
         },
         {
-            "Condo Project Name": "Copeland House Condominium",
-            "Account Number": "B41579",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Copeland House Condominium",
+            "Account_Number": "B41579",
+            "Project_Status": "Completed",
             "Location": "ORO-MEDONTE",
             "Address": "40 Horseshoe Blvd",
-            "# of Units": 67,
-            "# of Terminations": null,
+            "#_of_Units": 67,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-01-25"
+            "Last_Status_Update": "2017-01-25 00:00:00"
         },
         {
-            "Condo Project Name": "THE SKYLINE COSMOPOLITAN",
-            "Account Number": "B31567",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "THE SKYLINE COSMOPOLITAN",
+            "Account_Number": "B31567",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": " 8 Colborne St ",
-            "# of Units": 97,
-            "# of Terminations": null,
+            "#_of_Units": 97,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2005-06-07"
+            "Last_Status_Update": "2005-06-07 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Valley Lodge",
+            "Account_Number": "B47871",
+            "Project_Status": "Pending",
+            "Location": "ORO-MEDONTE",
+            "Address": "20 Horseshoe Valley Blvd.",
+            "#_of_Units": 67,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

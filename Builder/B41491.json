@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B41491",
+            "Account_Number": "B41491",
             "Umbrella": "Graystone Homes",
-            "Umbrella ID": "12545425",
-            "VB_NAME": "Graystone Custom Homes Limited",
+            "Umbrella_ID": "12545425",
+            "VB_Name": "Graystone Custom Homes Limited",
             "OPERATINGNAME": null,
             "CITY": "London",
-            "HCRA_INITIALLICENSEDATE": "2011-11-08",
+            "HCRA_INITIALLICENSEDATE": "2011-11-08 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2024-01-10 05:32:00.000 +0000",
-            "Expiry Date": "2025-01-04",
+            "HCRA_LICENSERENEWEDON": "2026-11-09T15:53:04.000Z",
+            "Expiry_Date": "2028-01-04 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1615 North Routledge Park",
             "TELEPHONE": "519-601-6900",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.graystonecustomhomes.ca",
             "EMAIL": "danderson@graystonehomes.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 28,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 28,
+            "SUMM_FREEHOLD": 69,
+            "SUMM_CONDO": 5,
+            "SUMM_TOTAL": 74,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -101,15 +101,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Eight at Warbler",
-            "Project Status": null,
+            "Condo_Project_Name": "The Eight at Warbler",
+            "Project_Status": "Pending",
             "Location": "LONDON",
             "Address": " 1170 Riverbend Dr. ",
-            "# of Units": 8,
-            "# of Terminations": null,
+            "#_of_Units": 8,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Lotus Towns at Foxfield",
+            "Project_Status": "Pending",
+            "Location": "LONDON",
+            "Address": "2830 Tokala Trail",
+            "#_of_Units": 37,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

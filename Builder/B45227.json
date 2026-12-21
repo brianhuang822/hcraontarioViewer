@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B45227",
+            "Account_Number": "B45227",
             "Umbrella": "Sierra Homes",
-            "Umbrella ID": "12001595",
-            "VB_NAME": "650 Atwater Avenue Ltd.",
+            "Umbrella_ID": "12001595",
+            "VB_Name": "650 Atwater Avenue Ltd.",
             "OPERATINGNAME": "650 Atwater Avenue Ltd.",
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2016-04-18",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-19 15:49:28.000 +0000",
-            "Expiry Date": "2024-04-19",
+            "HCRA_INITIALLICENSEDATE": "2016-04-18 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2024-04-19T05:00:08.000Z",
+            "Expiry_Date": "2024-04-19 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1090 Don Mills Road",
             "TELEPHONE": "416-642-0032",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.sierra.ca",
             "EMAIL": "leigh@sierra.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -213,15 +213,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Dellwood Park",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Dellwood Park",
+            "Project_Status": "Completed",
             "Location": "MISSISSAUGA",
             "Address": " 650 Atwater Ave. ",
-            "# of Units": 110,
-            "# of Terminations": null,
+            "#_of_Units": 110,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-11-29"
+            "Last_Status_Update": "2019-11-29 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

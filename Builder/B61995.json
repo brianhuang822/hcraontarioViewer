@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B61995",
+            "Account_Number": "B61995",
             "Umbrella": "Fifth Avenue Homes",
-            "Umbrella ID": "12552185",
-            "VB_NAME": "Fifth Avenue Homes (King City) Inc.",
+            "Umbrella_ID": "12552185",
+            "VB_Name": "Fifth Avenue Homes (King City) Inc.",
             "OPERATINGNAME": "Fifth Avenue Homes (King City) Inc.",
             "CITY": "Woodbridge",
-            "HCRA_INITIALLICENSEDATE": "2023-03-07",
+            "HCRA_INITIALLICENSEDATE": "2023-03-07 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2024-01-08 14:27:41.000 +0000",
-            "Expiry Date": "2025-03-08",
+            "HCRA_LICENSERENEWEDON": "2026-01-28T16:50:06.000Z",
+            "Expiry_Date": "2027-03-08 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "101B Roytec Road",
             "TELEPHONE": "289-371-0291",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "http://www.fifthavenuehomes.ca",
             "EMAIL": "info@fifthavenuehomes.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -127,15 +127,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Fifth Avenue Homes, King City",
-            "Project Status": null,
+            "Condo_Project_Name": "Fifth Avenue Homes, King City",
+            "Project_Status": "In Progress",
             "Location": "KING CITY",
-            "Address": " 2000 Kings Road ",
-            "# of Units": 26,
-            "# of Terminations": null,
+            "Address": "2000 Kings Road",
+            "#_of_Units": 26,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

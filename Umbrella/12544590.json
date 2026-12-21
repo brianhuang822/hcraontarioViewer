@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "CedarOak Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": 23000,
-            "OUTSTANDINGAMTTAB": 23000,
-            "BREACH": 0,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 180,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "CedarOak Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "2000",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "23 Lesmill Road",
             "TELEPHONE": "416-291-9036",
             "FAX": "416-291-1373",
             "WEBSITEURL": "www.cedaroakhomes.ca",
             "EMAIL": "dmbrand@cedaroakhomes.ca",
-            "SUMM_FREEHOLD": 180,
+            "SUMM_FREEHOLD": 200,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 180,
+            "SUMM_TOTAL": 200,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,34 +30,60 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "CedarOak Development Corporation (Brockton Trails)",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B45062",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Bayview Ravine Estates Limited",
+            "MemberOperatingName": "Bayview Ravine Estates Limited",
+            "MemberVBNum": "B61144",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Bayview Ravine Estates Limited",
-            "MEMBEROPERATINGNAME": "Bayview Ravine Estates Limited",
-            "MEMBERVBNUM": "B61144",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Chieftan Development Corporation",
+            "MemberOperatingName": "Chieftan Development Corporation",
+            "MemberVBNum": "B61843",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Chieftan Development Corporation",
-            "MEMBEROPERATINGNAME": "Chieftan Development Corporation",
-            "MEMBERVBNUM": "B61843",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "268499 Ontario Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B64658",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Cawkers Creek Corporation",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46421",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "CedarOak Development Corporation (Brockton Trails)",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B45062",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Cedaroak Development Corp.",
-            "MEMBEROPERATINGNAME": "Cedaroak Homes",
-            "MEMBERVBNUM": "B23353",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Bayshoal Development Corporation",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B63126",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "Cedaroak Development Corp.",
+            "MemberOperatingName": "Cedaroak Homes",
+            "MemberVBNum": "B23353",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "Cedaroak Homes (Beachhaven) Inc.",
+            "MemberOperatingName": "Cedaroak Homes (Beachhaven) Inc.",
+            "MemberVBNum": "B63424",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "Cawkers Creek Corporation",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46421",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -216,5 +242,28 @@
             "OBC_WARRANTED_DEFECTS": 0
         }
     ],
-    "umbrellaCondoProjects": []
+    "umbrellaCondoProjects": [
+        {
+            "Condo_Project_Name": "Towns of Cawkers Creek",
+            "Account_Number": "B64658",
+            "Project_Status": "Pending",
+            "Location": "PORT PERRY",
+            "Address": "15762 Old Simcoe Road",
+            "#_of_Units": 15,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Lakewind Phase 2",
+            "Account_Number": "B63126",
+            "Project_Status": "Pending",
+            "Location": "AJAX",
+            "Address": "Near 447 Barly Street E. Ajax, ON",
+            "#_of_Units": 110,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        }
+    ]
 }

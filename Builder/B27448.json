@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B27448",
+            "Account_Number": "B27448",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Habitat For Humanity Grey Bruce",
+            "Umbrella_ID": null,
+            "VB_Name": "Habitat For Humanity Grey Bruce",
             "OPERATINGNAME": null,
             "CITY": "Owen Sound",
-            "HCRA_INITIALLICENSEDATE": "1998-05-14",
+            "HCRA_INITIALLICENSEDATE": "1998-05-14 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-19 20:27:50.000 +0000",
-            "Expiry Date": "2024-05-15",
+            "HCRA_LICENSERENEWEDON": "2026-04-17T15:39:04.000Z",
+            "Expiry_Date": "2027-05-15 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "223017 Grey Road 17",
             "TELEPHONE": "519-371-6776",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.habitatgreybruce.ca",
             "EMAIL": "rachelle@habitatgreybruce.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 8,
+            "SUMM_FREEHOLD": 5,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 8,
+            "SUMM_TOTAL": 5,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -65,15 +65,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Habitat for Humanity Hanover",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Habitat for Humanity Hanover",
+            "Project_Status": "Completed",
             "Location": "HANOVER",
             "Address": "357 14th St.",
-            "# of Units": 8,
-            "# of Terminations": null,
+            "#_of_Units": 8,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2014-12-22"
+            "Last_Status_Update": "2014-12-22 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

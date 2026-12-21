@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Davpart",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 177,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Davpart",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "0178",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "4576 Yonge Street",
             "TELEPHONE": "416-222-3010",
             "FAX": "416-222-3013",
             "WEBSITEURL": "davpart.com",
             "EMAIL": "cristofolig@davpart.com",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 177,
-            "SUMM_TOTAL": 177,
+            "SUMM_CONDO": 178,
+            "SUMM_TOTAL": 178,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Avro Tower Residences Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B45923",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "481 Uni Investments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47505",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "481 Uni Investments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47505",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Avro Tower Residences Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B45923",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -68,26 +70,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Avro Tower",
-            "Account Number": "B45923",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Avro Tower",
+            "Account_Number": "B45923",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 10 Deboers Dr. ",
-            "# of Units": 180,
-            "# of Terminations": null,
+            "Address": "10 Deboers Dr.",
+            "#_of_Units": 178,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-07-23"
+            "Last_Status_Update": "2021-07-23 00:00:00"
         },
         {
-            "Condo Project Name": "The United Building",
-            "Account Number": "B47505",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The United Building",
+            "Account_Number": "B47505",
+            "Project_Status": "In Progress",
             "Location": "TORONTO",
-            "Address": " 481 University Ave. ",
-            "# of Units": 743,
-            "# of Terminations": null,
+            "Address": "481 University Ave.",
+            "#_of_Units": 743,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ]
 }

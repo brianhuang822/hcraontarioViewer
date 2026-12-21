@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B62336",
+            "Account_Number": "B62336",
             "Umbrella": "Fernbrook Homes",
-            "Umbrella ID": "1478",
-            "VB_NAME": "Fernbrook Homes (Mclaughlin One) Ltd and Fernbrook Homes (Mclaughlin One) Construction Ltd",
+            "Umbrella_ID": "1478",
+            "VB_Name": "Fernbrook Homes (Mclaughlin One) Ltd and Fernbrook Homes (Mclaughlin One) Construction Ltd",
             "OPERATINGNAME": "Fernbrook Homes (Mclaughlin One) Ltd and Fernbrook Homes (Mclaughlin One) Construction Ltd",
             "CITY": "Concord",
-            "HCRA_INITIALLICENSEDATE": "2023-07-06",
+            "HCRA_INITIALLICENSEDATE": "2023-07-06 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-07-06 12:36:31.000 +0000",
-            "Expiry Date": "2024-07-07",
+            "HCRA_LICENSERENEWEDON": "2026-05-11T16:06:29.000Z",
+            "Expiry_Date": "2027-07-07 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "2220 Highway 7 West",
             "TELEPHONE": null,
@@ -18,18 +18,18 @@
             "WEBSITEURL": null,
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": null,
-            "SUMM_CONDO": null,
-            "SUMM_TOTAL": null,
-            "SUMM_CC": null,
-            "SUMM_MINOR": null,
-            "SUMM_MINOR_AMT": null,
-            "SUMM_MAJOR": null,
-            "SUMM_MAJOR_AMT": null,
-            "SUMM_TOTAL_CLAIMS": null
+            "SUMM_FREEHOLD": 0,
+            "SUMM_CONDO": 56,
+            "SUMM_TOTAL": 56,
+            "SUMM_CC": 0,
+            "SUMM_MINOR": 0,
+            "SUMM_MINOR_AMT": 0,
+            "SUMM_MAJOR": 0,
+            "SUMM_MAJOR_AMT": 0,
+            "SUMM_TOTAL_CLAIMS": 0
         }
     ],
     "builderPDOs": [
@@ -2051,15 +2051,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Social Urban Towns at Caledon Club",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Social Urban Towns at Caledon Club",
+            "Project_Status": "Completed",
             "Location": "CALEDON",
-            "Address": "  Tim Manley Avenue and Petch Avenue ",
-            "# of Units": 72,
-            "# of Terminations": null,
+            "Address": "Tim Manley Avenue/ Petch Avenue /Vibrant Way",
+            "#_of_Units": 72,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2026-01-08 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

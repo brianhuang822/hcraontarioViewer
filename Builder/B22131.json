@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B22131",
+            "Account_Number": "B22131",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Jeffrey Staples",
+            "Umbrella_ID": null,
+            "VB_Name": "Jeffrey Staples",
             "OPERATINGNAME": "Staples Construction",
             "CITY": "Callander",
-            "HCRA_INITIALLICENSEDATE": "1992-08-06",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-07-10 22:14:05.000 +0000",
-            "Expiry Date": "2024-08-07",
+            "HCRA_INITIALLICENSEDATE": "1992-08-06 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2024-08-07T05:00:04.000Z",
+            "Expiry_Date": "2024-08-07 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1173 Highway 654 West",
             "TELEPHONE": "705-497-6199",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "staplesconstruct@aol.com",
             "ACCOUNTNUMBER": "B22131",
-            "Total Outstanding Amount": 38849.97,
+            "Total_Outstanding_Amount": 38849.97,
             "TAB": 0,
             "BREACH": 38849.97,
-            "SUMM_FREEHOLD": 37,
+            "SUMM_FREEHOLD": 27,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 37,
+            "SUMM_TOTAL": 27,
             "SUMM_CC": 3,
             "SUMM_MINOR": 1,
             "SUMM_MINOR_AMT": 42469.32,
@@ -57,5 +57,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

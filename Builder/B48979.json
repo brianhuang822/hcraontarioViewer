@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48979",
+            "Account_Number": "B48979",
             "Umbrella": "Branthaven Homes",
-            "Umbrella ID": "11374",
-            "VB_NAME": "Branthaven Queen West Inc.",
+            "Umbrella_ID": "11374",
+            "VB_Name": "Branthaven Queen West Inc.",
             "OPERATINGNAME": null,
             "CITY": "Burlington",
-            "HCRA_INITIALLICENSEDATE": "2021-01-22",
+            "HCRA_INITIALLICENSEDATE": "2021-01-22 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2024-01-11 19:30:03.000 +0000",
-            "Expiry Date": "2025-01-23",
+            "HCRA_LICENSERENEWEDON": "2026-03-05T13:49:39.000Z",
+            "Expiry_Date": "2027-01-23 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "720 Oval Court",
             "TELEPHONE": "905-333-8364",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "https://www.branthaven.com/community/queens-lane/",
             "EMAIL": "dputica@branthaven.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 4,
-            "SUMM_TOTAL": 4,
+            "SUMM_CONDO": 49,
+            "SUMM_TOTAL": 49,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -566,15 +566,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Queen's Lane",
-            "Project Status": null,
+            "Condo_Project_Name": "Queen's Lane",
+            "Project_Status": "Pending",
             "Location": "BRAMPTON",
-            "Address": " 1817-1831 Queen Street West ",
-            "# of Units": 70,
-            "# of Terminations": null,
+            "Address": "1817-1831 Queen Street West",
+            "#_of_Units": 70,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B23736",
+            "Account_Number": "B23736",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Conbrada Construction Ltd.",
+            "Umbrella_ID": null,
+            "VB_Name": "Conbrada Construction Ltd.",
             "OPERATINGNAME": null,
             "CITY": "Orillia",
-            "HCRA_INITIALLICENSEDATE": "1994-03-07",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-03-17 17:04:33.000 +0000",
-            "Expiry Date": "2024-03-08",
+            "HCRA_INITIALLICENSEDATE": "1994-03-07 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2026-03-08T06:00:17.000Z",
+            "Expiry_Date": "2026-03-08 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "17 Marlisa Drive",
             "TELEPHONE": "705-327-1781",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.conbradaconstruction.ca",
             "EMAIL": "conbrada@xplornet.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 3,
+            "SUMM_FREEHOLD": 2,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 3,
+            "SUMM_TOTAL": 2,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -92,5 +92,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

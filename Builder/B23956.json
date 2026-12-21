@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B23956",
+            "Account_Number": "B23956",
             "Umbrella": "Bucci Homes",
-            "Umbrella ID": "11637784",
-            "VB_NAME": "Bucci Homes Inc.",
+            "Umbrella_ID": "11637784",
+            "VB_Name": "Bucci Homes Inc.",
             "OPERATINGNAME": "Bucci Homes",
             "CITY": "Hamilton",
-            "HCRA_INITIALLICENSEDATE": "1994-05-17",
+            "HCRA_INITIALLICENSEDATE": "1994-05-17 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-07 18:15:35.000 +0000",
-            "Expiry Date": "2024-05-18",
+            "HCRA_LICENSERENEWEDON": "2026-04-07T16:23:18.000Z",
+            "Expiry_Date": "2027-05-18 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "427 Montmorency Court",
             "TELEPHONE": "905-560-9566",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.buccihomes.com",
             "EMAIL": "ray.bucci@buccihomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 54,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 54,
+            "SUMM_FREEHOLD": 45,
+            "SUMM_CONDO": 119,
+            "SUMM_TOTAL": 164,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -96,15 +96,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Bliss By The Lake Grimsby",
-            "Project Status": null,
+            "Condo_Project_Name": "Bliss By The Lake Grimsby",
+            "Project_Status": "Pending",
             "Location": "GRIMSBY",
             "Address": "376 Lake St.",
-            "# of Units": 57,
-            "# of Terminations": null,
+            "#_of_Units": 57,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

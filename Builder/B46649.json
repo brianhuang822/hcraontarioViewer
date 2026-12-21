@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46649",
+            "Account_Number": "B46649",
             "Umbrella": "Aspen Ridge Homes",
-            "Umbrella ID": "3304",
-            "VB_NAME": "Las Lomas (ARH) Homes Ltd.",
+            "Umbrella_ID": "3304",
+            "VB_Name": "Las Lomas (ARH) Homes Ltd.",
             "OPERATINGNAME": null,
             "CITY": "Concord",
-            "HCRA_INITIALLICENSEDATE": "2017-11-10",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2024-01-03 17:14:41.000 +0000",
-            "Expiry Date": "2025-02-02",
+            "HCRA_INITIALLICENSEDATE": "2017-11-10 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2025-02-02T06:00:46.000Z",
+            "Expiry_Date": "2025-02-02 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "29 Floral Parkway",
             "TELEPHONE": "905-669-9292",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "finance@aspenridgehomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
+            "SUMM_FREEHOLD": 199,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_TOTAL": 199,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -493,5 +493,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

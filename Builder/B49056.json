@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B49056",
-            "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Ikore (Ellesmere) Ltd.",
+            "Account_Number": "B49056",
+            "Umbrella": "Ikore Developments",
+            "Umbrella_ID": "12542845",
+            "VB_Name": "Ikore (Ellesmere) Ltd.",
             "OPERATINGNAME": null,
             "CITY": "Vaughan",
-            "HCRA_INITIALLICENSEDATE": "2021-03-26",
+            "HCRA_INITIALLICENSEDATE": "2021-03-26 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-07-11 21:20:42.000 +0000",
-            "Expiry Date": "2024-03-27",
+            "HCRA_LICENSERENEWEDON": "2026-02-13T14:49:07.000Z",
+            "Expiry_Date": "2027-03-27 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "101 Westcreek Drive",
             "TELEPHONE": "416-617-1909",
@@ -18,13 +18,13 @@
             "WEBSITEURL": " ",
             "EMAIL": "rob@ikore.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
+            "SUMM_CONDO": 201,
+            "SUMM_TOTAL": 201,
+            "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -65,15 +65,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Elle Condominium",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Elle Condominium",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 1350 Ellesmere Road ",
-            "# of Units": 250,
-            "# of Terminations": null,
+            "Address": "1350 Ellesmere Road",
+            "#_of_Units": 250,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2024-12-16 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

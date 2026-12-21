@@ -1,70 +1,72 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Lancer",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": 11635.75,
-            "OUTSTANDINGAMTTAB": 0,
-            "BREACH": 11635.75,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 0,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Lancer",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": null,
+            "TotalUnits": null,
+            "CondoCount": null,
+            "TOTAL_CLAIMS": null,
             "ADDRESS": "95 Thorncliffe Park Drive, Ste 3610",
             "TELEPHONE": "4164939393",
             "FAX": "4166479635",
             "WEBSITEURL": "www.lancerdevelopments.com/wellington/",
             "EMAIL": "mail@lancerdevelopments.com",
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Lancer Building (Danby) Corporation",
-            "MEMBEROPERATINGNAME": "Lancer Group",
-            "MEMBERVBNUM": "B27601",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Lancer Building (Danby) Corporation",
+            "MemberOperatingName": "Lancer Group",
+            "MemberVBNum": "B27601",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Lancer Galt Inc.",
-            "MEMBEROPERATINGNAME": "Wellington Square Condominiums",
-            "MEMBERVBNUM": "B34753",
-            "MEMBERLICENCESTATUS": "Refused"
+            "MemberName": "Lancer Galt Inc.",
+            "MemberOperatingName": "Wellington Square Condominiums",
+            "MemberVBNum": "B34753",
+            "MemberLicenceStatus": "Refused",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "WELLINGTON SQUARE CONDOMINIUMS",
-            "Account Number": "B34753",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "WELLINGTON SQUARE CONDOMINIUMS",
+            "Account_Number": "B34753",
+            "Project_Status": "Completed",
             "Location": "CAMBRIDGE",
             "Address": " 8 Harris St. ",
-            "# of Units": 85,
-            "# of Terminations": null,
+            "#_of_Units": 85,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2007-03-23"
+            "Last_Status_Update": "2007-03-23 00:00:00"
         },
         {
-            "Condo Project Name": "PARK PLACE",
-            "Account Number": "B27601",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "PARK PLACE",
+            "Account_Number": "B27601",
+            "Project_Status": "Completed",
             "Location": "NORTH YORK",
             "Address": "4200 Bathurst St",
-            "# of Units": 92,
-            "# of Terminations": null,
+            "#_of_Units": 92,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2005-10-07"
+            "Last_Status_Update": "2005-10-07 00:00:00"
         }
     ]
 }

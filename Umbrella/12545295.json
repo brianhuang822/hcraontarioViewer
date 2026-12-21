@@ -1,45 +1,54 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Zeina Custom Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 89,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Zeina Custom Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": 8771.25,
+            "OutstandingAmtTab": 0,
+            "Breach": 8771.25,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "662",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "36460.00",
             "ADDRESS": "27 Legend Court",
             "TELEPHONE": "905-921-0020",
             "FAX": null,
             "WEBSITEURL": "www.zeinahomes.ca",
             "EMAIL": "ali@zeinahomes.ca",
-            "SUMM_FREEHOLD": 87,
+            "SUMM_FREEHOLD": 66,
             "SUMM_CONDO": 2,
-            "SUMM_TOTAL": 89,
+            "SUMM_TOTAL": 68,
             "SUMM_CC": 1,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 36460,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 36460
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "1000124200 Ontario Inc.",
-            "MEMBEROPERATINGNAME": "1000124200 Ontario Inc.",
-            "MEMBERVBNUM": "B61484",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "1000035833 Ontario Inc.",
+            "MemberOperatingName": "1000035833 Ontario Inc.",
+            "MemberVBNum": "B63080",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1376412 Ontario Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B39623",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "1000124200 Ontario Inc.",
+            "MemberOperatingName": "1000124200 Ontario Inc.",
+            "MemberVBNum": "B61484",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "1376412 Ontario Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B39623",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -310,26 +319,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Alayche Towns",
-            "Account Number": "B39623",
-            "Project Status": "In Progress",
-            "Location": "WELLAND",
-            "Address": " 144A Thorold Rd. ",
-            "# of Units": 16,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Summerside Mews",
-            "Account Number": "B39623",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Summerside Mews",
+            "Account_Number": "B39623",
+            "Project_Status": "In Progress",
             "Location": "FONTHILL",
             "Address": " 19-39 Wellspring Way ",
-            "# of Units": 6,
-            "# of Terminations": null,
+            "#_of_Units": 6,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Alayche Towns",
+            "Account_Number": "B39623",
+            "Project_Status": "In Progress",
+            "Location": "WELLAND",
+            "Address": " 144A Thorold Rd. ",
+            "#_of_Units": 16,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

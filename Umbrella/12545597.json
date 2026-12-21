@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Muskoka Comfortable Living",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 17,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 2505.49,
+            "UmbrellaName": "Muskoka Comfortable Living",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "011",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "2505.49",
             "ADDRESS": "1998 Windermere Rd.",
             "TELEPHONE": "705/769-2121",
             "FAX": "705/769-3243",
             "WEBSITEURL": " ",
             "EMAIL": "mcgrath.sherri9@gmail.com",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 17,
-            "SUMM_TOTAL": 17,
+            "SUMM_CONDO": 11,
+            "SUMM_TOTAL": 11,
             "SUMM_CC": 1,
             "SUMM_MINOR": 1,
             "SUMM_MINOR_AMT": 2505.49,
@@ -30,22 +30,25 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "2514425 Ontario Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B45476",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "2325501 Ontario Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B42142",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2325501 Ontario Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47086",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "2514425 Ontario Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B45476",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2325501 Ontario Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B42142",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "2325501 Ontario Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47086",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -250,48 +253,48 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Muskoka Terrace",
-            "Account Number": "B47086",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Muskoka Terrace",
+            "Account_Number": "B47086",
+            "Project_Status": "Completed",
             "Location": "HUNTSVILLE",
             "Address": "2-8 Herman Ave.",
-            "# of Units": 4,
-            "# of Terminations": null,
+            "#_of_Units": 4,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-05-25"
+            "Last_Status_Update": "2020-05-25 00:00:00"
         },
         {
-            "Condo Project Name": "Chaffey Heights",
-            "Account Number": "B45476",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Chaffey Heights",
+            "Account_Number": "B45476",
+            "Project_Status": "Completed",
             "Location": "HUNTSVILLE",
             "Address": "55 Chaffey St.",
-            "# of Units": 5,
-            "# of Terminations": null,
+            "#_of_Units": 5,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-09-15"
+            "Last_Status_Update": "2017-09-15 00:00:00"
         },
         {
-            "Condo Project Name": "Muskoka Terrace",
-            "Account Number": "B42142",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Muskoka Terrace",
+            "Account_Number": "B42142",
+            "Project_Status": "Completed",
             "Location": "HUNTSVILLE",
             "Address": "50 Chaffey St.",
-            "# of Units": 5,
-            "# of Terminations": null,
+            "#_of_Units": 5,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-02-08"
+            "Last_Status_Update": "2016-02-08 00:00:00"
         },
         {
-            "Condo Project Name": "Muskoka Terrace",
-            "Account Number": "B42142",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Muskoka Terrace",
+            "Account_Number": "B42142",
+            "Project_Status": "Completed",
             "Location": "HUNTSVILLE",
             "Address": "50 Chaffey St.",
-            "# of Units": 5,
-            "# of Terminations": null,
+            "#_of_Units": 5,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2014-04-07"
+            "Last_Status_Update": "2014-04-07 00:00:00"
         }
     ]
 }

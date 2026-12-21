@@ -1,17 +1,17 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Orkney Residential",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 0,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 72607.85,
+            "UmbrellaName": "Orkney Residential",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "00",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "24 Advance Ave.",
             "TELEPHONE": "613/354-7653",
             "FAX": "613/354-6492",
@@ -21,25 +21,27 @@
             "SUMM_CONDO": 0,
             "SUMM_TOTAL": 0,
             "SUMM_CC": 0,
-            "SUMM_MINOR": 1,
-            "SUMM_MINOR_AMT": 72607.85,
+            "SUMM_MINOR": 0,
+            "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 72607.85
+            "SUMM_TOTAL_CLAIMS": 0
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "1557099 Ontario Ltd.",
-            "MEMBEROPERATINGNAME": "Orkney Residential",
-            "MEMBERVBNUM": "B35611",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "1745158 Ontario Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41406",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1745158 Ontario Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41406",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "1557099 Ontario Ltd.",
+            "MemberOperatingName": "Orkney Residential",
+            "MemberVBNum": "B35611",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [

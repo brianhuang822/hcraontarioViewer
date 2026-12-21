@@ -1,65 +1,68 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Mitchell Lofts",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 0,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Mitchell Lofts",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": null,
+            "TotalUnits": null,
+            "CondoCount": null,
+            "TOTAL_CLAIMS": null,
             "ADDRESS": "41 Beech Ave.",
             "TELEPHONE": "416/839-4628",
             "FAX": "416/698-9068",
             "WEBSITEURL": "www.mitchell-lofts.com",
             "EMAIL": "mitchell@mloft.ca",
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Metcalfe Mews Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B22693",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Printers Row Corporation",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B28288",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Printers Row Corporation",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B28288",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Lowther Mews Developments Ltd.,",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B8697",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Lowther Mews Developments Ltd.,",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B8697",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Metcalfe Mews Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B22693",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "GLEN MANOR",
-            "Account Number": "B22693",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "GLEN MANOR",
+            "Account_Number": "B22693",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "15 Glen Manor Dr.",
-            "# of Units": 11,
-            "# of Terminations": null,
+            "#_of_Units": 11,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1994-08-24"
+            "Last_Status_Update": "1994-08-24 00:00:00"
         }
     ]
 }

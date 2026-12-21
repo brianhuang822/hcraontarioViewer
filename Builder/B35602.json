@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B35602",
+            "Account_Number": "B35602",
             "Umbrella": "Goodfellow Construction",
-            "Umbrella ID": "11790870",
-            "VB_NAME": "Goodfellow Construction Inc.",
-            "OPERATINGNAME": "Goodfellow Construction Inc.",
+            "Umbrella_ID": "11790870",
+            "VB_Name": "Goodfellow Construction Inc.",
+            "OPERATINGNAME": null,
             "CITY": "Huntsville",
-            "HCRA_INITIALLICENSEDATE": "2005-04-25",
+            "HCRA_INITIALLICENSEDATE": "2005-04-25 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2024-01-16 15:29:06.000 +0000",
-            "Expiry Date": "2025-03-13",
+            "HCRA_LICENSERENEWEDON": "2026-04-24T16:02:48.000Z",
+            "Expiry_Date": "2027-03-13 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "180 Lighthouse Point Road",
             "TELEPHONE": "705-646-1564",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "goodfellowcondos.com",
             "EMAIL": "gfc@vianet.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
+            "SUMM_FREEHOLD": 1,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_TOTAL": 1,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -172,5 +172,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Mastercraft Starwood",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 191,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Mastercraft Starwood",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "026",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "111 Champagne Ave. S.",
             "TELEPHONE": "613-247-7616",
             "FAX": "613/798-7648",
             "WEBSITEURL": null,
             "EMAIL": "slpettit@mdcottawa.ca",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 191,
-            "SUMM_TOTAL": 191,
+            "SUMM_CONDO": 26,
+            "SUMM_TOTAL": 26,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,52 +30,60 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Soho Parkway Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B39827",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Soho Parkway Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B39827",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Soho Champagne Condominiums Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41238",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "190 Forward Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B45205",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Soho Grand Condominiums Inc.",
-            "MEMBEROPERATINGNAME": "Soho Metropolitan",
-            "MEMBERVBNUM": "B30707",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Soho Grand Condominiums Inc.",
+            "MemberOperatingName": "Soho Metropolitan",
+            "MemberVBNum": "B30707",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Soho Lisgar Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B40372",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Hazelton Residences Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B34845",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "SLK Kanata Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48012",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "SLK Kanata Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48012",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "190 Forward Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B45205",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Soho Lisgar Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B40372",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Hazelton Residences Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B34845",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Soho Champagne Condominiums Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41238",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "500 Preston Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B44236",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "500 Preston Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B44236",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -214,81 +222,81 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "190 Forward",
-            "Account Number": "B45205",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "190 Forward",
+            "Account_Number": "B45205",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": "190 Forward",
-            "# of Units": 8,
-            "# of Terminations": null,
+            "#_of_Units": 8,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-11-09"
+            "Last_Status_Update": "2018-11-09 00:00:00"
         },
         {
-            "Condo Project Name": "Soho Champagne",
-            "Account Number": "B41238",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Soho Champagne",
+            "Account_Number": "B41238",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": "111 Champagne Ave. S.",
-            "# of Units": 184,
-            "# of Terminations": null,
+            "#_of_Units": 184,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2015-10-19"
+            "Last_Status_Update": "2015-10-19 00:00:00"
         },
         {
-            "Condo Project Name": "SOHO LISGAR",
-            "Account Number": "B40372",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "SOHO LISGAR",
+            "Account_Number": "B40372",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": "300 Lisgar Ave.",
-            "# of Units": 169,
-            "# of Terminations": null,
+            "#_of_Units": 169,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2013-10-23"
+            "Last_Status_Update": "2013-10-23 00:00:00"
         },
         {
-            "Condo Project Name": "Soho Parkway",
-            "Account Number": "B39827",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Soho Parkway",
+            "Account_Number": "B39827",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": "197-201 Parkdale Ave.",
-            "# of Units": 104,
-            "# of Terminations": null,
+            "#_of_Units": 104,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2012-04-12"
+            "Last_Status_Update": "2012-04-12 00:00:00"
         },
         {
-            "Condo Project Name": "HAZELTON RESIDENCES",
-            "Account Number": "B34845",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "HAZELTON RESIDENCES",
+            "Account_Number": "B34845",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "  Hazelton & Yorkville Ave. ",
-            "# of Units": 16,
-            "# of Terminations": null,
+            "#_of_Units": 16,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2008-02-27"
+            "Last_Status_Update": "2008-02-27 00:00:00"
         },
         {
-            "Condo Project Name": "SOHO METROPOLITAN HOTEL & CONDOMINIUMS",
-            "Account Number": "B30707",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "SOHO METROPOLITAN HOTEL & CONDOMINIUMS",
+            "Account_Number": "B30707",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": " 350 Wellington St W ",
-            "# of Units": 141,
-            "# of Terminations": null,
+            "#_of_Units": 141,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2004-10-01"
+            "Last_Status_Update": "2004-10-01 00:00:00"
         },
         {
-            "Condo Project Name": "SOHO GRAND",
-            "Account Number": "B30707",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "SOHO GRAND",
+            "Account_Number": "B30707",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": " 36 Blue Jays Way ",
-            "# of Units": 210,
-            "# of Terminations": null,
+            "#_of_Units": 210,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2003-11-12"
+            "Last_Status_Update": "2003-11-12 00:00:00"
         }
     ]
 }

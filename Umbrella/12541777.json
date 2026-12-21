@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Poetry Living",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 535,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Poetry Living",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "547407",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "161 Trade Valley Drive",
             "TELEPHONE": "905-738-8640",
             "FAX": "905-738-0105",
             "WEBSITEURL": "www.poetryliving.com",
             "EMAIL": "info@poetryliving.com",
-            "SUMM_FREEHOLD": 535,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 535,
+            "SUMM_FREEHOLD": 547,
+            "SUMM_CONDO": 407,
+            "SUMM_TOTAL": 954,
             "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,46 +30,60 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Poetry Living (Parkside) Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B43801",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Poetry Living (The View II) Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B45833",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Poetry Living (Abbey Lane) Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46162",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "TACC Holborn (Block 139) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B60957",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Poetry Living (Ellis Lane) Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48334",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Poetry Living (Citypointe) Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48452",
+            "MemberLicenceStatus": "Resigned",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Poetry Living (The View) Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B43861",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Poetry Living (Parkside) Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B43801",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Poetry Living (The View II) Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B45833",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Poetry Living (The View) Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B43861",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Poetry Living (Citypointe) Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48452",
-            "MEMBERLICENCESTATUS": "Resigned"
+            "MemberName": "Poetry Living (Abbey Lane) Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46162",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "TACC Holborn (Block 139) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B60957",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Poetry Living (Clubhouse) Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B63301",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "Poetry Living (Ellis Lane) Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48334",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -230,15 +244,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Citypointe Heights",
-            "Account Number": "B60957",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Citypointe Heights",
+            "Account_Number": "B60957",
+            "Project_Status": "Completed",
             "Location": "BRAMPTON",
-            "Address": " 15 Skyridge Drive, ",
-            "# of Units": 657,
-            "# of Terminations": null,
+            "Address": "15 Skyridge Drive,",
+            "#_of_Units": 657,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2026-06-11 00:00:00"
         }
     ]
 }

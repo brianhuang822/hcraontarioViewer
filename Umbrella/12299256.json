@@ -1,51 +1,54 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "L.A. Group",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 9,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "L.A. Group",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 3,
+            "TotalUnits": "619",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "15000.00",
             "ADDRESS": "139 Prescott street",
             "TELEPHONE": "613-271-9644",
             "FAX": "613-271-1801",
             "WEBSITEURL": "www.lagroup.ca",
             "EMAIL": "lori@lagroup.ca",
-            "SUMM_FREEHOLD": 4,
-            "SUMM_CONDO": 5,
-            "SUMM_TOTAL": 9,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_FREEHOLD": 6,
+            "SUMM_CONDO": 19,
+            "SUMM_TOTAL": 25,
+            "SUMM_CC": 3,
+            "SUMM_MINOR": 3,
+            "SUMM_MINOR_AMT": 15000,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 15000
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "1000563466 Ontario Limited",
-            "MEMBEROPERATINGNAME": "L.A. Group",
-            "MEMBERVBNUM": "B31861",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "2156116 Ontario Inc.",
+            "MemberOperatingName": "Upper East Side",
+            "MemberVBNum": "B38750",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2156116 Ontario Inc.",
-            "MEMBEROPERATINGNAME": "Upper East Side",
-            "MEMBERVBNUM": "B38750",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Old Town Reuben Crescent Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B44201",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Old Town Reuben Crescent Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B44201",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "1000563466 Ontario Limited",
+            "MemberOperatingName": "L.A. Group",
+            "MemberVBNum": "B31861",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -184,59 +187,59 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Upper East Side",
-            "Account Number": "B38750",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Upper East Side",
+            "Account_Number": "B38750",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": "Claremont Dr.",
-            "# of Units": 24,
-            "# of Terminations": null,
+            "#_of_Units": 24,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2012-09-12"
+            "Last_Status_Update": "2012-09-12 00:00:00"
         },
         {
-            "Condo Project Name": "Upper East Side",
-            "Account Number": "B38750",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Upper East Side",
+            "Account_Number": "B38750",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": " Jardin Pvt.",
-            "# of Units": 12,
-            "# of Terminations": null,
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2011-11-24"
+            "Last_Status_Update": "2011-11-24 00:00:00"
         },
         {
-            "Condo Project Name": "Upper East Side",
-            "Account Number": "B38750",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Upper East Side",
+            "Account_Number": "B38750",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": " Georgeton Pvt.",
-            "# of Units": 12,
-            "# of Terminations": null,
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2011-05-30"
+            "Last_Status_Update": "2011-05-30 00:00:00"
         },
         {
-            "Condo Project Name": "Upper East Side",
-            "Account Number": "B38750",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Upper East Side",
+            "Account_Number": "B38750",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": "29 Jardin Private & London Terrace",
-            "# of Units": 20,
-            "# of Terminations": null,
+            "#_of_Units": 20,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2011-02-04"
+            "Last_Status_Update": "2011-02-04 00:00:00"
         },
         {
-            "Condo Project Name": "Upper East Side",
-            "Account Number": "B38750",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Upper East Side",
+            "Account_Number": "B38750",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": " London Terrace",
-            "# of Units": 8,
-            "# of Terminations": null,
+            "#_of_Units": 8,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2010-08-27"
+            "Last_Status_Update": "2010-08-27 00:00:00"
         }
     ]
 }

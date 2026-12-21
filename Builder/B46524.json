@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46524",
+            "Account_Number": "B46524",
             "Umbrella": "Fernbrook Homes",
-            "Umbrella ID": "1478",
-            "VB_NAME": "Fernbrook Homes (Innisfil 1) Construction Limited",
+            "Umbrella_ID": "1478",
+            "VB_Name": "Fernbrook Homes (Innisfil 1) Construction Limited",
             "OPERATINGNAME": null,
             "CITY": "Concord",
-            "HCRA_INITIALLICENSEDATE": "2017-09-18",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-07-07 14:34:42.000 +0000",
-            "Expiry Date": "2024-07-02",
+            "HCRA_INITIALLICENSEDATE": "2017-09-18 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2024-07-02T05:00:13.000Z",
+            "Expiry_Date": "2024-07-02 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "2220 Highway 7 West",
             "TELEPHONE": "416-667-0447",
             "FAX": "416-667-8747",
             "WEBSITEURL": "www.fernbrookhomes.com",
             "EMAIL": "bpoon@fernbrookhomes.com",
-            "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
-            "TAB": null,
-            "BREACH": null,
+            "ACCOUNTNUMBER": "B46524",
+            "Total_Outstanding_Amount": 0,
+            "TAB": 0,
+            "BREACH": 0,
             "SUMM_FREEHOLD": 128,
             "SUMM_CONDO": 0,
             "SUMM_TOTAL": 128,
-            "SUMM_CC": 1,
-            "SUMM_MINOR": 1,
-            "SUMM_MINOR_AMT": 876.52,
+            "SUMM_CC": 2,
+            "SUMM_MINOR": 3,
+            "SUMM_MINOR_AMT": 35135.88,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 876.52
+            "SUMM_TOTAL_CLAIMS": 35135.88
         }
     ],
     "builderPDOs": [
@@ -2050,5 +2050,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

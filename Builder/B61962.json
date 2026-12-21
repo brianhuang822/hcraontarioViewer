@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B61962",
+            "Account_Number": "B61962",
             "Umbrella": "Treasure Hill",
-            "Umbrella ID": "12045635",
-            "VB_NAME": "Oshawa (Conlin) TH Residences Corp.",
+            "Umbrella_ID": "12045635",
+            "VB_Name": "Oshawa (Conlin) TH Residences Corp.",
             "OPERATINGNAME": "Oshawa (Conlin) TH Residences Corp.",
             "CITY": "Vaughan",
-            "HCRA_INITIALLICENSEDATE": "2023-02-28",
+            "HCRA_INITIALLICENSEDATE": "2023-02-28 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-02-28 13:40:25.000 +0000",
-            "Expiry Date": "2024-02-29",
+            "HCRA_LICENSERENEWEDON": "2026-03-30T21:14:12.000Z",
+            "Expiry_Date": "2027-03-01 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "101 Bradwick Drive",
             "TELEPHONE": "416-987-5500",
             "FAX": "905-326-3600",
             "WEBSITEURL": "https://treasurehill.com",
-            "EMAIL": "joyceb@treasurehill.com",
+            "EMAIL": "tarion@treasurehill.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": null,
-            "SUMM_CONDO": null,
-            "SUMM_TOTAL": null,
-            "SUMM_CC": null,
-            "SUMM_MINOR": null,
-            "SUMM_MINOR_AMT": null,
-            "SUMM_MAJOR": null,
-            "SUMM_MAJOR_AMT": null,
-            "SUMM_TOTAL_CLAIMS": null
+            "SUMM_FREEHOLD": 146,
+            "SUMM_CONDO": 0,
+            "SUMM_TOTAL": 146,
+            "SUMM_CC": 0,
+            "SUMM_MINOR": 0,
+            "SUMM_MINOR_AMT": 0,
+            "SUMM_MAJOR": 0,
+            "SUMM_MAJOR_AMT": 0,
+            "SUMM_TOTAL_CLAIMS": 0
         }
     ],
     "builderPDOs": [
@@ -980,6 +980,18 @@
             "MEMBERLICENCESTATUS": "Licensed"
         }
     ],
-    "builderCondoProjects": [],
-    "builderConditions": []
+    "builderCondoProjects": [
+        {
+            "Condo_Project_Name": "Bellaro",
+            "Project_Status": "Pending",
+            "Location": "OSHAWA",
+            "Address": "Grandview Street N",
+            "#_of_Units": 56,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        }
+    ],
+    "builderConditions": [],
+    "builderNOPs": []
 }

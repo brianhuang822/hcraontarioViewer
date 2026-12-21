@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B61728",
+            "Account_Number": "B61728",
             "Umbrella": "Capital Developments",
-            "Umbrella ID": "500001923",
-            "VB_NAME": "31F Development Limited Partnership, by its general partner, 31F Development GP Corporation",
+            "Umbrella_ID": "500001923",
+            "VB_Name": "31F Development Limited Partnership, by its general partner, 31F Development GP Corporation",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2022-11-10",
+            "HCRA_INITIALLICENSEDATE": "2022-11-10 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-12-07 14:51:46.000 +0000",
-            "Expiry Date": "2024-11-11",
-            "RENL_IN_PROCESS_FLAG": "N",
-            "ADDRESS": "1202 - 45 St. Clair Avenue West",
+            "HCRA_LICENSERENEWEDON": "2025-09-16T15:05:39.000Z",
+            "Expiry_Date": "2026-11-11 00:00:00",
+            "RENL_IN_PROCESS_FLAG": "Y",
+            "ADDRESS": "45 St. Clair Avenue West",
             "TELEPHONE": "416-632-9300",
             "FAX": null,
             "WEBSITEURL": "https://www.capitaldevelopments.com",
             "EMAIL": "ashish@capitaldevelopments.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": null,
-            "SUMM_CONDO": null,
-            "SUMM_TOTAL": null,
-            "SUMM_CC": null,
-            "SUMM_MINOR": null,
-            "SUMM_MINOR_AMT": null,
-            "SUMM_MAJOR": null,
-            "SUMM_MAJOR_AMT": null,
-            "SUMM_TOTAL_CLAIMS": null
+            "SUMM_FREEHOLD": 0,
+            "SUMM_CONDO": 360,
+            "SUMM_TOTAL": 360,
+            "SUMM_CC": 0,
+            "SUMM_MINOR": 0,
+            "SUMM_MINOR_AMT": 0,
+            "SUMM_MAJOR": 0,
+            "SUMM_MAJOR_AMT": 0,
+            "SUMM_TOTAL_CLAIMS": 0
         }
     ],
     "builderPDOs": [
@@ -103,15 +103,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Olive Residences",
-            "Project Status": "In Progress",
-            "Location": "NORTH YORK",
-            "Address": " 32,36,38 Olive Avenue ",
-            "# of Units": 350,
-            "# of Terminations": null,
+            "Condo_Project_Name": "Olive Residences",
+            "Project_Status": "Completed",
+            "Location": "TORONTO",
+            "Address": "36 Olive Avenue",
+            "#_of_Units": 378,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2025-12-15 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,26 +1,26 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Miscione Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 7,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 4668.94,
+            "UmbrellaName": "Miscione Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "40",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "4668.94",
             "ADDRESS": "165 WESTBURY AVE",
             "TELEPHONE": "905-981-4113",
             "FAX": null,
             "WEBSITEURL": " ",
             "EMAIL": "ngmiscione@gmail.com",
-            "SUMM_FREEHOLD": 7,
+            "SUMM_FREEHOLD": 4,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 7,
-            "SUMM_CC": 1,
+            "SUMM_TOTAL": 4,
+            "SUMM_CC": 0,
             "SUMM_MINOR": 1,
             "SUMM_MINOR_AMT": 4668.94,
             "SUMM_MAJOR": 0,
@@ -30,16 +30,25 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Miscione Homes Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B32861",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Forestview Developments Limited",
+            "MemberOperatingName": "Forestview Developments Limited",
+            "MemberVBNum": "B64402",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Nick Miscione",
-            "MEMBEROPERATINGNAME": "Miscione Homes",
-            "MEMBERVBNUM": "B31060",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Miscione Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B32861",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "Nick Miscione",
+            "MemberOperatingName": "Miscione Homes",
+            "MemberVBNum": "B31060",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -154,5 +163,17 @@
             "OBC_WARRANTED_DEFECTS": 0
         }
     ],
-    "umbrellaCondoProjects": []
+    "umbrellaCondoProjects": [
+        {
+            "Condo_Project_Name": "Angie Towns",
+            "Account_Number": "B64402",
+            "Project_Status": "Pending",
+            "Location": "NIAGARA FALLS",
+            "Address": "Garner Road and Angie Drive",
+            "#_of_Units": 15,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        }
+    ]
 }

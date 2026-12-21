@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B61662",
+            "Account_Number": "B61662",
             "Umbrella": "Revelstoke Homes",
-            "Umbrella ID": "12449938",
-            "VB_NAME": "Revelstoke Group of Companies Inc.",
+            "Umbrella_ID": "12449938",
+            "VB_Name": "Revelstoke Group of Companies Inc.",
             "OPERATINGNAME": "Revelstoke Group of Companies Inc.",
             "CITY": "Ottawa",
-            "HCRA_INITIALLICENSEDATE": "2022-10-21",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-14 18:13:10.000 +0000",
-            "Expiry Date": "2024-10-22",
+            "HCRA_INITIALLICENSEDATE": "2022-10-21 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2025-10-22T05:00:14.000Z",
+            "Expiry_Date": "2025-10-22 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "209 Pretoria Avenue",
             "TELEPHONE": "613-234-5571",
@@ -18,7 +18,7 @@
             "WEBSITEURL": null,
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -141,15 +141,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Marenger",
-            "Project Status": null,
+            "Condo_Project_Name": "The Marenger",
+            "Project_Status": "Pending",
             "Location": "OTTAWA",
-            "Address": " 1258-1260 Marenger Street ",
-            "# of Units": 12,
-            "# of Terminations": null,
+            "Address": "1258-1260 Marenger Street",
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B61303",
+            "Account_Number": "B61303",
             "Umbrella": "Adi Development Group",
-            "Umbrella ID": "12540242",
-            "VB_NAME": "ADI Developments (Portland) Inc.",
+            "Umbrella_ID": "12540242",
+            "VB_Name": "ADI Developments (Portland) Inc.",
             "OPERATINGNAME": null,
             "CITY": "Burlington",
-            "HCRA_INITIALLICENSEDATE": "2022-05-12",
-            "LICENCE_STATUS": "Licensed with Conditions",
-            "HCRA_LICENSERENEWEDON": "2024-01-04 13:46:57.000 +0000",
-            "Expiry Date": "2024-05-13",
+            "HCRA_INITIALLICENSEDATE": "2022-05-12 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2025-05-13T05:00:46.000Z",
+            "Expiry_Date": "2025-05-13 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1100 Burloak Drive",
             "TELEPHONE": "905-335-2929",
@@ -18,7 +18,7 @@
             "WEBSITEURL": null,
             "EMAIL": "daniela.toma@adidevelopments.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -209,22 +209,91 @@
             "MEMBERLICENCESTATUS": "Licensed with Conditions"
         }
     ],
-    "builderCondoProjects": [
-        {
-            "Condo Project Name": "The Addison",
-            "Project Status": null,
-            "Location": "TORONTO",
-            "Address": " 135 Portland Street ",
-            "# of Units": 129,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        }
-    ],
+    "builderCondoProjects": [],
     "builderConditions": [
         {
-            "HCRA_DESCRIPTION": "Adi Developments (Portland) Inc. shall not release purchaser deposits from trust until Adi Developments (Portland) Inc. has provided said purchasers with a copy of the applicable deposit insurance policy.\n\nIn the event that Adi Developments (Portland) Inc. is required to terminate any purchase agreements, unless such termination is requested by the purchaser in the first instance or is a result of the purchaser\u2019s default, Adi Developments (Portland) Inc. must notify the HCRA in writing a minimum of sixty (60) days in advance of any such termination, such notice to include:\n\n1.\tthe reason for terminating the purchase agreement(s);\n\n2.\treasonable documentation supporting the reason for the termination; \n\n3.\ta plan to return all deposits to purchasers whose purchase agreements were terminated in accordance with the applicable Addendum; and\n\n4.\ta copy of the anticipated notice to purchasers advising of the termination.\n",
-            "HCRA_EFFECTIVEDATE": "2022-11-28 05:00:00.000 +0000"
+            "HCRA_DESCRIPTION": "Adi Developments (Portland) Inc. shall not release purchaser deposits from trust until Adi Developments (Portland) Inc. has provided said purchasers with a copy of the applicable deposit insurance policy.\n\nIn the event that Adi Developments (Portland) Inc. is required to terminate any purchase agreements, unless such termination is requested by the purchaser in the first instance or is a result of the purchaser’s default, Adi Developments (Portland) Inc. must notify the HCRA in writing a minimum of sixty (60) days in advance of any such termination, such notice to include:\n\n1.\tthe reason for terminating the purchase agreement(s);\n\n2.\treasonable documentation supporting the reason for the termination; \n\n3.\ta plan to return all deposits to purchasers whose purchase agreements were terminated in accordance with the applicable Addendum; and\n\n4.\ta copy of the anticipated notice to purchasers advising of the termination.\n",
+            "HCRA_EFFECTIVEDATE": "2022-11-28T05:00:00.000Z"
+        }
+    ],
+    "builderNOPs": [
+        {
+            "NOP_ID": "16",
+            "LICENCE_NUMBER": "B61303",
+            "VB_IN_COMPLIANCE": "false",
+            "LICENCE_ACTION": "NOP Conditions",
+            "STATUS_REASON": "Expired",
+            "LICENSE_STATUS_DISPLAY_OBD": "Expired",
+            "LICENSE_STATUS_SEQ": "3",
+            "LIC_ACTN_RNK": "2",
+            "DUE_DATE": "2022-08-25T00:00:00.000Z",
+            "COMPLETED_BY": "16e20b64-0e51-eb11-bb23-0022486d7ec8",
+            "CREATED_ON_DATE": "2024-10-11T00:00:00.000Z",
+            "SHOW_ON_OBD_FLAG": "false",
+            "LIC_JOIN_FLAG": "false",
+            "DATE_ISSUED": "2022-09-27T00:00:00.000Z",
+            "PROFILE_BANNER": "NOTICE OF PROPOSAL TO APPLY CONDITIONS ON LICENSE ISSUED",
+            "CUSTOMER_VALUE": "ADI Developments (Portland) Inc.",
+            "OBD_HEADER_VALUE": "NOTICE OF CONDITIONS",
+            "ACTION_VALUE": "NOP Conditions",
+            "DOCUMENT_NAME": "Fresh as Amended Notice of Proposal to Apply Conditions",
+            "SHAREPOINT_URL": "https://hcraontario.sharepoint.com/:b:/s/CRMProdPublic/IQCOqiHkj2crTbvn5-sg1U2hAcmI46i0FGvjwE8-Ao1PbGI",
+            "SYS_CREATION_USERID": "sqladminuser",
+            "SYS_CREATION_TS": "2026-12-20T05:05:46.527Z",
+            "SYS_LAST_MODIFIED_USERID": "sqladminuser",
+            "SYS_LAST_MODIFIED_TS": "2026-12-20T05:05:46.527Z"
+        },
+        {
+            "NOP_ID": "17",
+            "LICENCE_NUMBER": "B61303",
+            "VB_IN_COMPLIANCE": "false",
+            "LICENCE_ACTION": "LAT Order",
+            "STATUS_REASON": "Expired",
+            "LICENSE_STATUS_DISPLAY_OBD": "Expired",
+            "LICENSE_STATUS_SEQ": "3",
+            "LIC_ACTN_RNK": "1",
+            "DUE_DATE": "2022-11-28T00:00:00.000Z",
+            "COMPLETED_BY": "16e20b64-0e51-eb11-bb23-0022486d7ec8",
+            "CREATED_ON_DATE": "2024-10-11T00:00:00.000Z",
+            "SHOW_ON_OBD_FLAG": "true",
+            "LIC_JOIN_FLAG": "false",
+            "DATE_ISSUED": "2022-11-28T00:00:00.000Z",
+            "PROFILE_BANNER": null,
+            "CUSTOMER_VALUE": "ADI Developments (Portland) Inc.",
+            "OBD_HEADER_VALUE": "NOTICE OF CONDITIONS",
+            "ACTION_VALUE": "LAT Order",
+            "DOCUMENT_NAME": "LAT Order",
+            "SHAREPOINT_URL": "https://hcraontario.sharepoint.com/:b:/s/CRMProdPublic/IQAZp3rD6OwzS6bwctwWiJSvAUTlV5cpYlmZnndkHYcXCrM",
+            "SYS_CREATION_USERID": "sqladminuser",
+            "SYS_CREATION_TS": "2026-12-20T05:05:46.527Z",
+            "SYS_LAST_MODIFIED_USERID": "sqladminuser",
+            "SYS_LAST_MODIFIED_TS": "2026-12-20T05:05:46.527Z"
+        },
+        {
+            "NOP_ID": "15",
+            "LICENCE_NUMBER": "B61303",
+            "VB_IN_COMPLIANCE": "false",
+            "LICENCE_ACTION": "NOP Conditions",
+            "STATUS_REASON": "Expired",
+            "LICENSE_STATUS_DISPLAY_OBD": "Expired",
+            "LICENSE_STATUS_SEQ": "3",
+            "LIC_ACTN_RNK": "1",
+            "DUE_DATE": "2022-08-25T00:00:00.000Z",
+            "COMPLETED_BY": "16e20b64-0e51-eb11-bb23-0022486d7ec8",
+            "CREATED_ON_DATE": "2024-10-11T00:00:00.000Z",
+            "SHOW_ON_OBD_FLAG": "true",
+            "LIC_JOIN_FLAG": "true",
+            "DATE_ISSUED": "2024-08-25T00:00:00.000Z",
+            "PROFILE_BANNER": "NOTICE OF PROPOSAL TO APPLY CONDITIONS ON LICENSE ISSUED",
+            "CUSTOMER_VALUE": "ADI Developments (Portland) Inc.",
+            "OBD_HEADER_VALUE": "NOTICE OF CONDITIONS",
+            "ACTION_VALUE": "NOP Conditions",
+            "DOCUMENT_NAME": "Notice of Proposal to Revoke a Licence",
+            "SHAREPOINT_URL": "https://hcraontario.sharepoint.com/:b:/s/CRMProdPublic/IQAyC2ZhDR_ZTqak3zDCnz2fAVCEioT-yrM8dwtmq1iu610",
+            "SYS_CREATION_USERID": "sqladminuser",
+            "SYS_CREATION_TS": "2026-12-20T05:05:46.527Z",
+            "SYS_LAST_MODIFIED_USERID": "sqladminuser",
+            "SYS_LAST_MODIFIED_TS": "2026-12-20T05:05:46.527Z"
         }
     ]
 }

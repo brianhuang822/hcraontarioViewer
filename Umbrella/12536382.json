@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Silverpoint",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 4,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Silverpoint",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "20",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "14375 7th Concession",
             "TELEPHONE": "416-995-4119",
             "FAX": "416-226-9674",
             "WEBSITEURL": " ",
             "EMAIL": null,
-            "SUMM_FREEHOLD": 4,
+            "SUMM_FREEHOLD": 2,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 4,
+            "SUMM_TOTAL": 2,
             "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Silverpoint Fine Homes Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B42079",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Silverpoint Fine Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B42079",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Newpoint Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47172",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Newpoint Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47172",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -154,17 +156,5 @@
             "OBC_WARRANTED_DEFECTS": 0
         }
     ],
-    "umbrellaCondoProjects": [
-        {
-            "Condo Project Name": "271 Russel Hill",
-            "Account Number": "B47172",
-            "Project Status": "In Progress",
-            "Location": "TORONTO",
-            "Address": " 271 Russell Hill Road ",
-            "# of Units": 8,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
-        }
-    ]
+    "umbrellaCondoProjects": []
 }

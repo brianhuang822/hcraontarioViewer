@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B40326",
+            "Account_Number": "B40326",
             "Umbrella": "Tridel",
-            "Umbrella ID": "796",
-            "VB_NAME": "West Village Etobicoke Residences Inc.",
+            "Umbrella_ID": "796",
+            "VB_Name": "West Village Etobicoke Residences Inc.",
             "OPERATINGNAME": "West Village Etobicoke Residences Inc.",
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2010-03-05",
+            "HCRA_INITIALLICENSEDATE": "2010-03-05 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-10-17 13:11:13.000 +0000",
-            "Expiry Date": "2024-03-06",
+            "HCRA_LICENSERENEWEDON": "2026-04-20T18:34:02.000Z",
+            "Expiry_Date": "2027-03-06 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "4800 Dufferin Street",
             "TELEPHONE": "647-438-6016",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.tridel.com",
             "EMAIL": "CMak@Tridel.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 738,
-            "SUMM_TOTAL": 738,
+            "SUMM_CONDO": 200,
+            "SUMM_TOTAL": 200,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -1257,35 +1257,36 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Evermore At West Village",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Evermore At West Village",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 10 Eva Road ",
-            "# of Units": 211,
-            "# of Terminations": null,
+            "Address": "10 Eva Road",
+            "#_of_Units": 211,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2023-11-21"
+            "Last_Status_Update": "2023-11-21 00:00:00"
         },
         {
-            "Condo Project Name": "West Village Etobicoke, Phase II",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "West Village Etobicoke, Phase II",
+            "Project_Status": "Completed",
             "Location": "ETOBICOKE",
             "Address": "2 Eva Rd.",
-            "# of Units": 279,
-            "# of Terminations": null,
+            "#_of_Units": 279,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2014-05-05"
+            "Last_Status_Update": "2014-05-05 00:00:00"
         },
         {
-            "Condo Project Name": "West Village Etobicoke, Phase I",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "West Village Etobicoke, Phase I",
+            "Project_Status": "Completed",
             "Location": "ETOBICOKE",
             "Address": "6 Eva Rd.",
-            "# of Units": 276,
-            "# of Terminations": null,
+            "#_of_Units": 276,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2014-02-07"
+            "Last_Status_Update": "2014-02-07 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B12324",
+            "Account_Number": "B12324",
             "Umbrella": "Lucchetta Homes",
-            "Umbrella ID": "12539732",
-            "VB_NAME": "U. Lucchetta Construction Limited",
+            "Umbrella_ID": "12539732",
+            "VB_Name": "U. Lucchetta Construction Limited",
             "OPERATINGNAME": "Lucchetta Homes",
             "CITY": "Welland",
-            "HCRA_INITIALLICENSEDATE": "1976-12-29",
+            "HCRA_INITIALLICENSEDATE": "1976-12-29 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2024-01-09 18:15:52.000 +0000",
-            "Expiry Date": "2024-12-30",
+            "HCRA_LICENSERENEWEDON": "2026-11-20T20:34:11.000Z",
+            "Expiry_Date": "2027-12-30 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "402 Rice Road",
             "TELEPHONE": "905-732-2658",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.lucchettahomes.com",
             "EMAIL": "rob@lucchettahomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 296,
+            "SUMM_FREEHOLD": 286,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 296,
+            "SUMM_TOTAL": 286,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -105,35 +105,36 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Davis Heights",
-            "Project Status": null,
-            "Location": "FONTHILL",
-            "Address": " 1535 Haist St. ",
-            "# of Units": 36,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Ryan's Walk",
-            "Project Status": null,
-            "Location": "PELHAM",
-            "Address": "1054 Line Ave.",
-            "# of Units": 11,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "FOREST GATE ESTATES CONDO",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "FOREST GATE ESTATES CONDO",
+            "Project_Status": "Completed",
             "Location": "FONTHILL",
             "Address": "1616 Pelham St. N.",
-            "# of Units": 5,
-            "# of Terminations": null,
+            "#_of_Units": 5,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1999-12-02"
+            "Last_Status_Update": "1999-12-02 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Ryan's Walk",
+            "Project_Status": "Pending",
+            "Location": "PELHAM",
+            "Address": "1054 Line Ave.",
+            "#_of_Units": 11,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Davis Heights",
+            "Project_Status": "Pending",
+            "Location": "FONTHILL",
+            "Address": " 1535 Haist St. ",
+            "#_of_Units": 36,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

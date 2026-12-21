@@ -1,26 +1,26 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Altree",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 373,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Altree",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 7,
+            "TotalUnits": "0869",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "2828 Bathurst Street",
             "TELEPHONE": "416-722-9007",
             "FAX": null,
             "WEBSITEURL": "https://www.altreedevelopments.com",
             "EMAIL": "jdebrincat@altreedev.com",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 373,
-            "SUMM_TOTAL": 373,
-            "SUMM_CC": 0,
+            "SUMM_CONDO": 869,
+            "SUMM_TOTAL": 869,
+            "SUMM_CC": 7,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -30,40 +30,46 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Hillview Developments Limited",
-            "MEMBEROPERATINGNAME": "Hillview Developments Limited",
-            "MEMBERVBNUM": "B61771",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Cliffside Developments Inc.",
+            "MemberOperatingName": "Cliffside Developments Inc.",
+            "MemberVBNum": "B61770",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Zorra Street Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47662",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Birchcliff Developments Inc.",
+            "MemberOperatingName": "Birchcliff Developments Inc.",
+            "MemberVBNum": "B61849",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Highland Trail Developments Limited",
-            "MEMBEROPERATINGNAME": "Highland Trail Developments Limited",
-            "MEMBERVBNUM": "B60109",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Zorra Street Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47662",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Two Forest Hill Developments Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48188",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Hillview Developments Limited",
+            "MemberOperatingName": "Hillview Developments Limited",
+            "MemberVBNum": "B61771",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Cliffside Developments Inc.",
-            "MEMBEROPERATINGNAME": "Cliffside Developments Inc.",
-            "MEMBERVBNUM": "B61770",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Highland Trail Developments Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B60109",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Birchcliff Developments Inc.",
-            "MEMBEROPERATINGNAME": "Birchcliff Developments Inc.",
-            "MEMBERVBNUM": "B61849",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Two Forest Hill Developments Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48188",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -114,59 +120,59 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Kingside Residences",
-            "Account Number": "B61770",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Kingside Residences",
+            "Account_Number": "B61770",
+            "Project_Status": "Cancelled",
             "Location": "SCARBOROUGH",
-            "Address": " 2151 Kingston Road ",
-            "# of Units": 156,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Address": "2151 Kingston Road",
+            "#_of_Units": 156,
+            "#_of_Terminations": 51,
+            "HCRA_CANCELLATIONREASON": "Vendor unable to obtain satisfactory financing;Sales threshold not met",
+            "Last_Status_Update": "2025-06-30 00:00:00"
         },
         {
-            "Condo Project Name": "Forest Hill Private Residences",
-            "Account Number": "B48188",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Forest Hill Private Residences",
+            "Account_Number": "B48188",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 2 Forest Hill Rd. ",
-            "# of Units": 89,
-            "# of Terminations": null,
+            "Address": "2 Forest Hill Rd.",
+            "#_of_Units": 89,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2025-04-10 00:00:00"
         },
         {
-            "Condo Project Name": "Highland Commons",
-            "Account Number": "B60109",
-            "Project Status": "In Progress",
-            "Location": "SCARBOROUGH",
-            "Address": " 1635 Military Trail ",
-            "# of Units": 263,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
-        },
-        {
-            "Condo Project Name": "Highland Commons",
-            "Account Number": "B60109",
-            "Project Status": "In Progress",
-            "Location": "SCARBOROUGH",
-            "Address": " 1625 Military Trail ",
-            "# of Units": 276,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
-        },
-        {
-            "Condo Project Name": "Thirty Six Zorra",
-            "Account Number": "B47662",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Thirty Six Zorra",
+            "Account_Number": "B47662",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 36 Zorra St. ",
-            "# of Units": 459,
-            "# of Terminations": null,
+            "Address": "36 Zorra St.",
+            "#_of_Units": 459,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2024-02-29 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Highland Commons",
+            "Account_Number": "B60109",
+            "Project_Status": "In Progress",
+            "Location": "SCARBOROUGH",
+            "Address": "1625 Military Trail",
+            "#_of_Units": 276,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Highland Commons",
+            "Account_Number": "B60109",
+            "Project_Status": "In Progress",
+            "Location": "SCARBOROUGH",
+            "Address": "1635 Military Trail",
+            "#_of_Units": 263,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46955",
+            "Account_Number": "B46955",
             "Umbrella": "Vandyk Properties",
-            "Umbrella ID": "3326",
-            "VB_NAME": "Vandyk-Backyard Queensview Limited",
+            "Umbrella_ID": "3326",
+            "VB_Name": "Vandyk-Backyard Queensview Limited",
             "OPERATINGNAME": null,
             "CITY": "Mississauga",
-            "HCRA_INITIALLICENSEDATE": "2018-06-01",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-07-12 12:48:47.000 +0000",
-            "Expiry Date": "2024-06-02",
+            "HCRA_INITIALLICENSEDATE": "2018-06-01 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2024-06-02T05:00:28.000Z",
+            "Expiry_Date": "2024-06-02 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1944 Fowler Drive",
             "TELEPHONE": "905-823-4606",
             "FAX": "905-823-4014",
             "WEBSITEURL": "www.vandyk.com",
             "EMAIL": "rma@vandyk.com",
-            "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
-            "TAB": null,
-            "BREACH": null,
+            "ACCOUNTNUMBER": "B46955",
+            "Total_Outstanding_Amount": 160200.27,
+            "TAB": 0,
+            "BREACH": 160200.27,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 117,
-            "SUMM_TOTAL": 117,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_CONDO": 120,
+            "SUMM_TOTAL": 120,
+            "SUMM_CC": 59,
+            "SUMM_MINOR": 51,
+            "SUMM_MINOR_AMT": 678962.73,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 678962.73
         }
     ],
     "builderPDOs": [
@@ -461,15 +461,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Backyard Neighbourhood Condominiums",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Backyard Neighbourhood Condominiums",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 25 Neighbourhood Lane ",
-            "# of Units": 134,
-            "# of Terminations": null,
+            "Address": "25 Neighbourhood Lane",
+            "#_of_Units": 134,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2023-07-07"
+            "Last_Status_Update": "2023-07-07 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

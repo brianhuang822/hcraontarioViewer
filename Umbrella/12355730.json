@@ -1,17 +1,17 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Hush",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 0,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 40000,
+            "UmbrellaName": "Hush",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": null,
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "40000.00",
             "ADDRESS": "75 International Blvd., Ste. 400",
             "TELEPHONE": "416-987-6500",
             "FAX": "416-987-6515",
@@ -20,7 +20,7 @@
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 0,
             "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
+            "SUMM_CC": 1,
             "SUMM_MINOR": 1,
             "SUMM_MINOR_AMT": 40000,
             "SUMM_MAJOR": 0,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "2091467 Ontario Inc.",
-            "MEMBEROPERATINGNAME": "Hush Fine Homes",
-            "MEMBERVBNUM": "B36462",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "2091467 Ontario Inc.",
+            "MemberOperatingName": "Hush Fine Homes",
+            "MemberVBNum": "B36462",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2091467 Ontario Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B45333",
-            "MEMBERLICENCESTATUS": "Refused"
+            "MemberName": "2091467 Ontario Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B45333",
+            "MemberLicenceStatus": "Refused",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [

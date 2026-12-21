@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60042",
+            "Account_Number": "B60042",
             "Umbrella": "Lormel Homes",
-            "Umbrella ID": "12090444",
-            "VB_NAME": "Queenswell Ltd.",
+            "Umbrella_ID": "12090444",
+            "VB_Name": "Queenswell Ltd.",
             "OPERATINGNAME": "Queenswell Ltd.",
             "CITY": "Vaughan",
-            "HCRA_INITIALLICENSEDATE": "2021-04-01",
+            "HCRA_INITIALLICENSEDATE": "2021-04-01 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-07-13 18:03:49.000 +0000",
-            "Expiry Date": "2024-04-02",
+            "HCRA_LICENSERENEWEDON": "2026-05-13T13:44:47.000Z",
+            "Expiry_Date": "2027-04-02 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "331 Cityview Boulevard",
             "TELEPHONE": "905-832-2023",
@@ -18,12 +18,12 @@
             "WEBSITEURL": null,
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 63,
+            "SUMM_TOTAL": 63,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -199,15 +199,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Kazmir Condos",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Kazmir Condos",
+            "Project_Status": "Completed",
             "Location": "ETOBICOKE",
-            "Address": " 880-890 THE QUEENSWAY ",
-            "# of Units": 103,
-            "# of Terminations": null,
+            "Address": "6 CHARTWELL ROAD",
+            "#_of_Units": 103,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2026-03-03 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

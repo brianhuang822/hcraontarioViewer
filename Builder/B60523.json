@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60523",
+            "Account_Number": "B60523",
             "Umbrella": "Brooklyn Group",
-            "Umbrella ID": "500001131",
-            "VB_NAME": "Brooklyn Construction Ltd.",
+            "Umbrella_ID": "500001131",
+            "VB_Name": "Brooklyn Construction Ltd.",
             "OPERATINGNAME": "Brooklyn Construction Ltd.",
             "CITY": "Burlington",
-            "HCRA_INITIALLICENSEDATE": "2022-01-27",
+            "HCRA_INITIALLICENSEDATE": "2022-01-27 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-12-22 19:45:11.000 +0000",
-            "Expiry Date": "2025-01-28",
+            "HCRA_LICENSERENEWEDON": "2026-02-23T23:28:09.000Z",
+            "Expiry_Date": "2027-01-28 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "3410 South Service Road",
             "TELEPHONE": "289-812-7234",
@@ -18,18 +18,18 @@
             "WEBSITEURL": null,
             "EMAIL": "mjuricic05@gmail.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": null,
-            "SUMM_CONDO": null,
-            "SUMM_TOTAL": null,
-            "SUMM_CC": null,
-            "SUMM_MINOR": null,
-            "SUMM_MINOR_AMT": null,
-            "SUMM_MAJOR": null,
-            "SUMM_MAJOR_AMT": null,
-            "SUMM_TOTAL_CLAIMS": null
+            "SUMM_FREEHOLD": 14,
+            "SUMM_CONDO": 179,
+            "SUMM_TOTAL": 193,
+            "SUMM_CC": 0,
+            "SUMM_MINOR": 0,
+            "SUMM_MINOR_AMT": 0,
+            "SUMM_MAJOR": 0,
+            "SUMM_MAJOR_AMT": 0,
+            "SUMM_TOTAL_CLAIMS": 0
         }
     ],
     "builderPDOs": [
@@ -218,5 +218,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

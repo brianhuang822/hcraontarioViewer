@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47762",
+            "Account_Number": "B47762",
             "Umbrella": "DiCarlo Custom Homes",
-            "Umbrella ID": "12458071",
-            "VB_NAME": "2500674 Ontario Inc.",
+            "Umbrella_ID": "12458071",
+            "VB_Name": "2500674 Ontario Inc.",
             "OPERATINGNAME": "Uptown Oakville",
             "CITY": "Stoney Creek",
-            "HCRA_INITIALLICENSEDATE": "2019-09-12",
+            "HCRA_INITIALLICENSEDATE": "2019-09-12 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-08-10 15:50:55.000 +0000",
-            "Expiry Date": "2024-09-13",
+            "HCRA_LICENSERENEWEDON": "2026-11-24T18:17:14.000Z",
+            "Expiry_Date": "2027-09-13 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "10 Fernview Court",
             "TELEPHONE": "905-681-0589",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.dicarlohomes.com",
             "EMAIL": "john@dicarlohomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
+            "SUMM_FREEHOLD": 46,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_TOTAL": 46,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -127,15 +127,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Uptown Oakville",
-            "Project Status": null,
+            "Condo_Project_Name": "Uptown Oakville",
+            "Project_Status": "Pending",
             "Location": "OAKVILLE",
             "Address": " 2136 &2148 Trafalgar Rd. ",
-            "# of Units": 58,
-            "# of Terminations": null,
+            "#_of_Units": 58,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

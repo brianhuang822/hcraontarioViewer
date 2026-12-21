@@ -1,26 +1,26 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Revelstoke Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 9,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Revelstoke Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "80",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "209 Pretoria Avenue",
             "TELEPHONE": "613-234-5571",
             "FAX": "613-236-6661",
             "WEBSITEURL": "www.revelstokedevelopments.com",
             "EMAIL": "service@revelstokedevelopments.com",
-            "SUMM_FREEHOLD": 9,
+            "SUMM_FREEHOLD": 8,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 9,
-            "SUMM_CC": 1,
+            "SUMM_TOTAL": 8,
+            "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -30,34 +30,46 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "1786302 Ontario Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B40859",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Revelstoke Custom Homes & Renovations Inc.",
+            "MemberOperatingName": "Revelstoke Custom Homes & Renovations Inc.",
+            "MemberVBNum": "B63003",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Revelstoke Developments Corp.",
-            "MEMBEROPERATINGNAME": "Revelstoke Developments",
-            "MEMBERVBNUM": "B23372",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Revelstoke Developments Corp.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B23372",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1786302 Ontario Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B42957",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "1786302 Ontario Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B42957",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Revelstoke Group of Companies Inc.",
-            "MEMBEROPERATINGNAME": "Revelstoke Group of Companies Inc.",
-            "MEMBERVBNUM": "B61662",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Revelstoke Group of Companies Inc.",
+            "MemberOperatingName": "Revelstoke Group of Companies Inc.",
+            "MemberVBNum": "B61662",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Revelstoke Management Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B40858",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "1786302 Ontario Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B40859",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "Revelstoke Management Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B40858",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -240,15 +252,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "The Marenger",
-            "Account Number": "B61662",
-            "Project Status": null,
+            "Condo_Project_Name": "The Marenger",
+            "Account_Number": "B61662",
+            "Project_Status": "Pending",
             "Location": "OTTAWA",
-            "Address": " 1258-1260 Marenger Street ",
-            "# of Units": 12,
-            "# of Terminations": null,
+            "Address": "1258-1260 Marenger Street",
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ]
 }

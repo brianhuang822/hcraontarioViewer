@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B32116",
+            "Account_Number": "B32116",
             "Umbrella": "The Conservatory Group",
-            "Umbrella ID": "1472",
-            "VB_NAME": "Rosedale Developments Inc.",
+            "Umbrella_ID": "1472",
+            "VB_Name": "Rosedale Developments Inc.",
             "OPERATINGNAME": "Platinum Towers",
             "CITY": "Markham",
-            "HCRA_INITIALLICENSEDATE": "2002-06-25",
+            "HCRA_INITIALLICENSEDATE": "2002-06-25 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-07-28 19:53:51.000 +0000",
-            "Expiry Date": "2024-09-02",
+            "HCRA_LICENSERENEWEDON": "2026-07-24T14:40:59.000Z",
+            "Expiry_Date": "2027-09-02 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "90 Tiverton Court",
             "TELEPHONE": "905-477-7609",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.conservatorygroup.com",
             "EMAIL": "m_papoutsis@hotmail.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 424,
+            "SUMM_TOTAL": 424,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -1092,35 +1092,36 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "PLATINUM TOWERS",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Pearl Place",
+            "Project_Status": "Completed",
+            "Location": "TORONTO",
+            "Address": "4955 Yonge Street",
+            "#_of_Units": 478,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2025-09-17 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "PLATINUM TOWERS",
+            "Project_Status": "Completed",
             "Location": "NORTH YORK",
             "Address": "18 Spring Garden Ave",
-            "# of Units": 341,
-            "# of Terminations": null,
+            "#_of_Units": 341,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2008-11-21"
+            "Last_Status_Update": "2008-11-21 00:00:00"
         },
         {
-            "Condo Project Name": "PLATINUM TOWERS",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "PLATINUM TOWERS",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 23 Hollywood Ave. ",
-            "# of Units": 342,
-            "# of Terminations": null,
+            "Address": "23 Hollywood Ave.",
+            "#_of_Units": 342,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2005-12-23"
-        },
-        {
-            "Condo Project Name": "Pearl Place",
-            "Project Status": "In Progress",
-            "Location": "TORONTO",
-            "Address": " 4917-4975 Yonge Street ",
-            "# of Units": 478,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2005-12-23 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

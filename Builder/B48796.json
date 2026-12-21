@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48796",
+            "Account_Number": "B48796",
             "Umbrella": "Andrin Group",
-            "Umbrella ID": "8435",
-            "VB_NAME": "Marianneville Stonehaven Limited",
+            "Umbrella_ID": "8435",
+            "VB_Name": "Marianneville Stonehaven Limited",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2021-01-20",
+            "HCRA_INITIALLICENSEDATE": "2021-01-20 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-12-05 22:07:25.000 +0000",
-            "Expiry Date": "2025-01-21",
+            "HCRA_LICENSERENEWEDON": "2026-01-30T17:09:02.000Z",
+            "Expiry_Date": "2027-01-21 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "2 Lesmill Road",
             "TELEPHONE": "416-733-3128",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "https://andrinhomes.com",
             "EMAIL": "amarchildon@andrinhomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -521,15 +521,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Marianne Stonehaven",
-            "Project Status": null,
+            "Condo_Project_Name": "Marianne Stonehaven",
+            "Project_Status": "Pending",
             "Location": "NEWMARKET",
             "Address": "  Bayview Avenue ",
-            "# of Units": 126,
-            "# of Terminations": null,
+            "#_of_Units": 126,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

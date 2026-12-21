@@ -1,24 +1,24 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Gable View Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 96,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Gable View Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "096",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "1100-300",
             "TELEPHONE": "905-336-8953",
             "FAX": null,
             "WEBSITEURL": "https://www.gableviewhomes.com",
             "EMAIL": "info@east97.ca",
-            "SUMM_FREEHOLD": 96,
-            "SUMM_CONDO": 0,
+            "SUMM_FREEHOLD": 0,
+            "SUMM_CONDO": 96,
             "SUMM_TOTAL": 96,
             "SUMM_CC": 1,
             "SUMM_MINOR": 0,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Cambridge Main Street Development G.P. Inc.",
-            "MEMBEROPERATINGNAME": "Gable View Homes Main Street",
-            "MEMBERVBNUM": "B47319",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Milton Thompson Road Development G. P. Inc.",
+            "MemberOperatingName": "Milton Thompson Road Development G. P. Inc.",
+            "MemberVBNum": "B60671",
+            "MemberLicenceStatus": "Licensed with Conditions",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Milton Thompson Road Development G. P. Inc.",
-            "MEMBEROPERATINGNAME": "Milton Thompson Road Development G. P. Inc.",
-            "MEMBERVBNUM": "B60671",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Cambridge Main Street Development G.P. Inc.",
+            "MemberOperatingName": "Gable View Homes Main Street",
+            "MemberVBNum": "B47319",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -90,15 +92,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "The Residence on Kennedy Circle",
-            "Account Number": "B60671",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Residence on Kennedy Circle",
+            "Account_Number": "B60671",
+            "Project_Status": "Cancelled",
             "Location": "MILTON",
-            "Address": " 1001 Kennedy Circle ",
-            "# of Units": 83,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Address": "1001 Kennedy Circle",
+            "#_of_Units": 83,
+            "#_of_Terminations": 8,
+            "HCRA_CANCELLATIONREASON": "Vendor unable to obtain satisfactory financing;Sales threshold not met",
+            "Last_Status_Update": "2023-12-29 00:00:00"
         }
     ]
 }

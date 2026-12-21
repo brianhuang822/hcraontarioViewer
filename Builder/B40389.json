@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B40389",
+            "Account_Number": "B40389",
             "Umbrella": "Valery Homes",
-            "Umbrella ID": "11690512",
-            "VB_NAME": "Valery Homes (Milton 1) Limited Partnership",
+            "Umbrella_ID": "11690512",
+            "VB_Name": "Valery Homes (Milton 1) Limited Partnership",
             "OPERATINGNAME": null,
             "CITY": "Hamilton",
-            "HCRA_INITIALLICENSEDATE": "2010-04-26",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-15 23:38:06.000 +0000",
-            "Expiry Date": "2024-08-02",
+            "HCRA_INITIALLICENSEDATE": "2010-04-26 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2026-08-02T05:00:29.000Z",
+            "Expiry_Date": "2026-08-02 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "2140 King Street East",
             "TELEPHONE": "905-547-5056",
@@ -18,13 +18,13 @@
             "WEBSITEURL": "www.valeryhomes.com",
             "EMAIL": "ron@valeryhomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 4,
-            "SUMM_CONDO": 218,
-            "SUMM_TOTAL": 222,
-            "SUMM_CC": 0,
+            "SUMM_CONDO": 135,
+            "SUMM_TOTAL": 139,
+            "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -257,45 +257,46 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Viva 2 Condominiums",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Viva 2 Condominiums",
+            "Project_Status": "Completed",
             "Location": "MILTON",
-            "Address": "  Costigan Rd. & Laurier Ave. ",
-            "# of Units": 102,
-            "# of Terminations": null,
+            "Address": "Costigan Rd. & Laurier Ave.",
+            "#_of_Units": 102,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-07-31"
+            "Last_Status_Update": "2017-07-31 00:00:00"
         },
         {
-            "Condo Project Name": "Viva 2 Condominiums",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Viva 2 Condominiums",
+            "Project_Status": "Completed",
             "Location": "MILTON",
-            "Address": "  Costigan Rd. & Laurier Ave. ",
-            "# of Units": 33,
-            "# of Terminations": null,
+            "Address": "Costigan Rd. & Laurier Ave.",
+            "#_of_Units": 33,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-07-18"
+            "Last_Status_Update": "2017-07-18 00:00:00"
         },
         {
-            "Condo Project Name": "Amnassadpr Condominiums",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Amnassadpr Condominiums",
+            "Project_Status": "Completed",
             "Location": "MILTON",
             "Address": "1419-1421 Costigan Rd.",
-            "# of Units": 150,
-            "# of Terminations": null,
+            "#_of_Units": 150,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2013-12-13"
+            "Last_Status_Update": "2013-12-13 00:00:00"
         },
         {
-            "Condo Project Name": "Viva City Towns",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Viva City Towns",
+            "Project_Status": "Completed",
             "Location": "MILTON",
             "Address": "Costigan & Laurier Ave.",
-            "# of Units": 99,
-            "# of Terminations": null,
+            "#_of_Units": 99,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2012-11-08"
+            "Last_Status_Update": "2012-11-08 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47252",
+            "Account_Number": "B47252",
             "Umbrella": "Rembrandt Homes",
-            "Umbrella ID": "8875",
-            "VB_NAME": "Rembrandt Meadowlilly Inc.",
+            "Umbrella_ID": "8875",
+            "VB_Name": "Rembrandt Meadowlilly Inc.",
             "OPERATINGNAME": null,
             "CITY": "London",
-            "HCRA_INITIALLICENSEDATE": "2018-11-13",
+            "HCRA_INITIALLICENSEDATE": "2018-11-13 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-17 01:26:56.000 +0000",
-            "Expiry Date": "2024-04-13",
+            "HCRA_LICENSERENEWEDON": "2026-09-25T21:15:50.000Z",
+            "Expiry_Date": "2027-04-13 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1560 North Routledge Park",
             "TELEPHONE": "519-657-1200",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "info@rembrandthomes.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 24,
+            "SUMM_FREEHOLD": 27,
             "SUMM_CONDO": 42,
-            "SUMM_TOTAL": 66,
+            "SUMM_TOTAL": 69,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -242,25 +242,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Eleven-Ten by Rembrandt Homes",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Eleven-Ten by Rembrandt Homes",
+            "Project_Status": "Completed",
             "Location": "LONDON",
-            "Address": " 1110 Meadowlark Ridge ",
-            "# of Units": 23,
-            "# of Terminations": null,
+            "Address": "1110 Meadowlark Ridge",
+            "#_of_Units": 23,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-10-21"
+            "Last_Status_Update": "2020-10-21 00:00:00"
         },
         {
-            "Condo Project Name": "Eleven-Ten by Rembrandt Homes",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Eleven-Ten by Rembrandt Homes",
+            "Project_Status": "Completed",
             "Location": "LONDON",
-            "Address": " 1110 Meadowlark Ridge ",
-            "# of Units": 21,
-            "# of Terminations": null,
+            "Address": "1110 Meadowlark Ridge",
+            "#_of_Units": 21,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-01-09"
+            "Last_Status_Update": "2020-01-09 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

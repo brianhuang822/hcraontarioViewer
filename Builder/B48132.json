@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48132",
+            "Account_Number": "B48132",
             "Umbrella": "Marlin Spring",
-            "Umbrella ID": "12545250",
-            "VB_NAME": "Leslie Richmond Developments Limited",
+            "Umbrella_ID": "12545250",
+            "VB_Name": "Leslie Richmond Developments Limited",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2020-06-30",
+            "HCRA_INITIALLICENSEDATE": "2020-06-30 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-26 16:00:28.000 +0000",
-            "Expiry Date": "2024-07-01",
+            "HCRA_LICENSERENEWEDON": "2026-09-08T18:48:02.000Z",
+            "Expiry_Date": "2027-07-01 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
-            "ADDRESS": "2 St. Clair Avenue West",
+            "ADDRESS": "2300 Yonge Street",
             "TELEPHONE": "416-619-3550",
             "FAX": null,
-            "WEBSITEURL": " ",
-            "EMAIL": "ngriffiths@marlinspring.com",
-            "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
-            "TAB": null,
-            "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "WEBSITEURL": null,
+            "EMAIL": "cgoncalves@marlinspring.com",
+            "ACCOUNTNUMBER": "B48132",
+            "Total_Outstanding_Amount": 0,
+            "TAB": 0,
+            "BREACH": 0,
+            "SUMM_FREEHOLD": 318,
+            "SUMM_CONDO": 27,
+            "SUMM_TOTAL": 345,
+            "SUMM_CC": 15,
+            "SUMM_MINOR": 2,
+            "SUMM_MINOR_AMT": 3396.06,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 3396.06
         }
     ],
     "builderPDOs": [
@@ -330,35 +330,36 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Ivylea Townhomes",
-            "Project Status": null,
+            "Condo_Project_Name": "Ivylea Townhomes",
+            "Project_Status": "Pending",
             "Location": "RICHMOND HILL",
             "Address": " 19th Avenue And Leslie Street ",
-            "# of Units": 173,
-            "# of Terminations": null,
+            "#_of_Units": 173,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "Ivylea Towns",
-            "Project Status": null,
+            "Condo_Project_Name": "Ivylea Towns",
+            "Project_Status": "Pending",
             "Location": "RICHMOND HILL",
             "Address": " 19th Avenue And Leslie Street ",
-            "# of Units": 151,
-            "# of Terminations": null,
+            "#_of_Units": 151,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "Ivylea Phase 3",
-            "Project Status": null,
+            "Condo_Project_Name": "Ivylea Phase 4",
+            "Project_Status": "Pending",
             "Location": "RICHMOND HILL",
-            "Address": "   ",
-            "# of Units": 30,
-            "# of Terminations": null,
+            "Address": "19th Avenue and Leslie Street",
+            "#_of_Units": 26,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

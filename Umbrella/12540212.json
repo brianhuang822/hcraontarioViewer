@@ -1,87 +1,96 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Hillsview Building",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 23,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 268722.35,
+            "UmbrellaName": "Hillsview Building",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 5,
+            "TotalUnits": "1754",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "404666.90",
             "ADDRESS": "445 Edgeley Boulevard",
             "TELEPHONE": "905-660-2789",
             "FAX": null,
             "WEBSITEURL": " ",
             "EMAIL": "paul@cvdgroup.ca",
-            "SUMM_FREEHOLD": 2,
-            "SUMM_CONDO": 21,
-            "SUMM_TOTAL": 23,
-            "SUMM_CC": 0,
+            "SUMM_FREEHOLD": 17,
+            "SUMM_CONDO": 54,
+            "SUMM_TOTAL": 71,
+            "SUMM_CC": 5,
             "SUMM_MINOR": 2,
             "SUMM_MINOR_AMT": 71417.2,
             "SUMM_MAJOR": 1,
-            "SUMM_MAJOR_AMT": 197305.15,
-            "SUMM_TOTAL_CLAIMS": 268722.35
+            "SUMM_MAJOR_AMT": 333249.7,
+            "SUMM_TOTAL_CLAIMS": 404666.9
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "CVD Royal York Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46369",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Castle Valley Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B44020",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "CVD Snowbridge Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46371",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Hillsview Building Corporation",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B42247",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "CVD Hillside Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46440",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "CVD Snowbridge Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46371",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Hillsview Building Corporation",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B42247",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "CVD Hillside Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46440",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Paul Gabriele",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B37167",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Autumn Ridge Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B38408",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Autumn Ridge Homes Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B38408",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Paul Gabriele",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B37167",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "CVD Exeter Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47893",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Manosega Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B60276",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Manosega Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B60276",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "CVD Exeter Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47893",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Castle Valley Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B44020",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "CVD Royal York Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46369",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -198,37 +207,37 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Hillside Semi Towns",
-            "Account Number": "B60276",
-            "Project Status": "In Progress",
-            "Location": "BLUE MOUNTAINS",
-            "Address": "   ",
-            "# of Units": 28,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Blue Mountain Towns",
-            "Account Number": "B46440",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Blue Mountain Towns",
+            "Account_Number": "B46440",
+            "Project_Status": "Completed",
             "Location": "COLLINGWOOD",
-            "Address": " 1-18 Crosswinds Boulevard, ",
-            "# of Units": 18,
-            "# of Terminations": null,
+            "Address": "1-18 Crosswinds Boulevard,",
+            "#_of_Units": 18,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2023-01-13"
+            "Last_Status_Update": "2023-01-13 00:00:00"
         },
         {
-            "Condo Project Name": "Hillside Semi Towns",
-            "Account Number": "B60276",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Hillside Semi Towns",
+            "Account_Number": "B60276",
+            "Project_Status": "In Progress",
             "Location": "BLUE MOUNTAINS",
-            "Address": "   ",
-            "# of Units": 32,
-            "# of Terminations": null,
+            "Address": "190 Crosswinds Boulevard",
+            "#_of_Units": 32,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Hillside Semi Towns",
+            "Account_Number": "B60276",
+            "Project_Status": "In Progress",
+            "Location": "BLUE MOUNTAINS",
+            "Address": "190 Crosswinds Boulevard",
+            "#_of_Units": 28,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

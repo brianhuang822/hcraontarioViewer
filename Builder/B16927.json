@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B16927",
+            "Account_Number": "B16927",
             "Umbrella": "Great West Developments",
-            "Umbrella ID": "1488",
-            "VB_NAME": "Calexico Holdings Inc.",
+            "Umbrella_ID": "1488",
+            "VB_Name": "Calexico Holdings Inc.",
             "OPERATINGNAME": null,
             "CITY": "Markham",
-            "HCRA_INITIALLICENSEDATE": "1989-01-31",
+            "HCRA_INITIALLICENSEDATE": "1989-01-31 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-12 16:07:08.000 +0000",
-            "Expiry Date": "2024-05-02",
+            "HCRA_LICENSERENEWEDON": "2026-06-19T16:42:31.000Z",
+            "Expiry_Date": "2027-05-02 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "200 Cachet Woods Court",
             "TELEPHONE": "905-887-5859",
@@ -18,12 +18,12 @@
             "WEBSITEURL": null,
             "EMAIL": "castlerockservice@gmail.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 542,
+            "SUMM_FREEHOLD": 520,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 542,
+            "SUMM_TOTAL": 520,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -125,25 +125,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Fair Tree on the Pond",
-            "Project Status": null,
-            "Location": "MARKHAM",
-            "Address": "  Denison Street & Kirkham Drive ",
-            "# of Units": 131,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Fair Tree on the Forest",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Fair Tree on the Forest",
+            "Project_Status": "In Progress",
             "Location": "MARKHAM",
             "Address": "   ",
-            "# of Units": 59,
-            "# of Terminations": null,
+            "#_of_Units": 59,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Fair Tree on the Pond",
+            "Project_Status": "Pending",
+            "Location": "MARKHAM",
+            "Address": "  Denison Street & Kirkham Drive ",
+            "#_of_Units": 131,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,17 +1,17 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Azul",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": 2455509.52,
-            "OUTSTANDINGAMTTAB": 0,
-            "BREACH": 2455509.52,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 0,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 4494123.21,
+            "UmbrellaName": "Azul",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": 3298014.38,
+            "OutstandingAmtTab": 27093.92,
+            "Breach": 3270920.46,
+            "LowRise": null,
+            "ChargeableConciliation": 2,
+            "TotalUnits": "00",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "4314977.84",
             "ADDRESS": "1 Balmoral Ave.",
             "TELEPHONE": "4168223593",
             "FAX": "4169244073",
@@ -20,26 +20,28 @@
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 0,
             "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 21,
-            "SUMM_MINOR_AMT": 4419197.75,
-            "SUMM_MAJOR": 1,
-            "SUMM_MAJOR_AMT": 74925.46,
-            "SUMM_TOTAL_CLAIMS": 4494123.21
+            "SUMM_CC": 2,
+            "SUMM_MINOR": 17,
+            "SUMM_MINOR_AMT": 4240216.1,
+            "SUMM_MAJOR": 2,
+            "SUMM_MAJOR_AMT": 74761.74,
+            "SUMM_TOTAL_CLAIMS": 4314977.84
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "2122157 Ontario Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B38694",
-            "MEMBERLICENCESTATUS": "Refused"
+            "MemberName": "2122157 Ontario Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B38694",
+            "MemberLicenceStatus": "Refused",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2122157 Ontario Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41976",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "2122157 Ontario Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41976",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -178,15 +180,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Azul",
-            "Account Number": "B38694",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Azul",
+            "Account_Number": "B38694",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": " 1636 Dundas St. W. ",
-            "# of Units": 28,
-            "# of Terminations": null,
+            "#_of_Units": 28,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2012-07-25"
+            "Last_Status_Update": "2012-07-25 00:00:00"
         }
     ]
 }

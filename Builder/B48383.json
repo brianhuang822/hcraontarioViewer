@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48383",
+            "Account_Number": "B48383",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "1928393 Ontario Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "1928393 Ontario Inc.",
             "OPERATINGNAME": null,
             "CITY": "Waterloo",
-            "HCRA_INITIALLICENSEDATE": "2021-01-20",
+            "HCRA_INITIALLICENSEDATE": "2021-01-20 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-12-22 13:02:06.000 +0000",
-            "Expiry Date": "2025-01-21",
+            "HCRA_LICENSERENEWEDON": "2026-11-25T16:35:44.000Z",
+            "Expiry_Date": "2028-01-21 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "139 Dunbar Road South",
             "TELEPHONE": "519-572-0980",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.fivepoint.ca",
             "EMAIL": "eolsen@fivepoint.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -72,15 +72,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Five Point",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Five Point",
+            "Project_Status": "In Progress",
             "Location": "KITCHENER",
-            "Address": " 197 Frederick St. ",
-            "# of Units": 134,
-            "# of Terminations": null,
+            "Address": "197 Frederick St.",
+            "#_of_Units": 134,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

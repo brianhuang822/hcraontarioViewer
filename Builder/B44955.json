@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44955",
+            "Account_Number": "B44955",
             "Umbrella": "Impressions Group",
-            "Umbrella ID": "12553179",
-            "VB_NAME": "Impression Design Builders Inc.",
+            "Umbrella_ID": "12553179",
+            "VB_Name": "Impression Design Builders Inc.",
             "OPERATINGNAME": null,
             "CITY": "Markham",
-            "HCRA_INITIALLICENSEDATE": "2016-05-25",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-20 13:18:39.000 +0000",
-            "Expiry Date": "2024-05-26",
+            "HCRA_INITIALLICENSEDATE": "2016-05-25 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2024-05-26T05:00:20.000Z",
+            "Expiry_Date": "2024-05-26 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "7030 Woodbine Ave, Unit 102",
             "TELEPHONE": "905-477-3330",
@@ -18,11 +18,11 @@
             "WEBSITEURL": "www.theimpressionsgroup.ca",
             "EMAIL": "info@theimpressionsgroup.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 10,
-            "SUMM_CONDO": 0,
+            "SUMM_FREEHOLD": 2,
+            "SUMM_CONDO": 8,
             "SUMM_TOTAL": 10,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
@@ -113,15 +113,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Brownstones",
-            "Project Status": null,
+            "Condo_Project_Name": "The Brownstones",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": "220 McRae Dr.",
-            "# of Units": 8,
-            "# of Terminations": null,
+            "Address": "McRae Dr/  Sutherland Drive",
+            "#_of_Units": 8,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2023-11-28 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

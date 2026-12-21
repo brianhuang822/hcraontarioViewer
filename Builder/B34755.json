@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B34755",
+            "Account_Number": "B34755",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Habitat for Humanity of Northumberland",
+            "Umbrella_ID": null,
+            "VB_Name": "Habitat for Humanity of Northumberland",
             "OPERATINGNAME": "Habitat for Humanity Northumberland",
             "CITY": "Cobourg",
-            "HCRA_INITIALLICENSEDATE": "2004-07-16",
+            "HCRA_INITIALLICENSEDATE": "2004-07-16 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-11-23 12:15:17.000 +0000",
-            "Expiry Date": "2023-07-17",
-            "RENL_IN_PROCESS_FLAG": "Y",
+            "HCRA_LICENSERENEWEDON": "2026-12-15T19:11:55.000Z",
+            "Expiry_Date": "2027-07-17 00:00:00",
+            "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "764 Division Street",
             "TELEPHONE": "289-252-0999",
             "FAX": "289-252-2211",
             "WEBSITEURL": "www.habitatnorthumberland.ca",
-            "EMAIL": "info@habitatnorthumberland.ca",
+            "EMAIL": "cborowec@habitatnorthumberland.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 10,
-            "SUMM_CONDO": 2,
-            "SUMM_TOTAL": 12,
+            "SUMM_CONDO": 9,
+            "SUMM_TOTAL": 19,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -156,25 +156,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "22 University Ave.",
-            "Project Status": "Completed",
-            "Location": "COBOURG",
-            "Address": " 22 University Ave. ",
-            "# of Units": 2,
-            "# of Terminations": null,
+            "Condo_Project_Name": "Baltimore Project",
+            "Project_Status": "Completed",
+            "Location": "BALTIMORE",
+            "Address": "4751 County Road",
+            "#_of_Units": 7,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-12-06"
+            "Last_Status_Update": "2026-05-05 00:00:00"
         },
         {
-            "Condo Project Name": "Baltimore Project",
-            "Project Status": "In Progress",
-            "Location": "BALTIMORE",
-            "Address": " 4751 Highway 45 ",
-            "# of Units": 7,
-            "# of Terminations": null,
+            "Condo_Project_Name": "22 University Ave.",
+            "Project_Status": "Completed",
+            "Location": "COBOURG",
+            "Address": " 22 University Ave. ",
+            "#_of_Units": 2,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2021-12-06 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,17 +1,17 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Dali Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 0,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Dali Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "00",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "117 Lyndhurst Avenue",
             "TELEPHONE": "416-409-2991",
             "FAX": "416-646-0984",
@@ -30,30 +30,32 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Dali Homes Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B39597",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Dali Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B27182",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Dali Homes Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B27182",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Dali Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B39597",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "PRINCE EDWARD CONDOMINIUM RESIDENCES",
-            "Account Number": "B27182",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "PRINCE EDWARD CONDOMINIUM RESIDENCES",
+            "Account_Number": "B27182",
+            "Project_Status": "Completed",
             "Location": "ETOBICOKE",
             "Address": " 4196 Dundas St. W. ",
-            "# of Units": 74,
-            "# of Terminations": null,
+            "#_of_Units": 74,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2007-02-13"
+            "Last_Status_Update": "2007-02-13 00:00:00"
         }
     ]
 }

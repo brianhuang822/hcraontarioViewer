@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60798",
+            "Account_Number": "B60798",
             "Umbrella": "Red Pine Canopy",
-            "Umbrella ID": "500001919",
-            "VB_NAME": "Bronte Lakeside Ltd.",
+            "Umbrella_ID": "500001919",
+            "VB_Name": "Bronte Lakeside Ltd.",
             "OPERATINGNAME": "Bronte Lakeside Ltd",
             "CITY": "Burlington",
-            "HCRA_INITIALLICENSEDATE": "2022-02-14",
+            "HCRA_INITIALLICENSEDATE": "2022-02-14 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2024-01-10 19:48:44.000 +0000",
-            "Expiry Date": "2025-02-15",
+            "HCRA_LICENSERENEWEDON": "2025-01-13T16:11:00.000Z",
+            "Expiry_Date": "2026-02-15 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "3190 Harvester Road",
             "TELEPHONE": "416-898-9182",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "http://www.aucorp.ca",
             "EMAIL": "nawar@ddcapital.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -126,15 +126,37 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Residences at Bronte Lakeside",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Residences at Bronte Lakeside",
+            "Project_Status": "In Progress",
             "Location": "OAKVILLE",
-            "Address": " 2432 Lakeshore Road West ",
-            "# of Units": 196,
-            "# of Terminations": null,
+            "Address": "85 Bronte,",
+            "#_of_Units": 196,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": [],
+    "builderInsolvency": [
+        {
+            "ACCOUNT": "Bronte Lakeside Ltd.",
+            "LICENSE_NUMBER": "B60798",
+            "LICENSE_STATUS": "Licensed",
+            "OBD_BANNER_POSTED": "Yes",
+            "DOCUMENT_NAME": "",
+            "DOC_SHAREPOINT_URL": "https://hcraontario.sharepoint.com/:b:/s/CRMProdPublic/IQBcqdUbAGiSSa5J9Z54qAppAfPrFAVfftebwfOCjF1bXSE",
+            "CRM_FLAG_ADDED": "Yes",
+            "RELATED_ENTITIES": "Yes",
+            "INSOLVENCY_PROCEEDING_TYPE": "Receivership",
+            "INSOLVENCY_FIRM": "Albert Gelman",
+            "PROJECT_NAMES": null,
+            "INSPECTION_OPENED": "Yes",
+            "DECISION_DATE": "2025-12-02",
+            "DATE_HCRA_INFORMED": "2025-12-11",
+            "INSOLVENCY_POSTED_DATE": null,
+            "INSOLVENCY_DISSOLVED_DATE": null,
+            "OBD_INTEGRATION_FIELD": "{\"Account\":\"Bronte Lakeside Ltd.\",\"licenceNumber\":\"B60798\",\"obdBannerPosted\":\"Yes\",\"DocumentName\":\"\",\"documentSharepointUrl\":\"https://hcraontario.sharepoint.com/:b:/s/CRMProdPublic/IQBcqdUbAGiSSa5J9Z54qAppAfPrFAVfftebwfOCjF1bXSE\"}"
+        }
+    ]
 }

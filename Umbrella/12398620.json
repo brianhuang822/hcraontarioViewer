@@ -1,69 +1,75 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Allegra Construction",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": 1638.76,
-            "OUTSTANDINGAMTTAB": 0,
-            "BREACH": 1638.76,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 10,
-            "TOTALUNITS": 6,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 30420.92,
+            "UmbrellaName": "Allegra Construction",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": 230030,
+            "OutstandingAmtTab": 0,
+            "Breach": 230030,
+            "LowRise": null,
+            "ChargeableConciliation": 5,
+            "TotalUnits": "03",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "232105.53",
             "ADDRESS": "42 Dufflaw Road",
             "TELEPHONE": "416-931-1800",
             "FAX": "416-781-6640",
             "WEBSITEURL": null,
             "EMAIL": "david@allegrahomes.com",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 6,
-            "SUMM_TOTAL": 6,
-            "SUMM_CC": 10,
+            "SUMM_CONDO": 3,
+            "SUMM_TOTAL": 3,
+            "SUMM_CC": 5,
             "SUMM_MINOR": 2,
-            "SUMM_MINOR_AMT": 13111.79,
+            "SUMM_MINOR_AMT": 200000,
             "SUMM_MAJOR": 1,
-            "SUMM_MAJOR_AMT": 17309.13,
-            "SUMM_TOTAL_CLAIMS": 30420.92
+            "SUMM_MAJOR_AMT": 32105.53,
+            "SUMM_TOTAL_CLAIMS": 232105.53
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Allegra Homes Sheppard Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41349",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "1 Blue Goose Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48441",
+            "MemberLicenceStatus": "Revoked",
+            "RegulatoryAction": "LICENSE REVOKED"
         },
         {
-            "MEMBERNAME": "Allegra Icon Homes Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B33024",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Allegra Icon Homes (Mississauga) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B36063",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Allegra Homes In Milton Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B40204",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Allegra Icon Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B33024",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Allegra Homes (Milton) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B38452",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Allegra Homes Sheppard Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41349",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1 Blue Goose Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48441",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Allegra Homes (Milton) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B38452",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Allegra Icon Homes (Mississauga) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B36063",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Allegra Homes In Milton Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B40204",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -202,26 +208,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "West Six Urban Towns",
-            "Account Number": "B48441",
-            "Project Status": null,
-            "Location": "TORONTO",
-            "Address": "  1 Blue Goose St. And Manchester St ",
-            "# of Units": 12,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "724 Sheppard West",
-            "Account Number": "B41349",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "724 Sheppard West",
+            "Account_Number": "B41349",
+            "Project_Status": "Completed",
             "Location": "NORTH YORK",
             "Address": "724 Sheppard Ave. W.",
-            "# of Units": 22,
-            "# of Terminations": null,
+            "#_of_Units": 22,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2014-01-08"
+            "Last_Status_Update": "2014-01-08 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "West Six Urban Towns",
+            "Account_Number": "B48441",
+            "Project_Status": "Pending",
+            "Location": "TORONTO",
+            "Address": "1 Blue Goose St. And Manchester St",
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

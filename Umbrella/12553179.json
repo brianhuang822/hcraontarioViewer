@@ -1,24 +1,24 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Impressions Group",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 10,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Impressions Group",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "28",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "306 Town Centre Boulevard",
             "TELEPHONE": "905-477-3330",
             "FAX": "905-707-0008",
             "WEBSITEURL": "BerkinDev.com",
             "EMAIL": "newryshao@theimpressionsgroup.ca",
-            "SUMM_FREEHOLD": 10,
-            "SUMM_CONDO": 0,
+            "SUMM_FREEHOLD": 2,
+            "SUMM_CONDO": 8,
             "SUMM_TOTAL": 10,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
@@ -30,34 +30,46 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "2753129 Ontario Inc",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48560",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "2753129 Ontario Inc",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48560",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Impression Design Builders Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B44955",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Impression Design Builders Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B44955",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Berkin Development Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48561",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "1000168742 Ontario Inc.",
+            "MemberOperatingName": "1000168742 Ontario Inc.",
+            "MemberVBNum": "B61276",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2764143 Ontario Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B60143",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "14228626 Canada Inc.",
+            "MemberOperatingName": "14228626 Canada Inc.",
+            "MemberVBNum": "B63295",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1000168742 Ontario Inc.",
-            "MEMBEROPERATINGNAME": "1000168742 Ontario Inc.",
-            "MEMBERVBNUM": "B61276",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Berkin Development Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48561",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "2764143 Ontario Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B60143",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -130,37 +142,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Je Vila",
-            "Account Number": "B60143",
-            "Project Status": "In Progress",
-            "Location": "PICKERING",
-            "Address": " 2620 Brock Rd. ",
-            "# of Units": 30,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "The Brownstones",
-            "Account Number": "B44955",
-            "Project Status": null,
+            "Condo_Project_Name": "The Brownstones",
+            "Account_Number": "B44955",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": "220 McRae Dr.",
-            "# of Units": 8,
-            "# of Terminations": null,
+            "Address": "McRae Dr/  Sutherland Drive",
+            "#_of_Units": 8,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2023-11-28 00:00:00"
         },
         {
-            "Condo Project Name": "One Place Gardens",
-            "Account Number": "B48560",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "One Place Gardens",
+            "Account_Number": "B48560",
+            "Project_Status": "In Progress",
             "Location": "MARKHAM",
-            "Address": " 168 Old Kennedy Rd. ",
-            "# of Units": 64,
-            "# of Terminations": null,
+            "Address": "1 Comely Way",
+            "#_of_Units": 64,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ]
 }

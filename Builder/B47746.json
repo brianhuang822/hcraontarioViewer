@@ -1,30 +1,30 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47746",
+            "Account_Number": "B47746",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Blackdoor DC (The Rhodes) Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Blackdoor DC (The Rhodes) Inc.",
             "OPERATINGNAME": null,
-            "CITY": "Richmond Hill",
-            "HCRA_INITIALLICENSEDATE": "2020-05-27",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-25 20:30:20.000 +0000",
-            "Expiry Date": "2024-05-28",
+            "CITY": "North York",
+            "HCRA_INITIALLICENSEDATE": "2020-05-27 00:00:00",
+            "LICENCE_STATUS": "Licensed with Conditions",
+            "HCRA_LICENSERENEWEDON": "2026-07-23T15:00:13.000Z",
+            "Expiry_Date": "2027-05-28 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
-            "ADDRESS": "170 West Beaver Creek Road",
+            "ADDRESS": "75 Sheffield Street",
             "TELEPHONE": "647-272-2729",
             "FAX": null,
             "WEBSITEURL": " ",
-            "EMAIL": "raisa@blackdoordc.com",
+            "EMAIL": "raisa@blackdoor.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
+            "SUMM_CONDO": 15,
+            "SUMM_TOTAL": 15,
+            "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -79,15 +79,21 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Rhodes",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Rhodes",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 2010 Bathurst St. ",
-            "# of Units": 25,
-            "# of Terminations": null,
+            "Address": "2010 Bathurst St.",
+            "#_of_Units": 25,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2025-03-21 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [
+        {
+            "HCRA_DESCRIPTION": "1.\tBlackdoor DC (The Rhodes) Inc. (B47746) shall not act as a vendor or builder of any homes except the following homes located at The Rhodes Project, 2010 Bathurst St., Toronto, Ontario:\na.\tUnit 1B\nb.\tUnit 1C\nc.\tUnit 2B\nd.\tUnit 2F\ne.\tUnit 3B\nf.\tUnit 3D\ng.\tUnit 5B\nh.\tUnit 6B\ni.\tUnit 7A\nj.\tUnit 8A\n\n2. For greater clarity, Blackdoor DC (The Rhodes) Inc. shall not act as a vendor or builder of any homes EXCEPT those homes identified in condition #1.\n\n3. Within 10 days of signing an Agreement of Purchase and Sale for the final unit identified in condition #1 to be sold, Blackdoor DC (The Rhodes) Inc. (B47746) shall notify the Registrar of the closing date in writing to info@hcraontario.ca.",
+            "HCRA_EFFECTIVEDATE": "2025-02-26T18:00:00.000Z"
+        }
+    ],
+    "builderNOPs": []
 }

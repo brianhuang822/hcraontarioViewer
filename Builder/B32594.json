@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B32594",
+            "Account_Number": "B32594",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Walden Lands Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Walden Lands Inc.",
             "OPERATINGNAME": null,
             "CITY": "Sudbury",
-            "HCRA_INITIALLICENSEDATE": "2002-08-30",
+            "HCRA_INITIALLICENSEDATE": "2002-08-30 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-10-03 16:55:36.000 +0000",
-            "Expiry Date": "2024-08-31",
+            "HCRA_LICENSERENEWEDON": "2026-11-10T20:59:31.000Z",
+            "Expiry_Date": "2027-08-31 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "598 Falconbridge Road",
             "TELEPHONE": "705-222-9876",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.waldenlandsinc.ca",
             "EMAIL": "gerry@waldenlandsinc.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 57,
+            "SUMM_FREEHOLD": 50,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 57,
+            "SUMM_TOTAL": 50,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -65,15 +65,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Bayside Townhomes - Phase 1",
-            "Project Status": null,
+            "Condo_Project_Name": "Bayside Townhomes - Phase 1",
+            "Project_Status": "Pending",
             "Location": "AZILDA",
             "Address": "2512 Parkview Dr.",
-            "# of Units": 12,
-            "# of Terminations": null,
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

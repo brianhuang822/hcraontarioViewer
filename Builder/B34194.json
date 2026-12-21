@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B34194",
+            "Account_Number": "B34194",
             "Umbrella": "J&S Associates Construction",
-            "Umbrella ID": "11992068",
-            "VB_NAME": "1144317 Ontario Limited",
-            "OPERATINGNAME": "J & S Associates Construction",
+            "Umbrella_ID": "11992068",
+            "VB_Name": "1144317 Ontario Limited",
+            "OPERATINGNAME": null,
             "CITY": "Scarborough",
-            "HCRA_INITIALLICENSEDATE": "2004-02-24",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-03-20 18:52:17.000 +0000",
-            "Expiry Date": "2024-02-25",
+            "HCRA_INITIALLICENSEDATE": "2004-02-24 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2026-02-25T06:00:27.000Z",
+            "Expiry_Date": "2026-02-25 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "28 Meadowvale Road",
             "TELEPHONE": "647-965-3764",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "sammizzi@live.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_FREEHOLD": 1,
+            "SUMM_CONDO": 6,
+            "SUMM_TOTAL": 7,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -91,15 +91,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "None",
-            "Project Status": null,
+            "Condo_Project_Name": "None",
+            "Project_Status": "Pending",
             "Location": "PICKERING",
             "Address": "1741 Fairport Rd.",
-            "# of Units": 9,
-            "# of Terminations": null,
+            "#_of_Units": 9,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

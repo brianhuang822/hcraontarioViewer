@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B45821",
-            "Umbrella": "Bax Vintage Homes",
-            "Umbrella ID": "12478484",
-            "VB_NAME": "Frontier Developments Quinte Inc.",
+            "Account_Number": "B45821",
+            "Umbrella": null,
+            "Umbrella_ID": null,
+            "VB_Name": "Frontier Developments Quinte Inc.",
             "OPERATINGNAME": "Frontier Homes Quinte",
             "CITY": "Foxboro",
-            "HCRA_INITIALLICENSEDATE": "2017-02-28",
+            "HCRA_INITIALLICENSEDATE": "2017-02-28 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2024-01-14 22:01:12.000 +0000",
-            "Expiry Date": "2025-03-01",
+            "HCRA_LICENSERENEWEDON": "2026-01-27T16:26:06.000Z",
+            "Expiry_Date": "2027-03-01 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "70J Mudcat Road",
             "TELEPHONE": "613-921-9939",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.frontierquinte.ca",
             "EMAIL": "brad@frontierquinte.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 27,
+            "SUMM_FREEHOLD": 39,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 27,
+            "SUMM_TOTAL": 39,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -153,15 +153,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Stonewood Estates",
-            "Project Status": null,
+            "Condo_Project_Name": "Stonewood Estates",
+            "Project_Status": "Pending",
             "Location": "FOXBORO",
             "Address": " 70 Mudcat Rd. ",
-            "# of Units": 8,
-            "# of Terminations": null,
+            "#_of_Units": 8,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

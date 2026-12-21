@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B42037",
+            "Account_Number": "B42037",
             "Umbrella": "The Conservatory Group",
-            "Umbrella ID": "1472",
-            "VB_NAME": "B-Major Homes (Ontario) Inc.",
+            "Umbrella_ID": "1472",
+            "VB_Name": "B-Major Homes (Ontario) Inc.",
             "OPERATINGNAME": null,
             "CITY": "Markham",
-            "HCRA_INITIALLICENSEDATE": "2012-05-29",
+            "HCRA_INITIALLICENSEDATE": "2012-05-29 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-07-28 16:45:49.000 +0000",
-            "Expiry Date": "2024-09-02",
+            "HCRA_LICENSERENEWEDON": "2026-07-24T14:51:54.000Z",
+            "Expiry_Date": "2027-09-02 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "90 Tiverton Court",
             "TELEPHONE": "905-477-7609",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.conservatorygroup.com",
             "EMAIL": "m_papoutsis@hotmail.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 260,
-            "SUMM_TOTAL": 260,
+            "SUMM_CONDO": 767,
+            "SUMM_TOTAL": 767,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -1092,25 +1092,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Cove",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Water's Edge",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 39 Annie Craig Drive ",
-            "# of Units": 281,
-            "# of Terminations": null,
+            "Address": "38 Annie Craig Dr.",
+            "#_of_Units": 602,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-02-10"
+            "Last_Status_Update": "2026-06-25 00:00:00"
         },
         {
-            "Condo Project Name": "Water's Edge",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Cove",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 38 Annie Craig Dr. ",
-            "# of Units": 602,
-            "# of Terminations": null,
+            "Address": "39 Annie Craig Drive",
+            "#_of_Units": 281,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2021-02-10 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

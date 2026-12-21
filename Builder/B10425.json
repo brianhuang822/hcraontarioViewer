@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B10425",
+            "Account_Number": "B10425",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Applevale Properties Limited",
+            "Umbrella_ID": null,
+            "VB_Name": "Applevale Properties Limited",
             "OPERATINGNAME": null,
             "CITY": "Collingwood",
-            "HCRA_INITIALLICENSEDATE": "1986-07-03",
+            "HCRA_INITIALLICENSEDATE": "1986-07-03 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2021-09-03 04:00:53.000 +0000",
-            "Expiry Date": "2022-09-04",
-            "RENL_IN_PROCESS_FLAG": "Y",
+            "HCRA_LICENSERENEWEDON": "2021-09-03T04:00:53.000Z",
+            "Expiry_Date": "2022-09-04 00:00:00",
+            "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "108 Bartlett Boulevard",
             "TELEPHONE": "705-445-7718",
             "FAX": "705-445-5912",
             "WEBSITEURL": " ",
             "EMAIL": "applevale@rogers.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 16,
+            "SUMM_FREEHOLD": 12,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 16,
+            "SUMM_TOTAL": 12,
             "SUMM_CC": 1,
             "SUMM_MINOR": 1,
             "SUMM_MINOR_AMT": 452.66,
@@ -100,35 +100,36 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "BIRCHWOOD 2",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "BIRCHWOOD 2",
+            "Project_Status": "Completed",
             "Location": "MEAFORD",
             "Address": "Albert St",
-            "# of Units": 18,
-            "# of Terminations": null,
+            "#_of_Units": 18,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2004-06-29"
+            "Last_Status_Update": "2004-06-29 00:00:00"
         },
         {
-            "Condo Project Name": null,
-            "Project Status": "Completed",
+            "Condo_Project_Name": null,
+            "Project_Status": "Completed",
             "Location": "COLLINGWOOD",
             "Address": "140 Albert St.",
-            "# of Units": 15,
-            "# of Terminations": null,
+            "#_of_Units": 15,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1987-07-23"
+            "Last_Status_Update": "1987-07-23 00:00:00"
         },
         {
-            "Condo Project Name": null,
-            "Project Status": "In Progress",
+            "Condo_Project_Name": null,
+            "Project_Status": "In Progress",
             "Location": "COLLINGWOOD",
             "Address": "155 High St.",
-            "# of Units": 9,
-            "# of Terminations": null,
+            "#_of_Units": 9,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

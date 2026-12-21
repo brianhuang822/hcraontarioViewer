@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B61313",
+            "Account_Number": "B61313",
             "Umbrella": "Forest Hill Homes",
-            "Umbrella ID": "11658980",
-            "VB_NAME": "Forest Hill Homes (Cornell Towns) Ltd.",
+            "Umbrella_ID": "11658980",
+            "VB_Name": "Forest Hill Homes (Cornell Towns) Ltd.",
             "OPERATINGNAME": "Forest Hill Homes (Cornell Towns) Ltd.",
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2022-05-06",
+            "HCRA_INITIALLICENSEDATE": "2022-05-06 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-18 20:37:35.000 +0000",
-            "Expiry Date": "2024-05-07",
+            "HCRA_LICENSERENEWEDON": "2026-03-09T21:15:13.000Z",
+            "Expiry_Date": "2027-05-07 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "2700 Dufferin Street",
             "TELEPHONE": "416-787-0256",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "https://www.statebuildinggroup.com",
             "EMAIL": "GENERAL@STATEBUILD.COM",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": null,
-            "SUMM_CONDO": null,
-            "SUMM_TOTAL": null,
-            "SUMM_CC": null,
-            "SUMM_MINOR": null,
-            "SUMM_MINOR_AMT": null,
-            "SUMM_MAJOR": null,
-            "SUMM_MAJOR_AMT": null,
-            "SUMM_TOTAL_CLAIMS": null
+            "SUMM_FREEHOLD": 0,
+            "SUMM_CONDO": 30,
+            "SUMM_TOTAL": 30,
+            "SUMM_CC": 0,
+            "SUMM_MINOR": 0,
+            "SUMM_MINOR_AMT": 0,
+            "SUMM_MAJOR": 0,
+            "SUMM_MAJOR_AMT": 0,
+            "SUMM_TOTAL_CLAIMS": 0
         }
     ],
     "builderPDOs": [
@@ -331,17 +331,7 @@
             "MEMBERLICENCESTATUS": "Licensed"
         }
     ],
-    "builderCondoProjects": [
-        {
-            "Condo Project Name": "Terrace Park Towns",
-            "Project Status": "In Progress",
-            "Location": "MARKHAM",
-            "Address": "   ",
-            "# of Units": 60,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
-        }
-    ],
-    "builderConditions": []
+    "builderCondoProjects": [],
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,26 +1,26 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47586",
+            "Account_Number": "B47586",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "820 Gardiners Road Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "820 Gardiners Road Inc.",
             "OPERATINGNAME": null,
             "CITY": "Kingston",
-            "HCRA_INITIALLICENSEDATE": "2019-05-03",
+            "HCRA_INITIALLICENSEDATE": "2019-05-03 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-13 15:58:44.000 +0000",
-            "Expiry Date": "2024-05-04",
+            "HCRA_LICENSERENEWEDON": "2026-08-20T15:46:56.000Z",
+            "Expiry_Date": "2027-05-04 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "692 McKay Street",
             "TELEPHONE": "613-876-8076",
             "FAX": null,
             "WEBSITEURL": "http://www.frontenaccondos.com",
             "EMAIL": "jay@patrygroup.com",
-            "ACCOUNTNUMBER": "B47586",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 99,
             "SUMM_TOTAL": 99,
@@ -72,25 +72,36 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "District",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "501 Frontenac",
+            "Project_Status": "Completed",
             "Location": "KINGSTON",
-            "Address": " 820/830 Gardiners Road ",
-            "# of Units": 303,
-            "# of Terminations": null,
+            "Address": "501 Frontenac St.",
+            "#_of_Units": 99,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2021-02-22 00:00:00"
         },
         {
-            "Condo Project Name": "501 Frontenac",
-            "Project Status": "Completed",
-            "Location": "KINGSTON",
-            "Address": " 501 Frontenac St. ",
-            "# of Units": 99,
-            "# of Terminations": null,
+            "Condo_Project_Name": "The William",
+            "Project_Status": "Pending",
+            "Location": "ODESSA",
+            "Address": "14 William Street",
+            "#_of_Units": 15,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-02-22"
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "District",
+            "Project_Status": "In Progress",
+            "Location": "KINGSTON",
+            "Address": "820/830 Gardiners Road",
+            "#_of_Units": 134,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

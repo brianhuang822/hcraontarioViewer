@@ -1,26 +1,26 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B45063",
+            "Account_Number": "B45063",
             "Umbrella": "Plazacorp Investments",
-            "Umbrella ID": "10076",
-            "VB_NAME": "Met Residences Corp.",
+            "Umbrella_ID": "10076",
+            "VB_Name": "Met Residences Corp.",
             "OPERATINGNAME": null,
             "CITY": "Torono",
-            "HCRA_INITIALLICENSEDATE": "2016-02-08",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-03-29 18:40:53.000 +0000",
-            "Expiry Date": "2024-02-09",
+            "HCRA_INITIALLICENSEDATE": "2016-02-08 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2024-02-09T06:00:18.000Z",
+            "Expiry_Date": "2024-02-09 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "10 Wanless Avenue",
             "TELEPHONE": "416-481-2222",
             "FAX": "416-481-8000",
             "WEBSITEURL": "www.pureplaza.com",
             "EMAIL": "aeizenman@plazacorp.com",
-            "ACCOUNTNUMBER": "B45063",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 572,
             "SUMM_TOTAL": 572,
@@ -479,15 +479,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Met",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Met",
+            "Project_Status": "Completed",
             "Location": "VAUGHAN",
             "Address": " 7895 Jane St. ",
-            "# of Units": 572,
-            "# of Terminations": null,
+            "#_of_Units": 572,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-09-04"
+            "Last_Status_Update": "2020-09-04 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

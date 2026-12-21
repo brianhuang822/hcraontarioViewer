@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B42334",
+            "Account_Number": "B42334",
             "Umbrella": "Mattamy Homes",
-            "Umbrella ID": "3337",
-            "VB_NAME": "Mattamy (Milton West) Limited",
+            "Umbrella_ID": "3337",
+            "VB_Name": "Mattamy (Milton West) Limited",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2012-08-23",
+            "HCRA_INITIALLICENSEDATE": "2012-08-23 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-29 19:06:24.000 +0000",
-            "Expiry Date": "2024-08-24",
+            "HCRA_LICENSERENEWEDON": "2026-11-12T16:38:05.000Z",
+            "Expiry_Date": "2027-08-24 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "66 Wellington Street West",
             "TELEPHONE": "416-637-0900",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.mattamyhomes.com",
             "EMAIL": "renee.medeiros@mattamycorp.com",
             "ACCOUNTNUMBER": "B42334",
-            "Total Outstanding Amount": 0,
+            "Total_Outstanding_Amount": 0,
             "TAB": 0,
             "BREACH": 0,
-            "SUMM_FREEHOLD": 1877,
-            "SUMM_CONDO": 164,
-            "SUMM_TOTAL": 2041,
+            "SUMM_FREEHOLD": 2026,
+            "SUMM_CONDO": 534,
+            "SUMM_TOTAL": 2560,
             "SUMM_CC": 0,
             "SUMM_MINOR": 1,
             "SUMM_MINOR_AMT": 2985,
@@ -2008,55 +2008,56 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Hawthorne Village on the Escarpment",
-            "Project Status": null,
+            "Condo_Project_Name": "Soleil Condos Building 3 & 4",
+            "Project_Status": "Completed",
             "Location": "MILTON",
-            "Address": "6020 Derry Rd.",
-            "# of Units": 108,
-            "# of Terminations": null,
+            "Address": "480 Gordon Krantz Ave.",
+            "#_of_Units": 250,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2024-11-05 00:00:00"
         },
         {
-            "Condo Project Name": "Soleil Condos Building 4",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Soleil Condos",
+            "Project_Status": "Completed",
             "Location": "MILTON",
-            "Address": " 490 Gordon Krantz Ave ",
-            "# of Units": 122,
-            "# of Terminations": null,
+            "Address": "Gordon Krantz Avenue",
+            "#_of_Units": 255,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2024-01-23 00:00:00"
         },
         {
-            "Condo Project Name": "Soleil Condos",
-            "Project Status": "In Progress",
-            "Location": "MILTON",
-            "Address": " 460 Gordon Krantz Avenue ",
-            "# of Units": 255,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
-        },
-        {
-            "Condo Project Name": "Soleil Condos Building 3",
-            "Project Status": "In Progress",
-            "Location": "MILTON",
-            "Address": " 480 Gordon Krantz Ave. ",
-            "# of Units": 128,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
-        },
-        {
-            "Condo Project Name": "Soleil",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Soleil",
+            "Project_Status": "In Progress",
             "Location": "MILTON",
             "Address": "  Part of Lot 7 Concession 1 ",
-            "# of Units": 30,
-            "# of Terminations": null,
+            "#_of_Units": 30,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Hawthorne Village on the Escarpment",
+            "Project_Status": "Pending",
+            "Location": "MILTON",
+            "Address": "6020 Derry Rd.",
+            "#_of_Units": 108,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "The Laurels Phase 1",
+            "Project_Status": "In Progress",
+            "Location": "MILTON",
+            "Address": "Regional Road 25 & Brittania Road",
+            "#_of_Units": 216,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

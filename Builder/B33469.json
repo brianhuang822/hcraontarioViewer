@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B33469",
+            "Account_Number": "B33469",
             "Umbrella": "Tricar",
-            "Umbrella ID": "12267660",
-            "VB_NAME": "Tricar Developments Inc.",
+            "Umbrella_ID": "12267660",
+            "VB_Name": "Tricar Developments Inc.",
             "OPERATINGNAME": "Tricar Group",
             "CITY": "London",
-            "HCRA_INITIALLICENSEDATE": "2004-01-26",
+            "HCRA_INITIALLICENSEDATE": "2004-01-26 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-12-04 14:22:03.000 +0000",
-            "Expiry Date": "2025-01-27",
+            "HCRA_LICENSERENEWEDON": "2025-12-16T15:52:33.000Z",
+            "Expiry_Date": "2027-01-27 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "3800 Colonel Talbot Road",
             "TELEPHONE": "519-652-8900",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.tricar.com",
             "EMAIL": "acarapella@tricar.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_FREEHOLD": 1,
+            "SUMM_CONDO": 1722,
+            "SUMM_TOTAL": 1723,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -174,5 +174,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

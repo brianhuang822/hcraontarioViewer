@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B61042",
+            "Account_Number": "B61042",
             "Umbrella": "The Kaitlin Group",
-            "Umbrella ID": "12267407",
-            "VB_NAME": "2238052 Ontario Ltd.",
+            "Umbrella_ID": "12267407",
+            "VB_Name": "2238052 Ontario Ltd.",
             "OPERATINGNAME": "2238052 Ontario Ltd.",
             "CITY": "North York",
-            "HCRA_INITIALLICENSEDATE": "2022-02-11",
+            "HCRA_INITIALLICENSEDATE": "2022-02-11 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-02-28 21:12:49.000 +0000",
-            "Expiry Date": "2024-02-12",
+            "HCRA_LICENSERENEWEDON": "2026-12-15T15:31:37.000Z",
+            "Expiry_Date": "2028-02-12 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "220 Duncan Mill Road",
             "TELEPHONE": "905-642-7050",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "https://www.kaitlincorp.com",
             "EMAIL": "info@kaitlincorp.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -355,25 +355,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Wine & Cork",
-            "Project Status": null,
+            "Condo_Project_Name": "Wine & Cork",
+            "Project_Status": "Pending",
             "Location": "WELLINGTON",
             "Address": "  Belleville Street/Wellington Blvd ",
-            "# of Units": 81,
-            "# of Terminations": null,
+            "#_of_Units": 64,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "Wine & Cork",
-            "Project Status": null,
+            "Condo_Project_Name": "Wine & Cork",
+            "Project_Status": "Pending",
             "Location": "WELLINGTON",
             "Address": "  Belleville Street/Wellington Blvd ",
-            "# of Units": 64,
-            "# of Terminations": null,
+            "#_of_Units": 81,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

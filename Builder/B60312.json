@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60312",
+            "Account_Number": "B60312",
             "Umbrella": "Wyoming Developments",
-            "Umbrella ID": "500000486",
-            "VB_NAME": "Wyoming Developments Corp.",
+            "Umbrella_ID": "500000486",
+            "VB_Name": "Wyoming Developments Corp.",
             "OPERATINGNAME": null,
             "CITY": "LaSalle",
-            "HCRA_INITIALLICENSEDATE": "2021-06-30",
+            "HCRA_INITIALLICENSEDATE": "2021-06-30 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-23 18:18:58.000 +0000",
-            "Expiry Date": "2024-07-01",
+            "HCRA_LICENSERENEWEDON": "2026-05-06T13:10:06.000Z",
+            "Expiry_Date": "2027-07-01 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1825 Wyoming Avenue",
             "TELEPHONE": null,
@@ -18,12 +18,12 @@
             "WEBSITEURL": null,
             "EMAIL": "admin@timberlandhomes.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 20,
-            "SUMM_TOTAL": 20,
+            "SUMM_CONDO": 38,
+            "SUMM_TOTAL": 38,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -119,25 +119,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "1855 North",
-            "Project Status": null,
+            "Condo_Project_Name": "1855 North",
+            "Project_Status": "Completed",
             "Location": "LASALLE",
-            "Address": " 1855 Wyoming Avenue ",
-            "# of Units": 40,
-            "# of Terminations": null,
+            "Address": "1855 Wyoming Avenue",
+            "#_of_Units": 40,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "1855 North",
-            "Project Status": "Completed",
-            "Location": "LASALLE",
-            "Address": " 1855 Wyoming Avenue ",
-            "# of Units": 40,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2023-10-26"
+            "Last_Status_Update": "2023-10-26 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

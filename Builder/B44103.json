@@ -1,26 +1,26 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44103",
+            "Account_Number": "B44103",
             "Umbrella": "Averton Residential",
-            "Umbrella ID": "11698397",
-            "VB_NAME": "Averton Homes (Bowmanville) Inc.",
+            "Umbrella_ID": "11698397",
+            "VB_Name": "Averton Homes (Bowmanville) Inc.",
             "OPERATINGNAME": null,
             "CITY": "Concord",
-            "HCRA_INITIALLICENSEDATE": "2014-11-17",
+            "HCRA_INITIALLICENSEDATE": "2014-11-17 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-28 17:28:46.000 +0000",
-            "Expiry Date": "2024-11-18",
+            "HCRA_LICENSERENEWEDON": "2026-09-28T13:45:22.000Z",
+            "Expiry_Date": "2027-11-18 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "161 Pennsylvania Avenue",
             "TELEPHONE": "416-740-5544",
             "FAX": "416-740-5220",
             "WEBSITEURL": "www.averton.ca",
             "EMAIL": "m@averton.ca",
-            "ACCOUNTNUMBER": "B44103",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 214,
             "SUMM_CONDO": 0,
             "SUMM_TOTAL": 214,
@@ -319,15 +319,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Beacon Hill Bowmanville",
-            "Project Status": null,
+            "Condo_Project_Name": "Beacon Hill Bowmanville",
+            "Project_Status": "Pending",
             "Location": "CLARINGTON",
             "Address": "300 Mearns Ave.",
-            "# of Units": 40,
-            "# of Terminations": null,
+            "#_of_Units": 40,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

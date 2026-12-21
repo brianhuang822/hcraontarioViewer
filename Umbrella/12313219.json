@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "The Molinaro Group",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 827,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "The Molinaro Group",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "0716",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "472 Brock Avenue",
             "TELEPHONE": "905-634-1128",
             "FAX": "289-816-1440",
             "WEBSITEURL": null,
             "EMAIL": "sdisanto@molinaro.ca",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 827,
-            "SUMM_TOTAL": 827,
+            "SUMM_CONDO": 716,
+            "SUMM_TOTAL": 716,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,58 +30,81 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Brock Street Joint Venture Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B42521",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Stoney Creek Highway 8 Limited Partnership, by its general partner, Stoney Creek Highway 8 GP Inc.",
+            "MemberOperatingName": "Stoney Creek Highway 8 Limited Partnership, by its general partner, Stoney Creek Highway 8 GP Inc.",
+            "MemberVBNum": "B62923",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Molinaro Group Crystal Beach Waterfront Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B43012",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Fairview Joint Venture Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B43440",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "360 On Pearl Inc.",
-            "MEMBEROPERATINGNAME": "360 on Pearl",
-            "MEMBERVBNUM": "B36684",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "1826547 Ontario Inc.",
+            "MemberOperatingName": "1826547 Ontario Inc.",
+            "MemberVBNum": "B62924",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2314983 Ontario Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47848",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "490 Brock Street Joint Venture",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48130",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Fairview Joint Venture Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B43440",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "2314983 Ontario Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47848",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "587386 Ontario Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B39011",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "587386 Ontario Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B39011",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "490 Brock Street Joint Venture",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48130",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Brock Street Joint Venture Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B42521",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Baxter's Wharf Inc.",
-            "MEMBEROPERATINGNAME": "The Baxter",
-            "MEMBERVBNUM": "B33624",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "360 On Pearl Inc.",
+            "MemberOperatingName": "360 on Pearl",
+            "MemberVBNum": "B36684",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Bunton's Wharf Inc.",
-            "MEMBEROPERATINGNAME": "Bunton's Wharf",
-            "MEMBERVBNUM": "B32647",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Baxter's Wharf Inc.",
+            "MemberOperatingName": "The Baxter",
+            "MemberVBNum": "B33624",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "Molinaro Group Crystal Beach Waterfront Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B43012",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "Bunton's Wharf Inc.",
+            "MemberOperatingName": "Bunton's Wharf",
+            "MemberVBNum": "B32647",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -220,92 +243,103 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Paradigm Condominiums",
-            "Account Number": "B43440",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Illumina",
+            "Account_Number": "B47848",
+            "Project_Status": "Completed",
             "Location": "BURLINGTON",
-            "Address": " 2081/2087 2093 Fairview St. ",
-            "# of Units": 559,
-            "# of Terminations": null,
+            "Address": "490 & 500 Brock Ave",
+            "#_of_Units": 160,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-07-02"
+            "Last_Status_Update": "2024-02-08 00:00:00"
         },
         {
-            "Condo Project Name": "Brock Condominiums",
-            "Account Number": "B42521",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Paradigm Condominiums",
+            "Account_Number": "B43440",
+            "Project_Status": "Completed",
+            "Location": "BURLINGTON",
+            "Address": "2081/2087 2093 Fairview St.",
+            "#_of_Units": 559,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2019-07-02 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Brock Condominiums",
+            "Account_Number": "B42521",
+            "Project_Status": "Completed",
             "Location": "BURLINGTON",
             "Address": "472 Brock Ave.",
-            "# of Units": 115,
-            "# of Terminations": null,
+            "#_of_Units": 115,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2015-06-03"
+            "Last_Status_Update": "2015-06-03 00:00:00"
         },
         {
-            "Condo Project Name": "Strata",
-            "Account Number": "B39011",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Strata",
+            "Account_Number": "B39011",
+            "Project_Status": "Completed",
             "Location": "BURLINGTON",
             "Address": "551 Maple Avenue",
-            "# of Units": 186,
-            "# of Terminations": null,
+            "#_of_Units": 186,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2013-02-19"
+            "Last_Status_Update": "2013-02-19 00:00:00"
         },
         {
-            "Condo Project Name": "360 On Pearl",
-            "Account Number": "B36684",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "360 On Pearl",
+            "Account_Number": "B36684",
+            "Project_Status": "Completed",
             "Location": "BURLINGTON",
             "Address": "360 Pearl St.",
-            "# of Units": 75,
-            "# of Terminations": null,
+            "#_of_Units": 75,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2009-06-22"
+            "Last_Status_Update": "2009-06-22 00:00:00"
         },
         {
-            "Condo Project Name": "THE BAXTER",
-            "Account Number": "B33624",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "THE BAXTER",
+            "Account_Number": "B33624",
+            "Project_Status": "Completed",
             "Location": "BURLINGTON",
             "Address": " 399 Elizabeth St ",
-            "# of Units": 122,
-            "# of Terminations": null,
+            "#_of_Units": 122,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2006-08-18"
+            "Last_Status_Update": "2006-08-18 00:00:00"
         },
         {
-            "Condo Project Name": "BUNTON'S WHARF",
-            "Account Number": "B32647",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "BUNTON'S WHARF",
+            "Account_Number": "B32647",
+            "Project_Status": "Completed",
             "Location": "BURLINGTON",
             "Address": " 1477 Lakeshore Rd ",
-            "# of Units": 60,
-            "# of Terminations": null,
+            "#_of_Units": 60,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2005-06-27"
+            "Last_Status_Update": "2005-06-27 00:00:00"
         },
         {
-            "Condo Project Name": "Illumina",
-            "Account Number": "B47848",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Paradigm Grand",
+            "Account_Number": "B43440",
+            "Project_Status": "In Progress",
             "Location": "BURLINGTON",
-            "Address": " 490 Brock Ave. And Ontario St. ",
-            "# of Units": 160,
-            "# of Terminations": null,
+            "Address": "2071/ 2097 Fairview St.",
+            "#_of_Units": 388,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "Paradigm Grand",
-            "Account Number": "B43440",
-            "Project Status": "In Progress",
-            "Location": "BURLINGTON",
-            "Address": " 2071 Fairview St. ",
-            "# of Units": 364,
-            "# of Terminations": null,
+            "Condo_Project_Name": "Paradigm Stoney Creek",
+            "Account_Number": "B62924",
+            "Project_Status": "Pending",
+            "Location": "STONEY CREEK",
+            "Address": "5 Highway 8",
+            "#_of_Units": 228,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ]
 }

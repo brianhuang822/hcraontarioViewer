@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60126",
+            "Account_Number": "B60126",
             "Umbrella": "Sunfield Homes",
-            "Umbrella ID": "3491",
-            "VB_NAME": "Sunfield Investments (Bramalea) Inc.",
+            "Umbrella_ID": "3491",
+            "VB_Name": "Sunfield Investments (Bramalea) Inc.",
             "OPERATINGNAME": "Sunfield Investments (Bramalea) Inc.",
             "CITY": "Woodbridge",
-            "HCRA_INITIALLICENSEDATE": "2021-06-11",
+            "HCRA_INITIALLICENSEDATE": "2021-06-11 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-08 20:36:47.000 +0000",
-            "Expiry Date": "2024-06-12",
+            "HCRA_LICENSERENEWEDON": "2026-05-28T18:37:04.000Z",
+            "Expiry_Date": "2027-06-12 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "120 Whitmore Road",
             "TELEPHONE": "905-851-2424",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "http://www.sunfieldhomes.com",
             "EMAIL": "larry@sunfieldhomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -317,15 +317,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Bramalea Urban Towns",
-            "Project Status": null,
+            "Condo_Project_Name": "Bramalea Urban Towns",
+            "Project_Status": "Pending",
             "Location": "BRAMPTON",
-            "Address": " 10764 Bramalea Road ",
-            "# of Units": 15,
-            "# of Terminations": null,
+            "Address": "10764 Bramalea Road",
+            "#_of_Units": 15,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

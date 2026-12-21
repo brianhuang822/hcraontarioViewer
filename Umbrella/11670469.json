@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Brookfield Residential",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 1965,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Brookfield Residential",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "1925492",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "3381 Steeles Avenue East",
             "TELEPHONE": "905-477-5111",
-            "FAX": "905/477-8223",
+            "FAX": "905-477-8223",
             "WEBSITEURL": "https://www.brookfieldresidential.com",
             "EMAIL": "infocust@brookfieldhomes.com",
-            "SUMM_FREEHOLD": 1630,
-            "SUMM_CONDO": 335,
-            "SUMM_TOTAL": 1965,
+            "SUMM_FREEHOLD": 1925,
+            "SUMM_CONDO": 492,
+            "SUMM_TOTAL": 2417,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,58 +30,67 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Lakewind (Ajax) Corporation",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48913",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Brookfield/Stafford Bell Estates Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B40123",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Brookfield Residential (Ontario) Garden Limited",
-            "MEMBEROPERATINGNAME": "Brookfield Residential (Ontario) Garden Limited",
-            "MEMBERVBNUM": "B62532",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Brookfield Residential (Ontario) Bolton Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47419",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Brookfield Homes Ltd.",
-            "MEMBEROPERATINGNAME": "Coscan Homes",
-            "MEMBERVBNUM": "B4706",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Brookfield Homes Ltd.",
+            "MemberOperatingName": "Coscan Homes",
+            "MemberVBNum": "B4706",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Brookfield Residential (Ontario) Station No. 3 Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48649",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Applecroft Park Ltd.",
+            "MemberOperatingName": "Applecroft Park",
+            "MemberVBNum": "B31612",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Brookfield Residential (Ontario) Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B45974",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Brookfield Homes (Ontario) Aurora Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B44576",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Brookfield Residential (Ontario) Bolton Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47419",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Lakewind (Ajax) Corporation",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48913",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Brookfield Homes (Ontario) Aurora Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B44576",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Brookfield Residential (Ontario) Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B45974",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Applecroft Park Ltd.",
-            "MEMBEROPERATINGNAME": "Applecroft Park",
-            "MEMBERVBNUM": "B31612",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Brookfield Residential (Ontario) Garden Limited",
+            "MemberOperatingName": "Brookfield Residential (Ontario) Garden Limited",
+            "MemberVBNum": "B62532",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Brookfield/Stafford Bell Estates Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B40123",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Brookfield Residential (Ontario) Station No. 3 Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48649",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -264,180 +273,191 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Woodhaven Phase 2",
-            "Account Number": "B45974",
-            "Project Status": null,
-            "Location": "AURORA",
-            "Address": "14222 Yonge St.",
-            "# of Units": 153,
-            "# of Terminations": null,
+            "Condo_Project_Name": "Station No. 3",
+            "Account_Number": "B48649",
+            "Project_Status": "Completed",
+            "Location": "WHITBY",
+            "Address": "201, 209, And 211 Brock St. S. And 208 Green St.",
+            "#_of_Units": 160,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2024-10-23 00:00:00"
         },
         {
-            "Condo Project Name": "Timberlane",
-            "Account Number": "B45974",
-            "Project Status": null,
-            "Location": "AURORA",
-            "Address": "155 Vandorf Sideroad",
-            "# of Units": 56,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Lakewind",
-            "Account Number": "B48913",
-            "Project Status": null,
-            "Location": "AJAX",
-            "Address": "   ",
-            "# of Units": 86,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Willow Glen",
-            "Account Number": "B45974",
-            "Project Status": null,
-            "Location": "NEW TECUMSETH",
-            "Address": "  Millstreet East And Turner Drive ",
-            "# of Units": 59,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Woodhaven - Phase 1",
-            "Account Number": "B45974",
-            "Project Status": null,
-            "Location": "AURORA",
-            "Address": "14222 Yonge St.",
-            "# of Units": 42,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Winding Trails",
-            "Account Number": "B45974",
-            "Project Status": null,
-            "Location": "UXBRIDGE",
-            "Address": "  Elgin Park And Toronto St. ",
-            "# of Units": 39,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Pinehurst",
-            "Account Number": "B45974",
-            "Project Status": null,
-            "Location": "BRANT",
-            "Address": " 113 Hartley Ave. ",
-            "# of Units": 71,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "50 Ann",
-            "Account Number": "B47419",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "50 Ann",
+            "Account_Number": "B47419",
+            "Project_Status": "Completed",
             "Location": "BOLTON",
             "Address": " 50 Ann St. ",
-            "# of Units": 73,
-            "# of Terminations": null,
+            "#_of_Units": 73,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-10-22"
+            "Last_Status_Update": "2021-10-22 00:00:00"
         },
         {
-            "Condo Project Name": "Arbors Condos",
-            "Account Number": "B44576",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Arbors Condos",
+            "Account_Number": "B44576",
+            "Project_Status": "Completed",
             "Location": "AURORA",
             "Address": " 555 William Graham Drive ",
-            "# of Units": 179,
-            "# of Terminations": null,
+            "#_of_Units": 179,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-05-30"
+            "Last_Status_Update": "2018-05-30 00:00:00"
         },
         {
-            "Condo Project Name": "Bell Estate - European Villas",
-            "Account Number": "B40123",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Bell Estate - European Villas",
+            "Account_Number": "B40123",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "671 Warden Ave.",
-            "# of Units": 30,
-            "# of Terminations": null,
+            "#_of_Units": 30,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2010-12-13"
+            "Last_Status_Update": "2010-12-13 00:00:00"
         },
         {
-            "Condo Project Name": "*",
-            "Account Number": "B4706",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "*",
+            "Account_Number": "B4706",
+            "Project_Status": "Completed",
             "Location": "ORLEANS",
             "Address": "149 Midsummer Terr.55",
-            "# of Units": 57,
-            "# of Terminations": null,
+            "#_of_Units": 57,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1988-07-05"
+            "Last_Status_Update": "1988-07-05 00:00:00"
         },
         {
-            "Condo Project Name": "70 ROSEHILL",
-            "Account Number": "B4706",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "70 ROSEHILL",
+            "Account_Number": "B4706",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "70 Rosehill Ave",
-            "# of Units": 61,
-            "# of Terminations": null,
+            "#_of_Units": 61,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1984-08-13"
+            "Last_Status_Update": "1984-08-13 00:00:00"
         },
         {
-            "Condo Project Name": "*",
-            "Account Number": "B4706",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "*",
+            "Account_Number": "B4706",
+            "Project_Status": "Completed",
             "Location": "ORLEANS",
             "Address": "Priory Ln.Ccc.#131",
-            "# of Units": 76,
-            "# of Terminations": null,
+            "#_of_Units": 76,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1977-12-31"
+            "Last_Status_Update": "1977-12-31 00:00:00"
         },
         {
-            "Condo Project Name": "BROOKFIELD",
-            "Account Number": "B4706",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "BROOKFIELD",
+            "Account_Number": "B4706",
+            "Project_Status": "In Progress",
             "Location": "TORONTO",
             "Address": "2900 Yonge St.",
-            "# of Units": 72,
-            "# of Terminations": null,
+            "#_of_Units": 72,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": null,
-            "Account Number": "B4706",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": null,
+            "Account_Number": "B4706",
+            "Project_Status": "In Progress",
             "Location": "ORLEANS",
             "Address": "*",
-            "# of Units": 54,
-            "# of Terminations": null,
+            "#_of_Units": 54,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "Station No. 3",
-            "Account Number": "B48649",
-            "Project Status": "In Progress",
-            "Location": "WHITBY",
-            "Address": " 201, 209, And 211 Brock St. S. And 208 Green St. ",
-            "# of Units": 160,
-            "# of Terminations": null,
+            "Condo_Project_Name": "Willow Glen",
+            "Account_Number": "B45974",
+            "Project_Status": "Pending",
+            "Location": "NEW TECUMSETH",
+            "Address": "  Millstreet East And Turner Drive ",
+            "#_of_Units": 59,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Timberlane",
+            "Account_Number": "B45974",
+            "Project_Status": "Pending",
+            "Location": "AURORA",
+            "Address": "155 Vandorf Sideroad",
+            "#_of_Units": 56,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Garden Square",
+            "Account_Number": "B62532",
+            "Project_Status": "Pending",
+            "Location": "WHITBY",
+            "Address": "100 Garden Street",
+            "#_of_Units": 68,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Woodhaven Phase 2",
+            "Account_Number": "B45974",
+            "Project_Status": "Pending",
+            "Location": "AURORA",
+            "Address": "14222 Yonge St.",
+            "#_of_Units": 153,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Woodhaven - Phase 1",
+            "Account_Number": "B45974",
+            "Project_Status": "Pending",
+            "Location": "AURORA",
+            "Address": "14222 Yonge St.",
+            "#_of_Units": 42,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Winding Trails",
+            "Account_Number": "B45974",
+            "Project_Status": "Pending",
+            "Location": "UXBRIDGE",
+            "Address": "  Elgin Park And Toronto St. ",
+            "#_of_Units": 39,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Garden Square",
+            "Account_Number": "B62532",
+            "Project_Status": "Pending",
+            "Location": "WHITBY",
+            "Address": "100 Garden Street",
+            "#_of_Units": 34,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Pinehurst",
+            "Account_Number": "B45974",
+            "Project_Status": "Pending",
+            "Location": "BRANT",
+            "Address": " 113 Hartley Ave. ",
+            "#_of_Units": 71,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

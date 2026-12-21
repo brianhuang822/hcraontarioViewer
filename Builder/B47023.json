@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47023",
+            "Account_Number": "B47023",
             "Umbrella": "Primont",
-            "Umbrella ID": "3631",
-            "VB_NAME": "Primont (M1 Condos) Inc.",
+            "Umbrella_ID": "3631",
+            "VB_Name": "Primont (M1 Condos) Inc.",
             "OPERATINGNAME": null,
             "CITY": "Richmond Hill",
-            "HCRA_INITIALLICENSEDATE": "2018-06-13",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-07-27 17:53:10.000 +0000",
-            "Expiry Date": "2024-06-14",
+            "HCRA_INITIALLICENSEDATE": "2018-06-13 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2025-06-14T05:00:29.000Z",
+            "Expiry_Date": "2025-06-14 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "9130 Leslie Street",
             "TELEPHONE": "905-770-7002",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.primont.com",
             "EMAIL": "peter@primont.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -559,15 +559,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Primont (M1 Condos)",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Primont (M1 Condos)",
+            "Project_Status": "Completed",
             "Location": "BRAMPTON",
             "Address": " 180 Veterans Drive ",
-            "# of Units": 76,
-            "# of Terminations": null,
+            "#_of_Units": 76,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-06-07"
+            "Last_Status_Update": "2021-06-07 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

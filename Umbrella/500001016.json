@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Manhattan Place",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 2,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Manhattan Place",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "03",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "513 Westney Road South",
             "TELEPHONE": "905-427-0390",
             "FAX": null,
             "WEBSITEURL": "https://fourteenestates.com",
             "EMAIL": "rick@fourteenestates.com",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 2,
-            "SUMM_TOTAL": 2,
+            "SUMM_CONDO": 3,
+            "SUMM_TOTAL": 3,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,22 +30,25 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Village Creek Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B20548",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Village Creek Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B20548",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Village Creek Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B42978",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Village Creek Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B42978",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Village Creek Developments Inc.",
-            "MEMBEROPERATINGNAME": "The Victorian Homes Of Village Creek",
-            "MEMBERVBNUM": "B26553",
-            "MEMBERLICENCESTATUS": "Refused"
+            "MemberName": "Village Creek Developments Inc.",
+            "MemberOperatingName": "The Victorian Homes Of Village Creek",
+            "MemberVBNum": "B26553",
+            "MemberLicenceStatus": "Refused",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -74,15 +77,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Manhattan Place",
-            "Account Number": "B20548",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Manhattan Place",
+            "Account_Number": "B20548",
+            "Project_Status": "In Progress",
             "Location": "AJAX",
             "Address": " 520 Rossland Rd., W. ",
-            "# of Units": 6,
-            "# of Terminations": null,
+            "#_of_Units": 6,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ]
 }

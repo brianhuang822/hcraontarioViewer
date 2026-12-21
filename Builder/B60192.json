@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60192",
+            "Account_Number": "B60192",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "RAHH Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "RAHH Inc.",
             "OPERATINGNAME": "RAHH",
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2021-06-25",
+            "HCRA_INITIALLICENSEDATE": "2021-06-25 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-01 19:59:08.000 +0000",
-            "Expiry Date": "2024-06-26",
+            "HCRA_LICENSERENEWEDON": "2026-05-12T17:17:50.000Z",
+            "Expiry_Date": "2027-06-26 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "245 Fairview Mall Drive",
             "TELEPHONE": "416-919-6571",
@@ -18,12 +18,12 @@
             "WEBSITEURL": null,
             "EMAIL": "Rahhincorporation@gmail.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
+            "SUMM_FREEHOLD": 1,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_TOTAL": 1,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -113,5 +113,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

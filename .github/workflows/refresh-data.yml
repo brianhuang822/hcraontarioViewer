@@ -1,0 +1,74 @@
+name: Refresh HCRA data
+
+# Weekly: refreshes the builder list, anything new or with a changed licence status, and any
+# licensed builder / related-company group not fetched in the last 27 days (so each is refreshed
+# about monthly). Then rebuilds docs/data, runs the tests and commits. Runs only on the default branch.
+on:
+  schedule:
+    - cron: "41 7 * * 1"   # Mondays 07:41 UTC (02:41 Toronto)
+  workflow_dispatch:
+    inputs:
+      scope:
+        description: "priority (licensed, new, changed, groups) or all"
+        default: priority
+        type: choice
+        options: [priority, all]
+      max_age_days:
+        description: "Skip entities fetched more recently than this many days"
+        default: "27"
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: refresh-data
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install pytest
+
+      - name: "Fetch from HCRA (polite: 5 req/s, stops cleanly after 5 h)"
+        run: >
+          python scrape.py
+          --scope "${{ inputs.scope || 'priority' }}"
+          --max-age-days "${{ inputs.max_age_days || '27' }}"
+          --rps 5 --workers 6 --time-budget 300
+
+      - name: Build site data
+        run: python process_data.py
+
+      - name: Test
+        run: python -m pytest -q tests
+
+      - name: Commit and push
+        id: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A builders.json fetch_manifest.json recent_actions.json Builder Umbrella docs/data
+          if git diff --cached --quiet; then
+            echo "No data changes."
+            echo "pushed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git commit -q -m "Refresh HCRA data ($(date -u +%Y-%m-%d))"
+          git push
+          echo "pushed=true" >> "$GITHUB_OUTPUT"
+
+      # Pushes made with GITHUB_TOKEN don't trigger a branch-based Pages build on their own.
+      - name: Request GitHub Pages build
+        if: steps.commit.outputs.pushed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || echo "::warning::Could not request a Pages build; re-save Pages settings or push any commit to redeploy."

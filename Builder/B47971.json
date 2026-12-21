@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47971",
+            "Account_Number": "B47971",
             "Umbrella": "Suburban Homes",
-            "Umbrella ID": "12286084",
-            "VB_NAME": "Suburban Construction & Management Ltd.",
+            "Umbrella_ID": "12286084",
+            "VB_Name": "Suburban Construction & Management Ltd.",
             "OPERATINGNAME": null,
             "CITY": "Tecumseh",
-            "HCRA_INITIALLICENSEDATE": "2019-10-21",
+            "HCRA_INITIALLICENSEDATE": "2019-10-21 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-09 05:13:43.000 +0000",
-            "Expiry Date": "2024-10-22",
+            "HCRA_LICENSERENEWEDON": "2026-09-08T20:02:51.000Z",
+            "Expiry_Date": "2027-10-22 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1133 Lesperance Road",
             "TELEPHONE": "519-735-1800",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "https://www.brotto.ca",
             "EMAIL": "clefave@brotto.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 8,
-            "SUMM_CONDO": 44,
-            "SUMM_TOTAL": 52,
+            "SUMM_CONDO": 72,
+            "SUMM_TOTAL": 80,
             "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -139,25 +139,56 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Edgar",
-            "Project Status": "Completed",
-            "Location": "WINDSOR",
-            "Address": " 7887 Edgar Street ",
-            "# of Units": 36,
-            "# of Terminations": null,
+            "Condo_Project_Name": "Carsten Manor",
+            "Project_Status": "Completed",
+            "Location": "TECUMSEH",
+            "Address": "215 C Lesperance Road",
+            "#_of_Units": 6,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-09-14"
+            "Last_Status_Update": "2026-04-20 00:00:00"
         },
         {
-            "Condo Project Name": "LA Suites",
-            "Project Status": "In Progress",
-            "Location": "LASALLE",
-            "Address": " 1730 Sprucewood Ave ",
-            "# of Units": 32,
-            "# of Terminations": null,
+            "Condo_Project_Name": "Carsten Manor",
+            "Project_Status": "Completed",
+            "Location": "TECUMSEH",
+            "Address": "215A/215B Lesperance Road",
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2025-07-31 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "LA Suites",
+            "Project_Status": "Completed",
+            "Location": "LASALLE",
+            "Address": "1740-A Sprucewood Ave",
+            "#_of_Units": 27,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2024-03-13 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "The Edgar",
+            "Project_Status": "Completed",
+            "Location": "WINDSOR",
+            "Address": " 7887 Edgar Street ",
+            "#_of_Units": 36,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2022-09-14 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "LA Towns",
+            "Project_Status": "Pending",
+            "Location": "LASALLE",
+            "Address": "1740-B Sprucewood Ave",
+            "#_of_Units": 10,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

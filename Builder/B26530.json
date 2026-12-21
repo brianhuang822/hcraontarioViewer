@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B26530",
+            "Account_Number": "B26530",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "974516 Ontario Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "974516 Ontario Inc.",
             "OPERATINGNAME": "Titan Homes",
             "CITY": "Don Mills",
-            "HCRA_INITIALLICENSEDATE": "1997-07-31",
+            "HCRA_INITIALLICENSEDATE": "1997-07-31 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-06 20:18:00.000 +0000",
-            "Expiry Date": "2024-08-01",
+            "HCRA_LICENSERENEWEDON": "2026-06-16T13:30:14.000Z",
+            "Expiry_Date": "2027-08-01 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "101 Duncan Mill Road",
             "TELEPHONE": "416-391-1220",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.titanhomes.ca",
             "EMAIL": "titanhomes@rogers.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 220,
+            "SUMM_FREEHOLD": 181,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 220,
+            "SUMM_TOTAL": 181,
             "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -72,25 +72,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Champlain Woods",
-            "Project Status": null,
+            "Condo_Project_Name": "Champlain Woods",
+            "Project_Status": "Pending",
             "Location": "ORILLIA",
             "Address": "395 Gill St.",
-            "# of Units": 30,
-            "# of Terminations": null,
+            "#_of_Units": 30,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "North Lake Village",
-            "Project Status": null,
+            "Condo_Project_Name": "North Lake Village",
+            "Project_Status": "Pending",
             "Location": "ORILLIA",
             "Address": "9 Ferguson Rd.",
-            "# of Units": 55,
-            "# of Terminations": null,
+            "#_of_Units": 55,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

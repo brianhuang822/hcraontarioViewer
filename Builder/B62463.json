@@ -1,24 +1,24 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B62463",
+            "Account_Number": "B62463",
             "Umbrella": "Fifth Avenue Homes",
-            "Umbrella ID": "12552185",
-            "VB_NAME": "Fifth Avenue Homes (Woodbridge) Inc.",
+            "Umbrella_ID": "12552185",
+            "VB_Name": "Fifth Avenue Homes (Woodbridge) Inc.",
             "OPERATINGNAME": "Fifth Avenue Homes (Woodbridge) Inc.",
             "CITY": "Woodbridge",
-            "HCRA_INITIALLICENSEDATE": "2023-08-28",
+            "HCRA_INITIALLICENSEDATE": "2023-08-28 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-08-28 13:04:29.000 +0000",
-            "Expiry Date": "2024-08-29",
+            "HCRA_LICENSERENEWEDON": "2026-07-02T13:49:33.000Z",
+            "Expiry_Date": "2027-08-29 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "101B Roytec Road",
             "TELEPHONE": "289-371-0291",
             "FAX": "905-856-9654",
             "WEBSITEURL": "http://www.fifthavenuehomes.ca",
-            "EMAIL": "info@fithavenuehomes.ca",
+            "EMAIL": "info@fifthavenuehomes.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -127,15 +127,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Fifth Avenue Homes, Woodbridge",
-            "Project Status": null,
+            "Condo_Project_Name": "Fifth Avenue Homes, Woodbridge",
+            "Project_Status": "In Progress",
             "Location": "WOODBRIDGE",
-            "Address": " 8487 Islington Ave ",
-            "# of Units": 23,
-            "# of Terminations": null,
+            "Address": "8487 Islington Ave",
+            "#_of_Units": 23,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

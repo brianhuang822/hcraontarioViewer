@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Dick Masse Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 95,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Dick Masse Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "840",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "17606 Thorndale Road",
             "TELEPHONE": "519-461-0138",
             "FAX": null,
             "WEBSITEURL": null,
             "EMAIL": "dick@dickmassehomes.ca",
-            "SUMM_FREEHOLD": 95,
+            "SUMM_FREEHOLD": 84,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 95,
+            "SUMM_TOTAL": 84,
             "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Dick Masse Homes Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B13860",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Dick Masse Homes Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B13860",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1699330 Ontario Limited",
-            "MEMBEROPERATINGNAME": "Masse Homes 2007",
-            "MEMBERVBNUM": "B37216",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "1699330 Ontario Limited",
+            "MemberOperatingName": "Masse Homes 2007",
+            "MemberVBNum": "B37216",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -288,37 +290,37 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "The Woodlands",
-            "Account Number": "B13860",
-            "Project Status": null,
+            "Condo_Project_Name": "The Neighborhood",
+            "Account_Number": "B37216",
+            "Project_Status": "Completed",
+            "Location": "DORCHESTER",
+            "Address": " 10 Foxhollow Dr Ss 3 ",
+            "#_of_Units": 11,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2009-03-26 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "The Neighborhood",
+            "Account_Number": "B37216",
+            "Project_Status": "Completed",
+            "Location": "DORCHESTER",
+            "Address": " 10 Foxhollow Dr Ss 3 ",
+            "#_of_Units": 11,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2008-02-20 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "The Woodlands",
+            "Account_Number": "B13860",
+            "Project_Status": "Pending",
             "Location": "DORCHESTER",
             "Address": "107 Quail Run Dr.",
-            "# of Units": 10,
-            "# of Terminations": null,
+            "#_of_Units": 10,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "The Neighborhood",
-            "Account Number": "B37216",
-            "Project Status": "Completed",
-            "Location": "DORCHESTER",
-            "Address": " 10 Foxhollow Dr Ss 3 ",
-            "# of Units": 11,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2009-03-26"
-        },
-        {
-            "Condo Project Name": "The Neighborhood",
-            "Account Number": "B37216",
-            "Project Status": "Completed",
-            "Location": "DORCHESTER",
-            "Address": " 10 Foxhollow Dr Ss 3 ",
-            "# of Units": 11,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2008-02-20"
+            "Last_Status_Update": ""
         }
     ]
 }

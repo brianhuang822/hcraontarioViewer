@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44385",
+            "Account_Number": "B44385",
             "Umbrella": "IN8 Developments",
-            "Umbrella ID": "12538430",
-            "VB_NAME": "IN8 (The Capitol) Developments Inc.",
+            "Umbrella_ID": "12538430",
+            "VB_Name": "IN8 (The Capitol) Developments Inc.",
             "OPERATINGNAME": null,
             "CITY": "Waterloo",
-            "HCRA_INITIALLICENSEDATE": "2015-07-02",
+            "HCRA_INITIALLICENSEDATE": "2015-07-02 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-25 17:29:00.000 +0000",
-            "Expiry Date": "2024-07-03",
+            "HCRA_LICENSERENEWEDON": "2026-05-19T15:42:41.000Z",
+            "Expiry_Date": "2027-07-03 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "3-180 Columbia St W",
             "TELEPHONE": "519-954-8868",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "http://www.Crowncondos.com",
             "EMAIL": "darryl@sagecondos.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 150,
+            "SUMM_TOTAL": 150,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -363,25 +363,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Capitol",
-            "Project Status": "Cancelled",
+            "Condo_Project_Name": "Crown Condos",
+            "Project_Status": "Completed",
             "Location": "KINGSTON",
             "Address": "223 Princess Street",
-            "# of Units": 222,
-            "# of Terminations": 109,
+            "#_of_Units": 182,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-11-01"
+            "Last_Status_Update": "2025-09-04 00:00:00"
         },
         {
-            "Condo Project Name": "Crown Condos",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Capitol",
+            "Project_Status": "Cancelled",
             "Location": "KINGSTON",
-            "Address": " 223 Princess St. ",
-            "# of Units": 182,
-            "# of Terminations": null,
+            "Address": "223 Princess Street",
+            "#_of_Units": 222,
+            "#_of_Terminations": 109,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2018-11-01 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

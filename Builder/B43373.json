@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B43373",
+            "Account_Number": "B43373",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Georgian Villas Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Georgian Villas Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2014-01-16",
+            "HCRA_INITIALLICENSEDATE": "2014-01-16 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-12-01 21:46:23.000 +0000",
-            "Expiry Date": "2025-01-17",
+            "HCRA_LICENSERENEWEDON": "2026-02-24T16:39:16.000Z",
+            "Expiry_Date": "2027-01-17 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "3080 Yonge Street",
             "TELEPHONE": "416-366-4820",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.cobblebeach.com",
             "EMAIL": "robmcl@access-capital.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 22,
-            "SUMM_TOTAL": 22,
+            "SUMM_CONDO": 20,
+            "SUMM_TOTAL": 20,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -93,45 +93,56 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Blue Bay Villas - Part of Cobble Beach",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Blue Bay Villas - Phase 4",
+            "Project_Status": "Completed",
+            "Location": "GEORGIAN BLUFFS",
+            "Address": "Hawthorn Crescent",
+            "#_of_Units": 3,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2024-06-06 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Blue Bay Villas - Part of Cobble Beach",
+            "Project_Status": "Completed",
             "Location": "GEORGIAN BLUFFS",
             "Address": "  Block 2 Consisting Of 109, 111 & 113 Hawthorn Cres. ",
-            "# of Units": 6,
-            "# of Terminations": null,
+            "#_of_Units": 6,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-04-01"
+            "Last_Status_Update": "2022-04-01 00:00:00"
         },
         {
-            "Condo Project Name": "Blue Bay Condomiunium At Cobble Beach",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Blue Bay Condomiunium At Cobble Beach",
+            "Project_Status": "Completed",
             "Location": "GEORGIAN BLUFFS",
             "Address": " 126,128, 130, 156, 158, 160, 162 Hawthorn Crescent ",
-            "# of Units": 7,
-            "# of Terminations": null,
+            "#_of_Units": 7,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-02-14"
+            "Last_Status_Update": "2020-02-14 00:00:00"
         },
         {
-            "Condo Project Name": "Blue Bay Condomiunium At Cobble Beach",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Blue Bay Condomiunium At Cobble Beach",
+            "Project_Status": "Completed",
             "Location": "KEMBLE",
             "Address": "103,105, 107, 106, 102, & 100 Hawthorn Cres",
-            "# of Units": 6,
-            "# of Terminations": null,
+            "#_of_Units": 6,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-10-16"
+            "Last_Status_Update": "2017-10-16 00:00:00"
         },
         {
-            "Condo Project Name": "Blue Bay Villas - Phase 4",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Blue Bay Villas - Phase 5",
+            "Project_Status": "In Progress",
             "Location": "GEORGIAN BLUFFS",
-            "Address": " 115 - 129 Hawthorn Crescent ",
-            "# of Units": 6,
-            "# of Terminations": null,
+            "Address": "Hawthorn Crescent",
+            "#_of_Units": 3,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

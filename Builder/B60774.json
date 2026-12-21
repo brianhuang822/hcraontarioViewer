@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60774",
+            "Account_Number": "B60774",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Radio Arts G.P. Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Radio Arts G.P. Inc.",
             "OPERATINGNAME": "Radio Arts G.P. Inc.",
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2022-01-31",
+            "HCRA_INITIALLICENSEDATE": "2022-01-31 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-12-05 18:53:37.000 +0000",
-            "Expiry Date": "2025-02-01",
+            "HCRA_LICENSERENEWEDON": "2025-12-12T16:07:49.000Z",
+            "Expiry_Date": "2027-02-01 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "20 Scrivener Square",
             "TELEPHONE": "416-347-1813",
@@ -18,18 +18,18 @@
             "WEBSITEURL": null,
             "EMAIL": "vshaw@rogers.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": null,
-            "SUMM_CONDO": null,
-            "SUMM_TOTAL": null,
-            "SUMM_CC": null,
-            "SUMM_MINOR": null,
-            "SUMM_MINOR_AMT": null,
-            "SUMM_MAJOR": null,
-            "SUMM_MAJOR_AMT": null,
-            "SUMM_TOTAL_CLAIMS": null
+            "SUMM_FREEHOLD": 0,
+            "SUMM_CONDO": 85,
+            "SUMM_TOTAL": 85,
+            "SUMM_CC": 0,
+            "SUMM_MINOR": 0,
+            "SUMM_MINOR_AMT": 0,
+            "SUMM_MAJOR": 0,
+            "SUMM_MAJOR_AMT": 0,
+            "SUMM_TOTAL_CLAIMS": 0
         }
     ],
     "builderPDOs": [
@@ -100,15 +100,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Radio Arts",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Radio Arts",
+            "Project_Status": "In Progress",
             "Location": "HAMILTON",
-            "Address": " 206 King Street West ",
-            "# of Units": 122,
-            "# of Terminations": null,
+            "Address": "206 King Street West",
+            "#_of_Units": 122,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

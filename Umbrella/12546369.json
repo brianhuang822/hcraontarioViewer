@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Silver Manor Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 49,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Silver Manor Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "230",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "2499 Rutherford Road",
             "TELEPHONE": "416-414-0012",
             "FAX": "416-233-0222",
             "WEBSITEURL": "silvermanorhomes.com",
             "EMAIL": "anthony@silvermanorhomes.com",
-            "SUMM_FREEHOLD": 11,
-            "SUMM_CONDO": 38,
-            "SUMM_TOTAL": 49,
+            "SUMM_FREEHOLD": 23,
+            "SUMM_CONDO": 0,
+            "SUMM_TOTAL": 23,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,28 +30,25 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Sedilla Buildings Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48497",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Mompeo Estate Corp.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B45089",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Mompeo Estate Corp.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B45089",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Sabaudia Home Corp Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48963",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Sabaudia Home Corp Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48963",
-            "MEMBERLICENCESTATUS": "Licensed"
-        },
-        {
-            "MEMBERNAME": "Silver Arc Construction Ltd.",
-            "MEMBEROPERATINGNAME": "Silver Arc Construction Ltd.",
-            "MEMBERVBNUM": "B45163",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Silver Arc Construction Ltd.",
+            "MemberOperatingName": "Silver Arc Construction Ltd.",
+            "MemberVBNum": "B45163",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -168,15 +165,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Lakeville-Jackson's Point",
-            "Account Number": "B48497",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Lakeville-Jackson's Point",
+            "Account_Number": "B48497",
+            "Project_Status": "Completed",
             "Location": "GEORGINA",
-            "Address": " 110 Grew Blvd. ",
-            "# of Units": 44,
-            "# of Terminations": null,
+            "Address": "110 Grew Blvd.",
+            "#_of_Units": 44,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2024-04-04 00:00:00"
         }
     ]
 }

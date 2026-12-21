@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Renaissance Fine Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 3,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Renaissance Fine Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "20",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "330 Walmer Rd.",
             "TELEPHONE": "416/509-3036",
             "FAX": "905/889-5822",
             "WEBSITEURL": "www.rfhomes.ca",
             "EMAIL": "matt@rfhomes.ca",
-            "SUMM_FREEHOLD": 3,
+            "SUMM_FREEHOLD": 2,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 3,
+            "SUMM_TOTAL": 2,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Renaissance Fine Homes Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41611",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "2293273 Ontario Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41641",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2293273 Ontario Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41641",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Renaissance Fine Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41611",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -90,15 +92,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "The Maclean Estates at 7 Austin Terrace",
-            "Account Number": "B41641",
-            "Project Status": null,
+            "Condo_Project_Name": "The Maclean Estates at 7 Austin Terrace",
+            "Account_Number": "B41641",
+            "Project_Status": "Pending",
             "Location": "TORONTO",
             "Address": "7 Austin Terrace",
-            "# of Units": 2,
-            "# of Terminations": null,
+            "#_of_Units": 2,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ]
 }

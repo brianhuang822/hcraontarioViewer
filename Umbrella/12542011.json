@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Upperview Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 60,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Upperview Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "690",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "50 Greensbrough Village Circle",
             "TELEPHONE": "905-940-8853",
             "FAX": null,
             "WEBSITEURL": "www.upperviewhomes.com",
             "EMAIL": "mchan@upperviewhomes.com",
-            "SUMM_FREEHOLD": 60,
+            "SUMM_FREEHOLD": 69,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 60,
+            "SUMM_TOTAL": 69,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,34 +30,46 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Grandview Trail Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47921",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "615347 Ontario Limited",
+            "MemberOperatingName": "615347 Ontario Limited",
+            "MemberVBNum": "B62200",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Upperview Baldwin Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B44028",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Sunnidale Ventures GP Inc., in its capacity as general partner of and on behalf of Sunnidale Ventures LP",
+            "MemberOperatingName": "Sunnidale Ventures GP Inc., in its capacity as general partner of and on behalf of Sunnidale Ventures LP",
+            "MemberVBNum": "B63550",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Frankview Homes Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B40739",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Upperview Baldwin Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B44028",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "615347 Ontario Limited",
-            "MEMBEROPERATINGNAME": "615347 Ontario Limited",
-            "MEMBERVBNUM": "B62200",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Grandview Trail Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47921",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Upperview Homes Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B43929",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Frankview Homes Limited",
+            "MemberOperatingName": "Mark Tucciarone",
+            "MemberVBNum": "B40739",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "Upperview Homes Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B43929",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -216,5 +228,17 @@
             "OBC_WARRANTED_DEFECTS": 0
         }
     ],
-    "umbrellaCondoProjects": []
+    "umbrellaCondoProjects": [
+        {
+            "Condo_Project_Name": "Riverscape",
+            "Account_Number": "B63550",
+            "Project_Status": "Pending",
+            "Location": "WASAGA BEACH",
+            "Address": "529 Sunnidale Road",
+            "#_of_Units": 42,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        }
+    ]
 }

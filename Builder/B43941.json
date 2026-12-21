@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B43941",
+            "Account_Number": "B43941",
             "Umbrella": "Streetcar Developments",
-            "Umbrella ID": "12386791",
-            "VB_NAME": "77 & 79 EDR Inc.",
+            "Umbrella_ID": "12386791",
+            "VB_Name": "77 & 79 EDR Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2014-09-18",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-05 15:36:01.000 +0000",
-            "Expiry Date": "2024-09-19",
+            "HCRA_INITIALLICENSEDATE": "2014-09-18 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2026-09-19T05:00:25.000Z",
+            "Expiry_Date": "2026-09-19 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1230 Dundas Street East",
             "TELEPHONE": "416-686-9199",
             "FAX": "416-686-2245",
             "WEBSITEURL": "www.streetcar.ca",
             "EMAIL": "nancy@streetcar.ca",
-            "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
-            "TAB": null,
-            "BREACH": null,
+            "ACCOUNTNUMBER": "B43941",
+            "Total_Outstanding_Amount": 0,
+            "TAB": 0,
+            "BREACH": 0,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 738,
-            "SUMM_TOTAL": 738,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_CONDO": 843,
+            "SUMM_TOTAL": 843,
+            "SUMM_CC": 6,
+            "SUMM_MINOR": 4,
+            "SUMM_MINOR_AMT": 16407.09,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 16407.09
         }
     ],
     "builderPDOs": [
@@ -273,35 +273,36 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Riverside Square - North Building",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Riverside Square - Phase 2",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 30 Baseball Place ",
-            "# of Units": 308,
-            "# of Terminations": null,
+            "Address": "Baseball Place & Queen St E",
+            "#_of_Units": 227,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-07-25"
+            "Last_Status_Update": "2023-11-09 00:00:00"
         },
         {
-            "Condo Project Name": "Riverside Square Condominiums",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Riverside Square - North Building",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 15 & 25 Baseball Place ",
-            "# of Units": 308,
-            "# of Terminations": null,
+            "Address": "30 Baseball Place",
+            "#_of_Units": 308,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-12-21"
+            "Last_Status_Update": "2022-07-25 00:00:00"
         },
         {
-            "Condo Project Name": "Riverside Square - Phase 2",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Riverside Square Condominiums",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 45 Baseball Place & 665 Queen St E ",
-            "# of Units": 227,
-            "# of Terminations": null,
+            "Address": "15 & 25 Baseball Place",
+            "#_of_Units": 308,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2020-12-21 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

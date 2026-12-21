@@ -1,28 +1,28 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B43123",
+            "Account_Number": "B43123",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Queenston Group Properties Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Queenston Group Properties Inc.",
             "OPERATINGNAME": null,
             "CITY": "Queenston",
-            "HCRA_INITIALLICENSEDATE": "2013-09-23",
+            "HCRA_INITIALLICENSEDATE": "2013-09-23 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-15 20:03:19.000 +0000",
-            "Expiry Date": "2024-09-24",
+            "HCRA_LICENSERENEWEDON": "2026-08-24T20:57:36.000Z",
+            "Expiry_Date": "2027-09-24 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "72 Queenston Street",
             "TELEPHONE": "905-973-8973",
             "FAX": "905/468-0016",
-            "WEBSITEURL": "www.petitpalaishomes.com",
+            "WEBSITEURL": null,
             "EMAIL": "bernaccicarolyn@gmail.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 16,
-            "SUMM_CONDO": 0,
+            "SUMM_FREEHOLD": 15,
+            "SUMM_CONDO": 1,
             "SUMM_TOTAL": 16,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
@@ -93,15 +93,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "St James Residence",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "St James Residence",
+            "Project_Status": "In Progress",
             "Location": "NIAGARA ON THE LAKE",
             "Address": " 25 25 Sorensen Court ",
-            "# of Units": 4,
-            "# of Terminations": null,
+            "#_of_Units": 4,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

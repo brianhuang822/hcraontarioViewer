@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Agrigento Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 28,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Agrigento Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "1910",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "185 Valleyview Drive",
             "TELEPHONE": "905-541-6771",
             "FAX": null,
             "WEBSITEURL": "https://agrigentohomes.ca",
             "EMAIL": "carmgueli@gmail.com",
-            "SUMM_FREEHOLD": 18,
+            "SUMM_FREEHOLD": 19,
             "SUMM_CONDO": 10,
-            "SUMM_TOTAL": 28,
+            "SUMM_TOTAL": 29,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "1498515 Ontario Inc.",
-            "MEMBEROPERATINGNAME": "Agrigento Homes",
-            "MEMBERVBNUM": "B38865",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "1498515 Ontario Inc.",
+            "MemberOperatingName": "Agrigento Homes",
+            "MemberVBNum": "B38865",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Agrigento Scotland Inc.",
-            "MEMBEROPERATINGNAME": "Agrigento Scotland Inc.",
-            "MEMBERVBNUM": "B62654",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Agrigento Scotland Inc.",
+            "MemberOperatingName": "Agrigento Scotland Inc.",
+            "MemberVBNum": "B62654",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -242,5 +244,17 @@
             "OBC_WARRANTED_DEFECTS": 0
         }
     ],
-    "umbrellaCondoProjects": []
+    "umbrellaCondoProjects": [
+        {
+            "Condo_Project_Name": "TBD",
+            "Account_Number": "B38865",
+            "Project_Status": "Completed",
+            "Location": "HAMILTON",
+            "Address": " 111 Wilson Street East ",
+            "#_of_Units": 10,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2019-07-25 00:00:00"
+        }
+    ]
 }

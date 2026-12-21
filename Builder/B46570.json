@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46570",
+            "Account_Number": "B46570",
             "Umbrella": "Lifetime Developments/BLVD Developments",
-            "Umbrella ID": "11690534",
-            "VB_NAME": "Lifetime Edward Street Inc. as General Partner of and on Behalf of Lifetime Edward Street LP",
+            "Umbrella_ID": "11690534",
+            "VB_Name": "Lifetime Edward Street Inc. as General Partner of and on Behalf of Lifetime Edward Street LP",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2017-10-27",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-10-12 21:11:06.000 +0000",
-            "Expiry Date": "2024-10-28",
+            "HCRA_INITIALLICENSEDATE": "2017-10-27 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2024-10-28T05:00:26.000Z",
+            "Expiry_Date": "2024-10-28 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "49 Jackes Avenue",
             "TELEPHONE": "416-987-3344",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.lifetimedevelopments.com",
             "EMAIL": "reza@lifetimedevelopments.com",
             "ACCOUNTNUMBER": "B46570",
-            "Total Outstanding Amount": 1130,
+            "Total_Outstanding_Amount": 0,
             "TAB": 0,
-            "BREACH": 1130,
+            "BREACH": 0,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 560,
-            "SUMM_TOTAL": 560,
+            "SUMM_CONDO": 559,
+            "SUMM_TOTAL": 559,
             "SUMM_CC": 0,
             "SUMM_MINOR": 1,
             "SUMM_MINOR_AMT": 1016.15,
@@ -362,15 +362,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Panda Condos",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Panda Condos",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 20 Edward St. ",
-            "# of Units": 560,
-            "# of Terminations": null,
+            "Address": "20 Edward St.",
+            "#_of_Units": 560,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-06-30"
+            "Last_Status_Update": "2022-06-30 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

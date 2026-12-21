@@ -1,57 +1,61 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Dawn Victoria Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 10,
-            "TOTALUNITS": 273,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 25025.6,
+            "UmbrellaName": "Dawn Victoria Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 11,
+            "TotalUnits": "9287",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "31200.02",
             "ADDRESS": "1550 Yorkton Court",
             "TELEPHONE": "905-637-1777",
             "FAX": "905-637-1790",
             "WEBSITEURL": "www.dawnvictoriahomes.ca",
             "EMAIL": "karyn@dawnvictoriahomes.com",
-            "SUMM_FREEHOLD": 60,
-            "SUMM_CONDO": 213,
-            "SUMM_TOTAL": 273,
-            "SUMM_CC": 10,
-            "SUMM_MINOR": 3,
-            "SUMM_MINOR_AMT": 25025.6,
+            "SUMM_FREEHOLD": 9,
+            "SUMM_CONDO": 287,
+            "SUMM_TOTAL": 296,
+            "SUMM_CC": 11,
+            "SUMM_MINOR": 4,
+            "SUMM_MINOR_AMT": 31200.02,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 25025.6
+            "SUMM_TOTAL_CLAIMS": 31200.02
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Miraletto Holdings Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B24314",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Dawn Victoria Homes (Oakville) Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B43568",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Dawn Victoria Homes (Oakville) Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B43568",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Miraletto Holdings Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B24314",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Dawn Victoria Homes (Brantford) Limited",
-            "MEMBEROPERATINGNAME": "Dawn Victoria Homes",
-            "MEMBERVBNUM": "B24881",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Dawn Victoria Homes (Brantford) Limited",
+            "MemberOperatingName": "Dawn Victoria Homes",
+            "MemberVBNum": "B24881",
+            "MemberLicenceStatus": "Licensed with Conditions",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Basingstoke Enterprises Limited",
-            "MEMBEROPERATINGNAME": "Basingstoke Enterprises Limited",
-            "MEMBERVBNUM": "B11490",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Basingstoke Enterprises Limited",
+            "MemberOperatingName": "Basingstoke Enterprises Limited",
+            "MemberVBNum": "B11490",
+            "MemberLicenceStatus": "Licensed with Conditions",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -300,158 +304,169 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Brantwood Village",
-            "Account Number": "B43568",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Brantwood Village",
+            "Account_Number": "B24881",
+            "Project_Status": "Completed",
             "Location": "BRANTFORD",
-            "Address": " 677 Park Road ",
-            "# of Units": 86,
-            "# of Terminations": null,
+            "Address": "677 Park Road North",
+            "#_of_Units": 86,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2024-08-27 00:00:00"
         },
         {
-            "Condo Project Name": "Uptown",
-            "Account Number": "B11490",
-            "Project Status": null,
-            "Location": "OAKVILLE",
-            "Address": "2410 Barnboard Hollow",
-            "# of Units": 28,
-            "# of Terminations": null,
+            "Condo_Project_Name": "Locke Street Towns",
+            "Account_Number": "B24881",
+            "Project_Status": "Completed",
+            "Location": "HAMILTON",
+            "Address": "Poulette St / Blanshard St",
+            "#_of_Units": 27,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2023-03-28 00:00:00"
         },
         {
-            "Condo Project Name": "Central Park Towns",
-            "Account Number": "B11490",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Central Park Towns",
+            "Account_Number": "B11490",
+            "Project_Status": "Completed",
             "Location": "BURLINGTON",
             "Address": " 2362 New Street ",
-            "# of Units": 11,
-            "# of Terminations": null,
+            "#_of_Units": 11,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-01-16"
+            "Last_Status_Update": "2020-01-16 00:00:00"
         },
         {
-            "Condo Project Name": "Tannery",
-            "Account Number": "B43568",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Tannery",
+            "Account_Number": "B43568",
+            "Project_Status": "Completed",
             "Location": "WATERDOWN",
             "Address": "219 Dundas St. E.",
-            "# of Units": 40,
-            "# of Terminations": null,
+            "#_of_Units": 40,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-04-15"
+            "Last_Status_Update": "2019-04-15 00:00:00"
         },
         {
-            "Condo Project Name": "Ivy",
-            "Account Number": "B43568",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Ivy",
+            "Account_Number": "B43568",
+            "Project_Status": "Completed",
             "Location": "BURLINGTON",
             "Address": "405 Plains Rd. E.",
-            "# of Units": 25,
-            "# of Terminations": null,
+            "#_of_Units": 25,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-05-28"
+            "Last_Status_Update": "2018-05-28 00:00:00"
         },
         {
-            "Condo Project Name": "Harbour West",
-            "Account Number": "B24881",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Harbour West",
+            "Account_Number": "B24881",
+            "Project_Status": "Completed",
             "Location": "HAMILTON",
             "Address": "290 Barton St. W.",
-            "# of Units": 34,
-            "# of Terminations": null,
+            "#_of_Units": 34,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-12-27"
+            "Last_Status_Update": "2017-12-27 00:00:00"
         },
         {
-            "Condo Project Name": "West Village",
-            "Account Number": "B24881",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "West Village",
+            "Account_Number": "B24881",
+            "Project_Status": "Completed",
             "Location": "BURLINGTON",
             "Address": "70 Plains W.",
-            "# of Units": 43,
-            "# of Terminations": null,
+            "#_of_Units": 43,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-06-17"
+            "Last_Status_Update": "2016-06-17 00:00:00"
         },
         {
-            "Condo Project Name": "181 Plains Road",
-            "Account Number": "B43568",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "181 Plains Road",
+            "Account_Number": "B43568",
+            "Project_Status": "Completed",
             "Location": "BURLINGTON",
             "Address": "181 Plains Rd. W.",
-            "# of Units": 51,
-            "# of Terminations": null,
+            "#_of_Units": 51,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2013-12-19"
+            "Last_Status_Update": "2013-12-19 00:00:00"
         },
         {
-            "Condo Project Name": "THE NORTH MORRISON HOUSE",
-            "Account Number": "B24881",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "THE NORTH MORRISON HOUSE",
+            "Account_Number": "B24881",
+            "Project_Status": "Completed",
             "Location": "OAKVILLE",
             "Address": "390 Upper Middle Rd.",
-            "# of Units": 15,
-            "# of Terminations": null,
+            "#_of_Units": 15,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2006-07-14"
+            "Last_Status_Update": "2006-07-14 00:00:00"
         },
         {
-            "Condo Project Name": "WOODVIEW CONDOMINIUMS",
-            "Account Number": "B24314",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "WOODVIEW CONDOMINIUMS",
+            "Account_Number": "B24314",
+            "Project_Status": "Completed",
             "Location": "STONEY CREEK",
             "Address": "590-610 Hwy. #8",
-            "# of Units": 28,
-            "# of Terminations": null,
+            "#_of_Units": 28,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1995-11-06"
+            "Last_Status_Update": "1995-11-06 00:00:00"
         },
         {
-            "Condo Project Name": "SCENIC WOODS",
-            "Account Number": "B24881",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "SCENIC WOODS",
+            "Account_Number": "B24881",
+            "Project_Status": "Completed",
             "Location": "BRANTFORD",
             "Address": "34 Hardy Road",
-            "# of Units": 16,
-            "# of Terminations": null,
+            "#_of_Units": 16,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1995-01-04"
+            "Last_Status_Update": "1995-01-04 00:00:00"
         },
         {
-            "Condo Project Name": "Brantwood Village",
-            "Account Number": "B24881",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Brantwood Village",
+            "Account_Number": "B43568",
+            "Project_Status": "In Progress",
             "Location": "BRANTFORD",
-            "Address": " 1-677 Powerline Rd. ",
-            "# of Units": 46,
-            "# of Terminations": null,
+            "Address": "677 Park Road",
+            "#_of_Units": 86,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "Brantwood Village",
-            "Account Number": "B24881",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Brantwood Village",
+            "Account_Number": "B24881",
+            "Project_Status": "In Progress",
             "Location": "BRANTFORD",
-            "Address": " 677 Park Rd. N. ",
-            "# of Units": 40,
-            "# of Terminations": null,
+            "Address": "677 Park Rd. N.",
+            "#_of_Units": 0,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "Locke Street Towns",
-            "Account Number": "B24881",
-            "Project Status": "In Progress",
-            "Location": "HAMILTON",
-            "Address": " 85 Poulette St. ",
-            "# of Units": 27,
-            "# of Terminations": null,
+            "Condo_Project_Name": "Stonehaven",
+            "Account_Number": "B11490",
+            "Project_Status": "Pending",
+            "Location": "BURLINGTON",
+            "Address": "Oakes Common",
+            "#_of_Units": 10,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Uptown",
+            "Account_Number": "B11490",
+            "Project_Status": "Pending",
+            "Location": "OAKVILLE",
+            "Address": "2410 Barnboard Hollow",
+            "#_of_Units": 28,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

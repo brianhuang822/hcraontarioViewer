@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48048",
+            "Account_Number": "B48048",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "2658718 Ontario Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "2658718 Ontario Inc.",
             "OPERATINGNAME": null,
             "CITY": "Oldcastle",
-            "HCRA_INITIALLICENSEDATE": "2020-06-03",
+            "HCRA_INITIALLICENSEDATE": "2020-06-03 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-07-12 19:21:31.000 +0000",
-            "Expiry Date": "2024-06-04",
+            "HCRA_LICENSERENEWEDON": "2026-08-18T12:15:52.000Z",
+            "Expiry_Date": "2027-06-04 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "2504 Binder Crescent",
             "TELEPHONE": "519-737-1292",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "dpetretta@petcon.net",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 189,
-            "SUMM_TOTAL": 189,
+            "SUMM_CONDO": 191,
+            "SUMM_TOTAL": 191,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -79,25 +79,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Crossings at Heritage 2.0",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Crossings at Heritage 2.0",
+            "Project_Status": "Completed",
             "Location": "LASALLE",
-            "Address": " 2550 Sandwich West Parkway ",
-            "# of Units": 148,
-            "# of Terminations": null,
+            "Address": "2550 Sandwich West Parkway",
+            "#_of_Units": 148,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2023-11-06"
+            "Last_Status_Update": "2023-11-06 00:00:00"
         },
         {
-            "Condo Project Name": "The Crossings at Heritage",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Crossings at Heritage",
+            "Project_Status": "Completed",
             "Location": "LASALLE",
             "Address": " 4578 Huron Church Line Road ",
-            "# of Units": 63,
-            "# of Terminations": null,
+            "#_of_Units": 63,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-02-02"
+            "Last_Status_Update": "2022-02-02 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

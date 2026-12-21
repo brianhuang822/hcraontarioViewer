@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B42412",
+            "Account_Number": "B42412",
             "Umbrella": "Remington Homes",
-            "Umbrella ID": "3317",
-            "VB_NAME": "Remington Georgetown Inc.",
+            "Umbrella_ID": "3317",
+            "VB_Name": "Remington Georgetown Inc.",
             "OPERATINGNAME": null,
             "CITY": "Vaughan",
-            "HCRA_INITIALLICENSEDATE": "2012-09-27",
+            "HCRA_INITIALLICENSEDATE": "2012-09-27 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-06 18:17:59.000 +0000",
-            "Expiry Date": "2024-09-28",
+            "HCRA_LICENSERENEWEDON": "2026-08-28T20:37:43.000Z",
+            "Expiry_Date": "2027-09-28 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "7501 Keele Street",
             "TELEPHONE": "905-761-8200",
             "FAX": "905-761-8201",
             "WEBSITEURL": "www.remingtongroupinc.com",
             "EMAIL": "lowriseservice@remingtongroupinc.com",
-            "ACCOUNTNUMBER": "B42412",
-            "Total Outstanding Amount": 1130,
-            "TAB": 1130,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 685,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 685,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": 570,
+            "SUMM_CONDO": 21,
+            "SUMM_TOTAL": 591,
             "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -684,6 +684,18 @@
             "MEMBERLICENCESTATUS": "Expired"
         }
     ],
-    "builderCondoProjects": [],
-    "builderConditions": []
+    "builderCondoProjects": [
+        {
+            "Condo_Project_Name": "Juniper Gate",
+            "Project_Status": "Pending",
+            "Location": "HALTON HILLS",
+            "Address": "15651 10 Side Road",
+            "#_of_Units": 88,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        }
+    ],
+    "builderConditions": [],
+    "builderNOPs": []
 }

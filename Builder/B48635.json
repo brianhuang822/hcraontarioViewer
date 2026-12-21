@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48635",
+            "Account_Number": "B48635",
             "Umbrella": "Your Home Developments",
-            "Umbrella ID": "12539095",
-            "VB_NAME": "Your Home Developments (Franklin) Inc.",
+            "Umbrella_ID": "12539095",
+            "VB_Name": "Your Home Developments (Franklin) Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2020-10-23",
+            "HCRA_INITIALLICENSEDATE": "2020-10-23 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-10-06 13:48:23.000 +0000",
-            "Expiry Date": "2024-10-24",
+            "HCRA_LICENSERENEWEDON": "2026-12-08T20:20:48.000Z",
+            "Expiry_Date": "2027-10-24 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "4965 Steeles Avenue West",
             "TELEPHONE": "416-745-6686",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "https://www.yhdev.ca",
             "EMAIL": "Karen@yhdev.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_FREEHOLD": 7,
+            "SUMM_CONDO": 24,
+            "SUMM_TOTAL": 31,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -211,15 +211,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Village of Highland Creek",
-            "Project Status": null,
+            "Condo_Project_Name": "The Village of Highland Creek",
+            "Project_Status": "Pending",
             "Location": "TORONTO",
-            "Address": " 7 Franklin Ave. ",
-            "# of Units": 32,
-            "# of Terminations": null,
+            "Address": "7 Franklin Ave.",
+            "#_of_Units": 32,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

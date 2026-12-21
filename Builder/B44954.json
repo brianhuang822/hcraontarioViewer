@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44954",
+            "Account_Number": "B44954",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "King David Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "King David Inc.",
             "OPERATINGNAME": "King David Inc.",
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2016-01-05",
+            "HCRA_INITIALLICENSEDATE": "2016-01-05 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-10-31 22:10:12.000 +0000",
-            "Expiry Date": "2024-01-06",
+            "HCRA_LICENSERENEWEDON": "2024-10-31T15:53:56.000Z",
+            "Expiry_Date": "2025-01-06 00:00:00",
             "RENL_IN_PROCESS_FLAG": "Y",
             "ADDRESS": "212 King Street West",
             "TELEPHONE": "416-971-3323",
@@ -18,13 +18,13 @@
             "WEBSITEURL": "www.catherdraltown.com",
             "EMAIL": "hughesc@romandale.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
+            "SUMM_CONDO": 85,
+            "SUMM_TOTAL": 85,
+            "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -93,15 +93,37 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Cathedraltown Courtyards",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Cathedraltown Courtyards",
+            "Project_Status": "Completed",
             "Location": "MARKHAM",
-            "Address": " 101 Cathedral High St. ",
-            "# of Units": 103,
-            "# of Terminations": null,
+            "Address": "101 Cathedral High St.",
+            "#_of_Units": 103,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2024-08-21 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": [],
+    "builderInsolvency": [
+        {
+            "ACCOUNT": "King David Inc.",
+            "LICENSE_NUMBER": "B44954",
+            "LICENSE_STATUS": "Licensed",
+            "OBD_BANNER_POSTED": "Yes",
+            "DOCUMENT_NAME": "Receivership Order",
+            "DOC_SHAREPOINT_URL": "https://hcraontario.sharepoint.com/:b:/s/CRMProdPublic/IQBmh3EWGTGCSbNMHSmXyROHAcHLlCvQ0685zXpdsws39EY",
+            "CRM_FLAG_ADDED": "Yes",
+            "RELATED_ENTITIES": "No",
+            "INSOLVENCY_PROCEEDING_TYPE": "Receivership",
+            "INSOLVENCY_FIRM": "RSM Canada Limited",
+            "PROJECT_NAMES": null,
+            "INSPECTION_OPENED": "Yes",
+            "DECISION_DATE": "2023-12-12",
+            "DATE_HCRA_INFORMED": "2024-08-12",
+            "INSOLVENCY_POSTED_DATE": null,
+            "INSOLVENCY_DISSOLVED_DATE": null,
+            "OBD_INTEGRATION_FIELD": "{\"Account\":\"King David Inc.\",\"licenceNumber\":\"B44954\",\"obdBannerPosted\":\"Yes\",\"DocumentName\":\"Receivership Order\",\"documentSharepointUrl\":\"https://hcraontario.sharepoint.com/:b:/s/CRMProdPublic/IQBmh3EWGTGCSbNMHSmXyROHAcHLlCvQ0685zXpdsws39EY\"}"
+        }
+    ]
 }

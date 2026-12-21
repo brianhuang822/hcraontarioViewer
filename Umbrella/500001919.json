@@ -1,16 +1,16 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Red Pine Canopy",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": null,
-            "TOTALUNITS": null,
-            "CONDOCOUNT": null,
+            "UmbrellaName": "Red Pine Canopy",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": null,
+            "TotalUnits": null,
+            "CondoCount": null,
             "TOTAL_CLAIMS": null,
             "ADDRESS": "3190 Harvester Road",
             "TELEPHONE": "416-988-6077",
@@ -30,41 +30,50 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Brantwood School Inc.",
-            "MEMBEROPERATINGNAME": "Brantwood School Inc.",
-            "MEMBERVBNUM": "B61704",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Randall Oakville Developments Ltd.",
+            "MemberOperatingName": "Randall Oakville Developments Ltd.",
+            "MemberVBNum": "B63682",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Bronte Lakeside Ltd.",
-            "MEMBEROPERATINGNAME": "Bronte Lakeside Ltd",
-            "MEMBERVBNUM": "B60798",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Bronte Lakeside Ltd.",
+            "MemberOperatingName": "Bronte Lakeside Ltd",
+            "MemberVBNum": "B60798",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "Brantwood School Inc.",
+            "MemberOperatingName": "Brantwood School Inc.",
+            "MemberVBNum": "B61704",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "The Residences at Bronte Lakeside",
-            "Account Number": "B60798",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Residences at Bronte Lakeside",
+            "Account_Number": "B60798",
+            "Project_Status": "In Progress",
             "Location": "OAKVILLE",
-            "Address": " 2432 Lakeshore Road West ",
-            "# of Units": 196,
-            "# of Terminations": null,
+            "Address": "85 Bronte,",
+            "#_of_Units": 196,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "The Residences at Brantwood School",
-            "Account Number": "B61704",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Residences at Brantwood School",
+            "Account_Number": "B61704",
+            "Project_Status": "In Progress",
             "Location": "OAKVILLE",
-            "Address": " 221 Allan Street ",
-            "# of Units": 9,
-            "# of Terminations": null,
+            "Address": "221 Allan Street",
+            "#_of_Units": 9,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ]
 }

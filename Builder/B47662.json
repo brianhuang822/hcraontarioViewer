@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47662",
+            "Account_Number": "B47662",
             "Umbrella": "Altree",
-            "Umbrella ID": "500000221",
-            "VB_NAME": "Zorra Street Developments Inc.",
+            "Umbrella_ID": "500000221",
+            "VB_Name": "Zorra Street Developments Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2019-08-12",
+            "HCRA_INITIALLICENSEDATE": "2019-08-12 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-07-11 13:28:14.000 +0000",
-            "Expiry Date": "2024-08-13",
+            "HCRA_LICENSERENEWEDON": "2026-06-16T13:51:06.000Z",
+            "Expiry_Date": "2027-08-13 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "2828 Bathurst Street, Suite 300",
             "TELEPHONE": "647-715-5711",
@@ -18,13 +18,13 @@
             "WEBSITEURL": null,
             "EMAIL": "info@altreedev.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 373,
-            "SUMM_TOTAL": 373,
-            "SUMM_CC": 0,
+            "SUMM_CONDO": 459,
+            "SUMM_TOTAL": 459,
+            "SUMM_CC": 4,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -132,15 +132,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Thirty Six Zorra",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Thirty Six Zorra",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 36 Zorra St. ",
-            "# of Units": 459,
-            "# of Terminations": null,
+            "Address": "36 Zorra St.",
+            "#_of_Units": 459,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2024-02-29 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

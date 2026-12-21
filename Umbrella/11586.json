@@ -1,65 +1,68 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Whalley Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 0,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Whalley Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": null,
+            "TotalUnits": null,
+            "CondoCount": null,
+            "TOTAL_CLAIMS": null,
             "ADDRESS": "5606 Westdel Bourne",
             "TELEPHONE": "(519)439-0721",
             "FAX": "(519)652-1549",
             "WEBSITEURL": null,
             "EMAIL": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Whalley Construction (1992) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B21833",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Whalley Construction (1992) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B21833",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1010960 Ontario Limited",
-            "MEMBEROPERATINGNAME": "Whalley Homes",
-            "MEMBERVBNUM": "B33958",
-            "MEMBERLICENCESTATUS": "Refused"
+            "MemberName": "1010960 Ontario Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B28219",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1010960 Ontario Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B28219",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "1010960 Ontario Limited",
+            "MemberOperatingName": "Whalley Homes",
+            "MemberVBNum": "B33958",
+            "MemberLicenceStatus": "Refused",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "HARMONIA GARDENS",
-            "Account Number": "B21833",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "HARMONIA GARDENS",
+            "Account_Number": "B21833",
+            "Project_Status": "Completed",
             "Location": "LONDON",
             "Address": "1225 Cheapside Street",
-            "# of Units": 16,
-            "# of Terminations": null,
+            "#_of_Units": 16,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1993-11-19"
+            "Last_Status_Update": "1993-11-19 00:00:00"
         }
     ]
 }

@@ -1,82 +1,86 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Times Developments",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 0,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Times Developments",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": null,
+            "TotalUnits": null,
+            "CondoCount": null,
+            "TOTAL_CLAIMS": null,
             "ADDRESS": "330 Hwy. 7. E.",
             "TELEPHONE": "(905)882-4272",
             "FAX": "(905)882-4463",
             "WEBSITEURL": null,
             "EMAIL": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "735373 Ontario Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B18506",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "704312 Ontario Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B24003",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Times Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B9322",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Times Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B9322",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Times Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B24002",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "735373 Ontario Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B18506",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "704312 Ontario Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B24003",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Times Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B24002",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "HYCREST RESIDENCE",
-            "Account Number": "B24003",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "HYCREST RESIDENCE",
+            "Account_Number": "B24003",
+            "Project_Status": "Completed",
             "Location": "NORTH YORK",
             "Address": "1 Hycrest Ave. (386 Sheppard Avenue)",
-            "# of Units": 69,
-            "# of Terminations": null,
+            "#_of_Units": 69,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1996-01-16"
+            "Last_Status_Update": "1996-01-16 00:00:00"
         },
         {
-            "Condo Project Name": "HWY #7 CONDO",
-            "Account Number": "B18506",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "HWY #7 CONDO",
+            "Account_Number": "B18506",
+            "Project_Status": "In Progress",
             "Location": "RICHMOND HILL",
             "Address": "350 Hyway 7 e",
-            "# of Units": 44,
-            "# of Terminations": null,
+            "#_of_Units": 44,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ]
 }

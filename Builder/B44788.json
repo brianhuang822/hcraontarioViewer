@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44788",
+            "Account_Number": "B44788",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Caliber Structures Limited",
+            "Umbrella_ID": null,
+            "VB_Name": "Caliber Structures Limited",
             "OPERATINGNAME": null,
             "CITY": "East York",
-            "HCRA_INITIALLICENSEDATE": "2015-11-24",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-10-22 17:39:26.000 +0000",
-            "Expiry Date": "2024-11-25",
+            "HCRA_INITIALLICENSEDATE": "2015-11-24 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2026-11-25T06:00:32.000Z",
+            "Expiry_Date": "2026-11-25 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "209 Wicksteed Avenue",
             "TELEPHONE": "416-366-9400",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.caliberstructers.com",
             "EMAIL": "ken@caliberstructures.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_FREEHOLD": 5,
+            "SUMM_CONDO": 546,
+            "SUMM_TOTAL": 551,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -64,5 +64,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44583",
+            "Account_Number": "B44583",
             "Umbrella": "Ace Group",
-            "Umbrella ID": "12546577",
-            "VB_NAME": "ISRR Holdings Inc.",
+            "Umbrella_ID": "12546577",
+            "VB_Name": "ISRR Holdings Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2015-07-07",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-09 14:35:27.000 +0000",
-            "Expiry Date": "2024-07-08",
+            "HCRA_INITIALLICENSEDATE": "2015-07-07 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2025-07-08T05:00:27.000Z",
+            "Expiry_Date": "2025-07-08 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "200 Consumers Rd #212",
             "TELEPHONE": "416-204-1222",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.acedev.ca",
             "EMAIL": "acedevgrp@gmail.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
+            "SUMM_FREEHOLD": 83,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 3,
-            "SUMM_MINOR_AMT": 22500,
+            "SUMM_TOTAL": 83,
+            "SUMM_CC": 11,
+            "SUMM_MINOR": 6,
+            "SUMM_MINOR_AMT": 55973.35,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 22500
+            "SUMM_TOTAL_CLAIMS": 55973.35
         }
     ],
     "builderPDOs": [
@@ -167,5 +167,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,24 +1,24 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B61161",
+            "Account_Number": "B61161",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Richmond Hill Re-Dev Corporation",
+            "Umbrella_ID": null,
+            "VB_Name": "Richmond Hill Re-Dev Corporation",
             "OPERATINGNAME": "Richmond Hill Re-Dev Corporation",
             "CITY": "Unionville",
-            "HCRA_INITIALLICENSEDATE": "2022-03-31",
+            "HCRA_INITIALLICENSEDATE": "2022-03-31 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-14 16:22:38.000 +0000",
-            "Expiry Date": "2024-04-01",
-            "RENL_IN_PROCESS_FLAG": "N",
+            "HCRA_LICENSERENEWEDON": "2025-03-11T14:56:42.000Z",
+            "Expiry_Date": "2024-04-01 00:00:00",
+            "RENL_IN_PROCESS_FLAG": "Y",
             "ADDRESS": "157 Main Street",
             "TELEPHONE": "416-949-8305",
             "FAX": null,
             "WEBSITEURL": "http://www.watfordgroup.com",
             "EMAIL": "fernand@watfordgroup.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -71,5 +71,27 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": [],
+    "builderInsolvency": [
+        {
+            "ACCOUNT": "Richmond Hill Re-Dev Corporation",
+            "LICENSE_NUMBER": "B61161",
+            "LICENSE_STATUS": "Licensed",
+            "OBD_BANNER_POSTED": "Yes",
+            "DOCUMENT_NAME": "Receivership Order",
+            "DOC_SHAREPOINT_URL": "https://hcraontario.sharepoint.com/:b:/s/CRMProdPublic/IQDQ_E203RQNQKCkjDLgs02HAePpSkvuqBZfoptBkzipeRI",
+            "CRM_FLAG_ADDED": "Yes",
+            "RELATED_ENTITIES": "No",
+            "INSOLVENCY_PROCEEDING_TYPE": "Receivership",
+            "INSOLVENCY_FIRM": "TDB Restructuring Limited",
+            "PROJECT_NAMES": null,
+            "INSPECTION_OPENED": "Yes",
+            "DECISION_DATE": "2023-05-08",
+            "DATE_HCRA_INFORMED": "2024-11-26",
+            "INSOLVENCY_POSTED_DATE": null,
+            "INSOLVENCY_DISSOLVED_DATE": null,
+            "OBD_INTEGRATION_FIELD": "{\"Account\":\"Richmond Hill Re-Dev Corporation\",\"licenceNumber\":\"B61161\",\"obdBannerPosted\":\"Yes\",\"DocumentName\":\"Receivership Order\",\"documentSharepointUrl\":\"https://hcraontario.sharepoint.com/:b:/s/CRMProdPublic/IQDQ_E203RQNQKCkjDLgs02HAePpSkvuqBZfoptBkzipeRI\"}"
+        }
+    ]
 }

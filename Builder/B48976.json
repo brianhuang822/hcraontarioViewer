@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48976",
+            "Account_Number": "B48976",
             "Umbrella": "Venetian Homes",
-            "Umbrella ID": "12542188",
-            "VB_NAME": "2452595 Ontario Ltd.",
+            "Umbrella_ID": "12542188",
+            "VB_Name": "2452595 Ontario Ltd.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2021-01-21",
+            "HCRA_INITIALLICENSEDATE": "2021-01-21 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-12-15 23:02:55.000 +0000",
-            "Expiry Date": "2025-01-22",
+            "HCRA_LICENSERENEWEDON": "2026-12-10T15:33:41.000Z",
+            "Expiry_Date": "2028-01-22 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "220 Duncan Mill Road ",
             "TELEPHONE": "416-444-8780",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "mabhary@aryacorp.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 36,
-            "SUMM_TOTAL": 36,
+            "SUMM_CONDO": 60,
+            "SUMM_TOTAL": 60,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -103,15 +103,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Montgomery Meadows",
-            "Project Status": null,
+            "Condo_Project_Name": "Montgomery Meadows",
+            "Project_Status": "Pending",
             "Location": "UXBRIDGE",
-            "Address": " 231 Reach Street ",
-            "# of Units": 62,
-            "# of Terminations": null,
+            "Address": "231 Reach Street",
+            "#_of_Units": 62,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

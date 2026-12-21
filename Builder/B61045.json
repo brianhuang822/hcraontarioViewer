@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B61045",
+            "Account_Number": "B61045",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "AliAce Corp.",
+            "Umbrella_ID": null,
+            "VB_Name": "AliAce Corp.",
             "OPERATINGNAME": "AliAce Corp.",
             "CITY": "Woodstock",
-            "HCRA_INITIALLICENSEDATE": "2022-04-12",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-19 18:55:35.000 +0000",
-            "Expiry Date": "2024-04-13",
+            "HCRA_INITIALLICENSEDATE": "2022-04-12 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2025-04-13T05:00:14.000Z",
+            "Expiry_Date": "2025-04-13 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "545867 Pattullo Avenue",
             "TELEPHONE": "226-883-1818",
             "FAX": null,
             "WEBSITEURL": null,
             "EMAIL": "aliace.corp@gmail.com",
-            "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
-            "TAB": null,
-            "BREACH": null,
-            "SUMM_FREEHOLD": null,
-            "SUMM_CONDO": null,
-            "SUMM_TOTAL": null,
-            "SUMM_CC": null,
-            "SUMM_MINOR": null,
-            "SUMM_MINOR_AMT": null,
-            "SUMM_MAJOR": null,
-            "SUMM_MAJOR_AMT": null,
-            "SUMM_TOTAL_CLAIMS": null
+            "ACCOUNTNUMBER": "B61045",
+            "Total_Outstanding_Amount": 0,
+            "TAB": 0,
+            "BREACH": 0,
+            "SUMM_FREEHOLD": 4,
+            "SUMM_CONDO": 0,
+            "SUMM_TOTAL": 4,
+            "SUMM_CC": 3,
+            "SUMM_MINOR": 3,
+            "SUMM_MINOR_AMT": 53034.26,
+            "SUMM_MAJOR": 0,
+            "SUMM_MAJOR_AMT": 0,
+            "SUMM_TOTAL_CLAIMS": 53034.26
         }
     ],
     "builderPDOs": [
@@ -92,5 +92,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

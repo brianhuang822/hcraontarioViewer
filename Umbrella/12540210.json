@@ -1,26 +1,26 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Balder Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 2,
-            "TOTALUNITS": 20,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Balder Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "160",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "5140 Yonge Street",
             "TELEPHONE": "416-834-1846",
             "FAX": "416-487-8867",
             "WEBSITEURL": " ",
             "EMAIL": "babalderlou73@yahoo.ca",
-            "SUMM_FREEHOLD": 20,
+            "SUMM_FREEHOLD": 16,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 20,
-            "SUMM_CC": 2,
+            "SUMM_TOTAL": 16,
+            "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -30,28 +30,32 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Croft & Hill Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48384",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Avenue - St Clements Holdings Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B61108",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Balder Corporation",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B42112",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "2013940 Ontario Ltd.",
+            "MemberOperatingName": "B.A.BALDERLOU HOMES",
+            "MemberVBNum": "B34179",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2013940 Ontario Ltd.",
-            "MEMBEROPERATINGNAME": "B.A.BALDERLOU HOMES",
-            "MEMBERVBNUM": "B34179",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Croft & Hill Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48384",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Avenue - St Clements Holdings Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B61108",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Balder Corporation",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B42112",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -234,26 +238,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "340 St. Clements",
-            "Account Number": "B61108",
-            "Project Status": null,
-            "Location": "TORONTO",
-            "Address": " 340 St Clements Ave ",
-            "# of Units": 6,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Croft & Hill",
-            "Account Number": "B48384",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Croft & Hill",
+            "Account_Number": "B48384",
+            "Project_Status": "In Progress",
             "Location": "TORONTO",
             "Address": " 36 - 40 Churchill Ave. ",
-            "# of Units": 14,
-            "# of Terminations": null,
+            "#_of_Units": 14,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ]
 }

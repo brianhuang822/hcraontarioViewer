@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46255",
+            "Account_Number": "B46255",
             "Umbrella": "Tridel",
-            "Umbrella ID": "796",
-            "VB_NAME": "Residences At Bianca Inc.",
+            "Umbrella_ID": "796",
+            "VB_Name": "Residences At Bianca Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2017-06-06",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-08 16:32:36.000 +0000",
-            "Expiry Date": "2024-06-07",
+            "HCRA_INITIALLICENSEDATE": "2017-06-06 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2026-06-07T05:00:13.000Z",
+            "Expiry_Date": "2026-06-07 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "4800 Dufferin Street",
             "TELEPHONE": "416-661-9290",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.tridel.com",
             "EMAIL": "CMak@Tridel.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -1271,15 +1271,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Bianca",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Bianca",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 280 Howland Ave. ",
-            "# of Units": 216,
-            "# of Terminations": null,
+            "Address": "280 Howland Ave.",
+            "#_of_Units": 216,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-08-11"
+            "Last_Status_Update": "2022-08-11 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

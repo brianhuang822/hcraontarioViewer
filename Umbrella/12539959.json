@@ -1,75 +1,82 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Allan Bateman",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 14,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 11033.08,
+            "UmbrellaName": "Allan Bateman",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "120",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "P.O. Box 4137 Station East",
             "TELEPHONE": "613-859-0933",
             "FAX": "613-233-2403",
             "WEBSITEURL": " ",
             "EMAIL": "prestwick24@gmail.com",
             "SUMM_FREEHOLD": 12,
-            "SUMM_CONDO": 2,
-            "SUMM_TOTAL": 14,
+            "SUMM_CONDO": 0,
+            "SUMM_TOTAL": 12,
             "SUMM_CC": 0,
-            "SUMM_MINOR": 1,
-            "SUMM_MINOR_AMT": 11033.08,
+            "SUMM_MINOR": 0,
+            "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 11033.08
+            "SUMM_TOTAL_CLAIMS": 0
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Prestwick Building Corporation",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B39238",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Allan Bateman Construction Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B917",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1130008 Ontario Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B27035",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Prestwick Building Corporation",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B39238",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1130008 Ontario Inc",
-            "MEMBEROPERATINGNAME": "Seneca Place",
-            "MEMBERVBNUM": "B25017",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Prestwick Building Corporation",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B31657",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Allan Bateman Construction Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B917",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "1130008 Ontario Inc",
+            "MemberOperatingName": "Seneca Place",
+            "MemberVBNum": "B25017",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Rideau Glen Developments Inc.",
-            "MEMBEROPERATINGNAME": "Rideau",
-            "MEMBERVBNUM": "B19267",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Rideau Glen Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B706",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Prestwick Building Corporation",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B31657",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "1130008 Ontario Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B27035",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Rideau Glen Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B706",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Rideau Glen Developments Inc.",
+            "MemberOperatingName": "Rideau",
+            "MemberVBNum": "B19267",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -274,48 +281,48 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "50 Craig Street",
-            "Account Number": "B39238",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "50 Craig Street",
+            "Account_Number": "B39238",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": "50 Craig St.",
-            "# of Units": 3,
-            "# of Terminations": null,
+            "#_of_Units": 3,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2014-05-09"
+            "Last_Status_Update": "2014-05-09 00:00:00"
         },
         {
-            "Condo Project Name": "Queen Elizabeth",
-            "Account Number": "B39238",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Queen Elizabeth",
+            "Account_Number": "B39238",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
-            "Address": " 72 Queen Elizabeth Drive ",
-            "# of Units": 3,
-            "# of Terminations": null,
+            "Address": "72 Queen Elizabeth Drive",
+            "#_of_Units": 3,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2008-09-16"
+            "Last_Status_Update": "2008-09-16 00:00:00"
         },
         {
-            "Condo Project Name": "FULTON HOUSE",
-            "Account Number": "B19267",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "FULTON HOUSE",
+            "Account_Number": "B19267",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": "499 Sunnyside Ave.",
-            "# of Units": 30,
-            "# of Terminations": null,
+            "#_of_Units": 30,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1991-02-27"
+            "Last_Status_Update": "1991-02-27 00:00:00"
         },
         {
-            "Condo Project Name": null,
-            "Account Number": "B706",
-            "Project Status": "Completed",
+            "Condo_Project_Name": null,
+            "Account_Number": "B706",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": "Havelock & Greenfield",
-            "# of Units": 12,
-            "# of Terminations": null,
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1986-08-01"
+            "Last_Status_Update": "1986-08-01 00:00:00"
         }
     ]
 }

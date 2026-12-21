@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46802",
+            "Account_Number": "B46802",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "2114 Yonge Street Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "2114 Yonge Street Inc.",
             "OPERATINGNAME": null,
             "CITY": "Vaughan",
-            "HCRA_INITIALLICENSEDATE": "2018-04-23",
+            "HCRA_INITIALLICENSEDATE": "2018-04-23 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-14 15:50:19.000 +0000",
-            "Expiry Date": "2024-04-24",
+            "HCRA_LICENSERENEWEDON": "2026-03-11T15:25:46.000Z",
+            "Expiry_Date": "2027-04-24 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "58 Meadowland Court",
             "TELEPHONE": "289-657-9788",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "http://uovoresidences.com",
             "EMAIL": "Shakeel@shercorp.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 48,
+            "SUMM_TOTAL": 48,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -72,15 +72,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Uovo Condominiums",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Uovo Condominiums",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 2112-2114 Yonge St. ",
-            "# of Units": 70,
-            "# of Terminations": null,
+            "Address": "1 Hillsdale Ave W",
+            "#_of_Units": 70,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2026-03-24 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

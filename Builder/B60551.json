@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60551",
+            "Account_Number": "B60551",
             "Umbrella": "The Remington Group",
-            "Umbrella ID": "12538591",
-            "VB_NAME": "Gallery Square Tower Inc.",
+            "Umbrella_ID": "12538591",
+            "VB_Name": "Gallery Square Tower Inc.",
             "OPERATINGNAME": "Gallery Square Tower Inc.",
             "CITY": "Vaughan",
-            "HCRA_INITIALLICENSEDATE": "2021-08-17",
+            "HCRA_INITIALLICENSEDATE": "2021-08-17 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-07-06 17:47:49.000 +0000",
-            "Expiry Date": "2024-08-18",
+            "HCRA_LICENSERENEWEDON": "2026-07-06T23:12:03.000Z",
+            "Expiry_Date": "2027-08-18 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "7501 Keele Street",
             "TELEPHONE": "905-761-8200",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "http://www.remingtongroupinc.com",
             "EMAIL": "lpereira@remingtongroupinc.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 420,
+            "SUMM_TOTAL": 420,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -213,15 +213,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Gallery Towers",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Gallery Towers",
+            "Project_Status": "Completed",
             "Location": "MARKHAM",
-            "Address": " 38 and 56 Andre De Grasse St. ",
-            "# of Units": 483,
-            "# of Terminations": null,
+            "Address": "38 & 56 Andre De Grasse St.",
+            "#_of_Units": 483,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2025-10-28 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

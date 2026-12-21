@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B45027",
+            "Account_Number": "B45027",
             "Umbrella": "Lee Development Group",
-            "Umbrella ID": "11742798",
-            "VB_NAME": "Queen Developments Inc.",
+            "Umbrella_ID": "11742798",
+            "VB_Name": "Queen Developments Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2016-01-11",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2024-01-11 21:52:31.000 +0000",
-            "Expiry Date": "2025-01-12",
+            "HCRA_INITIALLICENSEDATE": "2016-01-11 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2026-01-12T06:00:18.000Z",
+            "Expiry_Date": "2026-01-12 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "7 Lee Centre Drive",
             "TELEPHONE": "416-922-2860",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.7stthomas.com",
             "EMAIL": "pquigley@stthomasdevelopments.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -139,15 +139,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "88 North",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "88 North",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": " 77 Shuter St. ",
-            "# of Units": 407,
-            "# of Terminations": null,
+            "#_of_Units": 407,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-09-04"
+            "Last_Status_Update": "2020-09-04 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

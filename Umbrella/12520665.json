@@ -1,26 +1,26 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Valente Development",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 3,
-            "TOTALUNITS": 629,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 81971.59,
+            "UmbrellaName": "Valente Development",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 4,
+            "TotalUnits": "348263",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "81971.59",
             "ADDRESS": "2985 Dougall Avenue",
             "TELEPHONE": "519-966-7777",
             "FAX": "519-972-8271",
             "WEBSITEURL": "www.valentehomes.com",
             "EMAIL": "kim@valentecorp.com",
-            "SUMM_FREEHOLD": 405,
-            "SUMM_CONDO": 224,
-            "SUMM_TOTAL": 629,
-            "SUMM_CC": 3,
+            "SUMM_FREEHOLD": 348,
+            "SUMM_CONDO": 263,
+            "SUMM_TOTAL": 611,
+            "SUMM_CC": 4,
             "SUMM_MINOR": 2,
             "SUMM_MINOR_AMT": 81971.59,
             "SUMM_MAJOR": 0,
@@ -30,34 +30,60 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Beachside Development Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48052",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Kingstown Development Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B60707",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Valente Development Corporation",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41813",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Valente Development Corporation",
+            "MemberOperatingName": "Valente Development",
+            "MemberVBNum": "B31210",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Oakdale Trails Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46644",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Beachside Development Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48052",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Valente Development Corporation",
-            "MEMBEROPERATINGNAME": "Valente Development",
-            "MEMBERVBNUM": "B31210",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Valente Development Corporation",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41813",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Kingstown Development Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B60707",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Oakdale Trails Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46644",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "LOV Development Corp.",
+            "MemberOperatingName": "LOV Development Corp.",
+            "MemberVBNum": "B64107",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "V. Team Construction Ltd.",
+            "MemberOperatingName": "V. Team Construction Ltd.",
+            "MemberVBNum": "B65158",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "Residences at Roseland Inc.",
+            "MemberOperatingName": "Residences at Roseland Inc.",
+            "MemberVBNum": "B65059",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -306,70 +332,81 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Beachside Condominiums",
-            "Account Number": "B48052",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Kingstown Commons",
+            "Account_Number": "B60707",
+            "Project_Status": "Completed",
+            "Location": "KINGSVILLE",
+            "Address": "190 Main St. E.",
+            "#_of_Units": 57,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2024-06-10 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Beachside Condominiums",
+            "Account_Number": "B48052",
+            "Project_Status": "Completed",
             "Location": "LAKESHORE",
             "Address": " 728 Brownstone Dr. ",
-            "# of Units": 58,
-            "# of Terminations": null,
+            "#_of_Units": 58,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-06-02"
+            "Last_Status_Update": "2022-06-02 00:00:00"
         },
         {
-            "Condo Project Name": "Beachside-Brownstones",
-            "Account Number": "B48052",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Beachside-Brownstones",
+            "Account_Number": "B48052",
+            "Project_Status": "Completed",
             "Location": "LAKESHORE",
             "Address": " 701-743 Brownstone Road. ",
-            "# of Units": 22,
-            "# of Terminations": null,
+            "#_of_Units": 22,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-03-21"
+            "Last_Status_Update": "2022-03-21 00:00:00"
         },
         {
-            "Condo Project Name": "Oakdale Trails Condominiums",
-            "Account Number": "B46644",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Oakdale Trails Condominiums",
+            "Account_Number": "B46644",
+            "Project_Status": "Completed",
             "Location": "LASALLE",
             "Address": " 5840 Newman Blvd. ",
-            "# of Units": 67,
-            "# of Terminations": null,
+            "#_of_Units": 67,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-11-10"
+            "Last_Status_Update": "2020-11-10 00:00:00"
         },
         {
-            "Condo Project Name": "Oakdale Trails Condominiums",
-            "Account Number": "B46644",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Oakdale Trails Condominiums",
+            "Account_Number": "B46644",
+            "Project_Status": "Completed",
             "Location": "LASALLE",
             "Address": " 5850 Newman Blvd. ",
-            "# of Units": 38,
-            "# of Terminations": null,
+            "#_of_Units": 38,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-02-11"
+            "Last_Status_Update": "2020-02-11 00:00:00"
         },
         {
-            "Condo Project Name": "Rivertown Terrace Condominiums",
-            "Account Number": "B31210",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Rivertown Terrace Condominiums",
+            "Account_Number": "B31210",
+            "Project_Status": "Completed",
             "Location": "WINDSOR",
             "Address": "8475 Wyndotte St. E.",
-            "# of Units": 56,
-            "# of Terminations": null,
+            "#_of_Units": 56,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-12-08"
+            "Last_Status_Update": "2016-12-08 00:00:00"
         },
         {
-            "Condo Project Name": "Kingstown Commons",
-            "Account Number": "B60707",
-            "Project Status": "In Progress",
-            "Location": "KINGSVILLE",
-            "Address": " 190 Main St. E. ",
-            "# of Units": 57,
-            "# of Terminations": null,
+            "Condo_Project_Name": "The Residences at Roseland",
+            "Account_Number": "B65059",
+            "Project_Status": "Pending",
+            "Location": "WINDSOR",
+            "Address": "455 Kennedy Drive",
+            "#_of_Units": 48,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ]
 }

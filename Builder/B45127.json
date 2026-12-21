@@ -1,30 +1,30 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B45127",
+            "Account_Number": "B45127",
             "Umbrella": "Freed Developments",
-            "Umbrella ID": "11769855",
-            "VB_NAME": "346 Davenport (Yorkville) Developments Limited",
+            "Umbrella_ID": "11769855",
+            "VB_Name": "346 Davenport (Yorkville) Developments Limited",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2016-05-17",
+            "HCRA_INITIALLICENSEDATE": "2016-05-17 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-14 14:46:10.000 +0000",
-            "Expiry Date": "2024-05-18",
+            "HCRA_LICENSERENEWEDON": "2026-10-16T19:56:35.000Z",
+            "Expiry_Date": "2027-05-18 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "552 Wellington Street West",
             "TELEPHONE": "416-781-5699",
             "FAX": "416-781-5567",
             "WEBSITEURL": "www.freeddevelopments.com",
             "EMAIL": "teena@freeddevelopments.com",
-            "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
-            "TAB": null,
-            "BREACH": null,
+            "ACCOUNTNUMBER": "B45127",
+            "Total_Outstanding_Amount": 0,
+            "TAB": 0,
+            "BREACH": 0,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 25,
-            "SUMM_TOTAL": 25,
-            "SUMM_CC": 0,
+            "SUMM_CONDO": 27,
+            "SUMM_TOTAL": 27,
+            "SUMM_CC": 2,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -391,15 +391,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "346 Davenport",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "346 Davenport",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 342-346 Davenport Rd. ",
-            "# of Units": 30,
-            "# of Terminations": null,
+            "Address": "Davenport Rd.",
+            "#_of_Units": 30,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2023-10-27 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

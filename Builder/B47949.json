@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47949",
+            "Account_Number": "B47949",
             "Umbrella": "Lanterra Developments",
-            "Umbrella ID": "12380291",
-            "VB_NAME": "Lanterra Parliament Developments Limited",
+            "Umbrella_ID": "12380291",
+            "VB_Name": "Lanterra Parliament Developments Limited",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2019-11-15",
+            "HCRA_INITIALLICENSEDATE": "2019-11-15 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-12-21 22:36:17.000 +0000",
-            "Expiry Date": "2024-12-22",
+            "HCRA_LICENSERENEWEDON": "2026-09-10T16:27:58.000Z",
+            "Expiry_Date": "2026-12-22 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "2811 Dufferin Street",
             "TELEPHONE": "416-635-7424",
@@ -18,18 +18,18 @@
             "WEBSITEURL": " ",
             "EMAIL": "mmandelbaum@lanterradev.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -333,15 +333,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "31 Parliament",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "31 Parliament",
+            "Project_Status": "In Progress",
             "Location": "TORONTO",
-            "Address": " 31 Parliament St. ",
-            "# of Units": 428,
-            "# of Terminations": null,
+            "Address": "31 Parliament St.",
+            "#_of_Units": 428,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

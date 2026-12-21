@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Garand Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 6,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Garand Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "80",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "68 Synergy Way",
             "TELEPHONE": "613-913-0409",
-            "FAX": "(613)733-6792",
+            "FAX": "613-733-6792",
             "WEBSITEURL": null,
             "EMAIL": "pierregarand2@gmail.com",
-            "SUMM_FREEHOLD": 6,
+            "SUMM_FREEHOLD": 8,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 6,
+            "SUMM_TOTAL": 8,
             "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,22 +30,25 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "W.L. Interests Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B6",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Pierre Garand Enterprises Ltd.",
+            "MemberOperatingName": "Garand Homes",
+            "MemberVBNum": "B27495",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Bernard Garand Enterprises Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B170",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Bernard Garand Enterprises Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B170",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Pierre Garand Enterprises Ltd.",
-            "MEMBEROPERATINGNAME": "Garand Homes",
-            "MEMBERVBNUM": "B27495",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "W.L. Interests Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B6",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -140,26 +143,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "BASELINE CONDO",
-            "Account Number": "B6",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "BASELINE CONDO",
+            "Account_Number": "B6",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": "2211 Baseline Rd.",
-            "# of Units": 7,
-            "# of Terminations": null,
+            "#_of_Units": 7,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1984-08-16"
+            "Last_Status_Update": "1984-08-16 00:00:00"
         },
         {
-            "Condo Project Name": null,
-            "Account Number": "B170",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": null,
+            "Account_Number": "B170",
+            "Project_Status": "In Progress",
             "Location": "NEPEAN",
             "Address": "Medhurst Dr.",
-            "# of Units": 40,
-            "# of Terminations": null,
+            "#_of_Units": 40,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ]
 }

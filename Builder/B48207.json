@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48207",
+            "Account_Number": "B48207",
             "Umbrella": "Tribute Communities",
-            "Umbrella ID": "10301",
-            "VB_NAME": "Tribute (McCaul Street) Limited",
-            "OPERATINGNAME": "Artistry:  Dundas + McCaul",
+            "Umbrella_ID": "10301",
+            "VB_Name": "Tribute (McCaul Street) Limited",
+            "OPERATINGNAME": "Artistry: Dundas + McCaul",
             "CITY": "Pickering",
-            "HCRA_INITIALLICENSEDATE": "2020-02-28",
+            "HCRA_INITIALLICENSEDATE": "2020-02-28 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-15 13:56:34.000 +0000",
-            "Expiry Date": "2024-08-02",
+            "HCRA_LICENSERENEWEDON": "2026-11-05T16:27:29.000Z",
+            "Expiry_Date": "2027-08-02 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1815 Ironstone Manor",
             "TELEPHONE": "905-839-3500",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.mytribute.ca",
             "EMAIL": "gus.s@mytribute.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 382,
+            "SUMM_TOTAL": 382,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -1370,15 +1370,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Artistry: Dundas + McCaul",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Artistry: Dundas + McCaul",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 292-298 Dundas Street West ",
-            "# of Units": 346,
-            "# of Terminations": null,
+            "Address": "280 Dundas Street West",
+            "#_of_Units": 382,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2025-11-13 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

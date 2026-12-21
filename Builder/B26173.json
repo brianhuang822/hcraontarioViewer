@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B26173",
+            "Account_Number": "B26173",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Habitat For Humanity - Huronia Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Habitat For Humanity - Huronia Inc.",
             "OPERATINGNAME": null,
             "CITY": "Barrie",
-            "HCRA_INITIALLICENSEDATE": "1997-01-29",
+            "HCRA_INITIALLICENSEDATE": "1997-01-29 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-12-01 15:33:32.000 +0000",
-            "Expiry Date": "2025-01-30",
-            "RENL_IN_PROCESS_FLAG": "N",
+            "HCRA_LICENSERENEWEDON": "2024-12-18T15:54:07.000Z",
+            "Expiry_Date": "2026-01-30 00:00:00",
+            "RENL_IN_PROCESS_FLAG": "Y",
             "ADDRESS": "571 Bayfield Street",
             "TELEPHONE": "705-727-0802",
             "FAX": "705-727-0214",
             "WEBSITEURL": "www.habitathuronia.com",
             "EMAIL": "robert@habitathuronia.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 11,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 11,
+            "SUMM_FREEHOLD": 5,
+            "SUMM_CONDO": 5,
+            "SUMM_TOTAL": 10,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -135,15 +135,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Kathy Srvin 10th Anniversary Build",
-            "Project Status": null,
+            "Condo_Project_Name": "Essa Rd",
+            "Project_Status": "Completed",
+            "Location": "BARRIE",
+            "Address": "541 Essa Road",
+            "#_of_Units": 5,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2023-08-03 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "The Kathy Srvin 10th Anniversary Build",
+            "Project_Status": "Pending",
             "Location": "BARRIE",
             "Address": "440 Yonge St.",
-            "# of Units": 6,
-            "# of Terminations": null,
+            "#_of_Units": 6,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

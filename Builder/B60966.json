@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60966",
+            "Account_Number": "B60966",
             "Umbrella": "Branthaven Homes",
-            "Umbrella ID": "11374",
-            "VB_NAME": "BC Trafalgar Inc. as general partner of and on behalf of BC Trafalgar Limited Partnership",
+            "Umbrella_ID": "11374",
+            "VB_Name": "BC Trafalgar Inc. as general partner of and on behalf of BC Trafalgar Limited Partnership",
             "OPERATINGNAME": "BC Trafalgar Inc. as general partner of and on behalf of BC Trafalgar Limited Partnership",
             "CITY": "Burlington",
-            "HCRA_INITIALLICENSEDATE": "2022-01-31",
+            "HCRA_INITIALLICENSEDATE": "2022-01-31 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2024-01-11 19:35:09.000 +0000",
-            "Expiry Date": "2025-02-01",
+            "HCRA_LICENSERENEWEDON": "2026-03-06T15:15:01.000Z",
+            "Expiry_Date": "2027-02-01 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "720 Oval Court",
             "TELEPHONE": "905-333-8364",
@@ -18,12 +18,12 @@
             "WEBSITEURL": null,
             "EMAIL": "dputica@branthaven.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 1,
-            "SUMM_TOTAL": 1,
+            "SUMM_CONDO": 226,
+            "SUMM_TOTAL": 226,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -566,15 +566,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Greenwich",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Greenwich",
+            "Project_Status": "Completed",
             "Location": "OAKVILLE",
-            "Address": " 3240 William Coltson Blvd. ",
-            "# of Units": 349,
-            "# of Terminations": null,
+            "Address": "3240 William Coltson Blvd.",
+            "#_of_Units": 349,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2025-06-30 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B36309",
+            "Account_Number": "B36309",
             "Umbrella": "Blythwood Homes",
-            "Umbrella ID": "12538621",
-            "VB_NAME": "Blythwood Homes Inc.",
+            "Umbrella_ID": "12538621",
+            "VB_Name": "Blythwood Homes Inc.",
             "OPERATINGNAME": null,
             "CITY": "Niagara Falls",
-            "HCRA_INITIALLICENSEDATE": "2006-01-24",
+            "HCRA_INITIALLICENSEDATE": "2006-01-24 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-12-13 15:42:36.000 +0000",
-            "Expiry Date": "2025-01-25",
+            "HCRA_LICENSERENEWEDON": "2026-02-13T20:43:25.000Z",
+            "Expiry_Date": "2027-01-25 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "7058 Ridgewood Crescent",
             "TELEPHONE": "905-358-6610",
             "FAX": "289-296-5954",
             "WEBSITEURL": "www.ridgwaybythelake.com",
             "EMAIL": "alexa@blythwoodhomes.ca",
-            "ACCOUNTNUMBER": "B36309",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 85,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": 98,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 85,
+            "SUMM_TOTAL": 98,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -177,15 +177,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Vintages at Four Mile Creek",
-            "Project Status": null,
+            "Condo_Project_Name": "The Vintages at Four Mile Creek",
+            "Project_Status": "Pending",
             "Location": "NIAGARA ON THE LAKE",
             "Address": "4 Mile Creek Rd.",
-            "# of Units": 25,
-            "# of Terminations": null,
+            "#_of_Units": 25,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

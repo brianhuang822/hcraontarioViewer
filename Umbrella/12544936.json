@@ -1,26 +1,26 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Harbourview Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 2,
-            "TOTALUNITS": 18,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
-            "ADDRESS": "33 Hurontario Street",
-            "TELEPHONE": "416/989-8748",
+            "UmbrellaName": "Harbourview Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 3,
+            "TotalUnits": "117",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
+            "ADDRESS": "PO Box 192, 33 Hurontario Street",
+            "TELEPHONE": "416-989-8748",
             "FAX": null,
             "WEBSITEURL": "harbourviewhomes.ca",
             "EMAIL": "ray@harbourviewhomes.ca",
             "SUMM_FREEHOLD": 11,
             "SUMM_CONDO": 7,
             "SUMM_TOTAL": 18,
-            "SUMM_CC": 2,
+            "SUMM_CC": 3,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -30,22 +30,32 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Maram Building Corp.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B32370",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "2062300 Ontario Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B36066",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2062300 Ontario Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B36066",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Maram Building Corp.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B32370",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Harbourview Homes Inc. ",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B45161",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Harbourview Homes Inc. ",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B45161",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "Summit Crest Platinum Contracting Inc.",
+            "MemberOperatingName": "Summit Crest Platinum Contracting Inc.",
+            "MemberVBNum": "B63808",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -184,26 +194,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "TBD",
-            "Account Number": "B36066",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "TBD",
+            "Account_Number": "B36066",
+            "Project_Status": "Completed",
             "Location": "COLLINGWOOD",
             "Address": "109 Alpine Springs Crt",
-            "# of Units": 10,
-            "# of Terminations": null,
+            "#_of_Units": 10,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2005-11-15"
+            "Last_Status_Update": "2005-11-15 00:00:00"
         },
         {
-            "Condo Project Name": "Alpine Springs",
-            "Account Number": "B36066",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Alpine Springs",
+            "Account_Number": "B36066",
+            "Project_Status": "Completed",
             "Location": "CRAIGLEITH",
             "Address": "109 Alpine Springs Crt.",
-            "# of Units": 17,
-            "# of Terminations": null,
+            "#_of_Units": 17,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2005-11-15"
+            "Last_Status_Update": "2005-11-15 00:00:00"
         }
     ]
 }

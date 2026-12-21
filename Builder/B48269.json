@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48269",
+            "Account_Number": "B48269",
             "Umbrella": "Menkes Developments",
-            "Umbrella ID": "3322",
-            "VB_NAME": "77 Clarendon Residences Inc.",
+            "Umbrella_ID": "3322",
+            "VB_Name": "77 Clarendon Residences Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2020-06-11",
+            "HCRA_INITIALLICENSEDATE": "2020-06-11 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-09 20:33:04.000 +0000",
-            "Expiry Date": "2024-06-12",
+            "HCRA_LICENSERENEWEDON": "2026-08-14T15:23:17.000Z",
+            "Expiry_Date": "2027-06-12 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "4711 Yonge Street",
             "TELEPHONE": "416-491-2222",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.menkes.com",
             "EMAIL": "customercare@menkes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 13,
+            "SUMM_TOTAL": 13,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -1016,15 +1016,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "77 Clarendon Residences",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "77 Clarendon Residences",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 77 Clarendon Ave. ",
-            "# of Units": 16,
-            "# of Terminations": null,
+            "Address": "77 Clarendon Ave.",
+            "#_of_Units": 16,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2026-01-27 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

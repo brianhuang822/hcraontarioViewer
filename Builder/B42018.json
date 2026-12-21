@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B42018",
+            "Account_Number": "B42018",
             "Umbrella": "Great Gulf Homes",
-            "Umbrella ID": "1487",
-            "VB_NAME": "King Jay Developments Ltd.",
+            "Umbrella_ID": "1487",
+            "VB_Name": "King Jay Developments Ltd.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2012-04-19",
+            "HCRA_INITIALLICENSEDATE": "2012-04-19 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-26 20:21:46.000 +0000",
-            "Expiry Date": "2024-04-20",
+            "HCRA_LICENSERENEWEDON": "2026-03-02T14:27:28.000Z",
+            "Expiry_Date": "2027-04-20 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "351 King Street East",
             "TELEPHONE": "416-449-1340",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.greatgulf.com",
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 323,
-            "SUMM_TOTAL": 323,
+            "SUMM_CONDO": 339,
+            "SUMM_TOTAL": 339,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -1187,15 +1187,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "357 King West",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "357 King West",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 357 King St., W. ",
-            "# of Units": 340,
-            "# of Terminations": null,
+            "Address": "357 King St., W.",
+            "#_of_Units": 340,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-12-22"
+            "Last_Status_Update": "2022-12-22 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

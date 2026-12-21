@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B21606",
+            "Account_Number": "B21606",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Grossi Investments Corporation",
+            "Umbrella_ID": null,
+            "VB_Name": "Grossi Investments Corporation",
             "OPERATINGNAME": null,
             "CITY": "Leamington",
-            "HCRA_INITIALLICENSEDATE": "1991-12-16",
+            "HCRA_INITIALLICENSEDATE": "1991-12-16 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-10-26 19:52:15.000 +0000",
-            "Expiry Date": "2024-12-17",
+            "HCRA_LICENSERENEWEDON": "2026-12-18T16:41:38.000Z",
+            "Expiry_Date": "2027-12-17 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "27 Princess Street",
             "TELEPHONE": "519-326-9081",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "mary@grossiconstrution.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 1,
+            "SUMM_FREEHOLD": 2,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 1,
+            "SUMM_TOTAL": 2,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -72,15 +72,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "FAIRWAYS AT POINT WEST",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "FAIRWAYS AT POINT WEST",
+            "Project_Status": "Completed",
             "Location": "ANDERDON",
             "Address": "23 Fairview Crescent",
-            "# of Units": 5,
-            "# of Terminations": null,
+            "#_of_Units": 5,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1998-03-21"
+            "Last_Status_Update": "1998-03-21 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

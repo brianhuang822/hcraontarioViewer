@@ -1,76 +1,79 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Metroview Developments",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 0,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Metroview Developments",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": null,
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "7500.00",
             "ADDRESS": "5690 Steeles Avenue West",
             "TELEPHONE": "905-747-5161",
             "FAX": "905-285-9906",
             "WEBSITEURL": "https://www.metroview.ca",
             "EMAIL": "dalvir@metroview.ca",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_CONDO": 168,
+            "SUMM_TOTAL": 168,
+            "SUMM_CC": 1,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 7500,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 7500
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Metroview Construction Inc.",
-            "MEMBEROPERATINGNAME": "Metroview Construction Inc.",
-            "MEMBERVBNUM": "B61955",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Metroview Construction Inc.",
+            "MemberOperatingName": "Metroview Construction Inc.",
+            "MemberVBNum": "B61955",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Metroview Developments (Westwood) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47665",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Metroview Developments (Harding) Inc.",
+            "MemberOperatingName": "Metroview Developments (Harding) Inc.",
+            "MemberVBNum": "B60341",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Metroview Developments (Harding) Inc.",
-            "MEMBEROPERATINGNAME": "Metroview Developments (Harding) Inc.",
-            "MEMBERVBNUM": "B60341",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Metroview Developments (Westwood) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47665",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "8888 Yonge",
-            "Account Number": "B47665",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "8888 Yonge",
+            "Account_Number": "B47665",
+            "Project_Status": "Completed",
             "Location": "RICHMOND HILL",
-            "Address": " 8888 Yonge St. ",
-            "# of Units": 204,
-            "# of Terminations": null,
+            "Address": "8888 Yonge St.",
+            "#_of_Units": 186,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2025-07-21 00:00:00"
         },
         {
-            "Condo Project Name": "Y9825",
-            "Account Number": "B60341",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Y9825",
+            "Account_Number": "B60341",
+            "Project_Status": "In Progress",
             "Location": "RICHMOND HILL",
-            "Address": " 9825 Yonge Street ",
-            "# of Units": 451,
-            "# of Terminations": null,
+            "Address": "9825 Yonge Street",
+            "#_of_Units": 451,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ]
 }

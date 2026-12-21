@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B34559",
+            "Account_Number": "B34559",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "K. & D. Rose Construction Ltd.",
+            "Umbrella_ID": null,
+            "VB_Name": "K. & D. Rose Construction Ltd.",
             "OPERATINGNAME": "K. & D. ROSE CONSTRUCTION LTD.",
             "CITY": "Bornholm",
-            "HCRA_INITIALLICENSEDATE": "2004-06-18",
+            "HCRA_INITIALLICENSEDATE": "2004-06-18 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-08 20:52:24.000 +0000",
-            "Expiry Date": "2024-06-19",
+            "HCRA_LICENSERENEWEDON": "2026-05-08T20:36:56.000Z",
+            "Expiry_Date": "2027-06-19 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "Rural Route 1",
             "TELEPHONE": "519-347-2412",
@@ -18,13 +18,13 @@
             "WEBSITEURL": " ",
             "EMAIL": "kanddroseconstruction@hotmail.com",
             "ACCOUNTNUMBER": "B34559",
-            "Total Outstanding Amount": 0,
+            "Total_Outstanding_Amount": 0,
             "TAB": 0,
             "BREACH": 0,
-            "SUMM_FREEHOLD": 30,
+            "SUMM_FREEHOLD": 23,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 30,
-            "SUMM_CC": 2,
+            "SUMM_TOTAL": 23,
+            "SUMM_CC": 4,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -93,15 +93,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Blue Heron Estates",
-            "Project Status": null,
+            "Condo_Project_Name": "Blue Heron Estates",
+            "Project_Status": "Pending",
             "Location": "MITCHELL",
-            "Address": " 230 Ontario Rd. ",
-            "# of Units": 28,
-            "# of Terminations": null,
+            "Address": "230 Ontario Rd.",
+            "#_of_Units": 28,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

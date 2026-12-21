@@ -1,26 +1,26 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Shyamora luxury Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 2,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 120000,
+            "UmbrellaName": "Shyamora luxury Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 3,
+            "TotalUnits": "10",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "120000.00",
             "ADDRESS": "85 Prologis Blvd., Suite 1",
             "TELEPHONE": "9057993003",
             "FAX": "18662331914",
             "WEBSITEURL": "www.shyamora.com",
             "EMAIL": "admin@shyamora.com",
-            "SUMM_FREEHOLD": 2,
+            "SUMM_FREEHOLD": 1,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 2,
-            "SUMM_CC": 0,
+            "SUMM_TOTAL": 1,
+            "SUMM_CC": 3,
             "SUMM_MINOR": 3,
             "SUMM_MINOR_AMT": 120000,
             "SUMM_MAJOR": 0,
@@ -30,40 +30,46 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "DIAM Danforth Property Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B44439",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Syrm Holdings Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B43532",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Shyamora Luxury Homes Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B42064",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Shyamora Luxury Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B42064",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2335779 Ontario Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B44662",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "DIAM Danforth Property Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B44439",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Syrm Land Development Corp.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46156",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Diam Fox Hill Property Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46324",
+            "MemberLicenceStatus": "Refused",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Diam Fox Hill Property Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46324",
-            "MEMBERLICENCESTATUS": "Refused"
+            "MemberName": "2335779 Ontario Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B44662",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Syrm Holdings Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B43532",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Syrm Land Development Corp.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46156",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -114,26 +120,37 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "London Towns",
-            "Account Number": "B44662",
-            "Project Status": null,
-            "Location": "OAKVILLE",
-            "Address": "78, 80, 82 Trafalgar Rd.",
-            "# of Units": 3,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "On The Danforth",
-            "Account Number": "B44439",
-            "Project Status": "Cancelled",
+            "Condo_Project_Name": "On The Danforth",
+            "Account_Number": "B44439",
+            "Project_Status": "Cancelled",
             "Location": "TORONTO",
             "Address": "2359 Danforth Ave.",
-            "# of Units": 132,
-            "# of Terminations": 132,
+            "#_of_Units": 132,
+            "#_of_Terminations": 132,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-03-18"
+            "Last_Status_Update": "2019-03-18 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "London Towns",
+            "Account_Number": "B44662",
+            "Project_Status": "Pending",
+            "Location": "OAKVILLE",
+            "Address": "78, 80, 82 Trafalgar Rd.",
+            "#_of_Units": 3,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Radiance",
+            "Account_Number": "B46324",
+            "Project_Status": "Pending",
+            "Location": "INNISFIL",
+            "Address": "   ",
+            "#_of_Units": 78,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

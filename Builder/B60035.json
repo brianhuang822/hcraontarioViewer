@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60035",
+            "Account_Number": "B60035",
             "Umbrella": "Brightwater",
-            "Umbrella ID": "12552674",
-            "VB_NAME": "Brightwater Block G Inc.",
+            "Umbrella_ID": "12552674",
+            "VB_Name": "Brightwater Block G Inc.",
             "OPERATINGNAME": "Brightwater Block G Inc.",
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2021-04-27",
+            "HCRA_INITIALLICENSEDATE": "2021-04-27 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-11 19:21:18.000 +0000",
-            "Expiry Date": "2024-04-28",
+            "HCRA_LICENSERENEWEDON": "2026-06-05T18:12:11.000Z",
+            "Expiry_Date": "2027-04-28 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "30 Adelaide Street East",
             "TELEPHONE": "416-365-5993",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "http://experiencebrightwater.ca",
             "EMAIL": "jlester@dream.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 142,
+            "SUMM_TOTAL": 142,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -183,15 +183,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Mason at Brightwater",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Mason at Brightwater",
+            "Project_Status": "Completed",
             "Location": "MISSISSAUGA",
-            "Address": " 251 Masonry Way ",
-            "# of Units": 158,
-            "# of Terminations": null,
+            "Address": "Masonry Way/Coveside Drive",
+            "#_of_Units": 158,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2025-10-08 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

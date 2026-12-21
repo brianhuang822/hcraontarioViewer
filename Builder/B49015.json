@@ -1,30 +1,30 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B49015",
+            "Account_Number": "B49015",
             "Umbrella": "Laurelcrest Homes",
-            "Umbrella ID": "500002579",
-            "VB_NAME": "Laurelcrest Homes (Cambridge East) Inc. ",
+            "Umbrella_ID": "500002579",
+            "VB_Name": "Laurelcrest Homes (Cambridge East) Inc. ",
             "OPERATINGNAME": "Laurelcrest Homes Inc. ",
             "CITY": "Concord",
-            "HCRA_INITIALLICENSEDATE": "2021-01-27",
+            "HCRA_INITIALLICENSEDATE": "2021-01-27 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-12-22 19:32:53.000 +0000",
-            "Expiry Date": "2025-01-28",
+            "HCRA_LICENSERENEWEDON": "2026-12-01T14:51:29.000Z",
+            "Expiry_Date": "2028-01-28 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "91 Caldari Road",
             "TELEPHONE": "905-893-9997",
             "FAX": null,
             "WEBSITEURL": "www.laurelcresthomes.com",
             "EMAIL": "nick@laurelcresthomes.com",
-            "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
-            "TAB": null,
-            "BREACH": null,
-            "SUMM_FREEHOLD": 81,
+            "ACCOUNTNUMBER": "B49015",
+            "Total_Outstanding_Amount": 0,
+            "TAB": 0,
+            "BREACH": 0,
+            "SUMM_FREEHOLD": 142,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 81,
-            "SUMM_CC": 0,
+            "SUMM_TOTAL": 142,
+            "SUMM_CC": 3,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -110,6 +110,18 @@
             "MEMBERLICENCESTATUS": "Licensed"
         }
     ],
-    "builderCondoProjects": [],
-    "builderConditions": []
+    "builderCondoProjects": [
+        {
+            "Condo_Project_Name": "Fairway Meadows",
+            "Project_Status": "Pending",
+            "Location": "CAMBRIDGE",
+            "Address": "65 Lumb Drive",
+            "#_of_Units": 50,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        }
+    ],
+    "builderConditions": [],
+    "builderNOPs": []
 }

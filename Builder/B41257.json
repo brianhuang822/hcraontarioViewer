@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B41257",
+            "Account_Number": "B41257",
             "Umbrella": "Cortel Group",
-            "Umbrella ID": "12544898",
-            "VB_NAME": "Royal 7 Developments Ltd.",
+            "Umbrella_ID": "12544898",
+            "VB_Name": "Royal 7 Developments Ltd.",
             "OPERATINGNAME": null,
             "CITY": "Vaughan",
-            "HCRA_INITIALLICENSEDATE": "2011-07-14",
+            "HCRA_INITIALLICENSEDATE": "2011-07-14 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-18 19:37:41.000 +0000",
-            "Expiry Date": "2024-07-15",
+            "HCRA_LICENSERENEWEDON": "2026-06-08T17:10:07.000Z",
+            "Expiry_Date": "2027-07-15 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "2800 Highway 7 West",
             "TELEPHONE": "905-695-0800",
@@ -18,12 +18,12 @@
             "WEBSITEURL": null,
             "EMAIL": "info@cortelgroup.com",
             "ACCOUNTNUMBER": "B41257",
-            "Total Outstanding Amount": 0,
+            "Total_Outstanding_Amount": 0,
             "TAB": 0,
             "BREACH": 0,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 1547,
-            "SUMM_TOTAL": 1547,
+            "SUMM_CONDO": 1788,
+            "SUMM_TOTAL": 1788,
             "SUMM_CC": 6,
             "SUMM_MINOR": 2,
             "SUMM_MINOR_AMT": 6595.49,
@@ -115,45 +115,46 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Nord",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "CG Tower",
+            "Project_Status": "Completed",
             "Location": "VAUGHAN",
-            "Address": " 2908 Hwy. 7 ",
-            "# of Units": 861,
-            "# of Terminations": null,
+            "Address": "2920 Highway 7 West.",
+            "#_of_Units": 551,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-12-23"
+            "Last_Status_Update": "2025-05-08 00:00:00"
         },
         {
-            "Condo Project Name": "Expo 2",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Nord",
+            "Project_Status": "Completed",
             "Location": "VAUGHAN",
-            "Address": " 2910 Hwy. 7 W. ",
-            "# of Units": 351,
-            "# of Terminations": null,
+            "Address": "2908 Hwy. 7",
+            "#_of_Units": 861,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-05-08"
+            "Last_Status_Update": "2020-12-23 00:00:00"
         },
         {
-            "Condo Project Name": "Expo - City",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Expo 2",
+            "Project_Status": "Completed",
+            "Location": "VAUGHAN",
+            "Address": "2910 Hwy. 7 W.",
+            "#_of_Units": 351,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2017-05-08 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Expo - City",
+            "Project_Status": "Completed",
             "Location": "CONCORD",
-            "Address": " 2900 Hwy 7 ",
-            "# of Units": 353,
-            "# of Terminations": null,
+            "Address": "2900 Hwy 7",
+            "#_of_Units": 353,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-09-16"
-        },
-        {
-            "Condo Project Name": "CG Tower",
-            "Project Status": "In Progress",
-            "Location": "VAUGHAN",
-            "Address": " 2920 Highway 7 West. ",
-            "# of Units": 551,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2016-09-16 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

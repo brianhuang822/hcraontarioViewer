@@ -1,17 +1,17 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Team Shane",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 6,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Team Shane",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "06",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "790 Shaver Road",
             "TELEPHONE": "905-304-4009",
             "FAX": null,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Shane Homes & Developments Inc.",
-            "MEMBEROPERATINGNAME": "Shane Homes & Developments Inc.",
-            "MEMBERVBNUM": "B60818",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "King@Dundas Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48180",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "King@Dundas Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48180",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Shane Homes & Developments Inc.",
+            "MemberOperatingName": "Shane Homes & Developments Inc.",
+            "MemberVBNum": "B60818",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -90,15 +92,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Alexander Towns",
-            "Account Number": "B48180",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Alexander Towns",
+            "Account_Number": "B48180",
+            "Project_Status": "Completed",
             "Location": "HAMILTON",
             "Address": " 2 Brock St. ",
-            "# of Units": 6,
-            "# of Terminations": null,
+            "#_of_Units": 6,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-10-22"
+            "Last_Status_Update": "2021-10-22 00:00:00"
         }
     ]
 }

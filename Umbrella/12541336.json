@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "AHK Group",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 3,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "AHK Group",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "20",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "2985 Drew Road",
             "TELEPHONE": "905-696-0723",
             "FAX": "905-696-0721",
             "WEBSITEURL": "www.akhrenovations.com",
             "EMAIL": "pal@ahkcon.com",
-            "SUMM_FREEHOLD": 3,
+            "SUMM_FREEHOLD": 2,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 3,
+            "SUMM_TOTAL": 2,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,34 +30,39 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Neka Developers Inc.",
-            "MEMBEROPERATINGNAME": "Neka Developers Inc.",
-            "MEMBERVBNUM": "B61868",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "6551980 Canada Corporation",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B39910",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Lotus North Bay General Partner I Inc. in its capacity as General Partner of Rhombi North Bay Development I LP",
-            "MEMBEROPERATINGNAME": "Lu Vesta Homes",
-            "MEMBERVBNUM": "B48899",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Neka Developers Inc.",
+            "MemberOperatingName": "Neka Developers Inc.",
+            "MemberVBNum": "B61868",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "980544 Ontario Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B43663",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "2636937 Ontario Ltd. ",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47564",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2636937 Ontario Ltd. ",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47564",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Lotus North Bay General Partner I Inc. in its capacity as General Partner of Rhombi North Bay Development I LP",
+            "MemberOperatingName": "Lu Vesta Homes",
+            "MemberVBNum": "B48899",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "6551980 Canada Corporation",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B39910",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "980544 Ontario Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B43663",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -108,26 +113,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "North Bay Condos",
-            "Account Number": "B48899",
-            "Project Status": "Cancelled",
+            "Condo_Project_Name": "North Bay Condos",
+            "Account_Number": "B48899",
+            "Project_Status": "Cancelled",
             "Location": "NORTH BAY",
             "Address": " 730 Lakeshore Drive ",
-            "# of Units": 70,
-            "# of Terminations": 9,
+            "#_of_Units": 70,
+            "#_of_Terminations": 9,
             "HCRA_CANCELLATIONREASON": "Vendor unable to obtain satisfactory financing",
-            "Last Status Update": "2023-01-03"
+            "Last_Status_Update": "2023-01-03 00:00:00"
         },
         {
-            "Condo Project Name": "345 Bronson",
-            "Account Number": "B39910",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "345 Bronson",
+            "Account_Number": "B39910",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": "345 Bronson Ave.",
-            "# of Units": 6,
-            "# of Terminations": null,
+            "#_of_Units": 6,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2010-06-24"
+            "Last_Status_Update": "2010-06-24 00:00:00"
         }
     ]
 }

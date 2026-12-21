@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48026",
+            "Account_Number": "B48026",
             "Umbrella": "Menkes Developments",
-            "Umbrella ID": "3322",
-            "VB_NAME": "SVMC Festival Residences Inc.",
+            "Umbrella_ID": "3322",
+            "VB_Name": "SVMC Festival Residences Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2020-03-11",
+            "HCRA_INITIALLICENSEDATE": "2020-03-11 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-19 17:38:33.000 +0000",
-            "Expiry Date": "2024-05-02",
+            "HCRA_LICENSERENEWEDON": "2026-03-27T19:36:07.000Z",
+            "Expiry_Date": "2027-05-02 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "4711 Yonge Street",
             "TELEPHONE": "416-491-2222",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "https://www.menkes.com/",
             "EMAIL": "customercare@menkes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 2439,
+            "SUMM_TOTAL": 2439,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -1009,45 +1009,46 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Festival",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Festival",
+            "Project_Status": "Completed",
             "Location": "VAUGHAN",
-            "Address": "  Highway 7 & Interchange Way ",
-            "# of Units": 672,
-            "# of Terminations": null,
+            "Address": "8 Interchange Way",
+            "#_of_Units": 612,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2026-02-18 00:00:00"
         },
         {
-            "Condo Project Name": "Festival",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Festival",
+            "Project_Status": "Completed",
             "Location": "VAUGHAN",
-            "Address": " 3301 Highway 7 & Interchange Way ",
-            "# of Units": 653,
-            "# of Terminations": null,
+            "Address": "28 Interchange Way",
+            "#_of_Units": 533,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2025-11-20 00:00:00"
         },
         {
-            "Condo Project Name": "Festival",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Festival",
+            "Project_Status": "Completed",
             "Location": "VAUGHAN",
-            "Address": "  Highway 7 & Interchange Way ",
-            "# of Units": 612,
-            "# of Terminations": null,
+            "Address": "225 Commerce Street",
+            "#_of_Units": 653,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2025-08-20 00:00:00"
         },
         {
-            "Condo Project Name": "Festival",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Festival",
+            "Project_Status": "Completed",
             "Location": "VAUGHAN",
-            "Address": "  Highway 7 & Interchange Way ",
-            "# of Units": 533,
-            "# of Terminations": null,
+            "Address": "195 Commerce Street",
+            "#_of_Units": 672,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2025-06-27 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

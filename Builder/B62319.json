@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B62319",
+            "Account_Number": "B62319",
             "Umbrella": "95 Developments",
-            "Umbrella ID": "12550868",
-            "VB_NAME": "1000476732 Ontario Inc.",
+            "Umbrella_ID": "12550868",
+            "VB_Name": "1000476732 Ontario Inc.",
             "OPERATINGNAME": "1000476732 Ontario Inc.",
             "CITY": "Scarborough",
-            "HCRA_INITIALLICENSEDATE": "2023-06-30",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-30 13:18:35.000 +0000",
-            "Expiry Date": "2024-07-01",
+            "HCRA_INITIALLICENSEDATE": "2023-06-30 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2026-07-01T05:00:24.000Z",
+            "Expiry_Date": "2026-07-01 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "Unit 218, 1571 Sandhurst Circle",
             "TELEPHONE": "647-395-8888",
@@ -18,7 +18,7 @@
             "WEBSITEURL": null,
             "EMAIL": "info@95development.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -156,15 +156,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "2992 on Sheppard",
-            "Project Status": null,
+            "Condo_Project_Name": "2992 on Sheppard",
+            "Project_Status": "Cancelled",
             "Location": "SCARBOROUGH",
-            "Address": " 2992 Sheppard Ave E. ",
-            "# of Units": 158,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Address": "2992 Sheppard Ave E.",
+            "#_of_Units": 158,
+            "#_of_Terminations": 6,
+            "HCRA_CANCELLATIONREASON": "Sales threshold not met",
+            "Last_Status_Update": "2025-10-29 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

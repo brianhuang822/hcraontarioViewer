@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60506",
+            "Account_Number": "B60506",
             "Umbrella": "Dunsire Developments",
-            "Umbrella ID": "12539446",
-            "VB_NAME": "Dunsire Homes Inc.",
+            "Umbrella_ID": "12539446",
+            "VB_Name": "Dunsire Homes Inc.",
             "OPERATINGNAME": "Dunsire Homes Inc.",
-            "CITY": "Burlington",
-            "HCRA_INITIALLICENSEDATE": "2021-08-06",
+            "CITY": "Hamilton",
+            "HCRA_INITIALLICENSEDATE": "2021-08-06 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-08 12:28:56.000 +0000",
-            "Expiry Date": "2024-08-07",
+            "HCRA_LICENSERENEWEDON": "2026-09-25T11:53:20.000Z",
+            "Expiry_Date": "2027-08-07 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
-            "ADDRESS": "5100 South Service Rd",
+            "ADDRESS": "29 Harriet St",
             "TELEPHONE": "888-519-2346",
             "FAX": "888-519-1172",
             "WEBSITEURL": "https://www.dunsire.com",
             "EMAIL": "info@dunsire.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 13,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 13,
+            "SUMM_FREEHOLD": 40,
+            "SUMM_CONDO": 7,
+            "SUMM_TOTAL": 47,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -225,15 +225,46 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Highland Estates",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Mira",
+            "Project_Status": "Completed",
+            "Location": "BARRIE",
+            "Address": "Lily Drive /Appletree Lane",
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2026-02-25 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Mira",
+            "Project_Status": "In Progress",
+            "Location": "BARRIE",
+            "Address": "700 & 750 Mapleview Drive East",
+            "#_of_Units": 34,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Mira",
+            "Project_Status": "Pending",
+            "Location": "BARRIE",
+            "Address": " 700 & 750 Mapleview Drive East ",
+            "#_of_Units": 130,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Highland Estates",
+            "Project_Status": "In Progress",
             "Location": "CALEDON",
             "Address": "  Airport Road ",
-            "# of Units": 21,
-            "# of Terminations": null,
+            "#_of_Units": 21,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

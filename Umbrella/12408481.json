@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Golden Oxnard",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 8,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Golden Oxnard",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "00",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "9140 Leslie St., Unit 210",
             "TELEPHONE": "905-762-9200",
             "FAX": "905-762-9202",
             "WEBSITEURL": null,
             "EMAIL": null,
-            "SUMM_FREEHOLD": 8,
+            "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 8,
+            "SUMM_TOTAL": 0,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "2112094 Ontario Limited",
-            "MEMBEROPERATINGNAME": "The Neighbourhood of Roybrook Farm",
-            "MEMBERVBNUM": "B37357",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "2112094 Ontario Limited",
+            "MemberOperatingName": "The Neighbourhood of Roybrook Farm",
+            "MemberVBNum": "B37357",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2234223 Ontario Inc.",
-            "MEMBEROPERATINGNAME": "Summerside's Neighbourhood",
-            "MEMBERVBNUM": "B40460",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "2234223 Ontario Inc.",
+            "MemberOperatingName": "Summerside's Neighbourhood",
+            "MemberVBNum": "B40460",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -90,26 +92,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "The Neighbourhood of Roybrook Farm",
-            "Account Number": "B37357",
-            "Project Status": null,
-            "Location": "WHITBY",
-            "Address": "5605 Baldwin St.",
-            "# of Units": 105,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Summerside's Neighbourhood",
-            "Account Number": "B40460",
-            "Project Status": null,
+            "Condo_Project_Name": "Summerside's Neighbourhood",
+            "Account_Number": "B40460",
+            "Project_Status": "Pending",
             "Location": "WHITBY",
             "Address": "Maidstone Way",
-            "# of Units": 43,
-            "# of Terminations": null,
+            "#_of_Units": 43,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "The Neighbourhood of Roybrook Farm",
+            "Account_Number": "B37357",
+            "Project_Status": "Pending",
+            "Location": "WHITBY",
+            "Address": "5605 Baldwin St.",
+            "#_of_Units": 105,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

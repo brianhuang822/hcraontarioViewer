@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48609",
+            "Account_Number": "B48609",
             "Umbrella": "Ambria Residential",
-            "Umbrella ID": "12551619",
-            "VB_NAME": "Ambria (Tapscott) Limited",
+            "Umbrella_ID": "12551619",
+            "VB_Name": "Ambria (Tapscott) Limited",
             "OPERATINGNAME": null,
             "CITY": "Vaughan",
-            "HCRA_INITIALLICENSEDATE": "2020-10-22",
+            "HCRA_INITIALLICENSEDATE": "2020-10-22 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-27 21:11:14.000 +0000",
-            "Expiry Date": "2024-10-23",
+            "HCRA_LICENSERENEWEDON": "2026-10-23T20:24:46.000Z",
+            "Expiry_Date": "2027-10-23 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "400 Creditstone Road Unit 9",
             "TELEPHONE": "416-850-8883",
             "FAX": "416/850-8884",
             "WEBSITEURL": "http://ambria.ca",
-            "EMAIL": "info@ambria.ca",
-            "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
-            "TAB": null,
-            "BREACH": null,
+            "EMAIL": "customercare@ambria.ca",
+            "ACCOUNTNUMBER": "B48609",
+            "Total_Outstanding_Amount": 0,
+            "TAB": 0,
+            "BREACH": 0,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 281,
+            "SUMM_TOTAL": 281,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -127,15 +127,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Presto Towns",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Presto Towns",
+            "Project_Status": "Completed",
             "Location": "SCARBOROUGH",
-            "Address": " 1821-68 Co Tapsott Rd. ",
-            "# of Units": 298,
-            "# of Terminations": null,
+            "Address": "Tapscott Rd. and Liben Way",
+            "#_of_Units": 66,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2025-05-14 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Presto Towns",
+            "Project_Status": "Completed",
+            "Location": "SCARBOROUGH",
+            "Address": "165 Tapscott Rd.",
+            "#_of_Units": 232,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2024-12-06 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

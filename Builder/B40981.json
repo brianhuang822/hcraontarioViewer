@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B40981",
+            "Account_Number": "B40981",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "The Ironstone Building Company Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "The Ironstone Building Company Inc.",
             "OPERATINGNAME": null,
             "CITY": "London",
-            "HCRA_INITIALLICENSEDATE": "2010-12-22",
+            "HCRA_INITIALLICENSEDATE": "2010-12-22 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-10-24 11:45:11.000 +0000",
-            "Expiry Date": "2024-12-23",
+            "HCRA_LICENSERENEWEDON": "2026-10-28T12:25:31.000Z",
+            "Expiry_Date": "2027-12-23 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "680 Waterloo Street",
             "TELEPHONE": "519-660-6006",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.ironstonebuilt.com",
             "EMAIL": "dave.stimac@gmail.com",
             "ACCOUNTNUMBER": "B40981",
-            "Total Outstanding Amount": 0,
+            "Total_Outstanding_Amount": 0,
             "TAB": 0,
             "BREACH": 0,
-            "SUMM_FREEHOLD": 356,
-            "SUMM_CONDO": 843,
-            "SUMM_TOTAL": 1199,
+            "SUMM_FREEHOLD": 379,
+            "SUMM_CONDO": 994,
+            "SUMM_TOTAL": 1373,
             "SUMM_CC": 2,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -79,225 +79,266 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Grove",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Kai",
+            "Project_Status": "Completed",
             "Location": "LONDON",
-            "Address": " 990 Deveron Crescent ",
-            "# of Units": 26,
-            "# of Terminations": null,
+            "Address": "514-546 Gatestone Road",
+            "#_of_Units": 55,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2025-10-09 00:00:00"
         },
         {
-            "Condo Project Name": "The Retreat",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Retreat",
+            "Project_Status": "Completed",
             "Location": "LONDON",
-            "Address": " 925 Deveron Crescent ",
-            "# of Units": 34,
-            "# of Terminations": null,
+            "Address": "925 Deveron Crescent",
+            "#_of_Units": 34,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2025-05-28 00:00:00"
         },
         {
-            "Condo Project Name": "VOILA",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Grove",
+            "Project_Status": "Completed",
             "Location": "LONDON",
-            "Address": " 745 Chelton Rd ",
-            "# of Units": 38,
-            "# of Terminations": null,
+            "Address": "990 Deveron Crescent",
+            "#_of_Units": 26,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-07-28"
+            "Last_Status_Update": "2024-11-29 00:00:00"
         },
         {
-            "Condo Project Name": "VOILA",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Evans Glen",
+            "Project_Status": "Completed",
             "Location": "LONDON",
-            "Address": " 745 Chelton Road ",
-            "# of Units": 52,
-            "# of Terminations": null,
+            "Address": "1960 Evans Blvd",
+            "#_of_Units": 93,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-02-11"
+            "Last_Status_Update": "2024-09-13 00:00:00"
         },
         {
-            "Condo Project Name": "PURE",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Shift",
+            "Project_Status": "Completed",
+            "Location": "LONDON",
+            "Address": "Edgevalley Road",
+            "#_of_Units": 91,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2023-12-12 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "VOILA",
+            "Project_Status": "Completed",
+            "Location": "LONDON",
+            "Address": "745 Chelton Rd",
+            "#_of_Units": 38,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2022-07-28 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "VOILA",
+            "Project_Status": "Completed",
+            "Location": "LONDON",
+            "Address": "745 Chelton Road",
+            "#_of_Units": 52,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2022-02-11 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "PURE",
+            "Project_Status": "Completed",
             "Location": "LONDON",
             "Address": " 177 Edgevalley Rd. (Ph 2 ",
-            "# of Units": 65,
-            "# of Terminations": null,
+            "#_of_Units": 65,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-09-07"
+            "Last_Status_Update": "2021-09-07 00:00:00"
         },
         {
-            "Condo Project Name": "PURE",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "PURE",
+            "Project_Status": "Completed",
             "Location": "LONDON",
             "Address": " 177 Edgevalley Rd. ",
-            "# of Units": 74,
-            "# of Terminations": null,
+            "#_of_Units": 74,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-02-22"
+            "Last_Status_Update": "2021-02-22 00:00:00"
         },
         {
-            "Condo Project Name": "Autumn Gate",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Autumn Gate",
+            "Project_Status": "Completed",
             "Location": "LONDON",
             "Address": " 1375 Whetherfield St. ",
-            "# of Units": 49,
-            "# of Terminations": null,
+            "#_of_Units": 49,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-12-08"
+            "Last_Status_Update": "2020-12-08 00:00:00"
         },
         {
-            "Condo Project Name": "Autumn Gate",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Autumn Gate",
+            "Project_Status": "Completed",
             "Location": "LONDON",
             "Address": " 1375 Whetherfield St. ",
-            "# of Units": 29,
-            "# of Terminations": null,
+            "#_of_Units": 29,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-09-15"
+            "Last_Status_Update": "2020-09-15 00:00:00"
         },
         {
-            "Condo Project Name": "Vibe",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Vibe",
+            "Project_Status": "Completed",
             "Location": "LONDON",
             "Address": " 2070 Meadowgate Blvd. ",
-            "# of Units": 72,
-            "# of Terminations": null,
+            "#_of_Units": 72,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-04-23"
+            "Last_Status_Update": "2020-04-23 00:00:00"
         },
         {
-            "Condo Project Name": "BAJA",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "BAJA",
+            "Project_Status": "Completed",
             "Location": "LONDON",
             "Address": " 1960 Dalmagarry Rd. ",
-            "# of Units": 61,
-            "# of Terminations": null,
+            "#_of_Units": 61,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-01-20"
+            "Last_Status_Update": "2020-01-20 00:00:00"
         },
         {
-            "Condo Project Name": "Vibe",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Vibe",
+            "Project_Status": "Completed",
             "Location": "LONDON",
             "Address": " 2070 Meadowgate Blvd. ",
-            "# of Units": 38,
-            "# of Terminations": null,
+            "#_of_Units": 38,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-10-31"
+            "Last_Status_Update": "2019-10-31 00:00:00"
         },
         {
-            "Condo Project Name": "BAJA",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "BAJA",
+            "Project_Status": "Completed",
             "Location": "LONDON",
             "Address": " 1960 Dalmagarry Rd. ",
-            "# of Units": 77,
-            "# of Terminations": null,
+            "#_of_Units": 77,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-08-16"
+            "Last_Status_Update": "2019-08-16 00:00:00"
         },
         {
-            "Condo Project Name": "Baja",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Baja",
+            "Project_Status": "Completed",
             "Location": "LONDON",
             "Address": "1960 Dalmagarry Rd.",
-            "# of Units": 80,
-            "# of Terminations": null,
+            "#_of_Units": 80,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-10-17"
+            "Last_Status_Update": "2018-10-17 00:00:00"
         },
         {
-            "Condo Project Name": "Waterdale",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Waterdale",
+            "Project_Status": "Completed",
             "Location": "LONDON",
             "Address": "2235 Blackwater Rd.",
-            "# of Units": 41,
-            "# of Terminations": null,
+            "#_of_Units": 41,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-02-07"
+            "Last_Status_Update": "2017-02-07 00:00:00"
         },
         {
-            "Condo Project Name": "Woodvale",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Woodvale",
+            "Project_Status": "Completed",
             "Location": "LONDON",
             "Address": "3320 Meadowgate Blvd.",
-            "# of Units": 36,
-            "# of Terminations": null,
+            "#_of_Units": 36,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-01-31"
+            "Last_Status_Update": "2017-01-31 00:00:00"
         },
         {
-            "Condo Project Name": "Waterdale",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Waterdale",
+            "Project_Status": "Completed",
             "Location": "LONDON",
             "Address": "2249 Blackwater Rd.",
-            "# of Units": 32,
-            "# of Terminations": null,
+            "#_of_Units": 32,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-11-15"
+            "Last_Status_Update": "2016-11-15 00:00:00"
         },
         {
-            "Condo Project Name": "Woodvale",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Woodvale",
+            "Project_Status": "Completed",
             "Location": "LONDON",
             "Address": "3320 Meadowgate Blvd.",
-            "# of Units": 19,
-            "# of Terminations": null,
+            "#_of_Units": 19,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-02-22"
+            "Last_Status_Update": "2016-02-22 00:00:00"
         },
         {
-            "Condo Project Name": "Bayswater",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Bayswater",
+            "Project_Status": "Completed",
             "Location": "LONDON",
             "Address": "1630 Bayswater Cres.",
-            "# of Units": 13,
-            "# of Terminations": null,
+            "#_of_Units": 13,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2015-02-09"
+            "Last_Status_Update": "2015-02-09 00:00:00"
         },
         {
-            "Condo Project Name": "Ten Oaks",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Ten Oaks",
+            "Project_Status": "Completed",
             "Location": "LONDON",
             "Address": "1030 Oakcrossing Gate",
-            "# of Units": 21,
-            "# of Terminations": null,
+            "#_of_Units": 21,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2014-10-08"
+            "Last_Status_Update": "2014-10-08 00:00:00"
         },
         {
-            "Condo Project Name": "Ten Oaks",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Ten Oaks",
+            "Project_Status": "Completed",
             "Location": "LONDON",
             "Address": "1030 Oakcrossing Gate",
-            "# of Units": 32,
-            "# of Terminations": null,
+            "#_of_Units": 32,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2013-10-02"
+            "Last_Status_Update": "2013-10-02 00:00:00"
         },
         {
-            "Condo Project Name": "Shift",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Belvedere Gate",
+            "Project_Status": "In Progress",
             "Location": "LONDON",
-            "Address": " 234 Edgevalley Road ",
-            "# of Units": 91,
-            "# of Terminations": null,
+            "Address": "565 Superior Drive",
+            "#_of_Units": 57,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "Evans Glen",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Stax",
+            "Project_Status": "In Progress",
             "Location": "LONDON",
-            "Address": " 1960 Evans Blvd ",
-            "# of Units": 93,
-            "# of Terminations": null,
+            "Address": "1680 1680 Evans Blvd.,",
+            "#_of_Units": 114,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Element",
+            "Project_Status": "In Progress",
+            "Location": "LONDON",
+            "Address": "1870 Evans Blvd",
+            "#_of_Units": 71,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

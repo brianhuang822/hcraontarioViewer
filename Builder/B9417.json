@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B9417",
+            "Account_Number": "B9417",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Greatwise Developments Corporation",
+            "Umbrella_ID": null,
+            "VB_Name": "Greatwise Developments Corporation",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "1988-04-15",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-17 19:30:51.000 +0000",
-            "Expiry Date": "2023-04-16",
+            "HCRA_INITIALLICENSEDATE": "1988-04-15 00:00:00",
+            "LICENCE_STATUS": "Licensed with Conditions",
+            "HCRA_LICENSERENEWEDON": "2026-06-29T13:37:47.000Z",
+            "Expiry_Date": "2023-04-16 00:00:00",
             "RENL_IN_PROCESS_FLAG": "Y",
             "ADDRESS": "333 Wilson Avenue",
             "TELEPHONE": "416-630-6767",
@@ -18,18 +18,18 @@
             "WEBSITEURL": null,
             "EMAIL": "shane@greatwise.ca",
             "ACCOUNTNUMBER": "B9417",
-            "Total Outstanding Amount": 12706.62,
+            "Total_Outstanding_Amount": 0,
             "TAB": 0,
-            "BREACH": 12706.62,
+            "BREACH": 0,
             "SUMM_FREEHOLD": 78,
-            "SUMM_CONDO": 80,
-            "SUMM_TOTAL": 158,
-            "SUMM_CC": 21,
-            "SUMM_MINOR": 6,
-            "SUMM_MINOR_AMT": 61919.03,
+            "SUMM_CONDO": 35,
+            "SUMM_TOTAL": 113,
+            "SUMM_CC": 25,
+            "SUMM_MINOR": 15,
+            "SUMM_MINOR_AMT": 171687.68,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 61919.03
+            "SUMM_TOTAL_CLAIMS": 171687.68
         }
     ],
     "builderPDOs": [
@@ -65,35 +65,61 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Qualicum Woods Crossing - Building E",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Qualicum Woods Crossing - Building E",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": "2781/ 2791 Baseline Rd.",
-            "# of Units": 80,
-            "# of Terminations": null,
+            "#_of_Units": 80,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-05-31"
+            "Last_Status_Update": "2016-05-31 00:00:00"
         },
         {
-            "Condo Project Name": "QUALICUM RIDGE",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "QUALICUM RIDGE",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": "Baseline Rd./Guthrie St.",
-            "# of Units": 40,
-            "# of Terminations": null,
+            "#_of_Units": 40,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2004-08-20"
+            "Last_Status_Update": "2004-08-20 00:00:00"
         },
         {
-            "Condo Project Name": "THE ROSEMEADOW",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "THE ROSEMEADOW",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": "1705 Playfair Avenue",
-            "# of Units": 180,
-            "# of Terminations": null,
+            "#_of_Units": 180,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1990-07-13"
+            "Last_Status_Update": "1990-07-13 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [
+        {
+            "HCRA_DESCRIPTION": "Michael Grosz must, at the Licensee’s expense, successfully complete, to the satisfaction of the Registrar, the Business Planning & Management course approved by the Registrar by November 1, 2026. If the individual in this role ceases employment or is replaced for any reason, the Licensee must notify the Registrar in writing within five (5) days and identify the replacement who represents at least as equal seniority as, and assumes the responsibilities for, the former employee. The replacement employee must successfully complete, to the satisfaction of the Registrar, the required course within sixty (60) days of their hire date. If the employee is not replaced within sixty (60) days, or the position ceases to exist, the Principal, Director or Officer of the Licensee must complete the required course upon the decision not to replace the employee, or where replacement will exceed sixty (60) days from the end of the employee’s employment.",
+            "HCRA_EFFECTIVEDATE": "2026-06-24T04:00:00.000Z"
+        },
+        {
+            "HCRA_DESCRIPTION": "Eric Grosz must, at the Licensee’s expense, successfully complete, to the satisfaction of the Registrar, the Financial Planning & Management course approved by the Registrar by November 1, 2026. If the individual in this role ceases employment or is replaced for any reason, the Licensee must notify the Registrar in writing within five (5) days and identify the replacement who represents at least as equal seniority as, and assumes the responsibilities for, the former employee. The replacement employee must successfully complete, to the satisfaction of the Registrar, the required course within sixty (60) days of their hire date. If the employee is not replaced within sixty (60) days, or the position ceases to exist, the Principal, Director or Officer of the Licensee must complete the required course upon the decision not to replace the employee, or where replacement will exceed sixty (60) days from the end of the employee’s employment.",
+            "HCRA_EFFECTIVEDATE": "2026-06-24T04:00:00.000Z"
+        },
+        {
+            "HCRA_DESCRIPTION": "Charlie Bobrowsky must, at the Licensee’s expense, successfully complete, to the satisfaction of the Registrar, the Legal Issues in Housing course approved by the Registrar by November 1, 2026. If the individual in this role ceases employment or is replaced for any reason, the Licensee must notify the Registrar in writing within five (5) days and identify the replacement who represents at least as equal seniority as, and assumes the responsibilities for, the former employee. The replacement employee must successfully complete, to the satisfaction of the Registrar, the required course within sixty (60) days of their hire date. If the employee is not replaced within sixty (60) days, or the position ceases to exist, the Principal, Director or Officer of the Licensee must complete the required course upon the decision not to replace the employee, or where replacement will exceed sixty (60) days from the end of the employee’s employment.",
+            "HCRA_EFFECTIVEDATE": "2026-06-24T04:00:00.000Z"
+        },
+        {
+            "HCRA_DESCRIPTION": "Albert Grosz must, at the Licensee’s expense, successfully complete, to the satisfaction of the Registrar, the Project Management & Supervision course, Building Codes in Ontario, and Construction Technology course, approved by the Registrar by November 1, 2026. If the individual in this role ceases employment or is replaced for any reason, the Licensee must notify the Registrar in writing within five (5) days and identify the replacement who represents at least as equal seniority as, and assumes the responsibilities for, the former employee. The replacement employee must successfully complete, to the satisfaction of the Registrar, the required course within sixty (60) days of their hire date. If the employee is not replaced within sixty (60) days, or the position ceases to exist, the Principal, Director or Officer of the Licensee must complete the required course upon the decision not to replace the employee, or where replacement will exceed sixty (60) days from the end of the employee’s employment.",
+            "HCRA_EFFECTIVEDATE": "2026-06-24T04:00:00.000Z"
+        },
+        {
+            "HCRA_DESCRIPTION": "Casriel Silver must, at the Licensee’s expense, successfully complete, to the satisfaction of the Registrar, the Customer Service and Tarion Requirements course approved by the Registrar by November 1, 2026. If the individual in this role ceases employment or is replaced for any reason, the Licensee must notify the Registrar in writing within five (5) days and identify the replacement who represents at least as equal seniority as, and assumes the responsibilities for, the former employee. The replacement employee must successfully complete, to the satisfaction of the Registrar, the required course within sixty (60) days of their hire date. If the employee is not replaced within sixty (60) days, or the position ceases to exist, the Principal, Director or Officer of the Licensee must complete the required course upon the decision not to replace the employee, or where replacement will exceed sixty (60) days from the end of the employee’s employment.",
+            "HCRA_EFFECTIVEDATE": "2026-06-24T04:00:00.000Z"
+        },
+        {
+            "HCRA_DESCRIPTION": "The Licensee must, for a period of five (5) years from the effective date of this condition, notify the Registrar in writing within five (5) days of becoming aware of any material financial stress event, being any event or circumstance that has impaired, or may reasonably be expected to impair, the Licensee’s financial responsibility in the conduct of its business, including, without limitation:\n \na.\tthe withdrawal, suspension, non renewal, or material reduction of any financing or credit facility;\nb.\tany default, or reservation of rights under any loan, mortgage, or security agreement;\nc.\tthe receipt of any notice of enforcement, demand for repayment, or intention to exercise remedies by a lender or secured creditor;\nd.\tthe commencement or threatened commencement of receivership, foreclosure, power of sale, or similar enforcement proceedings;\ne.\tan inability to fund construction costs as they become due, other than through purchaser deposits; or\nf.\tany other financial event or development that would reasonably call into question the Licensee’s financial responsibility.",
+            "HCRA_EFFECTIVEDATE": "2026-06-24T04:00:00.000Z"
+        }
+    ],
+    "builderNOPs": []
 }

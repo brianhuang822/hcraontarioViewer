@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46814",
+            "Account_Number": "B46814",
             "Umbrella": "Primont",
-            "Umbrella ID": "3631",
-            "VB_NAME": "Primont (Cornell 2) Inc.",
+            "Umbrella_ID": "3631",
+            "VB_Name": "Primont (Cornell 2) Inc.",
             "OPERATINGNAME": null,
             "CITY": "Richmond Hill",
-            "HCRA_INITIALLICENSEDATE": "2018-02-14",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2024-01-25 15:40:38.000 +0000",
-            "Expiry Date": "2025-02-15",
+            "HCRA_INITIALLICENSEDATE": "2018-02-14 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2026-02-15T06:00:13.000Z",
+            "Expiry_Date": "2026-02-15 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "9130 Leslie Street",
             "TELEPHONE": "905-770-7002",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.primont.com",
             "EMAIL": "peter@primont.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 74,
+            "SUMM_FREEHOLD": 103,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 74,
+            "SUMM_TOTAL": 103,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -572,5 +572,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

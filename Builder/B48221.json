@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48221",
+            "Account_Number": "B48221",
             "Umbrella": "Emblem Developments",
-            "Umbrella ID": "12553001",
-            "VB_NAME": "Mississauga I GP Inc. ",
+            "Umbrella_ID": "12553001",
+            "VB_Name": "Mississauga I GP Inc. ",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2020-08-06",
+            "HCRA_INITIALLICENSEDATE": "2020-08-06 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-20 20:12:51.000 +0000",
-            "Expiry Date": "2024-08-07",
+            "HCRA_LICENSERENEWEDON": "2026-10-14T19:19:37.000Z",
+            "Expiry_Date": "2027-08-07 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1819 Yonge Street",
             "TELEPHONE": "647-933-0069",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "kpashootan@emblemdevcorp.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 333,
+            "SUMM_TOTAL": 333,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -113,15 +113,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Artform",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Artform",
+            "Project_Status": "Completed",
             "Location": "MISSISSAUGA",
-            "Address": " 86-90 Dundas East ",
-            "# of Units": 336,
-            "# of Terminations": null,
+            "Address": "86 Dundas Street East",
+            "#_of_Units": 336,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2024-07-29 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

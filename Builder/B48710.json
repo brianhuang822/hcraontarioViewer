@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48710",
+            "Account_Number": "B48710",
             "Umbrella": "Phoenix Homes",
-            "Umbrella ID": "12083224",
-            "VB_NAME": "Phoenix Harbour Fallowfield Road Inc.",
+            "Umbrella_ID": "12083224",
+            "VB_Name": "Phoenix Harbour Fallowfield Road Inc.",
             "OPERATINGNAME": null,
             "CITY": "Ottawa",
-            "HCRA_INITIALLICENSEDATE": "2021-01-15",
+            "HCRA_INITIALLICENSEDATE": "2021-01-15 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-12-13 20:04:25.000 +0000",
-            "Expiry Date": "2025-01-16",
+            "HCRA_LICENSERENEWEDON": "2026-12-04T14:28:02.000Z",
+            "Expiry_Date": "2028-01-16 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "18 Bentley Avenue",
             "TELEPHONE": "613-723-9227",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "ahalpren@phoenixhomes.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 60,
+            "SUMM_TOTAL": 60,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -378,65 +378,66 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Junction",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Junction",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
-            "Address": "  Fallowfield Road And Cedarview Road ",
-            "# of Units": 16,
-            "# of Terminations": null,
+            "Address": "1401 Silhouette Priv",
+            "#_of_Units": 18,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2025-11-04 00:00:00"
         },
         {
-            "Condo Project Name": "The Junction",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Junction",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
-            "Address": "  Fallowfield Rd. & Cedarview Rd. ",
-            "# of Units": 18,
-            "# of Terminations": null,
+            "Address": "Silhouette Private",
+            "#_of_Units": 16,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2025-10-23 00:00:00"
         },
         {
-            "Condo Project Name": "The Junction",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Junction",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
-            "Address": "  Fallowfield Rd. & Cedarview Rd. ",
-            "# of Units": 18,
-            "# of Terminations": null,
+            "Address": "Silhouette Private",
+            "#_of_Units": 16,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2025-10-21 00:00:00"
         },
         {
-            "Condo Project Name": "The Junction",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Junction",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
-            "Address": "  Fallowfield Rd. & Cedarview Rd. ",
-            "# of Units": 12,
-            "# of Terminations": null,
+            "Address": "Silhouette Private",
+            "#_of_Units": 16,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2025-10-03 00:00:00"
         },
         {
-            "Condo Project Name": "The Junction",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Junction",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
-            "Address": "  Fallowfield Rd. & Cedarview Rd ",
-            "# of Units": 16,
-            "# of Terminations": null,
+            "Address": "Silhouette Private",
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2025-09-24 00:00:00"
         },
         {
-            "Condo Project Name": "The Junction",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Junction",
+            "Project_Status": "In Progress",
             "Location": "OTTAWA",
-            "Address": "  Fallowfield Road And Cedarview Road ",
-            "# of Units": 16,
-            "# of Terminations": null,
+            "Address": "500 Silhouette Private",
+            "#_of_Units": 18,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

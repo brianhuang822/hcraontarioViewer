@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60252",
+            "Account_Number": "B60252",
             "Umbrella": "Branthaven Homes",
-            "Umbrella ID": "11374",
-            "VB_NAME": "Branthaven West Oak Inc.",
+            "Umbrella_ID": "11374",
+            "VB_Name": "Branthaven West Oak Inc.",
             "OPERATINGNAME": "Branthaven West Oak Inc.",
             "CITY": "Burlington",
-            "HCRA_INITIALLICENSEDATE": "2021-06-09",
+            "HCRA_INITIALLICENSEDATE": "2021-06-09 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-26 19:32:40.000 +0000",
-            "Expiry Date": "2024-06-10",
+            "HCRA_LICENSERENEWEDON": "2026-09-04T13:08:28.000Z",
+            "Expiry_Date": "2027-06-10 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "720 Oval Court",
             "TELEPHONE": "905-333-8364",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "https://www.branthaven.com/community/westpost/",
             "EMAIL": "dputica@branthaven.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 54,
+            "SUMM_TOTAL": 54,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -566,15 +566,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "West & Post",
-            "Project Status": null,
+            "Condo_Project_Name": "West & Post",
+            "Project_Status": "In Progress",
             "Location": "OAKVILLE",
-            "Address": " 2170 Postmaster Dr. ",
-            "# of Units": 54,
-            "# of Terminations": null,
+            "Address": "2170 Postmaster Dr.",
+            "#_of_Units": 54,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

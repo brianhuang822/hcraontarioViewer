@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48259",
+            "Account_Number": "B48259",
             "Umbrella": "Honeyfield Communities",
-            "Umbrella ID": "11369",
-            "VB_NAME": "Honeyfield Village Towns Limited",
+            "Umbrella_ID": "11369",
+            "VB_Name": "Honeyfield Village Towns Limited",
             "OPERATINGNAME": null,
-            "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2020-12-04",
+            "CITY": "Vaughan",
+            "HCRA_INITIALLICENSEDATE": "2020-12-04 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-10-30 19:58:30.000 +0000",
-            "Expiry Date": "2024-12-05",
+            "HCRA_LICENSERENEWEDON": "2026-12-18T16:31:25.000Z",
+            "Expiry_Date": "2027-12-05 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
-            "ADDRESS": "333 Humberline Drive",
+            "ADDRESS": "6240 Hwy 7",
             "TELEPHONE": "416-675-4174",
             "FAX": null,
             "WEBSITEURL": null,
             "EMAIL": "jbrocklehurst@honeyfield.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 59,
-            "SUMM_TOTAL": 59,
+            "SUMM_CONDO": 128,
+            "SUMM_TOTAL": 128,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -139,35 +139,36 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Townes II at Deer Springs",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Townes II at Deer Springs",
+            "Project_Status": "Completed",
             "Location": "NEW TECUMSETH",
-            "Address": "  Tottenham Rd/3rd Line ",
-            "# of Units": 72,
-            "# of Terminations": null,
+            "Address": "Brandon Crescent",
+            "#_of_Units": 72,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2025-05-26 00:00:00"
         },
         {
-            "Condo Project Name": "The Townes II at Deer Springs",
-            "Project Status": "In Progress",
-            "Location": "TOTTENHAM",
-            "Address": "  Tottenham rd ",
-            "# of Units": 58,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "HoneyField Village Towns",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "HoneyField Village Towns",
+            "Project_Status": "Completed",
             "Location": "TOTTENHAM",
             "Address": "  Totten Trail/Hughes Lane ",
-            "# of Units": 59,
-            "# of Terminations": null,
+            "#_of_Units": 59,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-05-24"
+            "Last_Status_Update": "2022-05-24 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "The Townes II at Deer Springs",
+            "Project_Status": "In Progress",
+            "Location": "TOTTENHAM",
+            "Address": "Tottenham rd",
+            "#_of_Units": 58,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

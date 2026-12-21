@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Crown Communities",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 108,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Crown Communities",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": null,
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "7 Country Club Drive",
             "TELEPHONE": "905-761-7555",
             "FAX": null,
             "WEBSITEURL": "www.thecrowncommunities.com",
             "EMAIL": "may@thecrowncommunities.com",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 108,
-            "SUMM_TOTAL": 108,
+            "SUMM_CONDO": 321,
+            "SUMM_TOTAL": 321,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,22 +30,25 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "260-264 Finch Avenue East Inc.",
-            "MEMBEROPERATINGNAME": "Crown Communities",
-            "MEMBERVBNUM": "B47249",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Crown (Scarborough) Developments Inc.",
+            "MemberOperatingName": "Crown (Scarborough) Developments Inc.",
+            "MemberVBNum": "B60364",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Sheppard & Faywood Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47213",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "260-264 Finch Avenue East Inc.",
+            "MemberOperatingName": "Crown Communities",
+            "MemberVBNum": "B47249",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Crown (Scarborough) Developments Inc.",
-            "MEMBEROPERATINGNAME": "Crown (Scarborough) Developments Inc.",
-            "MEMBERVBNUM": "B60364",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Sheppard & Faywood Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47213",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -118,37 +121,37 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "The Narrative",
-            "Account Number": "B60364",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Narrative",
+            "Account_Number": "B60364",
+            "Project_Status": "Completed",
             "Location": "SCARBOROUGH",
-            "Address": " 7437,7439 And 7441 Kingston Road ",
-            "# of Units": 422,
-            "# of Terminations": null,
+            "Address": "7437/7439 Kingston Road",
+            "#_of_Units": 422,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2025-12-05 00:00:00"
         },
         {
-            "Condo Project Name": "Winlock Towns",
-            "Account Number": "B47249",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Greenwich Village",
+            "Account_Number": "B47213",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 260-62,64 Finch Ave., E. ",
-            "# of Units": 30,
-            "# of Terminations": null,
+            "Address": "Sheppard Ave. W.",
+            "#_of_Units": 153,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-10-21"
+            "Last_Status_Update": "2024-04-04 00:00:00"
         },
         {
-            "Condo Project Name": "Greenwich Village",
-            "Account Number": "B47213",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Winlock Towns",
+            "Account_Number": "B47249",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 847 ... Sheppard Ave. W. ",
-            "# of Units": 153,
-            "# of Terminations": null,
+            "Address": "260-62,64 Finch Ave., E.",
+            "#_of_Units": 30,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2022-10-21 00:00:00"
         }
     ]
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46975",
+            "Account_Number": "B46975",
             "Umbrella": "National Homes",
-            "Umbrella ID": "2488",
-            "VB_NAME": "Vertical Builders (Welland) Inc.",
+            "Umbrella_ID": "2488",
+            "VB_Name": "Vertical Builders (Welland) Inc.",
             "OPERATINGNAME": null,
             "CITY": "Concord",
-            "HCRA_INITIALLICENSEDATE": "2018-05-17",
+            "HCRA_INITIALLICENSEDATE": "2018-05-17 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-12 21:53:42.000 +0000",
-            "Expiry Date": "2024-05-18",
+            "HCRA_LICENSERENEWEDON": "2026-06-30T17:49:38.000Z",
+            "Expiry_Date": "2027-05-18 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "291 Edgeley Boulevard",
             "TELEPHONE": "905-669-9199",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.nationalhomes.com",
             "EMAIL": "vwong@nationalhomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
+            "SUMM_FREEHOLD": 90,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_TOTAL": 90,
             "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_MINOR": 2,
+            "SUMM_MINOR_AMT": 80378.38,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 80378.38
         }
     ],
     "builderPDOs": [
@@ -905,5 +905,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Oxford Developments",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 18,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Oxford Developments",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "517",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "2 Farr Avenue",
             "TELEPHONE": null,
             "FAX": null,
             "WEBSITEURL": " ",
             "EMAIL": null,
-            "SUMM_FREEHOLD": 16,
-            "SUMM_CONDO": 2,
-            "SUMM_TOTAL": 18,
+            "SUMM_FREEHOLD": 5,
+            "SUMM_CONDO": 17,
+            "SUMM_TOTAL": 22,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "711371 Ontario Corp.",
-            "MEMBEROPERATINGNAME": "Oxford Developments",
-            "MEMBERVBNUM": "B20533",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "711371 Ontario Corp.",
+            "MemberOperatingName": "Oxford Developments",
+            "MemberVBNum": "B20533",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Oxford Homes Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48695",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Oxford Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48695",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -178,26 +180,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Wyldwood Trail",
-            "Account Number": "B48695",
-            "Project Status": null,
-            "Location": "UXBRIDGE",
-            "Address": " 216 & 226 Brock St East ",
-            "# of Units": 60,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Eagle Square",
-            "Account Number": "B20533",
-            "Project Status": null,
+            "Condo_Project_Name": "Eagle Square",
+            "Account_Number": "B20533",
+            "Project_Status": "Pending",
             "Location": "NEWMARKET",
             "Address": " 260 Eagle St. ",
-            "# of Units": 27,
-            "# of Terminations": null,
+            "#_of_Units": 27,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Wyldwood Trail",
+            "Account_Number": "B48695",
+            "Project_Status": "Pending",
+            "Location": "UXBRIDGE",
+            "Address": "216 & 226 Brock St East",
+            "#_of_Units": 60,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

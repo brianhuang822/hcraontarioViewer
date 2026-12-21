@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47107",
+            "Account_Number": "B47107",
             "Umbrella": "Tridel",
-            "Umbrella ID": "796",
-            "VB_NAME": "Aqualuna Bayside Toronto Inc.",
+            "Umbrella_ID": "796",
+            "VB_Name": "Aqualuna Bayside Toronto Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2018-06-20",
+            "HCRA_INITIALLICENSEDATE": "2018-06-20 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-20 15:14:34.000 +0000",
-            "Expiry Date": "2024-06-21",
+            "HCRA_LICENSERENEWEDON": "2026-08-26T13:09:30.000Z",
+            "Expiry_Date": "2027-06-21 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "4800 Dufferin Street",
             "TELEPHONE": "416-661-9290",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "cmak@tridel.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 231,
+            "SUMM_TOTAL": 231,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -1271,15 +1271,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Aqualuna At Bayside Toronto",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Aqualuna At Bayside Toronto",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 155 Merchants\u2019 Wharf ",
-            "# of Units": 240,
-            "# of Terminations": null,
+            "Address": "155 Merchants’ Wharf",
+            "#_of_Units": 240,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2025-07-21 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B61396",
+            "Account_Number": "B61396",
             "Umbrella": "Leabond Group",
-            "Umbrella ID": "500001592",
-            "VB_NAME": "Leadbond Development Inc as GP of LB Carrville LP",
-            "OPERATINGNAME": "Leadbond Development Inc as GP of LB Carrville LP",
+            "Umbrella_ID": "500001592",
+            "VB_Name": "Leadbond Development Inc as GP of LB Carrville LP",
+            "OPERATINGNAME": null,
             "CITY": "Markham",
-            "HCRA_INITIALLICENSEDATE": "2022-07-13",
+            "HCRA_INITIALLICENSEDATE": "2022-07-13 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-21 16:36:58.000 +0000",
-            "Expiry Date": "2024-07-14",
+            "HCRA_LICENSERENEWEDON": "2026-09-20T19:11:01.000Z",
+            "Expiry_Date": "2027-07-14 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "7100 Woodbine Avenue",
             "TELEPHONE": "905-604-5757",
@@ -18,7 +18,7 @@
             "WEBSITEURL": null,
             "EMAIL": "joy.ye@invlibang.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -84,15 +84,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Hillcrest Town",
-            "Project Status": null,
+            "Condo_Project_Name": "Hillcrest Town",
+            "Project_Status": "Pending",
             "Location": "RICHMOND HILL",
             "Address": " 159, 169, 177, 181, 189 Carrville Road ",
-            "# of Units": 34,
-            "# of Terminations": null,
+            "#_of_Units": 34,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

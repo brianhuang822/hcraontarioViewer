@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48397",
+            "Account_Number": "B48397",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Brenbrooke Homes Limited",
+            "Umbrella_ID": null,
+            "VB_Name": "Brenbrooke Homes Limited",
             "OPERATINGNAME": null,
             "CITY": "Hastings",
-            "HCRA_INITIALLICENSEDATE": "2020-09-04",
+            "HCRA_INITIALLICENSEDATE": "2020-09-04 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-07-25 13:57:06.000 +0000",
-            "Expiry Date": "2024-09-05",
+            "HCRA_LICENSERENEWEDON": "2026-07-08T12:31:33.000Z",
+            "Expiry_Date": "2027-09-05 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "4 Front Street East",
             "TELEPHONE": "905-213-9660",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "brookingseric@hotmail.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 1,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 1,
+            "SUMM_CONDO": 6,
+            "SUMM_TOTAL": 7,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -72,15 +72,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Lock 18 Hastings",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Lock 18 Hastings",
+            "Project_Status": "Pending",
             "Location": "HASTINGS",
-            "Address": " 20 Pond St. ",
-            "# of Units": 32,
-            "# of Terminations": null,
+            "Address": "20 Pond St.",
+            "#_of_Units": 32,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

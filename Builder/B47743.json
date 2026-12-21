@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47743",
+            "Account_Number": "B47743",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Opendoor Homes Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Opendoor Homes Inc.",
             "OPERATINGNAME": null,
             "CITY": "LONDON",
-            "HCRA_INITIALLICENSEDATE": "2019-07-24",
+            "HCRA_INITIALLICENSEDATE": "2019-07-24 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-17 18:03:12.000 +0000",
-            "Expiry Date": "2024-07-25",
+            "HCRA_LICENSERENEWEDON": "2026-10-15T16:43:23.000Z",
+            "Expiry_Date": "2027-07-25 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
-            "ADDRESS": "826 SUNNINGHILL AVE",
+            "ADDRESS": "88 DUFFERIN AVENUE",
             "TELEPHONE": "519-871-7900",
             "FAX": null,
             "WEBSITEURL": "opendoorhomes.ca",
             "EMAIL": "smythdarren@gmail.com",
-            "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
-            "TAB": null,
-            "BREACH": null,
+            "ACCOUNTNUMBER": "B47743",
+            "Total_Outstanding_Amount": 0,
+            "TAB": 0,
+            "BREACH": 0,
             "SUMM_FREEHOLD": 20,
             "SUMM_CONDO": 0,
             "SUMM_TOTAL": 20,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_CC": 2,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 96308,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 96308
         }
     ],
     "builderPDOs": [
@@ -92,5 +92,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

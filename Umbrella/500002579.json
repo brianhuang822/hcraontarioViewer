@@ -1,26 +1,26 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Laurelcrest Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 81,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Laurelcrest Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 3,
+            "TotalUnits": "1420",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "91 Caldari Road",
             "TELEPHONE": "905-893-9997",
             "FAX": null,
             "WEBSITEURL": "https://www.laurelcresthomes.com",
             "EMAIL": "nick@laurelcresthomes.com",
-            "SUMM_FREEHOLD": 81,
+            "SUMM_FREEHOLD": 142,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 81,
-            "SUMM_CC": 0,
+            "SUMM_TOTAL": 142,
+            "SUMM_CC": 3,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Laurelcrest Homes (Cambridge East) Inc. ",
-            "MEMBEROPERATINGNAME": "Laurelcrest Homes Inc. ",
-            "MEMBERVBNUM": "B49015",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Laurelcrest Homes (Cambridge East) Inc. ",
+            "MemberOperatingName": "Laurelcrest Homes Inc. ",
+            "MemberVBNum": "B49015",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Laurelcrest Homes (Oshawa) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B62530",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Laurelcrest Homes (Oshawa) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B62530",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -88,5 +90,17 @@
             "OBC_WARRANTED_DEFECTS": 0
         }
     ],
-    "umbrellaCondoProjects": []
+    "umbrellaCondoProjects": [
+        {
+            "Condo_Project_Name": "Fairway Meadows",
+            "Account_Number": "B49015",
+            "Project_Status": "Pending",
+            "Location": "CAMBRIDGE",
+            "Address": "65 Lumb Drive",
+            "#_of_Units": 50,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        }
+    ]
 }

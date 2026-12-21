@@ -1,63 +1,68 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Onni Group",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 13,
-            "TOTALUNITS": 3025,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 28642.76,
+            "UmbrellaName": "Onni Group",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 14,
+            "TotalUnits": "01326",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "30428.00",
             "ADDRESS": "177 Fort York Blvd.",
             "TELEPHONE": "416/260-8200",
             "FAX": "416/260-8240",
             "WEBSITEURL": "www.onni.com",
             "EMAIL": "mnufrio@onni.com",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 3025,
-            "SUMM_TOTAL": 3025,
-            "SUMM_CC": 13,
-            "SUMM_MINOR": 3,
-            "SUMM_MINOR_AMT": 28642.76,
+            "SUMM_CONDO": 1326,
+            "SUMM_TOTAL": 1326,
+            "SUMM_CC": 14,
+            "SUMM_MINOR": 4,
+            "SUMM_MINOR_AMT": 30428,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 28642.76
+            "SUMM_TOTAL_CLAIMS": 30428
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Onni (Encore) Developments Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B42368",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Onni (Encore) Developments Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B42368",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "The Yards Corporation",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41260",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Onni Contracting (Ontario) Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B40276",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Onni (Westlake) Developments Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B40780",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "The Yards Corporation",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41260",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Onni Contracting (Ontario) Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B40276",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Onni (Westlake) Developments Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B40780",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Garrison Yards Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B40244",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Garrison Yards Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B40244",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -306,92 +311,92 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Fortune At Fort York",
-            "Account Number": "B40244",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Fortune At Fort York",
+            "Account_Number": "B40244",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "38 38 Iannuzzi Street.",
-            "# of Units": 459,
-            "# of Terminations": null,
+            "#_of_Units": 459,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-09-23"
+            "Last_Status_Update": "2021-09-23 00:00:00"
         },
         {
-            "Condo Project Name": "Westlake Encore",
-            "Account Number": "B42368",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Westlake Encore",
+            "Account_Number": "B42368",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": " 10 Park Lawn Rd. ",
-            "# of Units": 523,
-            "# of Terminations": null,
+            "#_of_Units": 523,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-09-18"
+            "Last_Status_Update": "2018-09-18 00:00:00"
         },
         {
-            "Condo Project Name": "Local at Fort York",
-            "Account Number": "B40244",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Local at Fort York",
+            "Account_Number": "B40244",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "50 Bruyeres Mews",
-            "# of Units": 249,
-            "# of Terminations": null,
+            "#_of_Units": 249,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-12-21"
+            "Last_Status_Update": "2016-12-21 00:00:00"
         },
         {
-            "Condo Project Name": "Westlake Tower Three",
-            "Account Number": "B40780",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Westlake Tower Three",
+            "Account_Number": "B40780",
+            "Project_Status": "Completed",
             "Location": "ETOBICOKE",
             "Address": "2212 Lake Shore Blvd. W.",
-            "# of Units": 428,
-            "# of Terminations": null,
+            "#_of_Units": 428,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2015-10-13"
+            "Last_Status_Update": "2015-10-13 00:00:00"
         },
         {
-            "Condo Project Name": "Westlake Tower Two",
-            "Account Number": "B40780",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Westlake Tower Two",
+            "Account_Number": "B40780",
+            "Project_Status": "Completed",
             "Location": "ETOBICOKE",
             "Address": "2200 Lake Shore Blvd. W.",
-            "# of Units": 434,
-            "# of Terminations": null,
+            "#_of_Units": 434,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2015-07-21"
+            "Last_Status_Update": "2015-07-21 00:00:00"
         },
         {
-            "Condo Project Name": "Westlake Tower One",
-            "Account Number": "B40276",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Westlake Tower One",
+            "Account_Number": "B40276",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "2220 Lake Shore Blvd. W.",
-            "# of Units": 490,
-            "# of Terminations": null,
+            "#_of_Units": 490,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2015-04-21"
+            "Last_Status_Update": "2015-04-21 00:00:00"
         },
         {
-            "Condo Project Name": "The Yards",
-            "Account Number": "B40276",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Yards",
+            "Account_Number": "B40276",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "20 Bruyeres Mews",
-            "# of Units": 410,
-            "# of Terminations": null,
+            "#_of_Units": 410,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2015-03-05"
+            "Last_Status_Update": "2015-03-05 00:00:00"
         },
         {
-            "Condo Project Name": "Garrison at the Yards",
-            "Account Number": "B40276",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Garrison at the Yards",
+            "Account_Number": "B40276",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "169 Fort York Blvd.",
-            "# of Units": 248,
-            "# of Terminations": null,
+            "#_of_Units": 248,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2013-05-10"
+            "Last_Status_Update": "2013-05-10 00:00:00"
         }
     ]
 }

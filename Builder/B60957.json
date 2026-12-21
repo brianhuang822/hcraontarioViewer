@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60957",
+            "Account_Number": "B60957",
             "Umbrella": "Poetry Living",
-            "Umbrella ID": "12541777",
-            "VB_NAME": "TACC Holborn (Block 139) Inc.",
+            "Umbrella_ID": "12541777",
+            "VB_Name": "TACC Holborn (Block 139) Inc.",
             "OPERATINGNAME": null,
             "CITY": "Vaughan",
-            "HCRA_INITIALLICENSEDATE": "2022-02-11",
+            "HCRA_INITIALLICENSEDATE": "2022-02-11 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2024-01-11 21:29:30.000 +0000",
-            "Expiry Date": "2025-02-12",
+            "HCRA_LICENSERENEWEDON": "2026-03-31T18:09:13.000Z",
+            "Expiry_Date": "2027-02-12 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "161 Trade Valley Drive",
             "TELEPHONE": "905-738-8640",
@@ -18,18 +18,18 @@
             "WEBSITEURL": null,
             "EMAIL": "smaio@hbng.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": null,
-            "SUMM_CONDO": null,
-            "SUMM_TOTAL": null,
-            "SUMM_CC": null,
-            "SUMM_MINOR": null,
-            "SUMM_MINOR_AMT": null,
-            "SUMM_MAJOR": null,
-            "SUMM_MAJOR_AMT": null,
-            "SUMM_TOTAL_CLAIMS": null
+            "SUMM_FREEHOLD": 0,
+            "SUMM_CONDO": 407,
+            "SUMM_TOTAL": 407,
+            "SUMM_CC": 0,
+            "SUMM_MINOR": 0,
+            "SUMM_MINOR_AMT": 0,
+            "SUMM_MAJOR": 0,
+            "SUMM_MAJOR_AMT": 0,
+            "SUMM_TOTAL_CLAIMS": 0
         }
     ],
     "builderPDOs": [
@@ -186,15 +186,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Citypointe Heights",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Citypointe Heights",
+            "Project_Status": "Completed",
             "Location": "BRAMPTON",
-            "Address": " 15 Skyridge Drive, ",
-            "# of Units": 657,
-            "# of Terminations": null,
+            "Address": "15 Skyridge Drive,",
+            "#_of_Units": 657,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2026-06-11 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

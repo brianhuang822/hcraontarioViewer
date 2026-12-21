@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Brixen Developments",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 123,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Brixen Developments",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": null,
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "3800 Steeles Avenue West",
             "TELEPHONE": "647-833-1073",
             "FAX": null,
             "WEBSITEURL": " ",
             "EMAIL": "aiacobelli@brixen.ca",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 123,
-            "SUMM_TOTAL": 123,
+            "SUMM_CONDO": 714,
+            "SUMM_TOTAL": 714,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,22 +30,32 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Brixen Developments (Lakeview) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B61879",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Brixen Developments (Lakeview) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B61879",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Brixen Developments (Old Bronte) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48420",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Brixen Developments (Old Bronte) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48420",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Brixen Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47755",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Brixen Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47755",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "ACLP - Sheppard Avenue GP Inc.",
+            "MemberOperatingName": "ACLP - Sheppard Avenue GP Inc.",
+            "MemberVBNum": "B63094",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -74,26 +84,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Exhale Residences on Lakeshore",
-            "Account Number": "B61879",
-            "Project Status": "In Progress",
-            "Location": "MISSISSAUGA",
-            "Address": " 1381 Lakeshore Rd. E. ",
-            "# of Units": 284,
-            "# of Terminations": null,
+            "Condo_Project_Name": "The Bronte",
+            "Account_Number": "B48420",
+            "Project_Status": "Completed",
+            "Location": "OAKVILLE",
+            "Address": "3005 Pine Glen Road",
+            "#_of_Units": 129,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2023-07-05 00:00:00"
         },
         {
-            "Condo Project Name": "The Bronte",
-            "Account Number": "B48420",
-            "Project Status": "Completed",
-            "Location": "OAKVILLE",
-            "Address": " 3005 Pine Glen Road ",
-            "# of Units": 129,
-            "# of Terminations": null,
+            "Condo_Project_Name": "Exhale Residences on Lakeshore",
+            "Account_Number": "B61879",
+            "Project_Status": "In Progress",
+            "Location": "MISSISSAUGA",
+            "Address": "1381 Lakeshore Rd. E.",
+            "#_of_Units": 280,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2023-07-05"
+            "Last_Status_Update": ""
         }
     ]
 }

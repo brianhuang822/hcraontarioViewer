@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "River Creek Developments",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 0,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "River Creek Developments",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "03",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "3170 Harvester Road",
             "TELEPHONE": "365-292-0148",
             "FAX": null,
             "WEBSITEURL": null,
             "EMAIL": "daisy@nhdg.ca",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 3,
+            "SUMM_TOTAL": 3,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,36 +30,39 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Donato Homes Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B21827",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Donato Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B21827",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Aspire Sturgeon Developments Inc.",
-            "MEMBEROPERATINGNAME": "Aspire Sturgeon Developments Inc.",
-            "MEMBERVBNUM": "B60265",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "River Creek Developments Inc.",
+            "MemberOperatingName": "River Creek Developments Inc.",
+            "MemberVBNum": "B60726",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "River Creek Developments Inc.",
-            "MEMBEROPERATINGNAME": "River Creek Developments Inc.",
-            "MEMBERVBNUM": "B60726",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Aspire Sturgeon Developments Inc.",
+            "MemberOperatingName": "Aspire Sturgeon Developments Inc.",
+            "MemberVBNum": "B60265",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Sturgeon View Estates",
-            "Account Number": "B60265",
-            "Project Status": null,
+            "Condo_Project_Name": "Sturgeon View Estates",
+            "Account_Number": "B60265",
+            "Project_Status": "Pending",
             "Location": "Kawartha Lakes",
-            "Address": " 27 Avalon Drive ",
-            "# of Units": 25,
-            "# of Terminations": null,
+            "Address": "27 Avalon Drive",
+            "#_of_Units": 24,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ]
 }

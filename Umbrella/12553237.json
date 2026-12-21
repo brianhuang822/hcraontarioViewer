@@ -1,17 +1,17 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Acme Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 20,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Acme Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "020",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "3209 Trailside Drive",
             "TELEPHONE": "905-330-3989",
             "FAX": null,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Acme Homes and Development Inc.",
-            "MEMBEROPERATINGNAME": "Acme Homes",
-            "MEMBERVBNUM": "B49022",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Acme Homes and Development Inc.",
+            "MemberOperatingName": "Acme Homes",
+            "MemberVBNum": "B49022",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2802013 Ontario Inc",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B49020",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "2802013 Ontario Inc",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B49020",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -68,15 +70,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Franklin Square",
-            "Account Number": "B49020",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Franklin Square",
+            "Account_Number": "B49020",
+            "Project_Status": "Completed",
             "Location": "CAMBRIDGE",
-            "Address": " 721 Franklin Boulevard ",
-            "# of Units": 20,
-            "# of Terminations": null,
+            "Address": "721 Franklin Boulevard",
+            "#_of_Units": 20,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2023-02-27"
+            "Last_Status_Update": "2023-02-27 00:00:00"
         }
     ]
 }

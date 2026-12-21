@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60299",
+            "Account_Number": "B60299",
             "Umbrella": "CentreCourt Developments",
-            "Umbrella ID": "12542233",
-            "VB_NAME": "250 Church Inc. as general partner of and on behalf of 250 Church Limited Partnership",
+            "Umbrella_ID": "12542233",
+            "VB_Name": "250 Church Inc. as general partner of and on behalf of 250 Church Limited Partnership",
             "OPERATINGNAME": "250 Church Inc. as general partner of and on behalf of 250 Church Limited Partnership",
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2021-06-24",
+            "HCRA_INITIALLICENSEDATE": "2021-06-24 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-23 03:11:48.000 +0000",
-            "Expiry Date": "2024-06-25",
+            "HCRA_LICENSERENEWEDON": "2026-04-30T12:02:33.000Z",
+            "Expiry_Date": "2027-06-25 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "134 Peter Street",
             "TELEPHONE": "416-324-5400",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "http://www.centrecourt.com",
             "EMAIL": "jlevinoff@centrecourt.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 652,
+            "SUMM_TOTAL": 652,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -472,15 +472,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "252 Church",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "252 Church",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 244-260 Church Street ",
-            "# of Units": 680,
-            "# of Terminations": null,
+            "Address": "252 Church Street",
+            "#_of_Units": 680,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2025-03-13 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B26720",
+            "Account_Number": "B26720",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Greenleaf Investments Corp.",
-            "OPERATINGNAME": "Greenleaf Homes",
+            "Umbrella_ID": null,
+            "VB_Name": "Greenleaf Investments Corp.",
+            "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "1997-09-16",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-08-17 17:24:44.000 +0000",
-            "Expiry Date": "2024-09-17",
+            "HCRA_INITIALLICENSEDATE": "1997-09-16 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2026-09-17T05:00:42.000Z",
+            "Expiry_Date": "2026-09-17 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "83 Hillmount Avenue",
             "TELEPHONE": "416-789-9101",
@@ -18,13 +18,13 @@
             "WEBSITEURL": " ",
             "EMAIL": "seanthomashomes@gmail.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 0,
             "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
+            "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -93,15 +93,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Baldwin & McCaul",
-            "Project Status": null,
+            "Condo_Project_Name": "Baldwin & McCaul",
+            "Project_Status": "Pending",
             "Location": "TORONTO",
             "Address": "Baldwin and McCaul Streets",
-            "# of Units": 8,
-            "# of Terminations": null,
+            "#_of_Units": 8,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

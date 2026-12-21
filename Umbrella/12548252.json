@@ -1,26 +1,26 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Doornekamp Group of Companies",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 0,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Doornekamp Group of Companies",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 2,
+            "TotalUnits": "05",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "588 Scotland Road",
             "TELEPHONE": "613-536-8551",
             "FAX": "613386-7450",
             "WEBSITEURL": " ",
             "EMAIL": "nate@doornekamp.ca",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
+            "SUMM_CONDO": 5,
+            "SUMM_TOTAL": 5,
+            "SUMM_CC": 2,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -30,30 +30,32 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "H.R. Doornekamp Construction Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B44182",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "H.R. Doornekamp Construction Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B44182",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "ABNA Investments Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47056",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "ABNA Investments Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47056",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Gibbard District",
-            "Account Number": "B47056",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Gibbard District",
+            "Account_Number": "B47056",
+            "Project_Status": "In Progress",
             "Location": "NAPANEE",
-            "Address": " 88 Dundas St. EAST ",
-            "# of Units": 137,
-            "# of Terminations": null,
+            "Address": "88 Dundas St. EAST",
+            "#_of_Units": 137,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ]
 }

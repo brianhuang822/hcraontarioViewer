@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60055",
+            "Account_Number": "B60055",
             "Umbrella": "Great Gulf Homes",
-            "Umbrella ID": "1487",
-            "VB_NAME": "GG CLV Milton Inc.",
+            "Umbrella_ID": "1487",
+            "VB_Name": "GG CLV Milton Inc.",
             "OPERATINGNAME": "GG CLV Milton Inc.",
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2021-04-13",
+            "HCRA_INITIALLICENSEDATE": "2021-04-13 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-08 15:58:58.000 +0000",
-            "Expiry Date": "2024-04-14",
+            "HCRA_LICENSERENEWEDON": "2026-05-28T20:01:06.000Z",
+            "Expiry_Date": "2027-04-14 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "351 King Street East",
             "TELEPHONE": "416-449-1340",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "http://www.greatgulf.com",
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 103,
+            "SUMM_TOTAL": 103,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -1166,15 +1166,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "MV1 Condominiums",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "MV1 Condominiums",
+            "Project_Status": "Completed",
             "Location": "MILTON",
-            "Address": " 1440 Clarriage Court ",
-            "# of Units": 103,
-            "# of Terminations": null,
+            "Address": "1440 Clarriage Court",
+            "#_of_Units": 103,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2024-07-25 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

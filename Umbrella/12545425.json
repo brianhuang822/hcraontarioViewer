@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Graystone Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 108,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Graystone Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "765",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "1615 North Routledge Park",
             "TELEPHONE": null,
             "FAX": null,
             "WEBSITEURL": " ",
             "EMAIL": null,
-            "SUMM_FREEHOLD": 108,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 108,
+            "SUMM_FREEHOLD": 76,
+            "SUMM_CONDO": 5,
+            "SUMM_TOTAL": 81,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,28 +30,32 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Graystone Custom Homes Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41491",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "180 Villagewalk Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47946",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Graystone Development Group Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B34082",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Legacy of Upper Richmond Village Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B45731",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "180 Villagewalk Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47946",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Graystone Development Group Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B34082",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Legacy of Upper Richmond Village Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B45731",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Graystone Custom Homes Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41491",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -300,81 +304,92 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "The Promenade at Talbot Village",
-            "Account Number": "B34082",
-            "Project Status": null,
-            "Location": "LONDON",
-            "Address": "3278 Colonel Talbot Rd.",
-            "# of Units": 38,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "The Sanctuary At Sunningdale West",
-            "Account Number": "B34082",
-            "Project Status": null,
-            "Location": "LONDON",
-            "Address": "725 Eagletrace Dr.",
-            "# of Units": 18,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "The Sanctuary At Sunningdale West",
-            "Account Number": "B34082",
-            "Project Status": null,
-            "Location": "LONDON",
-            "Address": "725 Eagletrace Dr.",
-            "# of Units": 30,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "The Eight at Warbler",
-            "Account Number": "B41491",
-            "Project Status": null,
+            "Condo_Project_Name": "The Eight at Warbler",
+            "Account_Number": "B41491",
+            "Project_Status": "Pending",
             "Location": "LONDON",
             "Address": " 1170 Riverbend Dr. ",
-            "# of Units": 8,
-            "# of Terminations": null,
+            "#_of_Units": 8,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "The Promenade at Talbot Village",
-            "Account Number": "B34082",
-            "Project Status": null,
+            "Condo_Project_Name": "Lotus Towns at Foxfield",
+            "Account_Number": "B41491",
+            "Project_Status": "Pending",
             "Location": "LONDON",
-            "Address": "3278 Colonel Talbot Rd.",
-            "# of Units": 41,
-            "# of Terminations": null,
+            "Address": "2830 Tokala Trail",
+            "#_of_Units": 37,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "180 Villagewalk",
-            "Account Number": "B47946",
-            "Project Status": null,
+            "Condo_Project_Name": "180 Villagewalk",
+            "Account_Number": "B47946",
+            "Project_Status": "Pending",
             "Location": "LONDON",
             "Address": " 231 Callaway Rd. ",
-            "# of Units": 12,
-            "# of Terminations": null,
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "Legacy of Upper Richmond Village",
-            "Account Number": "B45731",
-            "Project Status": null,
+            "Condo_Project_Name": "The Sanctuary At Sunningdale West",
+            "Account_Number": "B34082",
+            "Project_Status": "Pending",
+            "Location": "LONDON",
+            "Address": "725 Eagletrace Dr.",
+            "#_of_Units": 18,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "The Promenade at Talbot Village",
+            "Account_Number": "B34082",
+            "Project_Status": "Pending",
+            "Location": "LONDON",
+            "Address": "3278 Colonel Talbot Rd.",
+            "#_of_Units": 41,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "The Promenade at Talbot Village",
+            "Account_Number": "B34082",
+            "Project_Status": "Pending",
+            "Location": "LONDON",
+            "Address": "3278 Colonel Talbot Rd.",
+            "#_of_Units": 38,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Legacy of Upper Richmond Village",
+            "Account_Number": "B45731",
+            "Project_Status": "Pending",
             "Location": "LONDON",
             "Address": "2290 Torrey Pines",
-            "# of Units": 31,
-            "# of Terminations": null,
+            "#_of_Units": 31,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "The Sanctuary At Sunningdale West",
+            "Account_Number": "B34082",
+            "Project_Status": "Pending",
+            "Location": "LONDON",
+            "Address": "725 Eagletrace Dr.",
+            "#_of_Units": 30,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

@@ -1,17 +1,17 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Fortress Real Developments",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 82,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Fortress Real Developments",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "082",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "25 Brodie Dr., Unit 1",
             "TELEPHONE": "905/787-9266",
             "FAX": "905/224-0786",
@@ -30,28 +30,32 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Fortress Munir 2013 Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B44887",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Port Dalhousie Vitalization Corporation",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B40717",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2221563 Ontario Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41570",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Fortress Munir 2013 Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B44887",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Port Dalhousie Vitalization Corporation",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B40717",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Fortress Collier Centre Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B44677",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Fortress Collier Centre Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B44677",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "2221563 Ontario Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41570",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -80,15 +84,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Collier Centre",
-            "Account Number": "B44677",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Collier Centre",
+            "Account_Number": "B44677",
+            "Project_Status": "Completed",
             "Location": "BARRIE",
             "Address": "111 Worsley St.",
-            "# of Units": 82,
-            "# of Terminations": null,
+            "#_of_Units": 82,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-12-29"
+            "Last_Status_Update": "2017-12-29 00:00:00"
         }
     ]
 }

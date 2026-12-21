@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Murchmount Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 10,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Murchmount Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "50",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "2851 John Street",
             "TELEPHONE": "905-944-9490",
             "FAX": null,
             "WEBSITEURL": " ",
             "EMAIL": "primaryenterprise@gmail.com",
-            "SUMM_FREEHOLD": 10,
+            "SUMM_FREEHOLD": 5,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 10,
+            "SUMM_TOTAL": 5,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Berkfife Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B7147",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "1769638 Ontario Limited",
+            "MemberOperatingName": "Murchmount Homes",
+            "MemberVBNum": "B44344",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1769638 Ontario Limited",
-            "MEMBEROPERATINGNAME": "Murchmount Homes",
-            "MEMBERVBNUM": "B44344",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Berkfife Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B7147",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -156,15 +158,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "BAUHINIA COURT ON KENNEDY",
-            "Account Number": "B7147",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "BAUHINIA COURT ON KENNEDY",
+            "Account_Number": "B7147",
+            "Project_Status": "Completed",
             "Location": "SCARBOROUGH",
             "Address": "2351 Kennedy Rd.",
-            "# of Units": 78,
-            "# of Terminations": null,
+            "#_of_Units": 78,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2001-02-22"
+            "Last_Status_Update": "2001-02-22 00:00:00"
         }
     ]
 }

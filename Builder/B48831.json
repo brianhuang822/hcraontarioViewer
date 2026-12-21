@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48831",
+            "Account_Number": "B48831",
             "Umbrella": "Maramel Homes",
-            "Umbrella ID": "12552962",
-            "VB_NAME": "Scone Developments Inc.",
+            "Umbrella_ID": "12552962",
+            "VB_Name": "Scone Developments Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2021-01-12",
+            "HCRA_INITIALLICENSEDATE": "2021-01-12 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-11-17 21:50:56.000 +0000",
-            "Expiry Date": "2025-01-13",
+            "HCRA_LICENSERENEWEDON": "2026-11-23T16:54:56.000Z",
+            "Expiry_Date": "2028-01-13 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "200 Ronson Drive",
             "TELEPHONE": "416-243-9019",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "masiu@coram.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 29,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 29,
+            "SUMM_FREEHOLD": 33,
+            "SUMM_CONDO": 3,
+            "SUMM_TOTAL": 36,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -91,15 +91,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Shelburne Towns",
-            "Project Status": null,
+            "Condo_Project_Name": "Shelburne Towns",
+            "Project_Status": "Pending",
             "Location": "SHELBURNE",
-            "Address": "  Gordon Street And First Avenue ",
-            "# of Units": 38,
-            "# of Terminations": null,
+            "Address": "Gordon Street And First Avenue",
+            "#_of_Units": 38,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Willowdale Development",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 2,
-            "TOTALUNITS": 159,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 11000,
+            "UmbrellaName": "Willowdale Development",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 2,
+            "TotalUnits": "0169",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "11000.00",
             "ADDRESS": "7800 Woodbine Ave., Ste. 207",
             "TELEPHONE": "647/808-2793",
             "FAX": null,
             "WEBSITEURL": " ",
             "EMAIL": "Hebert.zhang@live.com",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 159,
-            "SUMM_TOTAL": 159,
+            "SUMM_CONDO": 169,
+            "SUMM_TOTAL": 169,
             "SUMM_CC": 2,
             "SUMM_MINOR": 1,
             "SUMM_MINOR_AMT": 11000,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "U.I.D. Development Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B43154",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "U.I.D. Development Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B43154",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "U Style Development Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46817",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "U Style Development Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46817",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -156,26 +158,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "U-Style Condominium Waterloo",
-            "Account Number": "B46817",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "U-Style Condominium Waterloo",
+            "Account_Number": "B46817",
+            "Project_Status": "Completed",
             "Location": "WATERLOO",
             "Address": " 246 Lester St. ",
-            "# of Units": 85,
-            "# of Terminations": null,
+            "#_of_Units": 85,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-06-04"
+            "Last_Status_Update": "2021-06-04 00:00:00"
         },
         {
-            "Condo Project Name": "K2 Waterloo",
-            "Account Number": "B43154",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "K2 Waterloo",
+            "Account_Number": "B43154",
+            "Project_Status": "Completed",
             "Location": "WATERLOO",
-            "Address": " 158 King St. N. ",
-            "# of Units": 169,
-            "# of Terminations": null,
+            "Address": "158 King St. N.",
+            "#_of_Units": 169,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-08-08"
+            "Last_Status_Update": "2018-08-08 00:00:00"
         }
     ]
 }

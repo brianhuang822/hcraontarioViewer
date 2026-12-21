@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Mariner Bay Estates",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 3,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Mariner Bay Estates",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "00",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "454 Mississauga St., Ste. 172",
             "TELEPHONE": "905-468-8867",
             "FAX": "905-468-5695",
             "WEBSITEURL": "www.gattahomes.com",
             "EMAIL": "gatta@gattahomes.com",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 3,
-            "SUMM_TOTAL": 3,
+            "SUMM_CONDO": 0,
+            "SUMM_TOTAL": 0,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,10 +30,11 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "2220881 Ontario Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B40952",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "2220881 Ontario Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B40952",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -84,15 +85,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Mariner Bay Estates",
-            "Account Number": "B40952",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Mariner Bay Estates",
+            "Account_Number": "B40952",
+            "Project_Status": "Completed",
             "Location": "GRIMSBY",
             "Address": "19 Lake St.",
-            "# of Units": 8,
-            "# of Terminations": null,
+            "#_of_Units": 8,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2013-03-18"
+            "Last_Status_Update": "2013-03-18 00:00:00"
         }
     ]
 }

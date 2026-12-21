@@ -1,51 +1,61 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Parkville Greens Belleville",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 35,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Parkville Greens Belleville",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": 15906.71,
+            "OutstandingAmtTab": 0,
+            "Breach": 15906.71,
+            "LowRise": null,
+            "ChargeableConciliation": 16,
+            "TotalUnits": null,
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "45634.26",
             "ADDRESS": "11 Dansk Court",
             "TELEPHONE": "647-895-3929",
             "FAX": null,
             "WEBSITEURL": "parkvillegreens.ca",
             "EMAIL": "leti@eringate.com",
-            "SUMM_FREEHOLD": 35,
+            "SUMM_FREEHOLD": 119,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 35,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_TOTAL": 119,
+            "SUMM_CC": 16,
+            "SUMM_MINOR": 10,
+            "SUMM_MINOR_AMT": 45634.26,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 45634.26
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Parkvillegreens Belleville Inc. ",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48489",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Parkvillegreens Belleville Inc. ",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48489",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "46 On Main Markham Inc.",
-            "MEMBEROPERATINGNAME": "46 On Main Markham Inc.",
-            "MEMBERVBNUM": "B61633",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Eringate Homes Corp.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47432",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Eringate Homes Corp.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47432",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Langley Inc.",
+            "MemberOperatingName": "Langley Inc.",
+            "MemberVBNum": "B63091",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "46 On Main Markham Inc.",
+            "MemberOperatingName": "46 On Main Markham Inc.",
+            "MemberVBNum": "B61633",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -96,15 +106,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "46 On Main Markham",
-            "Account Number": "B61633",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "46 On Main Markham",
+            "Account_Number": "B61633",
+            "Project_Status": "In Progress",
             "Location": "MARKHAM",
-            "Address": " 46 Main Street North ",
-            "# of Units": 61,
-            "# of Terminations": null,
+            "Address": "46 Main Street North",
+            "#_of_Units": 61,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ]
 }

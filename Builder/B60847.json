@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60847",
+            "Account_Number": "B60847",
             "Umbrella": "Sierra Homes",
-            "Umbrella ID": "12001595",
-            "VB_NAME": "990 Bloor Street West Ltd.",
+            "Umbrella_ID": "12001595",
+            "VB_Name": "990 Bloor Street West Ltd.",
             "OPERATINGNAME": "990 Bloor Street West Ltd.",
             "CITY": "North York",
-            "HCRA_INITIALLICENSEDATE": "2022-01-11",
+            "HCRA_INITIALLICENSEDATE": "2022-01-11 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-12-01 19:37:16.000 +0000",
-            "Expiry Date": "2025-01-12",
+            "HCRA_LICENSERENEWEDON": "2026-02-27T15:24:38.000Z",
+            "Expiry_Date": "2027-01-12 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1090 Don Mills Road",
             "TELEPHONE": "416-642-0032",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "http://www.sierra.ca",
             "EMAIL": "leigh@sierra.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": null,
-            "SUMM_CONDO": null,
-            "SUMM_TOTAL": null,
-            "SUMM_CC": null,
-            "SUMM_MINOR": null,
-            "SUMM_MINOR_AMT": null,
-            "SUMM_MAJOR": null,
-            "SUMM_MAJOR_AMT": null,
-            "SUMM_TOTAL_CLAIMS": null
+            "SUMM_FREEHOLD": 0,
+            "SUMM_CONDO": 65,
+            "SUMM_TOTAL": 65,
+            "SUMM_CC": 0,
+            "SUMM_MINOR": 0,
+            "SUMM_MINOR_AMT": 0,
+            "SUMM_MAJOR": 0,
+            "SUMM_MAJOR_AMT": 0,
+            "SUMM_TOTAL_CLAIMS": 0
         }
     ],
     "builderPDOs": [
@@ -227,15 +227,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Live at Motto",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Live at Motto",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 990 Bloor Street West ",
-            "# of Units": 89,
-            "# of Terminations": null,
+            "Address": "758 Dovercourt Road",
+            "#_of_Units": 108,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2026-02-09 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

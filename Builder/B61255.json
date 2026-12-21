@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B61255",
-            "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "New Villa Group Inc.",
+            "Account_Number": "B61255",
+            "Umbrella": "New Villa",
+            "Umbrella_ID": "500003812",
+            "VB_Name": "New Villa Group Inc.",
             "OPERATINGNAME": "New Villa Group Inc.",
             "CITY": "New Dundee",
-            "HCRA_INITIALLICENSEDATE": "2022-04-29",
+            "HCRA_INITIALLICENSEDATE": "2022-04-29 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-04 19:42:03.000 +0000",
-            "Expiry Date": "2024-04-30",
+            "HCRA_LICENSERENEWEDON": "2026-07-09T12:54:17.000Z",
+            "Expiry_Date": "2027-04-30 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "2 Dundee Avenue",
             "TELEPHONE": "519-496-1982",
@@ -18,12 +18,12 @@
             "WEBSITEURL": null,
             "EMAIL": "nelson@newvillagroup.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 4,
+            "SUMM_FREEHOLD": 13,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 4,
+            "SUMM_TOTAL": 13,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -127,5 +127,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

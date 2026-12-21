@@ -1,63 +1,68 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "DiCarlo Custom Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 65,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 585.17,
+            "UmbrellaName": "DiCarlo Custom Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "640",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "16 Chiara Crescent",
             "TELEPHONE": "905-664-9495",
             "FAX": "905-635-6715",
             "WEBSITEURL": "www.dicarlohomes.com",
             "EMAIL": "john@dicarlohomes.com",
-            "SUMM_FREEHOLD": 45,
-            "SUMM_CONDO": 20,
-            "SUMM_TOTAL": 65,
-            "SUMM_CC": 1,
-            "SUMM_MINOR": 1,
-            "SUMM_MINOR_AMT": 585.17,
+            "SUMM_FREEHOLD": 64,
+            "SUMM_CONDO": 0,
+            "SUMM_TOTAL": 64,
+            "SUMM_CC": 0,
+            "SUMM_MINOR": 0,
+            "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 585.17
+            "SUMM_TOTAL_CLAIMS": 0
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "2252494 Ontario Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B40939",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "DiCarlo Custom Homes Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B20770",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "DiCarlo Custom Homes Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B20770",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Dicarlo Custom Homes Ltd..",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B18515",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2500674 Ontario Inc.",
-            "MEMBEROPERATINGNAME": "Uptown Oakville",
-            "MEMBERVBNUM": "B47762",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "2500674 Ontario Inc.",
+            "MemberOperatingName": "Uptown Oakville",
+            "MemberVBNum": "B47762",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2531820 Ontario Inc.",
-            "MEMBEROPERATINGNAME": "Gala Burlington",
-            "MEMBERVBNUM": "B47681",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "2531820 Ontario Inc.",
+            "MemberOperatingName": "Gala Burlington",
+            "MemberVBNum": "B47681",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Dicarlo Custom Homes Ltd..",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B18515",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "2252494 Ontario Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B40939",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -174,103 +179,103 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Aldershot Towne Manors",
-            "Account Number": "B20770",
-            "Project Status": null,
-            "Location": "BURLINGTON",
-            "Address": "315 Plains Rd. East",
-            "# of Units": 17,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Gala Burlington",
-            "Account Number": "B47681",
-            "Project Status": null,
-            "Location": "BURLINGTON",
-            "Address": " 607 Dynes Rd. ",
-            "# of Units": 20,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "The Vintage Collection Bungalows",
-            "Account Number": "B20770",
-            "Project Status": null,
-            "Location": "SMITHVILLE",
-            "Address": "225 West St.",
-            "# of Units": 20,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "LiV by DiCarlo Homes",
-            "Account Number": "B40939",
-            "Project Status": null,
+            "Condo_Project_Name": "LiV by DiCarlo Homes",
+            "Account_Number": "B40939",
+            "Project_Status": "Completed",
             "Location": "BURLINGTON",
             "Address": "4140 Fairview St.",
-            "# of Units": 65,
-            "# of Terminations": null,
+            "#_of_Units": 10,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2016-04-26 00:00:00"
         },
         {
-            "Condo Project Name": "Uptown Oakville",
-            "Account Number": "B47762",
-            "Project Status": null,
-            "Location": "OAKVILLE",
-            "Address": " 2136 &2148 Trafalgar Rd. ",
-            "# of Units": 58,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "LiV by DiCarlo Homes",
-            "Account Number": "B40939",
-            "Project Status": "Completed",
-            "Location": "BURLINGTON",
-            "Address": "4140 Fairview St.",
-            "# of Units": 10,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-04-26"
-        },
-        {
-            "Condo Project Name": "LiV by DiCarlo Homes",
-            "Account Number": "B40939",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "LiV by DiCarlo Homes",
+            "Account_Number": "B40939",
+            "Project_Status": "Completed",
             "Location": "BURLINGTON",
             "Address": "4139-4157 Fairview St.",
-            "# of Units": 10,
-            "# of Terminations": null,
+            "#_of_Units": 10,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-01-13"
+            "Last_Status_Update": "2016-01-13 00:00:00"
         },
         {
-            "Condo Project Name": "LiV by DiCarlo Homes",
-            "Account Number": "B40939",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "LiV by DiCarlo Homes",
+            "Account_Number": "B40939",
+            "Project_Status": "Completed",
             "Location": "BURLINGTON",
             "Address": "4140 Fairview St.",
-            "# of Units": 10,
-            "# of Terminations": null,
+            "#_of_Units": 10,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2014-06-04"
+            "Last_Status_Update": "2014-06-04 00:00:00"
         },
         {
-            "Condo Project Name": "TANSLEY PLACE",
-            "Account Number": "B20770",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "TANSLEY PLACE",
+            "Account_Number": "B20770",
+            "Project_Status": "Completed",
             "Location": "BURLINGTON",
             "Address": "2252 Walker'S Line",
-            "# of Units": 12,
-            "# of Terminations": null,
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1994-09-02"
+            "Last_Status_Update": "1994-09-02 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Aldershot Towne Manors",
+            "Account_Number": "B20770",
+            "Project_Status": "Pending",
+            "Location": "BURLINGTON",
+            "Address": "315 Plains Rd. East",
+            "#_of_Units": 17,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Gala Burlington",
+            "Account_Number": "B47681",
+            "Project_Status": "Pending",
+            "Location": "BURLINGTON",
+            "Address": " 607 Dynes Rd. ",
+            "#_of_Units": 20,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "The Vintage Collection Bungalows",
+            "Account_Number": "B20770",
+            "Project_Status": "Pending",
+            "Location": "SMITHVILLE",
+            "Address": "225 West St.",
+            "#_of_Units": 20,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Uptown Oakville",
+            "Account_Number": "B47762",
+            "Project_Status": "Pending",
+            "Location": "OAKVILLE",
+            "Address": " 2136 &2148 Trafalgar Rd. ",
+            "#_of_Units": 58,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "LiV by DiCarlo Homes",
+            "Account_Number": "B40939",
+            "Project_Status": "Pending",
+            "Location": "BURLINGTON",
+            "Address": "4140 Fairview St.",
+            "#_of_Units": 65,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

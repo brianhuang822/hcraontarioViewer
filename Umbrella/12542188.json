@@ -1,26 +1,26 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Venetian Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 36,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Venetian Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 4,
+            "TotalUnits": "1156",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "220 Duncan Mill Road",
             "TELEPHONE": "905-477-2500",
             "FAX": "905-477-2550",
             "WEBSITEURL": "www.venetiangroup.ca",
             "EMAIL": "morris@venetiangroup.ca",
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 36,
-            "SUMM_TOTAL": 36,
-            "SUMM_CC": 0,
+            "SUMM_FREEHOLD": 1,
+            "SUMM_CONDO": 156,
+            "SUMM_TOTAL": 157,
+            "SUMM_CC": 4,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -30,22 +30,32 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "2452595 Ontario Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48976",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Venetian Development Group Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B36897",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Venetian Development Group Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B36897",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "300 Atkinson Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B49055",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "300 Atkinson Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B49055",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "2545350 Ontario Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B64356",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "2452595 Ontario Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48976",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -96,26 +106,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Montgomery Meadows",
-            "Account Number": "B48976",
-            "Project Status": null,
-            "Location": "UXBRIDGE",
-            "Address": " 231 Reach Street ",
-            "# of Units": 62,
-            "# of Terminations": null,
+            "Condo_Project_Name": "Rosepark Towns",
+            "Account_Number": "B49055",
+            "Project_Status": "In Progress",
+            "Location": "VAUGHAN",
+            "Address": "300 Atkinson Avenue",
+            "#_of_Units": 106,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "Rosepark Towns",
-            "Account Number": "B49055",
-            "Project Status": "In Progress",
-            "Location": "VAUGHAN",
-            "Address": " 300 Atkinson Avenue ",
-            "# of Units": 106,
-            "# of Terminations": null,
+            "Condo_Project_Name": "Montgomery Meadows",
+            "Account_Number": "B48976",
+            "Project_Status": "Pending",
+            "Location": "UXBRIDGE",
+            "Address": "231 Reach Street",
+            "#_of_Units": 62,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ]
 }

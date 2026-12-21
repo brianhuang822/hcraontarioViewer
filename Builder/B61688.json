@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B61688",
+            "Account_Number": "B61688",
             "Umbrella": "Matrix Development Group",
-            "Umbrella ID": "12553216",
-            "VB_NAME": "40-44-48 Hendon Inc., in its capacity as general partner of and on behalf of 40-44-48 Hendon Avenue Limited Partnership",
+            "Umbrella_ID": "12553216",
+            "VB_Name": "40-44-48 Hendon Inc., in its capacity as general partner of and on behalf of 40-44-48 Hendon Avenue Limited Partnership",
             "OPERATINGNAME": "40-44-48 Hendon Inc., in its capacity as general partner of and on behalf of 40-44-48 Hendon Avenue Limited Partnership",
             "CITY": "North York",
-            "HCRA_INITIALLICENSEDATE": "2022-11-03",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2024-01-23 17:53:39.000 +0000",
-            "Expiry Date": "2024-11-04",
+            "HCRA_INITIALLICENSEDATE": "2022-11-03 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2025-02-28T18:52:57.000Z",
+            "Expiry_Date": "2024-11-04 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "27 WIlket Road",
             "TELEPHONE": "416-272-7267",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "https://matrixdevelopment.ca",
             "EMAIL": "max@matrixdevelopment.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -129,15 +129,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Parkhaus Urban Towns",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Parkhaus Urban Towns",
+            "Project_Status": "Cancelled",
             "Location": "TORONTO",
             "Address": " 40 Hendon Avenue ",
-            "# of Units": 30,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "#_of_Units": 30,
+            "#_of_Terminations": 11,
+            "HCRA_CANCELLATIONREASON": "Sales threshold not met",
+            "Last_Status_Update": "2024-09-06 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

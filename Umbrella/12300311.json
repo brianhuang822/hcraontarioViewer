@@ -1,75 +1,82 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Bazis",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 4,
-            "TOTALUNITS": 1400,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 750,
+            "UmbrellaName": "Bazis",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": 2865.28,
+            "OutstandingAmtTab": 0,
+            "Breach": 2865.28,
+            "LowRise": null,
+            "ChargeableConciliation": 4,
+            "TotalUnits": "80827",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "46139.97",
             "ADDRESS": "1700 Langstaff Road",
             "TELEPHONE": "905-532-0435",
             "FAX": "905-532-0438",
             "WEBSITEURL": "https://www.bazis.ca",
             "EMAIL": "mgold@bazis.ca",
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 1400,
-            "SUMM_TOTAL": 1400,
+            "SUMM_FREEHOLD": 80,
+            "SUMM_CONDO": 827,
+            "SUMM_TOTAL": 907,
             "SUMM_CC": 4,
-            "SUMM_MINOR": 1,
-            "SUMM_MINOR_AMT": 750,
+            "SUMM_MINOR": 2,
+            "SUMM_MINOR_AMT": 46139.97,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 750
+            "SUMM_TOTAL_CLAIMS": 46139.97
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Emerald Park (2010) Inc.",
-            "MEMBEROPERATINGNAME": "Emeral Park",
-            "MEMBERVBNUM": "B40918",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Emerald Park (2010) Inc.",
+            "MemberOperatingName": "Emeral Park",
+            "MemberVBNum": "B40918",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Crystal Blu Inc.",
-            "MEMBEROPERATINGNAME": "Crystal Blu Condominiums",
-            "MEMBERVBNUM": "B36666",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Crystal Blu Inc.",
+            "MemberOperatingName": "Crystal Blu Condominiums",
+            "MemberVBNum": "B36666",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Bartley TH Fund Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48199",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Bartley TH Fund Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48199",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "One Bloor Street East Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B38234",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "One Bloor Street East Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B38234",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Exhibit Private Residences Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41159",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Exhibit Private Residences Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41159",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "NE Holdings Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B42049",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "NE Holdings Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B42049",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Estates On Bayview Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B45213",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Estates On Bayview Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B45213",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -186,70 +193,70 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Estates on Bayview",
-            "Account Number": "B45213",
-            "Project Status": null,
+            "Condo_Project_Name": "E-Condos",
+            "Account_Number": "B42049",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": "2710, 2716 Bayview Ave.",
-            "# of Units": 21,
-            "# of Terminations": null,
+            "Address": "8 Eglinton Ave., E.",
+            "#_of_Units": 623,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2019-08-08 00:00:00"
         },
         {
-            "Condo Project Name": "Bartley Towns",
-            "Account Number": "B48199",
-            "Project Status": null,
+            "Condo_Project_Name": "Exhibit",
+            "Account_Number": "B41159",
+            "Project_Status": "Completed",
+            "Location": "TORONTO",
+            "Address": "200 Bloor St., W.",
+            "#_of_Units": 204,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2017-06-27 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Emerald Park",
+            "Account_Number": "B40918",
+            "Project_Status": "Completed",
             "Location": "NORTH YORK",
-            "Address": " 104 and 10 Bartley Drive ",
-            "# of Units": 84,
-            "# of Terminations": null,
+            "Address": " 9 and 11 Bogert Ave. ",
+            "#_of_Units": 573,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2015-12-17 00:00:00"
         },
         {
-            "Condo Project Name": "E-Condos",
-            "Account Number": "B42049",
-            "Project Status": "Completed",
-            "Location": "TORONTO",
-            "Address": " 8 Eglinton Ave., E. ",
-            "# of Units": 623,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-08-08"
-        },
-        {
-            "Condo Project Name": "Exhibit",
-            "Account Number": "B41159",
-            "Project Status": "Completed",
-            "Location": "TORONTO",
-            "Address": " 200 Bloor St., W. ",
-            "# of Units": 204,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-06-27"
-        },
-        {
-            "Condo Project Name": "Emerald Park",
-            "Account Number": "B40918",
-            "Project Status": "Completed",
-            "Location": "NORTH YORK",
-            "Address": "9 and 11 Bogert Ave.",
-            "# of Units": 573,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2015-12-17"
-        },
-        {
-            "Condo Project Name": "Crystal Blu Condominiums",
-            "Account Number": "B36666",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Crystal Blu Condominiums",
+            "Account_Number": "B36666",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "21 Balmuto St.",
-            "# of Units": 139,
-            "# of Terminations": null,
+            "#_of_Units": 139,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2010-12-20"
+            "Last_Status_Update": "2010-12-20 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Bartley Towns",
+            "Account_Number": "B48199",
+            "Project_Status": "Pending",
+            "Location": "NORTH YORK",
+            "Address": " 104 and 10 Bartley Drive ",
+            "#_of_Units": 84,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Estates on Bayview",
+            "Account_Number": "B45213",
+            "Project_Status": "Pending",
+            "Location": "TORONTO",
+            "Address": "2710, 2716 Bayview Ave.",
+            "#_of_Units": 21,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

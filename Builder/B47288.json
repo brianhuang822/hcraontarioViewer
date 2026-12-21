@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47288",
-            "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Green Urban People, Ltd.",
+            "Account_Number": "B47288",
+            "Umbrella": "Bloomfield Estates",
+            "Umbrella_ID": "500003939",
+            "VB_Name": "Green Urban People, Ltd.",
             "OPERATINGNAME": null,
             "CITY": "Woodstock",
-            "HCRA_INITIALLICENSEDATE": "2018-11-27",
+            "HCRA_INITIALLICENSEDATE": "2018-11-27 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-10-17 19:52:46.000 +0000",
-            "Expiry Date": "2024-11-28",
+            "HCRA_LICENSERENEWEDON": "2026-10-01T13:14:43.000Z",
+            "Expiry_Date": "2027-11-28 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "19 Riddell Street",
             "TELEPHONE": "519-535-0323",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "greenurbanpeople@gmail.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 36,
+            "SUMM_FREEHOLD": 44,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 36,
+            "SUMM_TOTAL": 44,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -79,15 +79,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Otter Creek Family Homes",
-            "Project Status": null,
+            "Condo_Project_Name": "Otter Creek Family Homes",
+            "Project_Status": "Pending",
             "Location": "TILLSONBURG",
             "Address": " 61 & 65 Vienna Rd. ",
-            "# of Units": 26,
-            "# of Terminations": null,
+            "#_of_Units": 26,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,47 +1,129 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Brightstone Developments",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": null,
-            "TOTALUNITS": null,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": null,
+            "UmbrellaName": "Brightstone Developments",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "02",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "10 Wanless Avenue",
             "TELEPHONE": null,
             "FAX": null,
             "WEBSITEURL": null,
             "EMAIL": null,
-            "SUMM_FREEHOLD": null,
-            "SUMM_CONDO": null,
-            "SUMM_TOTAL": null,
-            "SUMM_CC": null,
-            "SUMM_MINOR": null,
-            "SUMM_MINOR_AMT": null,
-            "SUMM_MAJOR": null,
-            "SUMM_MAJOR_AMT": null,
-            "SUMM_TOTAL_CLAIMS": null
+            "SUMM_FREEHOLD": 0,
+            "SUMM_CONDO": 2,
+            "SUMM_TOTAL": 2,
+            "SUMM_CC": 0,
+            "SUMM_MINOR": 0,
+            "SUMM_MINOR_AMT": 0,
+            "SUMM_MAJOR": 0,
+            "SUMM_MAJOR_AMT": 0,
+            "SUMM_TOTAL_CLAIMS": 0
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Argyle Residences Corp.",
-            "MEMBEROPERATINGNAME": "Argyle Residences Corp.",
-            "MEMBERVBNUM": "B62433",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Oakville Garden Residences Corp.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B64376",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Brightstone Developments Corp.",
-            "MEMBEROPERATINGNAME": "Brightstone Developments Corp.",
-            "MEMBERVBNUM": "B62018",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Brightstone Developments Corp.",
+            "MemberOperatingName": "Brightstone Developments Corp.",
+            "MemberVBNum": "B62018",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "Argyle Residences Corp.",
+            "MemberOperatingName": "Argyle Residences Corp.",
+            "MemberVBNum": "B62433",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "Briar Hill Avenue Road Residences Corp.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48374",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "Athabasca Residences Corp.",
+            "MemberOperatingName": "Athabasca Residences Corp.",
+            "MemberVBNum": "B63837",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "Rossland Residences Corp.",
+            "MemberOperatingName": "Rossland Residences Corp.",
+            "MemberVBNum": "B63839",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "Elmway Residences Corp.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B64794",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [],
-    "umbrellaCondoProjects": []
+    "umbrellaCondoProjects": [
+        {
+            "Condo_Project_Name": "The Elms of Thornhill Woods",
+            "Account_Number": "B64794",
+            "Project_Status": "Pending",
+            "Location": "VAUGHAN",
+            "Address": "Elmway Court",
+            "#_of_Units": 36,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Briar Hill Avenue Road Residences Corp",
+            "Account_Number": "B48374",
+            "Project_Status": "Pending",
+            "Location": "TORONTO",
+            "Address": " 370, 372 Briar Hill Ave & 1171 - 1179 Avenue Rd. ",
+            "#_of_Units": 7,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Kerr Village Towns",
+            "Account_Number": "B64376",
+            "Project_Status": "Pending",
+            "Location": "OAKVILLE",
+            "Address": "109-131 Garden Drive",
+            "#_of_Units": 48,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "OG Urban Towns",
+            "Account_Number": "B62433",
+            "Project_Status": "Pending",
+            "Location": "MISSISSAUGA",
+            "Address": "2512-2532 Argyle Road",
+            "#_of_Units": 101,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        }
+    ]
 }

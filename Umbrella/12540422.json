@@ -1,20 +1,20 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "La Rosa Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 1,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "La Rosa Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "10",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "117 Chine Drive",
-            "TELEPHONE": "416/804-7663",
-            "FAX": "416/265-9895",
+            "TELEPHONE": "416-804-7663",
+            "FAX": "416-265-9895",
             "WEBSITEURL": " ",
             "EMAIL": "tobild1@bell.net",
             "SUMM_FREEHOLD": 1,
@@ -30,16 +30,25 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "La Rosa Estates Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B31963",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "La Rosa Estates Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B31963",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "La Rosa Carpentry & Homes Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B21945",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "La Rosa Carpentry & Homes Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B21945",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "Giotek Homes Ltd.",
+            "MemberOperatingName": "Giotek Homes Ltd.",
+            "MemberVBNum": "B63746",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [

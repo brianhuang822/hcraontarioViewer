@@ -1,92 +1,94 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Harding Addison Properties",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 0,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Harding Addison Properties",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": null,
+            "TotalUnits": null,
+            "CondoCount": null,
+            "TOTAL_CLAIMS": null,
             "ADDRESS": "5460 Yonge St.",
             "TELEPHONE": "(416)512-2941",
             "FAX": "(416)512-2438",
             "WEBSITEURL": null,
             "EMAIL": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "10 Tichester Road Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B17714",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "10 Tichester Road Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B17714",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Harding Addison Properties Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B8738",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Harding Addison Properties Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B8738",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "10 TICHESTER RD., YORK",
-            "Account Number": "B17714",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "10 TICHESTER RD., YORK",
+            "Account_Number": "B17714",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "10 Tichester Rd.",
-            "# of Units": 58,
-            "# of Terminations": null,
+            "#_of_Units": 58,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1992-05-05"
+            "Last_Status_Update": "1992-05-05 00:00:00"
         },
         {
-            "Condo Project Name": "20 HARDING BLVD.CONDO",
-            "Account Number": "B8738",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "20 HARDING BLVD.CONDO",
+            "Account_Number": "B8738",
+            "Project_Status": "Completed",
             "Location": "RICHMOND HILL",
             "Address": "20 Harding Blvd.",
-            "# of Units": 181,
-            "# of Terminations": null,
+            "#_of_Units": 181,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1990-11-06"
+            "Last_Status_Update": "1990-11-06 00:00:00"
         },
         {
-            "Condo Project Name": "40 HARDING BLVD.,RICHMOND HILL",
-            "Account Number": "B8738",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "40 HARDING BLVD.,RICHMOND HILL",
+            "Account_Number": "B8738",
+            "Project_Status": "Completed",
             "Location": "RICHMOND HILL",
             "Address": "40 Harding Blvd.",
-            "# of Units": 185,
-            "# of Terminations": null,
+            "#_of_Units": 185,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1990-10-03"
+            "Last_Status_Update": "1990-10-03 00:00:00"
         },
         {
-            "Condo Project Name": "HARDING ADDISON",
-            "Account Number": "B8738",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "HARDING ADDISON",
+            "Account_Number": "B8738",
+            "Project_Status": "Completed",
             "Location": "RICHMOND HILL",
             "Address": "30 Harding Blvd.",
-            "# of Units": 171,
-            "# of Terminations": null,
+            "#_of_Units": 171,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1990-07-25"
+            "Last_Status_Update": "1990-07-25 00:00:00"
         }
     ]
 }

@@ -1,30 +1,30 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B12342",
+            "Account_Number": "B12342",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Frank Costantino Construction Ltd.",
+            "Umbrella_ID": null,
+            "VB_Name": "Frank Costantino Construction Ltd.",
             "OPERATINGNAME": null,
             "CITY": "Niagara Falls",
-            "HCRA_INITIALLICENSEDATE": "1977-12-13",
+            "HCRA_INITIALLICENSEDATE": "1977-12-13 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-10-23 18:19:35.000 +0000",
-            "Expiry Date": "2024-12-14",
-            "RENL_IN_PROCESS_FLAG": "N",
+            "HCRA_LICENSERENEWEDON": "2025-10-30T23:35:37.000Z",
+            "Expiry_Date": "2026-12-14 00:00:00",
+            "RENL_IN_PROCESS_FLAG": "Y",
             "ADDRESS": "6496 January Drive",
             "TELEPHONE": "905-356-7270",
             "FAX": "905-356-7270",
             "WEBSITEURL": " ",
             "EMAIL": "perfect.stitch@hotmail.com",
-            "ACCOUNTNUMBER": "B12342",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 29,
-            "SUMM_CONDO": 10,
-            "SUMM_TOTAL": 39,
-            "SUMM_CC": 2,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": 18,
+            "SUMM_CONDO": 9,
+            "SUMM_TOTAL": 27,
+            "SUMM_CC": 1,
             "SUMM_MINOR": 1,
             "SUMM_MINOR_AMT": 24927.03,
             "SUMM_MAJOR": 0,
@@ -86,25 +86,36 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "St. Peter's Estates",
-            "Project Status": null,
-            "Location": "NIAGARA FALLS",
-            "Address": " 3757 St. Peter Ave. ",
-            "# of Units": 10,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "The Dorchester Place Condominiums",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Dorchester Place Condominiums",
+            "Project_Status": "Completed",
             "Location": "NIAGARA FALLS",
             "Address": "6186 Dorchester Rd.",
-            "# of Units": 6,
-            "# of Terminations": null,
+            "#_of_Units": 6,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2015-01-26"
+            "Last_Status_Update": "2015-01-26 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Maple Shade Estates",
+            "Project_Status": "Pending",
+            "Location": "NIAGARA FALLS",
+            "Address": "4257 Montrose Rd.",
+            "#_of_Units": 10,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "St. Peter's Estates",
+            "Project_Status": "Pending",
+            "Location": "NIAGARA FALLS",
+            "Address": " 3757 St. Peter Ave. ",
+            "#_of_Units": 10,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

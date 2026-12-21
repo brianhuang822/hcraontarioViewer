@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48252",
+            "Account_Number": "B48252",
             "Umbrella": "Armour Heights Developments",
-            "Umbrella ID": "11906284",
-            "VB_NAME": "Hazelton On The Avenue Inc.",
+            "Umbrella_ID": "11906284",
+            "VB_Name": "Hazelton On The Avenue Inc.",
             "OPERATINGNAME": null,
             "CITY": "Vaughan",
-            "HCRA_INITIALLICENSEDATE": "2020-05-12",
+            "HCRA_INITIALLICENSEDATE": "2020-05-12 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-18 20:14:35.000 +0000",
-            "Expiry Date": "2024-05-13",
+            "HCRA_LICENSERENEWEDON": "2026-08-28T13:35:07.000Z",
+            "Expiry_Date": "2027-05-13 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "81 Zenway Boulevard",
             "TELEPHONE": "905-303-7800",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "http://89avenueyorkville.com/",
             "EMAIL": "frank@armourhd.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 10,
+            "SUMM_TOTAL": 10,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -144,15 +144,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "89 Avenue Yorkville",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "89 Avenue Yorkville",
+            "Project_Status": "In Progress",
             "Location": "TORONTO",
-            "Address": " 89 Avenue Road ",
-            "# of Units": 29,
-            "# of Terminations": null,
+            "Address": "89 Avenue Road",
+            "#_of_Units": 28,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

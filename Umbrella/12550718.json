@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "FCH Building Group",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 2,
-            "TOTALUNITS": 9,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 2111.12,
+            "UmbrellaName": "FCH Building Group",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 2,
+            "TotalUnits": "40",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "2111.12",
             "ADDRESS": "46 Penrith Court",
             "TELEPHONE": "519-318-5917",
-            "FAX": "519/438-2829",
+            "FAX": "519-438-2829",
             "WEBSITEURL": "www.forestcityhomes.ca",
             "EMAIL": "denis@forestcityhomes.ca",
-            "SUMM_FREEHOLD": 9,
+            "SUMM_FREEHOLD": 4,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 9,
+            "SUMM_TOTAL": 4,
             "SUMM_CC": 2,
             "SUMM_MINOR": 1,
             "SUMM_MINOR_AMT": 2111.12,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Forest City Homes Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B40467",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Forest City Homes Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B40467",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Forest City Homes & Building (London) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47844",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Forest City Homes & Building (London) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47844",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -244,15 +246,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Birchcrest Condominiums",
-            "Account Number": "B40467",
-            "Project Status": null,
+            "Condo_Project_Name": "Birchcrest Condominiums",
+            "Account_Number": "B40467",
+            "Project_Status": "Pending",
             "Location": "KOMOKA",
             "Address": "41 Earlscourt Terrace",
-            "# of Units": 32,
-            "# of Terminations": null,
+            "#_of_Units": 32,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ]
 }

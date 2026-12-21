@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47821",
+            "Account_Number": "B47821",
             "Umbrella": "Vandyk Properties",
-            "Umbrella ID": "3326",
-            "VB_NAME": "Vandyk - Backyard Kings Mill Limited",
+            "Umbrella_ID": "3326",
+            "VB_Name": "Vandyk - Backyard Kings Mill Limited",
             "OPERATINGNAME": null,
             "CITY": "Mississauga",
-            "HCRA_INITIALLICENSEDATE": "2019-10-24",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-06 19:24:46.000 +0000",
-            "Expiry Date": "2024-10-25",
+            "HCRA_INITIALLICENSEDATE": "2019-10-24 00:00:00",
+            "LICENCE_STATUS": "Cancelled",
+            "HCRA_LICENSERENEWEDON": "2026-08-31T14:51:54.000Z",
+            "Expiry_Date": "2024-10-25 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1944 Fowler Drive",
             "TELEPHONE": "905-823-4606",
             "FAX": null,
             "WEBSITEURL": " ",
             "EMAIL": "rma@vandyk.com",
-            "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
-            "TAB": null,
-            "BREACH": null,
+            "ACCOUNTNUMBER": "B47821",
+            "Total_Outstanding_Amount": 40787.64,
+            "TAB": 0,
+            "BREACH": 40787.64,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 0,
             "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_CC": 12,
+            "SUMM_MINOR": 12,
+            "SUMM_MINOR_AMT": 106015.91,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 106015.91
         }
     ],
     "builderPDOs": [
@@ -461,15 +461,17 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Backyard Neighbourhood Condos - The King's Mill",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Backyard Neighbourhood Condos - The King's Mill",
+            "Project_Status": "In Progress",
             "Location": "ETOBICOKE",
             "Address": " 15 Neighbourhood Lane ",
-            "# of Units": 234,
-            "# of Terminations": null,
+            "#_of_Units": 234,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": [],
+    "builderInsolvency": []
 }

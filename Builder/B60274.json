@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60274",
+            "Account_Number": "B60274",
             "Umbrella": "DeNoble Homes",
-            "Umbrella ID": "11759715",
-            "VB_NAME": "The Inverlynn Estate Ltd.",
+            "Umbrella_ID": "11759715",
+            "VB_Name": "The Inverlynn Estate Ltd.",
             "OPERATINGNAME": "The Inverlynn Estate Ltd.",
             "CITY": "Whitby",
-            "HCRA_INITIALLICENSEDATE": "2021-06-29",
+            "HCRA_INITIALLICENSEDATE": "2021-06-29 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-11-06 20:03:02.000 +0000",
-            "Expiry Date": "2024-06-30",
+            "HCRA_LICENSERENEWEDON": "2026-06-12T17:56:54.000Z",
+            "Expiry_Date": "2027-06-30 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
-            "ADDRESS": "600 Euclid Drive",
+            "ADDRESS": "1300 Giffard St",
             "TELEPHONE": "905-444-9668",
             "FAX": null,
             "WEBSITEURL": "https://inverlynnestate.com/",
             "EMAIL": "info@denoblehomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 1,
-            "SUMM_TOTAL": 1,
+            "SUMM_CONDO": 2,
+            "SUMM_TOTAL": 2,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -89,15 +89,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Inverlynn Estate",
-            "Project Status": null,
+            "Condo_Project_Name": "Inverlynn Estate",
+            "Project_Status": "Pending",
             "Location": "WHITBY",
             "Address": " 1300 Giffard St. ",
-            "# of Units": 14,
-            "# of Terminations": null,
+            "#_of_Units": 14,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

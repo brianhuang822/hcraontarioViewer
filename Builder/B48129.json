@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48129",
+            "Account_Number": "B48129",
             "Umbrella": "Primont",
-            "Umbrella ID": "3631",
-            "VB_NAME": "Primont (M2 Condos) Inc.",
+            "Umbrella_ID": "3631",
+            "VB_Name": "Primont (M2 Condos) Inc.",
             "OPERATINGNAME": null,
             "CITY": "Richmond Hill",
-            "HCRA_INITIALLICENSEDATE": "2020-02-13",
+            "HCRA_INITIALLICENSEDATE": "2020-02-13 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-02-14 05:00:00.000 +0000",
-            "Expiry Date": "2024-02-14",
+            "HCRA_LICENSERENEWEDON": "2026-03-27T19:03:56.000Z",
+            "Expiry_Date": "2027-02-14 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "9130 Leslie Street",
             "TELEPHONE": "905-770-7002",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "peter@primont.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 254,
-            "SUMM_TOTAL": 254,
+            "SUMM_CONDO": 255,
+            "SUMM_TOTAL": 255,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -559,15 +559,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Mont Vert",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Mont Vert",
+            "Project_Status": "Completed",
             "Location": "BRAMPTON",
-            "Address": " 215 & 225 Veterans Dr. And Sandalwood Parkway West ",
-            "# of Units": 255,
-            "# of Terminations": null,
+            "Address": "Veterans Dr. And Sandalwood Parkway West",
+            "#_of_Units": 255,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2023-11-24 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,45 +1,61 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "ECO Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 29,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 2810.74,
+            "UmbrellaName": "ECO Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": null,
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "1255 Commissioners Road West",
             "TELEPHONE": "519-471-3662",
             "FAX": "519-471-9557",
             "WEBSITEURL": null,
             "EMAIL": "david@hginc.ca",
-            "SUMM_FREEHOLD": 29,
+            "SUMM_FREEHOLD": 32,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 29,
+            "SUMM_TOTAL": 32,
             "SUMM_CC": 0,
-            "SUMM_MINOR": 1,
-            "SUMM_MINOR_AMT": 2810.74,
+            "SUMM_MINOR": 0,
+            "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 2810.74
+            "SUMM_TOTAL_CLAIMS": 0
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "The Hampton Group Inc.",
-            "MEMBEROPERATINGNAME": "The Hampton Group Inc.",
-            "MEMBERVBNUM": "B14890",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "USH (Kensington-Woodbridge) Inc.",
+            "MemberOperatingName": "USH",
+            "MemberVBNum": "B45513",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "USH (Kensington-Woodbridge) Inc.",
-            "MEMBEROPERATINGNAME": "USH",
-            "MEMBERVBNUM": "B45513",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Copp Backyard Homes Inc.",
+            "MemberOperatingName": "2537012 Ontario Inc.",
+            "MemberVBNum": "B63219",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "Dron Developments Inc.",
+            "MemberOperatingName": "DRON DEVELOPMENTS INC.",
+            "MemberVBNum": "B64956",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "The Hampton Group Inc.",
+            "MemberOperatingName": "The Hampton Group Inc.",
+            "MemberVBNum": "B14890",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -90,26 +106,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "SCOTT'S GATE",
-            "Account Number": "B14890",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "SCOTT'S GATE",
+            "Account_Number": "B14890",
+            "Project_Status": "Completed",
             "Location": "STRATHROY",
             "Address": "375 Scott St.",
-            "# of Units": 15,
-            "# of Terminations": null,
+            "#_of_Units": 15,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1998-12-10"
+            "Last_Status_Update": "1998-12-10 00:00:00"
         },
         {
-            "Condo Project Name": null,
-            "Account Number": "B14890",
-            "Project Status": "Completed",
+            "Condo_Project_Name": null,
+            "Account_Number": "B14890",
+            "Project_Status": "Completed",
             "Location": "INGERSOLL",
             "Address": "275 George St.",
-            "# of Units": 35,
-            "# of Terminations": null,
+            "#_of_Units": 35,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1989-05-09"
+            "Last_Status_Update": "1989-05-09 00:00:00"
         }
     ]
 }

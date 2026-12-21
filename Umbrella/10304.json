@@ -1,75 +1,82 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Rice Development",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 117,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Rice Development",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "6060",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "7500.00",
             "ADDRESS": "7735 Kennedy Road South",
             "TELEPHONE": "905-796-3630",
             "FAX": "905-796-6360",
             "WEBSITEURL": "www.ricedevelopment.ca",
             "EMAIL": "gwenn@ricedevelopment.ca",
-            "SUMM_FREEHOLD": 62,
-            "SUMM_CONDO": 55,
-            "SUMM_TOTAL": 117,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_FREEHOLD": 60,
+            "SUMM_CONDO": 60,
+            "SUMM_TOTAL": 120,
+            "SUMM_CC": 1,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 7500,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 7500
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "The Ravines of Fletcher's Creek Inc.",
-            "MEMBEROPERATINGNAME": "The Ravines at Fletchers Creek",
-            "MEMBERVBNUM": "B31081",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Rice Development Company Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B6235",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Redhawk Construction Co. Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41281",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Rice Development Company Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B26094",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Rice Development Company Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B26094",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Rice Development Corp.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41283",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1272352 Ontario Limited",
-            "MEMBEROPERATINGNAME": "Forest Valley Estates",
-            "MEMBERVBNUM": "B27129",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "The Ravines of Fletcher's Creek Inc.",
+            "MemberOperatingName": "The Ravines at Fletchers Creek",
+            "MemberVBNum": "B31081",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Ambria Residences Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B34255",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "1272352 Ontario Limited",
+            "MemberOperatingName": "Forest Valley Estates",
+            "MemberVBNum": "B27129",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Rice Development Corp.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41283",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Ambria Residences Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B34255",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Rice Development Company Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B6235",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Redhawk Construction Co. Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41281",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -340,114 +347,125 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Westlinks Townhomes II",
-            "Account Number": "B41281",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Westlinks Townhomes II",
+            "Account_Number": "B41281",
+            "Project_Status": "Completed",
             "Location": "PORT ELGIN",
-            "Address": "  Eagle Court ",
-            "# of Units": 8,
-            "# of Terminations": null,
+            "Address": "Eagle Court",
+            "#_of_Units": 4,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2024-10-31 00:00:00"
         },
         {
-            "Condo Project Name": "Westlinks Townhomes II",
-            "Account Number": "B41281",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Westlinks Townhomes II",
+            "Account_Number": "B41281",
+            "Project_Status": "Completed",
             "Location": "PORT ELGIN",
-            "Address": "  Eagle Court ",
-            "# of Units": 7,
-            "# of Terminations": null,
+            "Address": "Eagle Court",
+            "#_of_Units": 8,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-10-26"
+            "Last_Status_Update": "2023-11-20 00:00:00"
         },
         {
-            "Condo Project Name": "Westlinks",
-            "Account Number": "B41281",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Westlinks Townhomes II",
+            "Account_Number": "B41281",
+            "Project_Status": "Completed",
             "Location": "PORT ELGIN",
-            "Address": "  Fairway Ln. ",
-            "# of Units": 3,
-            "# of Terminations": null,
+            "Address": "Eagle Court",
+            "#_of_Units": 7,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-04-29"
+            "Last_Status_Update": "2022-10-26 00:00:00"
         },
         {
-            "Condo Project Name": "Westlinks",
-            "Account Number": "B41281",
-            "Project Status": "Completed",
-            "Location": "PORT ELGIN",
-            "Address": "  Fairway Ln. ",
-            "# of Units": 7,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-12-04"
-        },
-        {
-            "Condo Project Name": "Westlinks",
-            "Account Number": "B41281",
-            "Project Status": "Completed",
-            "Location": "PORT ELGIN",
-            "Address": "  Fairway Ln. ",
-            "# of Units": 6,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-07-30"
-        },
-        {
-            "Condo Project Name": "Westlinks",
-            "Account Number": "B41281",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Westlinks",
+            "Account_Number": "B41281",
+            "Project_Status": "Completed",
             "Location": "PORT ELGIN",
             "Address": "Fairway Ln.",
-            "# of Units": 16,
-            "# of Terminations": null,
+            "#_of_Units": 3,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-10-10"
+            "Last_Status_Update": "2021-04-29 00:00:00"
         },
         {
-            "Condo Project Name": "Westlinks",
-            "Account Number": "B41281",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Westlinks",
+            "Account_Number": "B41281",
+            "Project_Status": "Completed",
             "Location": "PORT ELGIN",
             "Address": "Fairway Ln.",
-            "# of Units": 10,
-            "# of Terminations": null,
+            "#_of_Units": 7,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-05-14"
+            "Last_Status_Update": "2020-12-04 00:00:00"
         },
         {
-            "Condo Project Name": "AMBRIA",
-            "Account Number": "B34255",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Westlinks",
+            "Account_Number": "B41281",
+            "Project_Status": "Completed",
+            "Location": "PORT ELGIN",
+            "Address": "Fairway Ln.",
+            "#_of_Units": 6,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2020-07-30 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Westlinks",
+            "Account_Number": "B41281",
+            "Project_Status": "Completed",
+            "Location": "PORT ELGIN",
+            "Address": "Fairway Ln.",
+            "#_of_Units": 16,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2019-10-10 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Westlinks",
+            "Account_Number": "B41281",
+            "Project_Status": "Completed",
+            "Location": "PORT ELGIN",
+            "Address": "Fairway Ln.",
+            "#_of_Units": 10,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2019-05-14 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "AMBRIA",
+            "Account_Number": "B34255",
+            "Project_Status": "Completed",
             "Location": "WOODBRIDGE",
             "Address": " 4620 Highway 7 ",
-            "# of Units": 81,
-            "# of Terminations": null,
+            "#_of_Units": 81,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2007-10-12"
+            "Last_Status_Update": "2007-10-12 00:00:00"
         },
         {
-            "Condo Project Name": "Westlinks Townhomes II",
-            "Account Number": "B41281",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Westlinks Townhomes II",
+            "Account_Number": "B41281",
+            "Project_Status": "In Progress",
             "Location": "PORT ELGIN",
-            "Address": "  Eagle Court ",
-            "# of Units": 8,
-            "# of Terminations": null,
+            "Address": "Eagle Court",
+            "#_of_Units": 3,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "Westlinks Townhomes II",
-            "Account Number": "B41281",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Westlinks Townhomes II",
+            "Account_Number": "B41281",
+            "Project_Status": "In Progress",
             "Location": "PORT ELGIN",
-            "Address": "  Eagle Court ",
-            "# of Units": 7,
-            "# of Terminations": null,
+            "Address": "Eagle Court",
+            "#_of_Units": 8,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ]
 }

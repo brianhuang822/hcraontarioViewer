@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48480",
+            "Account_Number": "B48480",
             "Umbrella": "Marydel Homes",
-            "Umbrella ID": "8676",
-            "VB_NAME": "Marydel Homes (STCC) Inc.",
+            "Umbrella_ID": "8676",
+            "VB_Name": "Marydel Homes (STCC) Inc.",
             "OPERATINGNAME": null,
-            "CITY": "Woodbridge",
-            "HCRA_INITIALLICENSEDATE": "2020-11-05",
+            "CITY": "Aurora",
+            "HCRA_INITIALLICENSEDATE": "2020-11-05 00:00:00",
             "LICENCE_STATUS": "Licensed with Conditions",
-            "HCRA_LICENSERENEWEDON": "2023-11-14 21:18:10.000 +0000",
-            "Expiry Date": "2024-11-06",
-            "RENL_IN_PROCESS_FLAG": "N",
-            "ADDRESS": "100 Caster Avenue",
-            "TELEPHONE": "905-264-5564",
+            "HCRA_LICENSERENEWEDON": "2023-11-14T21:18:10.000Z",
+            "Expiry_Date": "2024-11-06 00:00:00",
+            "RENL_IN_PROCESS_FLAG": "Y",
+            "ADDRESS": "16 Mary Street",
+            "TELEPHONE": "905-750-9090",
             "FAX": "905-264-5504",
             "WEBSITEURL": "www.marydelhomes.com",
             "EMAIL": "vito@marydelhomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 245,
+            "SUMM_TOTAL": 245,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -335,20 +335,21 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Montebello",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Montebello",
+            "Project_Status": "Completed",
             "Location": "ST. CATHARINES",
-            "Address": " 50 Herrick Ave. ",
-            "# of Units": 252,
-            "# of Terminations": null,
+            "Address": "50 Herrick Ave.",
+            "#_of_Units": 253,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2024-09-24 00:00:00"
         }
     ],
     "builderConditions": [
         {
-            "HCRA_DESCRIPTION": "You will use\u00a0Grove Project Management Inc., Reference Number 46474, as the as the\u00a0Construction Manager for the construction of the Underground/Foundation component of proposed condominium project.\u00a0Should circumstances change and you wish to use a different Construction Manager, you will inform Tarion of the name and registration\u00a0number and\u00a0provide a copy of the executed contract. A new risk assessment will be conducted to determine whether the new Construction Manager can be approved, if the change will impact your registration with Tarion, and/or determine the revised terms and conditions for the project.\u00a0",
+            "HCRA_DESCRIPTION": "You will use Grove Project Management Inc., Reference Number 46474, as the as the Construction Manager for the construction of the Underground/Foundation component of proposed condominium project. Should circumstances change and you wish to use a different Construction Manager, you will inform Tarion of the name and registration number and provide a copy of the executed contract. A new risk assessment will be conducted to determine whether the new Construction Manager can be approved, if the change will impact your registration with Tarion, and/or determine the revised terms and conditions for the project. ",
             "HCRA_EFFECTIVEDATE": null
         }
-    ]
+    ],
+    "builderNOPs": []
 }

@@ -1,30 +1,30 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B39404",
+            "Account_Number": "B39404",
             "Umbrella": "Theberge Homes",
-            "Umbrella ID": "12391293",
-            "VB_NAME": "Theberge Developments Limited",
+            "Umbrella_ID": "12391293",
+            "VB_Name": "Theberge Developments Limited",
             "OPERATINGNAME": null,
             "CITY": "Ottawa",
-            "HCRA_INITIALLICENSEDATE": "2009-06-01",
+            "HCRA_INITIALLICENSEDATE": "2009-06-01 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-08 19:28:50.000 +0000",
-            "Expiry Date": "2024-06-02",
+            "HCRA_LICENSERENEWEDON": "2026-04-07T16:25:57.000Z",
+            "Expiry_Date": "2027-06-02 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
-            "ADDRESS": "1600 Laperriere Avenue",
+            "ADDRESS": "9 Gurdwara Road",
             "TELEPHONE": "613-421-1515",
             "FAX": "613-695-1944",
             "WEBSITEURL": "thebergehomes.com",
             "EMAIL": "joeytheberge@thebergehomes.com",
-            "ACCOUNTNUMBER": "B39404",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 38,
-            "SUMM_CONDO": 151,
-            "SUMM_TOTAL": 189,
-            "SUMM_CC": 2,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": 40,
+            "SUMM_CONDO": 57,
+            "SUMM_TOTAL": 97,
+            "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -89,65 +89,66 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Hunt Club Towns",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Hunt Club Towns",
+            "Project_Status": "Completed",
+            "Location": "OTTAWA",
+            "Address": "315 Terravita Pvt.",
+            "#_of_Units": 32,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2021-03-09 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Hunt Club Towns",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": " 3700 Downpatrick Rd. ",
-            "# of Units": 32,
-            "# of Terminations": null,
+            "#_of_Units": 14,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-03-09"
+            "Last_Status_Update": "2016-12-08 00:00:00"
         },
         {
-            "Condo Project Name": "Hunt Club Towns",
-            "Project Status": "Completed",
-            "Location": "OTTAWA",
-            "Address": "3700 Downpatrick Rd.",
-            "# of Units": 14,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-12-08"
-        },
-        {
-            "Condo Project Name": "Alta Vista Ridge I",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Alta Vista Ridge I",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": "1757 Russell Rd.",
-            "# of Units": 24,
-            "# of Terminations": null,
+            "#_of_Units": 24,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2015-05-21"
+            "Last_Status_Update": "2015-05-21 00:00:00"
         },
         {
-            "Condo Project Name": "Alta Vista Ridge II",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Alta Vista Ridge II",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": "1757 Russell Rd.",
-            "# of Units": 82,
-            "# of Terminations": null,
+            "#_of_Units": 82,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2014-11-27"
+            "Last_Status_Update": "2014-11-27 00:00:00"
         },
         {
-            "Condo Project Name": "Alta Vista Ridge I",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Alta Vista Ridge I",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": "1757 Russell Rd.",
-            "# of Units": 32,
-            "# of Terminations": null,
+            "#_of_Units": 32,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2014-02-14"
+            "Last_Status_Update": "2014-02-14 00:00:00"
         },
         {
-            "Condo Project Name": "Theberge Developments",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Theberge Developments",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": "646 Cummings Ave.",
-            "# of Units": 16,
-            "# of Terminations": null,
+            "#_of_Units": 16,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2010-08-11"
+            "Last_Status_Update": "2010-08-11 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

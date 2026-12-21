@@ -1,26 +1,26 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Park View Home",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": 17745.4,
-            "OUTSTANDINGAMTTAB": 10566.44,
-            "BREACH": 7178.96,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 12,
-            "TOTALUNITS": 653,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 6138.49,
+            "UmbrellaName": "Park View Home",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 13,
+            "TotalUnits": "6760",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "6138.49",
             "ADDRESS": "6750 fourth line road",
             "TELEPHONE": "613-489-0120",
             "FAX": "613-489-3169",
             "WEBSITEURL": "www.parkviewhomes.info",
             "EMAIL": "andrew@abc-plumbing.com",
-            "SUMM_FREEHOLD": 646,
-            "SUMM_CONDO": 7,
-            "SUMM_TOTAL": 653,
-            "SUMM_CC": 12,
+            "SUMM_FREEHOLD": 676,
+            "SUMM_CONDO": 0,
+            "SUMM_TOTAL": 676,
+            "SUMM_CC": 13,
             "SUMM_MINOR": 1,
             "SUMM_MINOR_AMT": 6138.49,
             "SUMM_MAJOR": 0,
@@ -30,22 +30,25 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "1168768 Ontario Inc.",
-            "MEMBEROPERATINGNAME": "ABC Plumbing",
-            "MEMBERVBNUM": "B32279",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "1168768 Ontario Inc.",
+            "MemberOperatingName": "ABC Plumbing",
+            "MemberVBNum": "B32279",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2261604 Ontario Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41492",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "2261604 Ontario Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41492",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1503893 Ontario Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B33319",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "1503893 Ontario Inc.",
+            "MemberOperatingName": "Park View Homes",
+            "MemberVBNum": "B33319",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -316,15 +319,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Cinnamon Suites",
-            "Account Number": "B41492",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Cinnamon Suites",
+            "Account_Number": "B41492",
+            "Project_Status": "Completed",
             "Location": "CARLETON PLACE",
             "Address": "240 Coleman St.",
-            "# of Units": 46,
-            "# of Terminations": null,
+            "#_of_Units": 46,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2013-09-27"
+            "Last_Status_Update": "2013-09-27 00:00:00"
         }
     ]
 }

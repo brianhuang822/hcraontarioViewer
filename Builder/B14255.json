@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B14255",
+            "Account_Number": "B14255",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Don West Construction Limited",
-            "OPERATINGNAME": "Donwest Homes",
+            "Umbrella_ID": null,
+            "VB_Name": "Don West Construction Limited",
+            "OPERATINGNAME": "Donwest Custom Homes",
             "CITY": "St. Thomas",
-            "HCRA_INITIALLICENSEDATE": "1976-08-05",
+            "HCRA_INITIALLICENSEDATE": "1976-08-05 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-08 20:03:51.000 +0000",
-            "Expiry Date": "2024-06-11",
+            "HCRA_LICENSERENEWEDON": "2026-04-13T19:37:31.000Z",
+            "Expiry_Date": "2027-06-11 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
-            "ADDRESS": "15 Barrie Boulevard",
+            "ADDRESS": "15 Anderson Avenue",
             "TELEPHONE": "519-633-0691",
             "FAX": "519-633-0652",
             "WEBSITEURL": "www.donwest.ca",
             "EMAIL": "sheila@donwest.ca",
-            "ACCOUNTNUMBER": "B14255",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 331,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": 302,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 331,
+            "SUMM_TOTAL": 302,
             "SUMM_CC": 1,
             "SUMM_MINOR": 1,
             "SUMM_MINOR_AMT": 42324.24,
@@ -93,35 +93,36 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Grand Trunk Crossing",
-            "Project Status": null,
-            "Location": "ST. THOMAS",
-            "Address": " 71-89 Princess Ave. ",
-            "# of Units": 11,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "EVER GREEN TERRANCE",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "EVER GREEN TERRANCE",
+            "Project_Status": "Completed",
             "Location": "ST. THOMAS",
             "Address": "16 Havenridge Crt.,",
-            "# of Units": 22,
-            "# of Terminations": null,
+            "#_of_Units": 22,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2005-05-04"
+            "Last_Status_Update": "2005-05-04 00:00:00"
         },
         {
-            "Condo Project Name": "DEER TRAIL ADULT COMMUNITY",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "DEER TRAIL ADULT COMMUNITY",
+            "Project_Status": "Completed",
             "Location": "ST. THOMAS",
             "Address": "410 Burwell Rd.",
-            "# of Units": 16,
-            "# of Terminations": null,
+            "#_of_Units": 16,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2003-07-31"
+            "Last_Status_Update": "2003-07-31 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Grand Trunk Crossing",
+            "Project_Status": "Pending",
+            "Location": "ST. THOMAS",
+            "Address": " 71-89 Princess Ave. ",
+            "#_of_Units": 11,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

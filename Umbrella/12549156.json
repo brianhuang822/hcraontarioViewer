@@ -1,63 +1,68 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Malen Capital Group of Companies",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 144,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Malen Capital Group of Companies",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 3,
+            "TotalUnits": "0186",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "24693.18",
             "ADDRESS": "1 Benvenuto Place",
             "TELEPHONE": "416-929-4221",
             "FAX": "416-968-7372",
             "WEBSITEURL": "benvenutogroup.com",
             "EMAIL": "mitch@malencapital.com",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 144,
-            "SUMM_TOTAL": 144,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_CONDO": 186,
+            "SUMM_TOTAL": 186,
+            "SUMM_CC": 3,
+            "SUMM_MINOR": 2,
+            "SUMM_MINOR_AMT": 24693.18,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 24693.18
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Kingsway Grand Residences Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B61529",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Monza Residences Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47778",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Kingsway D Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47139",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "83 Redpath Residences Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B37775",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Monza Residences Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47778",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Kingsway D Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47139",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "83 Redpath Residences Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B37775",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Kingsway Grand Residences Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B61529",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "83 Redpath Residences Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B45482",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "83 Redpath Residences Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B45482",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -108,48 +113,48 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Kingsway Grand Residences",
-            "Account Number": "B61529",
-            "Project Status": null,
-            "Location": "ETOBICOKE",
-            "Address": " 11 St Steven's Court ",
-            "# of Units": 61,
-            "# of Terminations": null,
+            "Condo_Project_Name": "Monza Condominiums",
+            "Account_Number": "B47778",
+            "Project_Status": "Completed",
+            "Location": "TORONTO",
+            "Address": "863 St. Clair Ave., W.",
+            "#_of_Units": 76,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2025-05-05 00:00:00"
         },
         {
-            "Condo Project Name": "83 Redpath",
-            "Account Number": "B37775",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "293 The Kingsway",
+            "Account_Number": "B47139",
+            "Project_Status": "Completed",
+            "Location": "ETOBICOKE",
+            "Address": "293 The Kingsway",
+            "#_of_Units": 158,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2024-01-25 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "83 Redpath",
+            "Account_Number": "B37775",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "83 Redpath Ave.",
-            "# of Units": 212,
-            "# of Terminations": null,
+            "#_of_Units": 212,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2010-11-19"
+            "Last_Status_Update": "2010-11-19 00:00:00"
         },
         {
-            "Condo Project Name": "293 The Kingsway",
-            "Account Number": "B47139",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Kingsway Grand Residences",
+            "Account_Number": "B61529",
+            "Project_Status": "Pending",
             "Location": "ETOBICOKE",
-            "Address": " 293 The Kingsway ",
-            "# of Units": 158,
-            "# of Terminations": null,
+            "Address": "11 St Steven's Court",
+            "#_of_Units": 61,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
-        },
-        {
-            "Condo Project Name": "Monza Condominiums",
-            "Account Number": "B47778",
-            "Project Status": "In Progress",
-            "Location": "TORONTO",
-            "Address": " 863 St. Clair Ave., W. & Winona Dr. ",
-            "# of Units": 76,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ]
 }

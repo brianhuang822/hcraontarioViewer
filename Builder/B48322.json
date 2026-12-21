@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48322",
+            "Account_Number": "B48322",
             "Umbrella": "Goodfellow Construction",
-            "Umbrella ID": "11790870",
-            "VB_NAME": "2393652 Ontario Limited",
+            "Umbrella_ID": "11790870",
+            "VB_Name": "2393652 Ontario Limited",
             "OPERATINGNAME": null,
             "CITY": "Huntsville",
-            "HCRA_INITIALLICENSEDATE": "2020-06-11",
+            "HCRA_INITIALLICENSEDATE": "2020-06-11 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2024-01-16 15:29:02.000 +0000",
-            "Expiry Date": "2024-06-12",
+            "HCRA_LICENSERENEWEDON": "2026-07-31T13:40:50.000Z",
+            "Expiry_Date": "2027-06-12 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "180 Lighthouse Point Road",
             "TELEPHONE": "705-646-1564",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "gfc@vianet.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 4,
-            "SUMM_TOTAL": 4,
+            "SUMM_CONDO": 20,
+            "SUMM_TOTAL": 20,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -173,15 +173,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "RiversEdge Condominiums",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "RiversEdge Condominiums",
+            "Project_Status": "Completed",
             "Location": "BRACEBRIDGE",
-            "Address": " 200 Anglo St. ",
-            "# of Units": 24,
-            "# of Terminations": null,
+            "Address": "200 Anglo St.",
+            "#_of_Units": 24,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2024-11-25 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

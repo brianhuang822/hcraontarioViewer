@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B61911",
+            "Account_Number": "B61911",
             "Umbrella": "CentreCourt Developments",
-            "Umbrella ID": "12542233",
-            "VB_NAME": "Jopling Residences Inc. as general partner of and on behalf of Jopling Residences LP",
+            "Umbrella_ID": "12542233",
+            "VB_Name": "Jopling Residences Inc. as general partner of and on behalf of Jopling Residences LP",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2023-02-23",
+            "HCRA_INITIALLICENSEDATE": "2023-02-23 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-02-23 13:40:50.000 +0000",
-            "Expiry Date": "2024-02-24",
+            "HCRA_LICENSERENEWEDON": "2026-01-07T20:01:19.000Z",
+            "Expiry_Date": "2027-02-24 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "134 Peter Street",
             "TELEPHONE": "416-324-2499",
@@ -18,7 +18,7 @@
             "WEBSITEURL": null,
             "EMAIL": "jlevinoff@centrecourt.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -472,15 +472,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "5 - 9 Jopling Road",
-            "Project Status": null,
+            "Condo_Project_Name": "5 - 9 Jopling Road",
+            "Project_Status": "Pending",
             "Location": "TORONTO",
-            "Address": " 5 - 9 Jopling Road ",
-            "# of Units": 460,
-            "# of Terminations": null,
+            "Address": "5 - 9 Jopling Road",
+            "#_of_Units": 460,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

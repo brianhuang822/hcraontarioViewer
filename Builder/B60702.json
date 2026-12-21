@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60702",
+            "Account_Number": "B60702",
             "Umbrella": "Opus Homes",
-            "Umbrella ID": "12492708",
-            "VB_NAME": "O.H. (GO) Inc.",
+            "Umbrella_ID": "12492708",
+            "VB_Name": "O.H. (GO) Inc.",
             "OPERATINGNAME": null,
             "CITY": "Vaughan",
-            "HCRA_INITIALLICENSEDATE": "2021-12-16",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-11-13 16:46:59.000 +0000",
-            "Expiry Date": "2024-12-17",
+            "HCRA_INITIALLICENSEDATE": "2021-12-16 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2026-12-17T06:00:54.000Z",
+            "Expiry_Date": "2026-12-17 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "331 Cityview Boulevard",
             "TELEPHONE": "905-832-2522",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "http://opushomes.com",
             "EMAIL": "carm@opushomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": null,
-            "SUMM_CONDO": null,
-            "SUMM_TOTAL": null,
-            "SUMM_CC": null,
-            "SUMM_MINOR": null,
-            "SUMM_MINOR_AMT": null,
-            "SUMM_MAJOR": null,
-            "SUMM_MAJOR_AMT": null,
-            "SUMM_TOTAL_CLAIMS": null
+            "SUMM_FREEHOLD": 0,
+            "SUMM_CONDO": 52,
+            "SUMM_TOTAL": 52,
+            "SUMM_CC": 0,
+            "SUMM_MINOR": 0,
+            "SUMM_MINOR_AMT": 0,
+            "SUMM_MAJOR": 0,
+            "SUMM_MAJOR_AMT": 0,
+            "SUMM_TOTAL_CLAIMS": 0
         }
     ],
     "builderPDOs": [
@@ -331,17 +331,7 @@
             "MEMBERLICENCESTATUS": "Expired"
         }
     ],
-    "builderCondoProjects": [
-        {
-            "Condo Project Name": "O.H. (Go)",
-            "Project Status": "In Progress",
-            "Location": "BARRIE",
-            "Address": "   ",
-            "# of Units": 52,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
-        }
-    ],
-    "builderConditions": []
+    "builderCondoProjects": [],
+    "builderConditions": [],
+    "builderNOPs": []
 }

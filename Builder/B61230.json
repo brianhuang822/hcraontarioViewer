@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B61230",
+            "Account_Number": "B61230",
             "Umbrella": "Condos On Broadway",
-            "Umbrella ID": "12542254",
-            "VB_NAME": "1951 Queen Street West Inc.",
+            "Umbrella_ID": "12542254",
+            "VB_Name": "1951 Queen Street West Inc.",
             "OPERATINGNAME": "1951 Queen Street West Inc.",
-            "CITY": "caledon",
-            "HCRA_INITIALLICENSEDATE": "2022-03-29",
-            "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2023-03-30 05:00:06.000 +0000",
-            "Expiry Date": "2023-03-30",
+            "CITY": "Caledon",
+            "HCRA_INITIALLICENSEDATE": "2024-02-09 00:00:00",
+            "LICENCE_STATUS": "Licensed",
+            "HCRA_LICENSERENEWEDON": "2026-12-15T15:46:49.000Z",
+            "Expiry_Date": "2028-02-10 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "P.O Box 41",
             "TELEPHONE": "905-873-3335",
@@ -18,7 +18,7 @@
             "WEBSITEURL": null,
             "EMAIL": "info@cestadevelopments.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -87,6 +87,18 @@
             "MEMBERLICENCESTATUS": "Expired"
         }
     ],
-    "builderCondoProjects": [],
-    "builderConditions": []
+    "builderCondoProjects": [
+        {
+            "Condo_Project_Name": "Terra Oak Homes",
+            "Project_Status": "Pending",
+            "Location": "BRAMPTON",
+            "Address": " 1951 Queen st w ",
+            "#_of_Units": 30,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        }
+    ],
+    "builderConditions": [],
+    "builderNOPs": []
 }

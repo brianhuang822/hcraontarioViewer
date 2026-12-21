@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Carmel Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 34,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Carmel Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "031",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "88 Pinnacle Crescent",
             "TELEPHONE": "519-831-6219",
             "FAX": "519-836-1037",
             "WEBSITEURL": null,
             "EMAIL": "paulmehrab@rogers.com",
-            "SUMM_FREEHOLD": 1,
-            "SUMM_CONDO": 33,
-            "SUMM_TOTAL": 34,
+            "SUMM_FREEHOLD": 0,
+            "SUMM_CONDO": 31,
+            "SUMM_TOTAL": 31,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,28 +30,32 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "1226942 Ontario Ltd.",
-            "MEMBEROPERATINGNAME": "Carmel Homes",
-            "MEMBERVBNUM": "B25707",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "1226942 Ontario Ltd.",
+            "MemberOperatingName": "Carmel Homes",
+            "MemberVBNum": "B25707",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2738852 Ontario Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48586",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "2086042 Ontario Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41668",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2086042 Ontario Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41668",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "2738852 Ontario Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48586",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2124378 Ontario Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B38209",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "2124378 Ontario Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B38209",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -212,70 +216,70 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Featherstone",
-            "Account Number": "B41668",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Featherstone",
+            "Account_Number": "B41668",
+            "Project_Status": "Completed",
             "Location": "GUELPH",
-            "Address": " 714 Willow Rd. ",
-            "# of Units": 12,
-            "# of Terminations": null,
+            "Address": "714 Willow Rd.",
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-10-24"
+            "Last_Status_Update": "2017-10-24 00:00:00"
         },
         {
-            "Condo Project Name": "Featherstone",
-            "Account Number": "B41668",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Featherstone",
+            "Account_Number": "B48586",
+            "Project_Status": "Completed",
             "Location": "GUELPH",
             "Address": " 714 Willow Rd. ",
-            "# of Units": 14,
-            "# of Terminations": null,
+            "#_of_Units": 9,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-07-06"
+            "Last_Status_Update": "2017-10-24 00:00:00"
         },
         {
-            "Condo Project Name": "Featherstone",
-            "Account Number": "B41668",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Featherstone",
+            "Account_Number": "B48586",
+            "Project_Status": "Completed",
             "Location": "GUELPH",
             "Address": " 714 Willow Rd. ",
-            "# of Units": 9,
-            "# of Terminations": null,
+            "#_of_Units": 7,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2015-07-14"
+            "Last_Status_Update": "2016-07-07 00:00:00"
         },
         {
-            "Condo Project Name": "Featherstone",
-            "Account Number": "B48586",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Featherstone",
+            "Account_Number": "B41668",
+            "Project_Status": "Completed",
             "Location": "GUELPH",
-            "Address": " 714 Willow Rd. ",
-            "# of Units": 7,
-            "# of Terminations": null,
+            "Address": "714 Willow Rd.",
+            "#_of_Units": 14,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2016-07-06 00:00:00"
         },
         {
-            "Condo Project Name": "Featherstone",
-            "Account Number": "B48586",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Featherstone",
+            "Account_Number": "B41668",
+            "Project_Status": "Completed",
             "Location": "GUELPH",
-            "Address": " 714 Willow Rd. ",
-            "# of Units": 9,
-            "# of Terminations": null,
+            "Address": "714 Willow Rd.",
+            "#_of_Units": 9,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2015-07-14 00:00:00"
         },
         {
-            "Condo Project Name": "Featherstone",
-            "Account Number": "B48586",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Featherstone",
+            "Account_Number": "B48586",
+            "Project_Status": "Completed",
             "Location": "GUELPH",
             "Address": " 714 Willow Rd. ",
-            "# of Units": 1,
-            "# of Terminations": null,
+            "#_of_Units": 1,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2015-05-14 00:00:00"
         }
     ]
 }

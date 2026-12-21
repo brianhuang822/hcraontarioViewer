@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B1994",
+            "Account_Number": "B1994",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Yvon Champoux Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Yvon Champoux Inc.",
             "OPERATINGNAME": null,
             "CITY": "Notre-Dame-Du-Nord",
-            "HCRA_INITIALLICENSEDATE": "1986-10-09",
+            "HCRA_INITIALLICENSEDATE": "1986-10-09 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-27 13:43:26.000 +0000",
-            "Expiry Date": "2024-11-10",
-            "RENL_IN_PROCESS_FLAG": "N",
+            "HCRA_LICENSERENEWEDON": "2025-09-16T16:01:38.000Z",
+            "Expiry_Date": "2025-11-10 00:00:00",
+            "RENL_IN_PROCESS_FLAG": "Y",
             "ADDRESS": "40 Ontario Street",
             "TELEPHONE": "819-723-2253",
             "FAX": "819-723-2474",
             "WEBSITEURL": null,
-            "EMAIL": "phil@maisonschampoux.com",
+            "EMAIL": "melissa@maisonschampoux.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 14,
+            "SUMM_FREEHOLD": 17,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 14,
+            "SUMM_TOTAL": 17,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -35,14 +35,14 @@
     "builderPDOs": [
         {
             "TOUNIQUENUMBER": "600005831",
-            "TO": "Jean-Fran\u00e7ois Champoux",
+            "TO": "Jean-François Champoux",
             "Relationship Type": "Principal",
             "STATUS": "Active",
             "PDO_CONTACT_INFO": "819-723-2253"
         },
         {
             "TOUNIQUENUMBER": "600005831",
-            "TO": "Jean-Fran\u00e7ois Champoux",
+            "TO": "Jean-François Champoux",
             "Relationship Type": "Officer",
             "STATUS": "Active",
             "PDO_CONTACT_INFO": "819-723-2253"
@@ -78,5 +78,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

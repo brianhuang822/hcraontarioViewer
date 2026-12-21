@@ -1,17 +1,17 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Ritson and Sons Contracting",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 1,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 1768.52,
+            "UmbrellaName": "Ritson and Sons Contracting",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "10",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "1768.52",
             "ADDRESS": "141 Frederica St. W.",
             "TELEPHONE": "807/285-3426",
             "FAX": "807/285-3427",
@@ -20,7 +20,7 @@
             "SUMM_FREEHOLD": 1,
             "SUMM_CONDO": 0,
             "SUMM_TOTAL": 1,
-            "SUMM_CC": 1,
+            "SUMM_CC": 0,
             "SUMM_MINOR": 1,
             "SUMM_MINOR_AMT": 1768.52,
             "SUMM_MAJOR": 0,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Ritson & Sons Contracting Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B42570",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Ritson & Sons Contracting Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46978",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Ritson & Sons Contracting Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46978",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Ritson & Sons Contracting Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B42570",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60245",
+            "Account_Number": "B60245",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "MacCap Holdings Corp.",
+            "Umbrella_ID": null,
+            "VB_Name": "MacCap Holdings Corp.",
             "OPERATINGNAME": "MacCap Holdings Corp.",
             "CITY": "Ottawa",
-            "HCRA_INITIALLICENSEDATE": "2023-07-27",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-07-27 14:06:14.000 +0000",
-            "Expiry Date": "2024-07-28",
+            "HCRA_INITIALLICENSEDATE": "2023-07-27 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2024-07-28T05:00:18.000Z",
+            "Expiry_Date": "2024-07-28 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "100 Smirle Avenue",
             "TELEPHONE": "613-402-8849",
@@ -18,18 +18,18 @@
             "WEBSITEURL": null,
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -77,17 +77,7 @@
             "MEMBERLICENCESTATUS": null
         }
     ],
-    "builderCondoProjects": [
-        {
-            "Condo Project Name": "The Gramercy Westrboro",
-            "Project Status": null,
-            "Location": "OTTAWA",
-            "Address": " 316-332 Clifton Road ",
-            "# of Units": 29,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        }
-    ],
-    "builderConditions": []
+    "builderCondoProjects": [],
+    "builderConditions": [],
+    "builderNOPs": []
 }

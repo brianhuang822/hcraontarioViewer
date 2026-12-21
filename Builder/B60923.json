@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60923",
+            "Account_Number": "B60923",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Legacy Homes of London (2021) Ltd.",
+            "Umbrella_ID": null,
+            "VB_Name": "Legacy Homes of London (2021) Ltd.",
             "OPERATINGNAME": "Legacy Homes of London (2021) Ltd.",
             "CITY": "London",
-            "HCRA_INITIALLICENSEDATE": "2022-01-11",
+            "HCRA_INITIALLICENSEDATE": "2022-01-11 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-12-05 17:43:18.000 +0000",
-            "Expiry Date": "2025-01-12",
+            "HCRA_LICENSERENEWEDON": "2026-12-07T13:45:15.000Z",
+            "Expiry_Date": "2028-01-12 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "PO Box 28012",
             "TELEPHONE": "519-701-9550",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "https://www.legacyhomesoflondon.com",
             "EMAIL": "info@legacyhomesoflondon.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 9,
-            "SUMM_TOTAL": 9,
+            "SUMM_FREEHOLD": 12,
+            "SUMM_CONDO": 36,
+            "SUMM_TOTAL": 48,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -79,15 +79,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Warbler Woods Block 135",
-            "Project Status": null,
+            "Condo_Project_Name": "Warbler Woods Block 135",
+            "Project_Status": "Pending",
             "Location": "LONDON",
-            "Address": " 1965 Upperpoint Gate ",
-            "# of Units": 30,
-            "# of Terminations": null,
+            "Address": "1965 Upperpoint Gate",
+            "#_of_Units": 30,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Riverbend Towns",
+            "Project_Status": "Pending",
+            "Location": "LONDON",
+            "Address": "1175 Riverbend Road",
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

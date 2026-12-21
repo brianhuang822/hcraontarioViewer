@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B43713",
+            "Account_Number": "B43713",
             "Umbrella": "FRAM Building Group",
-            "Umbrella ID": "1480",
-            "VB_NAME": "Soul Residences Inc.",
+            "Umbrella_ID": "1480",
+            "VB_Name": "Soul Residences Inc.",
             "OPERATINGNAME": null,
             "CITY": "Mississauga",
-            "HCRA_INITIALLICENSEDATE": "2014-06-03",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-10-06 18:05:34.000 +0000",
-            "Expiry Date": "2024-07-31",
+            "HCRA_INITIALLICENSEDATE": "2014-06-03 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2025-07-31T05:00:07.000Z",
+            "Expiry_Date": "2025-07-31 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "141 Lakeshore Road East",
             "TELEPHONE": "416-747-9661",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "http://framslokker.com",
             "EMAIL": "tserrafero@framgroup.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -594,15 +594,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Soul",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Soul",
+            "Project_Status": "Completed",
             "Location": "NORTH YORK",
             "Address": " 150 Fairview Mall Dr. ",
-            "# of Units": 213,
-            "# of Terminations": null,
+            "#_of_Units": 213,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-04-11"
+            "Last_Status_Update": "2018-04-11 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

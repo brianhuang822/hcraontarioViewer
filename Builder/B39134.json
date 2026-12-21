@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B39134",
+            "Account_Number": "B39134",
             "Umbrella": "Coscorp Master Builder",
-            "Umbrella ID": "11692307",
-            "VB_NAME": "Brentwood Development Corporation",
+            "Umbrella_ID": "11692307",
+            "VB_Name": "Brentwood Development Corporation",
             "OPERATINGNAME": null,
             "CITY": "Mississauga",
-            "HCRA_INITIALLICENSEDATE": "2008-09-10",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-07-19 20:13:29.000 +0000",
-            "Expiry Date": "2024-09-11",
+            "HCRA_INITIALLICENSEDATE": "2008-09-10 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2025-09-11T05:00:04.000Z",
+            "Expiry_Date": "2025-09-11 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "6625 Kitimat Road",
             "TELEPHONE": "905-821-3666",
             "FAX": "905-821-2313",
             "WEBSITEURL": "www.coscorp.ca",
             "EMAIL": "pcostigan@coscorp.ca",
-            "ACCOUNTNUMBER": "B39134",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 774,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": 528,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 774,
+            "SUMM_TOTAL": 528,
             "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -199,35 +199,36 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Village of Southfields - Valleyview",
-            "Project Status": null,
+            "Condo_Project_Name": "Village of Southfields - Valleyview",
+            "Project_Status": "Pending",
             "Location": "CALEDON",
             "Address": "1 Kennedy Road",
-            "# of Units": 77,
-            "# of Terminations": null,
+            "#_of_Units": 77,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "Brentwood Development",
-            "Project Status": null,
+            "Condo_Project_Name": "Brentwood Development",
+            "Project_Status": "Pending",
             "Location": "CALEDON",
             "Address": "-",
-            "# of Units": 62,
-            "# of Terminations": null,
+            "#_of_Units": 62,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "Block 114 - Kennedy Trails",
-            "Project Status": null,
+            "Condo_Project_Name": "Block 114 - Kennedy Trails",
+            "Project_Status": "Pending",
             "Location": "CALEDON EAST",
             "Address": "Newhouse St. And Kennedy Rd.",
-            "# of Units": 66,
-            "# of Terminations": null,
+            "#_of_Units": 66,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

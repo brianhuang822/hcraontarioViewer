@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48578",
+            "Account_Number": "B48578",
             "Umbrella": "Mattamy Homes",
-            "Umbrella ID": "3337",
-            "VB_NAME": "Nepean Town Center Development Corp.",
+            "Umbrella_ID": "3337",
+            "VB_Name": "Nepean Town Center Development Corp.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2020-10-14",
+            "HCRA_INITIALLICENSEDATE": "2020-10-14 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-10-15 04:00:00.000 +0000",
-            "Expiry Date": "2024-10-16",
+            "HCRA_LICENSERENEWEDON": "2026-11-16T18:59:25.000Z",
+            "Expiry_Date": "2027-10-16 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "66 Wellington Street West",
             "TELEPHONE": "416-637-0900",
             "FAX": null,
             "WEBSITEURL": "www.mattamyhomes.com",
             "EMAIL": "renee.medeiros@mattamycorp.com",
-            "ACCOUNTNUMBER": "B48578",
-            "Total Outstanding Amount": 6432.25,
-            "TAB": 6432.25,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 120,
-            "SUMM_CONDO": 196,
-            "SUMM_TOTAL": 316,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": 182,
+            "SUMM_CONDO": 330,
+            "SUMM_TOTAL": 512,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -2015,35 +2015,46 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Nepean Town Center",
-            "Project Status": "Completed",
-            "Location": "NEPEAN",
-            "Address": " 3288 Greenbank Rd. ",
-            "# of Units": 72,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2023-02-01"
-        },
-        {
-            "Condo Project Name": "Nepean Town Centre",
-            "Project Status": "In Progress",
-            "Location": "NEPEAN",
-            "Address": " 3288 Greenbank Road ",
-            "# of Units": 96,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
-        },
-        {
-            "Condo Project Name": "Nepean Town Center Phase 4",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Nepean Town Center Phase 5",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
-            "Address": " 3288 Greenbank Road ",
-            "# of Units": 96,
-            "# of Terminations": null,
+            "Address": "900 Chapman Mills Drive",
+            "#_of_Units": 66,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2026-06-30 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Nepean Town Center Phase 4",
+            "Project_Status": "Completed",
+            "Location": "OTTAWA",
+            "Address": "301 Olivenite Private",
+            "#_of_Units": 96,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2024-08-29 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Nepean Town Centre",
+            "Project_Status": "Completed",
+            "Location": "NEPEAN",
+            "Address": "Chapman Mills Drive/Anyolite Private/Chromite Private",
+            "#_of_Units": 96,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2023-10-03 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Nepean Town Center",
+            "Project_Status": "Completed",
+            "Location": "NEPEAN",
+            "Address": "Zoisite Private/Jockvale Road/Anthracite Private",
+            "#_of_Units": 72,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2023-02-01 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

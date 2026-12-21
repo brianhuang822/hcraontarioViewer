@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B36400",
+            "Account_Number": "B36400",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Cara Custom Homes Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Cara Custom Homes Inc.",
             "OPERATINGNAME": null,
             "CITY": "Ancaster",
-            "HCRA_INITIALLICENSEDATE": "2006-03-24",
+            "HCRA_INITIALLICENSEDATE": "2006-03-24 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-03-24 04:00:00.000 +0000",
-            "Expiry Date": "2024-03-25",
+            "HCRA_LICENSERENEWEDON": "2026-01-27T17:53:19.000Z",
+            "Expiry_Date": "2027-03-25 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "130 Mansfield Drive",
             "TELEPHONE": "905-981-4778",
@@ -18,13 +18,13 @@
             "WEBSITEURL": "www.caracustomhomes.com",
             "EMAIL": "info@caracustomhomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 64,
+            "SUMM_FREEHOLD": 34,
             "SUMM_CONDO": 71,
-            "SUMM_TOTAL": 135,
-            "SUMM_CC": 0,
+            "SUMM_TOTAL": 105,
+            "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -86,25 +86,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Garden Heighs",
-            "Project Status": null,
-            "Location": "BRANTFORD",
-            "Address": " 50 Garden Ave ",
-            "# of Units": 35,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Garden Heights",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Garden Heights",
+            "Project_Status": "In Progress",
             "Location": "BRANTFORD",
             "Address": " 720 Grey Street ",
-            "# of Units": 36,
-            "# of Terminations": null,
+            "#_of_Units": 36,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Garden Heighs",
+            "Project_Status": "Pending",
+            "Location": "BRANTFORD",
+            "Address": " 50 Garden Ave ",
+            "#_of_Units": 35,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

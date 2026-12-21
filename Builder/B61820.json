@@ -1,24 +1,24 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B61820",
+            "Account_Number": "B61820",
             "Umbrella": "Muskoka D&M",
-            "Umbrella ID": "500001413",
-            "VB_NAME": "Belle Harbour GP Inc. as general partner of and on behalf of Harbour 25 LP",
+            "Umbrella_ID": "500001413",
+            "VB_Name": "Belle Harbour GP Inc. as general partner of and on behalf of Harbour 25 LP",
             "OPERATINGNAME": "Porta Living",
             "CITY": "Gravenhurst",
-            "HCRA_INITIALLICENSEDATE": "2022-12-13",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-10-31 21:25:01.000 +0000",
-            "Expiry Date": "2024-12-14",
+            "HCRA_INITIALLICENSEDATE": "2022-12-13 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2026-12-14T06:01:38.000Z",
+            "Expiry_Date": "2026-12-14 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "190 Hotchkiss Street",
             "TELEPHONE": "705-644-2631",
             "FAX": null,
             "WEBSITEURL": "http://www.mdmdevelopments.com",
-            "EMAIL": "kmarsden@mdmdevelopments.com",
+            "EMAIL": "home@mdmdevelopments.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -187,15 +187,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Porta Condos",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Porta Condos",
+            "Project_Status": "Cancelled",
             "Location": "BELLEVILLE",
             "Address": " 25 Bay Bridge Road ",
-            "# of Units": 105,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "#_of_Units": 105,
+            "#_of_Terminations": 31,
+            "HCRA_CANCELLATIONREASON": "Vendor unable to obtain satisfactory financing;Sales threshold not met",
+            "Last_Status_Update": "2024-11-29 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

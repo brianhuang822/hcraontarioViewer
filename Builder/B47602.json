@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47602",
+            "Account_Number": "B47602",
             "Umbrella": "Context",
-            "Umbrella ID": "11848069",
-            "VB_NAME": "New Lawrence Heights 4 Inc.",
+            "Umbrella_ID": "11848069",
+            "VB_Name": "New Lawrence Heights 4 Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2019-04-02",
+            "HCRA_INITIALLICENSEDATE": "2019-04-02 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-03-23 15:51:56.000 +0000",
-            "Expiry Date": "2024-04-03",
+            "HCRA_LICENSERENEWEDON": "2026-02-10T14:02:14.000Z",
+            "Expiry_Date": "2027-04-03 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "229 Yonge Street",
             "TELEPHONE": "416-863-0202",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "nthiessen@context.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
+            "SUMM_FREEHOLD": 28,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_TOTAL": 28,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -340,15 +340,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The New Lawrence Heights",
-            "Project Status": null,
+            "Condo_Project_Name": "The New Lawrence Heights",
+            "Project_Status": "Pending",
             "Location": "TORONTO",
             "Address": " 1-87 Bredon Hill Crt. ",
-            "# of Units": 28,
-            "# of Terminations": null,
+            "#_of_Units": 28,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

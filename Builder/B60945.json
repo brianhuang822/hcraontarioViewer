@@ -1,24 +1,24 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60945",
+            "Account_Number": "B60945",
             "Umbrella": "Janik Group",
-            "Umbrella ID": "500001156",
-            "VB_NAME": "2816544 Ontario Inc.",
+            "Umbrella_ID": "500001156",
+            "VB_Name": "2816544 Ontario Inc.",
             "OPERATINGNAME": "2816544 Ontario Inc.",
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2022-02-04",
+            "HCRA_INITIALLICENSEDATE": "2022-02-04 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-03-21 19:23:45.000 +0000",
-            "Expiry Date": "2024-02-05",
-            "RENL_IN_PROCESS_FLAG": "N",
+            "HCRA_LICENSERENEWEDON": "2023-03-21T19:23:45.000Z",
+            "Expiry_Date": "2024-02-05 00:00:00",
+            "RENL_IN_PROCESS_FLAG": "Y",
             "ADDRESS": "1020 Lawrence Avenue West",
             "TELEPHONE": "416-519-5562",
             "FAX": null,
             "WEBSITEURL": null,
             "EMAIL": "stefanie@janikgroup.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -98,15 +98,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "35 Plains Road",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "35 Plains Road",
+            "Project_Status": "In Progress",
             "Location": "BURLINGTON",
-            "Address": " 35 Plains Road East ",
-            "# of Units": 72,
-            "# of Terminations": null,
+            "Address": "35 Plains Road East",
+            "#_of_Units": 72,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

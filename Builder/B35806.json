@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B35806",
+            "Account_Number": "B35806",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Marquis Developments London Inc.",
-            "OPERATINGNAME": "Marquis Developments London",
+            "Umbrella_ID": null,
+            "VB_Name": "Marquis Developments London Inc.",
+            "OPERATINGNAME": "Marquis Developments London Inc.",
             "CITY": "Arva",
-            "HCRA_INITIALLICENSEDATE": "2005-07-07",
+            "HCRA_INITIALLICENSEDATE": "2005-07-07 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-31 19:19:02.000 +0000",
-            "Expiry Date": "2024-07-08",
+            "HCRA_LICENSERENEWEDON": "2026-09-02T15:23:15.000Z",
+            "Expiry_Date": "2027-07-08 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "21578 Richmond Street",
             "TELEPHONE": "519-601-4992",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.marquisdevelopments.com",
             "EMAIL": "office@marquisdevelopments.com",
             "ACCOUNTNUMBER": "B35806",
-            "Total Outstanding Amount": 0,
+            "Total_Outstanding_Amount": 0,
             "TAB": 0,
             "BREACH": 0,
-            "SUMM_FREEHOLD": 121,
-            "SUMM_CONDO": 33,
-            "SUMM_TOTAL": 154,
+            "SUMM_FREEHOLD": 128,
+            "SUMM_CONDO": 35,
+            "SUMM_TOTAL": 163,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -72,25 +72,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Sherwood Condos",
-            "Project Status": null,
-            "Location": "LONDON",
-            "Address": " 203 Wychwood Park ",
-            "# of Units": 15,
-            "# of Terminations": null,
+            "Condo_Project_Name": "Clear Skies",
+            "Project_Status": "Pending",
+            "Location": "ILDERTON",
+            "Address": "93 Stonefield Lane",
+            "#_of_Units": 21,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "Clear Skies",
-            "Project Status": null,
-            "Location": "ILDERTON",
-            "Address": " 93 Stonefield Lane ",
-            "# of Units": 26,
-            "# of Terminations": null,
+            "Condo_Project_Name": "Sherwood Condos",
+            "Project_Status": "Pending",
+            "Location": "LONDON",
+            "Address": "203 Wychwood Park",
+            "#_of_Units": 14,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

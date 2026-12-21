@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44335",
+            "Account_Number": "B44335",
             "Umbrella": "Holland Homes Hampton",
-            "Umbrella ID": "12542834",
-            "VB_NAME": "Holland Homes Inc.",
+            "Umbrella_ID": "12542834",
+            "VB_Name": "Holland Homes Inc.",
             "OPERATINGNAME": null,
             "CITY": "Oshawa",
-            "HCRA_INITIALLICENSEDATE": "2015-04-21",
+            "HCRA_INITIALLICENSEDATE": "2015-04-21 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-12 14:36:52.000 +0000",
-            "Expiry Date": "2024-04-22",
+            "HCRA_LICENSERENEWEDON": "2026-06-26T17:03:37.000Z",
+            "Expiry_Date": "2027-04-22 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "20 Elgin Street East",
             "TELEPHONE": "905-419-2723",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "https://holland-homes.ca/",
             "EMAIL": "ryan@holland-homes.ca",
             "ACCOUNTNUMBER": "B44335",
-            "Total Outstanding Amount": 0,
+            "Total_Outstanding_Amount": 10923.73,
             "TAB": 0,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 75,
+            "BREACH": 10923.73,
+            "SUMM_FREEHOLD": 86,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 75,
-            "SUMM_CC": 5,
-            "SUMM_MINOR": 3,
-            "SUMM_MINOR_AMT": 57803.1,
+            "SUMM_TOTAL": 86,
+            "SUMM_CC": 9,
+            "SUMM_MINOR": 4,
+            "SUMM_MINOR_AMT": 74777.36,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 57803.1
+            "SUMM_TOTAL_CLAIMS": 74777.36
         }
     ],
     "builderPDOs": [
@@ -84,15 +84,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Liberty Street",
-            "Project Status": null,
+            "Condo_Project_Name": "Liberty Street",
+            "Project_Status": "Pending",
             "Location": "BOWMANVILLE",
             "Address": "35 Hanning Court",
-            "# of Units": 8,
-            "# of Terminations": null,
+            "#_of_Units": 8,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

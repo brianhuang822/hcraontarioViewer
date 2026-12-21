@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60219",
+            "Account_Number": "B60219",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Canon Construction Group Ltd.",
+            "Umbrella_ID": null,
+            "VB_Name": "Canon Construction Group Ltd.",
             "OPERATINGNAME": "Canon Construction Group Ltd.",
             "CITY": "Thornhill",
-            "HCRA_INITIALLICENSEDATE": "2021-07-14",
+            "HCRA_INITIALLICENSEDATE": "2021-07-14 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-31 16:52:34.000 +0000",
-            "Expiry Date": "2024-07-15",
+            "HCRA_LICENSERENEWEDON": "2026-06-16T13:52:33.000Z",
+            "Expiry_Date": "2027-07-15 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "39 Elgin Street",
             "TELEPHONE": "647-221-1711",
@@ -18,12 +18,12 @@
             "WEBSITEURL": null,
             "EMAIL": "canonconstructiongroup@gmail.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
+            "SUMM_FREEHOLD": 1,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_TOTAL": 1,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -64,5 +64,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B43765",
+            "Account_Number": "B43765",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "2006536 Ontario Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "2006536 Ontario Inc.",
             "OPERATINGNAME": null,
             "CITY": "Barrie",
-            "HCRA_INITIALLICENSEDATE": "2014-08-14",
-            "LICENCE_STATUS": "Licensed with Conditions",
-            "HCRA_LICENSERENEWEDON": "2023-08-10 21:05:50.000 +0000",
-            "Expiry Date": "2024-08-15",
+            "HCRA_INITIALLICENSEDATE": "2014-08-14 00:00:00",
+            "LICENCE_STATUS": "Licensed",
+            "HCRA_LICENSERENEWEDON": "2026-10-14T20:05:20.000Z",
+            "Expiry_Date": "2027-08-15 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "190 Minet's Point Road",
             "TELEPHONE": "416-315-4579",
             "FAX": "705-792-1107",
             "WEBSITEURL": "www.mystonegate.ca",
             "EMAIL": "advance@rogers.com",
-            "ACCOUNTNUMBER": "B43765",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 21,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": 4,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 21,
+            "SUMM_TOTAL": 4,
             "SUMM_CC": 5,
             "SUMM_MINOR": 3,
             "SUMM_MINOR_AMT": 21089.53,
@@ -72,24 +72,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Stonegate Town Manors",
-            "Project Status": null,
+            "Condo_Project_Name": "Stonegate Town Manors",
+            "Project_Status": "Pending",
             "Location": "BARRIE",
             "Address": "376 Blake St.",
-            "# of Units": 21,
-            "# of Terminations": null,
+            "#_of_Units": 21,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": [
-        {
-            "HCRA_DESCRIPTION": "You agree to hire a B19 Field Review Consultant for the\u00a0aforementioned condominium\u00a0project. You must notify Tarion of your chosen Field Review Consultant in writing\u00a0at least 30 days prior\u00a0to the commencement of construction.",
-            "HCRA_EFFECTIVEDATE": null
-        },
-        {
-            "HCRA_DESCRIPTION": "\u00a0You agree to hire a\u00a0Geotechnical Design Consultant\u00a0for the abovementioned condominium project. You must notify Tarion of your chosen\u00a0Geotechnical\u00a0Design Consultant\u00a0in writing\u00a0at least 30 days prior\u00a0to the commencement of construction",
-            "HCRA_EFFECTIVEDATE": null
-        }
-    ]
+    "builderConditions": [],
+    "builderNOPs": []
 }

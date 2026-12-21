@@ -1,26 +1,26 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Collecdev",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 708,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Collecdev Markee",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 2,
+            "TotalUnits": "01139",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "20 Eglinton Avenue West",
             "TELEPHONE": "416-640-6000",
             "FAX": null,
             "WEBSITEURL": "www.collecdev.com",
             "EMAIL": "home@collecdev.com",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 708,
-            "SUMM_TOTAL": 708,
-            "SUMM_CC": 1,
+            "SUMM_CONDO": 1139,
+            "SUMM_TOTAL": 1139,
+            "SUMM_CC": 2,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -30,34 +30,39 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Collecdev (500 Wilson) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47920",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Collecdev (8868 Yonge) LP by its general partner",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46143",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Collecdev (Tippett) LP by its General Partner Collecdev (Tippett) GP Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47388",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Collecdev (500 Wilson) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47920",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "300 Bloor West JVCNB Inc.",
-            "MEMBEROPERATINGNAME": "300 Bloor West JVCNB Inc.",
-            "MEMBERVBNUM": "B60544",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Collecdev Harlo (38 Broadway) LP by its general partner Collecdev Harlo (38 Broadway) GP Inc.",
+            "MemberOperatingName": "Collecdev Harlo (38 Broadway) LP by its general partner Collecdev Harlo (38 Broadway) GP Inc.",
+            "MemberVBNum": "B61553",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Collecdev Harlo (38 Broadway) LP by its general partner Collecdev Harlo (38 Broadway) GP Inc.",
-            "MEMBEROPERATINGNAME": "Collecdev Harlo (38 Broadway) LP by its general partner Collecdev Harlo (38 Broadway) GP Inc.",
-            "MEMBERVBNUM": "B61553",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "300 Bloor West JVCNB Inc.",
+            "MemberOperatingName": "300 Bloor West JVCNB Inc.",
+            "MemberVBNum": "B60544",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Collecdev (8868 Yonge) LP by its general partner",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46143",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Collecdev (Tippett) LP by its General Partner Collecdev (Tippett) GP Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47388",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -130,48 +135,48 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Westwood Gardens",
-            "Account Number": "B46143",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Nordic",
+            "Account_Number": "B47920",
+            "Project_Status": "Completed",
+            "Location": "TORONTO",
+            "Address": "470-530 Wilson Ave.",
+            "#_of_Units": 429,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2024-12-04 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Tretti",
+            "Account_Number": "B47388",
+            "Project_Status": "Completed",
+            "Location": "TORONTO",
+            "Address": "30 Tretti Way",
+            "#_of_Units": 340,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2023-09-05 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Westwood Gardens",
+            "Account_Number": "B46143",
+            "Project_Status": "Completed",
             "Location": "RICHMOND HILL",
-            "Address": " 8868 Yonge Street ",
-            "# of Units": 370,
-            "# of Terminations": null,
+            "Address": "8868 Yonge Street",
+            "#_of_Units": 370,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-10-26"
+            "Last_Status_Update": "2022-10-26 00:00:00"
         },
         {
-            "Condo Project Name": "Nordic",
-            "Account Number": "B47920",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "CIELO",
+            "Account_Number": "B60544",
+            "Project_Status": "In Progress",
             "Location": "TORONTO",
-            "Address": " 500 Wilson Ave. ",
-            "# of Units": 429,
-            "# of Terminations": null,
+            "Address": "436 Huron Street",
+            "#_of_Units": 349,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
-        },
-        {
-            "Condo Project Name": "CIELO",
-            "Account Number": "B60544",
-            "Project Status": "In Progress",
-            "Location": "TORONTO",
-            "Address": " 436 Huron Street ",
-            "# of Units": 284,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
-        },
-        {
-            "Condo Project Name": "Tretti",
-            "Account Number": "B47388",
-            "Project Status": "In Progress",
-            "Location": "TORONTO",
-            "Address": " 30 Tippett Rd. ",
-            "# of Units": 340,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ]
 }

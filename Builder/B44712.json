@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44712",
+            "Account_Number": "B44712",
             "Umbrella": "Peak Garden",
-            "Umbrella ID": "12540565",
-            "VB_NAME": "2124123 Ontario Limited",
+            "Umbrella_ID": "12540565",
+            "VB_Name": "2124123 Ontario Limited",
             "OPERATINGNAME": null,
             "CITY": "Markham",
-            "HCRA_INITIALLICENSEDATE": "2015-09-23",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-08-15 16:10:51.000 +0000",
-            "Expiry Date": "2024-09-24",
+            "HCRA_INITIALLICENSEDATE": "2015-09-23 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2024-09-24T05:00:11.000Z",
+            "Expiry_Date": "2024-09-24 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "18 Crown Steel Drive, Unit 213",
             "TELEPHONE": "905-940-3339",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.peakgarden.com",
             "EMAIL": "info@peakgarden.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 81,
@@ -127,15 +127,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Crystal Garden",
-            "Project Status": null,
+            "Condo_Project_Name": "Crystal Garden",
+            "Project_Status": "Pending",
             "Location": "MARKHAM",
             "Address": "3940 Highway 7 E.",
-            "# of Units": 55,
-            "# of Terminations": null,
+            "#_of_Units": 55,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46366",
+            "Account_Number": "B46366",
             "Umbrella": "Cortel Group",
-            "Umbrella ID": "12544898",
-            "VB_NAME": "Trafalgar Heights Inc.",
+            "Umbrella_ID": "12544898",
+            "VB_Name": "Trafalgar Heights Inc.",
             "OPERATINGNAME": null,
             "CITY": "Concord",
-            "HCRA_INITIALLICENSEDATE": "2017-09-05",
+            "HCRA_INITIALLICENSEDATE": "2017-09-05 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-08-10 14:25:33.000 +0000",
-            "Expiry Date": "2024-09-06",
+            "HCRA_LICENSERENEWEDON": "2026-08-04T13:29:43.000Z",
+            "Expiry_Date": "2027-09-06 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "2800 Highway 7 West",
             "TELEPHONE": "905-695-0800",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "finance@cortelgroup.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 721,
-            "SUMM_TOTAL": 721,
+            "SUMM_CONDO": 726,
+            "SUMM_TOTAL": 726,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -108,25 +108,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Oak & Co. - Tower 2",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Oak & Co. - Tower 2",
+            "Project_Status": "Completed",
             "Location": "OAKVILLE",
-            "Address": " 2481 Taunton Rd. ",
-            "# of Units": 508,
-            "# of Terminations": null,
+            "Address": "Taunton Rd.",
+            "#_of_Units": 508,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-12-29"
+            "Last_Status_Update": "2022-12-29 00:00:00"
         },
         {
-            "Condo Project Name": "Oak & Co.",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Oak & Co.",
+            "Project_Status": "Completed",
             "Location": "OAKVILLE",
-            "Address": " 297 Oak Walk Drive ",
-            "# of Units": 242,
-            "# of Terminations": null,
+            "Address": "297 Oak Walk Drive",
+            "#_of_Units": 242,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-12-23"
+            "Last_Status_Update": "2021-12-23 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

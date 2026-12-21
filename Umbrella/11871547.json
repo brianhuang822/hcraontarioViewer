@@ -1,39 +1,40 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Prespa Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 131,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 3350,
+            "UmbrellaName": "Prespa Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": 31995.27,
+            "OutstandingAmtTab": 0,
+            "Breach": 31995.27,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "1110",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "36601.68",
             "ADDRESS": "8750 Centennial Road",
             "TELEPHONE": "519-631-1739",
             "FAX": "519-631-0111",
             "WEBSITEURL": null,
             "EMAIL": "tammie@prespahomes.ca",
-            "SUMM_FREEHOLD": 131,
+            "SUMM_FREEHOLD": 111,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 131,
+            "SUMM_TOTAL": 111,
             "SUMM_CC": 1,
             "SUMM_MINOR": 1,
-            "SUMM_MINOR_AMT": 3350,
+            "SUMM_MINOR_AMT": 36601.68,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 3350
+            "SUMM_TOTAL_CLAIMS": 36601.68
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Prespa Construction Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B23123",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Prespa Construction Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B23123",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -282,48 +283,48 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Lynhurst Trail Condominiums",
-            "Account Number": "B23123",
-            "Project Status": null,
-            "Location": "ST. THOMAS",
-            "Address": " 10 McPherson Crt. ",
-            "# of Units": 28,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Beachview Condominiums",
-            "Account Number": "B23123",
-            "Project Status": null,
-            "Location": "PORT STANLEY",
-            "Address": "355 Edith Cavell Blvd.",
-            "# of Units": 15,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Lynhurst Condominiums",
-            "Account Number": "B23123",
-            "Project Status": null,
-            "Location": "ST. THOMAS",
-            "Address": "Vineden Dr.",
-            "# of Units": 12,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "LAKEVIEW HEIGHTS",
-            "Account Number": "B23123",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "LAKEVIEW HEIGHTS",
+            "Account_Number": "B23123",
+            "Project_Status": "Completed",
             "Location": "PORT DOVER",
             "Address": "12 St Andrew St",
-            "# of Units": 32,
-            "# of Terminations": null,
+            "#_of_Units": 32,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2004-05-28"
+            "Last_Status_Update": "2004-05-28 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Beachview Condominiums",
+            "Account_Number": "B23123",
+            "Project_Status": "Pending",
+            "Location": "PORT STANLEY",
+            "Address": "355 Edith Cavell Blvd.",
+            "#_of_Units": 15,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Lynhurst Condominiums",
+            "Account_Number": "B23123",
+            "Project_Status": "Pending",
+            "Location": "ST. THOMAS",
+            "Address": "Vineden Dr.",
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Lynhurst Trail Condominiums",
+            "Account_Number": "B23123",
+            "Project_Status": "Pending",
+            "Location": "ST. THOMAS",
+            "Address": " 10 McPherson Crt. ",
+            "#_of_Units": 28,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

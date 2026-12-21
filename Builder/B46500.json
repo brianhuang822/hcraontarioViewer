@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46500",
-            "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Tarbutt Construction Ltd.",
+            "Account_Number": "B46500",
+            "Umbrella": "Tarbutt Construction",
+            "Umbrella_ID": "12548078",
+            "VB_Name": "Tarbutt Construction Ltd.",
             "OPERATINGNAME": null,
             "CITY": "Grimsby",
-            "HCRA_INITIALLICENSEDATE": "2018-05-14",
+            "HCRA_INITIALLICENSEDATE": "2018-05-14 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-09 18:48:57.000 +0000",
-            "Expiry Date": "2024-05-15",
+            "HCRA_LICENSERENEWEDON": "2026-03-25T13:06:56.000Z",
+            "Expiry_Date": "2027-05-15 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "189 South Service Road",
             "TELEPHONE": "905-945-1748",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.tarbutt.com",
             "EMAIL": "jim@tarbutt.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_FREEHOLD": 16,
+            "SUMM_CONDO": 15,
+            "SUMM_TOTAL": 31,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -71,5 +71,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

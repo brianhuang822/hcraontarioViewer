@@ -1,87 +1,103 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "White Rose Park",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 3,
-            "TOTALUNITS": 66,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "White Rose Park",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": 1342492.48,
+            "OutstandingAmtTab": 0,
+            "Breach": 1342492.48,
+            "LowRise": null,
+            "ChargeableConciliation": 31,
+            "TotalUnits": "680",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "1054220.00",
             "ADDRESS": "138 Kale Crescent",
             "TELEPHONE": "416-746-8880",
             "FAX": "416-746-5885",
             "WEBSITEURL": "whiterosepark.com",
             "EMAIL": "rosa@palmgreen.ca",
-            "SUMM_FREEHOLD": 66,
+            "SUMM_FREEHOLD": 68,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 66,
-            "SUMM_CC": 3,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_TOTAL": 68,
+            "SUMM_CC": 31,
+            "SUMM_MINOR": 14,
+            "SUMM_MINOR_AMT": 1054220,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 1054220
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "2127107 Ontario Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B43905",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Palm-Green Corp.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48605",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Ten Bar Holdings Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B6758",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Crossways Construction Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B6734",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Global Homes Decorating Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B5238",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "1000272450 Ontario Inc.",
+            "MemberOperatingName": "1000272450 Ontario Inc.",
+            "MemberVBNum": "B61807",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Crossways Construction Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B7283",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Ten Bar Holdings Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B6758",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2570970 Ontario Inc.",
-            "MEMBEROPERATINGNAME": "2570970 Ontario Inc.",
-            "MEMBERVBNUM": "B60165",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Depalma Group Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B28267",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Crossways Construction Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B6734",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Crossways Construction Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B7283",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Palm-Green Corp.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48605",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Uppercity Properties Ltd.",
+            "MemberOperatingName": "Greensborough Village",
+            "MemberVBNum": "B35867",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Depalma Group Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B28267",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Global Homes Decorating Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B5238",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Uppercity Properties Ltd.",
-            "MEMBEROPERATINGNAME": "Greensborough Village",
-            "MEMBERVBNUM": "B35867",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "2570970 Ontario Inc.",
+            "MemberOperatingName": "2570970 Ontario Inc.",
+            "MemberVBNum": "B60165",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": "COMPLIANCE ORDER ISSUED"
+        },
+        {
+            "MemberName": "2127107 Ontario Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B43905",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -176,15 +192,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Greensborough Town Centre",
-            "Account Number": "B35867",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Greensborough Town Centre",
+            "Account_Number": "B35867",
+            "Project_Status": "Completed",
             "Location": "MARKHAM",
             "Address": "  Greensborough Village Cir., ",
-            "# of Units": 34,
-            "# of Terminations": null,
+            "#_of_Units": 34,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2009-03-09"
+            "Last_Status_Update": "2009-03-09 00:00:00"
         }
     ]
 }

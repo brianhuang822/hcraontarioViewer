@@ -1,45 +1,47 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "180 University",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 12,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 32755.65,
+            "UmbrellaName": "180 University",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "07",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "32233.20",
             "ADDRESS": "1067 West Cordova St., Ste. 501",
             "TELEPHONE": "604/685-8986",
             "FAX": "604/893-1708",
             "WEBSITEURL": "www.westbankcorp.com",
             "EMAIL": "renata@westbankcorp.com",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 12,
-            "SUMM_TOTAL": 12,
+            "SUMM_CONDO": 7,
+            "SUMM_TOTAL": 7,
             "SUMM_CC": 0,
-            "SUMM_MINOR": 2,
-            "SUMM_MINOR_AMT": 32755.65,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 32233.2,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 32755.65
+            "SUMM_TOTAL_CLAIMS": 32233.2
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "180 University Residential Limited Partnership",
-            "MEMBEROPERATINGNAME": "Living Shangri-La Toronto",
-            "MEMBERVBNUM": "B37522",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "180 University Residential Limited Partnership",
+            "MemberOperatingName": "Living Shangri-La Toronto",
+            "MemberVBNum": "B37522",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "180 University Management Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B38810",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "180 University Management Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B38810",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -178,15 +180,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Living Shangri-La, Toronto",
-            "Account Number": "B37522",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Living Shangri-La, Toronto",
+            "Account_Number": "B37522",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "180 University Ave.",
-            "# of Units": 392,
-            "# of Terminations": null,
+            "#_of_Units": 392,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2012-08-20"
+            "Last_Status_Update": "2012-08-20 00:00:00"
         }
     ]
 }

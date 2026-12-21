@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Hallmark Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 2,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Hallmark Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "316",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "4150 South Service Road",
-            "TELEPHONE": "905 467 4466",
+            "TELEPHONE": "905-467-4466",
             "FAX": null,
             "WEBSITEURL": "https://www.hallmarkhomes.ca",
             "EMAIL": "john@hallmarkhomes.ca",
-            "SUMM_FREEHOLD": 2,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 2,
+            "SUMM_FREEHOLD": 3,
+            "SUMM_CONDO": 16,
+            "SUMM_TOTAL": 19,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,22 +30,25 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Hallmark Homes Corporation",
-            "MEMBEROPERATINGNAME": "Hallmark Homes",
-            "MEMBERVBNUM": "B23113",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Hallmark Homes Corporation",
+            "MemberOperatingName": "Hallmark Homes",
+            "MemberVBNum": "B23113",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Central Development Lora Bay Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47325",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Central Development Lora Bay Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47325",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Hallmark Homes Corporation",
-            "MEMBEROPERATINGNAME": "Hallmark Homes Corporation",
-            "MEMBERVBNUM": "B34697",
-            "MEMBERLICENCESTATUS": "Licensed with Conditions"
+            "MemberName": "Hallmark Homes Corporation",
+            "MemberOperatingName": "Hallmark Homes Corporation",
+            "MemberVBNum": "B34697",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -94,5 +97,17 @@
             "OBC_WARRANTED_DEFECTS": 0
         }
     ],
-    "umbrellaCondoProjects": []
+    "umbrellaCondoProjects": [
+        {
+            "Condo_Project_Name": "The Enclave At Lora Bay",
+            "Account_Number": "B47325",
+            "Project_Status": "Completed",
+            "Location": "THORNBURY",
+            "Address": "134 Landry Lane",
+            "#_of_Units": 16,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2024-09-09 00:00:00"
+        }
+    ]
 }

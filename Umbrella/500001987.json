@@ -1,41 +1,61 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Duncan Harwood",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": null,
-            "TOTALUNITS": null,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": null,
+            "UmbrellaName": "Duncan Harwood",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "4413",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "4170 Catherine Street",
             "TELEPHONE": "519-200-4309",
             "FAX": null,
             "WEBSITEURL": "https://www.duncanharwood.com",
             "EMAIL": "mspence@duncanharwood.com",
-            "SUMM_FREEHOLD": null,
-            "SUMM_CONDO": null,
-            "SUMM_TOTAL": null,
-            "SUMM_CC": null,
-            "SUMM_MINOR": null,
-            "SUMM_MINOR_AMT": null,
-            "SUMM_MAJOR": null,
-            "SUMM_MAJOR_AMT": null,
-            "SUMM_TOTAL_CLAIMS": null
+            "SUMM_FREEHOLD": 44,
+            "SUMM_CONDO": 13,
+            "SUMM_TOTAL": 57,
+            "SUMM_CC": 0,
+            "SUMM_MINOR": 0,
+            "SUMM_MINOR_AMT": 0,
+            "SUMM_MAJOR": 0,
+            "SUMM_MAJOR_AMT": 0,
+            "SUMM_TOTAL_CLAIMS": 0
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "2858903 Ontario Inc.",
-            "MEMBEROPERATINGNAME": "Duncan Harwood at White Pine Meadows",
-            "MEMBERVBNUM": "B61730",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Duncan Harwood Custom Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47930",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "2858903 Ontario Inc.",
+            "MemberOperatingName": "Duncan Harwood at White Pine Meadows",
+            "MemberVBNum": "B61730",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [],
-    "umbrellaCondoProjects": []
+    "umbrellaCondoProjects": [
+        {
+            "Condo_Project_Name": "White Pine Meadows",
+            "Account_Number": "B61730",
+            "Project_Status": "Pending",
+            "Location": "NORTH DORCHESTER",
+            "Address": "279 Boardwalk Way",
+            "#_of_Units": 31,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        }
+    ]
 }

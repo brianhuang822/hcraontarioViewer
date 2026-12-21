@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B45044",
+            "Account_Number": "B45044",
             "Umbrella": "A&T Homes",
-            "Umbrella ID": "12539974",
-            "VB_NAME": "1084466 Ontario Ltd.",
-            "OPERATINGNAME": null,
+            "Umbrella_ID": "12539974",
+            "VB_Name": "1084466 Ontario Ltd.",
+            "OPERATINGNAME": "A & T Homes",
             "CITY": "Keswick",
-            "HCRA_INITIALLICENSEDATE": "2016-03-17",
+            "HCRA_INITIALLICENSEDATE": "2016-03-17 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-03-21 20:46:49.000 +0000",
-            "Expiry Date": "2024-03-18",
+            "HCRA_LICENSERENEWEDON": "2026-04-20T19:21:15.000Z",
+            "Expiry_Date": "2027-03-18 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "40 The Queensway South",
             "TELEPHONE": "905-476-2776",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "tony29@rogers.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 40,
+            "SUMM_FREEHOLD": 45,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 40,
+            "SUMM_TOTAL": 45,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -110,15 +110,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Highfield Landing",
-            "Project Status": null,
+            "Condo_Project_Name": "Highfield Landing",
+            "Project_Status": "Pending",
             "Location": "SUTTON",
             "Address": "1-16 Vita Stephanie Crt.",
-            "# of Units": 16,
-            "# of Terminations": null,
+            "#_of_Units": 16,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

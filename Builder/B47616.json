@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47616",
+            "Account_Number": "B47616",
             "Umbrella": "Daniels",
-            "Umbrella ID": "8560",
-            "VB_NAME": "Daniels Humber River Corporation",
+            "Umbrella_ID": "8560",
+            "VB_Name": "Daniels Humber River Corporation",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2019-04-09",
+            "HCRA_INITIALLICENSEDATE": "2019-04-09 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-10-19 22:25:20.000 +0000",
-            "Expiry Date": "2024-10-02",
+            "HCRA_LICENSERENEWEDON": "2026-11-26T17:30:13.000Z",
+            "Expiry_Date": "2027-10-02 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "130 Queens Quay East",
             "TELEPHONE": "416-591-2948",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "danielshomes.ca",
             "EMAIL": "lobridko@danielscorp.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 335,
-            "SUMM_TOTAL": 335,
+            "SUMM_CONDO": 451,
+            "SUMM_TOTAL": 451,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -635,35 +635,36 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "2175 Keele St. (Phase 1A/1B)",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "2175 Keele St. (Phase 2)",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 2175 Keele Street ",
-            "# of Units": 244,
-            "# of Terminations": null,
+            "Address": "Canon Jackson Dr.",
+            "#_of_Units": 208,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-10-26"
+            "Last_Status_Update": "2024-04-15 00:00:00"
         },
         {
-            "Condo Project Name": "2175 Keele St. (Phase 2)",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "2175 Keele St. (Phase 1A/1B)",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 135,145,15 155, 165 Canon Jackson Dr. ",
-            "# of Units": 208,
-            "# of Terminations": null,
+            "Address": "2175 Keele Street",
+            "#_of_Units": 244,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2022-10-26 00:00:00"
         },
         {
-            "Condo Project Name": "2175 Keele St. (Phase 3)",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "2175 Keele St. (Phase 3)",
+            "Project_Status": "In Progress",
             "Location": "TORONTO",
-            "Address": " 85 Canon Jackson Dr. ",
-            "# of Units": 185,
-            "# of Terminations": null,
+            "Address": "Canon Jackson Dr.",
+            "#_of_Units": 185,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

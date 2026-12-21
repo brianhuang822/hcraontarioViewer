@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60622",
+            "Account_Number": "B60622",
             "Umbrella": "Homes by York",
-            "Umbrella ID": "500000536",
-            "VB_NAME": "Harbour Haus (Goderich) Inc.",
+            "Umbrella_ID": "500000536",
+            "VB_Name": "Harbour Haus (Goderich) Inc.",
             "OPERATINGNAME": null,
             "CITY": "London",
-            "HCRA_INITIALLICENSEDATE": "2021-11-17",
+            "HCRA_INITIALLICENSEDATE": "2021-11-17 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-10-13 15:53:31.000 +0000",
-            "Expiry Date": "2024-11-18",
+            "HCRA_LICENSERENEWEDON": "2026-10-20T12:40:00.000Z",
+            "Expiry_Date": "2027-11-18 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "303 Richmond Street",
             "TELEPHONE": "519-433-7587",
@@ -18,7 +18,7 @@
             "WEBSITEURL": null,
             "EMAIL": "ali.soufan@yorkdev.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -141,15 +141,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Harbour Haus",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Harbour Haus",
+            "Project_Status": "In Progress",
             "Location": "GODERICH",
-            "Address": " 51 St Andrew Street ",
-            "# of Units": 70,
-            "# of Terminations": null,
+            "Address": "51 St Andrew Street",
+            "#_of_Units": 70,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

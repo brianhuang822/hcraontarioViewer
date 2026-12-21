@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46619",
+            "Account_Number": "B46619",
             "Umbrella": "City Park Homes",
-            "Umbrella ID": "12237918",
-            "VB_NAME": "Ultra Towns Inc.",
+            "Umbrella_ID": "12237918",
+            "VB_Name": "Ultra Towns Inc.",
             "OPERATINGNAME": null,
             "CITY": "Kleinburg",
-            "HCRA_INITIALLICENSEDATE": "2018-07-13",
+            "HCRA_INITIALLICENSEDATE": "2018-07-13 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-02 21:30:56.000 +0000",
-            "Expiry Date": "2024-07-14",
+            "HCRA_LICENSERENEWEDON": "2026-06-01T20:33:05.000Z",
+            "Expiry_Date": "2027-07-14 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "950 Nashville Road",
             "TELEPHONE": "905-552-5200",
             "FAX": "905-552-5201",
             "WEBSITEURL": " ",
             "EMAIL": "monass@cityparkhomes.ca",
-            "ACCOUNTNUMBER": "B46619",
-            "Total Outstanding Amount": 2222.41,
-            "TAB": 2222.41,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 55,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": 56,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 55,
+            "SUMM_TOTAL": 56,
             "SUMM_CC": 1,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 7740.3,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 7740.3
         }
     ],
     "builderPDOs": [
@@ -259,15 +259,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "ULTRA TOWNS",
-            "Project Status": null,
+            "Condo_Project_Name": "ULTRA TOWNS",
+            "Project_Status": "Pending",
             "Location": "THORNHILL",
             "Address": "7815 DUFFERIN STREET",
-            "# of Units": 56,
-            "# of Terminations": null,
+            "#_of_Units": 56,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

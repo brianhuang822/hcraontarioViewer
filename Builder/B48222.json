@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48222",
+            "Account_Number": "B48222",
             "Umbrella": "James Keating Construction",
-            "Umbrella ID": "12083223",
-            "VB_NAME": "James Keating Construction (2004) Ltd.",
+            "Umbrella_ID": "12083223",
+            "VB_Name": "James Keating Construction (2004) Limited",
             "OPERATINGNAME": null,
             "CITY": "Elora",
-            "HCRA_INITIALLICENSEDATE": "2020-08-12",
+            "HCRA_INITIALLICENSEDATE": "2020-08-12 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-10-26 03:00:49.000 +0000",
-            "Expiry Date": "2024-08-13",
+            "HCRA_LICENSERENEWEDON": "2026-06-29T14:10:29.000Z",
+            "Expiry_Date": "2027-08-13 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "25 Sophia Street",
             "TELEPHONE": "519-846-9704",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "tkeating@keatinghomes.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 53,
-            "SUMM_TOTAL": 53,
+            "SUMM_CONDO": 86,
+            "SUMM_TOTAL": 86,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -120,25 +120,36 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Beatty Hollow P2b",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "99 Farley",
+            "Project_Status": "Completed",
             "Location": "FERGUS",
-            "Address": " 99 Farley Rd. ",
-            "# of Units": 31,
-            "# of Terminations": null,
+            "Address": "99B Farley Rd.",
+            "#_of_Units": 55,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2023-02-13"
+            "Last_Status_Update": "2024-05-23 00:00:00"
         },
         {
-            "Condo Project Name": "99 Farley",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Beatty Hollow P2b",
+            "Project_Status": "Completed",
             "Location": "FERGUS",
-            "Address": " 99B Farley Rd. ",
-            "# of Units": 55,
-            "# of Terminations": null,
+            "Address": "99 Farley Rd.",
+            "#_of_Units": 31,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2023-02-13 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Urban Edge Way",
+            "Project_Status": "Pending",
+            "Location": "FERGUS",
+            "Address": "36 Rea Drive",
+            "#_of_Units": 14,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

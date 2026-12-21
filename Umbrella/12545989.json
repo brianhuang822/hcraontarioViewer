@@ -1,17 +1,17 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Brownstones on Lawrence",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 9,
-            "TOTALUNITS": 23,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 19890.93,
+            "UmbrellaName": "Brownstones on Lawrence",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 9,
+            "TotalUnits": "230",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "19890.93",
             "ADDRESS": "4646 Dufferin St., Ste. 6",
             "TELEPHONE": "416/665-7735",
             "FAX": "416/449-6274",
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "BROWNSTONES ON ST. CLAIR INC.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B43900",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Brownstones on Lawrence Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B45979",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Brownstones on Lawrence Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B45979",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "BROWNSTONES ON ST. CLAIR INC.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B43900",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -112,15 +114,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Brownstones On St. Clair",
-            "Account Number": "B43900",
-            "Project Status": null,
+            "Condo_Project_Name": "Brownstones On St. Clair",
+            "Account_Number": "B43900",
+            "Project_Status": "Pending",
             "Location": "TORONTO",
             "Address": "3765 St. Clair Ave. E.",
-            "# of Units": 21,
-            "# of Terminations": null,
+            "#_of_Units": 21,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ]
 }

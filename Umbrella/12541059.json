@@ -1,69 +1,75 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Surface Developments",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 36,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 12750,
+            "UmbrellaName": "Surface Developments",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 5,
+            "TotalUnits": "041",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "912750.00",
             "ADDRESS": "88 Spadina Ave.",
             "TELEPHONE": "613/233-4210",
             "FAX": "613/230-5282",
             "WEBSITEURL": "www.surfacedevelopments.com",
             "EMAIL": "info@surfacedevelopments.com",
-            "SUMM_FREEHOLD": 1,
-            "SUMM_CONDO": 35,
-            "SUMM_TOTAL": 36,
-            "SUMM_CC": 1,
+            "SUMM_FREEHOLD": 0,
+            "SUMM_CONDO": 41,
+            "SUMM_TOTAL": 41,
+            "SUMM_CC": 5,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 1,
-            "SUMM_MAJOR_AMT": 12750,
-            "SUMM_TOTAL_CLAIMS": 12750
+            "SUMM_MAJOR_AMT": 912750,
+            "SUMM_TOTAL_CLAIMS": 912750
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Westboro Lofts Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46845",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Parkdale Market Lofts Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B45460",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Hampton Park Lofts Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B43524",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Hampton Park Lofts Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B43524",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Parkdale Market Lofts Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B45460",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "2536662 Ontario Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47496",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Edge Lebreton Flats Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B44425",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Westboro Lofts Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46845",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2536662 Ontario Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47496",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Independent Development Group Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B40682",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Independent Development Group Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B40682",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Edge Lebreton Flats Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B44425",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -202,48 +208,48 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Westboro Lofts",
-            "Account Number": "B46845",
-            "Project Status": "Cancelled",
-            "Location": "OTTAWA",
-            "Address": "1946 Scott St.",
-            "# of Units": 48,
-            "# of Terminations": 8,
-            "HCRA_CANCELLATIONREASON": "Vendor unable to obtain satisfactory financing; Frustration of contract",
-            "Last Status Update": "2019-12-30"
-        },
-        {
-            "Condo Project Name": "Parkdale Market Lofts",
-            "Account Number": "B45460",
-            "Project Status": "Cancelled",
+            "Condo_Project_Name": "Parkdale Market Lofts",
+            "Account_Number": "B45460",
+            "Project_Status": "Cancelled",
             "Location": "OTTAWA",
             "Address": "12 Hamilton Ave. N.",
-            "# of Units": 29,
-            "# of Terminations": 14,
+            "#_of_Units": 29,
+            "#_of_Terminations": 14,
             "HCRA_CANCELLATIONREASON": "Vendor unable to obtain satisfactory financing; Frustration of contract",
-            "Last Status Update": "2019-12-30"
+            "Last_Status_Update": "2019-12-30 00:00:00"
         },
         {
-            "Condo Project Name": "Edge Lebreton Flats",
-            "Account Number": "B44425",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Westboro Lofts",
+            "Account_Number": "B46845",
+            "Project_Status": "Cancelled",
+            "Location": "OTTAWA",
+            "Address": "1946 Scott St.",
+            "#_of_Units": 48,
+            "#_of_Terminations": 8,
+            "HCRA_CANCELLATIONREASON": "Vendor unable to obtain satisfactory financing; Frustration of contract",
+            "Last_Status_Update": "2019-12-30 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Edge Lebreton Flats",
+            "Account_Number": "B44425",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": "22 Perkins St.",
-            "# of Units": 18,
-            "# of Terminations": null,
+            "#_of_Units": 18,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-04-25"
+            "Last_Status_Update": "2017-04-25 00:00:00"
         },
         {
-            "Condo Project Name": "Hampton Park Lofts",
-            "Account Number": "B43524",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Hampton Park Lofts",
+            "Account_Number": "B43524",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
-            "Address": " 1308 Thames Ave. ",
-            "# of Units": 18,
-            "# of Terminations": null,
+            "Address": "1308 Thames Ave.",
+            "#_of_Units": 18,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2015-10-22"
+            "Last_Status_Update": "2015-10-22 00:00:00"
         }
     ]
 }

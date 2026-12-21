@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48467",
+            "Account_Number": "B48467",
             "Umbrella": "Trulife Developments Inc.",
-            "Umbrella ID": "12553145",
-            "VB_NAME": "Tachson Construction Inc.",
+            "Umbrella_ID": "12553145",
+            "VB_Name": "Tachson Construction Inc.",
             "OPERATINGNAME": null,
             "CITY": "Markham",
-            "HCRA_INITIALLICENSEDATE": "2021-01-18",
+            "HCRA_INITIALLICENSEDATE": "2021-01-18 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2024-01-05 17:15:28.000 +0000",
-            "Expiry Date": "2025-01-19",
-            "RENL_IN_PROCESS_FLAG": "N",
+            "HCRA_LICENSERENEWEDON": "2024-12-03T17:40:43.000Z",
+            "Expiry_Date": "2026-01-19 00:00:00",
+            "RENL_IN_PROCESS_FLAG": "Y",
             "ADDRESS": "200 Town Centre Boulevard",
             "TELEPHONE": "905-883-8881",
             "FAX": null,
-            "WEBSITEURL": " ",
+            "WEBSITEURL": null,
             "EMAIL": "david@trulifedevelopments.com",
-            "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
-            "TAB": null,
-            "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "ACCOUNTNUMBER": "B48467",
+            "Total_Outstanding_Amount": 147001.31,
+            "TAB": 0,
+            "BREACH": 147001.31,
+            "SUMM_FREEHOLD": 6,
+            "SUMM_CONDO": 17,
+            "SUMM_TOTAL": 23,
+            "SUMM_CC": 15,
+            "SUMM_MINOR": 5,
+            "SUMM_MINOR_AMT": 188048.33,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 188048.33
         }
     ],
     "builderPDOs": [
@@ -133,15 +133,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Summit GP Inc.",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Summit GP Inc.",
+            "Project_Status": "In Progress",
             "Location": "HUNTSVILLE",
-            "Address": " 119-195 Town Line ",
-            "# of Units": 58,
-            "# of Terminations": null,
+            "Address": "119-195 Town Line",
+            "#_of_Units": 58,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

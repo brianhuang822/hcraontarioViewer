@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60115",
+            "Account_Number": "B60115",
             "Umbrella": "Fieldgate Developments",
-            "Umbrella ID": "3450",
-            "VB_NAME": "Bayly Homes Limited",
+            "Umbrella_ID": "3450",
+            "VB_Name": "Bayly Homes Limited",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2021-04-14",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-12 18:15:12.000 +0000",
-            "Expiry Date": "2024-04-15",
+            "HCRA_INITIALLICENSEDATE": "2021-04-14 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2025-04-15T05:00:08.000Z",
+            "Expiry_Date": "2025-04-15 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "5400 Yonge Street",
             "TELEPHONE": "416-227-2220",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "http://www.fieldgatehomes.com",
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 18,
-            "SUMM_CONDO": 59,
-            "SUMM_TOTAL": 77,
+            "SUMM_CONDO": 87,
+            "SUMM_TOTAL": 105,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -1932,25 +1932,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "ATOWNS",
-            "Project Status": null,
+            "Condo_Project_Name": "ATOWNS",
+            "Project_Status": "Completed",
             "Location": "AJAX",
-            "Address": "  Bayly Street East & Salem Road South ",
-            "# of Units": 59,
-            "# of Terminations": null,
+            "Address": "Salem Road South",
+            "#_of_Units": 28,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2024-03-07 00:00:00"
         },
         {
-            "Condo Project Name": "ATOWNS",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "ATOWNS",
+            "Project_Status": "Pending",
             "Location": "AJAX",
-            "Address": "  Bayly Street East & Salem Road South ",
-            "# of Units": 28,
-            "# of Terminations": null,
+            "Address": "Bayly Street East & Salem Road South",
+            "#_of_Units": 59,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

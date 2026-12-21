@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48151",
+            "Account_Number": "B48151",
             "Umbrella": "SBH-WBE",
-            "Umbrella ID": "12551581",
-            "VB_NAME": "Wellington Bay Estates Limited",
+            "Umbrella_ID": "12551581",
+            "VB_Name": "Wellington Bay Estates Limited",
             "OPERATINGNAME": "WB Homes",
             "CITY": "Welland",
-            "HCRA_INITIALLICENSEDATE": "2023-08-28",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2024-01-01 00:17:41.000 +0000",
-            "Expiry Date": "2024-08-29",
+            "HCRA_INITIALLICENSEDATE": "2023-08-28 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2024-12-14T14:43:14.000Z",
+            "Expiry_Date": "2024-08-29 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "12 Darte Drive",
             "TELEPHONE": "289-213-6654",
@@ -18,13 +18,13 @@
             "WEBSITEURL": null,
             "EMAIL": "wbestate2023@gmail.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 1,
             "SUMM_CONDO": 25,
             "SUMM_TOTAL": 26,
-            "SUMM_CC": 0,
+            "SUMM_CC": 2,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -91,25 +91,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Abbot Lane Towns",
-            "Project Status": null,
+            "Condo_Project_Name": "Abbot Lane Towns",
+            "Project_Status": "Pending",
             "Location": "PICTON",
-            "Address": "  Abbot Lane ",
-            "# of Units": 10,
-            "# of Terminations": null,
+            "Address": "Abbot Lane",
+            "#_of_Units": 10,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "Dayton Court Towns",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Dayton Court Towns",
+            "Project_Status": "In Progress",
             "Location": "PICTON",
-            "Address": "  Block 43 On Plan 47M13 ",
-            "# of Units": 16,
-            "# of Terminations": null,
+            "Address": "Block 43 On Plan 47M13",
+            "#_of_Units": 16,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

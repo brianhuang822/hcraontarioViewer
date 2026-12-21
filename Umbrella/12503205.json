@@ -1,17 +1,17 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Wilk & Sons",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 1,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Wilk & Sons",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "10",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "4374 Corporate Drive",
             "TELEPHONE": "905-330-9701",
             "FAX": null,
@@ -30,22 +30,25 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Hudson Restoration Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46556",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Hudson Restoration Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46556",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Ironstone Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B36577",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Wilk & Sons Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41555",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Wilk & Sons Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41555",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Ironstone Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B36577",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [

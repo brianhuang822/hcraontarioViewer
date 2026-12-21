@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B45992",
+            "Account_Number": "B45992",
             "Umbrella": "Tribute Communities",
-            "Umbrella ID": "10301",
-            "VB_NAME": "Tribute (Simcoe Street) Limited",
+            "Umbrella_ID": "10301",
+            "VB_Name": "Tribute (Simcoe Street) Limited",
             "OPERATINGNAME": null,
             "CITY": "Pickering",
-            "HCRA_INITIALLICENSEDATE": "2017-03-10",
+            "HCRA_INITIALLICENSEDATE": "2017-03-10 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-15 13:49:41.000 +0000",
-            "Expiry Date": "2024-08-02",
+            "HCRA_LICENSERENEWEDON": "2026-11-05T07:30:21.000Z",
+            "Expiry_Date": "2027-08-02 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1815 Ironstone Manor",
             "TELEPHONE": "905-839-3500",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.tributecommunities.com",
             "EMAIL": "gus.s@mytribute.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 48,
-            "SUMM_CONDO": 826,
-            "SUMM_TOTAL": 874,
+            "SUMM_FREEHOLD": 65,
+            "SUMM_CONDO": 1531,
+            "SUMM_TOTAL": 1596,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -1377,55 +1377,56 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "UC Tower",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "UC Tower 3",
+            "Project_Status": "Completed",
             "Location": "OSHAWA",
-            "Address": " 2550 Simcoe Street North ",
-            "# of Units": 503,
-            "# of Terminations": null,
+            "Address": "2545 Simcoe Street North",
+            "#_of_Units": 386,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-11-14"
+            "Last_Status_Update": "2025-10-27 00:00:00"
         },
         {
-            "Condo Project Name": "U.C. Uptowns",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "UC Tower 2",
+            "Project_Status": "Completed",
+            "Location": "OSHAWA",
+            "Address": "2545 Simcoe Street North",
+            "#_of_Units": 606,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2025-04-16 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "UC Tower",
+            "Project_Status": "Completed",
+            "Location": "OSHAWA",
+            "Address": "2550 Simcoe Street North",
+            "#_of_Units": 503,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2022-11-14 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "U.C. Uptowns",
+            "Project_Status": "Completed",
             "Location": "OSHAWA",
             "Address": " 2525 Steeplechase St. ",
-            "# of Units": 153,
-            "# of Terminations": null,
+            "#_of_Units": 153,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-03-29"
+            "Last_Status_Update": "2022-03-29 00:00:00"
         },
         {
-            "Condo Project Name": "U.C. Towns 2",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "U.C. Towns 2",
+            "Project_Status": "Completed",
             "Location": "OSHAWA",
-            "Address": "150 Windfields Drive",
-            "# of Units": 170,
-            "# of Terminations": null,
+            "Address": " 150 Windfields Drive ",
+            "#_of_Units": 170,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-09-27"
-        },
-        {
-            "Condo Project Name": "UC Tower 3",
-            "Project Status": "In Progress",
-            "Location": "OSHAWA",
-            "Address": " 2425 Simcoe Street North ",
-            "# of Units": 386,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
-        },
-        {
-            "Condo Project Name": "UC Tower 2",
-            "Project Status": "In Progress",
-            "Location": "OSHAWA",
-            "Address": " 2425 Simcoe Street North ",
-            "# of Units": 606,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2019-09-27 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

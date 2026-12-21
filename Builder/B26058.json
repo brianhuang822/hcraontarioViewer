@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B26058",
+            "Account_Number": "B26058",
             "Umbrella": "Terra View Homes",
-            "Umbrella ID": "10386",
-            "VB_NAME": "Terra View Custom Homes Ltd.",
+            "Umbrella_ID": "10386",
+            "VB_Name": "Terra View Custom Homes Ltd.",
             "OPERATINGNAME": null,
             "CITY": "Guelph",
-            "HCRA_INITIALLICENSEDATE": "1996-12-04",
+            "HCRA_INITIALLICENSEDATE": "1996-12-04 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-10-25 20:02:27.000 +0000",
-            "Expiry Date": "2024-12-05",
-            "RENL_IN_PROCESS_FLAG": "N",
+            "HCRA_LICENSERENEWEDON": "2026-01-28T14:46:08.000Z",
+            "Expiry_Date": "2026-12-05 00:00:00",
+            "RENL_IN_PROCESS_FLAG": "Y",
             "ADDRESS": "45 Speedvale Avenue East",
             "TELEPHONE": "519-763-8580",
             "FAX": "519-763-7296",
             "WEBSITEURL": "www.terra-view.com",
             "EMAIL": "lisa@terra-view.com",
-            "ACCOUNTNUMBER": "B26058",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 142,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": 156,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 142,
+            "SUMM_TOTAL": 156,
             "SUMM_CC": 2,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -149,25 +149,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Hart Village",
-            "Project Status": null,
+            "Condo_Project_Name": "Hart Village",
+            "Project_Status": "Pending",
             "Location": "GUELPH",
             "Address": "132 Hart Ln.",
-            "# of Units": 68,
-            "# of Terminations": null,
+            "#_of_Units": 68,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "Hart Village",
-            "Project Status": null,
+            "Condo_Project_Name": "Hart Village",
+            "Project_Status": "Pending",
             "Location": "GUELPH",
             "Address": " 132 Harts Ln. W. ",
-            "# of Units": 54,
-            "# of Terminations": null,
+            "#_of_Units": 54,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

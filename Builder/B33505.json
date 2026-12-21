@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B33505",
+            "Account_Number": "B33505",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Habitat For Humanity Peterborough & Kawartha Region",
+            "Umbrella_ID": null,
+            "VB_Name": "Habitat For Humanity Peterborough & Kawartha Region",
             "OPERATINGNAME": null,
             "CITY": "Peterborough",
-            "HCRA_INITIALLICENSEDATE": "2003-05-21",
+            "HCRA_INITIALLICENSEDATE": "2003-05-21 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-06 12:21:54.000 +0000",
-            "Expiry Date": "2024-05-22",
+            "HCRA_LICENSERENEWEDON": "2026-08-24T15:14:44.000Z",
+            "Expiry_Date": "2027-05-22 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "300 Milroy Street",
             "TELEPHONE": "705-874-0201",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.habitatpeterborough.ca",
             "EMAIL": "susan@habitatpkr.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 18,
-            "SUMM_CONDO": 41,
-            "SUMM_TOTAL": 59,
+            "SUMM_FREEHOLD": 15,
+            "SUMM_CONDO": 53,
+            "SUMM_TOTAL": 68,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -128,25 +128,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "33 Leahy's Lane Habitat For Humanity Condos",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "21 Leahy's Lane",
+            "Project_Status": "Completed",
             "Location": "PETERBOROUGH",
-            "Address": " 33 Leahy's Lane ",
-            "# of Units": 41,
-            "# of Terminations": null,
+            "Address": "21 Leahy's Lane",
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-06-17"
+            "Last_Status_Update": "2025-04-07 00:00:00"
         },
         {
-            "Condo Project Name": "21 Leahy's Lane",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "33 Leahy's Lane Habitat For Humanity Condos",
+            "Project_Status": "Completed",
             "Location": "PETERBOROUGH",
-            "Address": " 21 Leahy's Lane ",
-            "# of Units": 12,
-            "# of Terminations": null,
+            "Address": "33 Leahy's Lane",
+            "#_of_Units": 41,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2022-06-17 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

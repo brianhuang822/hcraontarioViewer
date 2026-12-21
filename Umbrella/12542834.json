@@ -1,45 +1,47 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Holland Homes Hampton",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 5,
-            "TOTALUNITS": 75,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 57803.1,
+            "UmbrellaName": "Holland Homes Hampton",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": 10923.73,
+            "OutstandingAmtTab": 0,
+            "Breach": 10923.73,
+            "LowRise": null,
+            "ChargeableConciliation": 9,
+            "TotalUnits": null,
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "74777.36",
             "ADDRESS": "108 King Street East",
             "TELEPHONE": "905-419-2723",
             "FAX": "905-419-3302",
             "WEBSITEURL": "www.holland-homes.ca",
             "EMAIL": "alison@holland-homes.ca",
-            "SUMM_FREEHOLD": 75,
+            "SUMM_FREEHOLD": 86,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 75,
-            "SUMM_CC": 5,
-            "SUMM_MINOR": 3,
-            "SUMM_MINOR_AMT": 57803.1,
+            "SUMM_TOTAL": 86,
+            "SUMM_CC": 9,
+            "SUMM_MINOR": 4,
+            "SUMM_MINOR_AMT": 74777.36,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 57803.1
+            "SUMM_TOTAL_CLAIMS": 74777.36
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Holland Homes Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B44335",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Holland Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B44335",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Seattle Group Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B32665",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Seattle Group Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B32665",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -244,15 +246,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Liberty Street",
-            "Account Number": "B44335",
-            "Project Status": null,
+            "Condo_Project_Name": "Liberty Street",
+            "Account_Number": "B44335",
+            "Project_Status": "Pending",
             "Location": "BOWMANVILLE",
             "Address": "35 Hanning Court",
-            "# of Units": 8,
-            "# of Terminations": null,
+            "#_of_Units": 8,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ]
 }

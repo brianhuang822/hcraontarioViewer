@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B42974",
+            "Account_Number": "B42974",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Pomerleau Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Pomerleau Inc.",
             "OPERATINGNAME": null,
             "CITY": "St. Georges",
-            "HCRA_INITIALLICENSEDATE": "2013-08-14",
+            "HCRA_INITIALLICENSEDATE": "2013-08-14 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-11-15 15:42:29.000 +0000",
-            "Expiry Date": "2024-08-15",
-            "RENL_IN_PROCESS_FLAG": "N",
+            "HCRA_LICENSERENEWEDON": "2024-07-31T16:45:52.000Z",
+            "Expiry_Date": "2025-08-15 00:00:00",
+            "RENL_IN_PROCESS_FLAG": "Y",
             "ADDRESS": "521 6th Avenue",
             "TELEPHONE": "418-228-6688",
             "FAX": "418-228-3524",
             "WEBSITEURL": "www.pomerleau.ca",
             "EMAIL": "benoit.mallette@pomerleau.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 8,
+            "SUMM_TOTAL": 8,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -35,7 +35,7 @@
     "builderPDOs": [
         {
             "TOUNIQUENUMBER": "600015656",
-            "TO": "Marie-\u00c8ve L\u00e9veill\u00e9",
+            "TO": "Marie-Ève Léveillé",
             "Relationship Type": "Director",
             "STATUS": "Active",
             "PDO_CONTACT_INFO": "514-789-2728"
@@ -113,5 +113,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

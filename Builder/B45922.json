@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B45922",
+            "Account_Number": "B45922",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Hillcrest on the Park Ltd.",
+            "Umbrella_ID": null,
+            "VB_Name": "Hillcrest on the Park Ltd.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2017-10-24",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-28 22:29:57.000 +0000",
-            "Expiry Date": "2024-10-25",
+            "HCRA_INITIALLICENSEDATE": "2017-10-24 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2025-10-25T05:00:06.000Z",
+            "Expiry_Date": "2025-10-25 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "5200 Yonge Street",
             "TELEPHONE": "416-226-0724",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.hillcrestonthepark.ca",
             "EMAIL": "info@dorichomes.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 6,
@@ -72,15 +72,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Hillcrest on the Park",
-            "Project Status": null,
+            "Condo_Project_Name": "Hillcrest on the Park",
+            "Project_Status": "Pending",
             "Location": "TORONTO",
             "Address": " 2966 Bayview Ave. ",
-            "# of Units": 5,
-            "# of Terminations": null,
+            "#_of_Units": 5,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

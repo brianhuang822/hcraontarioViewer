@@ -1,17 +1,17 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Grand Metropolitan Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 5,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Grand Metropolitan Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "50",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "191 Highbourne Road",
             "TELEPHONE": "416-544-0033",
             "FAX": "416-544-0036",
@@ -30,46 +30,53 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Grand Metropolitan Developments Ltd",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B24961",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Grand Metropolitan Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B28393",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Grand Metropolitan Homes (Bayview) Inc",
-            "MEMBEROPERATINGNAME": "Grand Metropolitan Homes",
-            "MEMBERVBNUM": "B26150",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Grand Metropolitan Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B34305",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "ThePinewoodFive Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48746",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "ThePinewoodFive Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48746",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Seidway Holdings Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B9323",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Grand Metropolitan Developments Ltd",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B24961",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Grand Metropolitan Homes Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B34305",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "22 Balmoral Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B26171",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "22 Balmoral Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B26171",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Seidway Holdings Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B9323",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Grand Metropolitan Homes Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B28393",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Grand Metropolitan Homes (Bayview) Inc",
+            "MemberOperatingName": "Grand Metropolitan Homes",
+            "MemberVBNum": "B26150",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -142,15 +149,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "GRAND METROPOLITAN HOMES",
-            "Account Number": "B26171",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "GRAND METROPOLITAN HOMES",
+            "Account_Number": "B26171",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "22 Balmoral Ave.",
-            "# of Units": 6,
-            "# of Terminations": null,
+            "#_of_Units": 6,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1998-08-15"
+            "Last_Status_Update": "1998-08-15 00:00:00"
         }
     ]
 }

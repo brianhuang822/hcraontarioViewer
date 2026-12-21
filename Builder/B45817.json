@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B45817",
+            "Account_Number": "B45817",
             "Umbrella": "Great Gulf Homes",
-            "Umbrella ID": "1487",
-            "VB_NAME": "Great Gulf (Power) Ltd.",
+            "Umbrella_ID": "1487",
+            "VB_Name": "Great Gulf (Power) Ltd.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2016-11-17",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-11-09 20:08:05.000 +0000",
-            "Expiry Date": "2024-11-18",
+            "HCRA_INITIALLICENSEDATE": "2016-11-17 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2026-11-18T06:00:28.000Z",
+            "Expiry_Date": "2026-11-18 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "351 King Street East",
             "TELEPHONE": "416-449-1340",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.greatgulf.com",
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 501,
-            "SUMM_TOTAL": 501,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_CONDO": 504,
+            "SUMM_TOTAL": 504,
+            "SUMM_CC": 1,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 4300,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 4300
         }
     ],
     "builderPDOs": [
@@ -1166,15 +1166,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Home",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Home",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 48 & 50 Power St. ",
-            "# of Units": 504,
-            "# of Terminations": null,
+            "Address": "48 & 50 Power St.",
+            "#_of_Units": 504,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-05-09"
+            "Last_Status_Update": "2022-05-09 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

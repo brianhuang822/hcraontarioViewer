@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B61316",
+            "Account_Number": "B61316",
             "Umbrella": "Primont",
-            "Umbrella ID": "3631",
-            "VB_NAME": "Wasaga (Lyons Court) Ventures Inc.",
+            "Umbrella_ID": "3631",
+            "VB_Name": "Wasaga (Lyons Court) Ventures Inc.",
             "OPERATINGNAME": "Wasaga (Lyons Court) Ventures Inc",
             "CITY": "Richmond Hill",
-            "HCRA_INITIALLICENSEDATE": "2022-06-07",
+            "HCRA_INITIALLICENSEDATE": "2022-06-07 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-07-24 19:54:03.000 +0000",
-            "Expiry Date": "2024-06-08",
+            "HCRA_LICENSERENEWEDON": "2026-07-17T18:23:01.000Z",
+            "Expiry_Date": "2027-06-08 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "9130 Leslie Street",
             "TELEPHONE": "905-770-7002",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "http://www.primont.com",
             "EMAIL": "peter@primont.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -571,6 +571,18 @@
             "MEMBERLICENCESTATUS": "Licensed"
         }
     ],
-    "builderCondoProjects": [],
-    "builderConditions": []
+    "builderCondoProjects": [
+        {
+            "Condo_Project_Name": "Wasaga Walk",
+            "Project_Status": "Pending",
+            "Location": "WASAGA BEACH",
+            "Address": "Mosley Street",
+            "#_of_Units": 325,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        }
+    ],
+    "builderConditions": [],
+    "builderNOPs": []
 }

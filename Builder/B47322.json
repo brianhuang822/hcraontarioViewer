@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47322",
+            "Account_Number": "B47322",
             "Umbrella": "Geranium Homes",
-            "Umbrella ID": "1484",
-            "VB_NAME": "Perry Pines Development Inc.",
+            "Umbrella_ID": "1484",
+            "VB_Name": "Perry Pines Development Inc.",
             "OPERATINGNAME": null,
             "CITY": "Markham",
-            "HCRA_INITIALLICENSEDATE": "2018-12-05",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-10-23 21:15:53.000 +0000",
-            "Expiry Date": "2024-12-06",
+            "HCRA_INITIALLICENSEDATE": "2018-12-05 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2024-12-06T06:00:08.000Z",
+            "Expiry_Date": "2024-12-06 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "3190 Steeles Avenue East",
             "TELEPHONE": "905-477-1177",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.geranium.com",
             "EMAIL": "boazf@geranium.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 97,
+            "SUMM_FREEHOLD": 99,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 97,
+            "SUMM_TOTAL": 99,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -886,5 +886,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

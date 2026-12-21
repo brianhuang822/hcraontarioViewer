@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47554",
+            "Account_Number": "B47554",
             "Umbrella": "Broccolini Group",
-            "Umbrella ID": "12538610",
-            "VB_NAME": "Defries Developments Limited",
+            "Umbrella_ID": "12538610",
+            "VB_Name": "Defries Developments Limited",
             "OPERATINGNAME": null,
             "CITY": "Mississauga",
-            "HCRA_INITIALLICENSEDATE": "2023-08-11",
+            "HCRA_INITIALLICENSEDATE": "2023-08-11 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-11-21 14:40:23.000 +0000",
-            "Expiry Date": "2024-08-12",
+            "HCRA_LICENSERENEWEDON": "2026-11-27T19:11:48.000Z",
+            "Expiry_Date": "2027-08-12 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "2680 Skymark Avenue",
             "TELEPHONE": "416-220-6973",
@@ -18,12 +18,12 @@
             "WEBSITEURL": null,
             "EMAIL": "stephanie.marton@broccolini.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 201,
-            "SUMM_TOTAL": 201,
+            "SUMM_CONDO": 529,
+            "SUMM_TOTAL": 529,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -141,15 +141,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "River and Fifth",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "River and Fifth",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 1,5,25 Defries St. ",
-            "# of Units": 580,
-            "# of Terminations": null,
+            "Address": "5 Defries St.",
+            "#_of_Units": 580,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2024-05-27 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

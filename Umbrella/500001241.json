@@ -1,17 +1,17 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "HB Development",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 2,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "HB Development",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "20",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "282 Parliament Street",
             "TELEPHONE": "416-829-7170",
             "FAX": null,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "40-44-48 Hendon Inc.",
-            "MEMBEROPERATINGNAME": "Hendon Developments",
-            "MEMBERVBNUM": "B60974",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "40-44-48 Hendon Inc.",
+            "MemberOperatingName": "Hendon Developments",
+            "MemberVBNum": "B60974",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1859660 Ontario Inc.",
-            "MEMBEROPERATINGNAME": "HB Developments",
-            "MEMBERVBNUM": "B45695",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "1859660 Ontario Inc.",
+            "MemberOperatingName": "HB Developments",
+            "MemberVBNum": "B45695",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [

@@ -1,17 +1,17 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Executive Holdings",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 170,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Executive Holdings",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "0170",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "7611 Pine Valley Drive",
             "TELEPHONE": "905-760-2220",
             "FAX": null,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Royal Grand Woodbine Developments Inc.",
-            "MEMBEROPERATINGNAME": "Royal Grand Woodbine Developments Inc.",
-            "MEMBERVBNUM": "B41999",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "719 Sheppard Avenue West Ltd.",
+            "MemberOperatingName": "719 Sheppard Avenue West Ltd.",
+            "MemberVBNum": "B61446",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "719 Sheppard Avenue West Ltd.",
-            "MEMBEROPERATINGNAME": "719 Sheppard Avenue West Ltd.",
-            "MEMBERVBNUM": "B61446",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Royal Grand Woodbine Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41999",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -90,26 +92,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Privilla Condominiums",
-            "Account Number": "B61446",
-            "Project Status": "In Progress",
-            "Location": "TORONTO",
-            "Address": " 719 Sheppard Avenue W. ",
-            "# of Units": 90,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Lexington",
-            "Account Number": "B41999",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Lexington",
+            "Account_Number": "B41999",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "840 Queen's Plate Dr.",
-            "# of Units": 170,
-            "# of Terminations": null,
+            "#_of_Units": 170,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-12-05"
+            "Last_Status_Update": "2017-12-05 00:00:00"
         }
     ]
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B61753",
+            "Account_Number": "B61753",
             "Umbrella": "IN8 Developments",
-            "Umbrella ID": "12538430",
-            "VB_NAME": "IN8 (88 Queen) Developments Inc.",
+            "Umbrella_ID": "12538430",
+            "VB_Name": "IN8 (88 Queen) Developments Inc.",
             "OPERATINGNAME": null,
             "CITY": "Waterloo",
-            "HCRA_INITIALLICENSEDATE": "2022-11-02",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-10-05 14:31:16.000 +0000",
-            "Expiry Date": "2024-11-03",
+            "HCRA_INITIALLICENSEDATE": "2022-11-02 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2026-11-03T06:01:22.000Z",
+            "Expiry_Date": "2026-11-03 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "3-180 Columbia St W",
             "TELEPHONE": "519-954-8868",
@@ -18,7 +18,7 @@
             "WEBSITEURL": null,
             "EMAIL": "eva@sagecondos.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -307,15 +307,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Queen Condos",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Queen Condos",
+            "Project_Status": "In Progress",
             "Location": "KITCHENER",
-            "Address": " 88 Queen Street S ",
-            "# of Units": 604,
-            "# of Terminations": null,
+            "Address": "88 Queen Street S",
+            "#_of_Units": 604,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

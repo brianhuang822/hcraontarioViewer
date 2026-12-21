@@ -1,26 +1,26 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Beaumark Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": 58761.53,
-            "OUTSTANDINGAMTTAB": 58761.53,
-            "BREACH": 0,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 2,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Beaumark Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": 58761.53,
+            "OutstandingAmtTab": 58761.53,
+            "Breach": 0,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "10",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "670 Ebycrest Rd.",
             "TELEPHONE": "519/884-6989",
             "FAX": "519/884-7735",
             "WEBSITEURL": " ",
             "EMAIL": "beaumarkhomes@yahoo.com",
-            "SUMM_FREEHOLD": 2,
+            "SUMM_FREEHOLD": 1,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 2,
-            "SUMM_CC": 1,
+            "SUMM_TOTAL": 1,
+            "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Tom Nguyen",
-            "MEMBEROPERATINGNAME": "Beaumark Homes",
-            "MEMBERVBNUM": "B31687",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Tom Nguyen",
+            "MemberOperatingName": "Beaumark Homes",
+            "MemberVBNum": "B31687",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Beaumark Homes Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B31941",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Beaumark Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B31941",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [

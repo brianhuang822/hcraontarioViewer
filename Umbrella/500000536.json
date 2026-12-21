@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Homes by York",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 11,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Homes by York",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "250",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "303 Richmond Street",
             "TELEPHONE": "519-433-7587",
             "FAX": "519-433-4469",
             "WEBSITEURL": "http://www.yorkdev.ca",
             "EMAIL": "ben.delanghe@yorkdev.ca",
-            "SUMM_FREEHOLD": 11,
+            "SUMM_FREEHOLD": 25,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 11,
+            "SUMM_TOTAL": 25,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,34 +30,39 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Hyde Park Ventures Inc.",
-            "MEMBEROPERATINGNAME": "Hyde Park Ventures Inc.",
-            "MEMBERVBNUM": "B61496",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "2219008 Ontario Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B61545",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Sali Design and Build Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47501",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Hyde Park Ventures Inc.",
+            "MemberOperatingName": "Hyde Park Ventures Inc.",
+            "MemberVBNum": "B61496",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Harbour Haus (Goderich) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B60622",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Sali Design and Build Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47501",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Springfield Custom Homes (London) Limited",
-            "MEMBEROPERATINGNAME": "Springfield Custom Homes (London) Limited",
-            "MEMBERVBNUM": "B60378",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Harbour Haus (Goderich) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B60622",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2219008 Ontario Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B61545",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Springfield Custom Homes (London) Limited",
+            "MemberOperatingName": "Springfield Custom Homes (London) Limited",
+            "MemberVBNum": "B60378",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -152,15 +157,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Harbour Haus",
-            "Account Number": "B60622",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Harbour Haus",
+            "Account_Number": "B60622",
+            "Project_Status": "In Progress",
             "Location": "GODERICH",
-            "Address": " 51 St Andrew Street ",
-            "# of Units": 70,
-            "# of Terminations": null,
+            "Address": "51 St Andrew Street",
+            "#_of_Units": 70,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ]
 }

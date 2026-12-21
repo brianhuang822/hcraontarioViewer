@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48589",
+            "Account_Number": "B48589",
             "Umbrella": "Streetcar Developments",
-            "Umbrella ID": "12386791",
-            "VB_NAME": "31 Huron Street Inc.",
+            "Umbrella_ID": "12386791",
+            "VB_Name": "31 Huron Street Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2020-11-12",
+            "HCRA_INITIALLICENSEDATE": "2020-11-12 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-28 17:21:28.000 +0000",
-            "Expiry Date": "2024-11-13",
+            "HCRA_LICENSERENEWEDON": "2026-09-14T18:29:23.000Z",
+            "Expiry_Date": "2027-11-13 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1230 Dundas Street East",
             "TELEPHONE": "416-686-9199",
@@ -18,12 +18,12 @@
             "WEBSITEURL": null,
             "EMAIL": "NANCY@STREETCAR.CA",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 116,
+            "SUMM_TOTAL": 116,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -245,15 +245,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Harbour House",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Harbour House",
+            "Project_Status": "Completed",
             "Location": "COLLINGWOOD",
-            "Address": " 31 Huron St. ",
-            "# of Units": 130,
-            "# of Terminations": null,
+            "Address": "31 Huron St.",
+            "#_of_Units": 130,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2025-09-02 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

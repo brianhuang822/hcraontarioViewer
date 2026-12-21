@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Amico Housing",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 93,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Amico Housing",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "26311",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "2199 Blackacre Drive",
             "TELEPHONE": "519-737-1577",
             "FAX": "519-737-1929",
             "WEBSITEURL": "www.amicoaffiliates.com",
             "EMAIL": "jbolton@triamico.com",
-            "SUMM_FREEHOLD": 30,
-            "SUMM_CONDO": 63,
-            "SUMM_TOTAL": 93,
+            "SUMM_FREEHOLD": 26,
+            "SUMM_CONDO": 311,
+            "SUMM_TOTAL": 337,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,46 +30,53 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Island Cove Development Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B27949",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Boblo South Development Inc.",
+            "MemberOperatingName": "Boblo South Development Inc.",
+            "MemberVBNum": "B60333",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1298455 Ontario Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B27948",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Amico Design Build Inc.",
+            "MemberOperatingName": "Amico Design Build Inc.",
+            "MemberVBNum": "B25931",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Amico Design Build Inc.",
-            "MEMBEROPERATINGNAME": "Amico Design Build Inc.",
-            "MEMBERVBNUM": "B25931",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "1298455 Ontario Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B27948",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Amico 42 Mill Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B45809",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Island Cove Development Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B27949",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Harbourview Residences Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B36155",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Amico 42 Mill Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B45809",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Boblo South Development Inc.",
-            "MEMBEROPERATINGNAME": "Boblo South Development Inc.",
-            "MEMBERVBNUM": "B60333",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "MM Realty Partners Georgetown Dev. GP Inc. as General Partner of and on behalf of MM Realty Partners Georgetown Project LP",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B60238",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "MM Realty Partners Georgetown Dev. GP Inc. as General Partner of and on behalf of MM Realty Partners Georgetown Project LP",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B60238",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Harbourview Residences Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B36155",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -296,70 +303,70 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Harbourview Resort Condominiums",
-            "Account Number": "B36155",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "42 Mill Street Condominium - Phase 1",
+            "Account_Number": "B45809",
+            "Project_Status": "Completed",
+            "Location": "GEORGETOWN",
+            "Address": "42 Mill St.",
+            "#_of_Units": 78,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2024-09-10 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Harbourview Resort Condominiums",
+            "Account_Number": "B36155",
+            "Project_Status": "Completed",
             "Location": "AMHERSTBURG",
             "Address": " 34 Boblo Island Blvd. ",
-            "# of Units": 37,
-            "# of Terminations": null,
+            "#_of_Units": 37,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2006-10-23"
+            "Last_Status_Update": "2006-10-23 00:00:00"
         },
         {
-            "Condo Project Name": "VILLAS AT NORMANDY",
-            "Account Number": "B25931",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "VILLAS AT NORMANDY",
+            "Account_Number": "B25931",
+            "Project_Status": "Completed",
             "Location": "WINDSOR",
             "Address": "1855 Normandy St",
-            "# of Units": 47,
-            "# of Terminations": null,
+            "#_of_Units": 47,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2004-10-14"
+            "Last_Status_Update": "2004-10-14 00:00:00"
         },
         {
-            "Condo Project Name": "YPRES PARK CONDOMINIUMS",
-            "Account Number": "B25931",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "YPRES PARK CONDOMINIUMS",
+            "Account_Number": "B25931",
+            "Project_Status": "Completed",
             "Location": "WINDSOR",
             "Address": "4500 Ypres Ave.",
-            "# of Units": 40,
-            "# of Terminations": null,
+            "#_of_Units": 40,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2003-06-17"
+            "Last_Status_Update": "2003-06-17 00:00:00"
         },
         {
-            "Condo Project Name": "The Mill Landing",
-            "Account Number": "B45809",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Mill Landing",
+            "Account_Number": "B45809",
+            "Project_Status": "In Progress",
             "Location": "GEORGETOWN",
-            "Address": " 42 Mill St. ",
-            "# of Units": 130,
-            "# of Terminations": null,
+            "Address": "26 & 36 Mill Street",
+            "#_of_Units": 130,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "42 Mill Street Condominium - Phase 1",
-            "Account Number": "B45809",
-            "Project Status": "In Progress",
-            "Location": "GEORGETOWN",
-            "Address": " 42 Mill St. ",
-            "# of Units": 78,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
-        },
-        {
-            "Condo Project Name": "McGibbon on Main",
-            "Account Number": "B60238",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "McGibbon on Main",
+            "Account_Number": "B60238",
+            "Project_Status": "In Progress",
             "Location": "HALTON HILLS",
-            "Address": " 71-79 Main Street South ",
-            "# of Units": 169,
-            "# of Terminations": null,
+            "Address": "79 Main Street South",
+            "#_of_Units": 169,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ]
 }

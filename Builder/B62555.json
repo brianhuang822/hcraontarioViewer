@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B62555",
+            "Account_Number": "B62555",
             "Umbrella": "Freed Developments",
-            "Umbrella ID": "11769855",
-            "VB_NAME": "Adelaide Duncan Developments Ltd.",
+            "Umbrella_ID": "11769855",
+            "VB_Name": "Adelaide Duncan Developments Ltd.",
             "OPERATINGNAME": "Adelaide Duncan Developments Ltd.",
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2023-09-29",
+            "HCRA_INITIALLICENSEDATE": "2023-09-29 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-29 13:39:12.000 +0000",
-            "Expiry Date": "2024-09-30",
+            "HCRA_LICENSERENEWEDON": "2026-08-28T20:34:42.000Z",
+            "Expiry_Date": "2027-09-30 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1500, 552 Wellington Street West",
             "TELEPHONE": "416-781-5699",
@@ -18,7 +18,7 @@
             "WEBSITEURL": null,
             "EMAIL": "teena@freeddevelopments.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -382,6 +382,18 @@
             "MEMBERLICENCESTATUS": "Expired"
         }
     ],
-    "builderCondoProjects": [],
-    "builderConditions": []
+    "builderCondoProjects": [
+        {
+            "Condo_Project_Name": "Freed Hotel + Residence",
+            "Project_Status": "In Progress",
+            "Location": "TORONTO",
+            "Address": "240 Adelaide Street West",
+            "#_of_Units": 415,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        }
+    ],
+    "builderConditions": [],
+    "builderNOPs": []
 }

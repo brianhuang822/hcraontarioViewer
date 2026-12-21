@@ -1,39 +1,47 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Fathi Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": 99481.01,
-            "OUTSTANDINGAMTTAB": 99481.01,
-            "BREACH": 0,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 4,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Fathi Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": 99481.01,
+            "OutstandingAmtTab": 99481.01,
+            "Breach": 0,
+            "LowRise": null,
+            "ChargeableConciliation": 4,
+            "TotalUnits": "90",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "152149.30",
             "ADDRESS": "4711 Yonge St., 10th Flr.",
             "TELEPHONE": "905/805-8883",
             "FAX": null,
             "WEBSITEURL": " ",
             "EMAIL": "gord@sc.email",
-            "SUMM_FREEHOLD": 4,
+            "SUMM_FREEHOLD": 9,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 4,
-            "SUMM_CC": 1,
+            "SUMM_TOTAL": 9,
+            "SUMM_CC": 4,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_MAJOR": 1,
+            "SUMM_MAJOR_AMT": 152149.3,
+            "SUMM_TOTAL_CLAIMS": 152149.3
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Superior Construction - Luxury Homes Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B35901",
-            "MEMBERLICENCESTATUS": "Refused"
+            "MemberName": "Superior Construction - Luxury Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B35901",
+            "MemberLicenceStatus": "Refused",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "Superior Construction - Luxury Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B35901",
+            "MemberLicenceStatus": "Refused",
+            "RegulatoryAction": "LICENSE REFUSED"
         }
     ],
     "umbrellaProperties": [

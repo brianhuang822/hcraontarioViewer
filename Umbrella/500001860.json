@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Diamond Kilmer",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 223,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Diamond Kilmer",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "0225",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "40 King Street West",
             "TELEPHONE": "647-296-6670",
             "FAX": "416-635-7697",
             "WEBSITEURL": "https://diamondkilmer.ca",
             "EMAIL": "rpavri@kilmergroup.com",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 223,
-            "SUMM_TOTAL": 223,
+            "SUMM_CONDO": 225,
+            "SUMM_TOTAL": 225,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,22 +30,25 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "DK Broadview Inc.",
-            "MEMBEROPERATINGNAME": "DK Broadview Inc.",
-            "MEMBERVBNUM": "B61708",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "DK Broadview Inc.",
+            "MemberOperatingName": "DK Broadview Inc.",
+            "MemberVBNum": "B61708",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "DK St. Clair Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47458",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "DK St. Clair Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47458",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "DK Victoria Park Inc.",
-            "MEMBEROPERATINGNAME": "DK Victoria Park Inc.",
-            "MEMBERVBNUM": "B60797",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "DK Victoria Park Inc.",
+            "MemberOperatingName": "DK Victoria Park Inc.",
+            "MemberVBNum": "B60797",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -74,26 +77,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Birchley Park (Block 1)",
-            "Account Number": "B60797",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Birchley Park (Block 1)",
+            "Account_Number": "B60797",
+            "Project_Status": "Cancelled",
             "Location": "TORONTO",
-            "Address": " 411 Victoria Park Avenue ",
-            "# of Units": 375,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Address": "411 Victoria Park Avenue",
+            "#_of_Units": 375,
+            "#_of_Terminations": 77,
+            "HCRA_CANCELLATIONREASON": "Sales threshold not met",
+            "Last_Status_Update": "2025-04-16 00:00:00"
         },
         {
-            "Condo Project Name": "Reunion Crossing",
-            "Account Number": "B47458",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Reunion Crossing",
+            "Account_Number": "B47458",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 1808 St. Clair Ave. W ",
-            "# of Units": 229,
-            "# of Terminations": null,
+            "Address": "1808 St. Clair Ave. W",
+            "#_of_Units": 229,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2023-10-04"
+            "Last_Status_Update": "2023-10-04 00:00:00"
         }
     ]
 }

@@ -1,17 +1,17 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Nirvana Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 15,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Nirvana Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "114",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "5 Brisdale Dr., Unit 201",
             "TELEPHONE": "416/456-2021",
             "FAX": null,
@@ -30,22 +30,25 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Nirvana Homes Peterborough Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B44581",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Nirvana Homes Peterborough Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B44581",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Rubal Kundra",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47815",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Rubal Kundra",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47815",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "The Brealey Homes Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46611",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "The Brealey Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46611",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -118,15 +121,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "The Brealey Homes",
-            "Account Number": "B46611",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Brealey Homes",
+            "Account_Number": "B46611",
+            "Project_Status": "In Progress",
             "Location": "PETERBOROUGH",
             "Address": " 540 Brealey Drive ",
-            "# of Units": 14,
-            "# of Terminations": null,
+            "#_of_Units": 14,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ]
 }

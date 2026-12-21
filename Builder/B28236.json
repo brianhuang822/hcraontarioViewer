@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B28236",
+            "Account_Number": "B28236",
             "Umbrella": "Sperry Contracting",
-            "Umbrella ID": "12539774",
-            "VB_NAME": "Sperry Contracting Limited",
+            "Umbrella_ID": "12539774",
+            "VB_Name": "Sperry Contracting Limited",
             "OPERATINGNAME": null,
             "CITY": "Ennismore",
-            "HCRA_INITIALLICENSEDATE": "1999-07-08",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-06 13:07:55.000 +0000",
-            "Expiry Date": "2024-07-09",
+            "HCRA_INITIALLICENSEDATE": "1999-07-08 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2025-07-09T05:00:23.000Z",
+            "Expiry_Date": "2025-07-09 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1432 Eastview Drive",
             "TELEPHONE": "705-292-6060",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "sperrycon@nexicom.net",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
+            "SUMM_FREEHOLD": 3,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_TOTAL": 3,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -71,5 +71,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

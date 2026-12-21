@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Matrix Development Group",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 0,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Matrix Development Group",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "0108",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "101 Duncan Mill Road",
             "TELEPHONE": "416-449-4949",
             "FAX": null,
             "WEBSITEURL": " ",
             "EMAIL": "max@matrixdevelopment.ca",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 108,
+            "SUMM_TOTAL": 108,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,53 +30,57 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Metro Build Corp.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48827",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Metro Build Corp.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48827",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "40-44-48 Hendon Inc., in its capacity as general partner of and on behalf of 40-44-48 Hendon Avenue Limited Partnership",
-            "MEMBEROPERATINGNAME": "40-44-48 Hendon Inc., in its capacity as general partner of and on behalf of 40-44-48 Hendon Avenue Limited Partnership",
-            "MEMBERVBNUM": "B61688",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Main 415 Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B49005",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Bayly 101 Inc. as general partner for and on behalf of Bayly 101 LP",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B62375",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "40-44-48 Hendon Inc., in its capacity as general partner of and on behalf of 40-44-48 Hendon Avenue Limited Partnership",
+            "MemberOperatingName": "40-44-48 Hendon Inc., in its capacity as general partner of and on behalf of 40-44-48 Hendon Avenue Limited Partnership",
+            "MemberVBNum": "B61688",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Main 415 Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B49005",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Bayly 101 Inc. as general partner for and on behalf of Bayly 101 LP",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B62375",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Parkhaus Urban Towns",
-            "Account Number": "B61688",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Parkhaus Urban Towns",
+            "Account_Number": "B61688",
+            "Project_Status": "Cancelled",
             "Location": "TORONTO",
             "Address": " 40 Hendon Avenue ",
-            "# of Units": 30,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "#_of_Units": 30,
+            "#_of_Terminations": 11,
+            "HCRA_CANCELLATIONREASON": "Sales threshold not met",
+            "Last_Status_Update": "2024-09-06 00:00:00"
         },
         {
-            "Condo Project Name": "Westgate Condos",
-            "Account Number": "B49005",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Westgate Condos",
+            "Account_Number": "B49005",
+            "Project_Status": "Completed",
             "Location": "HAMILTON",
-            "Address": " 415 Main St. West ",
-            "# of Units": 108,
-            "# of Terminations": null,
+            "Address": "415 Main St. West",
+            "#_of_Units": 108,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2024-08-09 00:00:00"
         }
     ]
 }

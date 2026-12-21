@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60177",
+            "Account_Number": "B60177",
             "Umbrella": "Slate Asset Management",
-            "Umbrella ID": "500000272",
-            "VB_NAME": "1 Delisle Ave GP Inc. in its capacity as general partner of and on behalf of 1 Delisle Ave L.P.",
-            "OPERATINGNAME": "1 Delisle Ave GP Inc. in its capacity as general partner of and on behalf of 1 Delisle Ave L.P.",
+            "Umbrella_ID": "500000272",
+            "VB_Name": "1 Delisle Ave GP Inc. in its capacity as general partner of and on behalf of 1 Delisle Ave L.P.",
+            "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2021-05-13",
+            "HCRA_INITIALLICENSEDATE": "2021-05-13 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-19 18:49:58.000 +0000",
-            "Expiry Date": "2024-05-14",
+            "HCRA_LICENSERENEWEDON": "2026-07-29T19:43:17.000Z",
+            "Expiry_Date": "2027-05-14 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "121 King Street West",
             "TELEPHONE": "416-644-4264",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "http://slateam.com",
             "EMAIL": "info@slateam.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -117,15 +117,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "One Delisle",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "One Delisle",
+            "Project_Status": "In Progress",
             "Location": "TORONTO",
-            "Address": " 1 Delisle Ave ",
-            "# of Units": 371,
-            "# of Terminations": null,
+            "Address": "1 Delisle Ave",
+            "#_of_Units": 371,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

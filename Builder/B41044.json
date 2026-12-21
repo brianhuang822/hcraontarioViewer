@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B41044",
+            "Account_Number": "B41044",
             "Umbrella": "Yeotowns Fusioncorp",
-            "Umbrella ID": "500000530",
-            "VB_NAME": "Fusioncorp Developments Inc.",
+            "Umbrella_ID": "500000530",
+            "VB_Name": "Fusioncorp Developments Inc.",
             "OPERATINGNAME": null,
             "CITY": "North York",
-            "HCRA_INITIALLICENSEDATE": "2011-04-25",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-09 15:35:50.000 +0000",
-            "Expiry Date": "2024-04-26",
-            "RENL_IN_PROCESS_FLAG": "N",
+            "HCRA_INITIALLICENSEDATE": "2011-04-25 00:00:00",
+            "LICENCE_STATUS": "Licensed - NOP Under Appeal",
+            "HCRA_LICENSERENEWEDON": "2025-05-06T14:37:42.000Z",
+            "Expiry_Date": "2025-04-26 00:00:00",
+            "RENL_IN_PROCESS_FLAG": "Y",
             "ADDRESS": "271 Ridley Boulevard",
             "TELEPHONE": "416-917-0242",
             "FAX": "416-628-3187",
             "WEBSITEURL": "www.fusioncorp.ca",
             "EMAIL": "nick@fusioncorp.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": 14,
+            "SUMM_CONDO": 101,
+            "SUMM_TOTAL": 115,
+            "SUMM_CC": 2,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 100000,
+            "SUMM_MAJOR": 2,
+            "SUMM_MAJOR_AMT": 36063.37,
+            "SUMM_TOTAL_CLAIMS": 136063.37
         }
     ],
     "builderPDOs": [
@@ -90,5 +90,33 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": [
+        {
+            "NOP_ID": "250",
+            "LICENCE_NUMBER": "B41044",
+            "VB_IN_COMPLIANCE": "false",
+            "LICENCE_ACTION": "NOP Not to Renew - Under Appeal",
+            "STATUS_REASON": "Licensed",
+            "LICENSE_STATUS_DISPLAY_OBD": "Licensed - NOP Under Appeal",
+            "LICENSE_STATUS_SEQ": "2",
+            "LIC_ACTN_RNK": "1",
+            "DUE_DATE": "2026-10-20T00:00:00.000Z",
+            "COMPLETED_BY": null,
+            "CREATED_ON_DATE": "2026-12-04T00:00:00.000Z",
+            "SHOW_ON_OBD_FLAG": "true",
+            "LIC_JOIN_FLAG": "true",
+            "DATE_ISSUED": "2026-10-20T00:00:00.000Z",
+            "PROFILE_BANNER": "PROPOSED LICENSE REFUSAL - UNDER APPEAL",
+            "CUSTOMER_VALUE": "Fusioncorp Developments Inc.",
+            "OBD_HEADER_VALUE": "NOTICE TO REFUSE",
+            "ACTION_VALUE": "NOP Not to Renew - Under Appeal",
+            "DOCUMENT_NAME": "Notice of Proposal to Refuse to Renew",
+            "SHAREPOINT_URL": "https://hcraontario.sharepoint.com/:b:/s/CRMProdPublic/IQDcCiO0A15gTrFUc03tBI5vAREBbt0W_sx1XvLF1lvfocM",
+            "SYS_CREATION_USERID": "sqladminuser",
+            "SYS_CREATION_TS": "2026-12-20T05:05:46.527Z",
+            "SYS_LAST_MODIFIED_USERID": "sqladminuser",
+            "SYS_LAST_MODIFIED_TS": "2026-12-20T05:05:46.527Z"
+        }
+    ]
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B11821",
+            "Account_Number": "B11821",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Angros Enterprises Limited",
+            "Umbrella_ID": null,
+            "VB_Name": "Angros Enterprises Limited",
             "OPERATINGNAME": null,
             "CITY": "Stoney Creek",
-            "HCRA_INITIALLICENSEDATE": "1985-11-29",
+            "HCRA_INITIALLICENSEDATE": "1985-11-29 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2024-01-09 21:09:38.000 +0000",
-            "Expiry Date": "2025-01-30",
+            "HCRA_LICENSERENEWEDON": "2026-03-05T20:31:31.000Z",
+            "Expiry_Date": "2027-01-30 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "32 Liuna Court",
             "TELEPHONE": "905-902-2785",
@@ -18,12 +18,12 @@
             "WEBSITEURL": null,
             "EMAIL": "victor.fontana@icloud.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 30,
-            "SUMM_CONDO": 1,
-            "SUMM_TOTAL": 31,
+            "SUMM_FREEHOLD": 31,
+            "SUMM_CONDO": 14,
+            "SUMM_TOTAL": 45,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -72,15 +72,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Luxe Condominium Residences",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Luxe Condominium Residences",
+            "Project_Status": "Completed",
             "Location": "HAMILTON",
-            "Address": " 120 Spring Valley Cres. ",
-            "# of Units": 48,
-            "# of Terminations": null,
+            "Address": "120 SpringValley Cres.",
+            "#_of_Units": 48,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2024-04-09 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

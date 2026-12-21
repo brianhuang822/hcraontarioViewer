@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Stinson Builders",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 54,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Stinson Builders",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "430",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "360 County Road 3",
             "TELEPHONE": "613-962-6626",
             "FAX": "613-962-0902",
             "WEBSITEURL": "www.stinsonbuilders.com",
             "EMAIL": "paul@stinsonbuilders.com",
-            "SUMM_FREEHOLD": 54,
+            "SUMM_FREEHOLD": 43,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 54,
+            "SUMM_TOTAL": 43,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Paul A. Stinson Builder Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B3253",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Paul A. Stinson Builder Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B3253",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Stinson Builders Ltd.",
-            "MEMBEROPERATINGNAME": "Stinson Builders Ltd.",
-            "MEMBERVBNUM": "B36700",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Stinson Builders Ltd.",
+            "MemberOperatingName": "Stinson Builders Ltd.",
+            "MemberVBNum": "B36700",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -244,15 +246,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "PAUL STINSON",
-            "Account Number": "B3253",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "PAUL STINSON",
+            "Account_Number": "B3253",
+            "Project_Status": "Completed",
             "Location": "BELLEVILLE",
             "Address": "15-53 Progress Avenue",
-            "# of Units": 20,
-            "# of Terminations": null,
+            "#_of_Units": 20,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1988-12-14"
+            "Last_Status_Update": "1988-12-14 00:00:00"
         }
     ]
 }

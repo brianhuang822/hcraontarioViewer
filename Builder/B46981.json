@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46981",
+            "Account_Number": "B46981",
             "Umbrella": "Lanterra Developments",
-            "Umbrella ID": "12380291",
-            "VB_NAME": "Lanterra Scollard Developments Limited",
+            "Umbrella_ID": "12380291",
+            "VB_Name": "Lanterra Scollard Developments Limited",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2018-06-19",
+            "HCRA_INITIALLICENSEDATE": "2018-06-19 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-08-18 15:55:30.000 +0000",
-            "Expiry Date": "2024-06-20",
+            "HCRA_LICENSERENEWEDON": "2026-09-10T16:36:23.000Z",
+            "Expiry_Date": "2027-06-20 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "2811 Dufferin Street",
             "TELEPHONE": "416-635-7424",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "https://lanterradevelopments.com/",
             "EMAIL": "mdebrincat@lanterradev.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 81,
+            "SUMM_TOTAL": 81,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -319,15 +319,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "50 Scollard",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "50 Scollard",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 50 Scollard St. ",
-            "# of Units": 148,
-            "# of Terminations": null,
+            "Address": "50 Scollard St.",
+            "#_of_Units": 129,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2026-09-14 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

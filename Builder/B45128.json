@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B45128",
+            "Account_Number": "B45128",
             "Umbrella": "Doyle Homes",
-            "Umbrella ID": "12540187",
-            "VB_NAME": "2476342 Ontario Inc.",
+            "Umbrella_ID": "12540187",
+            "VB_Name": "2476342 Ontario Inc.",
             "OPERATINGNAME": null,
             "CITY": "Stittsville",
-            "HCRA_INITIALLICENSEDATE": "2016-03-24",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-03-27 16:22:28.000 +0000",
-            "Expiry Date": "2024-03-22",
+            "HCRA_INITIALLICENSEDATE": "2016-03-24 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2024-03-22T05:00:15.000Z",
+            "Expiry_Date": "2024-03-22 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "194 Hartsmere Drive",
             "TELEPHONE": "613-818-3032",
             "FAX": "613-831-7925",
             "WEBSITEURL": "www.riverfrontestates.ca",
             "EMAIL": "trevor@doylehomes.ca",
-            "ACCOUNTNUMBER": "B45128",
-            "Total Outstanding Amount": 7017,
-            "TAB": 7017,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 223,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": 230,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 223,
+            "SUMM_TOTAL": 230,
             "SUMM_CC": 6,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 1541.65,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 1541.65
         }
     ],
     "builderPDOs": [
@@ -102,5 +102,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

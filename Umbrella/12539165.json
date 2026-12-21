@@ -1,63 +1,68 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Dundee Kilmer Developments",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 1382,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Dundee Kilmer Developments",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "01568",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "1088.43",
             "ADDRESS": "30 Adelaide Street East",
             "TELEPHONE": "416-365-5993",
             "FAX": "416-365-6565",
             "WEBSITEURL": " ",
             "EMAIL": "info@dream.ca",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 1382,
-            "SUMM_TOTAL": 1382,
+            "SUMM_CONDO": 1568,
+            "SUMM_TOTAL": 1568,
             "SUMM_CC": 1,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 1088.43,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 1088.43
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "DK B10 Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48226",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Canary Block 11 Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B42072",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Canary Block 12 Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46429",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Canary Block 4 Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B42074",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Canary Block 11 Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B42072",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Canary Block 16 Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B45935",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Canary Block 4 Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B42074",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "DK B10 Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48226",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Canary Block 16 Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B45935",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Canary Block 12 Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46429",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -218,59 +223,59 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Canary Commons Condominiums",
-            "Account Number": "B46429",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Canary House Condominiums",
+            "Account_Number": "B48226",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 475 Front St E/180 Mill St./35 Rolling Mills Rd ",
-            "# of Units": 399,
-            "# of Terminations": null,
+            "Address": "425 Front St. E.",
+            "#_of_Units": 206,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-06-16"
+            "Last_Status_Update": "2024-12-18 00:00:00"
         },
         {
-            "Condo Project Name": "Canary Block Condominiums",
-            "Account Number": "B45935",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Canary Commons Condominiums",
+            "Account_Number": "B46429",
+            "Project_Status": "Completed",
+            "Location": "TORONTO",
+            "Address": "35 Rolling Mills Rd",
+            "#_of_Units": 399,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2022-06-16 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Canary Block Condominiums",
+            "Account_Number": "B45935",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": " 60 Tannery Rd. ",
-            "# of Units": 187,
-            "# of Terminations": null,
+            "#_of_Units": 187,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-07-10"
+            "Last_Status_Update": "2020-07-10 00:00:00"
         },
         {
-            "Condo Project Name": "Canary District",
-            "Account Number": "B42072",
-            "Project Status": "Completed",
-            "Location": "TORONTO",
-            "Address": "455 Front Street East",
-            "# of Units": 367,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-10-28"
-        },
-        {
-            "Condo Project Name": "Canary Park",
-            "Account Number": "B42074",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Canary Park",
+            "Account_Number": "B42074",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": " 120 Bayview Avenue ",
-            "# of Units": 439,
-            "# of Terminations": null,
+            "#_of_Units": 439,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-10-28"
+            "Last_Status_Update": "2016-10-28 00:00:00"
         },
         {
-            "Condo Project Name": "Canary House Condominiums",
-            "Account Number": "B48226",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Canary District",
+            "Account_Number": "B42072",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 409 Front St. E. And Cooperage St. ",
-            "# of Units": 206,
-            "# of Terminations": null,
+            "Address": "455 Front Street East",
+            "#_of_Units": 367,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2016-10-28 00:00:00"
         }
     ]
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47837",
+            "Account_Number": "B47837",
             "Umbrella": "Sorbara Group of Companies",
-            "Umbrella ID": "11906283",
-            "VB_NAME": "Collegeway Mississauga Holdings Limited",
+            "Umbrella_ID": "11906283",
+            "VB_Name": "Collegeway Mississauga Holdings Limited",
             "OPERATINGNAME": null,
             "CITY": "Vaughan",
-            "HCRA_INITIALLICENSEDATE": "2019-09-16",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-08-30 20:56:42.000 +0000",
-            "Expiry Date": "2024-09-17",
+            "HCRA_INITIALLICENSEDATE": "2019-09-16 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2026-09-17T05:00:31.000Z",
+            "Expiry_Date": "2026-09-17 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "3700 Steeles Avenue West",
             "TELEPHONE": "905-850-6154",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.sorbara.com",
             "EMAIL": "mshaw@sorbara.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 188,
-            "SUMM_TOTAL": 188,
+            "SUMM_CONDO": 384,
+            "SUMM_TOTAL": 384,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -465,25 +465,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Way Urban Towns in Erin Mills",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Way Urban Towns in Erin Mills",
+            "Project_Status": "Completed",
             "Location": "MISSISSAUGA",
-            "Address": " 3355 Collegeway ",
-            "# of Units": 196,
-            "# of Terminations": null,
+            "Address": "3355 Collegeway",
+            "#_of_Units": 196,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2024-09-04 00:00:00"
         },
         {
-            "Condo Project Name": "The Way Urban Towns in Erin Mills",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Way Urban Towns in Erin Mills",
+            "Project_Status": "Completed",
             "Location": "MISSISSAUGA",
-            "Address": " 3355 Collegeway ",
-            "# of Units": 188,
-            "# of Terminations": null,
+            "Address": "3355 The Collegeway",
+            "#_of_Units": 188,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2024-02-01 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

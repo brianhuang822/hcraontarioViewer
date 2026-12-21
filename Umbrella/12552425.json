@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Horizons Group",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 3,
-            "TOTALUNITS": 406,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Horizons Group",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 3,
+            "TotalUnits": "0669",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "4510 Rhodes Drive",
             "TELEPHONE": "226-722-8328",
             "FAX": null,
             "WEBSITEURL": "www.horizonsgroup.ca",
             "EMAIL": "info@horizonsgroup.ca",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 406,
-            "SUMM_TOTAL": 406,
+            "SUMM_CONDO": 669,
+            "SUMM_TOTAL": 669,
             "SUMM_CC": 3,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,28 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Blockwood Construction Co. Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B26766",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Laurier Horizons Inc.",
+            "MemberOperatingName": "Laurier Horizons Inc.",
+            "MemberVBNum": "B60223",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Eastside Horizons Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47307",
-            "MEMBERLICENCESTATUS": "Expired"
-        },
-        {
-            "MEMBERNAME": "Laurier Horizons Inc.",
-            "MEMBEROPERATINGNAME": "Laurier Horizons Inc.",
-            "MEMBERVBNUM": "B60223",
-            "MEMBERLICENCESTATUS": "Licensed"
-        },
-        {
-            "MEMBERNAME": "LaSalle Horizons Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48514",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Eastside Horizons Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47307",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -168,92 +158,103 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Laurier Horizons",
-            "Account Number": "B60223",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Laurier Horizons - Building D",
+            "Account_Number": "B60223",
+            "Project_Status": "Completed",
             "Location": "WINDSOR",
-            "Address": " 4300 Laurier Parkway, LaSalle ",
-            "# of Units": 116,
-            "# of Terminations": null,
+            "Address": "4400 Laurier Parkway, LaSalle",
+            "#_of_Units": 124,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2026-10-15 00:00:00"
         },
         {
-            "Condo Project Name": "LASALLE HORIZONS",
-            "Account Number": "B48514",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Laurier Horizons - Condo Townhomes",
+            "Account_Number": "B60223",
+            "Project_Status": "Completed",
             "Location": "LASALLE",
-            "Address": " 1900 6th Concession Rd. ",
-            "# of Units": 80,
-            "# of Terminations": null,
+            "Address": "4300 /4400 Laurier Parkway",
+            "#_of_Units": 20,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2023-06-27"
+            "Last_Status_Update": "2025-11-19 00:00:00"
         },
         {
-            "Condo Project Name": "Eastside Horizons",
-            "Account Number": "B47307",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Forest Glade Horizons",
+            "Account_Number": "B60223",
+            "Project_Status": "Completed",
+            "Location": "WINDSOR",
+            "Address": "3340/3370 Stella Crescent",
+            "#_of_Units": 100,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2024-09-13 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Laurier Horizons",
+            "Account_Number": "B60223",
+            "Project_Status": "Completed",
+            "Location": "LASALLE",
+            "Address": "7337 Meo Boulevard",
+            "#_of_Units": 60,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2024-08-22 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Laurier Horizons",
+            "Account_Number": "B60223",
+            "Project_Status": "Completed",
+            "Location": "LASALLE",
+            "Address": "7333 Meo Boulevard",
+            "#_of_Units": 60,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2024-04-11 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Forest Glade Horizons",
+            "Account_Number": "B60223",
+            "Project_Status": "Completed",
+            "Location": "WINDSOR",
+            "Address": "3320 Stella Crescent",
+            "#_of_Units": 99,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2024-01-17 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Eastside Horizons",
+            "Account_Number": "B47307",
+            "Project_Status": "Completed",
             "Location": "WINDSOR",
             "Address": " 1489 Banwell Road ",
-            "# of Units": 60,
-            "# of Terminations": null,
+            "#_of_Units": 60,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-07-21"
+            "Last_Status_Update": "2021-07-21 00:00:00"
         },
         {
-            "Condo Project Name": "Eastside Horizons",
-            "Account Number": "B47307",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Eastside Horizons",
+            "Account_Number": "B47307",
+            "Project_Status": "Completed",
             "Location": "WINDSOR",
             "Address": " 1611 Banwell Road ",
-            "# of Units": 60,
-            "# of Terminations": null,
+            "#_of_Units": 60,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-12-22"
+            "Last_Status_Update": "2020-12-22 00:00:00"
         },
         {
-            "Condo Project Name": "Eastside Horizons",
-            "Account Number": "B47307",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Eastside Horizons",
+            "Account_Number": "B47307",
+            "Project_Status": "Completed",
             "Location": "WINDSOR",
             "Address": " 1675 Banwell Road ",
-            "# of Units": 60,
-            "# of Terminations": null,
+            "#_of_Units": 60,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-09-01"
-        },
-        {
-            "Condo Project Name": "Forest Glade Horizons",
-            "Account Number": "B60223",
-            "Project Status": "In Progress",
-            "Location": "WINDSOR",
-            "Address": " 3370 Stella Crescent ",
-            "# of Units": 100,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
-        },
-        {
-            "Condo Project Name": "Laurier Horizons",
-            "Account Number": "B60223",
-            "Project Status": "In Progress",
-            "Location": "LASALLE",
-            "Address": " 7333- 7337 Meo Boulevard ",
-            "# of Units": 120,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
-        },
-        {
-            "Condo Project Name": "Forest Glade Horizons",
-            "Account Number": "B60223",
-            "Project Status": "In Progress",
-            "Location": "WINDSOR",
-            "Address": " 3320 Stella Crescent ",
-            "# of Units": 99,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2020-09-01 00:00:00"
         }
     ]
 }

@@ -1,30 +1,30 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B28375",
-            "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "1332741 Ontario Inc.",
+            "Account_Number": "B28375",
+            "Umbrella": "Patten Homes 2000",
+            "Umbrella_ID": "500003213",
+            "VB_Name": "1332741 Ontario Inc.",
             "OPERATINGNAME": "Patten Homes 2000",
             "CITY": "Ashton",
-            "HCRA_INITIALLICENSEDATE": "1999-07-27",
+            "HCRA_INITIALLICENSEDATE": "1999-07-27 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2022-08-17 14:26:23.000 +0000",
-            "Expiry Date": "2023-07-28",
-            "RENL_IN_PROCESS_FLAG": "Y",
+            "HCRA_LICENSERENEWEDON": "2026-11-02T20:17:40.000Z",
+            "Expiry_Date": "2027-07-28 00:00:00",
+            "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "9094 Cavanagh Road",
             "TELEPHONE": "613-880-3443",
             "FAX": "613-831-9905",
             "WEBSITEURL": "www.pattenhomes2000.com",
             "EMAIL": "kelly@thomascavanagh.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 298,
+            "SUMM_FREEHOLD": 415,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 298,
-            "SUMM_CC": 4,
+            "SUMM_TOTAL": 415,
+            "SUMM_CC": 7,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -70,6 +70,45 @@
             "MEMBERLICENCESTATUS": null
         }
     ],
-    "builderCondoProjects": [],
-    "builderConditions": []
+    "builderCondoProjects": [
+        {
+            "Condo_Project_Name": "Taber Street",
+            "Project_Status": "Pending",
+            "Location": "CARLETON PLACE",
+            "Address": "   ",
+            "#_of_Units": 7,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        }
+    ],
+    "builderConditions": [],
+    "builderNOPs": [
+        {
+            "NOP_ID": "55",
+            "LICENCE_NUMBER": "B28375",
+            "VB_IN_COMPLIANCE": "false",
+            "LICENCE_ACTION": "Disciplinary Action issued",
+            "STATUS_REASON": "Licensed",
+            "LICENSE_STATUS_DISPLAY_OBD": "Licensed",
+            "LICENSE_STATUS_SEQ": "3",
+            "LIC_ACTN_RNK": "1",
+            "DUE_DATE": "2024-11-20T00:00:00.000Z",
+            "COMPLETED_BY": null,
+            "CREATED_ON_DATE": "2024-10-11T00:00:00.000Z",
+            "SHOW_ON_OBD_FLAG": "true",
+            "LIC_JOIN_FLAG": "true",
+            "DATE_ISSUED": "2022-11-20T00:00:00.000Z",
+            "PROFILE_BANNER": null,
+            "CUSTOMER_VALUE": "1332741 Ontario Inc.",
+            "OBD_HEADER_VALUE": "DECISIONS",
+            "ACTION_VALUE": "Disciplinary Action issued",
+            "DOCUMENT_NAME": "Decision Reasons",
+            "SHAREPOINT_URL": "https://hcraontario.sharepoint.com/:b:/s/CRMProdPublic/IQBIF89EnQZxSazq5RcCGjNmAQ0Y2LWYv2qWWszHYityTIY",
+            "SYS_CREATION_USERID": "sqladminuser",
+            "SYS_CREATION_TS": "2026-12-20T05:05:46.527Z",
+            "SYS_LAST_MODIFIED_USERID": "sqladminuser",
+            "SYS_LAST_MODIFIED_TS": "2026-12-20T05:05:46.527Z"
+        }
+    ]
 }

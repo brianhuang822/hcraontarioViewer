@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B42203",
+            "Account_Number": "B42203",
             "Umbrella": "Richcraft Homes",
-            "Umbrella ID": "11792406",
-            "VB_NAME": "255 Bay Inc.",
+            "Umbrella_ID": "11792406",
+            "VB_Name": "255 Bay Inc.",
             "OPERATINGNAME": null,
             "CITY": "Ottawa",
-            "HCRA_INITIALLICENSEDATE": "2012-10-16",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-08-22 12:39:54.000 +0000",
-            "Expiry Date": "2023-02-09",
-            "RENL_IN_PROCESS_FLAG": "Y",
+            "HCRA_INITIALLICENSEDATE": "2012-10-16 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2026-08-19T05:05:18.000Z",
+            "Expiry_Date": "2024-02-09 00:00:00",
+            "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "2280 St. Laurent Boulevard",
             "TELEPHONE": "613-739-7111",
             "FAX": "613-739-7102",
             "WEBSITEURL": "www.richcraft.com",
             "EMAIL": "natalies@richcraft.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 246,
-            "SUMM_TOTAL": 246,
+            "SUMM_CONDO": 247,
+            "SUMM_TOTAL": 247,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -252,15 +252,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Bowery",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Bowery",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": "255 Bay St.",
-            "# of Units": 248,
-            "# of Terminations": null,
+            "#_of_Units": 248,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-05-23"
+            "Last_Status_Update": "2017-05-23 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B62181",
+            "Account_Number": "B62181",
             "Umbrella": "Devron Developments",
-            "Umbrella ID": "12535446",
-            "VB_NAME": "Devgreat Inc.",
+            "Umbrella_ID": "12535446",
+            "VB_Name": "Devgreat Inc.",
             "OPERATINGNAME": "Devgreat Inc.",
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2023-05-11",
+            "HCRA_INITIALLICENSEDATE": "2023-05-11 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-11 17:24:40.000 +0000",
-            "Expiry Date": "2024-05-12",
+            "HCRA_LICENSERENEWEDON": "2026-03-16T13:46:29.000Z",
+            "Expiry_Date": "2027-05-12 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "31 Scarsdale Road",
             "TELEPHONE": "416-471-3706",
@@ -18,7 +18,7 @@
             "WEBSITEURL": null,
             "EMAIL": "ssafapour@devron.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -139,15 +139,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "101 Spadina",
-            "Project Status": null,
+            "Condo_Project_Name": "101 Spadina",
+            "Project_Status": "In Progress",
             "Location": "TORONTO",
-            "Address": " 101 Spadina Ave ",
-            "# of Units": 397,
-            "# of Terminations": null,
+            "Address": "101 Spadina Ave",
+            "#_of_Units": 397,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

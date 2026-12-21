@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60742",
+            "Account_Number": "B60742",
             "Umbrella": "CAPPA Group",
-            "Umbrella ID": "12545766",
-            "VB_NAME": "Juniper Build (Blue King) Ltd.",
+            "Umbrella_ID": "12545766",
+            "VB_Name": "Juniper Build (Blue King) Ltd.",
             "OPERATINGNAME": "Juniper Build (Blue King) Ltd.",
             "CITY": "Markham",
-            "HCRA_INITIALLICENSEDATE": "2022-02-20",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-03-17 17:33:59.000 +0000",
-            "Expiry Date": "2024-02-21",
+            "HCRA_INITIALLICENSEDATE": "2022-02-20 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2025-02-21T06:00:12.000Z",
+            "Expiry_Date": "2025-02-21 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
-            "ADDRESS": "200 Town Center Blvd",
-            "TELEPHONE": "905-470-8720",
+            "ADDRESS": "7800 Kennedy Road",
+            "TELEPHONE": "905-470-8677",
             "FAX": null,
             "WEBSITEURL": null,
-            "EMAIL": "junec@juniper-build.ca",
+            "EMAIL": "junec@juniper-group.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": null,
-            "SUMM_CONDO": null,
-            "SUMM_TOTAL": null,
-            "SUMM_CC": null,
-            "SUMM_MINOR": null,
-            "SUMM_MINOR_AMT": null,
-            "SUMM_MAJOR": null,
-            "SUMM_MAJOR_AMT": null,
-            "SUMM_TOTAL_CLAIMS": null
+            "SUMM_FREEHOLD": 1,
+            "SUMM_CONDO": 0,
+            "SUMM_TOTAL": 1,
+            "SUMM_CC": 0,
+            "SUMM_MINOR": 0,
+            "SUMM_MINOR_AMT": 0,
+            "SUMM_MAJOR": 0,
+            "SUMM_MAJOR_AMT": 0,
+            "SUMM_TOTAL_CLAIMS": 0
         }
     ],
     "builderPDOs": [
@@ -130,5 +130,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

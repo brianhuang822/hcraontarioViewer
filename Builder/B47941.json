@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47941",
+            "Account_Number": "B47941",
             "Umbrella": "Cachet Estate Homes",
-            "Umbrella ID": "9947",
-            "VB_NAME": "Cachet Homes (Mount Hope) Inc.",
+            "Umbrella_ID": "9947",
+            "VB_Name": "Cachet Homes (Mount Hope) Inc.",
             "OPERATINGNAME": null,
             "CITY": "Mississauga",
-            "HCRA_INITIALLICENSEDATE": "2019-10-07",
+            "HCRA_INITIALLICENSEDATE": "2019-10-07 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-18 15:43:04.000 +0000",
-            "Expiry Date": "2024-10-08",
+            "HCRA_LICENSERENEWEDON": "2026-08-17T13:45:52.000Z",
+            "Expiry_Date": "2027-10-08 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "2555 Meadowpine Boulevard",
             "TELEPHONE": "905-764-1983",
             "FAX": null,
             "WEBSITEURL": null,
-            "EMAIL": "marilyn@cachethomes.com",
+            "EMAIL": "finance@cachethomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 349,
-            "SUMM_CONDO": 19,
-            "SUMM_TOTAL": 368,
+            "SUMM_FREEHOLD": 350,
+            "SUMM_CONDO": 142,
+            "SUMM_TOTAL": 492,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -451,25 +451,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Cachet Mount Hope",
-            "Project Status": null,
-            "Location": "HAMILTON",
-            "Address": " 474 Provident Way ",
-            "# of Units": 106,
-            "# of Terminations": null,
+            "Condo_Project_Name": "Mount Hope, by Cachet",
+            "Project_Status": "Completed",
+            "Location": "MOUNT HOPE",
+            "Address": "Freedom Crescent/Provident Way",
+            "#_of_Units": 36,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2023-12-13 00:00:00"
         },
         {
-            "Condo Project Name": "Mount Hope, by Cachet",
-            "Project Status": "In Progress",
-            "Location": "MOUNT HOPE",
-            "Address": " 10 Freedom Crescent ",
-            "# of Units": 36,
-            "# of Terminations": null,
+            "Condo_Project_Name": "Cachet Mount Hope",
+            "Project_Status": "In Progress",
+            "Location": "HAMILTON",
+            "Address": "474 Provident Way",
+            "#_of_Units": 106,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

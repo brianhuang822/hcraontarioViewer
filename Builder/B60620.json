@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60620",
+            "Account_Number": "B60620",
             "Umbrella": "Block Developments",
-            "Umbrella ID": "500001049",
-            "VB_NAME": "Block (Vaughan Road) Developments Limited",
+            "Umbrella_ID": "500001049",
+            "VB_Name": "Block (Vaughan Road) Developments Limited",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2021-12-14",
+            "HCRA_INITIALLICENSEDATE": "2021-12-14 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-11-21 14:50:26.000 +0000",
-            "Expiry Date": "2024-12-15",
+            "HCRA_LICENSERENEWEDON": "2026-10-30T18:52:50.000Z",
+            "Expiry_Date": "2027-12-15 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "79 Wingold Avenue",
             "TELEPHONE": "416-638-4000",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "http://blockdev.com",
             "EMAIL": "alexandra@blockdev.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": null,
-            "SUMM_CONDO": null,
-            "SUMM_TOTAL": null,
-            "SUMM_CC": null,
-            "SUMM_MINOR": null,
-            "SUMM_MINOR_AMT": null,
-            "SUMM_MAJOR": null,
-            "SUMM_MAJOR_AMT": null,
-            "SUMM_TOTAL_CLAIMS": null
+            "SUMM_FREEHOLD": 0,
+            "SUMM_CONDO": 0,
+            "SUMM_TOTAL": 0,
+            "SUMM_CC": 0,
+            "SUMM_MINOR": 0,
+            "SUMM_MINOR_AMT": 0,
+            "SUMM_MAJOR": 0,
+            "SUMM_MAJOR_AMT": 0,
+            "SUMM_TOTAL_CLAIMS": 0
         }
     ],
     "builderPDOs": [
@@ -134,15 +134,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Groove Urban Condominiums",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Groove Urban Condominiums",
+            "Project_Status": "In Progress",
             "Location": "TORONTO",
-            "Address": " 129-141 Vaughan Road ",
-            "# of Units": 152,
-            "# of Terminations": null,
+            "Address": "129-141 Vaughan Road",
+            "#_of_Units": 152,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B62006",
+            "Account_Number": "B62006",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Lennon Developments Corp.",
-            "OPERATINGNAME": "Lennon Developments Corp.",
+            "Umbrella_ID": null,
+            "VB_Name": "Lennon Developments Corp.",
+            "OPERATINGNAME": null,
             "CITY": "Amherstburg",
-            "HCRA_INITIALLICENSEDATE": "2023-03-14",
+            "HCRA_INITIALLICENSEDATE": "2023-03-14 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2024-03-14 04:00:00.000 +0000",
-            "Expiry Date": "2025-03-15",
+            "HCRA_LICENSERENEWEDON": "2026-05-21T13:39:00.000Z",
+            "Expiry_Date": "2027-03-15 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1394 Front Road North",
             "TELEPHONE": "519-990-6226",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "https://lennoncontracting.com/",
             "EMAIL": "lennondevelopments@gmail.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": null,
-            "SUMM_CONDO": null,
-            "SUMM_TOTAL": null,
-            "SUMM_CC": null,
-            "SUMM_MINOR": null,
-            "SUMM_MINOR_AMT": null,
-            "SUMM_MAJOR": null,
-            "SUMM_MAJOR_AMT": null,
-            "SUMM_TOTAL_CLAIMS": null
+            "SUMM_FREEHOLD": 5,
+            "SUMM_CONDO": 0,
+            "SUMM_TOTAL": 5,
+            "SUMM_CC": 0,
+            "SUMM_MINOR": 0,
+            "SUMM_MINOR_AMT": 0,
+            "SUMM_MAJOR": 0,
+            "SUMM_MAJOR_AMT": 0,
+            "SUMM_TOTAL_CLAIMS": 0
         }
     ],
     "builderPDOs": [
@@ -71,5 +71,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

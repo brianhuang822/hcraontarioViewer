@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46022",
+            "Account_Number": "B46022",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "BPR Development Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "BPR Development Inc.",
             "OPERATINGNAME": null,
             "CITY": "Niagara-on-the-Lake",
-            "HCRA_INITIALLICENSEDATE": "2017-04-04",
+            "HCRA_INITIALLICENSEDATE": "2017-04-04 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-03-22 20:36:48.000 +0000",
-            "Expiry Date": "2024-04-05",
+            "HCRA_LICENSERENEWEDON": "2026-02-19T14:01:04.000Z",
+            "Expiry_Date": "2027-04-05 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "187 East West Line",
             "TELEPHONE": "289-439-4719",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "bprdevelopment.ca",
             "EMAIL": "pbartel@bprdevelopment.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 13,
+            "SUMM_FREEHOLD": 15,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 13,
+            "SUMM_TOTAL": 15,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -114,15 +114,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "60 Topham",
-            "Project Status": null,
+            "Condo_Project_Name": "60 Topham",
+            "Project_Status": "Pending",
             "Location": "WELLAND",
             "Address": " 68 Topham Blvd. ",
-            "# of Units": 7,
-            "# of Terminations": null,
+            "#_of_Units": 7,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

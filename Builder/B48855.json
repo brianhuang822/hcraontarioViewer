@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48855",
+            "Account_Number": "B48855",
             "Umbrella": "Canderel",
-            "Umbrella ID": "12380286",
-            "VB_NAME": "625 Sheppard Avenue East GP Inc.",
+            "Umbrella_ID": "12380286",
+            "VB_Name": "625 Sheppard Avenue East GP Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2021-01-20",
+            "HCRA_INITIALLICENSEDATE": "2021-01-20 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-03-24 14:52:48.000 +0000",
-            "Expiry Date": "2024-01-21",
-            "RENL_IN_PROCESS_FLAG": "Y",
+            "HCRA_LICENSERENEWEDON": "2026-03-17T17:07:13.000Z",
+            "Expiry_Date": "2027-01-21 00:00:00",
+            "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "151 Bloor Street West",
             "TELEPHONE": "416-960-4554",
             "FAX": null,
             "WEBSITEURL": " ",
             "EMAIL": "cevans@canderel.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 227,
+            "SUMM_TOTAL": 227,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -287,15 +287,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Bayview at the Village",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Bayview at the Village",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 625 Sheppard Ave. E. ",
-            "# of Units": 238,
-            "# of Terminations": null,
+            "Address": "Dervock Cres & Greenbriar Rd",
+            "#_of_Units": 238,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2025-10-09 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

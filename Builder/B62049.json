@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B62049",
+            "Account_Number": "B62049",
             "Umbrella": "CentreCourt Developments",
-            "Umbrella ID": "12542233",
-            "VB_NAME": "PTC Block 1 GP Inc. as general partner of and on behalf of PTC Block 1 LP",
-            "OPERATINGNAME": "PTC Block 1 GP Inc. as general partner of and on behalf of PTC Block 1 LP",
+            "Umbrella_ID": "12542233",
+            "VB_Name": "PTC T1 Inc. as general partner of and on behalf of PTC 1 LP",
+            "OPERATINGNAME": "PTC T1 Inc. as general partner of and on behalf of PTC 1 LP",
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2023-04-06",
+            "HCRA_INITIALLICENSEDATE": "2023-04-06 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-06 18:43:49.000 +0000",
-            "Expiry Date": "2024-04-07",
+            "HCRA_LICENSERENEWEDON": "2026-02-20T21:22:17.000Z",
+            "Expiry_Date": "2027-04-07 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "134 Peter Street",
             "TELEPHONE": "416-324-5400",
@@ -18,7 +18,7 @@
             "WEBSITEURL": null,
             "EMAIL": "jlevinoff@centrecourt.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -493,15 +493,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Pickering City Centre Condos Tower 1",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Pickering City Centre Condos Tower 1",
+            "Project_Status": "In Progress",
             "Location": "PICKERING",
-            "Address": " 1355 Kingston Road ",
-            "# of Units": 458,
-            "# of Terminations": null,
+            "Address": "1355 Kingston Road",
+            "#_of_Units": 461,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

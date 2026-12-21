@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B45004",
+            "Account_Number": "B45004",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Smithwood Construction Group Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Smithwood Construction Group Inc.",
             "OPERATINGNAME": null,
             "CITY": "Etobicoke",
-            "HCRA_INITIALLICENSEDATE": "2016-01-04",
+            "HCRA_INITIALLICENSEDATE": "2016-01-04 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-12-07 21:15:28.000 +0000",
-            "Expiry Date": "2025-01-05",
+            "HCRA_LICENSERENEWEDON": "2026-11-27T14:12:53.000Z",
+            "Expiry_Date": "2028-01-05 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "72 Brentwood Road South",
             "TELEPHONE": "416-707-2513",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.smithwoodgroup.com",
             "EMAIL": "dan@smithwoodgroup.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 1,
+            "SUMM_FREEHOLD": 2,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 1,
+            "SUMM_TOTAL": 2,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -78,5 +78,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B22202",
+            "Account_Number": "B22202",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Forway Holdings Limited",
+            "Umbrella_ID": null,
+            "VB_Name": "Forway Holdings Limited",
             "OPERATINGNAME": "Jennark Homes",
             "CITY": "Fergus",
-            "HCRA_INITIALLICENSEDATE": "1992-07-21",
+            "HCRA_INITIALLICENSEDATE": "1992-07-21 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2022-08-02 14:27:07.000 +0000",
-            "Expiry Date": "2023-07-22",
-            "RENL_IN_PROCESS_FLAG": "Y",
+            "HCRA_LICENSERENEWEDON": "2026-09-29T19:51:07.000Z",
+            "Expiry_Date": "2027-07-22 00:00:00",
+            "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "101 St. Andrew Street West",
             "TELEPHONE": "519-993-3530",
             "FAX": null,
             "WEBSITEURL": "https://www.jennarkhomes.com",
             "EMAIL": "jen@jennarkhomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 35,
+            "SUMM_FREEHOLD": 30,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 35,
+            "SUMM_TOTAL": 30,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -86,15 +86,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Creekside Terrace",
-            "Project Status": null,
+            "Condo_Project_Name": "Creekside Terrace",
+            "Project_Status": "Pending",
             "Location": "FERGUS",
             "Address": "367 Garafraxa St. E.",
-            "# of Units": 7,
-            "# of Terminations": null,
+            "#_of_Units": 7,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

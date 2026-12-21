@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Queensgate Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 3,
-            "TOTALUNITS": 366,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Queensgate Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 3,
+            "TotalUnits": "1364",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "3800 Steeles Avenue West",
             "TELEPHONE": "905-264-0600",
             "FAX": "905-264-0662",
             "WEBSITEURL": "www.queensgatehomes.com",
             "EMAIL": "lauren@queensgatehomes.com",
-            "SUMM_FREEHOLD": 2,
+            "SUMM_FREEHOLD": 1,
             "SUMM_CONDO": 364,
-            "SUMM_TOTAL": 366,
+            "SUMM_TOTAL": 365,
             "SUMM_CC": 3,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,40 +30,46 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Queensgate Developments (Kitchener) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B42113",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Queensgate Developments (Kitchener) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B42113",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Queensgate Homes (Barrie) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47759",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Queensgate Homes (Oakville) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B43210",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Queensgate Homes Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B27332",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Palbac Developments Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B5378",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Queensgate Homes (Oakville) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B43210",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Queensgate Homes (Barrie) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47759",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Palbac Developments Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B5378",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Trimar Development Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B6916",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Trimar Development Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B6916",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Queensgate Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B27332",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -246,37 +252,37 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "South District Condominium",
-            "Account Number": "B47759",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "South District Condominium",
+            "Account_Number": "B47759",
+            "Project_Status": "Completed",
             "Location": "BARRIE",
             "Address": " 681-685 Yonge St. ",
-            "# of Units": 183,
-            "# of Terminations": null,
+            "#_of_Units": 183,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-05-05"
+            "Last_Status_Update": "2022-05-05 00:00:00"
         },
         {
-            "Condo Project Name": "Victoria Common Phase 2",
-            "Account Number": "B42113",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Victoria Common Phase 2",
+            "Account_Number": "B42113",
+            "Project_Status": "Completed",
             "Location": "KITCHENER",
             "Address": "15 Prince Albert Blvd.",
-            "# of Units": 114,
-            "# of Terminations": null,
+            "#_of_Units": 114,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-04-03"
+            "Last_Status_Update": "2019-04-03 00:00:00"
         },
         {
-            "Condo Project Name": "The Claridge",
-            "Account Number": "B42113",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Claridge",
+            "Account_Number": "B42113",
+            "Project_Status": "Completed",
             "Location": "KITCHENER",
             "Address": "155 St. Leger St.",
-            "# of Units": 77,
-            "# of Terminations": null,
+            "#_of_Units": 77,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-06-08"
+            "Last_Status_Update": "2018-06-08 00:00:00"
         }
     ]
 }

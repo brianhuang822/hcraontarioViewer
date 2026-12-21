@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B27600",
+            "Account_Number": "B27600",
             "Umbrella": "Wastell Builders",
-            "Umbrella ID": "10650",
-            "VB_NAME": "Wastell Developments Inc.",
+            "Umbrella_ID": "10650",
+            "VB_Name": "Wastell Developments Inc.",
             "OPERATINGNAME": null,
             "CITY": "London",
-            "HCRA_INITIALLICENSEDATE": "1998-08-24",
+            "HCRA_INITIALLICENSEDATE": "1998-08-24 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-27 18:31:08.000 +0000",
-            "Expiry Date": "2024-08-25",
+            "HCRA_LICENSERENEWEDON": "2026-07-02T13:51:58.000Z",
+            "Expiry_Date": "2027-08-25 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1895 Blue Heron Drive",
             "TELEPHONE": "519-850-0020",
             "FAX": "519-850-0010",
             "WEBSITEURL": "wastell.ca",
             "EMAIL": "doug@wastell.ca",
-            "ACCOUNTNUMBER": "B27600",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 240,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": 210,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 240,
+            "SUMM_TOTAL": 210,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -96,25 +96,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Willow",
-            "Project Status": null,
-            "Location": "LONDON",
-            "Address": " 310 Callaway Road ",
-            "# of Units": 53,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Montage",
-            "Project Status": null,
+            "Condo_Project_Name": "Montage",
+            "Project_Status": "Pending",
             "Location": "LONDON",
             "Address": " 435 Callaway Rd. ",
-            "# of Units": 94,
-            "# of Terminations": null,
+            "#_of_Units": 94,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

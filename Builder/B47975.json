@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47975",
+            "Account_Number": "B47975",
             "Umbrella": "Halminen Homes",
-            "Umbrella ID": "3354",
-            "VB_NAME": "2679857 Ontario Ltd.",
+            "Umbrella_ID": "3354",
+            "VB_Name": "2679857 Ontario Ltd.",
             "OPERATINGNAME": null,
             "CITY": "Bowmanville",
-            "HCRA_INITIALLICENSEDATE": "2020-02-21",
+            "HCRA_INITIALLICENSEDATE": "2020-02-21 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2024-01-11 21:01:37.000 +0000",
-            "Expiry Date": "2025-02-22",
+            "HCRA_LICENSERENEWEDON": "2026-04-24T19:20:18.000Z",
+            "Expiry_Date": "2027-02-22 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "2918 Solina Road",
             "TELEPHONE": null,
@@ -18,13 +18,13 @@
             "WEBSITEURL": " ",
             "EMAIL": "graham@graycrafthomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 13,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 13,
-            "SUMM_CC": 0,
+            "SUMM_CONDO": 5,
+            "SUMM_TOTAL": 18,
+            "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -190,6 +190,18 @@
             "MEMBERLICENCESTATUS": "Expired"
         }
     ],
-    "builderCondoProjects": [],
-    "builderConditions": []
+    "builderCondoProjects": [
+        {
+            "Condo_Project_Name": "Towns of Belmont",
+            "Project_Status": "In Progress",
+            "Location": "NEWCASTLE VILLAGE",
+            "Address": "Addyman Crescent & Nady Lane",
+            "#_of_Units": 105,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        }
+    ],
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,57 +1,61 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "RMP Construction & Development",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 8,
-            "TOTALUNITS": 78,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "RMP Construction & Development",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": 19782.1,
+            "OutstandingAmtTab": 0,
+            "Breach": 19782.1,
+            "LowRise": null,
+            "ChargeableConciliation": 9,
+            "TotalUnits": null,
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "96905.70",
             "ADDRESS": "PO Box 2240",
             "TELEPHONE": "613-349-7807",
             "FAX": null,
             "WEBSITEURL": "www.rmpconstruction.ca",
             "EMAIL": "robertpelda@rmpconstruction.ca",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 78,
-            "SUMM_TOTAL": 78,
-            "SUMM_CC": 8,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_CONDO": 104,
+            "SUMM_TOTAL": 104,
+            "SUMM_CC": 9,
+            "SUMM_MINOR": 4,
+            "SUMM_MINOR_AMT": 96905.7,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 96905.7
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Island Harbour Club Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B45842",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "R.M.P. Construction Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B36166",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "RMP Construction & Development Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B45843",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "RMP Construction & Development Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B45843",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "R.M.P. Construction Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B36166",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Island Harbour Club Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B45842",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Cotton Mill Cornwall Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46231",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Cotton Mill Cornwall Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46231",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -168,37 +172,37 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Island Harbour Club",
-            "Account Number": "B45842",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Island Harbour Club",
+            "Account_Number": "B45842",
+            "Project_Status": "Completed",
             "Location": "GANANOQUE",
-            "Address": " 130 Water St. ",
-            "# of Units": 67,
-            "# of Terminations": null,
+            "Address": "130 Water St.",
+            "#_of_Units": 67,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-09-16"
+            "Last_Status_Update": "2020-09-16 00:00:00"
         },
         {
-            "Condo Project Name": "Mariners Club",
-            "Account Number": "B36166",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Mariners Club",
+            "Account_Number": "B36166",
+            "Project_Status": "Completed",
             "Location": "PRESCOTT",
             "Address": "175 Water St.",
-            "# of Units": 27,
-            "# of Terminations": null,
+            "#_of_Units": 27,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2007-06-22"
+            "Last_Status_Update": "2007-06-22 00:00:00"
         },
         {
-            "Condo Project Name": "Bell Tower",
-            "Account Number": "B46231",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Bell Tower",
+            "Account_Number": "B46231",
+            "Project_Status": "In Progress",
             "Location": "CORNWALL",
-            "Address": "100 Edward",
-            "# of Units": 52,
-            "# of Terminations": null,
+            "Address": "150 Edward",
+            "#_of_Units": 52,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ]
 }

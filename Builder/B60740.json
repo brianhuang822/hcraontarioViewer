@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60740",
+            "Account_Number": "B60740",
             "Umbrella": "Pine Valley",
-            "Umbrella ID": "12543889",
-            "VB_NAME": "Pine Valley Kleinburg Homes Ltd.",
+            "Umbrella_ID": "12543889",
+            "VB_Name": "Pine Valley Kleinburg Homes Ltd.",
             "OPERATINGNAME": null,
             "CITY": "Mississauga",
-            "HCRA_INITIALLICENSEDATE": "2021-11-16",
+            "HCRA_INITIALLICENSEDATE": "2021-11-16 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-10-18 20:15:30.000 +0000",
-            "Expiry Date": "2024-11-17",
-            "RENL_IN_PROCESS_FLAG": "N",
+            "HCRA_LICENSERENEWEDON": "2025-09-22T18:57:12.000Z",
+            "Expiry_Date": "2026-11-17 00:00:00",
+            "RENL_IN_PROCESS_FLAG": "Y",
             "ADDRESS": "2444 Haines Road",
             "TELEPHONE": "905-277-5050",
             "FAX": null,
             "WEBSITEURL": "http://www.pinevalleyestatesltd.com",
             "EMAIL": "mpiazza@pinevalleyestatesltd.com",
-            "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
-            "TAB": null,
-            "BREACH": null,
+            "ACCOUNTNUMBER": "B60740",
+            "Total_Outstanding_Amount": 0,
+            "TAB": 0,
+            "BREACH": 0,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 2,
-            "SUMM_TOTAL": 2,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_CONDO": 97,
+            "SUMM_TOTAL": 97,
+            "SUMM_CC": 1,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 3632.97,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 3632.97
         }
     ],
     "builderPDOs": [
@@ -132,15 +132,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Urban Green",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Urban Green",
+            "Project_Status": "In Progress",
             "Location": "VAUGHAN",
-            "Address": " 6061&6079 Rutherford Rd. ",
-            "# of Units": 111,
-            "# of Terminations": null,
+            "Address": "6061&6079 Rutherford Rd.",
+            "#_of_Units": 111,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

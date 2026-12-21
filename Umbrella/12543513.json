@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Westlane Development Group",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 52,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Westlane Development Group",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "580",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "2 Farr Avenue",
             "TELEPHONE": "905-392-7553",
             "FAX": "905-836-8308",
             "WEBSITEURL": "villagesquaretowns.ca",
             "EMAIL": "davidsud@rogers.com",
-            "SUMM_FREEHOLD": 52,
+            "SUMM_FREEHOLD": 58,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 52,
+            "SUMM_TOTAL": 58,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "765182 Ontario Ltd.",
-            "MEMBEROPERATINGNAME": "Westview Construction",
-            "MEMBERVBNUM": "B34088",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Westlane Development Group Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B44748",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Westlane Development Group Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B44748",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "765182 Ontario Ltd.",
+            "MemberOperatingName": "Westview Construction",
+            "MemberVBNum": "B34088",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -200,15 +202,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Village Square",
-            "Account Number": "B44748",
-            "Project Status": null,
+            "Condo_Project_Name": "Village Square",
+            "Account_Number": "B44748",
+            "Project_Status": "Pending",
             "Location": "HOLLAND LANDING",
             "Address": "119 Peter St.",
-            "# of Units": 29,
-            "# of Terminations": null,
+            "#_of_Units": 29,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ]
 }

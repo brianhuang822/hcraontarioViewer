@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Everwood Building",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 2,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Everwood Building",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "10",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "Everwood Building",
             "TELEPHONE": "6132363739",
             "FAX": "6132360778",
             "WEBSITEURL": " ",
             "EMAIL": null,
-            "SUMM_FREEHOLD": 2,
+            "SUMM_FREEHOLD": 1,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 2,
+            "SUMM_TOTAL": 1,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,34 +30,39 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Woodbridge Building Group Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B19309",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Everwood Building Corporation",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B34102",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Everwood Building Corporation",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B34102",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Woodbridge Bldg. Corp.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B22705",
+            "MemberLicenceStatus": "Refused",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Woodbridge Bldg. Corp.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B22705",
-            "MEMBERLICENCESTATUS": "Refused"
+            "MemberName": "Everwood Building Corporation",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B40047",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "James Thomas Naida",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B44456",
-            "MEMBERLICENCESTATUS": "Refused"
+            "MemberName": "Woodbridge Building Group Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B19309",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Everwood Building Corporation",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B40047",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "James Thomas Naida",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B44456",
+            "MemberLicenceStatus": "Refused",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [

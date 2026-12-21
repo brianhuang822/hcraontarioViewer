@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60924",
+            "Account_Number": "B60924",
             "Umbrella": "City Park Homes",
-            "Umbrella ID": "12237918",
-            "VB_NAME": "City Park (Town Crier) Homes Inc.",
+            "Umbrella_ID": "12237918",
+            "VB_Name": "City Park (Town Crier) Homes Inc.",
             "OPERATINGNAME": "City Park (Town Crier) Homes Inc.",
             "CITY": "Kleinburg",
-            "HCRA_INITIALLICENSEDATE": "2022-01-18",
+            "HCRA_INITIALLICENSEDATE": "2022-01-18 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-11-24 19:36:18.000 +0000",
-            "Expiry Date": "2025-01-19",
+            "HCRA_LICENSERENEWEDON": "2026-11-23T16:52:59.000Z",
+            "Expiry_Date": "2028-01-19 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "950 Nashville Road",
             "TELEPHONE": "905-552-5200",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "https://www.cityparkgroup.ca",
             "EMAIL": "mmonass@cityparkhomes.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -257,6 +257,18 @@
             "MEMBERLICENCESTATUS": "Licensed"
         }
     ],
-    "builderCondoProjects": [],
-    "builderConditions": []
+    "builderCondoProjects": [
+        {
+            "Condo_Project_Name": "City Park Town Crier Homes",
+            "Project_Status": "In Progress",
+            "Location": "MARKHAM",
+            "Address": "7 Town Crier Lane",
+            "#_of_Units": 25,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        }
+    ],
+    "builderConditions": [],
+    "builderNOPs": []
 }

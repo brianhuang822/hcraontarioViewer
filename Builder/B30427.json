@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B30427",
+            "Account_Number": "B30427",
             "Umbrella": "Domus Developments",
-            "Umbrella ID": "11742461",
-            "VB_NAME": "Domus Developments (London) Inc.",
+            "Umbrella_ID": "11742461",
+            "VB_Name": "Domus Developments (London) Inc.",
             "OPERATINGNAME": null,
             "CITY": "London",
-            "HCRA_INITIALLICENSEDATE": "2000-03-15",
+            "HCRA_INITIALLICENSEDATE": "2000-03-15 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-07-07 21:23:45.000 +0000",
-            "Expiry Date": "2024-03-16",
+            "HCRA_LICENSERENEWEDON": "2026-05-06T14:52:21.000Z",
+            "Expiry_Date": "2027-03-16 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "200 Village Walk Boulevard",
             "TELEPHONE": "519-439-3881",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.domusdev.com",
             "EMAIL": "dmescia@domusdev.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 56,
-            "SUMM_CONDO": 30,
-            "SUMM_TOTAL": 86,
+            "SUMM_FREEHOLD": 59,
+            "SUMM_CONDO": 51,
+            "SUMM_TOTAL": 110,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -175,25 +175,46 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Compass Point Condos",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Compass Point Condos",
+            "Project_Status": "Completed",
             "Location": "PORT STANLEY",
-            "Address": " 63 Compass Trail Rd. ",
-            "# of Units": 29,
-            "# of Terminations": null,
+            "Address": "63 Compass Trail Rd.",
+            "#_of_Units": 11,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2024-07-05 00:00:00"
         },
         {
-            "Condo Project Name": "Compass Point Condos",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Compass Point Condos",
+            "Project_Status": "Completed",
             "Location": "PORT STANLEY",
-            "Address": " 63 Compass Trail Rd. ",
-            "# of Units": 23,
-            "# of Terminations": null,
+            "Address": "63 Compass Trail Rd.",
+            "#_of_Units": 15,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2023-06-28 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Compass Point Condos",
+            "Project_Status": "Completed",
+            "Location": "PORT STANLEY",
+            "Address": "63 Compass Trail Rd.",
+            "#_of_Units": 23,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2022-12-01 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Compass Point Condos",
+            "Project_Status": "Pending",
+            "Location": "PORT STANLEY",
+            "Address": "62 Compass Trail",
+            "#_of_Units": 25,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

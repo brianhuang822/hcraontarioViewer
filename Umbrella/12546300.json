@@ -1,26 +1,26 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Kingsmen Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 1008,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Kingsmen Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 3,
+            "TotalUnits": "1174348",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "250 Lesmill Road",
             "TELEPHONE": "416-445-8552",
             "FAX": null,
             "WEBSITEURL": " ",
             "EMAIL": "mcastelli@thekingsmen.ca",
-            "SUMM_FREEHOLD": 699,
-            "SUMM_CONDO": 309,
-            "SUMM_TOTAL": 1008,
-            "SUMM_CC": 0,
+            "SUMM_FREEHOLD": 1174,
+            "SUMM_CONDO": 348,
+            "SUMM_TOTAL": 1522,
+            "SUMM_CC": 3,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -30,46 +30,60 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Kingsmen (Old Colony) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B61040",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Wilket Park Developments Inc.",
+            "MemberOperatingName": "Wilket Park Developments Inc.",
+            "MemberVBNum": "B61977",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Kingsmen (Thames) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46134",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Kingsmen (Lakeshore) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46867",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Kingsmen (Islington) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46866",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Lindsay 2017 Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48526",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Wilket Park Developments Inc.",
-            "MEMBEROPERATINGNAME": "Wilket Park Developments Inc.",
-            "MEMBERVBNUM": "B61977",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Kingsmen (Old Colony) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B61040",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Kingsmen (Lakeshore) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46867",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Kingsmen Group Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B45637",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Kingsmen Group Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B45637",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Kingsmen (Stouffville) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B64351",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Lindsay 2017 Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48526",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Kingsmen (Islington) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46866",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "Kingsmen (Thames) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46134",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -208,48 +222,59 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Old Colony",
-            "Account Number": "B61040",
-            "Project Status": null,
-            "Location": "TORONTO",
-            "Address": " 2673 Bayview Ave ",
-            "# of Units": 10,
-            "# of Terminations": null,
+            "Condo_Project_Name": "Rise",
+            "Account_Number": "B46867",
+            "Project_Status": "Completed",
+            "Location": "MISSISSAUGA",
+            "Address": "1063 Douglas McCurdy Common",
+            "#_of_Units": 131,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2024-01-26 00:00:00"
         },
         {
-            "Condo Project Name": "9560 Islington",
-            "Account Number": "B46866",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "STRIDE",
+            "Account_Number": "B46867",
+            "Project_Status": "Completed",
+            "Location": "MISSISSAUGA",
+            "Address": "1160-1115 Douglas McCurdy Common",
+            "#_of_Units": 124,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2023-11-16 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "9560 Islington",
+            "Account_Number": "B46866",
+            "Project_Status": "Completed",
             "Location": "VAUGHAN",
-            "Address": " 9560 Islington Ave. ",
-            "# of Units": 104,
-            "# of Terminations": null,
+            "Address": "9560 Islington Ave.",
+            "#_of_Units": 104,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-09-09"
+            "Last_Status_Update": "2022-09-09 00:00:00"
         },
         {
-            "Condo Project Name": "Rise",
-            "Account Number": "B46867",
-            "Project Status": "In Progress",
-            "Location": "MISSISSAUGA",
-            "Address": " 1063 Douglas McCurdy Common ",
-            "# of Units": 131,
-            "# of Terminations": null,
+            "Condo_Project_Name": "Old Colony",
+            "Account_Number": "B61040",
+            "Project_Status": "Pending",
+            "Location": "TORONTO",
+            "Address": "2673 Bayview Ave",
+            "#_of_Units": 10,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "STRIDE",
-            "Account Number": "B46867",
-            "Project Status": "In Progress",
-            "Location": "MISSISSAUGA",
-            "Address": " 1160-1115 Douglas McCurdy Common ",
-            "# of Units": 124,
-            "# of Terminations": null,
+            "Condo_Project_Name": "Kingshaven",
+            "Account_Number": "B64351",
+            "Project_Status": "Pending",
+            "Location": "STOUFFVILLE",
+            "Address": "11776 Highway 48",
+            "#_of_Units": 97,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ]
 }

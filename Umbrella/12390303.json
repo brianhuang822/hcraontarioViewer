@@ -1,26 +1,26 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Ashley Group",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 2,
-            "TOTALUNITS": 577,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 4930.42,
+            "UmbrellaName": "Ashley Group",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 5,
+            "TotalUnits": "35876",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "4930.42",
             "ADDRESS": "918 Dundas Street East",
             "TELEPHONE": "905-276-9980",
             "FAX": "905-276-9957",
             "WEBSITEURL": null,
             "EMAIL": "dtokic@ashleyoakshomes.com",
-            "SUMM_FREEHOLD": 327,
-            "SUMM_CONDO": 250,
-            "SUMM_TOTAL": 577,
-            "SUMM_CC": 2,
+            "SUMM_FREEHOLD": 358,
+            "SUMM_CONDO": 76,
+            "SUMM_TOTAL": 434,
+            "SUMM_CC": 5,
             "SUMM_MINOR": 1,
             "SUMM_MINOR_AMT": 4930.42,
             "SUMM_MAJOR": 0,
@@ -30,34 +30,32 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Ashley Oaks Construction Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B25197",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Ashley Family Homes Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48249",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Ashley Developments Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B44470",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Ashley Developments Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B44470",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Ashley Family Homes Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48249",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Ashley Oaks Emporium Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B39367",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Ashley Oaks Emporium Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B39367",
-            "MEMBERLICENCESTATUS": "Expired"
-        },
-        {
-            "MEMBERNAME": "Ashley Oaks Homes Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B7731",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Ashley Oaks Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B7731",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -328,26 +326,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Emporium at Joshua Creek",
-            "Account Number": "B39367",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Emporium at Joshua Creek",
+            "Account_Number": "B39367",
+            "Project_Status": "Completed",
             "Location": "OAKVILLE",
             "Address": "2460/2480 Prince Michael Drive",
-            "# of Units": 270,
-            "# of Terminations": null,
+            "#_of_Units": 270,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2015-03-06"
+            "Last_Status_Update": "2015-03-06 00:00:00"
         },
         {
-            "Condo Project Name": "Emporium at Joshua Creek",
-            "Account Number": "B39367",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Emporium at Joshua Creek",
+            "Account_Number": "B39367",
+            "Project_Status": "Completed",
             "Location": "OAKVILLE",
             "Address": "2460/2470 Prince Michael Dr.",
-            "# of Units": 165,
-            "# of Terminations": null,
+            "#_of_Units": 165,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2012-02-09"
+            "Last_Status_Update": "2012-02-09 00:00:00"
         }
     ]
 }

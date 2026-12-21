@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "R S Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 6,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "R S Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "70",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "22 Steeplechase Avenue",
             "TELEPHONE": "905-709-8100",
             "FAX": "416-322-0282",
             "WEBSITEURL": "RShomes.ca",
             "EMAIL": "accounting@rshomes.ca",
-            "SUMM_FREEHOLD": 6,
+            "SUMM_FREEHOLD": 7,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 6,
+            "SUMM_TOTAL": 7,
             "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,28 +30,32 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "500 Wellington Woods Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46504",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Liza Sotoadeh Investments Inc.",
+            "MemberOperatingName": "Ramtin Sotoadeh & Associates",
+            "MemberVBNum": "B27956",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1527520 Ontario Limited",
-            "MEMBEROPERATINGNAME": "Monet Gardens",
-            "MEMBERVBNUM": "B33425",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "L.S.I. Engineering Limited",
+            "MemberOperatingName": "R.S. Homes",
+            "MemberVBNum": "B33019",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "L.S.I. Engineering Limited",
-            "MEMBEROPERATINGNAME": "R.S. Homes",
-            "MEMBERVBNUM": "B33019",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "1527520 Ontario Limited",
+            "MemberOperatingName": "Monet Gardens",
+            "MemberVBNum": "B33425",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Liza Sotoadeh Investments Inc.",
-            "MEMBEROPERATINGNAME": "Ramtin Sotoadeh & Associates",
-            "MEMBERVBNUM": "B27956",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "500 Wellington Woods Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46504",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -190,15 +194,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "500 Wellington Woods",
-            "Account Number": "B46504",
-            "Project Status": null,
+            "Condo_Project_Name": "500 Wellington Woods",
+            "Account_Number": "B46504",
+            "Project_Status": "Pending",
             "Location": "AURORA",
             "Address": "497 Wellington St.",
-            "# of Units": 11,
-            "# of Terminations": null,
+            "#_of_Units": 11,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ]
 }

@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Oxnard Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 2,
-            "TOTALUNITS": 332,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Oxnard Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 2,
+            "TotalUnits": "2930",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "9140 Leslie Street",
             "TELEPHONE": "905-762-9200",
             "FAX": "905-762-9202",
             "WEBSITEURL": "https://www.oxnarddevelopments.com",
             "EMAIL": "jeff@oxnarddevelopments.com",
-            "SUMM_FREEHOLD": 332,
+            "SUMM_FREEHOLD": 293,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 332,
+            "SUMM_TOTAL": 293,
             "SUMM_CC": 2,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,58 +30,67 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Oxnard Port Perry Inc.",
-            "MEMBEROPERATINGNAME": "Lakeside Towns Port Perry",
-            "MEMBERVBNUM": "B48169",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Oxnard Port Perry Inc.",
+            "MemberOperatingName": "Lakeside Towns Port Perry",
+            "MemberVBNum": "B48169",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2385667 Ontario Limited",
-            "MEMBEROPERATINGNAME": "Potters Gate Tillsonburg",
-            "MEMBERVBNUM": "B46883",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Oxnard Development Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B26231",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2330157 Ontario Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B43037",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Oxnard Potters Gate Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B61725",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Oxnard Potters Gate Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B61725",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Oxnard Boxgrove Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B36624",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Oxnard Beeton Inc.",
-            "MEMBEROPERATINGNAME": "Kings Gate Alliston",
-            "MEMBERVBNUM": "B45243",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "2231231 Ontario Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B40718",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2231231 Ontario Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B40718",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Oxnard Beeton Inc.",
+            "MemberOperatingName": "Kings Gate Alliston",
+            "MemberVBNum": "B45243",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Oxnard Development Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B26231",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Oxnard Group Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B45241",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Oxnard Group Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B45241",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "2330157 Ontario Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B43037",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Oxnard Boxgrove Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B36624",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "2385667 Ontario Limited",
+            "MemberOperatingName": "Potters Gate Tillsonburg",
+            "MemberVBNum": "B46883",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -330,26 +339,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Harwood Meadows",
-            "Account Number": "B43037",
-            "Project Status": null,
-            "Location": "AJAX",
-            "Address": "AJAX/ HARWOOD",
-            "# of Units": 84,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Liberty Village",
-            "Account Number": "B40718",
-            "Project Status": null,
+            "Condo_Project_Name": "Liberty Village",
+            "Account_Number": "B40718",
+            "Project_Status": "Pending",
             "Location": "BOWMANVILLE",
             "Address": "55 Allison St.",
-            "# of Units": 48,
-            "# of Terminations": null,
+            "#_of_Units": 48,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Harwood Meadows",
+            "Account_Number": "B43037",
+            "Project_Status": "Pending",
+            "Location": "AJAX",
+            "Address": "AJAX/ HARWOOD",
+            "#_of_Units": 84,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

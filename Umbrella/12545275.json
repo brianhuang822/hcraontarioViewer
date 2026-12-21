@@ -1,26 +1,26 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "E Squared Developments",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 2,
-            "TOTALUNITS": 436,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 7500,
+            "UmbrellaName": "E Squared Developments",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 5,
+            "TotalUnits": "0703",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "7500.00",
             "ADDRESS": "401 Fountain Street North",
             "TELEPHONE": "519-578-2734",
             "FAX": "519-746-4777",
             "WEBSITEURL": " ",
             "EMAIL": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 436,
-            "SUMM_TOTAL": 436,
-            "SUMM_CC": 2,
+            "SUMM_CONDO": 703,
+            "SUMM_TOTAL": 703,
+            "SUMM_CC": 5,
             "SUMM_MINOR": 1,
             "SUMM_MINOR_AMT": 7500,
             "SUMM_MAJOR": 0,
@@ -30,22 +30,25 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "E Squared Developments Corp.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B45567",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Paisley & Whitelaw Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47101",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": "NOTICE OF PROPOSAL TO MAKE A COMPLIANCE ORDER ISSUED"
         },
         {
-            "MEMBERNAME": "Paisley & Whitelaw Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47101",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "The Block Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B45504",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "The Block Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B45504",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "E Squared Developments Corp.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B45567",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -184,26 +187,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "URL Condos",
-            "Account Number": "B45504",
-            "Project Status": "Completed",
-            "Location": "WATERLOO",
-            "Address": " 275 Larch st ",
-            "# of Units": 379,
-            "# of Terminations": null,
+            "Condo_Project_Name": "West Peak",
+            "Account_Number": "B47101",
+            "Project_Status": "Completed",
+            "Location": "GUELPH",
+            "Address": "1098 Paisley Road",
+            "#_of_Units": 381,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-08-27"
+            "Last_Status_Update": "2026-12-11 00:00:00"
         },
         {
-            "Condo Project Name": "West Peak",
-            "Account Number": "B47101",
-            "Project Status": "In Progress",
-            "Location": "GUELPH",
-            "Address": " 181 & 191 Elmira Road South, 1098 Paisley Road ",
-            "# of Units": 381,
-            "# of Terminations": null,
+            "Condo_Project_Name": "URL Condos",
+            "Account_Number": "B45504",
+            "Project_Status": "Completed",
+            "Location": "WATERLOO",
+            "Address": "275 Larch st",
+            "#_of_Units": 379,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2021-08-27 00:00:00"
         }
     ]
 }

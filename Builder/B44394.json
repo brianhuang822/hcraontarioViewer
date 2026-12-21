@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44394",
+            "Account_Number": "B44394",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Pinnacle Building Group Corporation",
+            "Umbrella_ID": null,
+            "VB_Name": "Pinnacle Building Group Corporation",
             "OPERATINGNAME": null,
             "CITY": "Waterloo",
-            "HCRA_INITIALLICENSEDATE": "2015-04-30",
+            "HCRA_INITIALLICENSEDATE": "2015-04-30 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-08 21:14:42.000 +0000",
-            "Expiry Date": "2024-05-01",
+            "HCRA_LICENSERENEWEDON": "2026-03-03T13:50:39.000Z",
+            "Expiry_Date": "2027-05-01 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "2095 Lobsinger Line",
             "TELEPHONE": "519-664-3708",
@@ -18,12 +18,12 @@
             "WEBSITEURL": null,
             "EMAIL": "taylordoering@gmail.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 4,
+            "SUMM_FREEHOLD": 6,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 4,
+            "SUMM_TOTAL": 6,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -133,6 +133,28 @@
             "MEMBERLICENCESTATUS": null
         }
     ],
-    "builderCondoProjects": [],
-    "builderConditions": []
+    "builderCondoProjects": [
+        {
+            "Condo_Project_Name": "The Pinnacle At Craigleith",
+            "Project_Status": "Pending",
+            "Location": "CRAIGLEITH",
+            "Address": "209806 Highway 26",
+            "#_of_Units": 10,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "The Pinnacle At Craigleith",
+            "Project_Status": "In Progress",
+            "Location": "CRAIGLEITH",
+            "Address": "208906 Highway 26",
+            "#_of_Units": 7,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        }
+    ],
+    "builderConditions": [],
+    "builderNOPs": []
 }

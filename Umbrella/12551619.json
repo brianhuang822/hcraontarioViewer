@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Ambria Residential",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 49,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Ambria Residential",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "117336",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "400 Creditstone Road",
             "TELEPHONE": "416-850-8883",
             "FAX": "416-850-8884",
             "WEBSITEURL": " ",
             "EMAIL": "info@ambria.ca",
-            "SUMM_FREEHOLD": 40,
-            "SUMM_CONDO": 9,
-            "SUMM_TOTAL": 49,
+            "SUMM_FREEHOLD": 117,
+            "SUMM_CONDO": 336,
+            "SUMM_TOTAL": 453,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,34 +30,46 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Maestro Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41879",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Ambria (Bloomington) Limited",
+            "MemberOperatingName": "Ambria (Bloomington) Limited",
+            "MemberVBNum": "B60317",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Ambria (Bloomington) Limited",
-            "MEMBEROPERATINGNAME": "Ambria (Bloomington) Limited",
-            "MEMBERVBNUM": "B60317",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Ambria (Mountainview) Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B60150",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Ambria (Tapscott) Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48609",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Maestro Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41879",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Ambria (Mountainview) Limited",
-            "MEMBEROPERATINGNAME": "Ambria (Mountainview) Limited",
-            "MEMBERVBNUM": "B60150",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Ambria (Tapscott) Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48609",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Ambria (Otonabee) Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46331",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Ambria (Otonabee) Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46331",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "Ambria (Welland) GP Limited",
+            "MemberOperatingName": "Ambria (Welland) GP Limited",
+            "MemberVBNum": "B62957",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -130,26 +142,37 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Glenridge Heights",
-            "Account Number": "B60150",
-            "Project Status": "In Progress",
-            "Location": "ST. CATHARINES",
-            "Address": " 150 Glendale Ave. ",
-            "# of Units": 58,
-            "# of Terminations": null,
+            "Condo_Project_Name": "Presto Towns",
+            "Account_Number": "B48609",
+            "Project_Status": "Completed",
+            "Location": "SCARBOROUGH",
+            "Address": "Tapscott Rd. and Liben Way",
+            "#_of_Units": 66,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2025-05-14 00:00:00"
         },
         {
-            "Condo Project Name": "Presto Towns",
-            "Account Number": "B48609",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Presto Towns",
+            "Account_Number": "B48609",
+            "Project_Status": "Completed",
             "Location": "SCARBOROUGH",
-            "Address": " 1821-68 Co Tapsott Rd. ",
-            "# of Units": 298,
-            "# of Terminations": null,
+            "Address": "165 Tapscott Rd.",
+            "#_of_Units": 232,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2024-12-06 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Glenridge Heights",
+            "Account_Number": "B60150",
+            "Project_Status": "Completed",
+            "Location": "ST. CATHARINES",
+            "Address": "Sidney Rose Common",
+            "#_of_Units": 58,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2024-06-14 00:00:00"
         }
     ]
 }

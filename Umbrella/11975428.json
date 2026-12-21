@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Great Lands",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 1003,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Great Lands",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "0926",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "2756 Old Leslie St.",
             "TELEPHONE": "(416)748-2600",
             "FAX": "(416)748-3600",
             "WEBSITEURL": "www.themonet.com",
             "EMAIL": "office@greatlandscorp.com",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 1003,
-            "SUMM_TOTAL": 1003,
+            "SUMM_CONDO": 926,
+            "SUMM_TOTAL": 926,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,52 +30,60 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Great Land (Oshawa) Corp.",
-            "MEMBEROPERATINGNAME": "Great Lands",
-            "MEMBERVBNUM": "B30965",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Great Land (Old Leslie) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41074",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Great Land Homes & Properties Inc.",
-            "MEMBEROPERATINGNAME": "Great Lands",
-            "MEMBERVBNUM": "B30966",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Great Land Homes & Properties Inc.",
+            "MemberOperatingName": "Great Lands",
+            "MemberVBNum": "B30966",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Great Land (Kenneth) Residences Inc.",
-            "MEMBEROPERATINGNAME": "Monet Townhome Residences",
-            "MEMBERVBNUM": "B34985",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Great Land (Byng) Residences Inc.",
+            "MemberOperatingName": "The Monet",
+            "MemberVBNum": "B31978",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Great Land (Olive) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B37672",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Great Land (Yonge 16th) Inc.",
+            "MemberOperatingName": "The Beverly Hills Resort Residences",
+            "MemberVBNum": "B41559",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Great Land (Old Leslie) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41074",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Great Land (Olive) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B37672",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Great Land (Richmond Hill) Homes Corp.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B30514",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Great Land (Kenneth) Residences Inc.",
+            "MemberOperatingName": "Monet Townhome Residences",
+            "MemberVBNum": "B34985",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Great Land (Byng) Residences Inc.",
-            "MEMBEROPERATINGNAME": "The Monet",
-            "MEMBERVBNUM": "B31978",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Great Land (Richmond Hill) Homes Corp.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B30514",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Great Land (Yonge 16th) Inc.",
-            "MEMBEROPERATINGNAME": "The Beverly Hills Resort Residences",
-            "MEMBERVBNUM": "B41559",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Great Land (Oshawa) Corp.",
+            "MemberOperatingName": "Great Lands",
+            "MemberVBNum": "B30965",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -214,59 +222,59 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "The Beverly Hills Resort Residences",
-            "Account Number": "B41559",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Beverly Hills Resort Residences",
+            "Account_Number": "B41559",
+            "Project_Status": "Completed",
             "Location": "RICHMOND HILL",
-            "Address": "9191, 9199 9201& 9205 Yonge St.",
-            "# of Units": 918,
-            "# of Terminations": null,
+            "Address": " 9191, 9199 9201& 9205 Yonge St. ",
+            "#_of_Units": 918,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-02-05"
+            "Last_Status_Update": "2019-02-05 00:00:00"
         },
         {
-            "Condo Project Name": "Leslie Boutique Residences",
-            "Account Number": "B41074",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Leslie Boutique Residences",
+            "Account_Number": "B41074",
+            "Project_Status": "Completed",
             "Location": "NORTH YORK",
             "Address": "2756 Old Leslie St.",
-            "# of Units": 182,
-            "# of Terminations": null,
+            "#_of_Units": 182,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2014-04-16"
+            "Last_Status_Update": "2014-04-16 00:00:00"
         },
         {
-            "Condo Project Name": "Mona Lisa",
-            "Account Number": "B37672",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Mona Lisa",
+            "Account_Number": "B37672",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "21/31 Olive Avenue/18 Holmes Avenue",
-            "# of Units": 384,
-            "# of Terminations": null,
+            "#_of_Units": 384,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2010-09-22"
+            "Last_Status_Update": "2010-09-22 00:00:00"
         },
         {
-            "Condo Project Name": "MONET TOWNHOMES",
-            "Account Number": "B34985",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "MONET TOWNHOMES",
+            "Account_Number": "B34985",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": " 426-442 Kenneth Ave. ",
-            "# of Units": 71,
-            "# of Terminations": null,
+            "#_of_Units": 71,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2006-06-19"
+            "Last_Status_Update": "2006-06-19 00:00:00"
         },
         {
-            "Condo Project Name": "THE MONET",
-            "Account Number": "B31978",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "THE MONET",
+            "Account_Number": "B31978",
+            "Project_Status": "Completed",
             "Location": "NORTH YORK",
             "Address": "60 Byng Ave",
-            "# of Units": 311,
-            "# of Terminations": null,
+            "#_of_Units": 311,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2004-11-24"
+            "Last_Status_Update": "2004-11-24 00:00:00"
         }
     ]
 }

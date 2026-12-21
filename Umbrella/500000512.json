@@ -1,26 +1,26 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Kingdom Canada",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 555,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Kingdom Canada",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 2,
+            "TotalUnits": null,
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "3389 Steeles Avenue East",
             "TELEPHONE": "416-502-2345",
             "FAX": "416-497-8989",
             "WEBSITEURL": "http://www.kingdomcanada.com",
             "EMAIL": "jason.yang@kingdomcanada.ca",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 555,
-            "SUMM_TOTAL": 555,
-            "SUMM_CC": 0,
+            "SUMM_CONDO": 783,
+            "SUMM_TOTAL": 783,
+            "SUMM_CC": 2,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -30,28 +30,53 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "2690622 Ontario Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B60838",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Kingdom North York Project Limited Partnership",
+            "MemberOperatingName": "Kingdom North York Project Limited Partnership",
+            "MemberVBNum": "B60340",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Kingdom North York Project Limited Partnership",
-            "MEMBEROPERATINGNAME": "Kingdom North York Project Limited Partnership",
-            "MEMBERVBNUM": "B60340",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Kingdom Markham Project Limited Partnership",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B60785",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Kingdom Scarborough Project Limited Partnership",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47445",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Kingdom Scarborough Project Limited Partnership",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47445",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Kingdom Markham Project Limited Partnership",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B60785",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "2690622 Ontario Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B60838",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "Kingdom Construction Management Ltd.",
+            "MemberOperatingName": "Kingdom Construction Management Ltd.",
+            "MemberVBNum": "B65081",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "Kingdom Toronto Peter Project Limited Partnership",
+            "MemberOperatingName": "Kingdom Toronto Peter Project Limited Partnership",
+            "MemberVBNum": "B62886",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "1000680155 Ontario Inc.",
+            "MemberOperatingName": "1000680155 Ontario Inc.",
+            "MemberVBNum": "B62908",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -102,48 +127,48 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Highmount By Kingdom",
-            "Account Number": "B60785",
-            "Project Status": "In Progress",
-            "Location": "MARKHAM",
-            "Address": " 4077-4104 Hwy7 E & Birchmount Rd ",
-            "# of Units": 355,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Lawrence Hill",
-            "Account Number": "B60340",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Lawrence Hill",
+            "Account_Number": "B60340",
+            "Project_Status": "Completed",
             "Location": "NORTH YORK",
-            "Address": " 65,67, 69, 71, 73, 75 Curlew Drive ",
-            "# of Units": 222,
-            "# of Terminations": null,
+            "Address": "65-75 Curlew Drive",
+            "#_of_Units": 222,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2025-10-23 00:00:00"
         },
         {
-            "Condo Project Name": "K Square",
-            "Account Number": "B47445",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "K Square",
+            "Account_Number": "B47445",
+            "Project_Status": "Completed",
             "Location": "SCARBOROUGH",
-            "Address": " 2035 Kennedy Rd. ",
-            "# of Units": 287,
-            "# of Terminations": null,
+            "Address": "Kennedy Rd.",
+            "#_of_Units": 658,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2024-07-24 00:00:00"
         },
         {
-            "Condo Project Name": "K Square",
-            "Account Number": "B47445",
-            "Project Status": "In Progress",
-            "Location": "SCARBOROUGH",
-            "Address": " 2035 Kennedy Rd. ",
-            "# of Units": 371,
-            "# of Terminations": null,
+            "Condo_Project_Name": "Highmount By Kingdom",
+            "Account_Number": "B60785",
+            "Project_Status": "Pending",
+            "Location": "MARKHAM",
+            "Address": "4077&4101 Highway 7 East",
+            "#_of_Units": 550,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Highmount By Kingdom",
+            "Account_Number": "B60785",
+            "Project_Status": "In Progress",
+            "Location": "MARKHAM",
+            "Address": "4077-4104 Hwy7 E & Birchmount Rd",
+            "#_of_Units": 355,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

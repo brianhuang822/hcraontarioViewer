@@ -1,24 +1,24 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60909",
+            "Account_Number": "B60909",
             "Umbrella": "Altona Group",
-            "Umbrella ID": "500001115",
-            "VB_NAME": "Altona (Bathurst) Developments Inc.",
+            "Umbrella_ID": "500001115",
+            "VB_Name": "Altona (Bathurst) Developments Inc.",
             "OPERATINGNAME": "Altona (Bathurst) Developments Inc.",
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2022-01-27",
+            "HCRA_INITIALLICENSEDATE": "2022-01-27 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-11-29 15:29:15.000 +0000",
-            "Expiry Date": "2025-01-28",
+            "HCRA_LICENSERENEWEDON": "2026-12-01T14:59:30.000Z",
+            "Expiry_Date": "2028-01-28 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "11 Progress Avenue",
             "TELEPHONE": "416-623-4903",
             "FAX": null,
-            "WEBSITEURL": "https://www.altoangroup.com",
+            "WEBSITEURL": "https://www.altonagroup.com",
             "EMAIL": "muky@altonagroup.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -117,15 +117,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Richmond Hills Town Manors",
-            "Project Status": null,
+            "Condo_Project_Name": "Richmond Hills Town Manors",
+            "Project_Status": "Pending",
             "Location": "RICHMOND HILL",
-            "Address": " 9113&9125 Bathurst Street ",
-            "# of Units": 21,
-            "# of Terminations": null,
+            "Address": "9113&9125 Bathurst Street",
+            "#_of_Units": 21,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60164",
+            "Account_Number": "B60164",
             "Umbrella": "Edenshaw",
-            "Umbrella ID": "12551550",
-            "VB_NAME": "Edenshaw Fairview Developments Limited",
+            "Umbrella_ID": "12551550",
+            "VB_Name": "Edenshaw Fairview Developments Limited",
             "OPERATINGNAME": "Edenshaw Fairview Developments Limited",
             "CITY": "Mississauga",
-            "HCRA_INITIALLICENSEDATE": "2021-05-12",
+            "HCRA_INITIALLICENSEDATE": "2021-05-12 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-25 21:08:30.000 +0000",
-            "Expiry Date": "2024-05-13",
+            "HCRA_LICENSERENEWEDON": "2026-04-13T19:36:15.000Z",
+            "Expiry_Date": "2027-05-13 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "129 Lakeshore Road East",
             "TELEPHONE": "905-990-3500",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "https://edenshaw.com",
             "EMAIL": "joe.marchello@edenshaw.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 311,
+            "SUMM_TOTAL": 311,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -120,15 +120,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Alba",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Alba",
+            "Project_Status": "Completed",
             "Location": "MISSISSAUGA",
-            "Address": " 1 Fairview Road East ",
-            "# of Units": 418,
-            "# of Terminations": null,
+            "Address": "1 Fairview Road East",
+            "#_of_Units": 418,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2026-02-26 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

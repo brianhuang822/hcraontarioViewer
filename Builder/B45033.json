@@ -1,24 +1,24 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B45033",
+            "Account_Number": "B45033",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Kalexia Developments Corp.",
+            "Umbrella_ID": null,
+            "VB_Name": "Kalexia Developments Corp.",
             "OPERATINGNAME": null,
             "CITY": "Richmond Hill",
-            "HCRA_INITIALLICENSEDATE": "2016-02-19",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-12-13 16:03:46.000 +0000",
-            "Expiry Date": "2023-02-20",
-            "RENL_IN_PROCESS_FLAG": "Y",
+            "HCRA_INITIALLICENSEDATE": "2016-02-19 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2025-01-10T18:09:26.000Z",
+            "Expiry_Date": "2023-02-20 00:00:00",
+            "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "30 West Beaver Creek Road",
             "TELEPHONE": "905-604-5009",
             "FAX": null,
             "WEBSITEURL": "www.kalexia.ca",
             "EMAIL": "info@kalexia.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 31,
@@ -93,15 +93,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Bayview Valley",
-            "Project Status": "Cancelled",
+            "Condo_Project_Name": "Bayview Valley",
+            "Project_Status": "Cancelled",
             "Location": "RICHMOND HILL",
             "Address": "850 Elgin Mills Rd. E.",
-            "# of Units": 41,
-            "# of Terminations": 33,
+            "#_of_Units": 41,
+            "#_of_Terminations": 33,
             "HCRA_CANCELLATIONREASON": "Other",
-            "Last Status Update": "2021-12-31"
+            "Last_Status_Update": "2021-12-31 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

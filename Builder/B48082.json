@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48082",
+            "Account_Number": "B48082",
             "Umbrella": "Menkes Developments",
-            "Umbrella ID": "3322",
-            "VB_NAME": "Lake & Town Homes Inc.",
+            "Umbrella_ID": "3322",
+            "VB_Name": "Lake & Town Homes Inc.",
             "OPERATINGNAME": "Lake & Town Homes Inc.",
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2020-03-13",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-13 16:00:35.000 +0000",
-            "Expiry Date": "2024-03-14",
+            "HCRA_INITIALLICENSEDATE": "2020-03-13 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2026-03-14T05:00:30.000Z",
+            "Expiry_Date": "2026-03-14 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "4711 Yonge Street",
             "TELEPHONE": "416-491-2222",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.menkes.com",
             "EMAIL": "customercare@menkes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 186,
-            "SUMM_TOTAL": 186,
+            "SUMM_CONDO": 200,
+            "SUMM_TOTAL": 200,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -995,15 +995,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Lake & Town",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Lake & Town",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 225 Birmingham St. ",
-            "# of Units": 200,
-            "# of Terminations": null,
+            "Address": "Birmingham St / William Jackson Way/ Lloyd James Lane",
+            "#_of_Units": 200,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2023-10-17"
+            "Last_Status_Update": "2023-10-17 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

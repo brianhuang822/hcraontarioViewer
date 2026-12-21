@@ -1,26 +1,26 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Huron Creek Holdings",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": 8771.25,
-            "OUTSTANDINGAMTTAB": 0,
-            "BREACH": 8771.25,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 390,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 7500,
+            "UmbrellaName": "Huron Creek Holdings",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 2,
+            "TotalUnits": "285151",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "7500.00",
             "ADDRESS": "35 Trillium Drive",
             "TELEPHONE": "519-220-9302",
             "FAX": null,
             "WEBSITEURL": " ",
             "EMAIL": null,
-            "SUMM_FREEHOLD": 239,
+            "SUMM_FREEHOLD": 285,
             "SUMM_CONDO": 151,
-            "SUMM_TOTAL": 390,
-            "SUMM_CC": 1,
+            "SUMM_TOTAL": 436,
+            "SUMM_CC": 2,
             "SUMM_MINOR": 1,
             "SUMM_MINOR_AMT": 7500,
             "SUMM_MAJOR": 0,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Huron Gardens Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47574",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Huron Gardens Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47574",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Huron Creek Holdings Corp.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B45104",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Huron Creek Holdings Corp.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B45104",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -178,81 +180,202 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Stanley Park Towns",
-            "Account Number": "B45104",
-            "Project Status": null,
-            "Location": "SIMCOE",
-            "Address": " 150 Stanley St. ",
-            "# of Units": 30,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Portside At Woodway Trails",
-            "Account Number": "B45104",
-            "Project Status": null,
-            "Location": "SIMCOE",
-            "Address": "Donlu Dr.",
-            "# of Units": 97,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Huron Garden",
-            "Account Number": "B45104",
-            "Project Status": null,
-            "Location": "KITCHENER",
-            "Address": "137-145 Rochefort",
-            "# of Units": 5,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Huron Gardens",
-            "Account Number": "B47574",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Huron Gardens",
+            "Account_Number": "B47574",
+            "Project_Status": "Completed",
             "Location": "KITCHENER",
             "Address": " 160 Rochefort St. ",
-            "# of Units": 56,
-            "# of Terminations": null,
+            "#_of_Units": 56,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-02-12"
+            "Last_Status_Update": "2021-02-12 00:00:00"
         },
         {
-            "Condo Project Name": "Huron Gardens",
-            "Account Number": "B47574",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Huron Gardens",
+            "Account_Number": "B47574",
+            "Project_Status": "Completed",
             "Location": "KITCHENER",
             "Address": " 731 Huron Rd. ",
-            "# of Units": 44,
-            "# of Terminations": null,
+            "#_of_Units": 44,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-10-29"
+            "Last_Status_Update": "2020-10-29 00:00:00"
         },
         {
-            "Condo Project Name": "Huron Gardens",
-            "Account Number": "B47574",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Huron Gardens",
+            "Account_Number": "B47574",
+            "Project_Status": "Completed",
             "Location": "KITCHENER",
             "Address": " 731 Huron Rd ",
-            "# of Units": 24,
-            "# of Terminations": null,
+            "#_of_Units": 24,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-05-29"
+            "Last_Status_Update": "2020-05-29 00:00:00"
         },
         {
-            "Condo Project Name": "WAV West Acres Villas",
-            "Account Number": "B45104",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "WAV West Acres Villas",
+            "Account_Number": "B45104",
+            "Project_Status": "Completed",
             "Location": "KITCHENER",
             "Address": "42 West Acres Cres.",
-            "# of Units": 27,
-            "# of Terminations": null,
+            "#_of_Units": 27,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-07-10"
+            "Last_Status_Update": "2017-07-10 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Edgewood Urban Towns",
+            "Account_Number": "B45104",
+            "Project_Status": "Pending",
+            "Location": "KITCHENER",
+            "Address": "2155 Strasburg Road",
+            "#_of_Units": 22,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Stanley Park Towns",
+            "Account_Number": "B45104",
+            "Project_Status": "Pending",
+            "Location": "SIMCOE",
+            "Address": " 150 Stanley St. ",
+            "#_of_Units": 30,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Edgewood Urban Towns",
+            "Account_Number": "B45104",
+            "Project_Status": "Pending",
+            "Location": "KITCHENER",
+            "Address": "2155 Strasburg Road",
+            "#_of_Units": 18,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Sonnets & Studios Towns of Shakespeare",
+            "Account_Number": "B45104",
+            "Project_Status": "Pending",
+            "Location": "SHAKESPEARE",
+            "Address": "Kings Hwy No 8 and James St.",
+            "#_of_Units": 8,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Edgewood Urban Towns",
+            "Account_Number": "B45104",
+            "Project_Status": "Pending",
+            "Location": "KITCHENER",
+            "Address": "2155 Strasburg Road",
+            "#_of_Units": 35,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Edgewood Urban Towns",
+            "Account_Number": "B45104",
+            "Project_Status": "Pending",
+            "Location": "KITCHENER",
+            "Address": "2155 Strasburg Road",
+            "#_of_Units": 22,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Portside At Woodway Trails",
+            "Account_Number": "B45104",
+            "Project_Status": "Pending",
+            "Location": "SIMCOE",
+            "Address": "Donlu Dr.",
+            "#_of_Units": 97,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Edgewood Urban Towns",
+            "Account_Number": "B45104",
+            "Project_Status": "Pending",
+            "Location": "KITCHENER",
+            "Address": "2155 Strasburg Road",
+            "#_of_Units": 18,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Huron Garden",
+            "Account_Number": "B45104",
+            "Project_Status": "Pending",
+            "Location": "KITCHENER",
+            "Address": "137-145 Rochefort",
+            "#_of_Units": 5,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Edgewood Urban Towns",
+            "Account_Number": "B45104",
+            "Project_Status": "Pending",
+            "Location": "KITCHENER",
+            "Address": "2155 Strasburg Road",
+            "#_of_Units": 18,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Meadow Brook Towns",
+            "Account_Number": "B45104",
+            "Project_Status": "Pending",
+            "Location": "WATERLOO",
+            "Address": "Nafzinger and Doering",
+            "#_of_Units": 48,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Edgewood Urban Towns",
+            "Account_Number": "B45104",
+            "Project_Status": "Pending",
+            "Location": "KITCHENER",
+            "Address": "2155 Strasburg Road",
+            "#_of_Units": 22,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Edgewood Urban Towns",
+            "Account_Number": "B45104",
+            "Project_Status": "Pending",
+            "Location": "KITCHENER",
+            "Address": "2155 Strasburg Road",
+            "#_of_Units": 22,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Edgewood Urban Towns",
+            "Account_Number": "B45104",
+            "Project_Status": "Pending",
+            "Location": "KITCHENER",
+            "Address": "2155 Strasburg Road",
+            "#_of_Units": 18,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47968",
+            "Account_Number": "B47968",
             "Umbrella": "Alterra Homes",
-            "Umbrella ID": "3306",
-            "VB_NAME": "321 Davenport Road Limited",
+            "Umbrella_ID": "3306",
+            "VB_Name": "321 Davenport Road Limited",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2020-01-09",
+            "HCRA_INITIALLICENSEDATE": "2020-01-09 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-12-14 15:22:11.000 +0000",
-            "Expiry Date": "2025-01-10",
+            "HCRA_LICENSERENEWEDON": "2026-12-15T16:03:33.000Z",
+            "Expiry_Date": "2028-01-10 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
-            "ADDRESS": "M4W 3C7",
+            "ADDRESS": "920 Yonge Street",
             "TELEPHONE": "416-964-1800",
             "FAX": "416-964-7257",
             "WEBSITEURL": "www.alterra.com",
             "EMAIL": "dorothy@alterra.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -374,15 +374,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "321 Davenport",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "321 Davenport",
+            "Project_Status": "In Progress",
             "Location": "TORONTO",
-            "Address": " 321 Davenport Road ",
-            "# of Units": 18,
-            "# of Terminations": null,
+            "Address": "321 Davenport Road",
+            "#_of_Units": 18,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

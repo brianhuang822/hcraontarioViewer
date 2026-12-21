@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60279",
+            "Account_Number": "B60279",
             "Umbrella": "Edzar Developments",
-            "Umbrella ID": "12543606",
-            "VB_NAME": "The Moorings on Cameron Limited",
+            "Umbrella_ID": "12543606",
+            "VB_Name": "The Moorings on Cameron Limited",
             "OPERATINGNAME": null,
             "CITY": "Fenelon Falls",
-            "HCRA_INITIALLICENSEDATE": "2021-06-24",
+            "HCRA_INITIALLICENSEDATE": "2021-06-24 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-31 16:27:05.000 +0000",
-            "Expiry Date": "2024-06-25",
+            "HCRA_LICENSERENEWEDON": "2026-04-27T17:02:01.000Z",
+            "Expiry_Date": "2027-06-25 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
-            "ADDRESS": "3 Francis Street West",
-            "TELEPHONE": "705-887-0202",
+            "ADDRESS": "37 Juniper Isle Rd",
+            "TELEPHONE": "705-886-3000",
             "FAX": null,
             "WEBSITEURL": null,
             "EMAIL": "jgreig@edzargroup.com",
-            "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
-            "TAB": null,
-            "BREACH": null,
+            "ACCOUNTNUMBER": "B60279",
+            "Total_Outstanding_Amount": 0,
+            "TAB": 0,
+            "BREACH": 0,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_CONDO": 54,
+            "SUMM_TOTAL": 54,
+            "SUMM_CC": 2,
+            "SUMM_MINOR": 2,
+            "SUMM_MINOR_AMT": 5585.88,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 5585.88
         }
     ],
     "builderPDOs": [
@@ -129,15 +129,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Moorings on Cameron",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Moorings on Cameron",
+            "Project_Status": "Completed",
             "Location": "FENELON FALLS",
-            "Address": " 99 Louisa Street ",
-            "# of Units": 57,
-            "# of Terminations": null,
+            "Address": "99 Louisa Street",
+            "#_of_Units": 57,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2025-11-28 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

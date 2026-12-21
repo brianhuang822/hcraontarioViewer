@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B10853",
+            "Account_Number": "B10853",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Clarence Boer Construction Ltd.",
+            "Umbrella_ID": null,
+            "VB_Name": "Clarence Boer Construction Ltd.",
             "OPERATINGNAME": "Boer Homes",
             "CITY": "Simcoe",
-            "HCRA_INITIALLICENSEDATE": "1976-08-05",
+            "HCRA_INITIALLICENSEDATE": "1976-08-05 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-09 16:23:09.000 +0000",
-            "Expiry Date": "2024-07-06",
+            "HCRA_LICENSERENEWEDON": "2026-05-25T13:59:48.000Z",
+            "Expiry_Date": "2027-07-06 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "59 Decou Road",
             "TELEPHONE": "519-426-1685",
             "FAX": "519-426-4075",
             "WEBSITEURL": " ",
             "EMAIL": "boerhomes@live.com",
-            "ACCOUNTNUMBER": "B10853",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 213,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": 198,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 213,
+            "SUMM_TOTAL": 198,
             "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -72,15 +72,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Heron Landing",
-            "Project Status": null,
+            "Condo_Project_Name": "Heron Landing",
+            "Project_Status": "Pending",
             "Location": "DUNNVILLE",
             "Address": "740 Main St. E.",
-            "# of Units": 31,
-            "# of Terminations": null,
+            "#_of_Units": 31,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Suttons Trail",
+            "Project_Status": "Pending",
+            "Location": "SIMCOE",
+            "Address": "Hunt Street",
+            "#_of_Units": 42,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

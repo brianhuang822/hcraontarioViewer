@@ -1,30 +1,30 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B38145",
+            "Account_Number": "B38145",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Tippett Developments Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Tippett Developments Inc.",
             "OPERATINGNAME": "Gramery Park",
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2007-11-09",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2007-11-09 20:16:46.000 +0000",
-            "Expiry Date": "2021-04-09",
+            "HCRA_INITIALLICENSEDATE": "2007-11-09 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2024-06-27T12:43:42.000Z",
+            "Expiry_Date": "2021-04-09 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "130 Spadina Ave., Ste. 707",
             "TELEPHONE": "416-703-9071",
             "FAX": "416-703-3531",
             "WEBSITEURL": " ",
             "EMAIL": "jhains@malibutoronto.com",
-            "ACCOUNTNUMBER": "B38145",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 486,
-            "SUMM_TOTAL": 486,
-            "SUMM_CC": 2,
+            "SUMM_CONDO": 485,
+            "SUMM_TOTAL": 485,
+            "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -50,25 +50,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Southside Residences at Gramercy Park",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Southside Residences at Gramercy Park",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 31 Tippett Ave ",
-            "# of Units": 485,
-            "# of Terminations": null,
+            "Address": "31 Tippett Ave",
+            "#_of_Units": 485,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-06-09"
+            "Last_Status_Update": "2021-06-09 00:00:00"
         },
         {
-            "Condo Project Name": "Gramery Park",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Gramery Park",
+            "Project_Status": "Completed",
             "Location": "NORTH YORK",
             "Address": "525 Wilson Ave.",
-            "# of Units": 512,
-            "# of Terminations": null,
+            "#_of_Units": 512,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2013-03-01"
+            "Last_Status_Update": "2013-03-01 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

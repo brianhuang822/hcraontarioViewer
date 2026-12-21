@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B61930",
+            "Account_Number": "B61930",
             "Umbrella": "Aspen Ridge Homes",
-            "Umbrella ID": "3304",
-            "VB_NAME": "Zavala Ridge (ARH) Homes Ltd.",
+            "Umbrella_ID": "3304",
+            "VB_Name": "Zavala Ridge (ARH) Homes Ltd.",
             "OPERATINGNAME": "Zavala Ridge (ARH) Homes Ltd.",
             "CITY": "Concord",
-            "HCRA_INITIALLICENSEDATE": "2023-02-24",
+            "HCRA_INITIALLICENSEDATE": "2023-02-24 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2024-01-02 15:01:52.000 +0000",
-            "Expiry Date": "2025-02-25",
+            "HCRA_LICENSERENEWEDON": "2026-04-29T15:55:49.000Z",
+            "Expiry_Date": "2027-02-25 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "29 Floral Parkway",
             "TELEPHONE": "905-669-9292",
@@ -18,18 +18,18 @@
             "WEBSITEURL": null,
             "EMAIL": "finance@aspenridgehomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": null,
-            "SUMM_CONDO": null,
-            "SUMM_TOTAL": null,
-            "SUMM_CC": null,
-            "SUMM_MINOR": null,
-            "SUMM_MINOR_AMT": null,
-            "SUMM_MAJOR": null,
-            "SUMM_MAJOR_AMT": null,
-            "SUMM_TOTAL_CLAIMS": null
+            "SUMM_FREEHOLD": 164,
+            "SUMM_CONDO": 0,
+            "SUMM_TOTAL": 164,
+            "SUMM_CC": 0,
+            "SUMM_MINOR": 0,
+            "SUMM_MINOR_AMT": 0,
+            "SUMM_MAJOR": 0,
+            "SUMM_MAJOR_AMT": 0,
+            "SUMM_TOTAL_CLAIMS": 0
         }
     ],
     "builderPDOs": [
@@ -521,5 +521,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48040",
+            "Account_Number": "B48040",
             "Umbrella": "Urban Capital Property Group",
-            "Umbrella ID": "11742466",
-            "VB_NAME": "Urban Capital (James Street) Inc.",
+            "Umbrella_ID": "11742466",
+            "VB_Name": "Urban Capital (James Street) Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2021-01-19",
+            "HCRA_INITIALLICENSEDATE": "2021-01-19 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2024-01-15 21:38:06.000 +0000",
-            "Expiry Date": "2025-01-20",
+            "HCRA_LICENSERENEWEDON": "2026-12-10T14:24:54.000Z",
+            "Expiry_Date": "2028-01-20 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "17 Nelson Street",
             "TELEPHONE": "416-304-0431",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.urbancapital.ca",
             "EMAIL": "rotundo@urbancapital.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 106,
+            "SUMM_TOTAL": 106,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -390,15 +390,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Jameshouse",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Jameshouse",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
-            "Address": " 390 Bank Street ",
-            "# of Units": 127,
-            "# of Terminations": null,
+            "Address": "390 Bank Street and  10 James Street",
+            "#_of_Units": 127,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2025-07-25 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

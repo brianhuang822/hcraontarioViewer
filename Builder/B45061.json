@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B45061",
+            "Account_Number": "B45061",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Oakleigh Holdings Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Oakleigh Holdings Inc.",
             "OPERATINGNAME": null,
             "CITY": "Stouffville",
-            "HCRA_INITIALLICENSEDATE": "2016-09-30",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-12 18:30:10.000 +0000",
-            "Expiry Date": "2024-10-01",
+            "HCRA_INITIALLICENSEDATE": "2016-09-30 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2026-10-01T05:00:21.000Z",
+            "Expiry_Date": "2026-10-01 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "4370 St. John's Sideroad",
             "TELEPHONE": "647-502-5244",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.oakleigh.re",
             "EMAIL": "gc@oakleigh.re",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 70,
-            "SUMM_TOTAL": 70,
-            "SUMM_CC": 1,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_CONDO": 73,
+            "SUMM_TOTAL": 73,
+            "SUMM_CC": 2,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 10205.09,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 10205.09
         }
     ],
     "builderPDOs": [
@@ -93,15 +93,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Matchedash Lofts",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Matchedash Lofts",
+            "Project_Status": "Completed",
             "Location": "ORILLIA",
-            "Address": " 21 Matchedash St. ",
-            "# of Units": 76,
-            "# of Terminations": null,
+            "Address": "21 Matchedash St.",
+            "#_of_Units": 76,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-07-29"
+            "Last_Status_Update": "2021-07-29 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

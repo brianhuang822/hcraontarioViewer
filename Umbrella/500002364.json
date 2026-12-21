@@ -1,26 +1,26 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Welton Custom Homebuilding",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 2,
-            "TOTALUNITS": 339,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Welton Custom Homebuilding",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "30133",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "66 Kirby Avenue",
             "TELEPHONE": "705-994-3358",
             "FAX": null,
             "WEBSITEURL": "https://Sunvalehomes.com",
             "EMAIL": "Mike@sunvalehomes.com",
-            "SUMM_FREEHOLD": 339,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 339,
-            "SUMM_CC": 2,
+            "SUMM_FREEHOLD": 301,
+            "SUMM_CONDO": 33,
+            "SUMM_TOTAL": 334,
+            "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -30,16 +30,25 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "John Welton Custom Homebuilding Ltd.",
-            "MEMBEROPERATINGNAME": "Sunvale Homes",
-            "MEMBERVBNUM": "B25852",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "1000259921 Ontario Inc.",
+            "MemberOperatingName": "1000259921 Ontario Inc.",
+            "MemberVBNum": "B62159",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1000259921 Ontario Inc.",
-            "MEMBEROPERATINGNAME": "1000259921 Ontario Inc.",
-            "MEMBERVBNUM": "B62159",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Mistaya Homes Inc.",
+            "MemberOperatingName": "Mistaya Homes Inc.",
+            "MemberVBNum": "B62955",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "John Welton Custom Homebuilding Ltd.",
+            "MemberOperatingName": "Sunvale Homes",
+            "MemberVBNum": "B25852",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -286,5 +295,17 @@
             "OBC_WARRANTED_DEFECTS": 0
         }
     ],
-    "umbrellaCondoProjects": []
+    "umbrellaCondoProjects": [
+        {
+            "Condo_Project_Name": "Poplar Trails",
+            "Account_Number": "B25852",
+            "Project_Status": "Pending",
+            "Location": "COLLINGWOOD",
+            "Address": "17 Portland St.",
+            "#_of_Units": 90,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        }
+    ]
 }

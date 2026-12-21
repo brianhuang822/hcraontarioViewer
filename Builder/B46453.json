@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46453",
+            "Account_Number": "B46453",
             "Umbrella": "Graywood Group",
-            "Umbrella ID": "12544934",
-            "VB_NAME": "Peter Adelaide GP Inc. as general partner of and on behalf of Peter Adelaide Limited Partnership",
+            "Umbrella_ID": "12544934",
+            "VB_Name": "Peter Adelaide GP Inc. as general partner of and on behalf of Peter Adelaide Limited Partnership",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2017-10-12",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-08-16 20:27:51.000 +0000",
-            "Expiry Date": "2024-10-13",
+            "HCRA_INITIALLICENSEDATE": "2017-10-12 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2026-10-13T05:00:11.000Z",
+            "Expiry_Date": "2026-10-13 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "200 King Street West",
             "TELEPHONE": "416-599-1930",
             "FAX": "416-599-1373",
             "WEBSITEURL": "www.graywoodgroup.com",
-            "EMAIL": "lsieger@graywoodgroup.com",
+            "EMAIL": "TarionHCRA@graywoodgroup.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 485,
-            "SUMM_TOTAL": 485,
+            "SUMM_FREEHOLD": 1,
+            "SUMM_CONDO": 695,
+            "SUMM_TOTAL": 696,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -263,15 +263,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Peter & Adelaide",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Peter & Adelaide",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 108 Peter St. ",
-            "# of Units": 696,
-            "# of Terminations": null,
+            "Address": "108 Peter St.",
+            "#_of_Units": 695,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2023-10-31 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

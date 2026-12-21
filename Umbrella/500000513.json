@@ -1,51 +1,54 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Nexus Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 73,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Nexus Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "186",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "4100.00",
             "ADDRESS": "1070 Stone Church Road East",
             "TELEPHONE": "905-575-6969",
             "FAX": null,
             "WEBSITEURL": "https://nexusdevelopments.ca",
             "EMAIL": "lgomez@nexusdevelopments.ca",
-            "SUMM_FREEHOLD": 2,
-            "SUMM_CONDO": 71,
-            "SUMM_TOTAL": 73,
+            "SUMM_FREEHOLD": 1,
+            "SUMM_CONDO": 86,
+            "SUMM_TOTAL": 87,
             "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 4100,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 4100
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Dawson Drive (Collingwood) Holdings Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B60870",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Montelena Development Corporation",
+            "MemberOperatingName": "Montelena Development Corporation",
+            "MemberVBNum": "B60350",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Nexus Homes Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B43865",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Dawson Drive (Collingwood) Holdings Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B60870",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Montelena Development Corporation",
-            "MEMBEROPERATINGNAME": "Montelena Development Corporation",
-            "MEMBERVBNUM": "B60350",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Nexus Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B43865",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -140,26 +143,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Montelena",
-            "Account Number": "B60350",
-            "Project Status": "Completed",
-            "Location": "HAMILTON",
-            "Address": " 527 Shaver Road And 629 Garner Road West ",
-            "# of Units": 24,
-            "# of Terminations": null,
+            "Condo_Project_Name": "Waterstone",
+            "Account_Number": "B60870",
+            "Project_Status": "Completed",
+            "Location": "COLLINGWOOD",
+            "Address": "Winter Cres / Dawson Dr",
+            "#_of_Units": 68,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-10-18"
+            "Last_Status_Update": "2024-03-05 00:00:00"
         },
         {
-            "Condo Project Name": "Waterstone",
-            "Account Number": "B60870",
-            "Project Status": "In Progress",
-            "Location": "COLLINGWOOD",
-            "Address": " 39 Dawson Drive ",
-            "# of Units": 68,
-            "# of Terminations": null,
+            "Condo_Project_Name": "Montelena",
+            "Account_Number": "B60350",
+            "Project_Status": "Completed",
+            "Location": "HAMILTON",
+            "Address": "527 Shaver Road And 629 Garner Road West",
+            "#_of_Units": 24,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2022-10-18 00:00:00"
         }
     ]
 }

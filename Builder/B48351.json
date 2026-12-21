@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48351",
+            "Account_Number": "B48351",
             "Umbrella": "Elite Living Realty",
-            "Umbrella ID": "500002109",
-            "VB_NAME": "Lakeview Townhomes (Barrie) Inc.",
+            "Umbrella_ID": "500002109",
+            "VB_Name": "Lakeview Townhomes (Barrie) Inc.",
             "OPERATINGNAME": null,
             "CITY": "Barrie",
-            "HCRA_INITIALLICENSEDATE": "2020-10-14",
+            "HCRA_INITIALLICENSEDATE": "2020-10-14 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-10-11 20:39:00.000 +0000",
-            "Expiry Date": "2024-10-15",
+            "HCRA_LICENSERENEWEDON": "2026-09-15T14:49:02.000Z",
+            "Expiry_Date": "2027-10-15 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "145 Welham road",
             "TELEPHONE": "705-770-4322",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "Lakeviewtowns.com",
             "EMAIL": "tzarcone@rogers.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 6,
+            "SUMM_TOTAL": 6,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -98,15 +98,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Lakeview Townhomes Barrie",
-            "Project Status": null,
+            "Condo_Project_Name": "Lakeview Townhomes Barrie",
+            "Project_Status": "In Progress",
             "Location": "BARRIE",
-            "Address": " 1 MILBURN ",
-            "# of Units": 14,
-            "# of Terminations": null,
+            "Address": "1 MILBURN",
+            "#_of_Units": 14,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

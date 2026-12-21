@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Zamani Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 27,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Zamani Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "70",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "158 Owen Blvd",
             "TELEPHONE": "416/443-6205",
             "FAX": "416-443-9755",
             "WEBSITEURL": "www.zamanihomes.com",
             "EMAIL": "bobzamani@rogers.blackberry.net",
-            "SUMM_FREEHOLD": 27,
+            "SUMM_FREEHOLD": 7,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 27,
+            "SUMM_TOTAL": 7,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,34 +30,39 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Zamani Homes (Lorraine Park) Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B37885",
-            "MEMBERLICENCESTATUS": "Refused"
+            "MemberName": "Zamani Homes Ltd.",
+            "MemberOperatingName": "Zamani Homes",
+            "MemberVBNum": "B31902",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Zamani Homes (Eagle Heights) Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41399",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Zamani Homes (Eagle Heights) Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41399",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Zamani Homes (Lorraine Park) Ltd.",
-            "MEMBEROPERATINGNAME": "Zamani Homes",
-            "MEMBERVBNUM": "B38659",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Zamani Homes (Lorraine Park) Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B37885",
+            "MemberLicenceStatus": "Refused",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Zamani Homes Ltd.",
-            "MEMBEROPERATINGNAME": "Zamani Homes",
-            "MEMBERVBNUM": "B31902",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Zamani Homes (Lorraine Park) Ltd.",
+            "MemberOperatingName": "Zamani Homes",
+            "MemberVBNum": "B38659",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Zamani Homes (Eagle Heights) Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B44312",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Zamani Homes (Eagle Heights) Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B44312",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -130,15 +135,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Lorraine Park",
-            "Account Number": "B38659",
-            "Project Status": null,
+            "Condo_Project_Name": "Lorraine Park",
+            "Account_Number": "B38659",
+            "Project_Status": "Pending",
             "Location": "TORONTO",
             "Address": "99 Finch Ave., West",
-            "# of Units": 25,
-            "# of Terminations": null,
+            "#_of_Units": 25,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ]
 }

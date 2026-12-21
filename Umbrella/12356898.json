@@ -1,26 +1,26 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Hearthstone Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 2,
-            "TOTALUNITS": 138,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Hearthstone Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "1262",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "73 Hincks Street",
             "TELEPHONE": "519-662-9989",
             "FAX": "519-662-9410",
             "WEBSITEURL": null,
             "EMAIL": "louishearthstone@hotmail.com",
-            "SUMM_FREEHOLD": 136,
+            "SUMM_FREEHOLD": 126,
             "SUMM_CONDO": 2,
-            "SUMM_TOTAL": 138,
-            "SUMM_CC": 2,
+            "SUMM_TOTAL": 128,
+            "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -30,34 +30,39 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Louis Veenstra Construction Limited",
-            "MEMBEROPERATINGNAME": "Hearthstone Homes",
-            "MEMBERVBNUM": "B22659",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Hearthstone Homes (2005) Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B36730",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Hearthstone Homes (2005) Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B36730",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Hearthstone Homes (Waterloo) Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41930",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Hearthstone Homes (Waterloo) Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41930",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "1817986 Ontario Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B40862",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Earth Park Homes (Stratford 2018) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47674",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Earth Park Homes (Stratford 2018) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47674",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1817986 Ontario Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B40862",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Louis Veenstra Construction Limited",
+            "MemberOperatingName": "Hearthstone Homes",
+            "MemberVBNum": "B22659",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -306,15 +311,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "300 Snyder's Road",
-            "Account Number": "B36730",
-            "Project Status": null,
+            "Condo_Project_Name": "300 Snyder's Road",
+            "Account_Number": "B36730",
+            "Project_Status": "Pending",
             "Location": "BADEN",
             "Address": "300 Snyder's Rd. E.",
-            "# of Units": 20,
-            "# of Terminations": null,
+            "#_of_Units": 20,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ]
 }

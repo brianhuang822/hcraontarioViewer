@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Domus Developments",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 3,
-            "TOTALUNITS": 185,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Domus Developments",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 3,
+            "TotalUnits": "5992",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "200 Village Walk Boulevard",
             "TELEPHONE": "519-439-3881",
             "FAX": "519-439-3882",
             "WEBSITEURL": "www.domusdev.com",
             "EMAIL": "dmescia@domusdev.com",
-            "SUMM_FREEHOLD": 57,
-            "SUMM_CONDO": 128,
-            "SUMM_TOTAL": 185,
+            "SUMM_FREEHOLD": 59,
+            "SUMM_CONDO": 92,
+            "SUMM_TOTAL": 151,
             "SUMM_CC": 3,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,58 +30,60 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Lake View (Port Stanley) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B30749",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Domus Developments (London) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B30427",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "North Point (London) Inc.",
-            "MEMBEROPERATINGNAME": "North Point Lofts",
-            "MEMBERVBNUM": "B38760",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Sunningdale Meadows (Domus) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B43516",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "River Oaks (London) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B34526",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Woodland Village (London) Inc.",
+            "MemberOperatingName": "Woodland Village",
+            "MemberVBNum": "B40486",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Woodland Village (London) Inc.",
-            "MEMBEROPERATINGNAME": "Woodland Village",
-            "MEMBERVBNUM": "B40486",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "North Point (London) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B43652",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Domus Developments (London) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B30427",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "River Oaks (London) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B34526",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Richmond Village (London) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B42619",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Lake View (Port Stanley) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B30749",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "North Point (London) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B43652",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Dalewood Glen Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B28507",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Sunningdale Meadows (Domus) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B43516",
-            "MEMBERLICENCESTATUS": "Expired"
-        },
-        {
-            "MEMBERNAME": "Dalewood Glen Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B28507",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "North Point (London) Inc.",
+            "MemberOperatingName": "North Point Lofts",
+            "MemberVBNum": "B38760",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -330,169 +332,158 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "RIVER OAKS",
-            "Account Number": "B34526",
-            "Project Status": null,
-            "Location": "LONDON",
-            "Address": "1515 Shore Rd.",
-            "# of Units": 35,
-            "# of Terminations": null,
+            "Condo_Project_Name": "Compass Point Condos",
+            "Account_Number": "B30427",
+            "Project_Status": "Completed",
+            "Location": "PORT STANLEY",
+            "Address": "63 Compass Trail Rd.",
+            "#_of_Units": 11,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2024-07-05 00:00:00"
         },
         {
-            "Condo Project Name": "SUNNINGDALE MEADOWS",
-            "Account Number": "B43516",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Compass Point Condos",
+            "Account_Number": "B30427",
+            "Project_Status": "Completed",
+            "Location": "PORT STANLEY",
+            "Address": "63 Compass Trail Rd.",
+            "#_of_Units": 15,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2023-06-28 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Compass Point Condos",
+            "Account_Number": "B30427",
+            "Project_Status": "Completed",
+            "Location": "PORT STANLEY",
+            "Address": "63 Compass Trail Rd.",
+            "#_of_Units": 23,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2022-12-01 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "SUNNINGDALE MEADOWS",
+            "Account_Number": "B43516",
+            "Project_Status": "Completed",
             "Location": "LONDON",
             "Address": "2215 Callighham Dr.",
-            "# of Units": 15,
-            "# of Terminations": null,
+            "#_of_Units": 15,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-05-09"
+            "Last_Status_Update": "2018-05-09 00:00:00"
         },
         {
-            "Condo Project Name": "SUNNINGDALE MEADOWS",
-            "Account Number": "B43516",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "SUNNINGDALE MEADOWS",
+            "Account_Number": "B43516",
+            "Project_Status": "Completed",
             "Location": "LONDON",
             "Address": "2215 Callingham Dr.",
-            "# of Units": 18,
-            "# of Terminations": null,
+            "#_of_Units": 18,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-07-21"
+            "Last_Status_Update": "2017-07-21 00:00:00"
         },
         {
-            "Condo Project Name": "North Point Lofts",
-            "Account Number": "B43652",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "North Point Lofts",
+            "Account_Number": "B43652",
+            "Project_Status": "Completed",
             "Location": "LONDON",
-            "Address": "1705 Fiddlehead Place",
-            "# of Units": 51,
-            "# of Terminations": null,
+            "Address": " 1705 Fiddlehead Place ",
+            "#_of_Units": 51,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-10-25"
+            "Last_Status_Update": "2016-10-25 00:00:00"
         },
         {
-            "Condo Project Name": "Richmond Village Towns",
-            "Account Number": "B42619",
-            "Project Status": "Completed",
-            "Location": "LONDON",
-            "Address": "275 Callaway Rd.",
-            "# of Units": 10,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-07-18"
-        },
-        {
-            "Condo Project Name": "SUNNINGDALE MEADOWS",
-            "Account Number": "B43516",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "SUNNINGDALE MEADOWS",
+            "Account_Number": "B43516",
+            "Project_Status": "Completed",
             "Location": "LONDON",
             "Address": "2215 Callingham Dr.",
-            "# of Units": 22,
-            "# of Terminations": null,
+            "#_of_Units": 22,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-04-25"
+            "Last_Status_Update": "2016-04-25 00:00:00"
         },
         {
-            "Condo Project Name": "Richmond Village Towns",
-            "Account Number": "B42619",
-            "Project Status": "Completed",
-            "Location": "LONDON",
-            "Address": "275 Callaway Rd.",
-            "# of Units": 15,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-02-12"
-        },
-        {
-            "Condo Project Name": "Richmond Village Towns",
-            "Account Number": "B42619",
-            "Project Status": "Completed",
-            "Location": "LONDON",
-            "Address": "275 Callaway Rd.",
-            "# of Units": 23,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2015-03-12"
-        },
-        {
-            "Condo Project Name": "Woodland Village",
-            "Account Number": "B40486",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Woodland Village",
+            "Account_Number": "B40486",
+            "Project_Status": "Completed",
             "Location": "LONDON",
             "Address": "112 North Centre Rd.",
-            "# of Units": 25,
-            "# of Terminations": null,
+            "#_of_Units": 25,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2011-06-15"
+            "Last_Status_Update": "2011-06-15 00:00:00"
         },
         {
-            "Condo Project Name": "DALEWOOD GLEN",
-            "Account Number": "B28507",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "DALEWOOD GLEN",
+            "Account_Number": "B28507",
+            "Project_Status": "Completed",
             "Location": "ST. THOMAS",
             "Address": " 87 Donker Dr. ",
-            "# of Units": 6,
-            "# of Terminations": null,
+            "#_of_Units": 6,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2005-06-20"
+            "Last_Status_Update": "2005-06-20 00:00:00"
         },
         {
-            "Condo Project Name": "LAKE VIEW ESTATES",
-            "Account Number": "B30749",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "LAKE VIEW ESTATES",
+            "Account_Number": "B30749",
+            "Project_Status": "Completed",
             "Location": "PORT STANLEY",
             "Address": " 375 Edith Cavel Blvd. ",
-            "# of Units": 7,
-            "# of Terminations": null,
+            "#_of_Units": 7,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2004-08-13"
+            "Last_Status_Update": "2004-08-13 00:00:00"
         },
         {
-            "Condo Project Name": "DALEWOOD GLEN",
-            "Account Number": "B28507",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "DALEWOOD GLEN",
+            "Account_Number": "B28507",
+            "Project_Status": "Completed",
             "Location": "ST. THOMAS",
             "Address": " 87 Donker Dr. ",
-            "# of Units": 6,
-            "# of Terminations": null,
+            "#_of_Units": 6,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2003-10-15"
+            "Last_Status_Update": "2003-10-15 00:00:00"
         },
         {
-            "Condo Project Name": "DALEWOOD GLEN",
-            "Account Number": "B28507",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "DALEWOOD GLEN",
+            "Account_Number": "B28507",
+            "Project_Status": "Completed",
             "Location": "ST THOMAS",
             "Address": "87 Donker Dr.",
-            "# of Units": 7,
-            "# of Terminations": null,
+            "#_of_Units": 7,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2002-05-08"
+            "Last_Status_Update": "2002-05-08 00:00:00"
         },
         {
-            "Condo Project Name": "Compass Point Condos",
-            "Account Number": "B30427",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Compass Point Condos",
+            "Account_Number": "B30427",
+            "Project_Status": "Pending",
             "Location": "PORT STANLEY",
-            "Address": " 63 Compass Trail Rd. ",
-            "# of Units": 23,
-            "# of Terminations": null,
+            "Address": "62 Compass Trail",
+            "#_of_Units": 25,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "Compass Point Condos",
-            "Account Number": "B30427",
-            "Project Status": "In Progress",
-            "Location": "PORT STANLEY",
-            "Address": " 63 Compass Trail Rd. ",
-            "# of Units": 29,
-            "# of Terminations": null,
+            "Condo_Project_Name": "RIVER OAKS",
+            "Account_Number": "B34526",
+            "Project_Status": "Pending",
+            "Location": "LONDON",
+            "Address": "1515 Shore Rd.",
+            "#_of_Units": 35,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ]
 }

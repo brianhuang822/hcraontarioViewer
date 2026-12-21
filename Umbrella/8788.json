@@ -1,94 +1,100 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Brookstone Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 0,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Brookstone Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": null,
+            "TotalUnits": null,
+            "CondoCount": null,
+            "TOTAL_CLAIMS": null,
             "ADDRESS": "115 Sheppard Ave. W.",
             "TELEPHONE": "(416) 222-0932",
             "FAX": "(416) 222-9632",
             "WEBSITEURL": null,
             "EMAIL": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Brookstone Building Corporation",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B26347",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Brookstone Building Corporation",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B26347",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Aridor Investments Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B23771",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Manor Hill Properties Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B32314",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Centrepark Properties Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B36874",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Centrepark Properties Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B36874",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Manor Hill Properties Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B32314",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Aridor Investments Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B23771",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Bolt Properties Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B28152",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Brookstone (Alderwood) Inc.",
+            "MemberOperatingName": "Brookstone Homes",
+            "MemberVBNum": "B36473",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Brookstone (Alderwood) Inc.",
-            "MEMBEROPERATINGNAME": "Brookstone Homes",
-            "MEMBERVBNUM": "B36473",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Bolt Properties Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B28152",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Alderwood Court",
-            "Account Number": "B36473",
-            "Project Status": null,
-            "Location": "TORONTO",
-            "Address": "450 Horner Ave.",
-            "# of Units": 10,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "BROOKSTONE HOMES",
-            "Account Number": "B28152",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "BROOKSTONE HOMES",
+            "Account_Number": "B28152",
+            "Project_Status": "Completed",
             "Location": "BRAMPTON",
             "Address": "120 Railroad St.",
-            "# of Units": 51,
-            "# of Terminations": null,
+            "#_of_Units": 51,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2000-11-14"
+            "Last_Status_Update": "2000-11-14 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Alderwood Court",
+            "Account_Number": "B36473",
+            "Project_Status": "Pending",
+            "Location": "TORONTO",
+            "Address": "450 Horner Ave.",
+            "#_of_Units": 10,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

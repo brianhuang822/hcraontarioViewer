@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B32946",
+            "Account_Number": "B32946",
             "Umbrella": "Freure Homes",
-            "Umbrella ID": "1481",
-            "VB_NAME": "Freure Crossroads Limited",
+            "Umbrella_ID": "1481",
+            "VB_Name": "Freure Crossroads Limited",
             "OPERATINGNAME": null,
             "CITY": "Kitchener",
-            "HCRA_INITIALLICENSEDATE": "2003-01-27",
+            "HCRA_INITIALLICENSEDATE": "2003-01-27 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-05 14:36:41.000 +0000",
-            "Expiry Date": "2024-08-01",
+            "HCRA_LICENSERENEWEDON": "2026-06-03T12:22:59.000Z",
+            "Expiry_Date": "2027-08-01 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "501 Krug Street",
             "TELEPHONE": "519-578-7771",
             "FAX": "519-578-1981",
             "WEBSITEURL": "www.freure.com",
             "EMAIL": "dfreure@freure.com",
-            "ACCOUNTNUMBER": "B32946",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -240,55 +240,56 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Windflower Terrace Phase II",
-            "Project Status": null,
-            "Location": "KITCHENER",
-            "Address": "353 Wildflower Cres.",
-            "# of Units": 48,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Windflower Terrace",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Windflower Terrace",
+            "Project_Status": "Completed",
             "Location": "KITCHENER",
             "Address": "535 Windflower Crescent",
-            "# of Units": 5,
-            "# of Terminations": null,
+            "#_of_Units": 5,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2010-03-18"
+            "Last_Status_Update": "2010-03-18 00:00:00"
         },
         {
-            "Condo Project Name": "Windflower Terrace",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Windflower Terrace",
+            "Project_Status": "Completed",
             "Location": "KITCHENER",
             "Address": "535 Windflower Crescent",
-            "# of Units": 13,
-            "# of Terminations": null,
+            "#_of_Units": 13,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2009-07-08"
+            "Last_Status_Update": "2009-07-08 00:00:00"
         },
         {
-            "Condo Project Name": "Windflower Terrace",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Windflower Terrace",
+            "Project_Status": "Completed",
             "Location": "KITCHENER",
             "Address": "535 Windflower Cres.",
-            "# of Units": 15,
-            "# of Terminations": null,
+            "#_of_Units": 15,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2008-12-05"
+            "Last_Status_Update": "2008-12-05 00:00:00"
         },
         {
-            "Condo Project Name": "Windflower Terrace",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Windflower Terrace",
+            "Project_Status": "Completed",
             "Location": "KITCHENER",
-            "Address": " 535 Windflower Cres. ",
-            "# of Units": 27,
-            "# of Terminations": null,
+            "Address": "535 Windflower Cres.",
+            "#_of_Units": 27,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2008-02-28"
+            "Last_Status_Update": "2008-02-28 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Windflower Terrace Phase II",
+            "Project_Status": "Pending",
+            "Location": "KITCHENER",
+            "Address": "353 Wildflower Cres.",
+            "#_of_Units": 48,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

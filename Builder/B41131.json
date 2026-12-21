@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B41131",
+            "Account_Number": "B41131",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Duane Erb Construction Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Duane Erb Construction Inc.",
             "OPERATINGNAME": null,
             "CITY": "Waterloo",
-            "HCRA_INITIALLICENSEDATE": "2011-04-27",
+            "HCRA_INITIALLICENSEDATE": "2011-04-27 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-03-31 17:25:52.000 +0000",
-            "Expiry Date": "2024-04-28",
+            "HCRA_LICENSERENEWEDON": "2026-03-09T13:47:08.000Z",
+            "Expiry_Date": "2027-04-28 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "3 Colby Court",
             "TELEPHONE": "519-884-0340",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.duaneerb.com",
             "EMAIL": "steve@duaneerb.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
+            "SUMM_FREEHOLD": 1,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_TOTAL": 1,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -99,5 +99,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

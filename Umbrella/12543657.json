@@ -1,17 +1,17 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Hanson Development Group",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 103,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Hanson Development Group",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": 446168.76,
+            "OutstandingAmtTab": 0,
+            "Breach": 446168.76,
+            "LowRise": null,
+            "ChargeableConciliation": 4,
+            "TotalUnits": null,
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "391203.85",
             "ADDRESS": "5700 Yonge Street",
             "TELEPHONE": "416-733-0902",
             "FAX": "416-733-0925",
@@ -20,26 +20,28 @@
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 103,
             "SUMM_TOTAL": 103,
-            "SUMM_CC": 1,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_CC": 4,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 391203.85,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 391203.85
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Rainbow Village Scarborough Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B9534",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Rainbow Village Scarborough Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B9534",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Somerset Gables Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B44664",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Somerset Gables Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B44664",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -156,59 +158,59 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "The Seasons on Little Lake",
-            "Account Number": "B44664",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Seasons on Little Lake",
+            "Account_Number": "B44664",
+            "Project_Status": "Completed",
             "Location": "MIDLAND",
-            "Address": " 16831 Hwy 12 ",
-            "# of Units": 55,
-            "# of Terminations": null,
+            "Address": "Allison Lane",
+            "#_of_Units": 19,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-11-26"
+            "Last_Status_Update": "2024-01-23 00:00:00"
         },
         {
-            "Condo Project Name": "RAINBOW VILLAGE EGLINTON",
-            "Account Number": "B9534",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Seasons on Little Lake",
+            "Account_Number": "B44664",
+            "Project_Status": "Completed",
+            "Location": "MIDLAND",
+            "Address": "16831 Hwy 12",
+            "#_of_Units": 31,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2023-09-05 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "The Seasons on Little Lake",
+            "Account_Number": "B44664",
+            "Project_Status": "Completed",
+            "Location": "MIDLAND",
+            "Address": "16831 Hwy 12",
+            "#_of_Units": 55,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2021-11-26 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "RAINBOW VILLAGE EGLINTON",
+            "Account_Number": "B9534",
+            "Project_Status": "Completed",
             "Location": "SCARBOROUGH",
             "Address": "2466-2472 Eglinton E.",
-            "# of Units": 301,
-            "# of Terminations": null,
+            "#_of_Units": 301,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1990-12-07"
+            "Last_Status_Update": "1990-12-07 00:00:00"
         },
         {
-            "Condo Project Name": "RAINBOW VILLAGE",
-            "Account Number": "B9534",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "RAINBOW VILLAGE",
+            "Account_Number": "B9534",
+            "Project_Status": "Completed",
             "Location": "SCARBOROUGH",
             "Address": "2460-2472 Eglinton Ave. East",
-            "# of Units": 334,
-            "# of Terminations": null,
+            "#_of_Units": 334,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1990-11-16"
-        },
-        {
-            "Condo Project Name": "The Seasons on Little Lake",
-            "Account Number": "B44664",
-            "Project Status": "In Progress",
-            "Location": "MIDLAND",
-            "Address": " 16831 Hwy 12 ",
-            "# of Units": 19,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
-        },
-        {
-            "Condo Project Name": "The Seasons on Little Lake",
-            "Account Number": "B44664",
-            "Project Status": "In Progress",
-            "Location": "MIDLAND",
-            "Address": " 16831 Hwy 12 ",
-            "# of Units": 31,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "1990-11-16 00:00:00"
         }
     ]
 }

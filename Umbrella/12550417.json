@@ -1,26 +1,26 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Sterling Group",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 88,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Sterling Group",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "1500",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "20 Rivermede Road",
             "TELEPHONE": "905-669-8399",
             "FAX": null,
             "WEBSITEURL": "www.sterlinggroupcorp.com",
             "EMAIL": "pfederico@sterlinggroupcorp.com",
-            "SUMM_FREEHOLD": 88,
+            "SUMM_FREEHOLD": 150,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 88,
-            "SUMM_CC": 0,
+            "SUMM_TOTAL": 150,
+            "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -30,28 +30,32 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Sterling Homes (Blue Mountain) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B45021",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Sterling Homes (Blue Mountain) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B45021",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Sterling Homes (Westbury Rd) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47774",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Sterling Homes (Westbury Rd) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47774",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Sterling Homes (Weston Rd) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48985",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Orillia (144 Elgin St.) Ventures Inc.",
+            "MemberOperatingName": "Orillia (144 Elgin St.) Ventures Inc.",
+            "MemberVBNum": "B48551",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "ORILLIA (144 ELGIN ST.) VENTURES INC.",
-            "MEMBEROPERATINGNAME": "ORILLIA (144 ELGIN ST.) VENTURES INC.",
-            "MEMBERVBNUM": "B48551",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Sterling Homes (Weston Rd) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48985",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -190,26 +194,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Blue Horizon",
-            "Account Number": "B45021",
-            "Project Status": null,
+            "Condo_Project_Name": "Blue Horizon",
+            "Account_Number": "B45021",
+            "Project_Status": "Pending",
             "Location": "BLUE MOUNTAINS",
             "Address": "277 Jozo Weiber",
-            "# of Units": 9,
-            "# of Terminations": null,
+            "#_of_Units": 9,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "Fresh Orillia",
-            "Account Number": "B48551",
-            "Project Status": null,
+            "Condo_Project_Name": "Fresh Orillia",
+            "Account_Number": "B48551",
+            "Project_Status": "Pending",
             "Location": "ORILLIA",
             "Address": " 144 EGLIN ST. ",
-            "# of Units": 60,
-            "# of Terminations": null,
+            "#_of_Units": 60,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ]
 }

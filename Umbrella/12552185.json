@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Fifth Avenue Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 47,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Fifth Avenue Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "4726",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "101 B Roytec  Road",
             "TELEPHONE": "289-371-0291",
             "FAX": null,
             "WEBSITEURL": " ",
             "EMAIL": "info@fifthavenuehomes.ca",
-            "SUMM_FREEHOLD": 41,
-            "SUMM_CONDO": 6,
-            "SUMM_TOTAL": 47,
+            "SUMM_FREEHOLD": 47,
+            "SUMM_CONDO": 26,
+            "SUMM_TOTAL": 73,
             "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,34 +30,46 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Fifth Avenue Homes (Woodbridge) Inc.",
-            "MEMBEROPERATINGNAME": "Fifth Avenue Homes (Woodbridge) Inc.",
-            "MEMBERVBNUM": "B62463",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Fifth Avenue Homes (King City) Inc.",
+            "MemberOperatingName": "Fifth Avenue Homes (King City) Inc.",
+            "MemberVBNum": "B61995",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Fifth Avenue Homes (King West) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B61084",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Fifth Avenue Homes (Newmarket) Inc.",
+            "MemberOperatingName": "Fifth Avenue Homes (Newmarket) Inc.",
+            "MemberVBNum": "B63933",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Fifth Avenue Luxury Homes Inc.",
-            "MEMBEROPERATINGNAME": "Fifth Avenue Homes",
-            "MEMBERVBNUM": "B45369",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Fifth Avenue Homes (King West) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B61084",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Fifth Avenue Homes (King City) Inc.",
-            "MEMBEROPERATINGNAME": "Fifth Avenue Homes (King City) Inc.",
-            "MEMBERVBNUM": "B61995",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Fifth Avenue Luxury Homes Inc.",
+            "MemberOperatingName": "Fifth Avenue Homes",
+            "MemberVBNum": "B45369",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Fifth Avenue (King North) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B45878",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Fifth Avenue Homes (Woodbridge) Inc.",
+            "MemberOperatingName": "Fifth Avenue Homes (Woodbridge) Inc.",
+            "MemberVBNum": "B62463",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "Fifth Avenue (King North) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B45878",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -152,15 +164,37 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Fifth Avenue Homes, Richmond Hill Phase 2",
-            "Account Number": "B61084",
-            "Project Status": "In Progress",
-            "Location": "RICHMOND HILL",
-            "Address": " 4,6,8,10 McCachen Steet ",
-            "# of Units": 36,
-            "# of Terminations": null,
+            "Condo_Project_Name": "Fifth Avenue Homes, King City",
+            "Account_Number": "B61995",
+            "Project_Status": "In Progress",
+            "Location": "KING CITY",
+            "Address": "2000 Kings Road",
+            "#_of_Units": 26,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Fifth Avenue Homes, Richmond Hill Phase 2",
+            "Account_Number": "B61084",
+            "Project_Status": "In Progress",
+            "Location": "RICHMOND HILL",
+            "Address": "4,6,8,10 McCachen Steet",
+            "#_of_Units": 36,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Fifth Avenue Homes, Woodbridge",
+            "Account_Number": "B62463",
+            "Project_Status": "In Progress",
+            "Location": "WOODBRIDGE",
+            "Address": "8487 Islington Ave",
+            "#_of_Units": 23,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

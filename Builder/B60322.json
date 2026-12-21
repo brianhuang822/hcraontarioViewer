@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60322",
+            "Account_Number": "B60322",
             "Umbrella": "Plazacomm",
-            "Umbrella ID": "500001351",
-            "VB_NAME": "One Thompson Inc.",
+            "Umbrella_ID": "500001351",
+            "VB_Name": "One Thompson Inc.",
             "OPERATINGNAME": "Mill Street Courtyards",
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2021-06-30",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-11 17:06:51.000 +0000",
-            "Expiry Date": "2024-07-01",
+            "HCRA_INITIALLICENSEDATE": "2021-06-30 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2024-07-01T05:00:05.000Z",
+            "Expiry_Date": "2024-07-01 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "10 Wanless Avenue",
             "TELEPHONE": "416-481-2222",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "https://www.plazacomm.com/",
             "EMAIL": "agold@plazacorp.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -86,15 +86,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Mill Street Courtyards",
-            "Project Status": null,
+            "Condo_Project_Name": "Mill Street Courtyards",
+            "Project_Status": "Pending",
             "Location": "PORT HOPE",
-            "Address": "  Mill St. N. ",
-            "# of Units": 15,
-            "# of Terminations": null,
+            "Address": "Mill St. N.",
+            "#_of_Units": 15,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

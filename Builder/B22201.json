@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B22201",
+            "Account_Number": "B22201",
             "Umbrella": "Klemencic Homes",
-            "Umbrella ID": "3464",
-            "VB_NAME": "Klemencic Homes Inc.",
+            "Umbrella_ID": "3464",
+            "VB_Name": "Klemencic Homes Inc.",
             "OPERATINGNAME": null,
             "CITY": "Trenton",
-            "HCRA_INITIALLICENSEDATE": "1992-06-17",
+            "HCRA_INITIALLICENSEDATE": "1992-06-17 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-23 16:42:02.000 +0000",
-            "Expiry Date": "2024-06-18",
+            "HCRA_LICENSERENEWEDON": "2026-05-08T20:12:46.000Z",
+            "Expiry_Date": "2027-06-18 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "499 Dundas Street West",
             "TELEPHONE": "613-392-3437",
             "FAX": "613-651-9339",
             "WEBSITEURL": "www.klemencichomes.com",
             "EMAIL": "info@klemencichomes.com",
-            "ACCOUNTNUMBER": "B22201",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 527,
-            "SUMM_CONDO": 26,
-            "SUMM_TOTAL": 553,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": 485,
+            "SUMM_CONDO": 86,
+            "SUMM_TOTAL": 571,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -105,35 +105,46 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Hillside Flats",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Hillside Flats",
+            "Project_Status": "Completed",
             "Location": "QUINTE WEST",
-            "Address": " 30 Hillside Meadow Drive ",
-            "# of Units": 29,
-            "# of Terminations": null,
+            "Address": "10 Hillside Meadow Drive",
+            "#_of_Units": 29,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2023-12-12"
+            "Last_Status_Update": "2026-09-18 00:00:00"
         },
         {
-            "Condo Project Name": "Hillside Flats",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Hillside Flats",
+            "Project_Status": "Completed",
             "Location": "QUINTE WEST",
-            "Address": " 10 Hillside Meadow Drive ",
-            "# of Units": 29,
-            "# of Terminations": null,
+            "Address": "20 Hillside Meadow Drive",
+            "#_of_Units": 34,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2025-01-21 00:00:00"
         },
         {
-            "Condo Project Name": "Hillside Flats",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Hillside Flats",
+            "Project_Status": "Completed",
             "Location": "QUINTE WEST",
-            "Address": " 20 Hillside Meadow Drive ",
-            "# of Units": 34,
-            "# of Terminations": null,
+            "Address": "30 Hillside Meadow Drive",
+            "#_of_Units": 29,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2023-12-12 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Orchard Flats (Phase 1)",
+            "Project_Status": "Pending",
+            "Location": "QUINTE WEST",
+            "Address": "224 Hillside Meadow Drive",
+            "#_of_Units": 34,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

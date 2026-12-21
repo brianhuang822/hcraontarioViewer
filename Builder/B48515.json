@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48515",
+            "Account_Number": "B48515",
             "Umbrella": "Windmill Development Group",
-            "Umbrella ID": "12539748",
-            "VB_NAME": "Windmill Green Fund LP VI",
+            "Umbrella_ID": "12539748",
+            "VB_Name": "Windmill Green Fund LP VI",
             "OPERATINGNAME": null,
             "CITY": "Ottawa",
-            "HCRA_INITIALLICENSEDATE": "2020-11-16",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-12-15 19:15:40.000 +0000",
-            "Expiry Date": "2024-11-17",
+            "HCRA_INITIALLICENSEDATE": "2020-11-16 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2026-11-17T06:01:10.000Z",
+            "Expiry_Date": "2026-11-17 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "150 Elgin Street",
             "TELEPHONE": "416-712-0782",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "norma.thiessen@windmilldevelopments.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 1,
-            "SUMM_TOTAL": 1,
+            "SUMM_FREEHOLD": 3,
+            "SUMM_CONDO": 19,
+            "SUMM_TOTAL": 22,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -142,15 +142,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Stone Abbey",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Stone Abbey",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
-            "Address": " 15 Aylmer Ave. ",
-            "# of Units": 19,
-            "# of Terminations": null,
+            "Address": "11 Galt Street",
+            "#_of_Units": 19,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2024-09-25 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

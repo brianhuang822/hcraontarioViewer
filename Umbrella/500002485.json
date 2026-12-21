@@ -1,16 +1,16 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "YEDA Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": null,
-            "TOTALUNITS": null,
-            "CONDOCOUNT": null,
+            "UmbrellaName": "YEDA Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": null,
+            "TotalUnits": null,
+            "CondoCount": null,
             "TOTAL_CLAIMS": null,
             "ADDRESS": "160 East Beaver Creek Road",
             "TELEPHONE": "905-881-8818",
@@ -30,18 +30,32 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "2788687 Ontario Inc.as a general partner of and on behalf of 6481 Main Street Stouffville Limited Partnership",
-            "MEMBEROPERATINGNAME": "2788687 Ontario Inc.as a general partner of and on behalf of 6481 Main Street Stouffville Limited Partnership",
-            "MEMBERVBNUM": "B62356",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "2788687 Ontario Inc.as a general partner of and on behalf of 6481 Main Street Stouffville Limited Partnership",
+            "MemberOperatingName": "2788687 Ontario Inc.as a general partner of and on behalf of 6481 Main Street Stouffville Limited Partnership",
+            "MemberVBNum": "B62356",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "YEDA Homes Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B61372",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "YEDA Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B61372",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [],
-    "umbrellaCondoProjects": []
+    "umbrellaCondoProjects": [
+        {
+            "Condo_Project_Name": "Flint Village",
+            "Account_Number": "B62356",
+            "Project_Status": "Cancelled",
+            "Location": "WHITCHURCH-STOUFFVILLE",
+            "Address": "6461-6487 Main Steet",
+            "#_of_Units": 60,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": "Sales threshold not met",
+            "Last_Status_Update": null
+        }
+    ]
 }

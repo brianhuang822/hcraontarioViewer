@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B61966",
+            "Account_Number": "B61966",
             "Umbrella": "Greenpark Homes",
-            "Umbrella ID": "1489",
-            "VB_NAME": "Nailstone Construction Corp.",
-            "OPERATINGNAME": "Nailstone Construction Corp.",
-            "CITY": "CONCORD",
-            "HCRA_INITIALLICENSEDATE": "2023-03-02",
+            "Umbrella_ID": "1489",
+            "VB_Name": "Nailstone Construction Corp.",
+            "OPERATINGNAME": null,
+            "CITY": "Concord",
+            "HCRA_INITIALLICENSEDATE": "2023-03-02 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-03-02 21:10:54.000 +0000",
-            "Expiry Date": "2024-03-03",
+            "HCRA_LICENSERENEWEDON": "2026-03-31T13:26:47.000Z",
+            "Expiry_Date": "2027-03-03 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
-            "ADDRESS": "8700 DUFFERIN STREET",
+            "ADDRESS": "8700 Dufferin Street",
             "TELEPHONE": "416-661-5329",
             "FAX": null,
             "WEBSITEURL": null,
             "EMAIL": "saversa@greenpark.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": null,
-            "SUMM_CONDO": null,
-            "SUMM_TOTAL": null,
-            "SUMM_CC": null,
-            "SUMM_MINOR": null,
-            "SUMM_MINOR_AMT": null,
-            "SUMM_MAJOR": null,
-            "SUMM_MAJOR_AMT": null,
-            "SUMM_TOTAL_CLAIMS": null
+            "SUMM_FREEHOLD": 4,
+            "SUMM_CONDO": 0,
+            "SUMM_TOTAL": 4,
+            "SUMM_CC": 0,
+            "SUMM_MINOR": 0,
+            "SUMM_MINOR_AMT": 0,
+            "SUMM_MAJOR": 0,
+            "SUMM_MAJOR_AMT": 0,
+            "SUMM_TOTAL_CLAIMS": 0
         }
     ],
     "builderPDOs": [
@@ -3780,5 +3780,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

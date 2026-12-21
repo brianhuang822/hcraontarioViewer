@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48204",
+            "Account_Number": "B48204",
             "Umbrella": "Tiffany Park Homes",
-            "Umbrella ID": "11656309",
-            "VB_NAME": "MT Pleasant Roehampton Developments Limited",
+            "Umbrella_ID": "11656309",
+            "VB_Name": "MT Pleasant Roehampton Developments Limited",
             "OPERATINGNAME": null,
             "CITY": "North York",
-            "HCRA_INITIALLICENSEDATE": "2021-01-08",
+            "HCRA_INITIALLICENSEDATE": "2021-01-08 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-11-15 15:52:18.000 +0000",
-            "Expiry Date": "2025-01-09",
+            "HCRA_LICENSERENEWEDON": "2026-12-03T18:34:42.000Z",
+            "Expiry_Date": "2028-01-09 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "601 Magnetic Drive",
             "TELEPHONE": "416-665-8880",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "tiffanyparkhomes.com",
             "EMAIL": "wafaa@tiffanyparkhomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 11,
+            "SUMM_TOTAL": 11,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -353,15 +353,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Savile on the Roe",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Savile on the Roe",
+            "Project_Status": "In Progress",
             "Location": "TORONTO",
-            "Address": " 413 -431 Roehampton Avenue ",
-            "# of Units": 28,
-            "# of Terminations": null,
+            "Address": "431 Roehampton Avenue",
+            "#_of_Units": 28,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

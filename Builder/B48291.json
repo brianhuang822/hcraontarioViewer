@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48291",
+            "Account_Number": "B48291",
             "Umbrella": "Rose Corporation, The",
-            "Umbrella ID": "3484",
-            "VB_NAME": "Deerfield 2 GP Inc.",
+            "Umbrella_ID": "3484",
+            "VB_Name": "Deerfield 2 GP Inc.",
             "OPERATINGNAME": null,
             "CITY": "North York",
-            "HCRA_INITIALLICENSEDATE": "2020-08-17",
+            "HCRA_INITIALLICENSEDATE": "2020-08-17 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-11-20 16:45:49.000 +0000",
-            "Expiry Date": "2024-08-18",
+            "HCRA_LICENSERENEWEDON": "2026-06-26T12:13:38.000Z",
+            "Expiry_Date": "2027-08-18 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "156 Duncan Mill Road",
             "TELEPHONE": "416-449-3535",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.rosecorp.com",
             "EMAIL": "david@rosecorp.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 20,
-            "SUMM_TOTAL": 20,
+            "SUMM_CONDO": 201,
+            "SUMM_TOTAL": 201,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -222,15 +222,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Davis - Residences at Bakerfield",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Davis - Residences at Bakerfield",
+            "Project_Status": "Completed",
             "Location": "NEWMARKET",
-            "Address": " 175 Deerfield Rd. ",
-            "# of Units": 219,
-            "# of Terminations": null,
+            "Address": "185 Deerfield Rd.",
+            "#_of_Units": 219,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2024-05-01 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

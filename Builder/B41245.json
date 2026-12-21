@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B41245",
+            "Account_Number": "B41245",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "2279667 Ontario Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "2279667 Ontario Inc.",
             "OPERATINGNAME": "New Amherst Homes",
             "CITY": "Cobourg",
-            "HCRA_INITIALLICENSEDATE": "2023-09-07",
+            "HCRA_INITIALLICENSEDATE": "2023-09-07 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-07 20:01:15.000 +0000",
-            "Expiry Date": "2024-09-08",
+            "HCRA_LICENSERENEWEDON": "2026-07-17T11:06:53.000Z",
+            "Expiry_Date": "2027-09-08 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "950 New Amherst Boulevard",
             "TELEPHONE": "905-372-1406",
             "FAX": "905-372-7186",
             "WEBSITEURL": "https://www.newamhersthomes.com",
             "EMAIL": "elissa@planmaster.ca",
-            "ACCOUNTNUMBER": "B41245",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 194,
-            "SUMM_CONDO": 7,
-            "SUMM_TOTAL": 201,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": 160,
+            "SUMM_CONDO": 17,
+            "SUMM_TOTAL": 177,
             "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -79,45 +79,56 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "New Amherst",
-            "Project Status": null,
+            "Condo_Project_Name": "Rubidge Place - New Amherst",
+            "Project_Status": "Completed",
             "Location": "COBOURG",
-            "Address": " 950 New Amherst Blvd. ",
-            "# of Units": 82,
-            "# of Terminations": null,
+            "Address": "941 Charles Wilson Parkway",
+            "#_of_Units": 6,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2025-02-10 00:00:00"
         },
         {
-            "Condo Project Name": "New Amherst",
-            "Project Status": null,
+            "Condo_Project_Name": "New Amherst",
+            "Project_Status": "Pending",
+            "Location": "COBOURG",
+            "Address": " 950 New Amherst Blvd. ",
+            "#_of_Units": 82,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "New Amherst",
+            "Project_Status": "In Progress",
+            "Location": "COBOURG",
+            "Address": " 950 New Amherst Blvd. ",
+            "#_of_Units": 108,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "New Amherst",
+            "Project_Status": "In Progress",
+            "Location": "COBOURG",
+            "Address": "842, 844, 846, 848, 850 Joan Chalovich Way",
+            "#_of_Units": 61,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "New Amherst",
+            "Project_Status": "Pending",
             "Location": "COBOURG",
             "Address": "   ",
-            "# of Units": 55,
-            "# of Terminations": null,
+            "#_of_Units": 55,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "New Amherst",
-            "Project Status": "In Progress",
-            "Location": "COBOURG",
-            "Address": " 842, 844, 846, 848, 850 Joan Chalovich Way ",
-            "# of Units": 61,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "New Amherst",
-            "Project Status": "In Progress",
-            "Location": "COBOURG",
-            "Address": " 950 New Amherst Blvd. ",
-            "# of Units": 108,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

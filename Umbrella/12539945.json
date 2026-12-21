@@ -1,26 +1,26 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "John Verdonk",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 14,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "John Verdonk",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "210",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "4532 Sixteen Road",
             "TELEPHONE": "905-957-7221",
             "FAX": "905-957-4112",
             "WEBSITEURL": " ",
             "EMAIL": "jvc@netscape.ca",
-            "SUMM_FREEHOLD": 14,
+            "SUMM_FREEHOLD": 21,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 14,
-            "SUMM_CC": 1,
+            "SUMM_TOTAL": 21,
+            "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "John Verdonk",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B17439",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "John Verdonk",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B17439",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "John Verdonk Const. Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B28409",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "John Verdonk Construction Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B28409",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [

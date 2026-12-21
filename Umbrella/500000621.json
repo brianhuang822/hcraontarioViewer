@@ -1,17 +1,17 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Dazz Group",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": 279234.23,
-            "OUTSTANDINGAMTTAB": 24772.42,
-            "BREACH": 254461.81,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 2,
-            "TOTALUNITS": 4,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 231225.15,
+            "UmbrellaName": "Dazz Group",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": 591351.19,
+            "OutstandingAmtTab": 24772.42,
+            "Breach": 566578.77,
+            "LowRise": null,
+            "ChargeableConciliation": 2,
+            "TotalUnits": null,
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "501477.78",
             "ADDRESS": "300 New Toronto Street",
             "TELEPHONE": "416-240-7683",
             "FAX": null,
@@ -21,31 +21,41 @@
             "SUMM_CONDO": 0,
             "SUMM_TOTAL": 4,
             "SUMM_CC": 2,
-            "SUMM_MINOR": 3,
-            "SUMM_MINOR_AMT": 231225.15,
+            "SUMM_MINOR": 2,
+            "SUMM_MINOR_AMT": 501477.78,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 231225.15
+            "SUMM_TOTAL_CLAIMS": 501477.78
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Dazz Construction Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B42162",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "ADMN Holdings Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B60470",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Dazz Construction Inc.",
-            "MEMBEROPERATINGNAME": "Dazz Construction",
-            "MEMBERVBNUM": "B36542",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Dazz Construction Inc.",
+            "MemberOperatingName": "Dazz Construction",
+            "MemberVBNum": "B36542",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "ADMN Holdings Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B60470",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "ADMN Holdings 2 Inc.",
+            "MemberOperatingName": "ADMN HOLDINGS 2 INC.",
+            "MemberVBNum": "B63329",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "Dazz Construction Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B42162",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -184,15 +194,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "St. Kitts Urban Towns",
-            "Account Number": "B60470",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "St. Kitts Urban Towns",
+            "Account_Number": "B60470",
+            "Project_Status": "In Progress",
             "Location": "ST. CATHARINES",
-            "Address": " 3 Abbot Street ",
-            "# of Units": 290,
-            "# of Terminations": null,
+            "Address": "3 Abbot Street",
+            "#_of_Units": 278,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ]
 }

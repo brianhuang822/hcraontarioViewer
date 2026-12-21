@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Seiko Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 2,
-            "TOTALUNITS": 322,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 724.62,
+            "UmbrellaName": "Seiko Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 2,
+            "TotalUnits": "2560",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "724.62",
             "ADDRESS": "851 North Talbot Road",
             "TELEPHONE": "519-330-1200",
             "FAX": "519-915-9122",
             "WEBSITEURL": "www.seikohomes.ca",
             "EMAIL": "hessanhabib@hotmail.com",
-            "SUMM_FREEHOLD": 322,
+            "SUMM_FREEHOLD": 256,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 322,
+            "SUMM_TOTAL": 256,
             "SUMM_CC": 2,
             "SUMM_MINOR": 1,
             "SUMM_MINOR_AMT": 724.62,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "1362279 Ontario Ltd.",
-            "MEMBEROPERATINGNAME": "Seiko Homes",
-            "MEMBERVBNUM": "B31258",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Seiko Homes Inc.",
+            "MemberOperatingName": "Seiko Homes",
+            "MemberVBNum": "B39256",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Seiko Homes Inc.",
-            "MEMBEROPERATINGNAME": "Seiko Homes",
-            "MEMBERVBNUM": "B39256",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "1362279 Ontario Ltd.",
+            "MemberOperatingName": "Seiko Homes",
+            "MemberVBNum": "B31258",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -288,26 +290,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Maple Ridge Estates",
-            "Account Number": "B39256",
-            "Project Status": null,
+            "Condo_Project_Name": "Maple Ridge Estates",
+            "Account_Number": "B39256",
+            "Project_Status": "Pending",
             "Location": "LONDON",
             "Address": "1430 Highbury Ave. N.",
-            "# of Units": 10,
-            "# of Terminations": null,
+            "#_of_Units": 10,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Grand Marais",
-            "Account Number": "B39256",
-            "Project Status": "In Progress",
-            "Location": "WINDSOR",
-            "Address": " 755 Grand Marais ",
-            "# of Units": 32,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ]
 }

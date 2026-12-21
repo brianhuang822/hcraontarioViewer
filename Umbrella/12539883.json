@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Barry Wade Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 24,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Barry Wade Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "160",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "15 Jane St.",
             "TELEPHONE": "5192682995",
             "FAX": "5192682694",
             "WEBSITEURL": "wdcm.com",
             "EMAIL": "barry@barrywade.ca",
-            "SUMM_FREEHOLD": 24,
+            "SUMM_FREEHOLD": 16,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 24,
+            "SUMM_TOTAL": 16,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "776497 Ontario Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B32298",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "776497 Ontario Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B32298",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "776497 Ontario Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B28481",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "776497 Ontario Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B28481",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -178,15 +180,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Village on the Thames",
-            "Account Number": "B32298",
-            "Project Status": null,
+            "Condo_Project_Name": "Village on the Thames",
+            "Account_Number": "B32298",
+            "Project_Status": "Pending",
             "Location": "DORCHESTER",
             "Address": "4700 Hamilton Rd.",
-            "# of Units": 55,
-            "# of Terminations": null,
+            "#_of_Units": 55,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ]
 }

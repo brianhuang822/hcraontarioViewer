@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B15152",
+            "Account_Number": "B15152",
             "Umbrella": "Palumbo Homes",
-            "Umbrella ID": "3371",
-            "VB_NAME": "Palumbo Developments Inc.",
+            "Umbrella_ID": "3371",
+            "VB_Name": "Palumbo Developments Inc.",
             "OPERATINGNAME": "Palumbo Homes",
             "CITY": "London",
-            "HCRA_INITIALLICENSEDATE": "1987-08-11",
+            "HCRA_INITIALLICENSEDATE": "1987-08-11 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-07-06 18:58:21.000 +0000",
-            "Expiry Date": "2024-08-12",
+            "HCRA_LICENSERENEWEDON": "2026-06-18T13:49:20.000Z",
+            "Expiry_Date": "2027-08-12 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1055 Sarnia Road",
             "TELEPHONE": "519-439-4142",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.palumbohomes.ca",
             "EMAIL": "manager@palumbohomes.ca",
             "ACCOUNTNUMBER": "B15152",
-            "Total Outstanding Amount": 0,
+            "Total_Outstanding_Amount": 0,
             "TAB": 0,
             "BREACH": 0,
-            "SUMM_FREEHOLD": 37,
+            "SUMM_FREEHOLD": 39,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 37,
-            "SUMM_CC": 1,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_TOTAL": 39,
+            "SUMM_CC": 2,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 11543.9,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 11543.9
         }
     ],
     "builderPDOs": [
@@ -182,75 +182,76 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "One Hunt  Club Lane",
-            "Project Status": null,
-            "Location": "LONDON",
-            "Address": "1630 Shore Rd.",
-            "# of Units": 45,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "THE WOODS AT RIVERBEND",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "THE WOODS AT RIVERBEND",
+            "Project_Status": "Completed",
             "Location": "LONDON",
             "Address": "1617 Shore Rd.",
-            "# of Units": 11,
-            "# of Terminations": null,
+            "#_of_Units": 11,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2004-10-26"
+            "Last_Status_Update": "2004-10-26 00:00:00"
         },
         {
-            "Condo Project Name": "MEDWAY GARDENS - PH II",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "MEDWAY GARDENS - PH II",
+            "Project_Status": "Completed",
             "Location": "LONDON",
             "Address": "410 Ambleside Dr.",
-            "# of Units": 23,
-            "# of Terminations": null,
+            "#_of_Units": 23,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1995-09-15"
+            "Last_Status_Update": "1995-09-15 00:00:00"
         },
         {
-            "Condo Project Name": "MEDWAY MEADOWS",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "MEDWAY MEADOWS",
+            "Project_Status": "Completed",
             "Location": "LONDON",
             "Address": "410 Ambleside Drive",
-            "# of Units": 21,
-            "# of Terminations": null,
+            "#_of_Units": 21,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1993-09-17"
+            "Last_Status_Update": "1993-09-17 00:00:00"
         },
         {
-            "Condo Project Name": null,
-            "Project Status": "Completed",
+            "Condo_Project_Name": null,
+            "Project_Status": "Completed",
             "Location": "LONDON",
             "Address": "189 Homestead Cres",
-            "# of Units": 24,
-            "# of Terminations": null,
+            "#_of_Units": 24,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1990-10-17"
+            "Last_Status_Update": "1990-10-17 00:00:00"
         },
         {
-            "Condo Project Name": null,
-            "Project Status": "Completed",
+            "Condo_Project_Name": null,
+            "Project_Status": "Completed",
             "Location": "LONDON",
             "Address": "308 Conway Dr.",
-            "# of Units": 28,
-            "# of Terminations": null,
+            "#_of_Units": 28,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1989-02-01"
+            "Last_Status_Update": "1989-02-01 00:00:00"
         },
         {
-            "Condo Project Name": "TOPPING LANE CONDOMINIUMS",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "TOPPING LANE CONDOMINIUMS",
+            "Project_Status": "In Progress",
             "Location": "LONDON",
             "Address": "535 Topping Lane & 427 Eaton Pk. Dr.",
-            "# of Units": 24,
-            "# of Terminations": null,
+            "#_of_Units": 24,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "One Hunt  Club Lane",
+            "Project_Status": "Pending",
+            "Location": "LONDON",
+            "Address": "1630 Shore Rd.",
+            "#_of_Units": 45,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,26 +1,26 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Mackenzie Hall Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 31,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Mackenzie Hall Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 2,
+            "TotalUnits": "80",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "35 Centre Street West",
             "TELEPHONE": "416-300-3040",
             "FAX": "905-832-2194",
             "WEBSITEURL": " ",
             "EMAIL": "hello@mackenziehallhomes.com",
-            "SUMM_FREEHOLD": 31,
+            "SUMM_FREEHOLD": 8,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 31,
-            "SUMM_CC": 0,
+            "SUMM_TOTAL": 8,
+            "SUMM_CC": 2,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -30,58 +30,67 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Mackenzie Hall Homes (ROYAL BEECH) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B49033",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Mackenzie Hall Homes (Keswick) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48783",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Mackenzie Hall Homes Inc.",
-            "MEMBEROPERATINGNAME": "Mackenzie Hall Homes Inc.",
-            "MEMBERVBNUM": "B60082",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Mackenzie Hall Homes (Lawrence Collection) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48784",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Mackenzie Hall Homes (Uplands) Inc.",
-            "MEMBEROPERATINGNAME": "Mackenzie Hall Homes (Uplands) Inc.",
-            "MEMBERVBNUM": "B60561",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "King Madison Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B43131",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Mackenzie Hall Homes (Waterloo) Inc.",
-            "MEMBEROPERATINGNAME": "Mackenzie Hall Homes (Waterloo) Inc.",
-            "MEMBERVBNUM": "B60589",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Mackenzie Hall Homes Inc.",
+            "MemberOperatingName": "Mackenzie Hall Homes Inc.",
+            "MemberVBNum": "B60082",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "King Madison Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B43131",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Mackenzie Hall Homes (Waterloo) Inc.",
+            "MemberOperatingName": "Mackenzie Hall Homes (Waterloo) Inc.",
+            "MemberVBNum": "B60589",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Mackenzie Hall Homes (Keswick) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48783",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Mackenzie Hall Homes (Uplands) Inc.",
+            "MemberOperatingName": "Mackenzie Hall Homes (Uplands) Inc.",
+            "MemberVBNum": "B60561",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Park Prime Homes Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B33947",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "2088756 Ontario Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41841",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Mackenzie Hall Homes (Lawrence Collection) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48784",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Mackenzie Hall Homes (ROYAL BEECH) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B49033",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2088756 Ontario Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41841",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Park Prime Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B33947",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -220,26 +229,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "8441 Islington Avenue",
-            "Account Number": "B41841",
-            "Project Status": null,
+            "Condo_Project_Name": "8441 Islington Avenue",
+            "Account_Number": "B41841",
+            "Project_Status": "Pending",
             "Location": "VAUGHAN",
             "Address": "8441 Islington Ave.",
-            "# of Units": 10,
-            "# of Terminations": null,
+            "#_of_Units": 10,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Lawrence Manor Towns",
-            "Account Number": "B33947",
-            "Project Status": null,
-            "Location": "TORONTO",
-            "Address": " 579-585 Lawrence Ave West ",
-            "# of Units": 25,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ]
 }

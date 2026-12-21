@@ -1,26 +1,26 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Centra Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 84,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Centra Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "924",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "125 Norfinch Drive",
             "TELEPHONE": "416-514-2726",
             "FAX": "416-352-7807",
             "WEBSITEURL": "www.centra-homes.ca",
             "EMAIL": "paul@centradevelopments.com",
-            "SUMM_FREEHOLD": 84,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 84,
-            "SUMM_CC": 1,
+            "SUMM_FREEHOLD": 92,
+            "SUMM_CONDO": 4,
+            "SUMM_TOTAL": 96,
+            "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -30,52 +30,60 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "1715 Audubon Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46387",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Centra Construction Management Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B44495",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "99 Baldwin Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B42609",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "1715 Audubon Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46387",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Skystar Holdings Inc.",
-            "MEMBEROPERATINGNAME": "Centra Homes",
-            "MEMBERVBNUM": "B46016",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Barbertown Ventures GP Inc., in its capacity as general partner of and on behalf of Barbertown Ventures Limited Partnership",
+            "MemberOperatingName": "Barbertown Ventures GP Inc., in its capacity as general partner of and on behalf of Barbertown Ventures Limited Partnership",
+            "MemberVBNum": "B61310",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Barbertown Ventures GP Inc., in its capacity as general partner of and on behalf of Barbertown Ventures Limited Partnership",
-            "MEMBEROPERATINGNAME": "Barbertown Ventures GP Inc., in its capacity as general partner of and on behalf of Barbertown Ventures Limited Partnership",
-            "MEMBERVBNUM": "B61310",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "99 Baldwin Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B42609",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Sagio PM Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47518",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Centra (Pape Village) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B44428",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Centra Construction Management Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B44495",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Skystar Holdings Inc.",
+            "MemberOperatingName": "Centra Homes",
+            "MemberVBNum": "B46016",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Centra Homes (Highland Creek) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B43419",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Centra Homes (Highland Creek) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B43419",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Centra (Pape Village) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B44428",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Sagio PM Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47518",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -258,26 +266,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Chroma",
-            "Account Number": "B46387",
-            "Project Status": null,
+            "Condo_Project_Name": "Chroma",
+            "Account_Number": "B46387",
+            "Project_Status": "Pending",
             "Location": "MISSISSAUGA",
             "Address": "1715 Audulon Blvd.",
-            "# of Units": 20,
-            "# of Terminations": null,
+            "#_of_Units": 20,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "Artisan Towns",
-            "Account Number": "B61310",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Artisan Towns",
+            "Account_Number": "B61310",
+            "Project_Status": "In Progress",
             "Location": "MISSISSAUGA",
-            "Address": " 1725 Barbertown Road ",
-            "# of Units": 75,
-            "# of Terminations": null,
+            "Address": "1725 Barbertown Road",
+            "#_of_Units": 75,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ]
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48649",
+            "Account_Number": "B48649",
             "Umbrella": "Brookfield Residential",
-            "Umbrella ID": "11670469",
-            "VB_NAME": "Brookfield Residential (Ontario) Station No. 3 Limited",
+            "Umbrella_ID": "11670469",
+            "VB_Name": "Brookfield Residential (Ontario) Station No. 3 Limited",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2021-01-18",
+            "HCRA_INITIALLICENSEDATE": "2021-01-18 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2024-01-04 16:40:29.000 +0000",
-            "Expiry Date": "2025-01-19",
+            "HCRA_LICENSERENEWEDON": "2026-03-04T20:35:56.000Z",
+            "Expiry_Date": "2027-01-19 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "3381 Steeles Avenue",
             "TELEPHONE": "905-477-5111",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "amanda.abbott@brookfieldpropertiesdevelopment.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 154,
+            "SUMM_TOTAL": 154,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -203,15 +203,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Station No. 3",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Station No. 3",
+            "Project_Status": "Completed",
             "Location": "WHITBY",
-            "Address": " 201, 209, And 211 Brock St. S. And 208 Green St. ",
-            "# of Units": 160,
-            "# of Terminations": null,
+            "Address": "201, 209, And 211 Brock St. S. And 208 Green St.",
+            "#_of_Units": 160,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2024-10-23 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

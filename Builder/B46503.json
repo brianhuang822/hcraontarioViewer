@@ -1,30 +1,30 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46503",
+            "Account_Number": "B46503",
             "Umbrella": "Homes By DeSantis",
-            "Umbrella ID": "1491",
-            "VB_NAME": "Desantis Rose Joint Venture Inc.",
+            "Umbrella_ID": "1491",
+            "VB_Name": "Desantis Rose Joint Venture Inc.",
             "OPERATINGNAME": null,
             "CITY": "Grimsby",
-            "HCRA_INITIALLICENSEDATE": "2017-12-04",
+            "HCRA_INITIALLICENSEDATE": "2017-12-04 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-01-03 22:10:39.000 +0000",
-            "Expiry Date": "2023-12-05",
+            "HCRA_LICENSERENEWEDON": "2026-05-04T14:12:35.000Z",
+            "Expiry_Date": "2026-12-05 00:00:00",
             "RENL_IN_PROCESS_FLAG": "Y",
             "ADDRESS": "13 Windward Drive",
             "TELEPHONE": "289-235-7484",
             "FAX": "289-235-7485",
             "WEBSITEURL": "http://www.desantishomes.com",
             "EMAIL": "byu@desantishomes.com",
-            "ACCOUNTNUMBER": "B46503",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 93,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": 94,
             "SUMM_CONDO": 181,
-            "SUMM_TOTAL": 274,
-            "SUMM_CC": 0,
+            "SUMM_TOTAL": 275,
+            "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -211,35 +211,36 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "MYST",
-            "Project Status": null,
+            "Condo_Project_Name": "Como",
+            "Project_Status": "Completed",
             "Location": "STONEY CREEK",
-            "Address": "Fruitland Rd. & Lakeview Dr.",
-            "# of Units": 94,
-            "# of Terminations": null,
+            "Address": "600 North Service Road",
+            "#_of_Units": 140,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2023-10-10 00:00:00"
         },
         {
-            "Condo Project Name": "MYST",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "MYST",
+            "Project_Status": "Completed",
             "Location": "HAMILTON",
             "Address": " 590 N. Service Road ",
-            "# of Units": 42,
-            "# of Terminations": null,
+            "#_of_Units": 42,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-12-07"
+            "Last_Status_Update": "2020-12-07 00:00:00"
         },
         {
-            "Condo Project Name": "Como",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "MYST",
+            "Project_Status": "Pending",
             "Location": "STONEY CREEK",
-            "Address": " 600 North Service Road ",
-            "# of Units": 140,
-            "# of Terminations": null,
+            "Address": "Fruitland Rd. & Lakeview Dr.",
+            "#_of_Units": 94,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

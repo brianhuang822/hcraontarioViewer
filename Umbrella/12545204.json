@@ -1,93 +1,110 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Metropia",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 1012,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Metropia",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": null,
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "12455.23",
             "ADDRESS": "2300 Yonge Street",
             "TELEPHONE": "416-486-4242",
             "FAX": null,
             "WEBSITEURL": "www.metropia.ca",
             "EMAIL": "js@metropia.ca",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 1012,
-            "SUMM_TOTAL": 1012,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_CONDO": 1759,
+            "SUMM_TOTAL": 1759,
+            "SUMM_CC": 1,
+            "SUMM_MINOR": 2,
+            "SUMM_MINOR_AMT": 12455.23,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 12455.23
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "11 Yorkville Partners Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47724",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "YSC Development Corp.",
+            "MemberOperatingName": "YSC Development Corp.",
+            "MemberVBNum": "B61398",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Leaside Junction Inc.",
-            "MEMBEROPERATINGNAME": "Leaside Junction Inc.",
-            "MEMBERVBNUM": "B62203",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "181 Bedford Road Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B45669",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Metropia Dundas Inc.",
-            "MEMBEROPERATINGNAME": "Metropia Dundas Inc.",
-            "MEMBERVBNUM": "B61774",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "MCD (Roehampton) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46555",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "YSC Development Corp.",
-            "MEMBEROPERATINGNAME": "YSC Development Corp.",
-            "MEMBERVBNUM": "B61398",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Metropia Dundas Inc.",
+            "MemberOperatingName": "Metropia Dundas Inc.",
+            "MemberVBNum": "B61774",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "181 Bedford Road Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B45669",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Metropia (Notion Road) Development Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48385",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Enterprise Boulevard Inc.",
-            "MEMBEROPERATINGNAME": "Enterprise Boulevard Inc.",
-            "MEMBERVBNUM": "B61375",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "The Rocket Tippett Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B45344",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "170R Corporation",
-            "MEMBEROPERATINGNAME": "170R Corporation",
-            "MEMBERVBNUM": "B62272",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Leaside Junction Inc.",
+            "MemberOperatingName": "Leaside Junction Inc.",
+            "MemberVBNum": "B62203",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "The Rocket Tippett Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B45344",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "MD MCity Inc.",
+            "MemberOperatingName": "MD MCity Inc.",
+            "MemberVBNum": "B64988",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Metropia (Notion Road) Development Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48385",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "170R Corporation",
+            "MemberOperatingName": "170R Corporation",
+            "MemberVBNum": "B62272",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "MCD (Roehampton) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46555",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Enterprise Boulevard Inc.",
+            "MemberOperatingName": "Enterprise Boulevard Inc.",
+            "MemberVBNum": "B61375",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "11 Yorkville Partners Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47724",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -182,92 +199,114 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "11 YV",
-            "Account Number": "B47724",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "11 YV",
+            "Account_Number": "B47724",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 11 Yorkville Ave. ",
-            "# of Units": 617,
-            "# of Terminations": null,
+            "Address": "11 Yorkville Ave.",
+            "#_of_Units": 617,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2025-03-31 00:00:00"
         },
         {
-            "Condo Project Name": "Union City Phase 1",
-            "Account Number": "B61375",
-            "Project Status": "In Progress",
-            "Location": "MARKHAM",
-            "Address": "   ",
-            "# of Units": 932,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "The Hill",
-            "Account Number": "B61398",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Hill",
+            "Account_Number": "B61398",
+            "Project_Status": "Cancelled",
             "Location": "TORONTO",
-            "Address": " 1406-1428 Yonge Street ",
-            "# of Units": 580,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Address": "1406-1428 Yonge Street",
+            "#_of_Units": 580,
+            "#_of_Terminations": 33,
+            "HCRA_CANCELLATIONREASON": "Sales threshold not met;Other",
+            "Last_Status_Update": "2024-12-11 00:00:00"
         },
         {
-            "Condo Project Name": "Union City Phase 2",
-            "Account Number": "B61375",
-            "Project Status": "In Progress",
-            "Location": "MARKHAM",
-            "Address": "   ",
-            "# of Units": 418,
-            "# of Terminations": null,
+            "Condo_Project_Name": "Citywalk Towns",
+            "Account_Number": "B48385",
+            "Project_Status": "Completed",
+            "Location": "PICKERING",
+            "Address": "1856 Notion Road",
+            "#_of_Units": 130,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2024-12-05 00:00:00"
         },
         {
-            "Condo Project Name": "E2 Condos",
-            "Account Number": "B46555",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "E2 Condos",
+            "Account_Number": "B46555",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 39/41 Roehampton Ave. ",
-            "# of Units": 440,
-            "# of Terminations": null,
+            "Address": "39/41 Roehampton Ave.",
+            "#_of_Units": 440,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-10-26"
+            "Last_Status_Update": "2022-10-26 00:00:00"
         },
         {
-            "Condo Project Name": "AYC Condominiums",
-            "Account Number": "B45669",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "AYC Condominiums",
+            "Account_Number": "B45669",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 181 Bedford Rd. ",
-            "# of Units": 281,
-            "# of Terminations": null,
+            "Address": "Davenport Road / Pears Ave / Bedford Road",
+            "#_of_Units": 281,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-12-23"
+            "Last_Status_Update": "2021-12-23 00:00:00"
         },
         {
-            "Condo Project Name": "The Rocket",
-            "Account Number": "B45344",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Rocket",
+            "Account_Number": "B45344",
+            "Project_Status": "Completed",
             "Location": "NORTH YORK",
             "Address": "38 Monte Kwinter Crt.",
-            "# of Units": 291,
-            "# of Terminations": null,
+            "#_of_Units": 291,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-11-05"
+            "Last_Status_Update": "2020-11-05 00:00:00"
         },
         {
-            "Condo Project Name": "Citywalk Towns",
-            "Account Number": "B48385",
-            "Project Status": "In Progress",
-            "Location": "PICKERING",
-            "Address": " 1856 Notion Road ",
-            "# of Units": 130,
-            "# of Terminations": null,
+            "Condo_Project_Name": "Union City Phase 2",
+            "Account_Number": "B61375",
+            "Project_Status": "In Progress",
+            "Location": "MARKHAM",
+            "Address": "Enterprise Blvd",
+            "#_of_Units": 420,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Union City Phase 1",
+            "Account_Number": "B61375",
+            "Project_Status": "In Progress",
+            "Location": "MARKHAM",
+            "Address": "Enterprise Blvd",
+            "#_of_Units": 948,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "M4 at MCity",
+            "Account_Number": "B64988",
+            "Project_Status": "Pending",
+            "Location": "MISSISSAUGA",
+            "Address": "3981 Redmond Road",
+            "#_of_Units": 954,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "M5 at MCity",
+            "Account_Number": "B64988",
+            "Project_Status": "Pending",
+            "Location": "MISSISSAUGA",
+            "Address": "505 Webb Drive",
+            "#_of_Units": 430,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

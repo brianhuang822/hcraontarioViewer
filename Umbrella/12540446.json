@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Johnson Construction",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 4,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Johnson Construction",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "10",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "3517 Line 13 N, R.R. 2",
             "TELEPHONE": "705/326-2235",
             "FAX": "705/326-2235",
             "WEBSITEURL": " ",
             "EMAIL": "johnbernice.johnson@gmail.com",
-            "SUMM_FREEHOLD": 4,
+            "SUMM_FREEHOLD": 1,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 4,
+            "SUMM_TOTAL": 1,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Huronia Realty Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B10300",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Huronia Realty Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B10300",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "John N. Johnson Construction Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B9668",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "John N. Johnson Construction Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B9668",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -112,15 +114,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "John N. Johnson Condominiums",
-            "Account Number": "B9668",
-            "Project Status": null,
+            "Condo_Project_Name": "John N. Johnson Condominiums",
+            "Account_Number": "B9668",
+            "Project_Status": "Pending",
             "Location": "ORILLIA",
             "Address": "Sundial Dr.",
-            "# of Units": 32,
-            "# of Terminations": null,
+            "#_of_Units": 32,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ]
 }

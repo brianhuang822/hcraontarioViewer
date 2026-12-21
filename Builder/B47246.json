@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47246",
+            "Account_Number": "B47246",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "269 Sunview Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "269 Sunview Inc.",
             "OPERATINGNAME": null,
             "CITY": "Waterloo",
-            "HCRA_INITIALLICENSEDATE": "2020-02-27",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-29 17:43:26.000 +0000",
-            "Expiry Date": "2024-02-28",
+            "HCRA_INITIALLICENSEDATE": "2020-02-27 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2024-10-24T18:51:00.000Z",
+            "Expiry_Date": "2024-02-28 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "343 Lester Street West",
             "TELEPHONE": "519-569-1767",
@@ -18,7 +18,7 @@
             "WEBSITEURL": " ",
             "EMAIL": "sanjs@rogers.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -65,15 +65,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "269 Sunview",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "269 Sunview",
+            "Project_Status": "Completed",
             "Location": "WATERLOO",
-            "Address": " 269 Sunview St., W. ",
-            "# of Units": 39,
-            "# of Terminations": null,
+            "Address": "269 Sunview St., W.",
+            "#_of_Units": 39,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2023-07-26"
+            "Last_Status_Update": "2023-07-26 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

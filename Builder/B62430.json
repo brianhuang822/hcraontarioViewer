@@ -1,24 +1,24 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B62430",
+            "Account_Number": "B62430",
             "Umbrella": "Insoho Developments",
-            "Umbrella ID": "11913469",
-            "VB_NAME": "Churchill Beecroft Developments I Inc.",
+            "Umbrella_ID": "11913469",
+            "VB_Name": "Churchill Beecroft Developments I Inc.",
             "OPERATINGNAME": "Churchill Beecroft Developments I Inc.",
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2023-08-18",
+            "HCRA_INITIALLICENSEDATE": "2023-08-18 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-08-18 17:52:49.000 +0000",
-            "Expiry Date": "2024-08-19",
+            "HCRA_LICENSERENEWEDON": "2026-06-23T13:17:53.000Z",
+            "Expiry_Date": "2027-08-19 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "4141 Yonge Street",
             "TELEPHONE": "416-920-8880",
             "FAX": null,
             "WEBSITEURL": null,
-            "EMAIL": "Josh@insohodevelopments.com",
+            "EMAIL": "josh@insoho.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -269,6 +269,18 @@
             "MEMBERLICENCESTATUS": "Expired"
         }
     ],
-    "builderCondoProjects": [],
-    "builderConditions": []
+    "builderCondoProjects": [
+        {
+            "Condo_Project_Name": "The Winston Collection",
+            "Project_Status": "Pending",
+            "Location": "NORTH YORK",
+            "Address": "68-78 Churchill Ave",
+            "#_of_Units": 31,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        }
+    ],
+    "builderConditions": [],
+    "builderNOPs": []
 }

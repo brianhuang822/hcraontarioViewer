@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Spallacci Group",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 246,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Spallacci Group",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "14779",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "1 James Street South",
             "TELEPHONE": "905-389-6421",
             "FAX": "905-389-0820",
             "WEBSITEURL": "www.spallaccigroup.com",
             "EMAIL": "frank@spallaccigroup.com",
-            "SUMM_FREEHOLD": 167,
+            "SUMM_FREEHOLD": 147,
             "SUMM_CONDO": 79,
-            "SUMM_TOTAL": 246,
+            "SUMM_TOTAL": 226,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,28 +30,32 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Spallacci Construction Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B10836",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Wilson St. Ancaster Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48712",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Wilson St. Ancaster Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48712",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Spallacci Construction (1986) Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B23002",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Spallacci Construction (1986) Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B23002",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Spallacci Construction Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B10836",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Spallacci & Sons Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B17942",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Spallacci & Sons Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B17942",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -256,81 +260,81 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Simona Place",
-            "Account Number": "B17942",
-            "Project Status": null,
-            "Location": "HAMILTON",
-            "Address": "280 - 344 Rymal Rd. W.",
-            "# of Units": 31,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "101 Locke",
-            "Account Number": "B17942",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "101 Locke",
+            "Account_Number": "B17942",
+            "Project_Status": "Completed",
             "Location": "HAMILTON",
             "Address": "101 Locke St. S.",
-            "# of Units": 80,
-            "# of Terminations": null,
+            "#_of_Units": 80,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-07-26"
+            "Last_Status_Update": "2019-07-26 00:00:00"
         },
         {
-            "Condo Project Name": "SOUTH OF THE GREEN",
-            "Account Number": "B10836",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "SOUTH OF THE GREEN",
+            "Account_Number": "B10836",
+            "Project_Status": "Completed",
             "Location": "BURLINGTON",
             "Address": "4045 Upper Middle Rd.",
-            "# of Units": 63,
-            "# of Terminations": null,
+            "#_of_Units": 63,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2000-11-29"
+            "Last_Status_Update": "2000-11-29 00:00:00"
         },
         {
-            "Condo Project Name": "OLDE PORT ESTATES",
-            "Account Number": "B10836",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "OLDE PORT ESTATES",
+            "Account_Number": "B10836",
+            "Project_Status": "Completed",
             "Location": "ST CATHARINES",
             "Address": "99 Linwell St.",
-            "# of Units": 38,
-            "# of Terminations": null,
+            "#_of_Units": 38,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1998-08-27"
+            "Last_Status_Update": "1998-08-27 00:00:00"
         },
         {
-            "Condo Project Name": "AMANDA HEIGHTS",
-            "Account Number": "B23002",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "AMANDA HEIGHTS",
+            "Account_Number": "B23002",
+            "Project_Status": "Completed",
             "Location": "HAMILTON",
             "Address": "384-390 Limeridge Rd. E.",
-            "# of Units": 20,
-            "# of Terminations": null,
+            "#_of_Units": 20,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1994-08-30"
+            "Last_Status_Update": "1994-08-30 00:00:00"
         },
         {
-            "Condo Project Name": null,
-            "Account Number": "B10836",
-            "Project Status": "Completed",
+            "Condo_Project_Name": null,
+            "Account_Number": "B10836",
+            "Project_Status": "Completed",
             "Location": "HAMILTON",
             "Address": "1358 Upper Gage Ave.",
-            "# of Units": 14,
-            "# of Terminations": null,
+            "#_of_Units": 14,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1977-04-29"
+            "Last_Status_Update": "1977-04-29 00:00:00"
         },
         {
-            "Condo Project Name": null,
-            "Account Number": "B10836",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": null,
+            "Account_Number": "B10836",
+            "Project_Status": "In Progress",
             "Location": "HAMILTON",
             "Address": "38 Elora Dr.",
-            "# of Units": 48,
-            "# of Terminations": null,
+            "#_of_Units": 48,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Simona Place",
+            "Account_Number": "B17942",
+            "Project_Status": "Pending",
+            "Location": "HAMILTON",
+            "Address": "280 - 344 Rymal Rd. W.",
+            "#_of_Units": 31,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

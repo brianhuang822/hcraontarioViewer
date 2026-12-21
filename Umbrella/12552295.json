@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "The TVM Group",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 53,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
-            "ADDRESS": "112-801 Eglinton Ave West",
+            "UmbrellaName": "The TVM Group",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "4143",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
+            "ADDRESS": "801 Eglinton Avenue West",
             "TELEPHONE": "416/256-4394",
             "FAX": "416-781-0776",
             "WEBSITEURL": "https://www.tvm.ca",
             "EMAIL": "asofer@tvm.ca",
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 53,
-            "SUMM_TOTAL": 53,
+            "SUMM_FREEHOLD": 4,
+            "SUMM_CONDO": 143,
+            "SUMM_TOTAL": 147,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,22 +30,25 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Metrosuite Inc.",
-            "MEMBEROPERATINGNAME": "Metrosuite Inc.",
-            "MEMBERVBNUM": "B61340",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "TVM 195 Hunter Street East Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47768",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "TVM 195 Hunter Street East Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47768",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "TVM Cobourg Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B44300",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "TVM Cobourg Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B44300",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Metrosuite Inc.",
+            "MemberOperatingName": "Metrosuite Inc.",
+            "MemberVBNum": "B61340",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -96,26 +99,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Harbour Breeze Condos",
-            "Account Number": "B44300",
-            "Project Status": "Completed",
-            "Location": "COBOURG",
-            "Address": " 135 Orr St. ",
-            "# of Units": 53,
-            "# of Terminations": null,
+            "Condo_Project_Name": "East City Condos",
+            "Account_Number": "B47768",
+            "Project_Status": "Completed",
+            "Location": "PETERBOROUGH",
+            "Address": "195 Hunter Street East",
+            "#_of_Units": 93,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-05-21"
+            "Last_Status_Update": "2024-11-08 00:00:00"
         },
         {
-            "Condo Project Name": "East City Condos",
-            "Account Number": "B47768",
-            "Project Status": "In Progress",
-            "Location": "PETERBOROUGH",
-            "Address": " 195 Hunter Street East ",
-            "# of Units": 93,
-            "# of Terminations": null,
+            "Condo_Project_Name": "Harbour Breeze Condos",
+            "Account_Number": "B44300",
+            "Project_Status": "Completed",
+            "Location": "COBOURG",
+            "Address": " 135 Orr St. ",
+            "#_of_Units": 53,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2021-05-21 00:00:00"
         }
     ]
 }

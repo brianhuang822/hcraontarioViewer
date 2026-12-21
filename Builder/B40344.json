@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B40344",
+            "Account_Number": "B40344",
             "Umbrella": "Tri-Rom Enterprises",
-            "Umbrella ID": "12539906",
-            "VB_NAME": "Tri-Rom Homes Inc.",
+            "Umbrella_ID": "12539906",
+            "VB_Name": "Tri-Rom Homes Inc.",
             "OPERATINGNAME": null,
             "CITY": "Pembroke",
-            "HCRA_INITIALLICENSEDATE": "2010-04-05",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-07-14 18:21:28.000 +0000",
-            "Expiry Date": "2024-08-16",
+            "HCRA_INITIALLICENSEDATE": "2010-04-05 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2024-08-16T05:00:15.000Z",
+            "Expiry_Date": "2024-08-16 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1338 Pembroke Street West",
             "TELEPHONE": "613-735-1115",
             "FAX": "613-735-1150",
             "WEBSITEURL": " ",
             "EMAIL": "info-triromhomes@bellnet.ca",
-            "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
-            "TAB": null,
-            "BREACH": null,
-            "SUMM_FREEHOLD": 52,
+            "ACCOUNTNUMBER": "B40344",
+            "Total_Outstanding_Amount": 5145.8,
+            "TAB": 0,
+            "BREACH": 5145.8,
+            "SUMM_FREEHOLD": 49,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 52,
-            "SUMM_CC": 1,
+            "SUMM_TOTAL": 49,
+            "SUMM_CC": 2,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_MAJOR": 1,
+            "SUMM_MAJOR_AMT": 4400,
+            "SUMM_TOTAL_CLAIMS": 4400
         }
     ],
     "builderPDOs": [
@@ -107,5 +107,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Condos On Broadway",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 41,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Condos On Broadway",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "190",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "536 Queens Drive",
             "TELEPHONE": "905-873-3335",
             "FAX": "905-873-0325",
             "WEBSITEURL": "www.condosonbroadway.com",
             "EMAIL": "cestacarmine@gmail.com",
-            "SUMM_FREEHOLD": 41,
+            "SUMM_FREEHOLD": 19,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 41,
+            "SUMM_TOTAL": 19,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,22 +30,25 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Cesta Developments Inc.",
-            "MEMBEROPERATINGNAME": "Cesta Developments",
-            "MEMBERVBNUM": "B31887",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "2572727 Ontario Inc.",
+            "MemberOperatingName": "2572727 Ontario Inc.",
+            "MemberVBNum": "B61197",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2572727 Ontario Inc.",
-            "MEMBEROPERATINGNAME": "2572727 Ontario Inc.",
-            "MEMBERVBNUM": "B61197",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "1951 Queen Street West Inc.",
+            "MemberOperatingName": "1951 Queen Street West Inc.",
+            "MemberVBNum": "B61230",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1951 Queen Street West Inc.",
-            "MEMBEROPERATINGNAME": "1951 Queen Street West Inc.",
-            "MEMBERVBNUM": "B61230",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Cesta Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B31887",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -250,15 +253,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "6995 Glory Crt.",
-            "Account Number": "B31887",
-            "Project Status": null,
+            "Condo_Project_Name": "6995 Glory Crt.",
+            "Account_Number": "B31887",
+            "Project_Status": "Pending",
             "Location": "MISSISSAUGA",
             "Address": "6995 Glory Crt.",
-            "# of Units": 10,
-            "# of Terminations": null,
+            "#_of_Units": 10,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Terra Oak Homes",
+            "Account_Number": "B61230",
+            "Project_Status": "Pending",
+            "Location": "BRAMPTON",
+            "Address": " 1951 Queen st w ",
+            "#_of_Units": 30,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Apple Homes Group",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 2,
-            "TOTALUNITS": 286,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Apple Homes Group",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 2,
+            "TotalUnits": "25739",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "3523 Huron Road",
             "TELEPHONE": "519-574-3315",
             "FAX": null,
             "WEBSITEURL": null,
             "EMAIL": "john@applehomes.ca",
-            "SUMM_FREEHOLD": 247,
+            "SUMM_FREEHOLD": 257,
             "SUMM_CONDO": 39,
-            "SUMM_TOTAL": 286,
+            "SUMM_TOTAL": 296,
             "SUMM_CC": 2,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,10 +30,11 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "2274581 Ontario Inc.",
-            "MEMBEROPERATINGNAME": "Apple Homes Builders",
-            "MEMBERVBNUM": "B42158",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "2274581 Ontario Inc.",
+            "MemberOperatingName": "Apple Home Builders",
+            "MemberVBNum": "B42158",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -302,5 +303,61 @@
             "OBC_WARRANTED_DEFECTS": 0
         }
     ],
-    "umbrellaCondoProjects": []
+    "umbrellaCondoProjects": [
+        {
+            "Condo_Project_Name": "Applewood Estates",
+            "Account_Number": "B42158",
+            "Project_Status": "Completed",
+            "Location": "TAVISTOCK",
+            "Address": "53 Roth Street",
+            "#_of_Units": 7,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2019-08-01 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Applewood Estates",
+            "Account_Number": "B42158",
+            "Project_Status": "Completed",
+            "Location": "TAVISTOCK",
+            "Address": "53 Roth St.",
+            "#_of_Units": 8,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2019-05-14 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Applewood Estates",
+            "Account_Number": "B42158",
+            "Project_Status": "Completed",
+            "Location": "TAVISTOCK",
+            "Address": "53 Roth St.",
+            "#_of_Units": 8,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2018-07-12 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Applewood Estates",
+            "Account_Number": "B42158",
+            "Project_Status": "Completed",
+            "Location": "TAVISTOCK",
+            "Address": "53 Roth St.",
+            "#_of_Units": 8,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2018-04-03 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Applewood Estates",
+            "Account_Number": "B42158",
+            "Project_Status": "Completed",
+            "Location": "TAVISTOCK",
+            "Address": "53 Roth Street",
+            "#_of_Units": 8,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2017-11-30 00:00:00"
+        }
+    ]
 }

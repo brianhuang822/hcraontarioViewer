@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B25925",
+            "Account_Number": "B25925",
             "Umbrella": "J. Corsi Developments",
-            "Umbrella ID": "12493057",
-            "VB_NAME": "J. Corsi Developments Inc.",
+            "Umbrella_ID": "12493057",
+            "VB_Name": "J. Corsi Developments Inc.",
             "OPERATINGNAME": null,
             "CITY": "Sudbury",
-            "HCRA_INITIALLICENSEDATE": "1996-11-05",
+            "HCRA_INITIALLICENSEDATE": "1996-11-05 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-11-10 21:08:52.000 +0000",
-            "Expiry Date": "2024-11-06",
-            "RENL_IN_PROCESS_FLAG": "N",
+            "HCRA_LICENSERENEWEDON": "2025-11-17T18:30:52.000Z",
+            "Expiry_Date": "2026-11-06 00:00:00",
+            "RENL_IN_PROCESS_FLAG": "Y",
             "ADDRESS": "1360 Kelly Lake Road",
             "TELEPHONE": "705-522-9096",
             "FAX": "705-523-1160",
             "WEBSITEURL": "www.jcorsi.com",
             "EMAIL": "rcorsi@jcorsi.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 58,
+            "SUMM_FREEHOLD": 53,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 58,
+            "SUMM_TOTAL": 53,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -70,6 +70,18 @@
             "MEMBERLICENCESTATUS": "Licensed"
         }
     ],
-    "builderCondoProjects": [],
-    "builderConditions": []
+    "builderCondoProjects": [
+        {
+            "Condo_Project_Name": "Corsi Gardens",
+            "Project_Status": "Pending",
+            "Location": "SUDBURY",
+            "Address": "568 Corsi Hill",
+            "#_of_Units": 27,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        }
+    ],
+    "builderConditions": [],
+    "builderNOPs": []
 }

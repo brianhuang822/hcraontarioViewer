@@ -1,26 +1,26 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Pinnacle Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 124,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Pinnacle Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "1380",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "PO Box 58",
             "TELEPHONE": "519-348-9013",
             "FAX": null,
             "WEBSITEURL": "https://pinnaclequalityhomes.ca",
             "EMAIL": "johnmeinen@quadro.net",
-            "SUMM_FREEHOLD": 124,
+            "SUMM_FREEHOLD": 138,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 124,
-            "SUMM_CC": 1,
+            "SUMM_TOTAL": 138,
+            "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -30,22 +30,25 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "2371643 Ontario Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B42941",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "2371643 Ontario Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B42941",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1343877 Ontario Ltd.",
-            "MEMBEROPERATINGNAME": "Pinnacle Quality Homes",
-            "MEMBERVBNUM": "B28367",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "1343877 Ontario Ltd.",
+            "MemberOperatingName": "Pinnacle Quality Homes",
+            "MemberVBNum": "B28367",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Stonecraft Custom Homes Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47266",
-            "MEMBERLICENCESTATUS": "Licensed with Conditions"
+            "MemberName": "Stonecraft Custom Homes Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47266",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -292,5 +295,17 @@
             "OBC_WARRANTED_DEFECTS": 0
         }
     ],
-    "umbrellaCondoProjects": []
+    "umbrellaCondoProjects": [
+        {
+            "Condo_Project_Name": "South Pointe Condominiums",
+            "Account_Number": "B28367",
+            "Project_Status": "Pending",
+            "Location": "EXETER",
+            "Address": "45 Simcoe Street",
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        }
+    ]
 }

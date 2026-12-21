@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Aventus Development",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 1147,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Aventus Development",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "01145",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "1418 Ontario Street",
             "TELEPHONE": "905-681-2344",
             "FAX": "905-681-2297",
             "WEBSITEURL": "https://www.aventusdevelopments.com",
             "EMAIL": "info@aventusdevelopments.com",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 1147,
-            "SUMM_TOTAL": 1147,
+            "SUMM_CONDO": 1145,
+            "SUMM_TOTAL": 1145,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,46 +30,53 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "17 Ewen (Hamilton) Corp.",
-            "MEMBEROPERATINGNAME": "17 Ewen (Hamilton) Corp.",
-            "MEMBERVBNUM": "B62038",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "1668216 Ontario Inc.",
+            "MemberOperatingName": "X-FLATS",
+            "MemberVBNum": "B36395",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1635 Richmond (London) Corp.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46688",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "145 Columbia (Waterloo) Corp.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B43676",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1668216 Ontario Inc.",
-            "MEMBEROPERATINGNAME": "X-FLATS",
-            "MEMBERVBNUM": "B36395",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "2371632 Ontario Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B43348",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2371632 Ontario Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B43348",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "17 Ewen (Hamilton) Corp.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B62038",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1635 Richmond (London) Corp.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B43323",
-            "MEMBERLICENCESTATUS": "Unlicensed"
+            "MemberName": "1635 Richmond (London) Corp.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B43323",
+            "MemberLicenceStatus": "Unlicensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "145 Columbia (Waterloo) Corp.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B43676",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "1000188251 Ontario Inc.",
+            "MemberOperatingName": "1000188251 Ontario Inc.",
+            "MemberVBNum": "B62036",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1000188251 Ontario Inc.",
-            "MEMBEROPERATINGNAME": "1000188251 Ontario Inc.",
-            "MEMBERVBNUM": "B62036",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "1635 Richmond (London) Corp.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46688",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -142,26 +149,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Icon Residences",
-            "Account Number": "B43348",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Society 145",
+            "Account_Number": "B43676",
+            "Project_Status": "Completed",
             "Location": "WATERLOO",
-            "Address": " 330 Phillip St. ",
-            "# of Units": 624,
-            "# of Terminations": null,
+            "Address": "145 Columbia ST., W.",
+            "#_of_Units": 535,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-04-18"
+            "Last_Status_Update": "2024-06-19 00:00:00"
         },
         {
-            "Condo Project Name": "Society 145",
-            "Account Number": "B43676",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Icon Residences",
+            "Account_Number": "B43348",
+            "Project_Status": "Completed",
             "Location": "WATERLOO",
-            "Address": " 145 Columbia ST., W. ",
-            "# of Units": 535,
-            "# of Terminations": null,
+            "Address": "330 Phillip St.",
+            "#_of_Units": 624,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2017-04-18 00:00:00"
         }
     ]
 }

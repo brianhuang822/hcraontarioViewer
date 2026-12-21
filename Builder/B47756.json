@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47756",
+            "Account_Number": "B47756",
             "Umbrella": "Greystone",
-            "Umbrella ID": "12545227",
-            "VB_NAME": "1901364 Ontario Inc. ",
+            "Umbrella_ID": "12545227",
+            "VB_Name": "1901364 Ontario Inc. ",
             "OPERATINGNAME": null,
             "CITY": "Huntsville",
-            "HCRA_INITIALLICENSEDATE": "2019-10-02",
+            "HCRA_INITIALLICENSEDATE": "2019-10-02 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-08-25 16:18:42.000 +0000",
-            "Expiry Date": "2024-10-03",
+            "HCRA_LICENSERENEWEDON": "2026-11-16T21:56:54.000Z",
+            "Expiry_Date": "2027-10-03 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "8 Crescent Road",
             "TELEPHONE": "705-789-1418",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "pat@greystoneconstruction.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 67,
-            "SUMM_TOTAL": 67,
+            "SUMM_CONDO": 107,
+            "SUMM_TOTAL": 107,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -113,35 +113,46 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Alexander",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Emily Condominium",
+            "Project_Status": "Completed",
             "Location": "HUNTSVILLE",
-            "Address": " 18 Campus Trail ",
-            "# of Units": 39,
-            "# of Terminations": null,
+            "Address": "20 Campus Trail",
+            "#_of_Units": 39,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2023-10-06"
+            "Last_Status_Update": "2024-10-02 00:00:00"
         },
         {
-            "Condo Project Name": "The Tom",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Alexander",
+            "Project_Status": "Completed",
+            "Location": "HUNTSVILLE",
+            "Address": "18 Campus Trail",
+            "#_of_Units": 39,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2023-10-06 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "The Tom",
+            "Project_Status": "Completed",
             "Location": "HUNTSVILLE",
             "Address": " 23 Campus Trail ",
-            "# of Units": 30,
-            "# of Terminations": null,
+            "#_of_Units": 30,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-08-06"
+            "Last_Status_Update": "2021-08-06 00:00:00"
         },
         {
-            "Condo Project Name": "The Emily Condominium",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Lawren",
+            "Project_Status": "In Progress",
             "Location": "HUNTSVILLE",
-            "Address": " 20 Campus Trail ",
-            "# of Units": 39,
-            "# of Terminations": null,
+            "Address": "14 campus trail",
+            "#_of_Units": 37,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

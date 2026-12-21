@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Carriage View Construction",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 26,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Carriage View Construction",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "300",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "14 kerr shaver terr",
             "TELEPHONE": "510-209-4494",
             "FAX": null,
             "WEBSITEURL": " ",
             "EMAIL": "zavarellamh@rogers.com",
-            "SUMM_FREEHOLD": 26,
+            "SUMM_FREEHOLD": 30,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 26,
+            "SUMM_TOTAL": 30,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,22 +30,25 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Zavarella Construction Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B10999",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "1892462 Ontario Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B42970",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Zavi Construction Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B12201",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Zavi Construction Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B12201",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1892462 Ontario Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B42970",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Zavarella Construction Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B10999",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -272,37 +275,37 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Highland Ridge Condominiums",
-            "Account Number": "B10999",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Highland Ridge Condominiums",
+            "Account_Number": "B10999",
+            "Project_Status": "Completed",
             "Location": "PARIS",
             "Address": "244 Dundas St. W.",
-            "# of Units": 13,
-            "# of Terminations": null,
+            "#_of_Units": 13,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2011-07-29"
+            "Last_Status_Update": "2011-07-29 00:00:00"
         },
         {
-            "Condo Project Name": "Vittoria Terrace Condominiums",
-            "Account Number": "B10999",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Vittoria Terrace Condominiums",
+            "Account_Number": "B10999",
+            "Project_Status": "Completed",
             "Location": "BRANTFORD",
             "Address": "68 Fairview Drive",
-            "# of Units": 11,
-            "# of Terminations": null,
+            "#_of_Units": 11,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2008-06-11"
+            "Last_Status_Update": "2008-06-11 00:00:00"
         },
         {
-            "Condo Project Name": "CONDO OF 4 UNITS",
-            "Account Number": "B12201",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "CONDO OF 4 UNITS",
+            "Account_Number": "B12201",
+            "Project_Status": "Completed",
             "Location": "BRANTFORD",
             "Address": "408 Grey Street",
-            "# of Units": 4,
-            "# of Terminations": null,
+            "#_of_Units": 4,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1992-09-11"
+            "Last_Status_Update": "1992-09-11 00:00:00"
         }
     ]
 }

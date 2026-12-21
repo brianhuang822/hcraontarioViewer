@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B17025",
+            "Account_Number": "B17025",
             "Umbrella": "Geertsma Homes",
-            "Umbrella ID": "3453",
-            "VB_NAME": "Geertsma Homes Ltd.",
+            "Umbrella_ID": "3453",
+            "VB_Name": "Geertsma Homes Ltd.",
             "OPERATINGNAME": null,
             "CITY": "Belleville",
-            "HCRA_INITIALLICENSEDATE": "1989-08-16",
+            "HCRA_INITIALLICENSEDATE": "1989-08-16 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-20 13:12:47.000 +0000",
-            "Expiry Date": "2024-08-17",
+            "HCRA_LICENSERENEWEDON": "2026-07-06T23:12:01.000Z",
+            "Expiry_Date": "2027-08-17 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "406 Maitland Drive",
             "TELEPHONE": "613-966-8420",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.geertsma.com",
             "EMAIL": "christy@geertsma.com",
             "ACCOUNTNUMBER": "B17025",
-            "Total Outstanding Amount": 0,
+            "Total_Outstanding_Amount": 0,
             "TAB": 0,
             "BREACH": 0,
-            "SUMM_FREEHOLD": 501,
-            "SUMM_CONDO": 77,
-            "SUMM_TOTAL": 578,
+            "SUMM_FREEHOLD": 519,
+            "SUMM_CONDO": 129,
+            "SUMM_TOTAL": 648,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -65,215 +65,236 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Riverstone",
-            "Project Status": null,
+            "Condo_Project_Name": "Northgate Condominiums",
+            "Project_Status": "Completed",
             "Location": "BELLEVILLE",
-            "Address": "  Riverstone Way and Farnham Road ",
-            "# of Units": 84,
-            "# of Terminations": null,
+            "Address": "99 Cloverleaf Drive",
+            "#_of_Units": 4,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2026-10-15 00:00:00"
         },
         {
-            "Condo Project Name": "Balsam Court Condominiums",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Northgate Condominiums",
+            "Project_Status": "Completed",
             "Location": "BELLEVILLE",
-            "Address": " 650 Sidney Street ",
-            "# of Units": 26,
-            "# of Terminations": null,
+            "Address": "99 Clover leaf Drive",
+            "#_of_Units": 7,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2026-06-24 00:00:00"
         },
         {
-            "Condo Project Name": "Northgate Condominiums",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Northgate Condominiums",
+            "Project_Status": "Completed",
             "Location": "BELLEVILLE",
-            "Address": " 99 Cloverleaf Drive ",
-            "# of Units": 8,
-            "# of Terminations": null,
+            "Address": "99 Cloverleaf Drive",
+            "#_of_Units": 8,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2025-05-12 00:00:00"
         },
         {
-            "Condo Project Name": "Augusta Glen Condominium",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Augusta Glen Condominium",
+            "Project_Status": "Completed",
             "Location": "KINGSTON",
             "Address": "740 Augusta Dr.",
-            "# of Units": 41,
-            "# of Terminations": null,
+            "#_of_Units": 41,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-01-04"
+            "Last_Status_Update": "2017-01-04 00:00:00"
         },
         {
-            "Condo Project Name": "Hanover Place Condominiums",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Hanover Place Condominiums",
+            "Project_Status": "Completed",
             "Location": "BELLEVILLE",
             "Address": "24 & 26 Hanover Crt.",
-            "# of Units": 5,
-            "# of Terminations": null,
+            "#_of_Units": 5,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2014-01-07"
+            "Last_Status_Update": "2014-01-07 00:00:00"
         },
         {
-            "Condo Project Name": "WESTVIEW VILLAGE - 2",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "WESTVIEW VILLAGE - 2",
+            "Project_Status": "Completed",
             "Location": "PETERBOROUGH",
             "Address": "3-11 Hickory  Crt.",
-            "# of Units": 9,
-            "# of Terminations": null,
+            "#_of_Units": 9,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2013-11-29"
+            "Last_Status_Update": "2013-11-29 00:00:00"
         },
         {
-            "Condo Project Name": "Eastgate Condominiums",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Eastgate Condominiums",
+            "Project_Status": "Completed",
             "Location": "BELLEVILLE",
             "Address": "194 Haig Rd.",
-            "# of Units": 8,
-            "# of Terminations": null,
+            "#_of_Units": 8,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2013-08-19"
+            "Last_Status_Update": "2013-08-19 00:00:00"
         },
         {
-            "Condo Project Name": "Hanover Place Condominiums",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Hanover Place Condominiums",
+            "Project_Status": "Completed",
             "Location": "BELLEVILLE",
             "Address": "24 & 26 Hanover Crt.",
-            "# of Units": 8,
-            "# of Terminations": null,
+            "#_of_Units": 8,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2013-07-05"
+            "Last_Status_Update": "2013-07-05 00:00:00"
         },
         {
-            "Condo Project Name": "WESTVIEW VILLAGE - 2",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "WESTVIEW VILLAGE - 2",
+            "Project_Status": "Completed",
             "Location": "PETERBOROUGH",
             "Address": "2-10 Aspen Crt.",
-            "# of Units": 8,
-            "# of Terminations": null,
+            "#_of_Units": 8,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2012-09-20"
+            "Last_Status_Update": "2012-09-20 00:00:00"
         },
         {
-            "Condo Project Name": "WESTVIEW VILLAGE",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "WESTVIEW VILLAGE",
+            "Project_Status": "Completed",
             "Location": "PETERBOROUGH",
             "Address": "Village Cres.",
-            "# of Units": 6,
-            "# of Terminations": null,
+            "#_of_Units": 6,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2012-03-16"
+            "Last_Status_Update": "2012-03-16 00:00:00"
         },
         {
-            "Condo Project Name": "Eastgate Condominiums",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Eastgate Condominiums",
+            "Project_Status": "Completed",
             "Location": "BELLEVILLE",
             "Address": "194 Haig Rd.",
-            "# of Units": 7,
-            "# of Terminations": null,
+            "#_of_Units": 7,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2011-07-07"
+            "Last_Status_Update": "2011-07-07 00:00:00"
         },
         {
-            "Condo Project Name": "WESTVIEW VILLAGE",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "WESTVIEW VILLAGE",
+            "Project_Status": "Completed",
             "Location": "PETERBOROUGH",
             "Address": "Village Cres.",
-            "# of Units": 8,
-            "# of Terminations": null,
+            "#_of_Units": 8,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2011-03-03"
+            "Last_Status_Update": "2011-03-03 00:00:00"
         },
         {
-            "Condo Project Name": "WESTVIEW VILLAGE",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "WESTVIEW VILLAGE",
+            "Project_Status": "Completed",
             "Location": "PETERBOROUGH",
             "Address": "Village Cres.",
-            "# of Units": 19,
-            "# of Terminations": null,
+            "#_of_Units": 19,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2010-09-14"
+            "Last_Status_Update": "2010-09-14 00:00:00"
         },
         {
-            "Condo Project Name": "Eastgate Condominiums",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Eastgate Condominiums",
+            "Project_Status": "Completed",
             "Location": "BELLEVILLE",
             "Address": " 194 Haig Rd. ",
-            "# of Units": 5,
-            "# of Terminations": null,
+            "#_of_Units": 5,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2009-06-30"
+            "Last_Status_Update": "2009-06-30 00:00:00"
         },
         {
-            "Condo Project Name": "Eastgate Condominiums",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Eastgate Condominiums",
+            "Project_Status": "Completed",
             "Location": "BELLEVILLE",
             "Address": " 194 Haig Rd. ",
-            "# of Units": 13,
-            "# of Terminations": null,
+            "#_of_Units": 13,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2008-10-21"
+            "Last_Status_Update": "2008-10-21 00:00:00"
         },
         {
-            "Condo Project Name": "Eastgate Condominiums",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Eastgate Condominiums",
+            "Project_Status": "Completed",
             "Location": "BELLEVILLE",
             "Address": " 194 Haig Rd. ",
-            "# of Units": 5,
-            "# of Terminations": null,
+            "#_of_Units": 5,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2008-01-21"
+            "Last_Status_Update": "2008-01-21 00:00:00"
         },
         {
-            "Condo Project Name": "\"KINGS COURT CONDOMINIUMS\"",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "\"KINGS COURT CONDOMINIUMS\"",
+            "Project_Status": "Completed",
             "Location": "BELLEVILLE",
-            "Address": " 15 Heartwood Dr. ",
-            "# of Units": 28,
-            "# of Terminations": null,
+            "Address": "15 Heartwood Dr.",
+            "#_of_Units": 28,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2005-11-17"
+            "Last_Status_Update": "2005-11-17 00:00:00"
         },
         {
-            "Condo Project Name": "LIONSgate II PHASE II",
-            "Project Status": "Completed",
-            "Location": "BELLEVILLE",
-            "Address": " 35 Heartwood Dr. ",
-            "# of Units": 11,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2004-02-13"
-        },
-        {
-            "Condo Project Name": "LIONSgate II Condominiums",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "LIONSgate II PHASE II",
+            "Project_Status": "Completed",
             "Location": "BELLEVILLE",
             "Address": "35 Heartwood Dr.",
-            "# of Units": 9,
-            "# of Terminations": null,
+            "#_of_Units": 11,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2003-06-11"
+            "Last_Status_Update": "2004-02-13 00:00:00"
         },
         {
-            "Condo Project Name": "LIONSGATE CONDOMINIUMS",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "LIONSgate II Condominiums",
+            "Project_Status": "Completed",
+            "Location": "BELLEVILLE",
+            "Address": "35 Heartwood Dr.",
+            "#_of_Units": 9,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2003-06-11 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "LIONSGATE CONDOMINIUMS",
+            "Project_Status": "Completed",
             "Location": "BELLEVILLE",
             "Address": "25 Heartwood Dr.",
-            "# of Units": 16,
-            "# of Terminations": null,
+            "#_of_Units": 16,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2002-09-05"
+            "Last_Status_Update": "2002-09-05 00:00:00"
         },
         {
-            "Condo Project Name": "THE WESTWIND PICTON PHASE II",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "THE WESTWIND PICTON PHASE II",
+            "Project_Status": "Completed",
             "Location": "PICTON",
             "Address": "8 Talbot St.",
-            "# of Units": 24,
-            "# of Terminations": null,
+            "#_of_Units": 24,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2000-08-30"
+            "Last_Status_Update": "2000-08-30 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Riverstone",
+            "Project_Status": "Pending",
+            "Location": "BELLEVILLE",
+            "Address": "Riverstone Way and Farnham Road",
+            "#_of_Units": 84,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Northgate Condominiums",
+            "Project_Status": "In Progress",
+            "Location": "BELLEVILLE",
+            "Address": "99 Cloverleaf Drive",
+            "#_of_Units": 6,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

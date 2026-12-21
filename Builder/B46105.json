@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46105",
+            "Account_Number": "B46105",
             "Umbrella": "Menkes Developments",
-            "Umbrella ID": "3322",
-            "VB_NAME": "Menkes 189 Church Street Inc.",
+            "Umbrella_ID": "3322",
+            "VB_Name": "Menkes 189 Church Street Inc.",
             "OPERATINGNAME": null,
             "CITY": "Torotno",
-            "HCRA_INITIALLICENSEDATE": "2017-05-02",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-21 14:27:25.000 +0000",
-            "Expiry Date": "2024-05-02",
+            "HCRA_INITIALLICENSEDATE": "2017-05-02 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2024-05-02T05:00:14.000Z",
+            "Expiry_Date": "2024-05-02 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "4711 Yonge Street, Suite 1400",
             "TELEPHONE": "416-491-2222",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "http://www.menkes.com",
             "EMAIL": "customercare@menkes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -988,15 +988,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Fleur",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Fleur",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": " 60 Shuter Street ",
-            "# of Units": 321,
-            "# of Terminations": null,
+            "#_of_Units": 321,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-02-08"
+            "Last_Status_Update": "2021-02-08 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

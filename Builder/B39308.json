@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B39308",
+            "Account_Number": "B39308",
             "Umbrella": "Ashcroft Homes",
-            "Umbrella ID": "3301",
-            "VB_NAME": "Ashcroft Homes - Eastboro Inc.",
+            "Umbrella_ID": "3301",
+            "VB_Name": "Ashcroft Homes - Eastboro Inc.",
             "OPERATINGNAME": null,
             "CITY": "Ottawa",
-            "HCRA_INITIALLICENSEDATE": "2009-02-10",
+            "HCRA_INITIALLICENSEDATE": "2009-02-10 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-02-28 14:07:24.000 +0000",
-            "Expiry Date": "2024-02-11",
+            "HCRA_LICENSERENEWEDON": "2025-03-05T19:06:15.000Z",
+            "Expiry_Date": "2025-02-11 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "18 Antares Drive",
             "TELEPHONE": "613-226-7266",
             "FAX": "613-226-7161",
             "WEBSITEURL": "www.ashcroft-homes.com",
             "EMAIL": "mchaing@ashcrofthomes.ca",
-            "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
-            "TAB": null,
-            "BREACH": null,
-            "SUMM_FREEHOLD": 18,
-            "SUMM_CONDO": 2,
-            "SUMM_TOTAL": 20,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "ACCOUNTNUMBER": "B39308",
+            "Total_Outstanding_Amount": 1348038.91,
+            "TAB": 0,
+            "BREACH": 1348038.91,
+            "SUMM_FREEHOLD": 17,
+            "SUMM_CONDO": 1,
+            "SUMM_TOTAL": 18,
+            "SUMM_CC": 29,
+            "SUMM_MINOR": 29,
+            "SUMM_MINOR_AMT": 1152662.56,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 1152662.56
         }
     ],
     "builderPDOs": [
@@ -264,25 +264,47 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Eastboro",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Eastboro",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": " Galston Private",
-            "# of Units": 26,
-            "# of Terminations": null,
+            "#_of_Units": 26,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2013-04-16"
+            "Last_Status_Update": "2013-04-16 00:00:00"
         },
         {
-            "Condo Project Name": "Eastboro",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Eastboro",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": " Galston Private",
-            "# of Units": 34,
-            "# of Terminations": null,
+            "#_of_Units": 34,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2012-12-19"
+            "Last_Status_Update": "2012-12-19 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": [],
+    "builderInsolvency": [
+        {
+            "ACCOUNT": "Ashcroft Homes - Eastboro Inc.",
+            "LICENSE_NUMBER": "B39308",
+            "LICENSE_STATUS": "Licensed",
+            "OBD_BANNER_POSTED": "Yes",
+            "DOCUMENT_NAME": "Receivership Order",
+            "DOC_SHAREPOINT_URL": "https://hcraontario.sharepoint.com/:b:/s/CRMProdPublic/IQA8Zg-JYSFrS7RXZX6f7nyvAS_mvYAX7OuMJdtkVSMHB5E",
+            "CRM_FLAG_ADDED": "Yes",
+            "RELATED_ENTITIES": "Yes",
+            "INSOLVENCY_PROCEEDING_TYPE": "Receivership",
+            "INSOLVENCY_FIRM": "MNP",
+            "PROJECT_NAMES": null,
+            "INSPECTION_OPENED": "Yes",
+            "DECISION_DATE": "2024-10-17",
+            "DATE_HCRA_INFORMED": "2024-11-06",
+            "INSOLVENCY_POSTED_DATE": null,
+            "INSOLVENCY_DISSOLVED_DATE": null,
+            "OBD_INTEGRATION_FIELD": "{\"Account\":\"Ashcroft Homes - Eastboro Inc.\",\"licenceNumber\":null,\"obdBannerPosted\":\"Yes\",\"DocumentName\":\"Receivership Order\",\"documentSharepointUrl\":\"https://hcraontario.sharepoint.com/:b:/s/CRMProdPublic/IQA8Zg-JYSFrS7RXZX6f7nyvAS_mvYAX7OuMJdtkVSMHB5E\"}"
+        }
+    ]
 }

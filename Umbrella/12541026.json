@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Kingwood Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 273,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Kingwood Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "16975",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "2345 Stanfield Road",
             "TELEPHONE": "416-363-3137",
             "FAX": "416-363-3143",
             "WEBSITEURL": "www.kingwoodhomes.ca",
             "EMAIL": "rbaria@kingwoodhomes.ca",
-            "SUMM_FREEHOLD": 198,
+            "SUMM_FREEHOLD": 169,
             "SUMM_CONDO": 75,
-            "SUMM_TOTAL": 273,
+            "SUMM_TOTAL": 244,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,34 +30,46 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Kayak Urban Towns Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B45975",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Kayak Urban Towns Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B45975",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Kingwood Riverside Towns Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48724",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Village On The Grand Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B43280",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Village On The Grand Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B43280",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Kingwood (Thamesford) Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B64444",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Kingwood River Walk Homes Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B43282",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Kingwood River Walk East Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46681",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Kingwood River Walk East Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46681",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Kingwood Riverside Towns Limited",
+            "MemberOperatingName": "Everford",
+            "MemberVBNum": "B48724",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "Kingwood River Walk Homes Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B43282",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -240,37 +252,37 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Village On The Grand",
-            "Account Number": "B43280",
-            "Project Status": null,
+            "Condo_Project_Name": "Kayak (Kingswood)",
+            "Account_Number": "B45975",
+            "Project_Status": "Completed",
+            "Location": "PARIS",
+            "Address": "2 Willow St.",
+            "#_of_Units": 36,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2022-12-06 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Kayak (Kingswood)",
+            "Account_Number": "B45975",
+            "Project_Status": "Completed",
+            "Location": "PARIS",
+            "Address": "2 Willow St.",
+            "#_of_Units": 39,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2022-03-31 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Village On The Grand",
+            "Account_Number": "B43280",
+            "Project_Status": "Pending",
             "Location": "PARIS",
             "Address": "80 Willow St.",
-            "# of Units": 95,
-            "# of Terminations": null,
+            "#_of_Units": 95,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Kayak (Kingswood)",
-            "Account Number": "B45975",
-            "Project Status": "Completed",
-            "Location": "PARIS",
-            "Address": " 2 Willow St. ",
-            "# of Units": 36,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-12-06"
-        },
-        {
-            "Condo Project Name": "Kayak (Kingswood)",
-            "Account Number": "B45975",
-            "Project Status": "Completed",
-            "Location": "PARIS",
-            "Address": " 2 Willow St. ",
-            "# of Units": 39,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-03-31"
+            "Last_Status_Update": ""
         }
     ]
 }

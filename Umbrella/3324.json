@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Victory Estates",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 5,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Victory Estates",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "60",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "1121 O'Connor Drive",
             "TELEPHONE": "416-446-7881",
             "FAX": "905-881-9540",
             "WEBSITEURL": "www.victoryestates.com",
             "EMAIL": "pdais@victoryestates.com",
-            "SUMM_FREEHOLD": 5,
+            "SUMM_FREEHOLD": 6,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 5,
+            "SUMM_TOTAL": 6,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,46 +30,53 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Laurentide Development Corp.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48064",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Victory Conlins Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B22019",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Victory Traditions (Whitby) Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B27218",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Victory Kingsgate Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B27862",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Victory Conlins Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B22019",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Laurentide Development Corp.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48064",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Victory Grand Estates Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B33664",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Victory Grand Estates Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B33664",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Victory Winfield Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B23267",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Victory Winfield Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B23267",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Derry McLaughlin Development Corporation",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B30777",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Derry McLaughlin Development Corporation",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B30777",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Victory Kingsgate Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B27862",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Victory Traditions (Whitby) Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B27218",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -142,26 +149,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "ROUGEMOUNT MEWS",
-            "Account Number": "B27862",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "ROUGEMOUNT MEWS",
+            "Account_Number": "B27862",
+            "Project_Status": "Completed",
             "Location": "PICKERING",
             "Address": "1330 Altona Rd.",
-            "# of Units": 38,
-            "# of Terminations": null,
+            "#_of_Units": 38,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2000-08-30"
+            "Last_Status_Update": "2000-08-30 00:00:00"
         },
         {
-            "Condo Project Name": "CASTLE TERRACE",
-            "Account Number": "B23267",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "CASTLE TERRACE",
+            "Account_Number": "B23267",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "645 Davenport Road",
-            "# of Units": 16,
-            "# of Terminations": null,
+            "#_of_Units": 16,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1998-10-26"
+            "Last_Status_Update": "1998-10-26 00:00:00"
         }
     ]
 }

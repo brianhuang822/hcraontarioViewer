@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Adstruct",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 11,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Adstruct",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "100",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "128 Sheppard Avenue West",
             "TELEPHONE": "416-953-0977",
             "FAX": "647-343-7756",
             "WEBSITEURL": " ",
             "EMAIL": "farhad@adstruct.ca",
-            "SUMM_FREEHOLD": 11,
+            "SUMM_FREEHOLD": 10,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 11,
+            "SUMM_TOTAL": 10,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,28 +30,32 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Hub Ltd.",
-            "MEMBEROPERATINGNAME": "Hub Development Group",
-            "MEMBERVBNUM": "B47281",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Hub Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B43126",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Farhad Vatandoost and Sara Sharifian Attar",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B42157",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Hub Ltd.",
+            "MemberOperatingName": "Hub Development Group",
+            "MemberVBNum": "B47281",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Hub Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B43126",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Adstruct Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B42658",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Adstruct Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B42658",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Farhad Vatandoost and Sara Sharifian Attar",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B42157",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [

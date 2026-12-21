@@ -1,26 +1,26 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B42113",
+            "Account_Number": "B42113",
             "Umbrella": "Queensgate Homes",
-            "Umbrella ID": "10946",
-            "VB_NAME": "Queensgate Developments (Kitchener) Inc.",
+            "Umbrella_ID": "10946",
+            "VB_Name": "Queensgate Developments (Kitchener) Inc.",
             "OPERATINGNAME": null,
             "CITY": "Woodbridge",
-            "HCRA_INITIALLICENSEDATE": "2012-06-06",
+            "HCRA_INITIALLICENSEDATE": "2012-06-06 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-06 04:00:00.000 +0000",
-            "Expiry Date": "2024-06-07",
+            "HCRA_LICENSERENEWEDON": "2026-04-24T19:05:35.000Z",
+            "Expiry_Date": "2027-06-07 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "3800 Steeles Avenue West",
             "TELEPHONE": "905-264-0600",
             "FAX": "905-264-0662",
             "WEBSITEURL": "www.queensgatehomes.com",
             "EMAIL": "lauren@queensgatehomes.com",
-            "ACCOUNTNUMBER": "B42113",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 181,
             "SUMM_TOTAL": 181,
@@ -146,25 +146,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Victoria Common Phase 2",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Victoria Common Phase 2",
+            "Project_Status": "Completed",
             "Location": "KITCHENER",
             "Address": "15 Prince Albert Blvd.",
-            "# of Units": 114,
-            "# of Terminations": null,
+            "#_of_Units": 114,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-04-03"
+            "Last_Status_Update": "2019-04-03 00:00:00"
         },
         {
-            "Condo Project Name": "The Claridge",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Claridge",
+            "Project_Status": "Completed",
             "Location": "KITCHENER",
             "Address": "155 St. Leger St.",
-            "# of Units": 77,
-            "# of Terminations": null,
+            "#_of_Units": 77,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-06-08"
+            "Last_Status_Update": "2018-06-08 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

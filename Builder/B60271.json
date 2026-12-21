@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60271",
+            "Account_Number": "B60271",
             "Umbrella": "Chestnut Hill Developments",
-            "Umbrella ID": "9627",
-            "VB_NAME": "Universal City Six Developments Inc.",
+            "Umbrella_ID": "9627",
+            "VB_Name": "Universal City Six Developments Inc.",
             "OPERATINGNAME": "Universal City Condominiums",
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2021-06-23",
+            "HCRA_INITIALLICENSEDATE": "2021-06-23 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-08-01 20:08:24.000 +0000",
-            "Expiry Date": "2024-06-24",
+            "HCRA_LICENSERENEWEDON": "2026-05-01T12:32:23.000Z",
+            "Expiry_Date": "2027-06-24 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "150 Ferrand Drive",
             "TELEPHONE": null,
@@ -18,12 +18,12 @@
             "WEBSITEURL": "http://chestnuthilldevelopments.com",
             "EMAIL": "mark.gossin@chestnuthillhomes.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 246,
+            "SUMM_TOTAL": 246,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -489,15 +489,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Universal City Six",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Universal City Six",
+            "Project_Status": "Completed",
             "Location": "PICKERING",
-            "Address": " 1496 Bayly Street ",
-            "# of Units": 320,
-            "# of Terminations": null,
+            "Address": "Bayly Street/ Sandy Beach Rd",
+            "#_of_Units": 320,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2026-05-11 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

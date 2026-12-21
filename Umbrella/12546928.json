@@ -1,26 +1,26 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Gemstone Group",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 12,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Gemstone Group",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "110",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "252 Argyle Avenue",
             "TELEPHONE": "613-248-8999",
             "FAX": "613-739-5736",
             "WEBSITEURL": "https://www.gemstonecorp.com",
             "EMAIL": "neil@gemstonecorporation.com",
-            "SUMM_FREEHOLD": 12,
+            "SUMM_FREEHOLD": 11,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 12,
-            "SUMM_CC": 0,
+            "SUMM_TOTAL": 11,
+            "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Gemstone Developments Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B38041",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Gemstone Construction Corporation",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46457",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Gemstone Construction Corporation",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46457",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Gemstone Developments Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B38041",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -200,15 +202,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "First Ave./Paterson Creek Condos",
-            "Account Number": "B38041",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "First Ave./Paterson Creek Condos",
+            "Account_Number": "B38041",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": "First Ave.",
-            "# of Units": 10,
-            "# of Terminations": null,
+            "#_of_Units": 10,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2009-09-25"
+            "Last_Status_Update": "2009-09-25 00:00:00"
         }
     ]
 }

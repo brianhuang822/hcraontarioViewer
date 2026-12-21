@@ -1,88 +1,93 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Southbrook Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 0,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Southbrook Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": null,
+            "TotalUnits": null,
+            "CondoCount": null,
+            "TOTAL_CLAIMS": null,
             "ADDRESS": "91 Haist Ave., Unit 1",
             "TELEPHONE": "(905)850-7864 x:24",
             "FAX": "(905)850-5805",
             "WEBSITEURL": null,
             "EMAIL": "gdisanto@bellnet.ca",
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Southbrook Homes Inc.",
-            "MEMBEROPERATINGNAME": "Southbrook Homes",
-            "MEMBERVBNUM": "B33262",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "2015429 Ontario Inc.",
+            "MemberOperatingName": "Wynds of Wasaga",
+            "MemberVBNum": "B33918",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Southbrook Homes (Georgetown) Inc.",
-            "MEMBEROPERATINGNAME": "Southbrook Homes",
-            "MEMBERVBNUM": "B33437",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Southbrook Homes Inc.",
+            "MemberOperatingName": "Southbrook Homes",
+            "MemberVBNum": "B33262",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2015429 Ontario Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B38707",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "2015429 Ontario Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B38707",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2031110 Ontario Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B34187",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Southbrook Homes (Georgetown) Inc.",
+            "MemberOperatingName": "Southbrook Homes",
+            "MemberVBNum": "B33437",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2015429 Ontario Inc.",
-            "MEMBEROPERATINGNAME": "Wynds of Wasaga",
-            "MEMBERVBNUM": "B33918",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "2031110 Ontario Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B34187",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Beach20",
-            "Account Number": "B38707",
-            "Project Status": null,
-            "Location": "WASAGA BEACH",
-            "Address": "878 Mosley St.",
-            "# of Units": 15,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "THE RESIDENCES OF 581 SCARLETT ROAD",
-            "Account Number": "B34187",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "THE RESIDENCES OF 581 SCARLETT ROAD",
+            "Account_Number": "B34187",
+            "Project_Status": "Completed",
             "Location": "ETOBICOKE",
             "Address": " 581 Scarlett Rd ",
-            "# of Units": 7,
-            "# of Terminations": null,
+            "#_of_Units": 7,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2006-05-03"
+            "Last_Status_Update": "2006-05-03 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Beach20",
+            "Account_Number": "B38707",
+            "Project_Status": "Pending",
+            "Location": "WASAGA BEACH",
+            "Address": "878 Mosley St.",
+            "#_of_Units": 15,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

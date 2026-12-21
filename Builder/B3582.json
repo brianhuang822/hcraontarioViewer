@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B3582",
+            "Account_Number": "B3582",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "773463 Ontario Limited",
+            "Umbrella_ID": null,
+            "VB_Name": "773463 Ontario Limited",
             "OPERATINGNAME": "Earl Bowers Construction",
             "CITY": "Bancroft",
-            "HCRA_INITIALLICENSEDATE": "1987-08-04",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-12 19:22:16.000 +0000",
-            "Expiry Date": "2024-07-14",
+            "HCRA_INITIALLICENSEDATE": "1987-08-04 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2026-07-14T05:00:25.000Z",
+            "Expiry_Date": "2026-07-14 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "PO Box 826",
             "TELEPHONE": "613-332-1554",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 20,
+            "SUMM_FREEHOLD": 15,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 20,
+            "SUMM_TOTAL": 15,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -92,5 +92,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

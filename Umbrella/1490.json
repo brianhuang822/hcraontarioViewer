@@ -1,93 +1,97 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Hanson-Needler",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 0,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Hanson-Needler",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": null,
+            "TotalUnits": null,
+            "CondoCount": null,
+            "TOTAL_CLAIMS": null,
             "ADDRESS": "4230 Sherwoodtowne Blvd.",
             "TELEPHONE": "(416)270-0903",
             "FAX": null,
             "WEBSITEURL": null,
             "EMAIL": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "The Hanson-Needler Corporation",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B9150",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "The Hanson-Needler Corporation",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B9150",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Urban Equities Sherwood Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B8305",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Urban Equities Sherwood Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B8305",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Hanson-Needler Noblehouse Inc.,",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B20470",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Hanson-Needler Noblehouse Inc.,",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B20470",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Kenderry-Esprit Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B17798",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Kenderry-Esprit Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B17798",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "THE MANSIONS",
-            "Account Number": "B9150",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "THE MANSIONS",
+            "Account_Number": "B9150",
+            "Project_Status": "Completed",
             "Location": "MISSISSAUGA",
             "Address": "45 Kingbridge Gdn.Cir.",
-            "# of Units": 358,
-            "# of Terminations": null,
+            "#_of_Units": 358,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1990-11-23"
+            "Last_Status_Update": "1990-11-23 00:00:00"
         },
         {
-            "Condo Project Name": "THE MANSIONS",
-            "Account Number": "B8305",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "THE MANSIONS",
+            "Account_Number": "B8305",
+            "Project_Status": "Completed",
             "Location": "MISSISSAUGA",
             "Address": "55 Kingsbridge Gdn. Cir.",
-            "# of Units": 332,
-            "# of Terminations": null,
+            "#_of_Units": 332,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1989-03-28"
+            "Last_Status_Update": "1989-03-28 00:00:00"
         },
         {
-            "Condo Project Name": null,
-            "Account Number": "B8305",
-            "Project Status": "Completed",
+            "Condo_Project_Name": null,
+            "Account_Number": "B8305",
+            "Project_Status": "Completed",
             "Location": "MISSISSAUGA",
             "Address": "4635 Regents Ter.",
-            "# of Units": 91,
-            "# of Terminations": null,
+            "#_of_Units": 91,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1987-12-15"
+            "Last_Status_Update": "1987-12-15 00:00:00"
         }
     ]
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B62295",
+            "Account_Number": "B62295",
             "Umbrella": "Winzen",
-            "Umbrella ID": "11738955",
-            "VB_NAME": "Winzen Ancaster Homes (Phase II) Limited",
+            "Umbrella_ID": "11738955",
+            "VB_Name": "Winzen Ancaster Homes (Phase II) Limited",
             "OPERATINGNAME": "Winzen Ancaster Homes (Phase II) Limited",
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2023-06-28",
+            "HCRA_INITIALLICENSEDATE": "2023-06-28 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-28 18:31:17.000 +0000",
-            "Expiry Date": "2024-06-29",
+            "HCRA_LICENSERENEWEDON": "2026-05-01T12:31:59.000Z",
+            "Expiry_Date": "2027-06-29 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "30 Algie Avenue",
             "TELEPHONE": "416-253-5900",
@@ -18,18 +18,18 @@
             "WEBSITEURL": null,
             "EMAIL": "kkilpatrick@winzen.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": null,
-            "SUMM_CONDO": null,
-            "SUMM_TOTAL": null,
-            "SUMM_CC": null,
-            "SUMM_MINOR": null,
-            "SUMM_MINOR_AMT": null,
-            "SUMM_MAJOR": null,
-            "SUMM_MAJOR_AMT": null,
-            "SUMM_TOTAL_CLAIMS": null
+            "SUMM_FREEHOLD": 1,
+            "SUMM_CONDO": 0,
+            "SUMM_TOTAL": 1,
+            "SUMM_CC": 0,
+            "SUMM_MINOR": 0,
+            "SUMM_MINOR_AMT": 0,
+            "SUMM_MAJOR": 0,
+            "SUMM_MAJOR_AMT": 0,
+            "SUMM_TOTAL_CLAIMS": 0
         }
     ],
     "builderPDOs": [
@@ -234,5 +234,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

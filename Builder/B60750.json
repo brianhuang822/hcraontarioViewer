@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60750",
+            "Account_Number": "B60750",
             "Umbrella": "Polocorp",
-            "Umbrella ID": "500000939",
-            "VB_NAME": "Polocorp Inc.",
+            "Umbrella_ID": "500000939",
+            "VB_Name": "Polocorp Inc.",
             "OPERATINGNAME": null,
             "CITY": "Kitchener",
-            "HCRA_INITIALLICENSEDATE": "2021-11-16",
+            "HCRA_INITIALLICENSEDATE": "2021-11-16 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-18 13:40:15.000 +0000",
-            "Expiry Date": "2024-11-17",
+            "HCRA_LICENSERENEWEDON": "2026-10-05T15:23:37.000Z",
+            "Expiry_Date": "2027-11-17 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "379 Queen Street South",
             "TELEPHONE": "519-745-3249",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "https://polocorpinc.com/",
             "EMAIL": "nicole@polocorpinc.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": null,
-            "SUMM_CONDO": null,
-            "SUMM_TOTAL": null,
-            "SUMM_CC": null,
-            "SUMM_MINOR": null,
-            "SUMM_MINOR_AMT": null,
-            "SUMM_MAJOR": null,
-            "SUMM_MAJOR_AMT": null,
-            "SUMM_TOTAL_CLAIMS": null
+            "SUMM_FREEHOLD": 0,
+            "SUMM_CONDO": 54,
+            "SUMM_TOTAL": 54,
+            "SUMM_CC": 0,
+            "SUMM_MINOR": 0,
+            "SUMM_MINOR_AMT": 0,
+            "SUMM_MAJOR": 0,
+            "SUMM_MAJOR_AMT": 0,
+            "SUMM_TOTAL_CLAIMS": 0
         }
     ],
     "builderPDOs": [
@@ -119,15 +119,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Viva Towns",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Viva Towns",
+            "Project_Status": "Completed",
             "Location": "KITCHENER",
-            "Address": " 19-41 Mill Street ",
-            "# of Units": 106,
-            "# of Terminations": null,
+            "Address": "31 Mill Street",
+            "#_of_Units": 106,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2025-12-03 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,39 +1,47 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Pinemark Townes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 7,
-            "TOTALUNITS": 77,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 55429.07,
+            "UmbrellaName": "Niagara Prime Developments",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": 195676.06,
+            "OutstandingAmtTab": 0,
+            "Breach": 195676.06,
+            "LowRise": null,
+            "ChargeableConciliation": 12,
+            "TotalUnits": null,
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "209895.07",
             "ADDRESS": "2107 Ravine Drive",
             "TELEPHONE": "905-933-3555",
             "FAX": null,
             "WEBSITEURL": "niagarapines.com",
             "EMAIL": "paul.savoia3@sympatico.ca",
-            "SUMM_FREEHOLD": 77,
+            "SUMM_FREEHOLD": 92,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 77,
-            "SUMM_CC": 7,
-            "SUMM_MINOR": 4,
-            "SUMM_MINOR_AMT": 55429.07,
+            "SUMM_TOTAL": 92,
+            "SUMM_CC": 12,
+            "SUMM_MINOR": 5,
+            "SUMM_MINOR_AMT": 209895.07,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 55429.07
+            "SUMM_TOTAL_CLAIMS": 209895.07
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Niagara Pines Developments Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B42346",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Niagara Prime Developments Incorporated",
+            "MemberOperatingName": "Niagara Prime Developments Incorporated",
+            "MemberVBNum": "B62876",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "Niagara Pines Developments Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B42346",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -280,5 +288,17 @@
             "OBC_WARRANTED_DEFECTS": 0
         }
     ],
-    "umbrellaCondoProjects": []
+    "umbrellaCondoProjects": [
+        {
+            "Condo_Project_Name": "Tulip Commons of Mount Carmel",
+            "Account_Number": "B62876",
+            "Project_Status": "In Progress",
+            "Location": "NIAGARA FALLS",
+            "Address": "3151 Montrose Road",
+            "#_of_Units": 10,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        }
+    ]
 }

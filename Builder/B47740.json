@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47740",
+            "Account_Number": "B47740",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Brighteast Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Brighteast Inc.",
             "OPERATINGNAME": "Brighteast Construction",
             "CITY": "Fort Erie",
-            "HCRA_INITIALLICENSEDATE": "2019-09-30",
+            "HCRA_INITIALLICENSEDATE": "2019-09-30 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-08-04 02:46:25.000 +0000",
-            "Expiry Date": "2024-10-01",
+            "HCRA_LICENSERENEWEDON": "2026-08-20T11:27:38.000Z",
+            "Expiry_Date": "2027-10-01 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1469 Sunset Drive",
             "TELEPHONE": "905-324-5588",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.brighteast.ca",
             "EMAIL": "kenny@brighteast.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
+            "SUMM_FREEHOLD": 1,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_TOTAL": 1,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -78,5 +78,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

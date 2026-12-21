@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B34483",
-            "Umbrella": "Royal Premier Developments",
-            "Umbrella ID": "500001233",
-            "VB_NAME": "1423197 Ontario Inc.",
+            "Account_Number": "B34483",
+            "Umbrella": null,
+            "Umbrella_ID": null,
+            "VB_Name": "1423197 Ontario Inc.",
             "OPERATINGNAME": "ROYAL PREMIER HOMES",
             "CITY": "London",
-            "HCRA_INITIALLICENSEDATE": "2004-06-11",
+            "HCRA_INITIALLICENSEDATE": "2004-06-11 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-08 19:11:33.000 +0000",
-            "Expiry Date": "2024-06-12",
+            "HCRA_LICENSERENEWEDON": "2026-04-14T12:05:23.000Z",
+            "Expiry_Date": "2027-06-12 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "509 Commissioners Road West",
             "TELEPHONE": "519-495-0115",
             "FAX": "1-519-641-1959",
             "WEBSITEURL": "www.royalpremierhomes.ca",
             "EMAIL": "rph@royalpremierhomes.ca",
-            "ACCOUNTNUMBER": "B34483",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 73,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": 66,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 73,
+            "SUMM_TOTAL": 66,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -115,35 +115,36 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Westmount Walk Garden Villas",
-            "Project Status": null,
+            "Condo_Project_Name": "767 WHARNCLIFFE",
+            "Project_Status": "Completed",
+            "Location": "LONDON",
+            "Address": "767 Wharncliffe Rd S",
+            "#_of_Units": 8,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2006-01-18 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "767 WHARNCLIFFE",
+            "Project_Status": "Completed",
+            "Location": "LONDON",
+            "Address": "767 Wharncliffe Rd S",
+            "#_of_Units": 4,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2005-04-01 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Westmount Walk Garden Villas",
+            "Project_Status": "Pending",
             "Location": "LONDON",
             "Address": "696 Commissioners Rd. W.",
-            "# of Units": 15,
-            "# of Terminations": null,
+            "#_of_Units": 15,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "767 WHARNCLIFFE",
-            "Project Status": "Completed",
-            "Location": "LONDON",
-            "Address": " 767 Wharncliffe Rd S ",
-            "# of Units": 8,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2006-01-18"
-        },
-        {
-            "Condo Project Name": "767 WHARNCLIFFE",
-            "Project Status": "Completed",
-            "Location": "LONDON",
-            "Address": " 767 Wharncliffe Rd S ",
-            "# of Units": 4,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2005-04-01"
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

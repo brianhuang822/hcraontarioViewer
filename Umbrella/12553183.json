@@ -1,26 +1,26 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Lanca Group",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 162,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Lanca Group",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "1244",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "35 Bury Court",
             "TELEPHONE": "519-756-1880",
             "FAX": null,
             "WEBSITEURL": " ",
             "EMAIL": "pbisanti@lanca.com",
             "SUMM_FREEHOLD": 1,
-            "SUMM_CONDO": 161,
-            "SUMM_TOTAL": 162,
-            "SUMM_CC": 0,
+            "SUMM_CONDO": 244,
+            "SUMM_TOTAL": 245,
+            "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Edge Real Estate Investment Group Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48974",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Edge Real Estate Investment Group Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48974",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Lanca Contracting Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B44952",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Lanca Contracting Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B44952",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -134,48 +136,48 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "River Crest Estates",
-            "Account Number": "B48974",
-            "Project Status": "Cancelled",
+            "Condo_Project_Name": "River Crest Estates",
+            "Account_Number": "B48974",
+            "Project_Status": "Cancelled",
             "Location": "NIAGARA FALLS",
             "Address": " 2626 Mewburn Road ",
-            "# of Units": 60,
-            "# of Terminations": 5,
+            "#_of_Units": 60,
+            "#_of_Terminations": 5,
             "HCRA_CANCELLATIONREASON": "Vendor unable to obtain satisfactory financing;Sales threshold not met",
-            "Last Status Update": "2023-02-02"
+            "Last_Status_Update": "2023-02-02 00:00:00"
         },
         {
-            "Condo Project Name": "The Jackson Condos",
-            "Account Number": "B48974",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Jackson Condos",
+            "Account_Number": "B48974",
+            "Project_Status": "Completed",
             "Location": "HAGERSVILLE",
-            "Address": " 64 Main Street North ",
-            "# of Units": 77,
-            "# of Terminations": null,
+            "Address": "64 Main Street North",
+            "#_of_Units": 77,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-12-20"
+            "Last_Status_Update": "2022-12-20 00:00:00"
         },
         {
-            "Condo Project Name": "The BENCH",
-            "Account Number": "B44952",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The BENCH",
+            "Account_Number": "B44952",
+            "Project_Status": "Completed",
             "Location": "BEAMSVILLE",
-            "Address": " 4514 Ontario St. ",
-            "# of Units": 32,
-            "# of Terminations": null,
+            "Address": "4514 Ontario St.",
+            "#_of_Units": 32,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-07-25"
+            "Last_Status_Update": "2022-07-25 00:00:00"
         },
         {
-            "Condo Project Name": "WestEnd Condos",
-            "Account Number": "B44952",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "WestEnd Condos",
+            "Account_Number": "B44952",
+            "Project_Status": "Completed",
             "Location": "KITCHENER",
-            "Address": " 5 Wake Robin Drive, ",
-            "# of Units": 54,
-            "# of Terminations": null,
+            "Address": "5 Wake Robin Drive,",
+            "#_of_Units": 54,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-06-25"
+            "Last_Status_Update": "2020-06-25 00:00:00"
         }
     ]
 }

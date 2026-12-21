@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B33266",
+            "Account_Number": "B33266",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "William Peach Limited",
+            "Umbrella_ID": null,
+            "VB_Name": "William Peach Limited",
             "OPERATINGNAME": "Peach Homes",
             "CITY": "Kingston",
-            "HCRA_INITIALLICENSEDATE": "2003-05-15",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-07-18 17:42:15.000 +0000",
-            "Expiry Date": "2024-05-16",
+            "HCRA_INITIALLICENSEDATE": "2003-05-15 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2024-05-16T05:00:04.000Z",
+            "Expiry_Date": "2024-05-16 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "670 Fortune Crescent",
             "TELEPHONE": "613-634-3297",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "peachhomes.ca",
             "EMAIL": "dave@peachhomes.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 6,
+            "SUMM_FREEHOLD": 4,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 6,
+            "SUMM_TOTAL": 4,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -113,5 +113,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

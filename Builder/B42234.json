@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B42234",
+            "Account_Number": "B42234",
             "Umbrella": "Oligo Properties",
-            "Umbrella ID": "12229160",
-            "VB_NAME": "OCS Holdings Group Inc.",
+            "Umbrella_ID": "12229160",
+            "VB_Name": "OCS Holdings Group Inc.",
             "OPERATINGNAME": null,
             "CITY": "Embrun",
-            "HCRA_INITIALLICENSEDATE": "2012-09-26",
+            "HCRA_INITIALLICENSEDATE": "2012-09-26 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-08-23 19:05:56.000 +0000",
-            "Expiry Date": "2024-09-27",
+            "HCRA_LICENSERENEWEDON": "2026-07-29T12:13:16.000Z",
+            "Expiry_Date": "2027-09-27 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "996 St-Augustin Road",
             "TELEPHONE": "613-443-3575",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.oligogroup.com",
             "EMAIL": "accounting@oligogroup.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 2,
-            "SUMM_CONDO": 5,
-            "SUMM_TOTAL": 7,
+            "SUMM_FREEHOLD": 1,
+            "SUMM_CONDO": 0,
+            "SUMM_TOTAL": 1,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -84,15 +84,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Loux Landing",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Loux Landing",
+            "Project_Status": "Completed",
             "Location": "RUSSELL",
             "Address": "476 Church St.",
-            "# of Units": 22,
-            "# of Terminations": null,
+            "#_of_Units": 22,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2013-11-06"
+            "Last_Status_Update": "2013-11-06 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

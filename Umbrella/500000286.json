@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Symel",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 0,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Symel",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": null,
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "23 Woodcliff Place",
             "TELEPHONE": "416-904-7400",
             "FAX": null,
             "WEBSITEURL": "https://www.symelgroup.com",
             "EMAIL": "konstantine.simionopoulos@symelgroup.com",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 73,
+            "SUMM_TOTAL": 73,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,30 +30,68 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Symel Group Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B49035",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Symel Group Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B49035",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Profile (HT) Inc.",
-            "MEMBEROPERATINGNAME": "Profile (HT) Inc.",
-            "MEMBERVBNUM": "B60216",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Profile (TT) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B62878",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "Profile (FT) Inc.",
+            "MemberOperatingName": "Profile (FT) Inc.",
+            "MemberVBNum": "B63396",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "Profile (HT) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B60216",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Huntingdale Towns",
-            "Account Number": "B60216",
-            "Project Status": null,
-            "Location": "TORONTO",
-            "Address": " 3051-3079 Pharmacy Ave ",
-            "# of Units": 81,
-            "# of Terminations": null,
+            "Condo_Project_Name": "Fairview Towns",
+            "Account_Number": "B63396",
+            "Project_Status": "In Progress",
+            "Location": "SCARBOROUGH",
+            "Address": "2771-2773 Victoria park ave",
+            "#_of_Units": 62,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Huntingdale Towns",
+            "Account_Number": "B60216",
+            "Project_Status": "Pending",
+            "Location": "TORONTO",
+            "Address": "3051-3079 Pharmacy Ave",
+            "#_of_Units": 81,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Textbook Towns",
+            "Account_Number": "B62878",
+            "Project_Status": "In Progress",
+            "Location": "TORONTO",
+            "Address": "3351-3359 Ellesmere Road",
+            "#_of_Units": 51,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

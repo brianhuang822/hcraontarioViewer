@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "North Drive Investments",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 223,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "North Drive Investments",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "0252",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "1988 Bloor Street West",
             "TELEPHONE": "647-328-5291",
             "FAX": "416-340-7900",
             "WEBSITEURL": "www.northdrive.ca",
             "EMAIL": "info@northdrive.ca",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 223,
-            "SUMM_TOTAL": 223,
+            "SUMM_CONDO": 252,
+            "SUMM_TOTAL": 252,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,46 +30,60 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "NDI (2800 Bloor Street West) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B44266",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "NDI (1990 Bloor Street West) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B42548",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "NDI (2114 Bloor Street West) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B44630",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "NDI (2 Post Road) Inc.",
+            "MemberOperatingName": "NDI (2 Post Road) Inc.",
+            "MemberVBNum": "B63489",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "NDI (1990 Bloor Street West) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B42548",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "NDI (1 Forest Hill Road) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46385",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "NDI (10 Prince Arthur Avenue) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48230",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "NDI (10 Prince Arthur Avenue) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48230",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "NDI (1 Roxborough Street West) Inc.",
-            "MEMBEROPERATINGNAME": "NDI (1 Roxborough Street West) Inc.",
-            "MEMBERVBNUM": "B62208",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "NDI (2800 Bloor Street West) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B44266",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "NDI (36 Birch Avenue) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47605",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "NDI (1 Roxborough Street West) Inc.",
+            "MemberOperatingName": "NDI (1 Roxborough Street West) Inc.",
+            "MemberVBNum": "B62208",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "NDI (1 Forest Hill Road) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46385",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "NDI (36 Birch Avenue) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47605",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "NDI (2114 Bloor Street West) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B44630",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -208,70 +222,92 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "36 Birch",
-            "Account Number": "B47605",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "10 Prince Arthur",
+            "Account_Number": "B48230",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 26-40 Birch Ave. ",
-            "# of Units": 27,
-            "# of Terminations": null,
+            "Address": "10 -18 Prince Arthur Ave.",
+            "#_of_Units": 25,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-10-27"
+            "Last_Status_Update": "2025-05-22 00:00:00"
         },
         {
-            "Condo Project Name": "1 Forest Hill Road",
-            "Account Number": "B46385",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "36 Birch",
+            "Account_Number": "B47605",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": "1 Forest Hill Rd.",
-            "# of Units": 41,
-            "# of Terminations": null,
+            "Address": "26-40 Birch Ave.",
+            "#_of_Units": 27,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-06-11"
+            "Last_Status_Update": "2022-10-27 00:00:00"
         },
         {
-            "Condo Project Name": "4 The Kingsway",
-            "Account Number": "B44266",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "1 Forest Hill Road",
+            "Account_Number": "B46385",
+            "Project_Status": "Completed",
+            "Location": "TORONTO",
+            "Address": " 1 Forest Hill Rd. ",
+            "#_of_Units": 41,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2021-06-11 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "4 The Kingsway",
+            "Account_Number": "B44266",
+            "Project_Status": "Completed",
             "Location": "ETOBICOKE",
             "Address": "4 The Kingsway",
-            "# of Units": 34,
-            "# of Terminations": null,
+            "#_of_Units": 34,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-03-20"
+            "Last_Status_Update": "2020-03-20 00:00:00"
         },
         {
-            "Condo Project Name": "Picnic - High Park",
-            "Account Number": "B44630",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Picnic - High Park",
+            "Account_Number": "B44630",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "2118 Bloor St. W",
-            "# of Units": 52,
-            "# of Terminations": null,
+            "#_of_Units": 52,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-11-15"
+            "Last_Status_Update": "2019-11-15 00:00:00"
         },
         {
-            "Condo Project Name": "The High Park",
-            "Account Number": "B42548",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The High Park",
+            "Account_Number": "B42548",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "1990 Bloor St. W.",
-            "# of Units": 77,
-            "# of Terminations": null,
+            "#_of_Units": 77,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-08-10"
+            "Last_Status_Update": "2017-08-10 00:00:00"
         },
         {
-            "Condo Project Name": "10 Prince Arthur",
-            "Account Number": "B48230",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "1 Roxborough",
+            "Account_Number": "B62208",
+            "Project_Status": "In Progress",
             "Location": "TORONTO",
-            "Address": " 10 - 14 Prince Arthur Ave. ",
-            "# of Units": 27,
-            "# of Terminations": null,
+            "Address": "1 Roxborough Street West,",
+            "#_of_Units": 28,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "2 Post Road",
+            "Account_Number": "B63489",
+            "Project_Status": "In Progress",
+            "Location": "TORONTO",
+            "Address": "8 & 10 Hyde Park Circle",
+            "#_of_Units": 62,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

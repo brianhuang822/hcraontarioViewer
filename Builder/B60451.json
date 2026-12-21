@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60451",
+            "Account_Number": "B60451",
             "Umbrella": "Royal Park Homes",
-            "Umbrella ID": "3298",
-            "VB_NAME": "Milton Meadows Properties Ltd.",
+            "Umbrella_ID": "3298",
+            "VB_Name": "Milton Meadows Properties Ltd.",
             "OPERATINGNAME": "Royal Park Homes",
             "CITY": "Woodbridge",
-            "HCRA_INITIALLICENSEDATE": "2021-07-30",
+            "HCRA_INITIALLICENSEDATE": "2021-07-30 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-07-10 16:11:36.000 +0000",
-            "Expiry Date": "2024-07-31",
+            "HCRA_LICENSERENEWEDON": "2026-06-03T12:22:12.000Z",
+            "Expiry_Date": "2027-07-31 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "65 Royalpark Way",
             "TELEPHONE": "416-736-8635",
             "FAX": "905-850-2405",
             "WEBSITEURL": "http://www.royalpark.com",
-            "EMAIL": "danieladibattista@royalpark.com",
+            "EMAIL": "manidesimone@royalpark.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 68,
+            "SUMM_TOTAL": 68,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -412,35 +412,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Panorama",
-            "Project Status": null,
+            "Condo_Project_Name": "Panorama",
+            "Project_Status": "Pending",
             "Location": "MILTON",
-            "Address": " 19 3rd Side Road ",
-            "# of Units": 91,
-            "# of Terminations": null,
+            "Address": "19 3rd Side Road",
+            "#_of_Units": 105,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "Panorama",
-            "Project Status": null,
+            "Condo_Project_Name": "Panorama",
+            "Project_Status": "Pending",
             "Location": "MILTON",
-            "Address": " 19 3rd Side Road ",
-            "# of Units": 105,
-            "# of Terminations": null,
+            "Address": "19 3rd Side Road",
+            "#_of_Units": 45,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Panorama",
-            "Project Status": null,
-            "Location": "MILTON",
-            "Address": " 19 3rd Side Road ",
-            "# of Units": 45,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

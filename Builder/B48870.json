@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48870",
+            "Account_Number": "B48870",
             "Umbrella": "Mattamy Homes",
-            "Umbrella ID": "3337",
-            "VB_NAME": "Mattamy (Berczy Glen) Limited",
+            "Umbrella_ID": "3337",
+            "VB_Name": "Mattamy (Berczy Glen) Limited",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2021-01-12",
+            "HCRA_INITIALLICENSEDATE": "2021-01-12 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-11-20 22:45:34.000 +0000",
-            "Expiry Date": "2025-01-13",
+            "HCRA_LICENSERENEWEDON": "2026-11-17T12:33:46.000Z",
+            "Expiry_Date": "2028-01-13 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "66 Wellington Street West",
             "TELEPHONE": "416-637-0900",
             "FAX": null,
             "WEBSITEURL": "www.mattamyhomes.com",
             "EMAIL": "renee.medeiros@mattamycorp.com",
-            "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
-            "TAB": null,
-            "BREACH": null,
-            "SUMM_FREEHOLD": 214,
-            "SUMM_CONDO": 10,
-            "SUMM_TOTAL": 224,
-            "SUMM_CC": 1,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "ACCOUNTNUMBER": "B48870",
+            "Total_Outstanding_Amount": 0,
+            "TAB": 0,
+            "BREACH": 0,
+            "SUMM_FREEHOLD": 269,
+            "SUMM_CONDO": 26,
+            "SUMM_TOTAL": 295,
+            "SUMM_CC": 0,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 1899.49,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 1899.49
         }
     ],
     "builderPDOs": [
@@ -2008,15 +2008,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Springwater",
-            "Project Status": null,
+            "Condo_Project_Name": "Mattamy Berczy Glen - Roman Property",
+            "Project_Status": "Pending",
+            "Location": "MARKHAM",
+            "Address": "3319 Elgin Mills Road East",
+            "#_of_Units": 16,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Springwater",
+            "Project_Status": "Pending",
             "Location": "MARKHAM",
             "Address": " 3319 Elgin Mills Rd. E. ",
-            "# of Units": 26,
-            "# of Terminations": null,
+            "#_of_Units": 26,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

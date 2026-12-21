@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60213",
+            "Account_Number": "B60213",
             "Umbrella": "North Star Homes",
-            "Umbrella ID": "3475",
-            "VB_NAME": "Altonview Investments Inc.",
+            "Umbrella_ID": "3475",
+            "VB_Name": "Altonview Investments Inc.",
             "OPERATINGNAME": null,
             "CITY": "Concord",
-            "HCRA_INITIALLICENSEDATE": "2021-06-23",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-14 17:13:14.000 +0000",
-            "Expiry Date": "2024-06-24",
+            "HCRA_INITIALLICENSEDATE": "2021-06-23 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2026-06-24T05:00:48.000Z",
+            "Expiry_Date": "2026-06-24 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "361 Four Valley Drive",
             "TELEPHONE": "905-761-1320",
@@ -18,12 +18,12 @@
             "WEBSITEURL": null,
             "EMAIL": "info@northstarhomesinc.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 22,
+            "SUMM_FREEHOLD": 38,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 22,
+            "SUMM_TOTAL": 38,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -517,5 +517,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

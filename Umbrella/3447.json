@@ -1,64 +1,65 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Double \"G\" Contractors",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 0,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Double \"G\" Contractors",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": null,
+            "TotalUnits": null,
+            "CondoCount": null,
+            "TOTAL_CLAIMS": null,
             "ADDRESS": "33 Memorial Drive",
             "TELEPHONE": "905-523-0744",
             "FAX": "905-523-1780",
             "WEBSITEURL": null,
             "EMAIL": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Double \"G\" Constractors Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B11718",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Double \"G\" Constractors Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B11718",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "RIVERWEST, PHASE 1",
-            "Account Number": "B11718",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "RIVERWEST, PHASE 1",
+            "Account_Number": "B11718",
+            "Project_Status": "Completed",
             "Location": "LONDON",
             "Address": "1199 Hamilton Rd.",
-            "# of Units": 43,
-            "# of Terminations": null,
+            "#_of_Units": 43,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1991-06-05"
+            "Last_Status_Update": "1991-06-05 00:00:00"
         },
         {
-            "Condo Project Name": null,
-            "Account Number": "B11718",
-            "Project Status": "Completed",
+            "Condo_Project_Name": null,
+            "Account_Number": "B11718",
+            "Project_Status": "Completed",
             "Location": "BRANTFORD",
             "Address": "147A-159H Brantwd",
-            "# of Units": 50,
-            "# of Terminations": null,
+            "#_of_Units": 50,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1990-02-22"
+            "Last_Status_Update": "1990-02-22 00:00:00"
         }
     ]
 }

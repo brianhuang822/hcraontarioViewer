@@ -1,24 +1,24 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B62811",
+            "Account_Number": "B62811",
             "Umbrella": "Builtup Communities",
-            "Umbrella ID": "12553049",
-            "VB_NAME": "1000716281 Ontario Inc.",
-            "OPERATINGNAME": null,
+            "Umbrella_ID": "12553049",
+            "VB_Name": "1000716281 Ontario Inc.",
+            "OPERATINGNAME": "Stop 19 Stacked Towns",
             "CITY": "Niagara falls",
-            "HCRA_INITIALLICENSEDATE": "2024-01-19",
+            "HCRA_INITIALLICENSEDATE": "2024-01-19 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2024-01-19 14:11:42.000 +0000",
-            "Expiry Date": "2025-01-20",
+            "HCRA_LICENSERENEWEDON": "2026-02-11T15:11:13.000Z",
+            "Expiry_Date": "2027-01-20 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "4999 Victoria Avenue",
             "TELEPHONE": "289-479-1055",
             "FAX": null,
-            "WEBSITEURL": null,
+            "WEBSITEURL": "https://builtup.ca/project/stop-19-stacked-towns/",
             "EMAIL": "chris@builtup.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -108,6 +108,28 @@
             "MEMBERLICENCESTATUS": "Licensed"
         }
     ],
-    "builderCondoProjects": [],
-    "builderConditions": []
+    "builderCondoProjects": [
+        {
+            "Condo_Project_Name": "Stop 19 Stacked Towns",
+            "Project_Status": "Cancelled",
+            "Location": "WELLAND",
+            "Address": "348 Thorold Rd",
+            "#_of_Units": 36,
+            "#_of_Terminations": 0,
+            "HCRA_CANCELLATIONREASON": "Other",
+            "Last_Status_Update": null
+        },
+        {
+            "Condo_Project_Name": "Stop 19 Stacked Towns",
+            "Project_Status": "Cancelled",
+            "Location": "WELLAND",
+            "Address": "348 Thorold Rd",
+            "#_of_Units": 24,
+            "#_of_Terminations": 0,
+            "HCRA_CANCELLATIONREASON": "Other",
+            "Last_Status_Update": null
+        }
+    ],
+    "builderConditions": [],
+    "builderNOPs": []
 }

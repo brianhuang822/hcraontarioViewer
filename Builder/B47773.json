@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47773",
+            "Account_Number": "B47773",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "2668055 Ontario Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "2668055 Ontario Inc.",
             "OPERATINGNAME": null,
             "CITY": "Mississauga",
-            "HCRA_INITIALLICENSEDATE": "2019-08-18",
+            "HCRA_INITIALLICENSEDATE": "2019-08-18 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-06 20:28:33.000 +0000",
-            "Expiry Date": "2024-08-19",
+            "HCRA_LICENSERENEWEDON": "2026-11-06T14:11:29.000Z",
+            "Expiry_Date": "2027-08-19 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "4200 Highgate Crescent",
             "TELEPHONE": "416-605-1017",
@@ -18,13 +18,13 @@
             "WEBSITEURL": " ",
             "EMAIL": "info@detailedworks.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
+            "SUMM_FREEHOLD": 5,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
+            "SUMM_TOTAL": 5,
+            "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -64,5 +64,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Royal Vintage Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 60,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Royal Vintage Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "380",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "253 Jevlan Dr.",
             "TELEPHONE": "289-371-3019",
             "FAX": "905/851-7543",
             "WEBSITEURL": "www.royalvintagehomes.ca",
             "EMAIL": "gianluca@royalvintagehomes.ca",
-            "SUMM_FREEHOLD": 60,
+            "SUMM_FREEHOLD": 38,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 60,
+            "SUMM_TOTAL": 38,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,40 +30,53 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "2412872 Ontario Inc.",
-            "MEMBEROPERATINGNAME": "2412872 Ontario Inc.",
-            "MEMBERVBNUM": "B60111",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "2412872 Ontario Inc.",
+            "MemberOperatingName": "2412872 Ontario Inc.",
+            "MemberVBNum": "B60111",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2197616 Ontario Inc.",
-            "MEMBEROPERATINGNAME": "2197616 Ontario Inc.",
-            "MEMBERVBNUM": "B60046",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Royal Vintage Homes (Stayner) Inc.",
+            "MemberOperatingName": "Royal Vintage Homes (Stayner) Inc.",
+            "MemberVBNum": "B60029",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Guildwood Greens Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B40679",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "2149629 Ontario Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41309",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Royal Vintage Homes (Stayner) Inc.",
-            "MEMBEROPERATINGNAME": "Royal Vintage Homes (Stayner) Inc.",
-            "MEMBERVBNUM": "B60029",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Royal Vintage Homes (Erin) Inc.",
+            "MemberOperatingName": "Royal Vintage Homes (Erin) Inc.",
+            "MemberVBNum": "B63282",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Genview Properties (Islington) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B40678",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Genview Properties (Islington) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B40678",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2149629 Ontario Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41309",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "2197616 Ontario Inc.",
+            "MemberOperatingName": "2197616 Ontario Inc.",
+            "MemberVBNum": "B60046",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "Guildwood Greens Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B40679",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -202,26 +215,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Guildwood on the Greens",
-            "Account Number": "B40679",
-            "Project Status": null,
-            "Location": "TORONTO",
-            "Address": "280 - 282 Scarborough Golf Club Rd.",
-            "# of Units": 15,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "The Bloor West",
-            "Account Number": "B40678",
-            "Project Status": null,
+            "Condo_Project_Name": "The Bloor West",
+            "Account_Number": "B40678",
+            "Project_Status": "Pending",
             "Location": "TORONTO",
             "Address": "1144 Islington Ave.",
-            "# of Units": 11,
-            "# of Terminations": null,
+            "#_of_Units": 11,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Guildwood on the Greens",
+            "Account_Number": "B40679",
+            "Project_Status": "Pending",
+            "Location": "TORONTO",
+            "Address": "280 - 282 Scarborough Golf Club Rd.",
+            "#_of_Units": 15,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

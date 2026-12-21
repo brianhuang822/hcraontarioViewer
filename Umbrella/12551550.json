@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Edenshaw",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 201,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Edenshaw",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "0871",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "129 Lakeshore Road East",
             "TELEPHONE": "905-990-3500",
             "FAX": "905-890-9501",
             "WEBSITEURL": " ",
             "EMAIL": "joe.marchello@edenshaw.com",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 201,
-            "SUMM_TOTAL": 201,
+            "SUMM_CONDO": 871,
+            "SUMM_TOTAL": 871,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,34 +30,39 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Edenshaw Enfield Developments Limited",
-            "MEMBEROPERATINGNAME": "Edenshaw Enfield Developments Limited",
-            "MEMBERVBNUM": "B62254",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Edenshaw Fairview Developments Limited",
+            "MemberOperatingName": "Edenshaw Fairview Developments Limited",
+            "MemberVBNum": "B60164",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Edenshaw Park Developments Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47112",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Edenshaw Enfield Developments Limited",
+            "MemberOperatingName": "Edenshaw Enfield Developments Limited",
+            "MemberVBNum": "B62254",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Edenshaw Ann Developments Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48190",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Edenshaw Park Developments Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47112",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Langara Construction Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48618",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Edenshaw Ann Developments Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48190",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Edenshaw Fairview Developments Limited",
-            "MEMBEROPERATINGNAME": "Edenshaw Fairview Developments Limited",
-            "MEMBERVBNUM": "B60164",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Langara Construction Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48618",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -108,37 +113,48 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "TANU",
-            "Account Number": "B47112",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Alba",
+            "Account_Number": "B60164",
+            "Project_Status": "Completed",
             "Location": "MISSISSAUGA",
-            "Address": " 21 Park St., E. ",
-            "# of Units": 201,
-            "# of Terminations": null,
+            "Address": "1 Fairview Road East",
+            "#_of_Units": 418,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-02-11"
+            "Last_Status_Update": "2026-02-26 00:00:00"
         },
         {
-            "Condo Project Name": "Alba",
-            "Account Number": "B60164",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Westport",
+            "Account_Number": "B48190",
+            "Project_Status": "Completed",
             "Location": "MISSISSAUGA",
-            "Address": " 1 Fairview Road East ",
-            "# of Units": 418,
-            "# of Terminations": null,
+            "Address": "28 Ann Street",
+            "#_of_Units": 359,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2024-09-04 00:00:00"
         },
         {
-            "Condo Project Name": "Westport",
-            "Account Number": "B48190",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "TANU",
+            "Account_Number": "B47112",
+            "Project_Status": "Completed",
             "Location": "MISSISSAUGA",
-            "Address": " 28 Ann Street ",
-            "# of Units": 359,
-            "# of Terminations": null,
+            "Address": "21 Park St., E.",
+            "#_of_Units": 201,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2022-02-11 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Kuro",
+            "Account_Number": "B62254",
+            "Project_Status": "Pending",
+            "Location": "MISSISSAUGA",
+            "Address": "3600 Hurontario Street",
+            "#_of_Units": 583,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

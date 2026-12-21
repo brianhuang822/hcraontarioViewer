@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60158",
+            "Account_Number": "B60158",
             "Umbrella": "Evertrust",
-            "Umbrella ID": "12552382",
-            "VB_NAME": "Evertrust Development (Muskoka) Inc.",
+            "Umbrella_ID": "12552382",
+            "VB_Name": "Evertrust Development (Muskoka) Inc.",
             "OPERATINGNAME": "Evertrust Development (Muskoka) Inc.",
             "CITY": "Markham",
-            "HCRA_INITIALLICENSEDATE": "2021-06-24",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-14 18:19:26.000 +0000",
-            "Expiry Date": "2024-06-25",
-            "RENL_IN_PROCESS_FLAG": "N",
+            "HCRA_INITIALLICENSEDATE": "2021-06-24 00:00:00",
+            "LICENCE_STATUS": "Licensed - NOP Under Appeal",
+            "HCRA_LICENSERENEWEDON": "2024-06-10T22:01:00.000Z",
+            "Expiry_Date": "2025-06-25 00:00:00",
+            "RENL_IN_PROCESS_FLAG": "Y",
             "ADDRESS": "3100 Steeles Avenue East",
             "TELEPHONE": "647-501-2345",
             "FAX": null,
             "WEBSITEURL": null,
             "EMAIL": "info@evertrustdevelopments.com",
-            "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
-            "TAB": null,
-            "BREACH": null,
+            "ACCOUNTNUMBER": "B60158",
+            "Total_Outstanding_Amount": 359621.25,
+            "TAB": 0,
+            "BREACH": 359621.25,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_CONDO": 12,
+            "SUMM_TOTAL": 12,
+            "SUMM_CC": 9,
+            "SUMM_MINOR": 6,
+            "SUMM_MINOR_AMT": 607500,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 607500
         }
     ],
     "builderPDOs": [
@@ -130,25 +130,74 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Upper Vista Muskoka IV",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Upper Vista Muskoka 111",
+            "Project_Status": "Completed",
             "Location": "BRACEBRIDGE",
-            "Address": "  Santas Village Rd. & Gainsborough Rd. ",
-            "# of Units": 95,
-            "# of Terminations": null,
+            "Address": "Turnberry Court",
+            "#_of_Units": 14,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2024-12-27 00:00:00"
         },
         {
-            "Condo Project Name": "Upper Vista Muskoka 111",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Upper Vista Muskoka IV",
+            "Project_Status": "In Progress",
             "Location": "BRACEBRIDGE",
-            "Address": "  Gainsborough Rd, McArthur Drive ",
-            "# of Units": 14,
-            "# of Terminations": null,
+            "Address": "Santas Village Rd. & Gainsborough Rd.",
+            "#_of_Units": 95,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": [
+        {
+            "NOP_ID": "258",
+            "LICENCE_NUMBER": "B60158",
+            "VB_IN_COMPLIANCE": "false",
+            "LICENCE_ACTION": "NOP Conditions - Under Appeal",
+            "STATUS_REASON": "Licensed",
+            "LICENSE_STATUS_DISPLAY_OBD": "Licensed - NOP Under Appeal",
+            "LICENSE_STATUS_SEQ": "2",
+            "LIC_ACTN_RNK": "1",
+            "DUE_DATE": "2026-08-31T00:00:00.000Z",
+            "COMPLETED_BY": null,
+            "CREATED_ON_DATE": "2026-12-11T00:00:00.000Z",
+            "SHOW_ON_OBD_FLAG": "true",
+            "LIC_JOIN_FLAG": "true",
+            "DATE_ISSUED": "2026-08-31T00:00:00.000Z",
+            "PROFILE_BANNER": "NOTICE OF PROPOSAL TO APPLY CONDITIONS ON LICENSE - UNDER APPEAL",
+            "CUSTOMER_VALUE": "Evertrust Development (Muskoka) Inc.",
+            "OBD_HEADER_VALUE": "NOTICE OF CONDITIONS",
+            "ACTION_VALUE": "NOP Conditions - Under Appeal",
+            "DOCUMENT_NAME": "Notice of Proposal to Apply Conditions",
+            "SHAREPOINT_URL": "https://hcraontario.sharepoint.com/:b:/s/CRMProdPublic/IQCM2ZJRL8xhRZcry0L8OOkVARDvAPHqd0mYfi8lKYJpvIk",
+            "SYS_CREATION_USERID": "sqladminuser",
+            "SYS_CREATION_TS": "2026-12-20T05:05:46.527Z",
+            "SYS_LAST_MODIFIED_USERID": "sqladminuser",
+            "SYS_LAST_MODIFIED_TS": "2026-12-20T05:05:46.527Z"
+        }
+    ],
+    "builderInsolvency": [
+        {
+            "ACCOUNT": "Evertrust Development (Muskoka) Inc.",
+            "LICENSE_NUMBER": "B60158",
+            "LICENSE_STATUS": "Licensed",
+            "OBD_BANNER_POSTED": "Yes",
+            "DOCUMENT_NAME": "",
+            "DOC_SHAREPOINT_URL": "https://hcraontario.sharepoint.com/:b:/s/CRMProdPublic/IQBnUxKVkR6OTJhwoorhNbKWAdGbrIr4B-mApSKV0dIZfRE",
+            "CRM_FLAG_ADDED": "Yes",
+            "RELATED_ENTITIES": "Yes",
+            "INSOLVENCY_PROCEEDING_TYPE": "Receivership",
+            "INSOLVENCY_FIRM": "Albert Gelman Inc",
+            "PROJECT_NAMES": null,
+            "INSPECTION_OPENED": "Yes",
+            "DECISION_DATE": "2026-08-27",
+            "DATE_HCRA_INFORMED": "2026-08-27",
+            "INSOLVENCY_POSTED_DATE": null,
+            "INSOLVENCY_DISSOLVED_DATE": null,
+            "OBD_INTEGRATION_FIELD": "{\"Account\":\"Evertrust Development (Muskoka) Inc.\",\"licenceNumber\":\"B60158\",\"obdBannerPosted\":\"Yes\",\"DocumentName\":\"\",\"documentSharepointUrl\":\"https://hcraontario.sharepoint.com/:b:/s/CRMProdPublic/IQBnUxKVkR6OTJhwoorhNbKWAdGbrIr4B-mApSKV0dIZfRE\"}"
+        }
+    ]
 }

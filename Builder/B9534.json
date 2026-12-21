@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B9534",
+            "Account_Number": "B9534",
             "Umbrella": "Hanson Development Group",
-            "Umbrella ID": "12543657",
-            "VB_NAME": "Rainbow Village Scarborough Inc.",
+            "Umbrella_ID": "12543657",
+            "VB_Name": "Rainbow Village Scarborough Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "1988-05-26",
+            "HCRA_INITIALLICENSEDATE": "1988-05-26 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-19 17:34:34.000 +0000",
-            "Expiry Date": "2024-05-27",
+            "HCRA_LICENSERENEWEDON": "2026-08-13T13:39:11.000Z",
+            "Expiry_Date": "2027-05-27 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "5700 Yonge Street",
             "TELEPHONE": "416-733-0902",
@@ -18,18 +18,18 @@
             "WEBSITEURL": " ",
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_CONDO": 103,
+            "SUMM_TOTAL": 103,
+            "SUMM_CC": 4,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 391203.85,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 391203.85
         }
     ],
     "builderPDOs": [
@@ -119,25 +119,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "RAINBOW VILLAGE EGLINTON",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "RAINBOW VILLAGE EGLINTON",
+            "Project_Status": "Completed",
             "Location": "SCARBOROUGH",
             "Address": "2466-2472 Eglinton E.",
-            "# of Units": 301,
-            "# of Terminations": null,
+            "#_of_Units": 301,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1990-12-07"
+            "Last_Status_Update": "1990-12-07 00:00:00"
         },
         {
-            "Condo Project Name": "RAINBOW VILLAGE",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "RAINBOW VILLAGE",
+            "Project_Status": "Completed",
             "Location": "SCARBOROUGH",
             "Address": "2460-2472 Eglinton Ave. East",
-            "# of Units": 334,
-            "# of Terminations": null,
+            "#_of_Units": 334,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1990-11-16"
+            "Last_Status_Update": "1990-11-16 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

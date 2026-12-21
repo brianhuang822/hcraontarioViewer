@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47894",
-            "Umbrella": "Solmar Homes",
-            "Umbrella ID": "3302",
-            "VB_NAME": "Solmar (Edge 2) Corp.",
+            "Account_Number": "B47894",
+            "Umbrella": "Solmar Holdings",
+            "Umbrella_ID": "3302",
+            "VB_Name": "Solmar (Edge 2) Corp.",
             "OPERATINGNAME": null,
             "CITY": "Concord",
-            "HCRA_INITIALLICENSEDATE": "2020-02-11",
+            "HCRA_INITIALLICENSEDATE": "2020-02-11 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2024-01-19 14:14:54.000 +0000",
-            "Expiry Date": "2025-02-12",
+            "HCRA_LICENSERENEWEDON": "2026-03-30T16:58:44.000Z",
+            "Expiry_Date": "2027-02-12 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "122 Romina Drive",
             "TELEPHONE": "905-660-9222",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.solmar.ca",
             "EMAIL": "giuseppe@solmar.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 418,
+            "SUMM_TOTAL": 418,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -300,15 +300,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Edge Tower 2",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Edge Tower 2",
+            "Project_Status": "Completed",
             "Location": "MISSISSAUGA",
-            "Address": " 30 Elm Dr.West ",
-            "# of Units": 418,
-            "# of Terminations": null,
+            "Address": "30 Elm Dr W",
+            "#_of_Units": 418,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2024-11-06 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

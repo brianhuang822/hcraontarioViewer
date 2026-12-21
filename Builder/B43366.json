@@ -1,26 +1,26 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B43366",
+            "Account_Number": "B43366",
             "Umbrella": "Urbanquest Group of Companies",
-            "Umbrella ID": "12540984",
-            "VB_NAME": "Urbanquest Incorporated",
-            "OPERATINGNAME": null,
+            "Umbrella_ID": "12540984",
+            "VB_Name": "Urbanquest Incorporated",
+            "OPERATINGNAME": "Urbanquest Incorporated",
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2014-03-03",
+            "HCRA_INITIALLICENSEDATE": "2014-03-03 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2022-01-09 21:01:27.000 +0000",
-            "Expiry Date": "2023-03-04",
-            "RENL_IN_PROCESS_FLAG": "Y",
+            "HCRA_LICENSERENEWEDON": "2026-04-30T18:51:40.000Z",
+            "Expiry_Date": "2027-03-04 00:00:00",
+            "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1 Old Park Road",
             "TELEPHONE": "416-480-2001",
             "FAX": "416-480-9660",
             "WEBSITEURL": "www.urbanquestinc.com",
             "EMAIL": "glen@urbanquestinc.com",
-            "ACCOUNTNUMBER": "B43366",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 11,
             "SUMM_CONDO": 0,
             "SUMM_TOTAL": 11,
@@ -129,15 +129,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "456 Shaw",
-            "Project Status": null,
+            "Condo_Project_Name": "456 Shaw",
+            "Project_Status": "Pending",
             "Location": "TORONTO",
             "Address": "456 Shaw St.",
-            "# of Units": 13,
-            "# of Terminations": null,
+            "#_of_Units": 13,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

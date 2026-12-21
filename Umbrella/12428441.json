@@ -1,26 +1,26 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Julianna Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 2,
-            "TOTALUNITS": 105,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Julianna Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "720",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "31 Brimwood Crescent",
             "TELEPHONE": "289-240-5041",
             "FAX": "905-787-1816",
             "WEBSITEURL": "www.juliannahomes.ca",
             "EMAIL": "rayabraham@hotmail.com",
-            "SUMM_FREEHOLD": 105,
+            "SUMM_FREEHOLD": 72,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 105,
-            "SUMM_CC": 2,
+            "SUMM_TOTAL": 72,
+            "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -30,28 +30,32 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Matanda Homes Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B27977",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Ramco Construction Corporation",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B22713",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Ramco Construction Corporation",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B22713",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Matanda Homes Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B27977",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2225703 Ontario Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B40581",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "2225703 Ontario Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B40581",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Raymac Construction Corporation",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B26559",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Raymac Construction Corporation",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B26559",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -278,15 +282,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "River Oaks, Whitby",
-            "Account Number": "B27977",
-            "Project Status": null,
+            "Condo_Project_Name": "River Oaks, Whitby",
+            "Account_Number": "B27977",
+            "Project_Status": "Pending",
             "Location": "WHITBY",
             "Address": "1011 Byron St. N.",
-            "# of Units": 26,
-            "# of Terminations": null,
+            "#_of_Units": 26,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ]
 }

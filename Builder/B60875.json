@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60875",
-            "Umbrella": "RHP Building Group",
-            "Umbrella ID": "500001762",
-            "VB_NAME": "2776563 Ontario Inc.",
+            "Account_Number": "B60875",
+            "Umbrella": "Equiton Developments",
+            "Umbrella_ID": "500002763",
+            "VB_Name": "2776563 Ontario Inc.",
             "OPERATINGNAME": null,
-            "CITY": "Guelph",
-            "HCRA_INITIALLICENSEDATE": "2022-01-10",
+            "CITY": "Toronto",
+            "HCRA_INITIALLICENSEDATE": "2022-01-10 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-12-07 20:53:31.000 +0000",
-            "Expiry Date": "2025-01-11",
+            "HCRA_LICENSERENEWEDON": "2026-03-10T18:49:46.000Z",
+            "Expiry_Date": "2027-01-11 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
-            "ADDRESS": "1515 Gordon Street",
-            "TELEPHONE": "647-203-5997",
+            "ADDRESS": "333 Bay Street, Suite 1800",
+            "TELEPHONE": "437-755-7009",
             "FAX": null,
-            "WEBSITEURL": "https://reidsproperties.com",
-            "EMAIL": "mmacgregor@reidsproperties.com",
+            "WEBSITEURL": "https://equiton.com",
+            "EMAIL": "jorzechowski@equiton.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": null,
-            "SUMM_CONDO": null,
-            "SUMM_TOTAL": null,
-            "SUMM_CC": null,
-            "SUMM_MINOR": null,
-            "SUMM_MINOR_AMT": null,
-            "SUMM_MAJOR": null,
-            "SUMM_MAJOR_AMT": null,
-            "SUMM_TOTAL_CLAIMS": null
+            "SUMM_FREEHOLD": 0,
+            "SUMM_CONDO": 77,
+            "SUMM_TOTAL": 77,
+            "SUMM_CC": 0,
+            "SUMM_MINOR": 0,
+            "SUMM_MINOR_AMT": 0,
+            "SUMM_MAJOR": 0,
+            "SUMM_MAJOR_AMT": 0,
+            "SUMM_TOTAL_CLAIMS": 0
         }
     ],
     "builderPDOs": [
@@ -91,25 +91,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Marquis",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Marquis",
+            "Project_Status": "Completed",
             "Location": "GUELPH",
-            "Address": "  Woolwich St and Woodlawn Rd ",
-            "# of Units": 48,
-            "# of Terminations": null,
+            "Address": "708 Woolwich Street",
+            "#_of_Units": 96,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Marquis",
-            "Project Status": "In Progress",
-            "Location": "GUELPH",
-            "Address": "  Woolwich St and Woodlawn Rd ",
-            "# of Units": 48,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2025-09-02 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

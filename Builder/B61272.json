@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B61272",
+            "Account_Number": "B61272",
             "Umbrella": "Cook Homes",
-            "Umbrella ID": "11642935",
-            "VB_NAME": "Cook Homes Waterloo Limited",
+            "Umbrella_ID": "11642935",
+            "VB_Name": "Cook Homes Waterloo Limited",
             "OPERATINGNAME": "Cook Homes Waterloo Limited",
             "CITY": "Waterloo",
-            "HCRA_INITIALLICENSEDATE": "2022-04-14",
+            "HCRA_INITIALLICENSEDATE": "2022-04-14 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-21 20:04:19.000 +0000",
-            "Expiry Date": "2024-04-15",
+            "HCRA_LICENSERENEWEDON": "2026-02-20T21:22:14.000Z",
+            "Expiry_Date": "2027-04-15 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "695 Rupert Street, Unit B",
             "TELEPHONE": "519-746-6244",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "https://www.cookhomes.ca",
             "EMAIL": "jmiller@cookhomes.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 4,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 4,
+            "SUMM_FREEHOLD": 15,
+            "SUMM_CONDO": 49,
+            "SUMM_TOTAL": 64,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -77,25 +77,96 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Arbour Park",
-            "Project Status": null,
+            "Condo_Project_Name": "Arbour Park",
+            "Project_Status": "Completed",
             "Location": "WATERLOO",
-            "Address": " 410 Northfield Drive ",
-            "# of Units": 40,
-            "# of Terminations": null,
+            "Address": "410 Northfield Drive",
+            "#_of_Units": 40,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2026-04-10 00:00:00"
         },
         {
-            "Condo Project Name": "Arbour Park",
-            "Project Status": null,
+            "Condo_Project_Name": "Arbour Park",
+            "Project_Status": "Completed",
             "Location": "WATERLOO",
-            "Address": " 410 Northfield Drive ",
-            "# of Units": 36,
-            "# of Terminations": null,
+            "Address": "410 Northfield Drive",
+            "#_of_Units": 36,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2025-12-17 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Cassel Crossing",
+            "Project_Status": "In Progress",
+            "Location": "NEW HAMBURG",
+            "Address": "Catherine Street,",
+            "#_of_Units": 8,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Cassel Crossing",
+            "Project_Status": "In Progress",
+            "Location": "NEW HAMBURG",
+            "Address": "Catherine Street,",
+            "#_of_Units": 6,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Cassel Crossing",
+            "Project_Status": "In Progress",
+            "Location": "NEW HAMBURG",
+            "Address": "80 Hincks Street",
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Sheldon Heights",
+            "Project_Status": "Pending",
+            "Location": "KITCHENER",
+            "Address": "289 Sheldon Avenue",
+            "#_of_Units": 20,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Cassel Crossing",
+            "Project_Status": "In Progress",
+            "Location": "NEW HAMBURG",
+            "Address": "80 Hincks Street",
+            "#_of_Units": 24,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Cassel Crossing",
+            "Project_Status": "In Progress",
+            "Location": "NEW HAMBURG",
+            "Address": "80 Hincks Street",
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Sheldon Heights",
+            "Project_Status": "Pending",
+            "Location": "KITCHENER",
+            "Address": "289 Sheldon Avenue",
+            "#_of_Units": 20,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

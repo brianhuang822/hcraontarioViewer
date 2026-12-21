@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Caster Custom Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 91,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 3227.76,
+            "UmbrellaName": "Caster Custom Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "1020",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "3227.76",
             "ADDRESS": "13401 Desro Drive",
             "TELEPHONE": "519-979-9767",
             "FAX": "519-979-8586",
             "WEBSITEURL": " ",
             "EMAIL": "info@castergroup.com",
-            "SUMM_FREEHOLD": 91,
+            "SUMM_FREEHOLD": 102,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 91,
+            "SUMM_TOTAL": 102,
             "SUMM_CC": 1,
             "SUMM_MINOR": 1,
             "SUMM_MINOR_AMT": 3227.76,
@@ -30,28 +30,32 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Cierra Meadows Development Corp.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46614",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Caster Custom Homes Inc.",
+            "MemberOperatingName": "Caster Custom Homes",
+            "MemberVBNum": "B25610",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1068499 Ontario Ltd.",
-            "MEMBEROPERATINGNAME": "Z'Land Development",
-            "MEMBERVBNUM": "B24525",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Cierra Meadows Development Corp.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46614",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Ridgeside Homes Inc.",
-            "MEMBEROPERATINGNAME": "Ridgeside Homes Inc.",
-            "MEMBERVBNUM": "B61940",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Ridgeside Homes Inc.",
+            "MemberOperatingName": "Ridgeside Homes Inc.",
+            "MemberVBNum": "B61940",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Caster Custom Homes Inc.",
-            "MEMBEROPERATINGNAME": "Caster Custom Homes",
-            "MEMBERVBNUM": "B25610",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "1068499 Ontario Ltd.",
+            "MemberOperatingName": "Z'Land Development",
+            "MemberVBNum": "B24525",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -190,92 +194,92 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "BAY TERRACE CONDOMINIUM",
-            "Account Number": "B24525",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "BAY TERRACE CONDOMINIUM",
+            "Account_Number": "B24525",
+            "Project_Status": "Completed",
             "Location": "WINDSOR",
-            "Address": " 1390 Lauzon Rd ",
-            "# of Units": 39,
-            "# of Terminations": null,
+            "Address": "1390 Lauzon Rd",
+            "#_of_Units": 39,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2005-08-17"
+            "Last_Status_Update": "2005-08-17 00:00:00"
         },
         {
-            "Condo Project Name": "BAY TERRACE CONDOMINIUM",
-            "Account Number": "B24525",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "BAY TERRACE CONDOMINIUM",
+            "Account_Number": "B24525",
+            "Project_Status": "Completed",
             "Location": "WINDSOR",
-            "Address": " 1390 Lauzon Rd ",
-            "# of Units": 47,
-            "# of Terminations": null,
+            "Address": "1390 Lauzon Rd",
+            "#_of_Units": 47,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2004-07-05"
+            "Last_Status_Update": "2004-07-05 00:00:00"
         },
         {
-            "Condo Project Name": "ROSEVIEW CONDOMINIUMS",
-            "Account Number": "B24525",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "ROSEVIEW CONDOMINIUMS",
+            "Account_Number": "B24525",
+            "Project_Status": "Completed",
             "Location": "WINDSOR",
             "Address": "2592 Pillette Rd.",
-            "# of Units": 44,
-            "# of Terminations": null,
+            "#_of_Units": 44,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2002-10-31"
+            "Last_Status_Update": "2002-10-31 00:00:00"
         },
         {
-            "Condo Project Name": "YORKTOWN CONDOMINIUMS",
-            "Account Number": "B24525",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "YORKTOWN CONDOMINIUMS",
+            "Account_Number": "B24525",
+            "Project_Status": "Completed",
             "Location": "WINDSOR",
             "Address": "1655 Grand Marais W.",
-            "# of Units": 55,
-            "# of Terminations": null,
+            "#_of_Units": 55,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2001-06-19"
+            "Last_Status_Update": "2001-06-19 00:00:00"
         },
         {
-            "Condo Project Name": "YORKTOWN CONDOMINIUMS",
-            "Account Number": "B24525",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "YORKTOWN CONDOMINIUMS",
+            "Account_Number": "B24525",
+            "Project_Status": "Completed",
             "Location": "WINDSOR",
             "Address": "1547/1535 Grand Marais Rd. W.",
-            "# of Units": 82,
-            "# of Terminations": null,
+            "#_of_Units": 82,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2000-09-27"
+            "Last_Status_Update": "2000-09-27 00:00:00"
         },
         {
-            "Condo Project Name": "LIGHTHOUSE POINT",
-            "Account Number": "B24525",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "LIGHTHOUSE POINT",
+            "Account_Number": "B24525",
+            "Project_Status": "Completed",
             "Location": "AMHERSTBURG",
             "Address": "100 Pickering Drive",
-            "# of Units": 24,
-            "# of Terminations": null,
+            "#_of_Units": 24,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1998-02-25"
+            "Last_Status_Update": "1998-02-25 00:00:00"
         },
         {
-            "Condo Project Name": "PARK PLACE",
-            "Account Number": "B24525",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "PARK PLACE",
+            "Account_Number": "B24525",
+            "Project_Status": "Completed",
             "Location": "WINDSOR",
             "Address": "8335 Wyandotte St. E.",
-            "# of Units": 49,
-            "# of Terminations": null,
+            "#_of_Units": 49,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1997-08-06"
+            "Last_Status_Update": "1997-08-06 00:00:00"
         },
         {
-            "Condo Project Name": "PARK HILL CONDOMINIUM 1",
-            "Account Number": "B24525",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "PARK HILL CONDOMINIUM 1",
+            "Account_Number": "B24525",
+            "Project_Status": "Completed",
             "Location": "WINDSOR",
             "Address": "8275 Wyandotte St. E.",
-            "# of Units": 31,
-            "# of Terminations": null,
+            "#_of_Units": 31,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1995-09-08"
+            "Last_Status_Update": "1995-09-08 00:00:00"
         }
     ]
 }

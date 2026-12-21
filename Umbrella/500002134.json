@@ -1,47 +1,61 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Hawk Development",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 0,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Hawk Development",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": null,
+            "TotalUnits": null,
+            "CondoCount": null,
+            "TOTAL_CLAIMS": null,
             "ADDRESS": "3659 Stanley Avenue",
             "TELEPHONE": "905-321-0807",
             "FAX": null,
             "WEBSITEURL": "https://hawkdevelopment.ca/",
             "EMAIL": "greg@hawkdevelopment.ca",
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "2717981 Ontario Inc.",
-            "MEMBEROPERATINGNAME": "2717981 Ontario Inc.",
-            "MEMBERVBNUM": "B61452",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "2717981 Ontario Inc.",
+            "MemberOperatingName": "2717981 Ontario Inc.",
+            "MemberVBNum": "B61452",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Niacon Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48083",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Niacon Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48083",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [],
-    "umbrellaCondoProjects": []
+    "umbrellaCondoProjects": [
+        {
+            "Condo_Project_Name": "Parkside 39",
+            "Account_Number": "B61452",
+            "Project_Status": "Cancelled",
+            "Location": "NIAGARA FALLS",
+            "Address": "3846 Portage Road",
+            "#_of_Units": 39,
+            "#_of_Terminations": 10,
+            "HCRA_CANCELLATIONREASON": "Vendor unable to obtain satisfactory financing;Sales threshold not met",
+            "Last_Status_Update": "2025-03-12 00:00:00"
+        }
+    ]
 }

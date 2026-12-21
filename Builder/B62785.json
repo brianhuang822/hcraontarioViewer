@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B62785",
+            "Account_Number": "B62785",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Grallin Corporation",
+            "Umbrella_ID": null,
+            "VB_Name": "Grallin Corporation",
             "OPERATINGNAME": "Grallin Corporation",
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2024-01-04",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2024-01-04 12:49:13.000 +0000",
-            "Expiry Date": "2025-01-05",
+            "HCRA_INITIALLICENSEDATE": "2024-01-04 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2026-01-05T06:00:05.000Z",
+            "Expiry_Date": "2026-01-05 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "25 Sheppard Avenue West, Suite 300",
             "TELEPHONE": "647-712-2277",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "https://www.grallin.com",
             "EMAIL": "mike@grallin.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -64,5 +64,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

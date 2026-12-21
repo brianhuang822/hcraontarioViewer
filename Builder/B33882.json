@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B33882",
+            "Account_Number": "B33882",
             "Umbrella": "Louisville Homes",
-            "Umbrella ID": "12539818",
-            "VB_NAME": "Louisville Homes Limited",
+            "Umbrella_ID": "12539818",
+            "VB_Name": "Louisville Homes Limited",
             "OPERATINGNAME": "Louisville Homes Limited",
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2003-11-13",
+            "HCRA_INITIALLICENSEDATE": "2003-11-13 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-26 15:28:41.000 +0000",
-            "Expiry Date": "2024-11-14",
+            "HCRA_LICENSERENEWEDON": "2026-09-21T13:45:44.000Z",
+            "Expiry_Date": "2027-11-14 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "86 Hillside Dr.",
             "TELEPHONE": "416-871-4663",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.louisvillehomes.ca",
             "EMAIL": "info@louisvillehomes.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 45,
+            "SUMM_FREEHOLD": 42,
             "SUMM_CONDO": 15,
-            "SUMM_TOTAL": 60,
+            "SUMM_TOTAL": 57,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -117,15 +117,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Somerside Residences",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Somerside Residences",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "  Somers Ave. ",
-            "# of Units": 17,
-            "# of Terminations": null,
+            "#_of_Units": 17,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-08-26"
+            "Last_Status_Update": "2022-08-26 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

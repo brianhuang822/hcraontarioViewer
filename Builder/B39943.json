@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B39943",
+            "Account_Number": "B39943",
             "Umbrella": "Fernbrook Homes",
-            "Umbrella ID": "1478",
-            "VB_NAME": "Dundas Sixth-Line Developments Inc.",
+            "Umbrella_ID": "1478",
+            "VB_Name": "Dundas Sixth-Line Developments Inc.",
             "OPERATINGNAME": null,
             "CITY": "Concord",
-            "HCRA_INITIALLICENSEDATE": "2009-10-19",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-07-10 13:59:27.000 +0000",
-            "Expiry Date": "2024-07-02",
+            "HCRA_INITIALLICENSEDATE": "2009-10-19 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2024-07-02T05:00:05.000Z",
+            "Expiry_Date": "2024-07-02 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "2220 Highway 7 West",
             "TELEPHONE": "416-667-0447",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.fernbrookhomes.com",
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 517,
-            "SUMM_TOTAL": 517,
+            "SUMM_CONDO": 264,
+            "SUMM_TOTAL": 264,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -2079,35 +2079,36 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Water Lilies",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Water Lilies",
+            "Project_Status": "Completed",
             "Location": "OAKVILLE",
             "Address": "2579 Sixth Line",
-            "# of Units": 264,
-            "# of Terminations": null,
+            "#_of_Units": 264,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-03-23"
+            "Last_Status_Update": "2017-03-23 00:00:00"
         },
         {
-            "Condo Project Name": "Water Lilies",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Water Lilies",
+            "Project_Status": "Completed",
             "Location": "OAKVILLE",
             "Address": "Hays Blvd.",
-            "# of Units": 254,
-            "# of Terminations": null,
+            "#_of_Units": 254,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2014-12-17"
+            "Last_Status_Update": "2014-12-17 00:00:00"
         },
         {
-            "Condo Project Name": "Water Lilies",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Water Lilies",
+            "Project_Status": "Completed",
             "Location": "OAKVILLE",
             "Address": "15 Hays Blvd.",
-            "# of Units": 140,
-            "# of Terminations": null,
+            "#_of_Units": 140,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2013-06-07"
+            "Last_Status_Update": "2013-06-07 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

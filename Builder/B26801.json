@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B26801",
+            "Account_Number": "B26801",
             "Umbrella": "Tobyn Park Homes",
-            "Umbrella ID": "11757312",
-            "VB_NAME": "Tobyn Park Homes Inc.",
+            "Umbrella_ID": "11757312",
+            "VB_Name": "Tobyn Park Homes Inc.",
             "OPERATINGNAME": null,
             "CITY": "Burlington",
-            "HCRA_INITIALLICENSEDATE": "1997-11-12",
+            "HCRA_INITIALLICENSEDATE": "1997-11-12 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-20 15:29:59.000 +0000",
-            "Expiry Date": "2024-11-13",
+            "HCRA_LICENSERENEWEDON": "2026-10-08T18:09:42.000Z",
+            "Expiry_Date": "2027-11-13 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1831 Walkers Line",
             "TELEPHONE": "905-319-6250",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "ktarpos.walkersmews@gmail.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 11,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 11,
+            "SUMM_FREEHOLD": 5,
+            "SUMM_CONDO": 88,
+            "SUMM_TOTAL": 93,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -122,35 +122,36 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Woodland Tray III",
-            "Project Status": null,
+            "Condo_Project_Name": "KENSINGTON GATE II",
+            "Project_Status": "Completed",
             "Location": "BURLINGTON",
-            "Address": "4055 Forest Run Ave.",
-            "# of Units": 92,
-            "# of Terminations": null,
+            "Address": "4016 Kilmer Dr.",
+            "#_of_Units": 48,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2005-10-11 00:00:00"
         },
         {
-            "Condo Project Name": "KENSINGTON GATE II",
-            "Project Status": "Completed",
-            "Location": "BURLINGTON",
-            "Address": " 4016 Kilmer Dr. ",
-            "# of Units": 48,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2005-10-11"
-        },
-        {
-            "Condo Project Name": "WOODLAND TRAILS",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "WOODLAND TRAILS",
+            "Project_Status": "Completed",
             "Location": "BURLINGTON",
             "Address": "1283 Blanshard Dr.",
-            "# of Units": 40,
-            "# of Terminations": null,
+            "#_of_Units": 40,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2000-09-14"
+            "Last_Status_Update": "2000-09-14 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Woodland Tray III",
+            "Project_Status": "Pending",
+            "Location": "BURLINGTON",
+            "Address": "4055 Forest Run Ave.",
+            "#_of_Units": 92,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

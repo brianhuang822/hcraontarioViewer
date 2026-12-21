@@ -1,24 +1,24 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B24537",
+            "Account_Number": "B24537",
             "Umbrella": "Sierra Homes",
-            "Umbrella ID": "12001595",
-            "VB_NAME": "Sierra Homes Inc.",
-            "OPERATINGNAME": "Sierra Homes",
+            "Umbrella_ID": "12001595",
+            "VB_Name": "Sierra Homes Inc.",
+            "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "1995-02-02",
+            "HCRA_INITIALLICENSEDATE": "1995-02-02 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-12-13 16:03:49.000 +0000",
-            "Expiry Date": "2025-02-03",
+            "HCRA_LICENSERENEWEDON": "2026-03-06T13:10:43.000Z",
+            "Expiry_Date": "2027-02-03 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1090 Don Mills Road",
             "TELEPHONE": "416-642-0032",
-            "FAX": "416/642-0150",
+            "FAX": "416-642-0150",
             "WEBSITEURL": "www.sierra.ca",
             "EMAIL": "leigh@sierra.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 8,
@@ -185,55 +185,56 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Woodlands by Sierra",
-            "Project Status": null,
-            "Location": "COLLINGWOOD",
-            "Address": "214 Blue Ski George Crescent",
-            "# of Units": 30,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Woodlands by Sierra",
-            "Project Status": null,
-            "Location": "COLLINGWOOD",
-            "Address": "196 - 204 Blue Ski George Crescent",
-            "# of Units": 18,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Woodlands by Sierra",
-            "Project Status": null,
-            "Location": "COLLINGWOOD",
-            "Address": "224-228 Blue Ski George Crescent",
-            "# of Units": 25,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "SIERRA",
-            "Project Status": "Completed",
-            "Location": "RICHMOND HILL",
-            "Address": " 10 Post Oak Dr. ",
-            "# of Units": 30,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2004-01-15"
-        },
-        {
-            "Condo Project Name": "SIERRA",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "SIERRA",
+            "Project_Status": "Completed",
             "Location": "RICHMOND HILL",
             "Address": "10 Post Oak Dr.",
-            "# of Units": 28,
-            "# of Terminations": null,
+            "#_of_Units": 30,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2003-06-05"
+            "Last_Status_Update": "2004-01-15 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "SIERRA",
+            "Project_Status": "Completed",
+            "Location": "RICHMOND HILL",
+            "Address": "10 Post Oak Dr.",
+            "#_of_Units": 28,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2003-06-05 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Woodlands by Sierra",
+            "Project_Status": "Pending",
+            "Location": "COLLINGWOOD",
+            "Address": "224-228 Blue Ski George Crescent",
+            "#_of_Units": 25,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Woodlands by Sierra",
+            "Project_Status": "Pending",
+            "Location": "COLLINGWOOD",
+            "Address": "214 Blue Ski George Crescent",
+            "#_of_Units": 30,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Woodlands by Sierra",
+            "Project_Status": "Pending",
+            "Location": "COLLINGWOOD",
+            "Address": "196 - 204 Blue Ski George Crescent",
+            "#_of_Units": 18,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

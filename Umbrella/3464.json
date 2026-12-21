@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Klemencic Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 553,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Klemencic Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "48586",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "499 Dundas Street West, Box 506",
             "TELEPHONE": "613-392-7839",
             "FAX": "613-392-0726",
             "WEBSITEURL": "www.klemencichomes.com",
             "EMAIL": "klemencichomes@cogeco.net",
-            "SUMM_FREEHOLD": 527,
-            "SUMM_CONDO": 26,
-            "SUMM_TOTAL": 553,
+            "SUMM_FREEHOLD": 485,
+            "SUMM_CONDO": 86,
+            "SUMM_TOTAL": 571,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Klemencic Homes Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B22201",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Stan Klemencic Builder Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B3132",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Stan Klemencic Builder Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B3132",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Klemencic Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B22201",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -288,37 +290,48 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Hillside Flats",
-            "Account Number": "B22201",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Hillside Flats",
+            "Account_Number": "B22201",
+            "Project_Status": "Completed",
             "Location": "QUINTE WEST",
-            "Address": " 30 Hillside Meadow Drive ",
-            "# of Units": 29,
-            "# of Terminations": null,
+            "Address": "10 Hillside Meadow Drive",
+            "#_of_Units": 29,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2023-12-12"
+            "Last_Status_Update": "2026-09-18 00:00:00"
         },
         {
-            "Condo Project Name": "Hillside Flats",
-            "Account Number": "B22201",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Hillside Flats",
+            "Account_Number": "B22201",
+            "Project_Status": "Completed",
             "Location": "QUINTE WEST",
-            "Address": " 20 Hillside Meadow Drive ",
-            "# of Units": 34,
-            "# of Terminations": null,
+            "Address": "20 Hillside Meadow Drive",
+            "#_of_Units": 34,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2025-01-21 00:00:00"
         },
         {
-            "Condo Project Name": "Hillside Flats",
-            "Account Number": "B22201",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Hillside Flats",
+            "Account_Number": "B22201",
+            "Project_Status": "Completed",
             "Location": "QUINTE WEST",
-            "Address": " 10 Hillside Meadow Drive ",
-            "# of Units": 29,
-            "# of Terminations": null,
+            "Address": "30 Hillside Meadow Drive",
+            "#_of_Units": 29,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2023-12-12 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Orchard Flats (Phase 1)",
+            "Account_Number": "B22201",
+            "Project_Status": "Pending",
+            "Location": "QUINTE WEST",
+            "Address": "224 Hillside Meadow Drive",
+            "#_of_Units": 34,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

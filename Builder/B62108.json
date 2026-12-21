@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B62108",
+            "Account_Number": "B62108",
             "Umbrella": "M City Condominiums",
-            "Umbrella ID": "12546366",
-            "VB_NAME": "Rogers M City VI Development Limited",
-            "OPERATINGNAME": "Rogers M City VI Development Limited",
+            "Umbrella_ID": "12546366",
+            "VB_Name": "Rogers M City VI Development Limited",
+            "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2023-04-12",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-12 19:06:29.000 +0000",
-            "Expiry Date": "2024-04-13",
+            "HCRA_INITIALLICENSEDATE": "2023-04-12 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2026-08-17T13:25:58.000Z",
+            "Expiry_Date": "2026-04-13 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "333 Bloor Street East",
             "TELEPHONE": "416-935-2666",
@@ -18,7 +18,7 @@
             "WEBSITEURL": null,
             "EMAIL": "john.anderton@rci.rogers.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -160,15 +160,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "M City Condominiums - Phase 6",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "M City Condominiums - Phase 6",
+            "Project_Status": "Cancelled",
             "Location": "MISSISSAUGA",
-            "Address": " 3900 Confederation Parkway ",
-            "# of Units": 825,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Address": "3900 Confederation Parkway",
+            "#_of_Units": 825,
+            "#_of_Terminations": 304,
+            "HCRA_CANCELLATIONREASON": "Sales threshold not met",
+            "Last_Status_Update": "2026-07-17 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

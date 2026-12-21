@@ -1,17 +1,17 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Home-Form Construction",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 1,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Home-Form Construction",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "10",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "3657 Lake Shore Boulevard West",
             "TELEPHONE": "416-249-8181",
             "FAX": null,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Home-Form Construction Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B44932",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Home-Form Construction Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B44932",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Home-Form Construction Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B35930",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Home-Form Construction Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B35930",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -68,15 +70,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Homeform Corktown-Shuter Street",
-            "Account Number": "B35930",
-            "Project Status": null,
+            "Condo_Project_Name": "Homeform Corktown-Shuter Street",
+            "Account_Number": "B35930",
+            "Project_Status": "Pending",
             "Location": "TORONTO",
             "Address": "567 Shuter St.",
-            "# of Units": 16,
-            "# of Terminations": null,
+            "#_of_Units": 16,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ]
 }

@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Haber Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 92,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Haber Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "410",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "2041 Avenue Rd.",
             "TELEPHONE": "416/932-9944",
             "FAX": "416/932-9945",
             "WEBSITEURL": " ",
             "EMAIL": null,
             "SUMM_FREEHOLD": 41,
-            "SUMM_CONDO": 51,
-            "SUMM_TOTAL": 92,
+            "SUMM_CONDO": 0,
+            "SUMM_TOTAL": 41,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,22 +30,25 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Haber Homes (1988) Corporation",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B17457",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Haber Homes (1988) Corporation",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B17457",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Haber Homes (The Forest) Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B45048",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Trademark Communities (Ajax) Limited",
+            "MemberOperatingName": "Townsgate",
+            "MemberVBNum": "B34962",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Trademark Communities (Ajax) Limited",
-            "MEMBEROPERATINGNAME": "Townsgate",
-            "MEMBERVBNUM": "B34962",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Haber Homes (The Forest) Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B45048",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -140,37 +143,37 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Forest Townhomes on Duffins Creek",
-            "Account Number": "B45048",
-            "Project Status": null,
-            "Location": "AJAX",
-            "Address": "484 Rossland Ave W.",
-            "# of Units": 41,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Townsgate",
-            "Account Number": "B17457",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Townsgate",
+            "Account_Number": "B17457",
+            "Project_Status": "Completed",
             "Location": "AJAX",
             "Address": "Kingston Rd.",
-            "# of Units": 51,
-            "# of Terminations": null,
+            "#_of_Units": 51,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2015-01-15"
+            "Last_Status_Update": "2015-01-15 00:00:00"
         },
         {
-            "Condo Project Name": "HABER HOMES",
-            "Account Number": "B17457",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "HABER HOMES",
+            "Account_Number": "B17457",
+            "Project_Status": "Completed",
             "Location": "THORNHILL",
             "Address": "603 Clark Ave. W.",
-            "# of Units": 45,
-            "# of Terminations": null,
+            "#_of_Units": 45,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2001-08-20"
+            "Last_Status_Update": "2001-08-20 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Forest Townhomes on Duffins Creek",
+            "Account_Number": "B45048",
+            "Project_Status": "Pending",
+            "Location": "AJAX",
+            "Address": "484 Rossland Ave W.",
+            "#_of_Units": 41,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

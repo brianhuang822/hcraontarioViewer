@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48027",
+            "Account_Number": "B48027",
             "Umbrella": "The Downing Street Group",
-            "Umbrella ID": "12315928",
-            "VB_NAME": "Parliament & Co Inc.",
+            "Umbrella_ID": "12315928",
+            "VB_Name": "Parliament & Co Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2020-01-29",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-12-14 14:08:03.000 +0000",
-            "Expiry Date": "2025-01-30",
+            "HCRA_INITIALLICENSEDATE": "2020-01-29 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2026-01-30T06:00:10.000Z",
+            "Expiry_Date": "2026-01-30 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "37 Advance Road",
             "TELEPHONE": "416-865-0862",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "https://parliamentandco.com",
             "EMAIL": "dano@downingstreet.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 25,
+            "SUMM_TOTAL": 25,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -148,15 +148,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Warehouse Lofts Toronto",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Warehouse Lofts Toronto",
+            "Project_Status": "In Progress",
             "Location": "TORONTO",
-            "Address": " 187 Parliament Street ",
-            "# of Units": 29,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Address": "187 Parliament Street",
+            "#_of_Units": 29,
+            "#_of_Terminations": 25,
+            "HCRA_CANCELLATIONREASON": "Other",
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

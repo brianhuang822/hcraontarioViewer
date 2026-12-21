@@ -1,45 +1,47 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Charlesfort",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 0,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 4660,
+            "UmbrellaName": "Charlesfort",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": null,
+            "TotalUnits": null,
+            "CondoCount": null,
+            "TOTAL_CLAIMS": null,
             "ADDRESS": "P.O. Box 4280, Station E.",
             "TELEPHONE": "613-233-0044",
             "FAX": "613-233-0955",
             "WEBSITEURL": "www.charlesfort.ca",
             "EMAIL": "casey@charlesfort.ca",
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 1,
-            "SUMM_MINOR_AMT": 4660,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 4660
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Charlesfort Developments Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B31363",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Charlesfort Developments Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B696",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Charlesfort Developments Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B696",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Charlesfort Developments Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B31363",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -68,48 +70,48 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "The Continental",
-            "Account Number": "B31363",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Continental",
+            "Account_Number": "B31363",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": "75 Cleary Avenue",
-            "# of Units": 97,
-            "# of Terminations": null,
+            "#_of_Units": 97,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2011-11-02"
+            "Last_Status_Update": "2011-11-02 00:00:00"
         },
         {
-            "Condo Project Name": "THE GLASGOW",
-            "Account Number": "B31363",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "THE GLASGOW",
+            "Account_Number": "B31363",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": " 290 Powell Ave ",
-            "# of Units": 50,
-            "# of Terminations": null,
+            "#_of_Units": 50,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2005-08-10"
+            "Last_Status_Update": "2005-08-10 00:00:00"
         },
         {
-            "Condo Project Name": "CHARLESFORT CONDO II",
-            "Account Number": "B696",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "CHARLESFORT CONDO II",
+            "Account_Number": "B696",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": "241 Echo Dr.",
-            "# of Units": 7,
-            "# of Terminations": null,
+            "#_of_Units": 7,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1985-06-15"
+            "Last_Status_Update": "1985-06-15 00:00:00"
         },
         {
-            "Condo Project Name": "CHARLESFORT CONDO",
-            "Account Number": "B696",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "CHARLESFORT CONDO",
+            "Account_Number": "B696",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": "57 First Ave.",
-            "# of Units": 2,
-            "# of Terminations": null,
+            "#_of_Units": 2,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1985-02-15"
+            "Last_Status_Update": "1985-02-15 00:00:00"
         }
     ]
 }

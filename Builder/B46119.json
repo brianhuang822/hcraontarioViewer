@@ -1,30 +1,30 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46119",
+            "Account_Number": "B46119",
             "Umbrella": "M City Condominiums",
-            "Umbrella ID": "12546366",
-            "VB_NAME": "Rogers M City II Development Limited",
+            "Umbrella_ID": "12546366",
+            "VB_Name": "Rogers M City II Development Limited",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2017-04-28",
+            "HCRA_INITIALLICENSEDATE": "2017-04-28 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2024-01-09 21:17:09.000 +0000",
-            "Expiry Date": "2023-04-29",
-            "RENL_IN_PROCESS_FLAG": "Y",
+            "HCRA_LICENSERENEWEDON": "2026-11-17T16:06:01.000Z",
+            "Expiry_Date": "2027-10-02 00:00:00",
+            "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "333 Bloor Street East",
             "TELEPHONE": "416-935-2666",
             "FAX": null,
             "WEBSITEURL": " ",
             "EMAIL": "john.anderton@rci.rogers.com",
-            "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
-            "TAB": null,
-            "BREACH": null,
+            "ACCOUNTNUMBER": "B46119",
+            "Total_Outstanding_Amount": 0,
+            "TAB": 0,
+            "BREACH": 0,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 753,
-            "SUMM_TOTAL": 753,
-            "SUMM_CC": 0,
+            "SUMM_CONDO": 781,
+            "SUMM_TOTAL": 781,
+            "SUMM_CC": 2,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -181,15 +181,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "M City Condominiums - Phase II",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "M City Condominiums - Phase II",
+            "Project_Status": "Completed",
             "Location": "MISSISSAUGA",
-            "Address": " 3980 Confederation Pkwy. ",
-            "# of Units": 793,
-            "# of Terminations": null,
+            "Address": "3883 Quartz road",
+            "#_of_Units": 793,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2024-06-25 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

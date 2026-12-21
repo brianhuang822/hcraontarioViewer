@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B62074",
+            "Account_Number": "B62074",
             "Umbrella": "Greenpark Homes",
-            "Umbrella ID": "1489",
-            "VB_NAME": "Golden Ambra Highrise Inc.",
+            "Umbrella_ID": "1489",
+            "VB_Name": "Golden Ambra Highrise Inc.",
             "OPERATINGNAME": "Golden Ambra Highrise Inc.",
             "CITY": "Concord",
-            "HCRA_INITIALLICENSEDATE": "2023-03-31",
+            "HCRA_INITIALLICENSEDATE": "2023-03-31 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2024-01-15 18:53:38.000 +0000",
-            "Expiry Date": "2024-04-01",
+            "HCRA_LICENSERENEWEDON": "2026-02-20T14:01:28.000Z",
+            "Expiry_Date": "2027-04-01 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "8700 Dufferin Street",
             "TELEPHONE": "416-661-5329",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "http://www.greenparkhomes.com",
             "EMAIL": "saversa@greenpark.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -3774,15 +3774,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Rise & Rose",
-            "Project Status": null,
+            "Condo_Project_Name": "Rise & Rose",
+            "Project_Status": "In Progress",
             "Location": "RICHMOND HILL",
-            "Address": " 10920 Yonge Street ",
-            "# of Units": 614,
-            "# of Terminations": null,
+            "Address": "10920 Yonge Street",
+            "#_of_Units": 614,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

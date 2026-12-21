@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48695",
+            "Account_Number": "B48695",
             "Umbrella": "Oxford Developments",
-            "Umbrella ID": "12553042",
-            "VB_NAME": "Oxford Homes Inc.",
+            "Umbrella_ID": "12553042",
+            "VB_Name": "Oxford Homes Inc.",
             "OPERATINGNAME": null,
             "CITY": "Sharon",
-            "HCRA_INITIALLICENSEDATE": "2021-01-19",
+            "HCRA_INITIALLICENSEDATE": "2021-01-19 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-12-11 19:48:09.000 +0000",
-            "Expiry Date": "2025-01-20",
+            "HCRA_LICENSERENEWEDON": "2026-12-01T15:02:00.000Z",
+            "Expiry_Date": "2028-01-20 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "2 Farr Avenue",
             "TELEPHONE": "905-836-9306",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "office@oxforddevelopments.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 2,
-            "SUMM_TOTAL": 2,
+            "SUMM_FREEHOLD": 1,
+            "SUMM_CONDO": 17,
+            "SUMM_TOTAL": 18,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -84,15 +84,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Wyldwood Trail",
-            "Project Status": null,
+            "Condo_Project_Name": "Wyldwood Trail",
+            "Project_Status": "Pending",
             "Location": "UXBRIDGE",
-            "Address": " 216 & 226 Brock St East ",
-            "# of Units": 60,
-            "# of Terminations": null,
+            "Address": "216 & 226 Brock St East",
+            "#_of_Units": 60,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

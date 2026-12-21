@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "McDonald Group",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 552,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "McDonald Group",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "5628",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "668 Hansen Road",
             "TELEPHONE": null,
             "FAX": null,
             "WEBSITEURL": " ",
             "EMAIL": null,
-            "SUMM_FREEHOLD": 547,
-            "SUMM_CONDO": 5,
-            "SUMM_TOTAL": 552,
+            "SUMM_FREEHOLD": 562,
+            "SUMM_CONDO": 8,
+            "SUMM_TOTAL": 570,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "2750450 Ontario Inc.",
-            "MEMBEROPERATINGNAME": "Providence Homes",
-            "MEMBERVBNUM": "B48591",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "2750450 Ontario Inc.",
+            "MemberOperatingName": "Providence Homes",
+            "MemberVBNum": "B48591",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2003603 Ontario Corporation",
-            "MEMBEROPERATINGNAME": "McDonald Homes",
-            "MEMBERVBNUM": "B33114",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "2003603 Ontario Corporation",
+            "MemberOperatingName": "McDonald Homes",
+            "MemberVBNum": "B33114",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -310,15 +312,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Towns on Arthur",
-            "Account Number": "B33114",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Towns on Arthur",
+            "Account_Number": "B33114",
+            "Project_Status": "Completed",
             "Location": "COLBORNE",
-            "Address": " 15 Arthur St. ",
-            "# of Units": 12,
-            "# of Terminations": null,
+            "Address": "15 Arthur St.",
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-12-08"
+            "Last_Status_Update": "2022-12-08 00:00:00"
         }
     ]
 }

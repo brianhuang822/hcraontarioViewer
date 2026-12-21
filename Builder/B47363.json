@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47363",
+            "Account_Number": "B47363",
             "Umbrella": "Carriage Gate Homes",
-            "Umbrella ID": "12226",
-            "VB_NAME": "Gallery Developments (Brant Street Burlington) Inc.",
+            "Umbrella_ID": "12226",
+            "VB_Name": "Gallery Developments (Brant Street Burlington) Inc.",
             "OPERATINGNAME": null,
-            "CITY": "Hamilton",
-            "HCRA_INITIALLICENSEDATE": "2018-12-21",
+            "CITY": "Burlington",
+            "HCRA_INITIALLICENSEDATE": "2018-12-21 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-11-16 20:53:33.000 +0000",
-            "Expiry Date": "2024-12-22",
+            "HCRA_LICENSERENEWEDON": "2026-01-12T15:24:20.000Z",
+            "Expiry_Date": "2026-12-22 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
-            "ADDRESS": "50 King Street East",
+            "ADDRESS": "421 Brant Street",
             "TELEPHONE": "905-637-8888",
             "FAX": "905-333-9640",
             "WEBSITEURL": null,
             "EMAIL": "matthew@carriagegate.ca",
-            "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
-            "TAB": null,
-            "BREACH": null,
+            "ACCOUNTNUMBER": "B47363",
+            "Total_Outstanding_Amount": 0,
+            "TAB": 0,
+            "BREACH": 0,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 135,
-            "SUMM_TOTAL": 135,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_CONDO": 156,
+            "SUMM_TOTAL": 156,
+            "SUMM_CC": 2,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 3537.35,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 3537.35
         }
     ],
     "builderPDOs": [
@@ -184,15 +184,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Gallery Condos & Lofts",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Gallery Condos & Lofts",
+            "Project_Status": "Completed",
             "Location": "BURLINGTON",
-            "Address": " 2007 James St. ",
-            "# of Units": 156,
-            "# of Terminations": null,
+            "Address": "2007 James St.",
+            "#_of_Units": 156,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2023-11-27 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

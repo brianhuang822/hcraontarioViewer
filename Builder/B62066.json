@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B62066",
+            "Account_Number": "B62066",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "2613401 Ontario Corp.",
+            "Umbrella_ID": null,
+            "VB_Name": "2613401 Ontario Corp.",
             "OPERATINGNAME": "2613401 Ontario Corp.",
             "CITY": "Caesarea",
-            "HCRA_INITIALLICENSEDATE": "2023-03-31",
+            "HCRA_INITIALLICENSEDATE": "2023-03-31 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-03-31 13:50:00.000 +0000",
-            "Expiry Date": "2024-04-01",
+            "HCRA_LICENSERENEWEDON": "2026-02-02T18:43:53.000Z",
+            "Expiry_Date": "2027-04-01 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "8 Bayview Crescent",
             "TELEPHONE": "905-433-7114",
@@ -18,18 +18,18 @@
             "WEBSITEURL": null,
             "EMAIL": "info@mgarenovations.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": null,
-            "SUMM_CONDO": null,
-            "SUMM_TOTAL": null,
-            "SUMM_CC": null,
-            "SUMM_MINOR": null,
-            "SUMM_MINOR_AMT": null,
-            "SUMM_MAJOR": null,
-            "SUMM_MAJOR_AMT": null,
-            "SUMM_TOTAL_CLAIMS": null
+            "SUMM_FREEHOLD": 2,
+            "SUMM_CONDO": 0,
+            "SUMM_TOTAL": 2,
+            "SUMM_CC": 0,
+            "SUMM_MINOR": 0,
+            "SUMM_MINOR_AMT": 0,
+            "SUMM_MAJOR": 0,
+            "SUMM_MAJOR_AMT": 0,
+            "SUMM_TOTAL_CLAIMS": 0
         }
     ],
     "builderPDOs": [
@@ -92,5 +92,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

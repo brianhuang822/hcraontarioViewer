@@ -1,17 +1,17 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Carlyle Communities",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 20,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Carlyle Communities",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "200",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "476 Richmond Street West",
             "TELEPHONE": "416-422-0880",
             "FAX": null,
@@ -30,22 +30,25 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Berkley Carlyle (Junction) Inc.",
-            "MEMBEROPERATINGNAME": "Berkley Carlyle (Junction) Inc.",
-            "MEMBERVBNUM": "B60693",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Carlyle Communities Inc.",
+            "MemberOperatingName": "Carlyle Communities Inc.",
+            "MemberVBNum": "B60550",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Carlyle Communities (Crestview) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46126",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Berkley Carlyle (Junction) Inc.",
+            "MemberOperatingName": "Berkley Carlyle (Junction) Inc.",
+            "MemberVBNum": "B60693",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Carlyle Communities Inc.",
-            "MEMBEROPERATINGNAME": "Carlyle Communities Inc.",
-            "MEMBERVBNUM": "B60550",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Carlyle Communities (Crestview) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46126",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -118,15 +121,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Manors of Mineola",
-            "Account Number": "B46126",
-            "Project Status": null,
+            "Condo_Project_Name": "Manors of Mineola",
+            "Account_Number": "B46126",
+            "Project_Status": "Pending",
             "Location": "MISSISSAUGA",
             "Address": "Crestview Ave.",
-            "# of Units": 20,
-            "# of Terminations": null,
+            "#_of_Units": 20,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ]
 }

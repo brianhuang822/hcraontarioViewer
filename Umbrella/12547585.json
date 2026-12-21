@@ -1,63 +1,68 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "DiCenzo Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 4,
-            "TOTALUNITS": 439,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 3750,
+            "UmbrellaName": "DiCenzo Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 16,
+            "TotalUnits": "430501",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "104743.56",
             "ADDRESS": "1070 Stone Church Road East",
             "TELEPHONE": "905-561-3767",
             "FAX": "905-561-0611",
             "WEBSITEURL": "dicenzohomes.ca",
             "EMAIL": "smckibbon@dicenzogroup.com",
-            "SUMM_FREEHOLD": 245,
-            "SUMM_CONDO": 194,
-            "SUMM_TOTAL": 439,
-            "SUMM_CC": 4,
-            "SUMM_MINOR": 1,
-            "SUMM_MINOR_AMT": 3750,
+            "SUMM_FREEHOLD": 430,
+            "SUMM_CONDO": 501,
+            "SUMM_TOTAL": 931,
+            "SUMM_CC": 16,
+            "SUMM_MINOR": 7,
+            "SUMM_MINOR_AMT": 104743.56,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 3750
+            "SUMM_TOTAL_CLAIMS": 104743.56
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "1502 Lakeshore Oakville Holdings Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46656",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "1502 Lakeshore Oakville Holdings Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46656",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Di Cenzo Construction Company Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B10957",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Cardinal Heights Development Corporation",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48123",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Cardinal Heights Development Corporation",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48123",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Monterey Heights Development Corporation",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47344",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Monterey Heights Development Corporation",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47344",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "DiCenzo (Linden Park) Holdings Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B60878",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "DiCenzo (Linden Park) Holdings Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B60878",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Di Cenzo Construction Company Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B10957",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -328,169 +333,180 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Blueshores 2- Condo Townhouses",
-            "Account Number": "B10957",
-            "Project Status": null,
+            "Condo_Project_Name": "Stonegate Park Phase 2",
+            "Account_Number": "B10957",
+            "Project_Status": "Completed",
             "Location": "HAMILTON",
-            "Address": "Padua Cres.",
-            "# of Units": 34,
-            "# of Terminations": null,
+            "Address": "30 Mia Drive",
+            "#_of_Units": 18,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2023-11-09 00:00:00"
         },
         {
-            "Condo Project Name": "Stonegate Park Phase 2",
-            "Account Number": "B10957",
-            "Project Status": "Completed",
-            "Location": "HAMILTON",
-            "Address": "  Upper James and Stone Church Road ",
-            "# of Units": 18,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2023-11-09"
-        },
-        {
-            "Condo Project Name": "Monterey Heights",
-            "Account Number": "B47344",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Monterey Heights",
+            "Account_Number": "B47344",
+            "Project_Status": "Completed",
             "Location": "ANCASTER",
             "Address": " 591 Garner Rd. ",
-            "# of Units": 28,
-            "# of Terminations": null,
+            "#_of_Units": 28,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-01-22"
+            "Last_Status_Update": "2021-01-22 00:00:00"
         },
         {
-            "Condo Project Name": "Monterey Heights",
-            "Account Number": "B47344",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Monterey Heights",
+            "Account_Number": "B47344",
+            "Project_Status": "Completed",
+            "Location": "ANCASTER",
+            "Address": "591 Garner Rd.",
+            "#_of_Units": 79,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2020-11-04 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Monterey Heights",
+            "Account_Number": "B47344",
+            "Project_Status": "Completed",
             "Location": "ANCASTER",
             "Address": " 591 Garner Rd. ",
-            "# of Units": 79,
-            "# of Terminations": null,
+            "#_of_Units": 51,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-11-04"
+            "Last_Status_Update": "2019-12-12 00:00:00"
         },
         {
-            "Condo Project Name": "Monterey Heights",
-            "Account Number": "B47344",
-            "Project Status": "Completed",
-            "Location": "ANCASTER",
-            "Address": " 591 Garner Rd. ",
-            "# of Units": 51,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-12-12"
-        },
-        {
-            "Condo Project Name": "The Gardens of Edgemere",
-            "Account Number": "B46656",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Gardens of Edgemere",
+            "Account_Number": "B46656",
+            "Project_Status": "Completed",
             "Location": "OAKVILLE",
-            "Address": " 10 Maple Grove Drive ",
-            "# of Units": 18,
-            "# of Terminations": null,
+            "Address": "10 Maple Grove Drive",
+            "#_of_Units": 18,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-06-05"
+            "Last_Status_Update": "2019-06-05 00:00:00"
         },
         {
-            "Condo Project Name": "DiCenzo Gardens 9 - Condo Townhouses",
-            "Account Number": "B10957",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "DiCenzo Gardens 9 - Condo Townhouses",
+            "Account_Number": "B10957",
+            "Project_Status": "Completed",
             "Location": "HAMILTON",
             "Address": "7 Atessa Dr.",
-            "# of Units": 20,
-            "# of Terminations": null,
+            "#_of_Units": 20,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2012-09-18"
+            "Last_Status_Update": "2012-09-18 00:00:00"
         },
         {
-            "Condo Project Name": "STONEGATE TOWNES",
-            "Account Number": "B10957",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "STONEGATE TOWNES",
+            "Account_Number": "B10957",
+            "Project_Status": "Completed",
             "Location": "HAMILTON",
             "Address": "6 Atessa Dr.",
-            "# of Units": 19,
-            "# of Terminations": null,
+            "#_of_Units": 19,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2011-09-01"
+            "Last_Status_Update": "2011-09-01 00:00:00"
         },
         {
-            "Condo Project Name": "STONEGATE TOWNES",
-            "Account Number": "B10957",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "STONEGATE TOWNES",
+            "Account_Number": "B10957",
+            "Project_Status": "Completed",
             "Location": "HAMILTON",
             "Address": "6 Atessa Dr.",
-            "# of Units": 20,
-            "# of Terminations": null,
+            "#_of_Units": 20,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2010-12-22"
+            "Last_Status_Update": "2010-12-22 00:00:00"
         },
         {
-            "Condo Project Name": "Trillium Townhomes",
-            "Account Number": "B10957",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Trillium Townhomes",
+            "Account_Number": "B10957",
+            "Project_Status": "Completed",
             "Location": "STONEY CREEK",
             "Address": "Pisa Dr.",
-            "# of Units": 16,
-            "# of Terminations": null,
+            "#_of_Units": 16,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2009-04-27"
+            "Last_Status_Update": "2009-04-27 00:00:00"
         },
         {
-            "Condo Project Name": "SANDRINA GARDENS",
-            "Account Number": "B10957",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "SANDRINA GARDENS",
+            "Account_Number": "B10957",
+            "Project_Status": "Completed",
             "Location": "HAMILTON",
             "Address": "134 Terni Blvd.",
-            "# of Units": 21,
-            "# of Terminations": null,
+            "#_of_Units": 21,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2002-05-07"
+            "Last_Status_Update": "2002-05-07 00:00:00"
         },
         {
-            "Condo Project Name": "TIFFANY CREEK ESTATES",
-            "Account Number": "B10957",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "TIFFANY CREEK ESTATES",
+            "Account_Number": "B10957",
+            "Project_Status": "Completed",
             "Location": "HAMILTON",
             "Address": "1000 Upper Paradise Rd.",
-            "# of Units": 32,
-            "# of Terminations": null,
+            "#_of_Units": 32,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1998-08-07"
+            "Last_Status_Update": "1998-08-07 00:00:00"
         },
         {
-            "Condo Project Name": "SUMMERHILL AT SANDRINA GARDENS",
-            "Account Number": "B10957",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "SUMMERHILL AT SANDRINA GARDENS",
+            "Account_Number": "B10957",
+            "Project_Status": "Completed",
             "Location": "HAMILTON",
             "Address": "10 Cadham Blvd./beaverbrook Ave.",
-            "# of Units": 42,
-            "# of Terminations": null,
+            "#_of_Units": 42,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1998-07-28"
+            "Last_Status_Update": "1998-07-28 00:00:00"
         },
         {
-            "Condo Project Name": null,
-            "Account Number": "B10957",
-            "Project Status": "Completed",
+            "Condo_Project_Name": null,
+            "Account_Number": "B10957",
+            "Project_Status": "Completed",
             "Location": "HAMILTON",
             "Address": "1420-1440 Garth",
-            "# of Units": 65,
-            "# of Terminations": null,
+            "#_of_Units": 65,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1977-05-27"
+            "Last_Status_Update": "1977-05-27 00:00:00"
         },
         {
-            "Condo Project Name": "Linden Park by DiCenzo Homes",
-            "Account Number": "B60878",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Linden Park by DiCenzo Homes",
+            "Account_Number": "B60878",
+            "Project_Status": "In Progress",
             "Location": "HAMILTON",
-            "Address": " 4 Vickers Road ",
-            "# of Units": 49,
-            "# of Terminations": null,
+            "Address": "4 Vickers Road",
+            "#_of_Units": 49,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Blueshores 2- Condo Townhouses",
+            "Account_Number": "B10957",
+            "Project_Status": "Pending",
+            "Location": "HAMILTON",
+            "Address": "Padua Cres.",
+            "#_of_Units": 34,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Solari",
+            "Account_Number": "B10957",
+            "Project_Status": "Pending",
+            "Location": "HAMILTON",
+            "Address": "1 Ravello Lane",
+            "#_of_Units": 32,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

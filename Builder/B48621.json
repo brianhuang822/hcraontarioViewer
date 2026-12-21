@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48621",
+            "Account_Number": "B48621",
             "Umbrella": "Cachet Estate Homes",
-            "Umbrella ID": "9947",
-            "VB_NAME": "Cachet Developments (Cam West) Inc.",
+            "Umbrella_ID": "9947",
+            "VB_Name": "Cachet Developments (Cam West) Inc.",
             "OPERATINGNAME": null,
             "CITY": "Mississauga",
-            "HCRA_INITIALLICENSEDATE": "2020-10-08",
+            "HCRA_INITIALLICENSEDATE": "2020-10-08 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-08-29 19:47:35.000 +0000",
-            "Expiry Date": "2024-10-09",
+            "HCRA_LICENSERENEWEDON": "2026-11-03T16:21:17.000Z",
+            "Expiry_Date": "2027-10-09 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "2555 Meadowpine Boulevard",
             "TELEPHONE": "905-764-1983",
             "FAX": "905-764-3872",
             "WEBSITEURL": " ",
-            "EMAIL": "marilyn@cachethomes.com",
+            "EMAIL": "finance@cachethomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 156,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 156,
+            "SUMM_FREEHOLD": 309,
+            "SUMM_CONDO": 93,
+            "SUMM_TOTAL": 402,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -463,6 +463,18 @@
             "MEMBERLICENCESTATUS": "Licensed"
         }
     ],
-    "builderCondoProjects": [],
-    "builderConditions": []
+    "builderCondoProjects": [
+        {
+            "Condo_Project_Name": "Westwood Village",
+            "Project_Status": "In Progress",
+            "Location": "CAMBRIDGE",
+            "Address": "Newman Drive",
+            "#_of_Units": 94,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        }
+    ],
+    "builderConditions": [],
+    "builderNOPs": []
 }

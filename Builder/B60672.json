@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60672",
+            "Account_Number": "B60672",
             "Umbrella": "Your Home Developments",
-            "Umbrella ID": "12539095",
-            "VB_NAME": "Your Home Developments (Ebenezer) Inc.",
+            "Umbrella_ID": "12539095",
+            "VB_Name": "Your Home Developments (Ebenezer) Inc.",
             "OPERATINGNAME": "Your Home Developments (Ebenezer) Inc.",
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2021-11-04",
+            "HCRA_INITIALLICENSEDATE": "2021-11-04 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-10-17 17:32:39.000 +0000",
-            "Expiry Date": "2024-11-05",
+            "HCRA_LICENSERENEWEDON": "2026-10-08T18:06:34.000Z",
+            "Expiry_Date": "2027-11-05 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "4965 Steeles Avenue West",
             "TELEPHONE": "416-745-6686",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "http://www.yhdev.ca",
             "EMAIL": "Karen@yhdev.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": null,
-            "SUMM_CONDO": null,
-            "SUMM_TOTAL": null,
-            "SUMM_CC": null,
-            "SUMM_MINOR": null,
-            "SUMM_MINOR_AMT": null,
-            "SUMM_MAJOR": null,
-            "SUMM_MAJOR_AMT": null,
-            "SUMM_TOTAL_CLAIMS": null
+            "SUMM_FREEHOLD": 0,
+            "SUMM_CONDO": 61,
+            "SUMM_TOTAL": 61,
+            "SUMM_CC": 0,
+            "SUMM_MINOR": 0,
+            "SUMM_MINOR_AMT": 0,
+            "SUMM_MAJOR": 0,
+            "SUMM_MAJOR_AMT": 0,
+            "SUMM_TOTAL_CLAIMS": 0
         }
     ],
     "builderPDOs": [
@@ -239,15 +239,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Bridle Trail Urban Towns",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Bridle Trail Urban Towns",
+            "Project_Status": "In Progress",
             "Location": "BRAMPTON",
-            "Address": " 4316 Ebenezer Road ",
-            "# of Units": 78,
-            "# of Terminations": null,
+            "Address": "4360 Ebenezer Road",
+            "#_of_Units": 78,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

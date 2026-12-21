@@ -1,17 +1,17 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Siljon",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 2,
-            "TOTALUNITS": 0,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 115919.16,
+            "UmbrellaName": "Siljon",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "00",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "115919.16",
             "ADDRESS": "15964 Airport Rd.",
             "TELEPHONE": "905-584-7754",
             "FAX": null,
@@ -20,7 +20,7 @@
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 0,
             "SUMM_TOTAL": 0,
-            "SUMM_CC": 2,
+            "SUMM_CC": 1,
             "SUMM_MINOR": 4,
             "SUMM_MINOR_AMT": 115919.16,
             "SUMM_MAJOR": 0,
@@ -30,22 +30,25 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Siljon Investments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B28636",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Siljon Investments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B28636",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Siljon Far Hills Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B37101",
-            "MEMBERLICENCESTATUS": "Refused"
+            "MemberName": "Siljon Far Hills Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B37101",
+            "MemberLicenceStatus": "Refused",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Siljon Investments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B31531",
-            "MEMBERLICENCESTATUS": "Refused"
+            "MemberName": "Siljon Investments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B31531",
+            "MemberLicenceStatus": "Refused",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -140,48 +143,48 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Far Hills Club",
-            "Account Number": "B37101",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Far Hills Club",
+            "Account_Number": "B37101",
+            "Project_Status": "Completed",
             "Location": "THORNBURY",
-            "Address": "25 Beaver St. S., RR 1",
-            "# of Units": 24,
-            "# of Terminations": null,
+            "Address": " 25 Beaver St. S., RR 1 ",
+            "#_of_Units": 24,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2013-01-11"
+            "Last_Status_Update": "2013-01-11 00:00:00"
         },
         {
-            "Condo Project Name": "Far Hills Townhomes",
-            "Account Number": "B37101",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Far Hills Townhomes",
+            "Account_Number": "B37101",
+            "Project_Status": "Completed",
             "Location": "THORNBURY",
-            "Address": "30 Beaver St.",
-            "# of Units": 17,
-            "# of Terminations": null,
+            "Address": " 30 Beaver St. ",
+            "#_of_Units": 17,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2011-11-07"
+            "Last_Status_Update": "2011-11-07 00:00:00"
         },
         {
-            "Condo Project Name": "Far Hills Club",
-            "Account Number": "B37101",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Far Hills Club",
+            "Account_Number": "B37101",
+            "Project_Status": "Completed",
             "Location": "THORNBURY",
-            "Address": "30 Beaver St. Meadow Brook Ln.",
-            "# of Units": 22,
-            "# of Terminations": null,
+            "Address": " 30 Beaver St. Meadow Brook Ln. ",
+            "#_of_Units": 22,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2009-03-12"
+            "Last_Status_Update": "2009-03-12 00:00:00"
         },
         {
-            "Condo Project Name": "Far Hills Club",
-            "Account Number": "B37101",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Far Hills Club",
+            "Account_Number": "B37101",
+            "Project_Status": "Completed",
             "Location": "THORNBURY",
-            "Address": "27 Beaver St. S., RR 1",
-            "# of Units": 24,
-            "# of Terminations": null,
+            "Address": " 27 Beaver St. S., RR 1 ",
+            "#_of_Units": 24,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2009-03-12"
+            "Last_Status_Update": "2009-03-12 00:00:00"
         }
     ]
 }

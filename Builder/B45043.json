@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B45043",
+            "Account_Number": "B45043",
             "Umbrella": "Rosehaven Homes",
-            "Umbrella ID": "12538680",
-            "VB_NAME": "Rose Tower Properties Inc.",
+            "Umbrella_ID": "12538680",
+            "VB_Name": "Rose Tower Properties Inc.",
             "OPERATINGNAME": null,
             "CITY": "Oakville",
-            "HCRA_INITIALLICENSEDATE": "2016-07-25",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-23 19:01:03.000 +0000",
-            "Expiry Date": "2024-07-26",
+            "HCRA_INITIALLICENSEDATE": "2016-07-25 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2024-07-26T05:00:05.000Z",
+            "Expiry_Date": "2024-07-26 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "145 Reynolds Street",
             "TELEPHONE": "905-849-1360",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.rosehavenhomes.com",
             "EMAIL": "dcormier@melroseinvestments.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -213,15 +213,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Affinity Condminiums",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Affinity Condminiums",
+            "Project_Status": "Completed",
             "Location": "BURLINGTON",
-            "Address": " 320 and 34 Plains Rd. E. ",
-            "# of Units": 175,
-            "# of Terminations": null,
+            "Address": "320 & 340 Plains Rd. E.",
+            "#_of_Units": 175,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-06-22"
+            "Last_Status_Update": "2020-06-22 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

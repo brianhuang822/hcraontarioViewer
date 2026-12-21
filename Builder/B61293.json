@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B61293",
+            "Account_Number": "B61293",
             "Umbrella": "Vandyk Properties",
-            "Umbrella ID": "3326",
-            "VB_NAME": "Vandyk - Highgrove II Limited",
+            "Umbrella_ID": "3326",
+            "VB_Name": "Vandyk - Highgrove II Limited",
             "OPERATINGNAME": "Vandyk - Highgrove II Limited",
             "CITY": "Mississauga",
-            "HCRA_INITIALLICENSEDATE": "2022-04-27",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-04 17:23:44.000 +0000",
-            "Expiry Date": "2024-04-28",
+            "HCRA_INITIALLICENSEDATE": "2022-04-27 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2024-04-28T05:00:06.000Z",
+            "Expiry_Date": "2024-04-28 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1944 Fowler Drive",
             "TELEPHONE": "905-823-4606",
@@ -18,7 +18,7 @@
             "WEBSITEURL": null,
             "EMAIL": "rma@vandyk.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -461,15 +461,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Vandyk-Highgrove II Condominiums",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Vandyk-Highgrove II Condominiums",
+            "Project_Status": "In Progress",
             "Location": "MISSISSAUGA",
-            "Address": " 3111&3123 Cawthra Rd. ",
-            "# of Units": 32,
-            "# of Terminations": null,
+            "Address": "3111&3123 Cawthra Rd.",
+            "#_of_Units": 32,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

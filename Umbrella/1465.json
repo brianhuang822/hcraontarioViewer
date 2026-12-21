@@ -1,75 +1,82 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Caraco Development",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 4,
-            "TOTALUNITS": 316,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Caraco Development",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 7,
+            "TotalUnits": "65487",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "6170.00",
             "ADDRESS": "234 Concession Street",
-            "TELEPHONE": "(613)542-8400",
-            "FAX": "(613)544-9931",
+            "TELEPHONE": "613-542-8400",
+            "FAX": "613-544-9931",
             "WEBSITEURL": "www.caraco.net",
             "EMAIL": "rob@caraco.net",
-            "SUMM_FREEHOLD": 246,
-            "SUMM_CONDO": 70,
-            "SUMM_TOTAL": 316,
-            "SUMM_CC": 4,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_FREEHOLD": 654,
+            "SUMM_CONDO": 87,
+            "SUMM_TOTAL": 741,
+            "SUMM_CC": 7,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 6170,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 6170
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "792132 Ontario Inc.",
-            "MEMBEROPERATINGNAME": "Sutton Mill Developments",
-            "MEMBERVBNUM": "B19543",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Westgate Homes Corporation Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B3423",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Cataraqui Valley Condos Inc",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B16996",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Cataraqui Valley Condos Inc",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B16996",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Caraco Development Corporation",
-            "MEMBEROPERATINGNAME": "CaraCo Development Corporation",
-            "MEMBERVBNUM": "B22366",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "C.J.M. Blommestyn Construction Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B3325",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Westgate Homes Corporation Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B3423",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Anglin Bay Development Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B28672",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "C.J.M. Blommestyn Construction Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B3325",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "792132 Ontario Inc.",
+            "MemberOperatingName": "Sutton Mill Developments",
+            "MemberVBNum": "B19543",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Anglin Bay Development Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B28672",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Stone & South Development Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B45355",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Stone & South Development Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B45355",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Caraco Development Corporation",
+            "MemberOperatingName": "CaraCo Development Corporation",
+            "MemberVBNum": "B22366",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -340,37 +347,48 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Stone & South Condominiums",
-            "Account Number": "B45355",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Stone & South Condominiums",
+            "Account_Number": "B45355",
+            "Project_Status": "Completed",
             "Location": "GANANOQUE",
             "Address": " 129 South St. ",
-            "# of Units": 70,
-            "# of Terminations": null,
+            "#_of_Units": 70,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-02-23"
+            "Last_Status_Update": "2022-02-23 00:00:00"
         },
         {
-            "Condo Project Name": "CATARAQUI VALLEY CONDO",
-            "Account Number": "B16996",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "CATARAQUI VALLEY CONDO",
+            "Account_Number": "B16996",
+            "Project_Status": "Completed",
             "Location": "KINGSTON",
             "Address": "745 Davis Dr.",
-            "# of Units": 52,
-            "# of Terminations": null,
+            "#_of_Units": 52,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1990-12-28"
+            "Last_Status_Update": "1990-12-28 00:00:00"
         },
         {
-            "Condo Project Name": "WESTGATE",
-            "Account Number": "B3423",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "WESTGATE",
+            "Account_Number": "B3423",
+            "Project_Status": "Completed",
             "Location": "KINGSTON",
             "Address": "649 Davis Dr.",
-            "# of Units": 24,
-            "# of Terminations": null,
+            "#_of_Units": 24,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1990-05-24"
+            "Last_Status_Update": "1990-05-24 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Riverview Shores",
+            "Account_Number": "B22366",
+            "Project_Status": "Pending",
+            "Location": "KINGSTON",
+            "Address": "998 Highway 15",
+            "#_of_Units": 121,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

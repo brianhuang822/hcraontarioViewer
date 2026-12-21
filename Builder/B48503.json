@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48503",
+            "Account_Number": "B48503",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Monde Development Group Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Monde Development Group Inc.",
             "OPERATINGNAME": null,
             "CITY": "Oakville",
-            "HCRA_INITIALLICENSEDATE": "2020-11-05",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-14 16:55:32.000 +0000",
-            "Expiry Date": "2024-11-06",
+            "HCRA_INITIALLICENSEDATE": "2020-11-05 00:00:00",
+            "LICENCE_STATUS": "Licensed - NOP to Revoke a License",
+            "HCRA_LICENSERENEWEDON": "2025-11-18T22:22:27.000Z",
+            "Expiry_Date": "2026-11-06 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "302 Pinehurst Drive",
             "TELEPHONE": "416-834-3821",
             "FAX": null,
             "WEBSITEURL": " ",
             "EMAIL": "majidham@gmail.com",
-            "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
-            "TAB": null,
-            "BREACH": null,
+            "ACCOUNTNUMBER": "B48503",
+            "Total_Outstanding_Amount": 143808.76,
+            "TAB": 0,
+            "BREACH": 143808.76,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 0,
             "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_CC": 11,
+            "SUMM_MINOR": 5,
+            "SUMM_MINOR_AMT": 144340.68,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 144340.68
         }
     ],
     "builderPDOs": [
@@ -86,15 +86,64 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Mondria 1",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Mondria 1",
+            "Project_Status": "In Progress",
             "Location": "COURTICE",
-            "Address": " 1607 King St. E. ",
-            "# of Units": 89,
-            "# of Terminations": null,
+            "Address": "1607 King St. E.",
+            "#_of_Units": 89,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": [
+        {
+            "NOP_ID": "228",
+            "LICENCE_NUMBER": "B48503",
+            "VB_IN_COMPLIANCE": "false",
+            "LICENCE_ACTION": "NOP Revoke",
+            "STATUS_REASON": "Licensed",
+            "LICENSE_STATUS_DISPLAY_OBD": "Licensed - NOP to Revoke a License",
+            "LICENSE_STATUS_SEQ": "1",
+            "LIC_ACTN_RNK": "1",
+            "DUE_DATE": "2026-07-06T00:00:00.000Z",
+            "COMPLETED_BY": null,
+            "CREATED_ON_DATE": "2026-07-14T00:00:00.000Z",
+            "SHOW_ON_OBD_FLAG": "true",
+            "LIC_JOIN_FLAG": "true",
+            "DATE_ISSUED": "2026-07-06T00:00:00.000Z",
+            "PROFILE_BANNER": "NOTICE OF PROPOSAL TO REVOKE LICENSE ISSUED",
+            "CUSTOMER_VALUE": "Monde Development Group Inc.",
+            "OBD_HEADER_VALUE": "NOTICE TO REVOKE",
+            "ACTION_VALUE": "NOP Revoke",
+            "DOCUMENT_NAME": "Notice of Proposal to Revoke a Licence",
+            "SHAREPOINT_URL": "https://hcraontario.sharepoint.com/:b:/s/CRMProdPublic/IQBQ8ZcpG96-Tpn6nDAQJKPpAU6Nw_8d3yqzlJ4D0mmKMao",
+            "SYS_CREATION_USERID": "sqladminuser",
+            "SYS_CREATION_TS": "2026-12-20T05:05:46.527Z",
+            "SYS_LAST_MODIFIED_USERID": "sqladminuser",
+            "SYS_LAST_MODIFIED_TS": "2026-12-20T05:05:46.527Z"
+        }
+    ],
+    "builderInsolvency": [
+        {
+            "ACCOUNT": "Monde Development Group Inc.",
+            "LICENSE_NUMBER": "B48503",
+            "LICENSE_STATUS": "Licensed",
+            "OBD_BANNER_POSTED": "Yes",
+            "DOCUMENT_NAME": "",
+            "DOC_SHAREPOINT_URL": "https://hcraontario.sharepoint.com/:b:/s/CRMProdPublic/IQAJjacycTRGSpiyqw03xe7AAfIM7pTVrO-XuFaBYrM3SyM",
+            "CRM_FLAG_ADDED": "Yes",
+            "RELATED_ENTITIES": "No",
+            "INSOLVENCY_PROCEEDING_TYPE": "Receivership",
+            "INSOLVENCY_FIRM": "BDO",
+            "PROJECT_NAMES": null,
+            "INSPECTION_OPENED": "Yes",
+            "DECISION_DATE": "2026-07-07",
+            "DATE_HCRA_INFORMED": "2026-07-09",
+            "INSOLVENCY_POSTED_DATE": null,
+            "INSOLVENCY_DISSOLVED_DATE": null,
+            "OBD_INTEGRATION_FIELD": "{\"Account\":\"Monde Development Group Inc.\",\"licenceNumber\":\"B48503\",\"obdBannerPosted\":\"Yes\",\"DocumentName\":\"\",\"documentSharepointUrl\":\"https://hcraontario.sharepoint.com/:b:/s/CRMProdPublic/IQAJjacycTRGSpiyqw03xe7AAfIM7pTVrO-XuFaBYrM3SyM\"}"
+        }
+    ]
 }

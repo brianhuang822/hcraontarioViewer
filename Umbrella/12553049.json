@@ -1,17 +1,17 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Builtup Communities",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 24,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Builtup Communities",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "123",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "4999 Victoria Avenue",
             "TELEPHONE": "289-479-1055",
             "FAX": "905-353-1105",
@@ -30,22 +30,32 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "1000716281 Ontario Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B62811",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Builtup Properties Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B63569",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Niagara HP Properties Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48905",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "1000716281 Ontario Inc.",
+            "MemberOperatingName": "Stop 19 Stacked Towns",
+            "MemberVBNum": "B62811",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Builtup Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48534",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Niagara HP Properties Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48905",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "Builtup Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48534",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -74,15 +84,37 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Clarewood Towns",
-            "Account Number": "B48905",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Clarewood Towns",
+            "Account_Number": "B48905",
+            "Project_Status": "Completed",
             "Location": "WELLAND",
-            "Address": " 781 Clare Ave ",
-            "# of Units": 24,
-            "# of Terminations": null,
+            "Address": "781 Clare Ave",
+            "#_of_Units": 24,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2023-02-02"
+            "Last_Status_Update": "2023-02-02 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Stop 19 Stacked Towns",
+            "Account_Number": "B62811",
+            "Project_Status": "Cancelled",
+            "Location": "WELLAND",
+            "Address": "348 Thorold Rd",
+            "#_of_Units": 36,
+            "#_of_Terminations": 0,
+            "HCRA_CANCELLATIONREASON": "Other",
+            "Last_Status_Update": null
+        },
+        {
+            "Condo_Project_Name": "Stop 19 Stacked Towns",
+            "Account_Number": "B62811",
+            "Project_Status": "Cancelled",
+            "Location": "WELLAND",
+            "Address": "348 Thorold Rd",
+            "#_of_Units": 24,
+            "#_of_Terminations": 0,
+            "HCRA_CANCELLATIONREASON": "Other",
+            "Last_Status_Update": null
         }
     ]
 }

@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Castlegrove Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 8,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Castlegrove Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "50",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "211 Westcreek Drive",
             "TELEPHONE": "905-850-3020",
             "FAX": "905-850-3023",
             "WEBSITEURL": null,
             "EMAIL": "rob@castlegrovedevelopments.ca",
-            "SUMM_FREEHOLD": 8,
+            "SUMM_FREEHOLD": 5,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 8,
+            "SUMM_TOTAL": 5,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,22 +30,32 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Castlegrove Realty Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B60834",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Castlegrove Realty Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B60834",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Castlegrove Homes (Cobourg) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B60836",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Castlegrove Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B38211",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Castlegrove Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B38211",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Castlegrove Homes (Cobourg) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B60836",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "Cobourg Harwood Place Inc.",
+            "MemberOperatingName": "Cobourg Harwood Place Inc.",
+            "MemberVBNum": "B63631",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [

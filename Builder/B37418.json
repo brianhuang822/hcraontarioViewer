@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B37418",
+            "Account_Number": "B37418",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Beisel Contracting Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Beisel Contracting Inc.",
             "OPERATINGNAME": "Beisel Contracting Inc",
             "CITY": "Ripley",
-            "HCRA_INITIALLICENSEDATE": "2007-03-22",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-04 17:57:33.000 +0000",
-            "Expiry Date": "2024-03-23",
+            "HCRA_INITIALLICENSEDATE": "2007-03-22 00:00:00",
+            "LICENCE_STATUS": "Licensed with Conditions",
+            "HCRA_LICENSERENEWEDON": "2026-11-03T16:25:46.000Z",
+            "Expiry_Date": "2027-03-23 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "R.R.2",
             "TELEPHONE": "519-395-6583",
             "FAX": "519-395-6584",
             "WEBSITEURL": "www.beiselcontracting.ca",
             "EMAIL": "info@beiselcontracting.ca",
-            "ACCOUNTNUMBER": "B37418",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 57,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": 52,
             "SUMM_CONDO": 27,
-            "SUMM_TOTAL": 84,
+            "SUMM_TOTAL": 79,
             "SUMM_CC": 2,
             "SUMM_MINOR": 1,
             "SUMM_MINOR_AMT": 12634.33,
@@ -86,45 +86,51 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Penetangore Bluffs",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Penetangore Bluffs",
+            "Project_Status": "Completed",
             "Location": "KINCARDINE",
             "Address": " 552 Durham St. ",
-            "# of Units": 5,
-            "# of Terminations": null,
+            "#_of_Units": 5,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-11-05"
+            "Last_Status_Update": "2019-11-05 00:00:00"
         },
         {
-            "Condo Project Name": "Penetangore Bluffs",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Penetangore Bluffs",
+            "Project_Status": "Completed",
             "Location": "KINCARDINE",
             "Address": "552 Durham St.",
-            "# of Units": 6,
-            "# of Terminations": null,
+            "#_of_Units": 6,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-06-03"
+            "Last_Status_Update": "2019-06-03 00:00:00"
         },
         {
-            "Condo Project Name": "Penetangore Bluffs",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Penetangore Bluffs",
+            "Project_Status": "Completed",
             "Location": "KINCARDINE",
             "Address": "552 Durham St.",
-            "# of Units": 6,
-            "# of Terminations": null,
+            "#_of_Units": 6,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-12-20"
+            "Last_Status_Update": "2018-12-20 00:00:00"
         },
         {
-            "Condo Project Name": "Penetangore Bluffs",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Penetangore Bluffs",
+            "Project_Status": "Completed",
             "Location": "KINCARDINE",
             "Address": "552 Durham St.",
-            "# of Units": 10,
-            "# of Terminations": null,
+            "#_of_Units": 10,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-07-30"
+            "Last_Status_Update": "2018-07-30 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [
+        {
+            "HCRA_DESCRIPTION": "Trevor Gamble must, at the Licensee’s expense, successfully complete, to the satisfaction of the Registrar, the Customer Service and Tarion Requirements course, approved by the Registrar by January 8, 2027.",
+            "HCRA_EFFECTIVEDATE": "2026-10-29T00:00:00.000Z"
+        }
+    ],
+    "builderNOPs": []
 }

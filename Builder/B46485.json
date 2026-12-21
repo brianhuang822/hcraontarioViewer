@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46485",
+            "Account_Number": "B46485",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "129 Main Street Properties Limited",
+            "Umbrella_ID": null,
+            "VB_Name": "129 Main Street Properties Limited",
             "OPERATINGNAME": null,
             "CITY": "Ottawa",
-            "HCRA_INITIALLICENSEDATE": "2019-02-20",
+            "HCRA_INITIALLICENSEDATE": "2019-02-20 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2024-01-11 20:21:25.000 +0000",
-            "Expiry Date": "2025-02-21",
+            "HCRA_LICENSERENEWEDON": "2025-12-23T16:01:33.000Z",
+            "Expiry_Date": "2027-02-21 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "236 Metcalfe Street",
             "TELEPHONE": "613-369-5490",
@@ -18,18 +18,18 @@
             "WEBSITEURL": " ",
             "EMAIL": "jsigler@prpgrp.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -105,17 +105,7 @@
             "MEMBERLICENCESTATUS": null
         }
     ],
-    "builderCondoProjects": [
-        {
-            "Condo Project Name": "129 Main Street",
-            "Project Status": "In Progress",
-            "Location": "OTTAWA",
-            "Address": " 129 Main Street ",
-            "# of Units": 46,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        }
-    ],
-    "builderConditions": []
+    "builderCondoProjects": [],
+    "builderConditions": [],
+    "builderNOPs": []
 }

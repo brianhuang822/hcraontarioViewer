@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47331",
+            "Account_Number": "B47331",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "XO Residences Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "XO Residences Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2019-02-05",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-12-31 22:03:32.000 +0000",
-            "Expiry Date": "2025-02-06",
+            "HCRA_INITIALLICENSEDATE": "2019-02-05 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2026-02-06T06:00:17.000Z",
+            "Expiry_Date": "2026-02-06 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "49 Jackes Avenue",
             "TELEPHONE": "416-987-3344",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "reza@lifetimedevelopments.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 293,
-            "SUMM_TOTAL": 293,
+            "SUMM_CONDO": 306,
+            "SUMM_TOTAL": 306,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -107,15 +107,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "XO Condos",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "XO Condos",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 1221 King St. W. ",
-            "# of Units": 307,
-            "# of Terminations": null,
+            "Address": "270 Dufferin Street",
+            "#_of_Units": 307,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2023-10-19 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

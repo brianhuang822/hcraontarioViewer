@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44318",
+            "Account_Number": "B44318",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Citywide Construction Management Ltd.",
+            "Umbrella_ID": null,
+            "VB_Name": "Citywide Construction Management Ltd.",
             "OPERATINGNAME": "Halcyon Homes",
             "CITY": "London",
-            "HCRA_INITIALLICENSEDATE": "2015-05-05",
+            "HCRA_INITIALLICENSEDATE": "2015-05-05 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-09 14:19:34.000 +0000",
-            "Expiry Date": "2024-05-06",
+            "HCRA_LICENSERENEWEDON": "2026-07-21T17:00:22.000Z",
+            "Expiry_Date": "2027-05-06 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "148 Fullarton Street",
             "TELEPHONE": "519-933-2226",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.halcyonbuilt.com",
             "EMAIL": "andrew@halcyonbuilt.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 22,
-            "SUMM_CONDO": 1,
-            "SUMM_TOTAL": 23,
+            "SUMM_FREEHOLD": 27,
+            "SUMM_CONDO": 9,
+            "SUMM_TOTAL": 36,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -93,15 +93,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "North Forest Village",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "North Forest Village",
+            "Project_Status": "Completed",
             "Location": "AYLMER",
-            "Address": " 85 Forest Street ",
-            "# of Units": 10,
-            "# of Terminations": null,
+            "Address": "85 Forest Street",
+            "#_of_Units": 10,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2024-01-26 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

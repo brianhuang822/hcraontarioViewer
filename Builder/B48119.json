@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48119",
+            "Account_Number": "B48119",
             "Umbrella": "HIP Developments",
-            "Umbrella ID": "12538605",
-            "VB_NAME": "HIP 741 King Inc.",
+            "Umbrella_ID": "12538605",
+            "VB_Name": "HIP 741 King Inc.",
             "OPERATINGNAME": null,
             "CITY": "Waterloo",
-            "HCRA_INITIALLICENSEDATE": "2020-06-25",
+            "HCRA_INITIALLICENSEDATE": "2020-06-25 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-07-25 18:04:09.000 +0000",
-            "Expiry Date": "2024-06-26",
+            "HCRA_LICENSERENEWEDON": "2026-05-15T12:21:14.000Z",
+            "Expiry_Date": "2027-06-26 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "700 Rupert Street",
             "TELEPHONE": "519-886-8855",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "scott@hipdevelopments.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 203,
-            "SUMM_TOTAL": 203,
+            "SUMM_CONDO": 217,
+            "SUMM_TOTAL": 217,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -218,15 +218,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Bright Building",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Bright Building",
+            "Project_Status": "Completed",
             "Location": "KITCHENER",
-            "Address": " 741 King St. W. ",
-            "# of Units": 228,
-            "# of Terminations": null,
+            "Address": "741 King St. W.",
+            "#_of_Units": 228,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2024-03-26 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

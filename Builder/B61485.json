@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B61485",
+            "Account_Number": "B61485",
             "Umbrella": "AvranceCorp Developments",
-            "Umbrella ID": "500001767",
-            "VB_NAME": "1000232096 Ontario Inc.",
+            "Umbrella_ID": "500001767",
+            "VB_Name": "1000232096 Ontario Inc.",
             "OPERATINGNAME": "1000232096 Ontario Inc.",
             "CITY": "North York",
-            "HCRA_INITIALLICENSEDATE": "2022-09-01",
+            "HCRA_INITIALLICENSEDATE": "2022-09-01 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-01 04:00:00.000 +0000",
-            "Expiry Date": "2024-09-02",
+            "HCRA_LICENSERENEWEDON": "2026-11-05T16:27:35.000Z",
+            "Expiry_Date": "2027-09-02 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1-4205 Keele Street",
             "TELEPHONE": "647-700-6934",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "https://AVRANCECORP.COM",
             "EMAIL": "info@avrancecorp.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -91,15 +91,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Wasaga Lux Condos",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Wasaga Lux Condos",
+            "Project_Status": "In Progress",
             "Location": "WASAGA BEACH",
-            "Address": "  Sunnidale & Knox ",
-            "# of Units": 183,
-            "# of Terminations": null,
+            "Address": "Sunnidale & Knox",
+            "#_of_Units": 183,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

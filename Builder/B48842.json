@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48842",
+            "Account_Number": "B48842",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Creek Hill Homes Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Creek Hill Homes Inc.",
             "OPERATINGNAME": null,
             "CITY": "Woodstock",
-            "HCRA_INITIALLICENSEDATE": "2021-01-18",
+            "HCRA_INITIALLICENSEDATE": "2021-01-18 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2024-01-23 19:15:15.000 +0000",
-            "Expiry Date": "2025-01-19",
+            "HCRA_LICENSERENEWEDON": "2026-01-30T03:43:49.000Z",
+            "Expiry_Date": "2027-01-19 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "622 Dundas Street",
             "TELEPHONE": "519-572-3658",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "tang_fan@yahoo.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 8,
+            "SUMM_TOTAL": 8,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -65,15 +65,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Uptown Garden",
-            "Project Status": null,
+            "Condo_Project_Name": "Uptown Garden",
+            "Project_Status": "Pending",
             "Location": "WOODSTOCK",
             "Address": " 278 Hunter Street ",
-            "# of Units": 16,
-            "# of Terminations": null,
+            "#_of_Units": 16,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

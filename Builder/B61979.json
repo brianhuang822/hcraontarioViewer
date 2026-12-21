@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B61979",
+            "Account_Number": "B61979",
             "Umbrella": "Opus Homes",
-            "Umbrella ID": "12492708",
-            "VB_NAME": "Opus Homes (Town Square) Inc.",
-            "OPERATINGNAME": "Opus Homes (Town Square) Inc.",
+            "Umbrella_ID": "12492708",
+            "VB_Name": "Opus Homes (Town Square) Inc.",
+            "OPERATINGNAME": null,
             "CITY": "Vaughan",
-            "HCRA_INITIALLICENSEDATE": "2023-03-01",
+            "HCRA_INITIALLICENSEDATE": "2023-03-01 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2024-01-11 14:16:25.000 +0000",
-            "Expiry Date": "2025-03-02",
+            "HCRA_LICENSERENEWEDON": "2026-04-27T19:28:22.000Z",
+            "Expiry_Date": "2027-03-02 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "331 Cityview Boulevard",
             "TELEPHONE": "905-832-2522",
@@ -18,18 +18,18 @@
             "WEBSITEURL": null,
             "EMAIL": "carm@opushomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": null,
-            "SUMM_CONDO": null,
-            "SUMM_TOTAL": null,
-            "SUMM_CC": null,
-            "SUMM_MINOR": null,
-            "SUMM_MINOR_AMT": null,
-            "SUMM_MAJOR": null,
-            "SUMM_MAJOR_AMT": null,
-            "SUMM_TOTAL_CLAIMS": null
+            "SUMM_FREEHOLD": 0,
+            "SUMM_CONDO": 31,
+            "SUMM_TOTAL": 31,
+            "SUMM_CC": 0,
+            "SUMM_MINOR": 0,
+            "SUMM_MINOR_AMT": 0,
+            "SUMM_MAJOR": 0,
+            "SUMM_MAJOR_AMT": 0,
+            "SUMM_TOTAL_CLAIMS": 0
         }
     ],
     "builderPDOs": [
@@ -326,15 +326,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Town Square",
-            "Project Status": null,
+            "Condo_Project_Name": "Town Square",
+            "Project_Status": "In Progress",
             "Location": "VAUGHAN",
-            "Address": " 331 Cityview Blvd ",
-            "# of Units": 35,
-            "# of Terminations": null,
+            "Address": "331 Cityview Blvd",
+            "#_of_Units": 35,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

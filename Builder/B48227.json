@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48227",
+            "Account_Number": "B48227",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "2723319 Ontario Ltd.",
+            "Umbrella_ID": null,
+            "VB_Name": "2723319 Ontario Ltd.",
             "OPERATINGNAME": null,
             "CITY": "Oakville",
-            "HCRA_INITIALLICENSEDATE": "2021-01-18",
+            "HCRA_INITIALLICENSEDATE": "2021-01-18 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2024-01-18 05:00:00.000 +0000",
-            "Expiry Date": "2025-01-19",
+            "HCRA_LICENSERENEWEDON": "2026-12-17T16:56:05.000Z",
+            "Expiry_Date": "2028-01-19 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "2020 Winston Park Drive",
             "TELEPHONE": "905-334-7642",
@@ -18,7 +18,7 @@
             "WEBSITEURL": " ",
             "EMAIL": "ltoncic@dobson-toncic.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 11,
@@ -142,15 +142,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The First Towns",
-            "Project Status": null,
+            "Condo_Project_Name": "The First Towns",
+            "Project_Status": "Pending",
             "Location": "MEAFORD",
-            "Address": " 291-309 Cook St. ",
-            "# of Units": 11,
-            "# of Terminations": null,
+            "Address": "291-309 Cook St.",
+            "#_of_Units": 11,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

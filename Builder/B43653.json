@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B43653",
+            "Account_Number": "B43653",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Beech House Corporation",
+            "Umbrella_ID": null,
+            "VB_Name": "Beech House Corporation",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2014-06-02",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-01 18:53:34.000 +0000",
-            "Expiry Date": "2024-06-03",
+            "HCRA_INITIALLICENSEDATE": "2014-06-02 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2026-06-03T05:00:15.000Z",
+            "Expiry_Date": "2026-06-03 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "41 Beech Avenue",
             "TELEPHONE": "416-839-4628",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.mloft.ca",
             "EMAIL": "mitchell@mloft.ca",
             "ACCOUNTNUMBER": "B43653",
-            "Total Outstanding Amount": 31906.37,
+            "Total_Outstanding_Amount": 0,
             "TAB": 0,
-            "BREACH": 31906.37,
+            "BREACH": 0,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 83,
-            "SUMM_TOTAL": 83,
-            "SUMM_CC": 13,
-            "SUMM_MINOR": 2,
-            "SUMM_MINOR_AMT": 28432.06,
+            "SUMM_CONDO": 88,
+            "SUMM_TOTAL": 88,
+            "SUMM_CC": 14,
+            "SUMM_MINOR": 11,
+            "SUMM_MINOR_AMT": 444672.54,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 28432.06
+            "SUMM_TOTAL_CLAIMS": 444672.54
         }
     ],
     "builderPDOs": [
@@ -72,15 +72,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Beech House",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Beech House",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 365 Beech Ave. ",
-            "# of Units": 91,
-            "# of Terminations": null,
+            "Address": "365 Beech Ave.",
+            "#_of_Units": 91,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2023-07-10"
+            "Last_Status_Update": "2023-07-10 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

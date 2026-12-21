@@ -1,30 +1,30 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48737",
+            "Account_Number": "B48737",
             "Umbrella": "Marlin Spring",
-            "Umbrella ID": "12545250",
-            "VB_NAME": "Valley Major Developments Limited",
+            "Umbrella_ID": "12545250",
+            "VB_Name": "Valley Major Developments Limited",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2020-12-22",
+            "HCRA_INITIALLICENSEDATE": "2020-12-22 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-11-23 17:32:07.000 +0000",
-            "Expiry Date": "2024-12-23",
+            "HCRA_LICENSERENEWEDON": "2026-01-30T20:13:02.000Z",
+            "Expiry_Date": "2026-12-23 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
-            "ADDRESS": "2 St. Clair Avenue West",
+            "ADDRESS": "2300 Yonge St",
             "TELEPHONE": "416-619-3550",
             "FAX": null,
-            "WEBSITEURL": " ",
-            "EMAIL": "ngriffiths@bazgroup.ca",
+            "WEBSITEURL": null,
+            "EMAIL": "cgoncalves@marlinspring.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 44,
+            "SUMM_FREEHOLD": 88,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 44,
-            "SUMM_CC": 0,
+            "SUMM_TOTAL": 88,
+            "SUMM_CC": 2,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -330,15 +330,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Archetto",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Archetto",
+            "Project_Status": "In Progress",
             "Location": "WOODBRIDGE",
             "Address": " 4433 Major Mackenzie Drive West ",
-            "# of Units": 91,
-            "# of Terminations": null,
+            "#_of_Units": 91,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

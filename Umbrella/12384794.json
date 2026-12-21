@@ -1,17 +1,17 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Malibu Investments",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 265,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Malibu Investments",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "0265",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "7500.00",
             "ADDRESS": "130 Spadina Avenue",
             "TELEPHONE": "416-703-9071",
             "FAX": "416-703-3531",
@@ -20,44 +20,49 @@
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 265,
             "SUMM_TOTAL": 265,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_CC": 1,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 7500,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 7500
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Lakeshore Bathurst Developments Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B38445",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Tippett Yorkdale Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B60842",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Malibu Harbourfront Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B33357",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Bridlewood Developments Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41278",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Bridlewood Developments Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41278",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Malibu Harbourfront Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B33357",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Tippett Yorkdale Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B60842",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Wilson Yorkdale Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46573",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Wilson Yorkdale Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46573",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Lakeshore Bathurst Developments Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B38445",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -86,48 +91,48 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Express 2",
-            "Account Number": "B60842",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Express Condos",
+            "Account_Number": "B46573",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 6 Tippett Road ",
-            "# of Units": 395,
-            "# of Terminations": null,
+            "Address": "8 Tippett Rd.",
+            "#_of_Units": 265,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2023-11-17 00:00:00"
         },
         {
-            "Condo Project Name": "Express Condos",
-            "Account Number": "B46573",
-            "Project Status": "Completed",
-            "Location": "TORONTO",
-            "Address": " 4 Tippett Rd. ",
-            "# of Units": 265,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2023-11-17"
-        },
-        {
-            "Condo Project Name": "LTD",
-            "Account Number": "B38445",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "LTD",
+            "Account_Number": "B38445",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "15 Bruyeres Mews",
-            "# of Units": 199,
-            "# of Terminations": null,
+            "#_of_Units": 199,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2012-02-21"
+            "Last_Status_Update": "2012-02-21 00:00:00"
         },
         {
-            "Condo Project Name": "MALIBU HARBOUR FRONT",
-            "Account Number": "B33357",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "MALIBU HARBOUR FRONT",
+            "Account_Number": "B33357",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "600 Fleet St.",
-            "# of Units": 513,
-            "# of Terminations": null,
+            "#_of_Units": 513,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2009-01-07"
+            "Last_Status_Update": "2009-01-07 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Express 2",
+            "Account_Number": "B60842",
+            "Project_Status": "In Progress",
+            "Location": "TORONTO",
+            "Address": "6 Tippett Road",
+            "#_of_Units": 395,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

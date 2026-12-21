@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Wastell Builders",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 411,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Wastell Builders",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "29472",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "1895 Blue Heron Drive",
             "TELEPHONE": "519-850-0020",
             "FAX": "519-850-0010",
             "WEBSITEURL": "https://wastell.ca",
             "EMAIL": "doug@wastell.ca",
-            "SUMM_FREEHOLD": 354,
-            "SUMM_CONDO": 57,
-            "SUMM_TOTAL": 411,
+            "SUMM_FREEHOLD": 294,
+            "SUMM_CONDO": 72,
+            "SUMM_TOTAL": 366,
             "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,22 +30,25 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Wastell Builders Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B14741",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Wastell Builders (London) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B26734",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Wastell Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B27600",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Wastell Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B27600",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Wastell Builders (London) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B26734",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Wastell Builders Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B14741",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -316,48 +319,48 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Montage",
-            "Account Number": "B27600",
-            "Project Status": null,
-            "Location": "LONDON",
-            "Address": " 435 Callaway Rd. ",
-            "# of Units": 94,
-            "# of Terminations": null,
+            "Condo_Project_Name": "Kokomo Beach Club",
+            "Account_Number": "B14741",
+            "Project_Status": "Completed",
+            "Location": "PORT STANLEY",
+            "Address": "100 The Promenade",
+            "#_of_Units": 68,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2024-07-12 00:00:00"
         },
         {
-            "Condo Project Name": "Willow",
-            "Account Number": "B27600",
-            "Project Status": null,
-            "Location": "LONDON",
-            "Address": " 310 Callaway Road ",
-            "# of Units": 53,
-            "# of Terminations": null,
+            "Condo_Project_Name": "Kokomo",
+            "Account_Number": "B14741",
+            "Project_Status": "Pending",
+            "Location": "PORT STANLEY",
+            "Address": "29 Harbour Way",
+            "#_of_Units": 24,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "Bloom in Uplands",
-            "Account Number": "B26734",
-            "Project Status": null,
+            "Condo_Project_Name": "Bloom in Uplands",
+            "Account_Number": "B26734",
+            "Project_Status": "Pending",
             "Location": "LONDON",
             "Address": "486 Skyline Ave.",
-            "# of Units": 38,
-            "# of Terminations": null,
+            "#_of_Units": 38,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "Kokomo Beach Club",
-            "Account Number": "B14741",
-            "Project Status": "In Progress",
-            "Location": "PORT STANLEY",
-            "Address": " 100 The Promenade ",
-            "# of Units": 68,
-            "# of Terminations": null,
+            "Condo_Project_Name": "Montage",
+            "Account_Number": "B27600",
+            "Project_Status": "Pending",
+            "Location": "LONDON",
+            "Address": " 435 Callaway Rd. ",
+            "#_of_Units": 94,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ]
 }

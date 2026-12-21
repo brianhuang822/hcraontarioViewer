@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47552",
+            "Account_Number": "B47552",
             "Umbrella": "NAHID",
-            "Umbrella ID": "12552263",
-            "VB_NAME": "800 Broadview Ave Inc.",
+            "Umbrella_ID": "12552263",
+            "VB_Name": "800 Broadview Ave Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2020-02-28",
+            "HCRA_INITIALLICENSEDATE": "2020-02-28 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-10-31 22:10:06.000 +0000",
-            "Expiry Date": "2024-02-29",
+            "HCRA_LICENSERENEWEDON": "2026-02-25T01:59:05.000Z",
+            "Expiry_Date": "2027-03-01 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "31 Scarsdale Road",
             "TELEPHONE": "647-345-2442",
@@ -18,13 +18,13 @@
             "WEBSITEURL": " ",
             "EMAIL": "hemami@optionsdevelopment.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
+            "SUMM_CONDO": 24,
+            "SUMM_TOTAL": 24,
+            "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -115,15 +115,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "800 Broadview Avenue Inc.",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "800 Broadview Avenue Inc.",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 800 Broadview Ave. ",
-            "# of Units": 33,
-            "# of Terminations": null,
+            "Address": "800 Broadview Ave.",
+            "#_of_Units": 33,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2025-11-18 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

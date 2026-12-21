@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47754",
+            "Account_Number": "B47754",
             "Umbrella": "Elad Canada Developments",
-            "Umbrella ID": "12449774",
-            "VB_NAME": "Galleria Developments (Block 5B) Inc.",
+            "Umbrella_ID": "12449774",
+            "VB_Name": "Galleria Developments (Block 5B) Inc.",
             "OPERATINGNAME": null,
             "CITY": "North York",
-            "HCRA_INITIALLICENSEDATE": "2019-09-17",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-08-01 17:35:34.000 +0000",
-            "Expiry Date": "2024-09-18",
+            "HCRA_INITIALLICENSEDATE": "2019-09-17 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2025-09-18T05:00:28.000Z",
+            "Expiry_Date": "2025-09-18 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "2235 Sheppard Avenue East",
             "TELEPHONE": "416-223-4403",
@@ -18,13 +18,13 @@
             "WEBSITEURL": " ",
             "EMAIL": "bnorman@almadev.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
+            "SUMM_CONDO": 210,
+            "SUMM_TOTAL": 210,
+            "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -249,15 +249,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Galleria Developments (Block 5B) Inc.",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Galleria Developments (Block 5B) Inc.",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": "  Dufferin And Dupont Street No Addresses Yet ",
-            "# of Units": 217,
-            "# of Terminations": null,
+            "Address": "10 Graphophone Grove",
+            "#_of_Units": 217,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2025-07-17 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

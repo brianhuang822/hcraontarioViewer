@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B14988",
+            "Account_Number": "B14988",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Pine Tree Homes Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Pine Tree Homes Inc.",
             "OPERATINGNAME": null,
             "CITY": "London",
-            "HCRA_INITIALLICENSEDATE": "1985-11-26",
+            "HCRA_INITIALLICENSEDATE": "1985-11-26 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-12-13 13:06:29.000 +0000",
-            "Expiry Date": "2025-01-27",
+            "HCRA_LICENSERENEWEDON": "2026-12-15T15:35:16.000Z",
+            "Expiry_Date": "2028-01-27 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "2490 Main Street",
             "TELEPHONE": "519-521-3252",
@@ -18,13 +18,13 @@
             "WEBSITEURL": "www.pinetreehomesinc.com",
             "EMAIL": "pinetree@execulink.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 43,
+            "SUMM_FREEHOLD": 49,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 43,
-            "SUMM_CC": 0,
+            "SUMM_TOTAL": 49,
+            "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -107,15 +107,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Wickerson Village",
-            "Project Status": null,
+            "Condo_Project_Name": "Wickerson Village",
+            "Project_Status": "Pending",
             "Location": "LONDON",
             "Address": "2340 Brayford Cres.",
-            "# of Units": 2,
-            "# of Terminations": null,
+            "#_of_Units": 2,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

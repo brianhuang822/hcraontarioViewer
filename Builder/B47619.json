@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47619",
+            "Account_Number": "B47619",
             "Umbrella": "Greenpark Homes",
-            "Umbrella ID": "1489",
-            "VB_NAME": "Granerola Residences Ltd.",
+            "Umbrella_ID": "1489",
+            "VB_Name": "Granerola Residences Ltd.",
             "OPERATINGNAME": null,
             "CITY": "Concord",
-            "HCRA_INITIALLICENSEDATE": "2019-05-24",
+            "HCRA_INITIALLICENSEDATE": "2019-05-24 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-23 21:42:52.000 +0000",
-            "Expiry Date": "2024-05-26",
+            "HCRA_LICENSERENEWEDON": "2026-04-10T18:28:48.000Z",
+            "Expiry_Date": "2027-05-26 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "8700 Dufferin Street",
             "TELEPHONE": "416-661-5989",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.greenparkgroup.ca",
             "EMAIL": "saversa@greenpark.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 562,
+            "SUMM_TOTAL": 562,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -3795,15 +3795,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Charisma 2- On The Park",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Charisma 2- On The Park",
+            "Project_Status": "Completed",
             "Location": "VAUGHAN",
-            "Address": " 8960 Jane St. ",
-            "# of Units": 566,
-            "# of Terminations": null,
+            "Address": "8960 Jane St.",
+            "#_of_Units": 566,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2025-10-15 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

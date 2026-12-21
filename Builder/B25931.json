@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B25931",
+            "Account_Number": "B25931",
             "Umbrella": "Amico Housing",
-            "Umbrella ID": "11252",
-            "VB_NAME": "Amico Design Build Inc.",
+            "Umbrella_ID": "11252",
+            "VB_Name": "Amico Design Build Inc.",
             "OPERATINGNAME": "Amico Design Build Inc.",
             "CITY": "Oldcastle",
-            "HCRA_INITIALLICENSEDATE": "1996-10-10",
+            "HCRA_INITIALLICENSEDATE": "1996-10-10 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2024-01-05 22:01:53.000 +0000",
-            "Expiry Date": "2024-10-11",
+            "HCRA_LICENSERENEWEDON": "2026-11-27T14:45:33.000Z",
+            "Expiry_Date": "2027-10-11 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "2199 Blackacre Drive",
             "TELEPHONE": "519-737-1577",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "jeff.bolton@amico.build",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 30,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 30,
+            "SUMM_FREEHOLD": 22,
+            "SUMM_CONDO": 203,
+            "SUMM_TOTAL": 225,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -165,25 +165,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "VILLAS AT NORMANDY",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "VILLAS AT NORMANDY",
+            "Project_Status": "Completed",
             "Location": "WINDSOR",
             "Address": "1855 Normandy St",
-            "# of Units": 47,
-            "# of Terminations": null,
+            "#_of_Units": 47,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2004-10-14"
+            "Last_Status_Update": "2004-10-14 00:00:00"
         },
         {
-            "Condo Project Name": "YPRES PARK CONDOMINIUMS",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "YPRES PARK CONDOMINIUMS",
+            "Project_Status": "Completed",
             "Location": "WINDSOR",
             "Address": "4500 Ypres Ave.",
-            "# of Units": 40,
-            "# of Terminations": null,
+            "#_of_Units": 40,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2003-06-17"
+            "Last_Status_Update": "2003-06-17 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

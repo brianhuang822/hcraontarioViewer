@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "FBH Group",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 0,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "FBH Group",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "10",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "4918 King Street",
             "TELEPHONE": "905-563-9150",
             "FAX": "905-563-5144",
             "WEBSITEURL": null,
             "EMAIL": null,
-            "SUMM_FREEHOLD": 0,
+            "SUMM_FREEHOLD": 1,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_TOTAL": 1,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "FBF Ontario Inc.",
-            "MEMBEROPERATINGNAME": "FBF Ontario Inc.",
-            "MEMBERVBNUM": "B60375",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Agriber Ontario Inc.",
+            "MemberOperatingName": "Agriber Ontario Inc.",
+            "MemberVBNum": "B60374",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Agriber Ontario Inc.",
-            "MEMBEROPERATINGNAME": "Agriber Ontario Inc.",
-            "MEMBERVBNUM": "B60374",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "FBF Ontario Inc.",
+            "MemberOperatingName": "FBF Ontario Inc.",
+            "MemberVBNum": "B60375",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [],

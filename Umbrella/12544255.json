@@ -1,26 +1,26 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Van-Del Contracting",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 0,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Van-Del Contracting",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 2,
+            "TotalUnits": "1151",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "835 Sawmill Road",
             "TELEPHONE": "519-743-4133",
             "FAX": "519-743-4132",
             "WEBSITEURL": "www.van-del.ca",
             "EMAIL": "erin@van-del.ca",
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
+            "SUMM_FREEHOLD": 1,
+            "SUMM_CONDO": 151,
+            "SUMM_TOTAL": 152,
+            "SUMM_CC": 2,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -30,22 +30,25 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "VanDel Construction Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B44928",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "VanDel Construction Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B44928",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Van-Del Contracting Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41933",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Van-Del Contracting Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41933",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "WalterRidge Development Corp.",
-            "MEMBEROPERATINGNAME": "WalterRidge Development Corp.",
-            "MEMBERVBNUM": "B60809",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "WalterRidge Development Corp.",
+            "MemberOperatingName": "WalterRidge Development Corp.",
+            "MemberVBNum": "B60809",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [],

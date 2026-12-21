@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47904",
+            "Account_Number": "B47904",
             "Umbrella": "Minto",
-            "Umbrella ID": "10382",
-            "VB_NAME": "Minto (Adelaide & Portland) GP Inc.",
+            "Umbrella_ID": "10382",
+            "VB_Name": "Minto (Adelaide & Portland) GP Inc.",
             "OPERATINGNAME": null,
             "CITY": "Ottawa",
-            "HCRA_INITIALLICENSEDATE": "2019-10-18",
+            "HCRA_INITIALLICENSEDATE": "2019-10-18 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-08-30 17:45:01.000 +0000",
-            "Expiry Date": "2024-05-26",
+            "HCRA_LICENSERENEWEDON": "2026-07-22T18:21:01.000Z",
+            "Expiry_Date": "2027-05-26 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "180 Kent Street",
             "TELEPHONE": "416-977-0777",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "sales@minto.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 70,
-            "SUMM_TOTAL": 70,
+            "SUMM_CONDO": 116,
+            "SUMM_TOTAL": 116,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -689,15 +689,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "123 Portland",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "123 Portland",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 502 Adelaide St. W And 119, 121, And 123 Portland St. ",
-            "# of Units": 116,
-            "# of Terminations": null,
+            "Address": "123 Portland St.",
+            "#_of_Units": 116,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2024-06-05 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

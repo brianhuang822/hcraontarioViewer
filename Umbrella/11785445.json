@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Cityscape",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 324,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Cityscape",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "01",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "9 Trinity Rd., Ste. 200",
             "TELEPHONE": "(416)364-1177",
             "FAX": "(416)364-4793",
             "WEBSITEURL": "www.cityscapedevelopment.com",
             "EMAIL": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 324,
-            "SUMM_TOTAL": 324,
+            "SUMM_CONDO": 1,
+            "SUMM_TOTAL": 1,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,28 +30,32 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "D H D Development Corp.",
-            "MEMBEROPERATINGNAME": "Pure Spirit Lofts & Condominiums",
-            "MEMBERVBNUM": "B35452",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Cityscape Niagara Corp.",
+            "MemberOperatingName": "Portland Park Village",
+            "MemberVBNum": "B27413",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "C D Jarvis Corp.",
-            "MEMBEROPERATINGNAME": "Massey Estates",
-            "MEMBERVBNUM": "B31863",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "C D Jarvis Corp.",
+            "MemberOperatingName": "Massey Estates",
+            "MemberVBNum": "B31863",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Distillery SE Development Corp.",
-            "MEMBEROPERATINGNAME": "Clear Spirit",
-            "MEMBERVBNUM": "B37698",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "D H D Development Corp.",
+            "MemberOperatingName": "Pure Spirit Lofts & Condominiums",
+            "MemberVBNum": "B35452",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Cityscape Niagara Corp.",
-            "MEMBEROPERATINGNAME": "Portland Park Village",
-            "MEMBERVBNUM": "B27413",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Distillery SE Development Corp.",
+            "MemberOperatingName": "Clear Spirit",
+            "MemberVBNum": "B37698",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -146,37 +150,37 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Gooderham Condominiums at The Distillery",
-            "Account Number": "B37698",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Gooderham Condominiums at The Distillery",
+            "Account_Number": "B37698",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "390 Cherry St.",
-            "# of Units": 325,
-            "# of Terminations": null,
+            "#_of_Units": 325,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2014-07-22"
+            "Last_Status_Update": "2014-07-22 00:00:00"
         },
         {
-            "Condo Project Name": "Clear Spirit Condominiums",
-            "Account Number": "B37698",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Clear Spirit Condominiums",
+            "Account_Number": "B37698",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "70 Distillery Lane",
-            "# of Units": 344,
-            "# of Terminations": null,
+            "#_of_Units": 344,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2013-03-14"
+            "Last_Status_Update": "2013-03-14 00:00:00"
         },
         {
-            "Condo Project Name": "Pure Spirits at the Distillery",
-            "Account Number": "B35452",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Pure Spirits at the Distillery",
+            "Account_Number": "B35452",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "33 Mill St.",
-            "# of Units": 384,
-            "# of Terminations": null,
+            "#_of_Units": 384,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2009-04-20"
+            "Last_Status_Update": "2009-04-20 00:00:00"
         }
     ]
 }

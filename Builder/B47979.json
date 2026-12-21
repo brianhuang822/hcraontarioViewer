@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47979",
+            "Account_Number": "B47979",
             "Umbrella": "Daniels",
-            "Umbrella ID": "8560",
-            "VB_NAME": "Daniels Baif Thornhill Inc.",
+            "Umbrella_ID": "8560",
+            "VB_Name": "Daniels Baif Thornhill Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2019-11-19",
+            "HCRA_INITIALLICENSEDATE": "2019-11-19 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-10-24 18:04:52.000 +0000",
-            "Expiry Date": "2024-11-20",
-            "RENL_IN_PROCESS_FLAG": "N",
+            "HCRA_LICENSERENEWEDON": "2024-10-10T20:25:48.000Z",
+            "Expiry_Date": "2025-11-20 00:00:00",
+            "RENL_IN_PROCESS_FLAG": "Y",
             "ADDRESS": "130 Queens Quay East",
             "TELEPHONE": "416-591-2948",
             "FAX": "416-979-0415",
             "WEBSITEURL": "danielshomes.ca",
             "EMAIL": "lobridko@danielscorp.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 774,
+            "SUMM_TOTAL": 774,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -635,25 +635,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Thornhill",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Boulevard at The Thornhill",
+            "Project_Status": "Completed",
             "Location": "THORNHILL",
-            "Address": " 7950 Bathurst St. ",
-            "# of Units": 519,
-            "# of Terminations": null,
+            "Address": "8 Beverley Glen Boulevard",
+            "#_of_Units": 255,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2024-07-18 00:00:00"
         },
         {
-            "Condo Project Name": "Boulevard at The Thornhill",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Thornhill",
+            "Project_Status": "Completed",
             "Location": "THORNHILL",
-            "Address": " 8 Beverley Glen Boulevard ",
-            "# of Units": 255,
-            "# of Terminations": null,
+            "Address": "7950 Bathurst St.",
+            "#_of_Units": 519,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2024-03-07 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

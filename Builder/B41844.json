@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B41844",
+            "Account_Number": "B41844",
             "Umbrella": "Morex",
-            "Umbrella ID": "12538547",
-            "VB_NAME": "Morex Construction Inc.",
+            "Umbrella_ID": "12538547",
+            "VB_Name": "Morex Construction Inc.",
             "OPERATINGNAME": null,
             "CITY": "Woodbridge",
-            "HCRA_INITIALLICENSEDATE": "2012-09-20",
+            "HCRA_INITIALLICENSEDATE": "2012-09-20 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-03-21 15:38:07.000 +0000",
-            "Expiry Date": "2023-09-21",
-            "RENL_IN_PROCESS_FLAG": "Y",
+            "HCRA_LICENSERENEWEDON": "2026-07-30T12:16:27.000Z",
+            "Expiry_Date": "2027-09-21 00:00:00",
+            "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "5451 Highway 7",
             "TELEPHONE": "905-856-3031",
             "FAX": "905-856-2087",
             "WEBSITEURL": null,
             "EMAIL": "cmorelli@firstavenue.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 1,
-            "SUMM_MINOR_AMT": 3324.18,
+            "SUMM_CONDO": 365,
+            "SUMM_TOTAL": 365,
+            "SUMM_CC": 18,
+            "SUMM_MINOR": 11,
+            "SUMM_MINOR_AMT": 2028632.75,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 3324.18
+            "SUMM_TOTAL_CLAIMS": 2028632.75
         }
     ],
     "builderPDOs": [
@@ -169,5 +169,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

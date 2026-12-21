@@ -1,26 +1,26 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Royal Premier Developments",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 145,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Royal Premier Developments",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "6821",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "8-611 Wonderland Road North",
             "TELEPHONE": "519-694-6520",
             "FAX": null,
             "WEBSITEURL": null,
             "EMAIL": "asifmsh@gmail.com",
-            "SUMM_FREEHOLD": 140,
-            "SUMM_CONDO": 5,
-            "SUMM_TOTAL": 145,
-            "SUMM_CC": 0,
+            "SUMM_FREEHOLD": 68,
+            "SUMM_CONDO": 21,
+            "SUMM_TOTAL": 89,
+            "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -30,28 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Timeless Homes Corp.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B43507",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "2425293 Ontario Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46591",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2425293 Ontario Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46591",
-            "MEMBERLICENCESTATUS": "Expired"
-        },
-        {
-            "MEMBERNAME": "1423197 Ontario Inc.",
-            "MEMBEROPERATINGNAME": "ROYAL PREMIER HOMES",
-            "MEMBERVBNUM": "B34483",
-            "MEMBERLICENCESTATUS": "Licensed"
-        },
-        {
-            "MEMBERNAME": "2749282 Ontario Inc.",
-            "MEMBEROPERATINGNAME": "2749282 Ontario Inc.",
-            "MEMBERVBNUM": "B60659",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "2749282 Ontario Inc.",
+            "MemberOperatingName": "2749282 Ontario Inc.",
+            "MemberVBNum": "B60659",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -322,59 +312,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Westmount Walk Garden Villas",
-            "Account Number": "B34483",
-            "Project Status": null,
+            "Condo_Project_Name": "TALBOT 21S BY RPD",
+            "Account_Number": "B60659",
+            "Project_Status": "In Progress",
             "Location": "LONDON",
-            "Address": "696 Commissioners Rd. W.",
-            "# of Units": 15,
-            "# of Terminations": null,
+            "Address": "3557 COLONEL TALBOT RD",
+            "#_of_Units": 21,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "Western Prestige Village",
-            "Account Number": "B46591",
-            "Project Status": null,
+            "Condo_Project_Name": "Western Prestige Village",
+            "Account_Number": "B46591",
+            "Project_Status": "Pending",
             "Location": "LONDON",
             "Address": "811 Sarnia Rd.",
-            "# of Units": 57,
-            "# of Terminations": null,
+            "#_of_Units": 57,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "767 WHARNCLIFFE",
-            "Account Number": "B34483",
-            "Project Status": "Completed",
-            "Location": "LONDON",
-            "Address": " 767 Wharncliffe Rd S ",
-            "# of Units": 8,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2006-01-18"
-        },
-        {
-            "Condo Project Name": "767 WHARNCLIFFE",
-            "Account Number": "B34483",
-            "Project Status": "Completed",
-            "Location": "LONDON",
-            "Address": " 767 Wharncliffe Rd S ",
-            "# of Units": 4,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2005-04-01"
-        },
-        {
-            "Condo Project Name": "TALBOT 21S BY RPD",
-            "Account Number": "B60659",
-            "Project Status": "In Progress",
-            "Location": "LONDON",
-            "Address": " 3557 COLONEL TALBOT RD ",
-            "# of Units": 21,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ]
 }

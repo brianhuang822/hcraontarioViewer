@@ -1,26 +1,26 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Huntington Property Group",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 9,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Huntington Property Group",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "50",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "1306 Wellington Street West",
             "TELEPHONE": "613/592-1818",
             "FAX": "613/592-7580",
             "WEBSITEURL": " ",
             "EMAIL": null,
             "SUMM_FREEHOLD": 5,
-            "SUMM_CONDO": 4,
-            "SUMM_TOTAL": 9,
-            "SUMM_CC": 0,
+            "SUMM_CONDO": 0,
+            "SUMM_TOTAL": 5,
+            "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -30,22 +30,25 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Orville Station Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B40426",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Orville Station Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B40426",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Highcroft Churchill Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47666",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Orville Station Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B38850",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Orville Station Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B38850",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Highcroft Churchill Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47666",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -184,26 +187,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Orville Station",
-            "Account Number": "B40426",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Orville Station",
+            "Account_Number": "B40426",
+            "Project_Status": "Completed",
             "Location": "STITTSVILLE",
             "Address": "20 - 46 Meach Prvt.",
-            "# of Units": 14,
-            "# of Terminations": null,
+            "#_of_Units": 14,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2014-03-04"
+            "Last_Status_Update": "2014-03-04 00:00:00"
         },
         {
-            "Condo Project Name": "Orville Station",
-            "Account Number": "B40426",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Orville Station",
+            "Account_Number": "B40426",
+            "Project_Status": "Completed",
             "Location": "STITTSVILLE",
             "Address": "50 - 60 Meach Prvt.",
-            "# of Units": 7,
-            "# of Terminations": null,
+            "#_of_Units": 7,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2013-07-19"
+            "Last_Status_Update": "2013-07-19 00:00:00"
         }
     ]
 }

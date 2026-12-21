@@ -1,17 +1,17 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Casa",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 4,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Casa",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "40",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "4025 Yonge Street",
             "TELEPHONE": "416-824-3929",
             "FAX": null,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Saman Motahari",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41031",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Saman Motahari",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41031",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Casa Unique Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B44030",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Casa Unique Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B44030",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B42544",
+            "Account_Number": "B42544",
             "Umbrella": "Tobyn Park Homes",
-            "Umbrella ID": "11757312",
-            "VB_NAME": "Walkers Green Residences Limited",
+            "Umbrella_ID": "11757312",
+            "VB_Name": "Walkers Green Residences Limited",
             "OPERATINGNAME": null,
             "CITY": "Burlington",
-            "HCRA_INITIALLICENSEDATE": "2013-02-26",
+            "HCRA_INITIALLICENSEDATE": "2013-02-26 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2024-01-09 20:05:11.000 +0000",
-            "Expiry Date": "2025-02-27",
+            "HCRA_LICENSERENEWEDON": "2026-03-16T18:34:41.000Z",
+            "Expiry_Date": "2027-02-27 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1831 Walker's Line",
             "TELEPHONE": "905-319-6250",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.tobynparkhomes.ca",
             "EMAIL": "ktarpos.walkersmews@gmail.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 82,
-            "SUMM_TOTAL": 82,
+            "SUMM_CONDO": 88,
+            "SUMM_TOTAL": 88,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -122,25 +122,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Park City",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Park City 2",
+            "Project_Status": "Completed",
             "Location": "BURLINGTON",
-            "Address": " 4030 Upper Middle Rd. ",
-            "# of Units": 213,
-            "# of Terminations": null,
+            "Address": "4040 Upper Middle Rd.",
+            "#_of_Units": 91,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2022-10-21 00:00:00"
         },
         {
-            "Condo Project Name": "Park City 2",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Park City",
+            "Project_Status": "Cancelled",
             "Location": "BURLINGTON",
-            "Address": " 4040 Upper Middle Rd. ",
-            "# of Units": 91,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-10-21"
+            "Address": "4030 Upper Middle Rd.",
+            "#_of_Units": 213,
+            "#_of_Terminations": 139,
+            "HCRA_CANCELLATIONREASON": "Zoning/Site Plan approvals not obtained",
+            "Last_Status_Update": "2020-11-29 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

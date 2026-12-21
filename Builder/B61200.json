@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B61200",
+            "Account_Number": "B61200",
             "Umbrella": "HIP Developments",
-            "Umbrella ID": "12538605",
-            "VB_NAME": "HIP New Dundee LP",
+            "Umbrella_ID": "12538605",
+            "VB_Name": "HIP New Dundee LP",
             "OPERATINGNAME": "HIP New Dundee LP",
             "CITY": "Waterloo",
-            "HCRA_INITIALLICENSEDATE": "2022-04-13",
+            "HCRA_INITIALLICENSEDATE": "2022-04-13 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-03-31 16:13:27.000 +0000",
-            "Expiry Date": "2024-04-14",
+            "HCRA_LICENSERENEWEDON": "2026-03-13T12:38:54.000Z",
+            "Expiry_Date": "2027-04-14 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "700 Rupert Street",
             "TELEPHONE": "519-886-8855",
@@ -18,12 +18,12 @@
             "WEBSITEURL": null,
             "EMAIL": "christine@hipdevelopments.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 48,
-            "SUMM_TOTAL": 48,
+            "SUMM_CONDO": 174,
+            "SUMM_TOTAL": 174,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -246,15 +246,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Flats on Rainbow Lake",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Flats on Rainbow Lake",
+            "Project_Status": "Completed",
             "Location": "KITCHENER",
-            "Address": " 525 New Dundee Road ",
-            "# of Units": 184,
-            "# of Terminations": null,
+            "Address": "525 New Dundee Road",
+            "#_of_Units": 184,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2024-04-10 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

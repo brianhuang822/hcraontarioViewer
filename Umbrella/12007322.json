@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Campanale Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 263,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Campanale Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "18365",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "1187 Bank Street",
             "TELEPHONE": "613-730-7000",
             "FAX": "613-730-3030",
             "WEBSITEURL": "www.campanale.com",
             "EMAIL": "tony@camapanale.com",
-            "SUMM_FREEHOLD": 263,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 263,
+            "SUMM_FREEHOLD": 183,
+            "SUMM_CONDO": 65,
+            "SUMM_TOTAL": 248,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,34 +30,39 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Campanale Brothers Construction Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41375",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Campanale Homes (Highbury Park 2) Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B35693",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Campanale Construction Ltd.",
-            "MEMBEROPERATINGNAME": "Campanale Homes",
-            "MEMBERVBNUM": "B21864",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Campanale Homes (Highbury Park) Ltd.",
+            "MemberOperatingName": "Highbury Park Terrace Homes",
+            "MemberVBNum": "B34557",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Campanale Homes (Highbury Park) Ltd.",
-            "MEMBEROPERATINGNAME": "Highbury Park Terrace Homes",
-            "MEMBERVBNUM": "B34557",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Campanale Construction Ltd.",
+            "MemberOperatingName": "Campanale Homes",
+            "MemberVBNum": "B21864",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Campanale Homes Grove Avenue Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B36661",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Campanale Brothers Construction Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41375",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Campanale Homes (Highbury Park 2) Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B35693",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Campanale Homes Grove Avenue Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B36661",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -306,26 +311,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Campanale Homes Grove Avenue",
-            "Account Number": "B36661",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Campanale Homes Grove Avenue",
+            "Account_Number": "B36661",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": "6 Grove Ave",
-            "# of Units": 21,
-            "# of Terminations": null,
+            "#_of_Units": 21,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2008-01-02"
+            "Last_Status_Update": "2008-01-02 00:00:00"
         },
         {
-            "Condo Project Name": "HIGHBURY PARK TERRACE HOMES PHASE 2",
-            "Account Number": "B35693",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "HIGHBURY PARK TERRACE HOMES PHASE 2",
+            "Account_Number": "B35693",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": "  Longfields Dr. ",
-            "# of Units": 36,
-            "# of Terminations": null,
+            "#_of_Units": 36,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2007-05-15"
+            "Last_Status_Update": "2007-05-15 00:00:00"
         }
     ]
 }

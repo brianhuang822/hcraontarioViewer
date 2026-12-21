@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B41739",
+            "Account_Number": "B41739",
             "Umbrella": "Esquire Homes",
-            "Umbrella ID": "12413499",
-            "VB_NAME": "Maddy Developments Inc.",
+            "Umbrella_ID": "12413499",
+            "VB_Name": "Maddy Developments Inc.",
             "OPERATINGNAME": null,
             "CITY": "Markham",
-            "HCRA_INITIALLICENSEDATE": "2011-12-14",
+            "HCRA_INITIALLICENSEDATE": "2011-12-14 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-08 17:54:03.000 +0000",
-            "Expiry Date": "2024-05-13",
+            "HCRA_LICENSERENEWEDON": "2026-04-07T16:02:05.000Z",
+            "Expiry_Date": "2027-05-13 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
-            "ADDRESS": "145 Royal Crest Court, Unit 21",
+            "ADDRESS": "145 Royal Crest Court",
             "TELEPHONE": "905-415-1880",
             "FAX": "905-415-1853",
             "WEBSITEURL": "www.esquirehomes.ca",
             "EMAIL": "michael@esquirehomes.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 8,
+            "SUMM_FREEHOLD": 84,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 8,
+            "SUMM_TOTAL": 84,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -204,15 +204,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Orchards of Frenchmans Bay",
-            "Project Status": null,
+            "Condo_Project_Name": "Orchards of Frenchmans Bay",
+            "Project_Status": "Pending",
             "Location": "PICKERING",
             "Address": "1290 Old Orchard Ave.",
-            "# of Units": 16,
-            "# of Terminations": null,
+            "#_of_Units": 16,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

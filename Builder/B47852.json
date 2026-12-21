@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47852",
+            "Account_Number": "B47852",
             "Umbrella": "Zancor Homes",
-            "Umbrella ID": "12366038",
-            "VB_NAME": "Zancor Oakville Ltd.",
+            "Umbrella_ID": "12366038",
+            "VB_Name": "Zancor Oakville Ltd.",
             "OPERATINGNAME": null,
             "CITY": "Concord",
-            "HCRA_INITIALLICENSEDATE": "2019-09-25",
+            "HCRA_INITIALLICENSEDATE": "2019-09-25 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-08-21 14:43:36.000 +0000",
-            "Expiry Date": "2024-09-26",
+            "HCRA_LICENSERENEWEDON": "2026-07-29T12:13:16.000Z",
+            "Expiry_Date": "2027-09-26 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "221 North Rivermede Road",
             "TELEPHONE": "905-738-7010",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "zancorhomes.com",
             "EMAIL": "info@zancorhomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 296,
-            "SUMM_TOTAL": 296,
+            "SUMM_CONDO": 336,
+            "SUMM_TOTAL": 336,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -285,15 +285,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Branch",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Branch",
+            "Project_Status": "Completed",
             "Location": "OAKVILLE",
-            "Address": " 2450 Old Bronte Rd. ",
-            "# of Units": 343,
-            "# of Terminations": null,
+            "Address": "2450 Old Bronte Rd.",
+            "#_of_Units": 343,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2024-06-17 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

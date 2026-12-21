@@ -1,16 +1,16 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Latch Developments",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": null,
-            "TOTALUNITS": null,
-            "CONDOCOUNT": null,
+            "UmbrellaName": "Latch Developments",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": null,
+            "TotalUnits": null,
+            "CondoCount": null,
             "TOTAL_CLAIMS": null,
             "ADDRESS": "2 Bloor Street West",
             "TELEPHONE": "416-323-6896",
@@ -30,18 +30,32 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "1989 Appleby Latch Limited Partnership",
-            "MEMBEROPERATINGNAME": "1989 Appleby Latch Limited Partnersip",
-            "MEMBERVBNUM": "B62776",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "1989 Appleby Latch Limited Partnership",
+            "MemberOperatingName": "1989 Appleby Latch Limited Partnersip",
+            "MemberVBNum": "B62776",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Latch Developments Ltd.",
-            "MEMBEROPERATINGNAME": "Latch Developments Ltd.",
-            "MEMBERVBNUM": "B62211",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Latch Developments Ltd.",
+            "MemberOperatingName": "Latch Developments Ltd.",
+            "MemberVBNum": "B62211",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [],
-    "umbrellaCondoProjects": []
+    "umbrellaCondoProjects": [
+        {
+            "Condo_Project_Name": "1989 Condominiums",
+            "Account_Number": "B62776",
+            "Project_Status": "Cancelled",
+            "Location": "BURLINGTON",
+            "Address": "1989 Appleby Line",
+            "#_of_Units": 462,
+            "#_of_Terminations": 61,
+            "HCRA_CANCELLATIONREASON": "Sales threshold not met",
+            "Last_Status_Update": "2025-12-01 00:00:00"
+        }
+    ]
 }

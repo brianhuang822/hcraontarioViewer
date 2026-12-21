@@ -1,17 +1,17 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Momentum Developments",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 1215,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 7500,
+            "UmbrellaName": "Momentum Developments",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "01215",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "15000.00",
             "ADDRESS": "55 Northfield Drive East",
             "TELEPHONE": "519-590-7384",
             "FAX": "1-866-401-9288",
@@ -21,43 +21,48 @@
             "SUMM_CONDO": 1215,
             "SUMM_TOTAL": 1215,
             "SUMM_CC": 0,
-            "SUMM_MINOR": 1,
-            "SUMM_MINOR_AMT": 7500,
+            "SUMM_MINOR": 2,
+            "SUMM_MINOR_AMT": 15000,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 7500
+            "SUMM_TOTAL_CLAIMS": 15000
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "114-120 Victoria Street South Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46890",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Pepbridge Development GP Inc.",
+            "MemberOperatingName": "Momentum Developments",
+            "MemberVBNum": "B38580",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Pepbridge Development GP Inc.",
-            "MEMBEROPERATINGNAME": "Momentum Developments",
-            "MEMBERVBNUM": "B38580",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Otis on the Parc - 51 David GP Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47612",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "20 Queen St. Limited Partnership",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B60342",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "20 Queen St. Limited Partnership",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B60342",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "24 Gaukel GP Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46781",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "114-120 Victoria Street South Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46890",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Otis on the Parc - 51 David GP Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47612",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "24 Gaukel GP Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46781",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -262,103 +267,103 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Q Condos",
-            "Account Number": "B60342",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Otis",
+            "Account_Number": "B47612",
+            "Project_Status": "Completed",
             "Location": "KITCHENER",
-            "Address": " 20 Queen St. North ",
-            "# of Units": 239,
-            "# of Terminations": null,
+            "Address": "51 David St.",
+            "#_of_Units": 32,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2023-03-14 00:00:00"
         },
         {
-            "Condo Project Name": "Otis",
-            "Account Number": "B47612",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Garment Street Condominiums",
+            "Account_Number": "B46890",
+            "Project_Status": "Completed",
             "Location": "KITCHENER",
-            "Address": " 51 David St. ",
-            "# of Units": 32,
-            "# of Terminations": null,
+            "Address": "108 Garment Street",
+            "#_of_Units": 319,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2023-03-14"
+            "Last_Status_Update": "2022-10-05 00:00:00"
         },
         {
-            "Condo Project Name": "Garment Street Condominiums",
-            "Account Number": "B46890",
-            "Project Status": "Completed",
-            "Location": "KITCHENER",
-            "Address": " 114-120 Victoria St. S. ",
-            "# of Units": 319,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-10-05"
-        },
-        {
-            "Condo Project Name": "Charlie West",
-            "Account Number": "B46781",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Charlie West",
+            "Account_Number": "B46781",
+            "Project_Status": "Completed",
             "Location": "KITCHENER",
             "Address": " 60 Charles St. W. ",
-            "# of Units": 305,
-            "# of Terminations": null,
+            "#_of_Units": 305,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-12-29"
+            "Last_Status_Update": "2021-12-29 00:00:00"
         },
         {
-            "Condo Project Name": "One Hundred",
-            "Account Number": "B38580",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "One Hundred",
+            "Account_Number": "B38580",
+            "Project_Status": "Completed",
             "Location": "KITCHENER",
             "Address": " 104 Garment St. ",
-            "# of Units": 179,
-            "# of Terminations": null,
+            "#_of_Units": 179,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-08-10"
+            "Last_Status_Update": "2021-08-10 00:00:00"
         },
         {
-            "Condo Project Name": "One Hundred",
-            "Account Number": "B38580",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "One Hundred",
+            "Account_Number": "B38580",
+            "Project_Status": "Completed",
             "Location": "KITCHENER",
             "Address": " 100 Garment Street ",
-            "# of Units": 171,
-            "# of Terminations": null,
+            "#_of_Units": 171,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-04-26"
+            "Last_Status_Update": "2019-04-26 00:00:00"
         },
         {
-            "Condo Project Name": "1 Victoria",
-            "Account Number": "B38580",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "1 Victoria",
+            "Account_Number": "B38580",
+            "Project_Status": "Completed",
             "Location": "KITCHENER",
             "Address": "1 Victoria St. South",
-            "# of Units": 212,
-            "# of Terminations": null,
+            "#_of_Units": 212,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-05-16"
+            "Last_Status_Update": "2016-05-16 00:00:00"
         },
         {
-            "Condo Project Name": "Red Condominium",
-            "Account Number": "B38580",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Red Condominium",
+            "Account_Number": "B38580",
+            "Project_Status": "Completed",
             "Location": "WATERLOO",
             "Address": "188 King St. S.",
-            "# of Units": 63,
-            "# of Terminations": null,
+            "#_of_Units": 63,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2013-10-10"
+            "Last_Status_Update": "2013-10-10 00:00:00"
         },
         {
-            "Condo Project Name": "The 42",
-            "Account Number": "B38580",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The 42",
+            "Account_Number": "B38580",
+            "Project_Status": "Completed",
             "Location": "WATERLOO",
             "Address": "42 Bridgeport Rd. E.",
-            "# of Units": 55,
-            "# of Terminations": null,
+            "#_of_Units": 55,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2011-07-04"
+            "Last_Status_Update": "2011-07-04 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Q Condos",
+            "Account_Number": "B60342",
+            "Project_Status": "In Progress",
+            "Location": "KITCHENER",
+            "Address": "20 Queen St. North",
+            "#_of_Units": 239,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

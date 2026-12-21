@@ -1,69 +1,75 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Pine Valley",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 97,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Pine Valley",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "9597",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "3632.97",
             "ADDRESS": "2444 Haines Road",
             "TELEPHONE": "905-277-5050",
             "FAX": "905-270-0256",
             "WEBSITEURL": "https://www.pinevalleyestatesltd.com",
             "EMAIL": "mpiazza@pinevalleyestatesltd.com",
             "SUMM_FREEHOLD": 95,
-            "SUMM_CONDO": 2,
-            "SUMM_TOTAL": 97,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_CONDO": 97,
+            "SUMM_TOTAL": 192,
+            "SUMM_CC": 1,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 3632.97,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 3632.97
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Pine Valley Kleinburg Homes Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B60740",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Pine Valley Beaverton Homes Ltd.",
+            "MemberOperatingName": "Pine Valley Beaverton Homes Ltd.",
+            "MemberVBNum": "B61111",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": "NOTICE OF PROPOSAL TO MAKE A COMPLIANCE ORDER ISSUED"
         },
         {
-            "MEMBERNAME": "Pine Valley Developments Corporation",
-            "MEMBEROPERATINGNAME": "Pinevalley Estates",
-            "MEMBERVBNUM": "B33632",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Pine Valley Kleinburg Homes Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B60740",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Pine Valley Beaverton Homes Ltd.",
-            "MEMBEROPERATINGNAME": "Pine Valley Beaverton Homes Ltd.",
-            "MEMBERVBNUM": "B61111",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Pine Valley Estates Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B44571",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Pine Valley Homes Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47394",
-            "MEMBERLICENCESTATUS": "Refused"
+            "MemberName": "Pine Valley Homes Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47394",
+            "MemberLicenceStatus": "Refused",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Pine Valley Estates Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B44571",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Pine Valley Homes Corp.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B28256",
+            "MemberLicenceStatus": "Refused",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Pine Valley Homes Corp.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B28256",
-            "MEMBERLICENCESTATUS": "Refused"
+            "MemberName": "Pine Valley Developments Corporation",
+            "MemberOperatingName": "Pinevalley Estates",
+            "MemberVBNum": "B33632",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -224,15 +230,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Urban Green",
-            "Account Number": "B60740",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Urban Green",
+            "Account_Number": "B60740",
+            "Project_Status": "In Progress",
             "Location": "VAUGHAN",
-            "Address": " 6061&6079 Rutherford Rd. ",
-            "# of Units": 111,
-            "# of Terminations": null,
+            "Address": "6061&6079 Rutherford Rd.",
+            "#_of_Units": 111,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Avenue",
+            "Account_Number": "B44571",
+            "Project_Status": "Pending",
+            "Location": "WASAGA BEACH",
+            "Address": "61 Ansley Road",
+            "#_of_Units": 50,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

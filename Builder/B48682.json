@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48682",
+            "Account_Number": "B48682",
             "Umbrella": "Starward Homes",
-            "Umbrella ID": "11343",
-            "VB_NAME": "River Mill 4 Limited Partnership",
+            "Umbrella_ID": "11343",
+            "VB_Name": "River Mill 4 Limited Partnership",
             "OPERATINGNAME": null,
             "CITY": "Hamilton",
-            "HCRA_INITIALLICENSEDATE": "2020-12-03",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-10-18 15:32:06.000 +0000",
-            "Expiry Date": "2024-12-04",
+            "HCRA_INITIALLICENSEDATE": "2020-12-03 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2024-12-04T06:00:15.000Z",
+            "Expiry_Date": "2024-12-04 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "2000 Garth Street",
             "TELEPHONE": "905-667-8800",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "heather@starwardhomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 62,
-            "SUMM_TOTAL": 62,
+            "SUMM_CONDO": 63,
+            "SUMM_TOTAL": 63,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -311,15 +311,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "River Mill 4 Partnership",
-            "Project Status": null,
+            "Condo_Project_Name": "River Mill 4 Partnership",
+            "Project_Status": "Pending",
             "Location": "CAMBRIDGE",
-            "Address": " 270, 280, And 290 Equestrian Way ",
-            "# of Units": 63,
-            "# of Terminations": null,
+            "Address": "270, 280, And 290 Equestrian Way",
+            "#_of_Units": 63,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

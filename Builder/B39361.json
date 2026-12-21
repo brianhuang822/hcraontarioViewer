@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B39361",
+            "Account_Number": "B39361",
             "Umbrella": "Stone Forest Homes",
-            "Umbrella ID": "12518891",
-            "VB_NAME": "Spruce Crossing Developments Inc.",
+            "Umbrella_ID": "12518891",
+            "VB_Name": "Spruce Crossing Developments Inc.",
             "OPERATINGNAME": null,
             "CITY": "London",
-            "HCRA_INITIALLICENSEDATE": "2009-03-27",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2009-03-27 18:42:40.000 +0000",
-            "Expiry Date": "2021-03-28",
-            "RENL_IN_PROCESS_FLAG": "Y",
+            "HCRA_INITIALLICENSEDATE": "2009-03-27 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2023-09-28T04:00:00.000Z",
+            "Expiry_Date": "2023-03-28 00:00:00",
+            "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "P.O. Box 22052 Wilton",
             "TELEPHONE": "519-615-1167",
             "FAX": null,
             "WEBSITEURL": "www.sprucecrossing.ca",
             "EMAIL": "jjmathewsctx@outlook.com",
             "ACCOUNTNUMBER": "B39361",
-            "Total Outstanding Amount": 463812.18,
-            "TAB": 316424.72,
-            "BREACH": 147387.46,
-            "SUMM_FREEHOLD": 14,
-            "SUMM_CONDO": 1,
-            "SUMM_TOTAL": 15,
+            "Total_Outstanding_Amount": 0,
+            "TAB": 0,
+            "BREACH": 0,
+            "SUMM_FREEHOLD": 8,
+            "SUMM_CONDO": 0,
+            "SUMM_TOTAL": 8,
             "SUMM_CC": 9,
-            "SUMM_MINOR": 3,
-            "SUMM_MINOR_AMT": 180025.45,
+            "SUMM_MINOR": 5,
+            "SUMM_MINOR_AMT": 221432.21,
             "SUMM_MAJOR": 1,
-            "SUMM_MAJOR_AMT": 2583,
-            "SUMM_TOTAL_CLAIMS": 182608.45
+            "SUMM_MAJOR_AMT": 101615.61,
+            "SUMM_TOTAL_CLAIMS": 323047.82
         }
     ],
     "builderPDOs": [
@@ -96,55 +96,56 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Oakridge Common",
-            "Project Status": null,
-            "Location": "LONDON",
-            "Address": "495 Oakridge Dr.",
-            "# of Units": 7,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "The Coves",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Coves",
+            "Project_Status": "Completed",
             "Location": "LONDON",
             "Address": "57-67 Orchard Street",
-            "# of Units": 6,
-            "# of Terminations": null,
+            "#_of_Units": 6,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2011-05-18"
+            "Last_Status_Update": "2011-05-18 00:00:00"
         },
         {
-            "Condo Project Name": "The Coves",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Coves",
+            "Project_Status": "Completed",
             "Location": "LONDON",
             "Address": "65 Orchard St.",
-            "# of Units": 6,
-            "# of Terminations": null,
+            "#_of_Units": 6,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2010-10-18"
+            "Last_Status_Update": "2010-10-18 00:00:00"
         },
         {
-            "Condo Project Name": "Oakwood Links",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Oakwood Links",
+            "Project_Status": "Completed",
             "Location": "GRAND BEND",
-            "Address": " 30 Oakwood Links Ln. ",
-            "# of Units": 11,
-            "# of Terminations": null,
+            "Address": "30 Oakwood Links Ln.",
+            "#_of_Units": 11,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2008-03-20"
+            "Last_Status_Update": "2008-03-20 00:00:00"
         },
         {
-            "Condo Project Name": "Oakwood Links",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Oakwood Links",
+            "Project_Status": "Completed",
             "Location": "GRAND BEND",
-            "Address": " 70781 Bluewater Highway ",
-            "# of Units": 17,
-            "# of Terminations": null,
+            "Address": "70781 Bluewater Highway",
+            "#_of_Units": 17,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2007-08-15"
+            "Last_Status_Update": "2007-08-15 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Oakridge Common",
+            "Project_Status": "Pending",
+            "Location": "LONDON",
+            "Address": "495 Oakridge Dr.",
+            "#_of_Units": 7,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

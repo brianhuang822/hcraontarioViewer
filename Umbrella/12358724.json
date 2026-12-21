@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Andre Maalouf",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 11,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Andre Maalouf",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "100",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "34 Owen Boulevard",
             "TELEPHONE": "416-805-8373",
             "FAX": "416-512-1013",
             "WEBSITEURL": null,
             "EMAIL": null,
-            "SUMM_FREEHOLD": 11,
+            "SUMM_FREEHOLD": 10,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 11,
+            "SUMM_TOTAL": 10,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "741455 Ontario Limited",
-            "MEMBEROPERATINGNAME": "Andrew Custom Homes",
-            "MEMBERVBNUM": "B21582",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "741455 Ontario Limited",
+            "MemberOperatingName": "Andrew Custom Homes",
+            "MemberVBNum": "B21582",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Andrew Custom Homes Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B26569",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Andrew Custom Homes Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B26569",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [

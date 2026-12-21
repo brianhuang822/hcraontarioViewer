@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Capital Developments",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 358,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Capital Developments",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "0718",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "1202-45 St. Clair Avenue West",
             "TELEPHONE": "416-637-9309",
             "FAX": null,
             "WEBSITEURL": "https://www.capitaldevelopments.com",
             "EMAIL": "Andrew@capitaldevelopments.com",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 358,
-            "SUMM_TOTAL": 358,
+            "SUMM_CONDO": 718,
+            "SUMM_TOTAL": 718,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,22 +30,32 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "31F Development Limited Partnership, by its general partner, 31F Development GP Corporation",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B61728",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "88 Isabella Development Limited Partnership by its general partner, 88 Isabella GP Corporation",
+            "MemberOperatingName": "88 Isabella Development Limited Partnership by its general partner, 88 Isabella GP Corporation",
+            "MemberVBNum": "B62839",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "15-21 Holmes Development Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47449",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "C&P Development Limited Partnership by its general partner, C&P Development GP Corporation",
+            "MemberOperatingName": "C&P Development Limited Partnership by its general partner, C&P Development GP Corporation",
+            "MemberVBNum": "B61705",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "C&P Development Limited Partnership by its general partner, C&P Development GP Corporation",
-            "MEMBEROPERATINGNAME": "C&P Development Limited Partnership by its general partner, C&P Development GP Corporation",
-            "MEMBERVBNUM": "B61705",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "31F Development Limited Partnership, by its general partner, 31F Development GP Corporation",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B61728",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "15-21 Holmes Development Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47449",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -96,37 +106,37 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Park Road",
-            "Account Number": "B61705",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Olive Residences",
+            "Account_Number": "B61728",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 717 Church street ",
-            "# of Units": 302,
-            "# of Terminations": null,
+            "Address": "36 Olive Avenue",
+            "#_of_Units": 378,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2025-12-15 00:00:00"
         },
         {
-            "Condo Project Name": "Azura Condominiums",
-            "Account Number": "B47449",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Azura Condominiums",
+            "Account_Number": "B47449",
+            "Project_Status": "Completed",
             "Location": "NORTH YORK",
-            "Address": " 15 Holmes Ave. ",
-            "# of Units": 358,
-            "# of Terminations": null,
+            "Address": "15 Holmes Ave.",
+            "#_of_Units": 358,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-08-09"
+            "Last_Status_Update": "2022-08-09 00:00:00"
         },
         {
-            "Condo Project Name": "Olive Residences",
-            "Account Number": "B61728",
-            "Project Status": "In Progress",
-            "Location": "NORTH YORK",
-            "Address": " 32,36,38 Olive Avenue ",
-            "# of Units": 350,
-            "# of Terminations": null,
+            "Condo_Project_Name": "Park Road",
+            "Account_Number": "B61705",
+            "Project_Status": "In Progress",
+            "Location": "TORONTO",
+            "Address": "717 Church street",
+            "#_of_Units": 302,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ]
 }

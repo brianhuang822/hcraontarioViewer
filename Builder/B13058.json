@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B13058",
+            "Account_Number": "B13058",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "H. Bye Construction Limited",
+            "Umbrella_ID": null,
+            "VB_Name": "H. Bye Construction Limited",
             "OPERATINGNAME": "H. Bye Construction Limited",
             "CITY": "Mount Forest",
-            "HCRA_INITIALLICENSEDATE": "1977-05-05",
+            "HCRA_INITIALLICENSEDATE": "1977-05-05 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-06 17:47:33.000 +0000",
-            "Expiry Date": "2024-05-06",
+            "HCRA_LICENSERENEWEDON": "2026-03-10T22:20:27.000Z",
+            "Expiry_Date": "2027-05-06 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "395 Church Street North",
             "TELEPHONE": "519-323-1520",
             "FAX": "519-323-4993",
             "WEBSITEURL": "www.hbyeconstruction.com",
-            "EMAIL": "admin@hbyeconstruction.com",
+            "EMAIL": "cbye@hbyeconstruction.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 14,
-            "SUMM_CONDO": 6,
-            "SUMM_TOTAL": 20,
+            "SUMM_FREEHOLD": 17,
+            "SUMM_CONDO": 1,
+            "SUMM_TOTAL": 18,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -93,25 +93,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Curve Rock Developments",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Curve Rock Developments",
+            "Project_Status": "Completed",
             "Location": "MOUNT FOREST",
             "Address": "401 Birmingham St.",
-            "# of Units": 6,
-            "# of Terminations": null,
+            "#_of_Units": 6,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2014-07-04"
+            "Last_Status_Update": "2014-07-04 00:00:00"
         },
         {
-            "Condo Project Name": "CURVE ROCK DEVELOPMENTS",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "CURVE ROCK DEVELOPMENTS",
+            "Project_Status": "Completed",
             "Location": "MOUNT FOREST",
-            "Address": " 401 Birmingham St. ",
-            "# of Units": 10,
-            "# of Terminations": null,
+            "Address": "401 Birmingham St.",
+            "#_of_Units": 10,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2006-08-10"
+            "Last_Status_Update": "2006-08-10 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

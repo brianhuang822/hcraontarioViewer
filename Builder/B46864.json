@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46864",
+            "Account_Number": "B46864",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Westchester Homes Ltd.",
+            "Umbrella_ID": null,
+            "VB_Name": "Westchester Homes Ltd.",
             "OPERATINGNAME": null,
             "CITY": "London",
-            "HCRA_INITIALLICENSEDATE": "2018-06-20",
+            "HCRA_INITIALLICENSEDATE": "2018-06-20 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-13 14:34:20.000 +0000",
-            "Expiry Date": "2024-06-21",
+            "HCRA_LICENSERENEWEDON": "2026-08-18T20:38:21.000Z",
+            "Expiry_Date": "2027-06-21 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "PO Box 22084",
             "TELEPHONE": "519-694-7452",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "http://westchesterhomesltd.com",
             "EMAIL": "info@westchesterhomesltd.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 2,
@@ -79,15 +79,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Westchester Arbours",
-            "Project Status": null,
+            "Condo_Project_Name": "Westchester Arbours",
+            "Project_Status": "Pending",
             "Location": "LONDON",
             "Address": "348 Sunningdale Rd.E.",
-            "# of Units": 17,
-            "# of Terminations": null,
+            "#_of_Units": 17,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

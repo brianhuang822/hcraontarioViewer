@@ -1,26 +1,26 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Kingsley Development Group",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 24,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Kingsley Development Group",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "015",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "2085 Shirley Drive",
             "TELEPHONE": "519-745-6417",
             "FAX": "519-576-0739",
             "WEBSITEURL": null,
             "EMAIL": "gcrozier@kingsleyca.com",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 24,
-            "SUMM_TOTAL": 24,
-            "SUMM_CC": 1,
+            "SUMM_CONDO": 15,
+            "SUMM_TOTAL": 15,
+            "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -30,22 +30,25 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Parry Sound Harbourview Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B40617",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "359 King Ontario Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B39198",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "359 King Ontario Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B39198",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Parry Sound Harbourview Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B40617",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Jameshill Developments Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B37990",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Jameshill Developments Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B37990",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -250,15 +253,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "The Westmount Grand",
-            "Account Number": "B37990",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Westmount Grand",
+            "Account_Number": "B37990",
+            "Project_Status": "Completed",
             "Location": "WATERLOO",
             "Address": "223 Erb Street West",
-            "# of Units": 77,
-            "# of Terminations": null,
+            "#_of_Units": 77,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2012-07-09"
+            "Last_Status_Update": "2012-07-09 00:00:00"
         }
     ]
 }

@@ -1,17 +1,17 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Light House Development Group",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 0,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 767194.5,
+            "UmbrellaName": "Light House Development Group",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "00",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "353319.77",
             "ADDRESS": "80 Carlauren Rd., Ste. 23",
             "TELEPHONE": "647-669-3978",
             "FAX": "647-669-3978",
@@ -21,31 +21,34 @@
             "SUMM_CONDO": 0,
             "SUMM_TOTAL": 0,
             "SUMM_CC": 0,
-            "SUMM_MINOR": 25,
-            "SUMM_MINOR_AMT": 767194.5,
+            "SUMM_MINOR": 2,
+            "SUMM_MINOR_AMT": 353319.77,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 767194.5
+            "SUMM_TOTAL_CLAIMS": 353319.77
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "11 Christie Street Inc.",
-            "MEMBEROPERATINGNAME": "11 Christie Street",
-            "MEMBERVBNUM": "B39125",
-            "MEMBERLICENCESTATUS": "Refused"
+            "MemberName": "Westport Beach Development Corporation",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B37905",
+            "MemberLicenceStatus": "Refused",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Westport Beach Development Corporation",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B37905",
-            "MEMBERLICENCESTATUS": "Refused"
+            "MemberName": "11 Christie Street Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B35151",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "11 Christie Street Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B35151",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "11 Christie Street Inc.",
+            "MemberOperatingName": "11 Christie Street",
+            "MemberVBNum": "B39125",
+            "MemberLicenceStatus": "Refused",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -140,26 +143,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Aquaview",
-            "Account Number": "B37905",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Aquaview",
+            "Account_Number": "B37905",
+            "Project_Status": "Completed",
             "Location": "ETOBICOKE",
             "Address": "3865 Lake Shore Blvd. W.",
-            "# of Units": 185,
-            "# of Terminations": null,
+            "#_of_Units": 185,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2012-04-05"
+            "Last_Status_Update": "2012-04-05 00:00:00"
         },
         {
-            "Condo Project Name": "11 Christie",
-            "Account Number": "B39125",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "11 Christie",
+            "Account_Number": "B39125",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "11 Christie St",
-            "# of Units": 61,
-            "# of Terminations": null,
+            "#_of_Units": 61,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2010-11-01"
+            "Last_Status_Update": "2010-11-01 00:00:00"
         }
     ]
 }

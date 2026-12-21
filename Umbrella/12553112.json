@@ -1,26 +1,26 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Biddington Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 100,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Biddington Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "2552",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "1962 Yonge Street",
             "TELEPHONE": "416-924-2244",
             "FAX": null,
             "WEBSITEURL": " ",
             "EMAIL": "ccerullo@biddington.com",
-            "SUMM_FREEHOLD": 52,
-            "SUMM_CONDO": 48,
-            "SUMM_TOTAL": 100,
-            "SUMM_CC": 0,
+            "SUMM_FREEHOLD": 25,
+            "SUMM_CONDO": 52,
+            "SUMM_TOTAL": 77,
+            "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Biddington Homes Lakeshore Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48748",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Biddington Homes Oakville Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B42230",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Biddington Homes Oakville Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B42230",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Biddington Homes Lakeshore Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48748",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -200,26 +202,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Block 55",
-            "Account Number": "B42230",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Harbour Place",
+            "Account_Number": "B48748",
+            "Project_Status": "Completed",
             "Location": "OAKVILLE",
-            "Address": " 2199/2205 Lillykin St. ",
-            "# of Units": 36,
-            "# of Terminations": null,
+            "Address": "95 Brookfield Rd.",
+            "#_of_Units": 22,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-05-29"
+            "Last_Status_Update": "2024-05-30 00:00:00"
         },
         {
-            "Condo Project Name": "Harbour Place",
-            "Account Number": "B48748",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Block 55",
+            "Account_Number": "B42230",
+            "Project_Status": "Completed",
             "Location": "OAKVILLE",
-            "Address": " 95 Brookfield Rd. ",
-            "# of Units": 22,
-            "# of Terminations": null,
+            "Address": " 2199/2205 Lillykin St. ",
+            "#_of_Units": 36,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2020-05-29 00:00:00"
         }
     ]
 }

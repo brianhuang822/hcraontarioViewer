@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46588",
+            "Account_Number": "B46588",
             "Umbrella": "Primont",
-            "Umbrella ID": "3631",
-            "VB_NAME": "Primont Homes (Bayview) Inc.",
+            "Umbrella_ID": "3631",
+            "VB_Name": "Primont Homes (Bayview) Inc.",
             "OPERATINGNAME": null,
             "CITY": "Richmond Hill",
-            "HCRA_INITIALLICENSEDATE": "2017-10-23",
+            "HCRA_INITIALLICENSEDATE": "2017-10-23 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-08-30 16:24:20.000 +0000",
-            "Expiry Date": "2024-10-24",
+            "HCRA_LICENSERENEWEDON": "2026-08-27T13:05:04.000Z",
+            "Expiry_Date": "2027-10-24 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "9130 Leslie Street",
             "TELEPHONE": "905-770-7002",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.primonthomes.com",
             "EMAIL": "peter@primont.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 61,
+            "SUMM_FREEHOLD": 150,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 61,
+            "SUMM_TOTAL": 150,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -559,15 +559,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Observatory North",
-            "Project Status": null,
+            "Condo_Project_Name": "Observatory North",
+            "Project_Status": "Pending",
             "Location": "YORK",
             "Address": "Bayview Ave. & 19th Ave,",
-            "# of Units": 171,
-            "# of Terminations": null,
+            "#_of_Units": 171,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B42335",
+            "Account_Number": "B42335",
             "Umbrella": "Rembrandt Homes",
-            "Umbrella ID": "8875",
-            "VB_NAME": "Rembrandt Developments (Woodstock) Inc.",
+            "Umbrella_ID": "8875",
+            "VB_Name": "Rembrandt Developments (Woodstock) Inc.",
             "OPERATINGNAME": null,
             "CITY": "London",
-            "HCRA_INITIALLICENSEDATE": "2013-02-22",
+            "HCRA_INITIALLICENSEDATE": "2013-02-22 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-17 03:59:35.000 +0000",
-            "Expiry Date": "2024-04-01",
+            "HCRA_LICENSERENEWEDON": "2026-09-29T17:29:25.000Z",
+            "Expiry_Date": "2027-04-01 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1560 North Routledge Park",
             "TELEPHONE": "519-657-1200",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.rembrandthomes.ca",
             "EMAIL": "rembrandt@rembrandthomes.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 11,
-            "SUMM_CONDO": 23,
-            "SUMM_TOTAL": 34,
+            "SUMM_CONDO": 2,
+            "SUMM_TOTAL": 13,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -242,25 +242,36 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Rembrandt Estates",
-            "Project Status": null,
-            "Location": "WOODSTOCK",
-            "Address": "273 Riddell St.",
-            "# of Units": 11,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Beacon's Way",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Beacon's Way",
+            "Project_Status": "Completed",
             "Location": "WOODSTOCK",
             "Address": "176 Ferguson Dr.",
-            "# of Units": 26,
-            "# of Terminations": null,
+            "#_of_Units": 26,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2013-11-28"
+            "Last_Status_Update": "2013-11-28 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "The Nest 2 by Rembrandt Homes",
+            "Project_Status": "In Progress",
+            "Location": "LONDON",
+            "Address": "1224 Blackwell Blvd.",
+            "#_of_Units": 30,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Rembrandt Estates",
+            "Project_Status": "Pending",
+            "Location": "WOODSTOCK",
+            "Address": "273 Riddell St.",
+            "#_of_Units": 11,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

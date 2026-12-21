@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B40992",
+            "Account_Number": "B40992",
             "Umbrella": "Fabbian Fine Homes",
-            "Umbrella ID": "12458958",
-            "VB_NAME": "Gemini Homes Inc.",
+            "Umbrella_ID": "12458958",
+            "VB_Name": "Gemini Homes Inc.",
             "OPERATINGNAME": null,
             "CITY": "Guelph",
-            "HCRA_INITIALLICENSEDATE": "2010-12-20",
+            "HCRA_INITIALLICENSEDATE": "2010-12-20 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-03-02 00:51:50.000 +0000",
-            "Expiry Date": "2023-12-21",
-            "RENL_IN_PROCESS_FLAG": "Y",
+            "HCRA_LICENSERENEWEDON": "2026-11-13T21:20:19.000Z",
+            "Expiry_Date": "2027-12-21 00:00:00",
+            "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "275 Hanlon Creek Boulevard",
             "TELEPHONE": "519-824-0789",
             "FAX": "519-824-4189",
             "WEBSITEURL": "www.geminihomes.ca",
-            "EMAIL": "jason@geminihomes.ca",
-            "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
-            "TAB": null,
-            "BREACH": null,
-            "SUMM_FREEHOLD": 211,
+            "EMAIL": "info@geminihomes.ca",
+            "ACCOUNTNUMBER": "B40992",
+            "Total_Outstanding_Amount": 0,
+            "TAB": 0,
+            "BREACH": 0,
+            "SUMM_FREEHOLD": 204,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 211,
+            "SUMM_TOTAL": 204,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -84,25 +84,46 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Biltmore Factory Towns",
-            "Project Status": null,
+            "Condo_Project_Name": "Prima Towns",
+            "Project_Status": "Pending",
             "Location": "GUELPH",
-            "Address": "143-171 Morris St.",
-            "# of Units": 14,
-            "# of Terminations": null,
+            "Address": "108 Cassino Avenue",
+            "#_of_Units": 23,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "Biltmore Factory Towns",
-            "Project Status": null,
+            "Condo_Project_Name": "Biltmore Factory Towns",
+            "Project_Status": "Pending",
+            "Location": "GUELPH",
+            "Address": "143-171 Morris St.",
+            "#_of_Units": 14,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Biltmore Factory Towns",
+            "Project_Status": "Pending",
             "Location": "GUELPH",
             "Address": "175-185 Morris St.",
-            "# of Units": 6,
-            "# of Terminations": null,
+            "#_of_Units": 6,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Prima Towns",
+            "Project_Status": "Pending",
+            "Location": "GUELPH",
+            "Address": "108 Cassino Avenue",
+            "#_of_Units": 32,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,51 +1,54 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "EllisDon",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 0,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 8098.37,
+            "UmbrellaName": "EllisDon",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 12,
+            "TotalUnits": "02345",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "9186.80",
             "ADDRESS": "1004 Middlegate Road",
             "TELEPHONE": "519-455-6770",
             "FAX": "519-455-2944",
             "WEBSITEURL": "www.ellisdon.com",
             "EMAIL": "dlauzon@ellisdon.com",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 5,
-            "SUMM_MINOR_AMT": 8098.37,
+            "SUMM_CONDO": 2345,
+            "SUMM_TOTAL": 2345,
+            "SUMM_CC": 12,
+            "SUMM_MINOR": 6,
+            "SUMM_MINOR_AMT": 9186.8,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 8098.37
+            "SUMM_TOTAL_CLAIMS": 9186.8
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Fieldway Road Developments Inc.",
-            "MEMBEROPERATINGNAME": "Fieldway Road Developments Inc.",
-            "MEMBERVBNUM": "B61889",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "EllisDon Residential Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B38330",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "EllisDon Residential Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B38330",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Fieldway Road Developments Inc.",
+            "MemberOperatingName": "Fieldway Road Developments Inc.",
+            "MemberVBNum": "B61889",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Ellis-Don Residential Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B27060",
-            "MEMBERLICENCESTATUS": "Refused"
+            "MemberName": "Ellis-Don Residential Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B27060",
+            "MemberLicenceStatus": "Refused",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -94,17 +97,5 @@
             "OBC_WARRANTED_DEFECTS": 0
         }
     ],
-    "umbrellaCondoProjects": [
-        {
-            "Condo Project Name": "Arcadia District (Tower C)",
-            "Account Number": "B61889",
-            "Project Status": "In Progress",
-            "Location": "TORONTO",
-            "Address": " 56 Fieldway Road ",
-            "# of Units": 405,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        }
-    ]
+    "umbrellaCondoProjects": []
 }

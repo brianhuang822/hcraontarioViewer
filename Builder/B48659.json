@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48659",
+            "Account_Number": "B48659",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Kremastos Construction Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Kremastos Construction Inc.",
             "OPERATINGNAME": null,
             "CITY": "London",
-            "HCRA_INITIALLICENSEDATE": "2020-12-01",
+            "HCRA_INITIALLICENSEDATE": "2020-12-01 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-10-13 02:31:35.000 +0000",
-            "Expiry Date": "2024-12-02",
+            "HCRA_LICENSERENEWEDON": "2026-10-26T13:56:29.000Z",
+            "Expiry_Date": "2027-12-02 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "19 Josselyn Drive",
             "TELEPHONE": "519-671-4925",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "haithem.shiban@gmail.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 3,
+            "SUMM_FREEHOLD": 5,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 3,
+            "SUMM_TOTAL": 5,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -91,6 +91,18 @@
             "MEMBERLICENCESTATUS": null
         }
     ],
-    "builderCondoProjects": [],
-    "builderConditions": []
+    "builderCondoProjects": [
+        {
+            "Condo_Project_Name": "Wonderland Crossing",
+            "Project_Status": "In Progress",
+            "Location": "LONDON",
+            "Address": "4210 Calhoun Way",
+            "#_of_Units": 4,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        }
+    ],
+    "builderConditions": [],
+    "builderNOPs": []
 }

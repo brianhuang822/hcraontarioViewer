@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B61061",
+            "Account_Number": "B61061",
             "Umbrella": "Highmark Homes",
-            "Umbrella ID": "12366051",
-            "VB_NAME": "Highmark (Pickering) Inc.",
+            "Umbrella_ID": "12366051",
+            "VB_Name": "Highmark (Pickering) Inc.",
             "OPERATINGNAME": "Highmark (Pickering) Inc.",
             "CITY": "Concord",
-            "HCRA_INITIALLICENSEDATE": "2022-04-27",
+            "HCRA_INITIALLICENSEDATE": "2022-04-27 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-11 18:14:50.000 +0000",
-            "Expiry Date": "2024-04-28",
+            "HCRA_LICENSERENEWEDON": "2026-07-06T19:34:32.000Z",
+            "Expiry_Date": "2027-04-28 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "9000 Keele Street",
             "TELEPHONE": "905-760-2631",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "http://www.highmarkhomes.ca",
             "EMAIL": "joseph@highmarkhomes.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -146,15 +146,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Highmark",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Highmark",
+            "Project_Status": "Cancelled",
             "Location": "PICKERING",
-            "Address": " 1640 Kingston Road ",
-            "# of Units": 346,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Address": "1640 Kingston Road",
+            "#_of_Units": 346,
+            "#_of_Terminations": 61,
+            "HCRA_CANCELLATIONREASON": "Vendor unable to obtain satisfactory financing;Sales threshold not met",
+            "Last_Status_Update": "2025-06-11 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

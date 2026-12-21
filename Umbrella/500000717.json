@@ -1,17 +1,17 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "South Park Design Build",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 1,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "South Park Design Build",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": null,
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "260 Geary Avenue",
             "TELEPHONE": "647-274-3186",
             "FAX": null,
@@ -20,7 +20,7 @@
             "SUMM_FREEHOLD": 1,
             "SUMM_CONDO": 0,
             "SUMM_TOTAL": 1,
-            "SUMM_CC": 0,
+            "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -30,10 +30,11 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "South Park Project Management Inc.",
-            "MEMBEROPERATINGNAME": "South Park Project Management Inc.",
-            "MEMBERVBNUM": "B60585",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "South Park Project Management Inc.",
+            "MemberOperatingName": "South Park Project Management Inc.",
+            "MemberVBNum": "B60585",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [

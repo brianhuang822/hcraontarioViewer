@@ -1,17 +1,17 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Amicorp",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 10,
-            "TOTALUNITS": 110,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 20815.49,
+            "UmbrellaName": "Amicorp",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 9,
+            "TotalUnits": "0110",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "20815.49",
             "ADDRESS": "240 Bartor Road",
             "TELEPHONE": "416/742-6299",
             "FAX": "416/742-1772",
@@ -20,7 +20,7 @@
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 110,
             "SUMM_TOTAL": 110,
-            "SUMM_CC": 10,
+            "SUMM_CC": 9,
             "SUMM_MINOR": 2,
             "SUMM_MINOR_AMT": 20815.49,
             "SUMM_MAJOR": 0,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Amicorp Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B40256",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Amicorp Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B40256",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Amicorp Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B37255",
-            "MEMBERLICENCESTATUS": "Refused"
+            "MemberName": "Amicorp Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B37255",
+            "MemberLicenceStatus": "Refused",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -156,26 +158,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "The Clarence",
-            "Account Number": "B40256",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Clarence",
+            "Account_Number": "B40256",
+            "Project_Status": "Completed",
             "Location": "WOODBRIDGE",
             "Address": " 86 Woodbridge Ave. ",
-            "# of Units": 110,
-            "# of Terminations": null,
+            "#_of_Units": 110,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-08-28"
+            "Last_Status_Update": "2017-08-28 00:00:00"
         },
         {
-            "Condo Project Name": "Terraces On The Park",
-            "Account Number": "B40256",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Terraces On The Park",
+            "Account_Number": "B40256",
+            "Project_Status": "Completed",
             "Location": "WOODBRIDGE",
             "Address": "83 Woodbridge Ave.",
-            "# of Units": 86,
-            "# of Terminations": null,
+            "#_of_Units": 86,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2012-08-02"
+            "Last_Status_Update": "2012-08-02 00:00:00"
         }
     ]
 }

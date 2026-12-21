@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47150",
+            "Account_Number": "B47150",
             "Umbrella": "Pearle Developments",
-            "Umbrella ID": "500000812",
-            "VB_NAME": "Elora South Inc.",
+            "Umbrella_ID": "500000812",
+            "VB_Name": "Elora South Inc.",
             "OPERATINGNAME": null,
             "CITY": "Ancaster",
-            "HCRA_INITIALLICENSEDATE": "2019-10-23",
+            "HCRA_INITIALLICENSEDATE": "2019-10-23 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-28 19:47:47.000 +0000",
-            "Expiry Date": "2024-10-24",
-            "RENL_IN_PROCESS_FLAG": "N",
+            "HCRA_LICENSERENEWEDON": "2024-10-25T15:19:29.000Z",
+            "Expiry_Date": "2025-10-24 00:00:00",
+            "RENL_IN_PROCESS_FLAG": "Y",
             "ADDRESS": "611 Tradewind Drive",
             "TELEPHONE": "905-648-1088",
             "FAX": null,
             "WEBSITEURL": " ",
-            "EMAIL": "sally.stuart@pearledevelopments.ca",
-            "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
-            "TAB": null,
-            "BREACH": null,
+            "EMAIL": "steve@pearlehospitality.ca",
+            "ACCOUNTNUMBER": "B47150",
+            "Total_Outstanding_Amount": 6481.37,
+            "TAB": 0,
+            "BREACH": 6481.37,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_CONDO": 136,
+            "SUMM_TOTAL": 136,
+            "SUMM_CC": 5,
+            "SUMM_MINOR": 4,
+            "SUMM_MINOR_AMT": 18412.6,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 18412.6
         }
     ],
     "builderPDOs": [
@@ -91,15 +91,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Elora Mills Condominiums",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Elora Mills Condominiums",
+            "Project_Status": "Completed",
             "Location": "ELORA",
-            "Address": " 6523 Wellington Rd. 7 ",
-            "# of Units": 136,
-            "# of Terminations": null,
+            "Address": "6523 Wellington Rd. 7",
+            "#_of_Units": 136,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2024-11-06 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

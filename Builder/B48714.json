@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48714",
+            "Account_Number": "B48714",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Dunvegan Building Group Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Dunvegan Building Group Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2021-01-18",
+            "HCRA_INITIALLICENSEDATE": "2021-01-18 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-12-28 23:14:49.000 +0000",
-            "Expiry Date": "2025-01-19",
+            "HCRA_LICENSERENEWEDON": "2026-01-05T16:14:37.000Z",
+            "Expiry_Date": "2027-01-19 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "3080 Yonge Street",
             "TELEPHONE": "647-458-9384",
             "FAX": null,
             "WEBSITEURL": "https://www.glencoedevelopment.com",
             "EMAIL": "galen@glencoedevelopment.com",
-            "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
-            "TAB": null,
-            "BREACH": null,
+            "ACCOUNTNUMBER": "B48714",
+            "Total_Outstanding_Amount": 0,
+            "TAB": 0,
+            "BREACH": 0,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 4,
-            "SUMM_TOTAL": 4,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_CONDO": 5,
+            "SUMM_TOTAL": 5,
+            "SUMM_CC": 4,
+            "SUMM_MINOR": 2,
+            "SUMM_MINOR_AMT": 29087.53,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 29087.53
         }
     ],
     "builderPDOs": [
@@ -79,15 +79,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Dunvegan at Cobble Beach",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Dunvegan at Cobble Beach",
+            "Project_Status": "In Progress",
             "Location": "KEMBLE",
             "Address": " 529/545 Algonquin Trail ",
-            "# of Units": 10,
-            "# of Terminations": null,
+            "#_of_Units": 10,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

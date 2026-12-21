@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B32292",
+            "Account_Number": "B32292",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Merit Homes Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Merit Homes Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2002-07-02",
+            "HCRA_INITIALLICENSEDATE": "2002-07-02 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-09 19:59:56.000 +0000",
-            "Expiry Date": "2024-07-03",
+            "HCRA_LICENSERENEWEDON": "2026-06-02T11:34:04.000Z",
+            "Expiry_Date": "2027-07-03 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "2073 Yonge Street",
             "TELEPHONE": "416-618-2800",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "DavidBuckland@rogers.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 7,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 7,
+            "SUMM_CONDO": 3,
+            "SUMM_TOTAL": 10,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -72,15 +72,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Evergreen Townhouses",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Evergreen Townhouses",
+            "Project_Status": "In Progress",
             "Location": "TORONTO",
             "Address": " 28 Evergreen Gardens ",
-            "# of Units": 5,
-            "# of Terminations": null,
+            "#_of_Units": 5,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

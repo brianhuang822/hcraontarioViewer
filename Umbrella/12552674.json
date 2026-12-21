@@ -1,26 +1,26 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Brightwater",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 75,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Brightwater",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 2,
+            "TotalUnits": "0558",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "30 Adelaide Street East",
             "TELEPHONE": "416-771-2538",
             "FAX": null,
             "WEBSITEURL": " ",
             "EMAIL": "cgiannone@pcwestvillagepartners.ca",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 75,
-            "SUMM_TOTAL": 75,
-            "SUMM_CC": 0,
+            "SUMM_CONDO": 558,
+            "SUMM_TOTAL": 558,
+            "SUMM_CC": 2,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -30,34 +30,39 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Brightwater Block G Inc.",
-            "MEMBEROPERATINGNAME": "Brightwater Block G Inc.",
-            "MEMBERVBNUM": "B60035",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Brightwater Block G Inc.",
+            "MemberOperatingName": "Brightwater Block G Inc.",
+            "MemberVBNum": "B60035",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Brightwater Block I Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48548",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Brightwater Block L Inc.",
+            "MemberOperatingName": "Brightwater Block L Inc.",
+            "MemberVBNum": "B61586",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Brightwater Block K Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B60626",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Brightwater Block I Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48548",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Brightwater Block L Inc.",
-            "MEMBEROPERATINGNAME": "Brightwater Block L Inc.",
-            "MEMBERVBNUM": "B61586",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Brightwater Block K Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B60626",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Brightwater Phase I (CDH) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48406",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Brightwater Phase I (CDH) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48406",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -86,70 +91,59 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Bridgehouse at Brightwater",
-            "Account Number": "B60626",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Mason at Brightwater",
+            "Account_Number": "B60035",
+            "Project_Status": "Completed",
             "Location": "MISSISSAUGA",
-            "Address": " 253 Missinnnihe Way, 90 The Brightwater Blvd. ",
-            "# of Units": 274,
-            "# of Terminations": null,
+            "Address": "Masonry Way/Coveside Drive",
+            "#_of_Units": 158,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2025-10-08 00:00:00"
         },
         {
-            "Condo Project Name": "Bridgehouse at Brightwater",
-            "Account Number": "B60626",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Brightwater",
+            "Account_Number": "B48548",
+            "Project_Status": "Completed",
             "Location": "MISSISSAUGA",
-            "Address": " 253 Missinnnihe Way, 90 The Brightwater Blvd. ",
-            "# of Units": 210,
-            "# of Terminations": null,
+            "Address": "Lou Parson's Way / Coveside Dr",
+            "#_of_Units": 106,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2025-07-14 00:00:00"
         },
         {
-            "Condo Project Name": "Brightwater Towns",
-            "Account Number": "B61586",
-            "Project Status": null,
+            "Condo_Project_Name": "BRIGHTWATER",
+            "Account_Number": "B48406",
+            "Project_Status": "Completed",
             "Location": "MISSISSAUGA",
-            "Address": " 0 Missinnihe Way ",
-            "# of Units": 74,
-            "# of Terminations": null,
+            "Address": "Lakeshore Rd. W/Missinnihe Way",
+            "#_of_Units": 311,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2024-08-30 00:00:00"
         },
         {
-            "Condo Project Name": "The Mason at Brightwater",
-            "Account Number": "B60035",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Bridgehouse at Brightwater",
+            "Account_Number": "B60626",
+            "Project_Status": "In Progress",
             "Location": "MISSISSAUGA",
-            "Address": " 251 Masonry Way ",
-            "# of Units": 158,
-            "# of Terminations": null,
+            "Address": "253 Missinnnihe Way, 90 The Brightwater Blvd.",
+            "#_of_Units": 210,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "Brightwater",
-            "Account Number": "B48548",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Bridgehouse at Brightwater",
+            "Account_Number": "B60626",
+            "Project_Status": "In Progress",
             "Location": "MISSISSAUGA",
-            "Address": "  70 Mississauga Road South And 181 Lakeshore Road West ",
-            "# of Units": 106,
-            "# of Terminations": null,
+            "Address": "253 Missinnnihe Way, 90 The Brightwater Blvd.",
+            "#_of_Units": 274,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
-        },
-        {
-            "Condo Project Name": "BRIGHTWATER",
-            "Account Number": "B48406",
-            "Project Status": "In Progress",
-            "Location": "MISSISSAUGA",
-            "Address": "  70 Mississauga Rd. S. & 181 Lakeshore Rd. W. ",
-            "# of Units": 311,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ]
 }

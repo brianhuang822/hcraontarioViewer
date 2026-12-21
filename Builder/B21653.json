@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B21653",
+            "Account_Number": "B21653",
             "Umbrella": "Hyde Construction",
-            "Umbrella ID": "12540443",
-            "VB_NAME": "Hyde Construction Limited",
+            "Umbrella_ID": "12540443",
+            "VB_Name": "Hyde Construction Limited",
             "OPERATINGNAME": "Hyde Construction Limited",
             "CITY": "Stratford",
-            "HCRA_INITIALLICENSEDATE": "1991-10-28",
+            "HCRA_INITIALLICENSEDATE": "1991-10-28 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-10-28 04:00:00.000 +0000",
-            "Expiry Date": "2024-10-29",
+            "HCRA_LICENSERENEWEDON": "2026-09-18T20:23:57.000Z",
+            "Expiry_Date": "2027-10-29 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "258 Burritt Street",
             "TELEPHONE": "519-271-1771",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "https://www.hydeconstruction.com/",
             "EMAIL": "peter@hydeconstruction.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 73,
-            "SUMM_CONDO": 11,
-            "SUMM_TOTAL": 84,
+            "SUMM_FREEHOLD": 84,
+            "SUMM_CONDO": 33,
+            "SUMM_TOTAL": 117,
             "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -91,45 +91,66 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "NORTH POINTE ESTATES",
-            "Project Status": null,
+            "Condo_Project_Name": "Vivian Village",
+            "Project_Status": "Completed",
+            "Location": "STRATFORD",
+            "Address": "3202 Vivian Line 37",
+            "#_of_Units": 14,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2025-08-11 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Vivian Village",
+            "Project_Status": "Completed",
+            "Location": "STRATFORD",
+            "Address": "3202 Vivian Line 37",
+            "#_of_Units": 14,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2024-10-02 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Vivian Village",
+            "Project_Status": "Completed",
+            "Location": "STRATFORD",
+            "Address": "3202 Vivian Line 37",
+            "#_of_Units": 8,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2024-04-25 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Vivian Village",
+            "Project_Status": "Completed",
+            "Location": "STRATFORD",
+            "Address": "3202 Vivian Line 37",
+            "#_of_Units": 14,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2023-08-18 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Vivian Village",
+            "Project_Status": "In Progress",
+            "Location": "STRATFORD",
+            "Address": "3202 vivian line",
+            "#_of_Units": 14,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "NORTH POINTE ESTATES",
+            "Project_Status": "Pending",
             "Location": "STRATFORD",
             "Address": "North Pointe Dr.",
-            "# of Units": 30,
-            "# of Terminations": null,
+            "#_of_Units": 30,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Vivian Village",
-            "Project Status": "Completed",
-            "Location": "STRATFORD",
-            "Address": " 3202 Vivian Line 37 ",
-            "# of Units": 14,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2023-08-18"
-        },
-        {
-            "Condo Project Name": "Vivian Village",
-            "Project Status": "In Progress",
-            "Location": "STRATFORD",
-            "Address": " 3202 Vivian Line 37 ",
-            "# of Units": 8,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
-        },
-        {
-            "Condo Project Name": "Vivian Village",
-            "Project Status": "In Progress",
-            "Location": "STRATFORD",
-            "Address": " 3202 Vivian Line 37 ",
-            "# of Units": 14,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

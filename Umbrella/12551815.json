@@ -1,57 +1,61 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Umbrella Development",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 0,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 30516.61,
+            "UmbrellaName": "Umbrella Development",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 19,
+            "TotalUnits": null,
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "109965.31",
             "ADDRESS": "111 Gordon Baker Road",
             "TELEPHONE": "226-220-7044",
             "FAX": null,
             "WEBSITEURL": " ",
-            "EMAIL": null,
+            "EMAIL": "joe@dcfcorp.com",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 4,
-            "SUMM_MINOR_AMT": 30516.61,
+            "SUMM_CONDO": 42,
+            "SUMM_TOTAL": 42,
+            "SUMM_CC": 19,
+            "SUMM_MINOR": 14,
+            "SUMM_MINOR_AMT": 109965.31,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 30516.61
+            "SUMM_TOTAL_CLAIMS": 109965.31
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Lynn Danforth Ave Developments Inc.",
-            "MEMBEROPERATINGNAME": "Lynn Danforth Ave Developments Inc.",
-            "MEMBERVBNUM": "B62209",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "DC & F Development Corp.",
+            "MemberOperatingName": "DC& F Development Corp.",
+            "MemberVBNum": "B62251",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "DC& F Corp.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47671",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Lynn Danforth Ave Developments Inc.",
+            "MemberOperatingName": "Lynn Danforth Ave Developments Inc.",
+            "MemberVBNum": "B62209",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "DC & F Development Corp.",
-            "MEMBEROPERATINGNAME": "DC& F Development Corp.",
-            "MEMBERVBNUM": "B62251",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "DC& F Corp.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47671",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Bartolo Construction Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B24313",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Bartolo Construction Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B24313",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -78,17 +82,5 @@
             "OBC_WARRANTED_DEFECTS": 0
         }
     ],
-    "umbrellaCondoProjects": [
-        {
-            "Condo Project Name": "183 Victoria Towns",
-            "Account Number": "B24313",
-            "Project Status": null,
-            "Location": "KITCHENER",
-            "Address": " 183 Victoria Street North ",
-            "# of Units": 7,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        }
-    ]
+    "umbrellaCondoProjects": []
 }

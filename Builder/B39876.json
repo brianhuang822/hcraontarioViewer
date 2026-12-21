@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B39876",
+            "Account_Number": "B39876",
             "Umbrella": "The Regional Group",
-            "Umbrella ID": "12265680",
-            "VB_NAME": "eQ Homes Inc.",
+            "Umbrella_ID": "12265680",
+            "VB_Name": "eQ Homes Inc.",
             "OPERATINGNAME": null,
             "CITY": "Ottawa",
-            "HCRA_INITIALLICENSEDATE": "2009-08-21",
+            "HCRA_INITIALLICENSEDATE": "2009-08-21 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-07-25 19:49:38.000 +0000",
-            "Expiry Date": "2024-08-22",
+            "HCRA_LICENSERENEWEDON": "2026-10-21T16:14:37.000Z",
+            "Expiry_Date": "2027-08-22 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1737 Woodward Drive",
             "TELEPHONE": "613-288-0412",
@@ -18,13 +18,13 @@
             "WEBSITEURL": "www.eqhomes.ca",
             "EMAIL": "EShepheard@eqhomes.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
+            "SUMM_FREEHOLD": 1872,
+            "SUMM_CONDO": 276,
+            "SUMM_TOTAL": 2148,
+            "SUMM_CC": 5,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -287,5 +287,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

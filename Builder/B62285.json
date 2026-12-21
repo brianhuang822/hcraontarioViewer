@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B62285",
+            "Account_Number": "B62285",
             "Umbrella": "Traditional Carpentry",
-            "Umbrella ID": "500002446",
-            "VB_NAME": "Traditional Carpentry Ltd.",
+            "Umbrella_ID": "500002446",
+            "VB_Name": "Traditional Carpentry Ltd.",
             "OPERATINGNAME": "Traditional Carpentry Ltd.",
             "CITY": "Harriston",
-            "HCRA_INITIALLICENSEDATE": "2023-08-14",
+            "HCRA_INITIALLICENSEDATE": "2023-08-14 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-21 13:59:05.000 +0000",
-            "Expiry Date": "2024-08-15",
+            "HCRA_LICENSERENEWEDON": "2026-10-06T18:51:41.000Z",
+            "Expiry_Date": "2027-08-15 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "9577 Ayton Road",
             "TELEPHONE": "226-220-1301",
@@ -18,18 +18,18 @@
             "WEBSITEURL": null,
             "EMAIL": "orlan@traditionalcarp.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": null,
-            "SUMM_CONDO": null,
-            "SUMM_TOTAL": null,
-            "SUMM_CC": null,
-            "SUMM_MINOR": null,
-            "SUMM_MINOR_AMT": null,
-            "SUMM_MAJOR": null,
-            "SUMM_MAJOR_AMT": null,
-            "SUMM_TOTAL_CLAIMS": null
+            "SUMM_FREEHOLD": 2,
+            "SUMM_CONDO": 0,
+            "SUMM_TOTAL": 2,
+            "SUMM_CC": 0,
+            "SUMM_MINOR": 0,
+            "SUMM_MINOR_AMT": 0,
+            "SUMM_MAJOR": 0,
+            "SUMM_MAJOR_AMT": 0,
+            "SUMM_TOTAL_CLAIMS": 0
         }
     ],
     "builderPDOs": [
@@ -107,7 +107,8 @@
     "builderConditions": [
         {
             "HCRA_DESCRIPTION": "Condition \"Met\" as of September 20, 2023. \n\nTraditional Carpentry Ltd. must apply to enroll 234707 Concession 2 WGR, West Grey with the Tarion Warranty Corporation before \nSeptember 4, 2023.",
-            "HCRA_EFFECTIVEDATE": "2023-08-09 04:00:00.000 +0000"
+            "HCRA_EFFECTIVEDATE": "2023-08-09T08:00:00.000Z"
         }
-    ]
+    ],
+    "builderNOPs": []
 }

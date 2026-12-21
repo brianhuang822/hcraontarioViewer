@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B39006",
+            "Account_Number": "B39006",
             "Umbrella": "Lesic Designs",
-            "Umbrella ID": "12540251",
-            "VB_NAME": "D. Lesic Designs Ltd.",
+            "Umbrella_ID": "12540251",
+            "VB_Name": "D. Lesic Designs Ltd.",
             "OPERATINGNAME": null,
             "CITY": "Kitchener",
-            "HCRA_INITIALLICENSEDATE": "2008-07-28",
+            "HCRA_INITIALLICENSEDATE": "2008-07-28 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-13 17:44:56.000 +0000",
-            "Expiry Date": "2024-07-29",
+            "HCRA_LICENSERENEWEDON": "2026-06-04T14:14:27.000Z",
+            "Expiry_Date": "2027-07-29 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "320 Edgewater Crescent",
             "TELEPHONE": "519-496-9229",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "https://www.dlesic.com",
             "EMAIL": "donny@dlesic.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 11,
+            "SUMM_FREEHOLD": 8,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 11,
+            "SUMM_TOTAL": 8,
             "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -84,15 +84,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "TBD",
-            "Project Status": null,
+            "Condo_Project_Name": "TBD",
+            "Project_Status": "Pending",
             "Location": "KITCHENER",
             "Address": "258 Edgewater Cres., Unit 15",
-            "# of Units": 1,
-            "# of Terminations": null,
+            "#_of_Units": 1,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

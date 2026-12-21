@@ -1,51 +1,54 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Morley Hoppner",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 43,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Morley Hoppner",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": null,
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "94379.03",
             "ADDRESS": "1818 Bradley Side Road",
             "TELEPHONE": "613-831-5490",
             "FAX": "613-831-0067",
             "WEBSITEURL": "www.morleyhoppner.com",
             "EMAIL": "kdowns@morleyhoppner.com",
-            "SUMM_FREEHOLD": 1,
-            "SUMM_CONDO": 42,
-            "SUMM_TOTAL": 43,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_FREEHOLD": 0,
+            "SUMM_CONDO": 88,
+            "SUMM_TOTAL": 88,
+            "SUMM_CC": 1,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 94379.03,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 94379.03
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Morley Hoppner Group Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B38146",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Morley Hoppner Group Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B38146",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2 The Parkway Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B43112",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "2 The Parkway Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B43112",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Morley Hoppner Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B43111",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Morley Hoppner Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B43111",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -162,15 +165,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "2 The Parkway",
-            "Account Number": "B43112",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "2 The Parkway",
+            "Account_Number": "B43112",
+            "Project_Status": "Completed",
             "Location": "KANATA",
             "Address": "2 The Parkway",
-            "# of Units": 42,
-            "# of Terminations": null,
+            "#_of_Units": 42,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-06-12"
+            "Last_Status_Update": "2017-06-12 00:00:00"
         }
     ]
 }

@@ -1,26 +1,26 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Block Developments",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 83,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Block Developments",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 5,
+            "TotalUnits": null,
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "79 Wingold Avenue",
             "TELEPHONE": "416-638-4000",
             "FAX": "416-638-4005",
             "WEBSITEURL": null,
             "EMAIL": "alexandra@blockdev.com",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 83,
-            "SUMM_TOTAL": 83,
-            "SUMM_CC": 0,
+            "SUMM_CONDO": 132,
+            "SUMM_TOTAL": 132,
+            "SUMM_CC": 5,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -30,34 +30,53 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Block (Greenbriar) Developments Limited",
-            "MEMBEROPERATINGNAME": "Block (Greenbriar) Developments Limited",
-            "MEMBERVBNUM": "B62412",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Block (Dufferin) Developments Limited",
+            "MemberOperatingName": "Block (Dufferin) Developments Limited",
+            "MemberVBNum": "B63734",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Block (Vaughan Road) Developments Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B60620",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Block (Dundas) Developments Limited",
+            "MemberOperatingName": "Block (Dundas) Developments Limited",
+            "MemberVBNum": "B63762",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Block (Keele Eglinton) Developments Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B62411",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Brock Seaforth Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47008",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Brock Seaforth Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47008",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Block (Vaughan Road) Developments Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B60620",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "406-410 Keele Developments Limited",
-            "MEMBEROPERATINGNAME": "406-410 Keele Developments Limited",
-            "MEMBERVBNUM": "B60552",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Block (Keele Eglinton) Developments Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B62411",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "Block (Greenbriar) Developments Limited",
+            "MemberOperatingName": "Block (Greenbriar) Developments Limited",
+            "MemberVBNum": "B62412",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "406-410 Keele Developments Limited",
+            "MemberOperatingName": "406-410 Keele Developments Limited",
+            "MemberVBNum": "B60552",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -108,37 +127,37 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Groove Urban Condominiums",
-            "Account Number": "B60620",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "57 Brock",
+            "Account_Number": "B47008",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 129-141 Vaughan Road ",
-            "# of Units": 152,
-            "# of Terminations": null,
+            "Address": "57-67 Brock St.",
+            "#_of_Units": 103,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2024-05-14 00:00:00"
         },
         {
-            "Condo Project Name": "Junction Square Condos",
-            "Account Number": "B60552",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Junction Square Condos",
+            "Account_Number": "B60552",
+            "Project_Status": "In Progress",
             "Location": "TORONTO",
-            "Address": " 1 Vine ",
-            "# of Units": 65,
-            "# of Terminations": null,
+            "Address": "Vine / Keele",
+            "#_of_Units": 65,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "57 Brock",
-            "Account Number": "B47008",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Groove Urban Condominiums",
+            "Account_Number": "B60620",
+            "Project_Status": "In Progress",
             "Location": "TORONTO",
-            "Address": " 57-67 Brock St. ",
-            "# of Units": 103,
-            "# of Terminations": null,
+            "Address": "129-141 Vaughan Road",
+            "#_of_Units": 152,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ]
 }

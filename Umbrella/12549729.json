@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Lux Homes Design & Build",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 261,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Lux Homes Design & Build",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "2692",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "1593 Adelaide Street North",
             "TELEPHONE": "519-281-4778",
             "FAX": null,
             "WEBSITEURL": "https://www.luxhomesdesignbuild.ca",
             "EMAIL": "info@luxhomesdesignbuild.ca",
-            "SUMM_FREEHOLD": 259,
+            "SUMM_FREEHOLD": 269,
             "SUMM_CONDO": 2,
-            "SUMM_TOTAL": 261,
+            "SUMM_TOTAL": 271,
             "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Legacy Homes Of London Ltd.",
-            "MEMBEROPERATINGNAME": "Legacy Homes Of London Ltd.",
-            "MEMBERVBNUM": "B42578",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Lux Homes Design & Build Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47492",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Lux Homes Design & Build Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47492",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Legacy Homes Of London Ltd.",
+            "MemberOperatingName": "Legacy Homes Of London Ltd.",
+            "MemberVBNum": "B42578",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -310,15 +312,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "TBD",
-            "Account Number": "B47492",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "TBD",
+            "Account_Number": "B47492",
+            "Project_Status": "Completed",
             "Location": "LONDON",
             "Address": " 1570 Coronation Dr. ",
-            "# of Units": 2,
-            "# of Terminations": null,
+            "#_of_Units": 2,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-08-26"
+            "Last_Status_Update": "2020-08-26 00:00:00"
         }
     ]
 }

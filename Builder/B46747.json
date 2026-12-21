@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46747",
+            "Account_Number": "B46747",
             "Umbrella": "Guizzetti",
-            "Umbrella ID": "12532078",
-            "VB_NAME": "G Group 5220 Yonge Ltd.",
+            "Umbrella_ID": "12532078",
+            "VB_Name": "G Group 5220 Yonge Ltd.",
             "OPERATINGNAME": null,
             "CITY": "Mississauga",
-            "HCRA_INITIALLICENSEDATE": "2021-05-06",
+            "HCRA_INITIALLICENSEDATE": "2021-05-06 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-05 16:29:16.000 +0000",
-            "Expiry Date": "2024-05-07",
-            "RENL_IN_PROCESS_FLAG": "N",
+            "HCRA_LICENSERENEWEDON": "2025-05-01T20:16:30.000Z",
+            "Expiry_Date": "2026-05-07 00:00:00",
+            "RENL_IN_PROCESS_FLAG": "Y",
             "ADDRESS": "10 Kingsbridge Garden",
             "TELEPHONE": "905-597-0200",
             "FAX": null,
             "WEBSITEURL": "ggroupdevelopment.com",
-            "EMAIL": "jlau@ggroupdevelopment.com",
-            "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
-            "TAB": null,
-            "BREACH": null,
+            "EMAIL": "jfung@ggroupdevelopment.com",
+            "ACCOUNTNUMBER": "B46747",
+            "Total_Outstanding_Amount": 0,
+            "TAB": 0,
+            "BREACH": 0,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_CONDO": 277,
+            "SUMM_TOTAL": 277,
+            "SUMM_CC": 22,
+            "SUMM_MINOR": 22,
+            "SUMM_MINOR_AMT": 165000,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 165000
         }
     ],
     "builderPDOs": [
@@ -138,15 +138,37 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Ellie Condominiums",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Ellie Condominiums",
+            "Project_Status": "Completed",
             "Location": "NORTH YORK",
-            "Address": " 15 Ellerslie Avenue ",
-            "# of Units": 301,
-            "# of Terminations": null,
+            "Address": "15 Ellerslie Avenue",
+            "#_of_Units": 301,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2025-02-19 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": [],
+    "builderInsolvency": [
+        {
+            "ACCOUNT": "G Group 5220 Yonge Ltd.",
+            "LICENSE_NUMBER": "B46747",
+            "LICENSE_STATUS": "Licensed",
+            "OBD_BANNER_POSTED": "Yes",
+            "DOCUMENT_NAME": "Receivership Order",
+            "DOC_SHAREPOINT_URL": "https://hcraontario.sharepoint.com/:b:/s/CRMProdPublic/IQBd2ZiWFi7TSLScxiDwXzC_Aad19p1Seu-jYIyCuol_FEQ",
+            "CRM_FLAG_ADDED": "Yes",
+            "RELATED_ENTITIES": "Yes",
+            "INSOLVENCY_PROCEEDING_TYPE": "Receivership",
+            "INSOLVENCY_FIRM": "The Fuller Landau Group Inc",
+            "PROJECT_NAMES": null,
+            "INSPECTION_OPENED": "Yes",
+            "DECISION_DATE": "2025-11-03",
+            "DATE_HCRA_INFORMED": "2025-11-20",
+            "INSOLVENCY_POSTED_DATE": null,
+            "INSOLVENCY_DISSOLVED_DATE": null,
+            "OBD_INTEGRATION_FIELD": "{\"Account\":\"G Group 5220 Yonge Ltd.\",\"licenceNumber\":\"B46747\",\"obdBannerPosted\":\"Yes\",\"DocumentName\":\"Receivership Order\",\"documentSharepointUrl\":\"https://hcraontario.sharepoint.com/:b:/s/CRMProdPublic/IQBd2ZiWFi7TSLScxiDwXzC_Aad19p1Seu-jYIyCuol_FEQ\"}"
+        }
+    ]
 }

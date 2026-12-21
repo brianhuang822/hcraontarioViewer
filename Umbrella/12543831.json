@@ -1,51 +1,54 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Enirox",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": 260588,
-            "OUTSTANDINGAMTTAB": 260588,
-            "BREACH": 0,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 3,
-            "TOTALUNITS": 70,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 21713.4,
+            "UmbrellaName": "Enirox",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": 260588,
+            "OutstandingAmtTab": 260588,
+            "Breach": 0,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": null,
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "39995.05",
             "ADDRESS": "101 Railside Road",
             "TELEPHONE": "416-661-6900",
             "FAX": "416/661-6906",
             "WEBSITEURL": "enirox.com",
             "EMAIL": "ssales@enirox.com",
-            "SUMM_FREEHOLD": 11,
-            "SUMM_CONDO": 59,
-            "SUMM_TOTAL": 70,
-            "SUMM_CC": 3,
+            "SUMM_FREEHOLD": 4,
+            "SUMM_CONDO": 0,
+            "SUMM_TOTAL": 4,
+            "SUMM_CC": 1,
             "SUMM_MINOR": 1,
-            "SUMM_MINOR_AMT": 21713.4,
+            "SUMM_MINOR_AMT": 39995.05,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 21713.4
+            "SUMM_TOTAL_CLAIMS": 39995.05
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Enirox Group Management & Consulting Inc.",
-            "MEMBEROPERATINGNAME": "Enirox Group Management & Consulting Inc.",
-            "MEMBERVBNUM": "B44880",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Enirox Group Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B39234",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2164008 Ontario Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B40853",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "2164008 Ontario Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B40853",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Enirox Group Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B39234",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Enirox Group Management & Consulting Inc.",
+            "MemberOperatingName": "Enirox Group Management & Consulting Inc.",
+            "MemberVBNum": "B44880",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -206,15 +209,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "707 LOFTS",
-            "Account Number": "B40853",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "707 LOFTS",
+            "Account_Number": "B40853",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "707-717 Dovercourt Rd.",
-            "# of Units": 77,
-            "# of Terminations": null,
+            "#_of_Units": 77,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2014-09-03"
+            "Last_Status_Update": "2014-09-03 00:00:00"
         }
     ]
 }

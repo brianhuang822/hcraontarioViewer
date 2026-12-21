@@ -1,17 +1,17 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Peak Garden",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 81,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Peak Garden",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "810",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "18 Crown Steel Drive, Unit 213",
             "TELEPHONE": null,
             "FAX": null,
@@ -30,34 +30,39 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Peak Garden Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B32581",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Scardred 7 Company Limited",
+            "MemberOperatingName": "Scardred 7 Company Limited",
+            "MemberVBNum": "B62197",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Brookside Gardens Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B25760",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Peak Garden Developments Inc.",
+            "MemberOperatingName": "Peak Garden",
+            "MemberVBNum": "B26116",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Peak Garden Developments Inc.",
-            "MEMBEROPERATINGNAME": "Peak Garden",
-            "MEMBERVBNUM": "B26116",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Brookside Gardens Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B25760",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Scardred 7 Company Limited",
-            "MEMBEROPERATINGNAME": "Scardred 7 Company Limited",
-            "MEMBERVBNUM": "B62197",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "2124123 Ontario Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B44712",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2124123 Ontario Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B44712",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Peak Garden Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B32581",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -128,5 +133,17 @@
             "OBC_WARRANTED_DEFECTS": 0
         }
     ],
-    "umbrellaCondoProjects": []
+    "umbrellaCondoProjects": [
+        {
+            "Condo_Project_Name": "Crystal Garden",
+            "Account_Number": "B44712",
+            "Project_Status": "Pending",
+            "Location": "MARKHAM",
+            "Address": "3940 Highway 7 E.",
+            "#_of_Units": 55,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        }
+    ]
 }

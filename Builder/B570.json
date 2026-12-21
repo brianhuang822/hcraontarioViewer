@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B570",
+            "Account_Number": "B570",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "T.H. Construction (Kemptville) Incorporated",
+            "Umbrella_ID": null,
+            "VB_Name": "T.H. Construction (Kemptville) Incorporated",
             "OPERATINGNAME": null,
             "CITY": "Merrickville",
-            "HCRA_INITIALLICENSEDATE": "1981-06-11",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-08-15 16:12:05.000 +0000",
-            "Expiry Date": "2024-08-12",
+            "HCRA_INITIALLICENSEDATE": "1981-06-11 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2025-08-12T05:00:50.000Z",
+            "Expiry_Date": "2025-08-12 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "975 Bolton Road",
             "TELEPHONE": "613-269-3440",
             "FAX": null,
             "WEBSITEURL": null,
             "EMAIL": "thconstruction975@gmail.com",
-            "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
-            "TAB": null,
-            "BREACH": null,
-            "SUMM_FREEHOLD": 2,
+            "ACCOUNTNUMBER": "B570",
+            "Total_Outstanding_Amount": 0,
+            "TAB": 0,
+            "BREACH": 0,
+            "SUMM_FREEHOLD": 3,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 2,
-            "SUMM_CC": 1,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_TOTAL": 3,
+            "SUMM_CC": 2,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 26047,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 26047
         }
     ],
     "builderPDOs": [
@@ -71,5 +71,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

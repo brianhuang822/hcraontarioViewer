@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Trinity Point",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 43,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Trinity Point",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "1210",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "8700 Dufferin Street",
             "TELEPHONE": "416-661-5329",
             "FAX": "905-738-0342",
             "WEBSITEURL": "https://TRINITYPOINT.COM",
             "EMAIL": null,
-            "SUMM_FREEHOLD": 43,
+            "SUMM_FREEHOLD": 121,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 43,
+            "SUMM_TOTAL": 121,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,40 +30,60 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Bridal Veil Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48757",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Virano Homes Inc.",
+            "MemberOperatingName": "Virano Homes Inc.",
+            "MemberVBNum": "B61589",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Everlook Investments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B62341",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Bridal Veil Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48757",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Shearling Heights  Estates Limited",
-            "MEMBEROPERATINGNAME": "Shearling Heights  Estates Limited",
-            "MEMBERVBNUM": "B61892",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Shearling Heights Estates Limited",
+            "MemberOperatingName": "Shearling Heights Estates Limited",
+            "MemberVBNum": "B61892",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Milazzo Homes Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B61527",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Cinelli Homes Ltd.",
+            "MemberOperatingName": "Cinelli Homes Ltd.",
+            "MemberVBNum": "B63121",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Trinimont Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48758",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Trinimont Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48758",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Salotto Building Group Inc.",
-            "MEMBEROPERATINGNAME": "Salotto Building Group Inc.",
-            "MEMBERVBNUM": "B61113",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Everlook Investments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B62341",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "Salotto Building Group Inc.",
+            "MemberOperatingName": "Salotto Building Group Inc.",
+            "MemberVBNum": "B61113",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "Milazzo Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B61527",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -134,5 +154,28 @@
             "OBC_WARRANTED_DEFECTS": 0
         }
     ],
-    "umbrellaCondoProjects": []
+    "umbrellaCondoProjects": [
+        {
+            "Condo_Project_Name": "Noble Residences",
+            "Account_Number": "B62341",
+            "Project_Status": "In Progress",
+            "Location": "VAUGHAN",
+            "Address": "9929 Keele Street",
+            "#_of_Units": 114,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Elements",
+            "Account_Number": "B61892",
+            "Project_Status": "Pending",
+            "Location": "MILTON",
+            "Address": "1572 Chretien Street",
+            "#_of_Units": 71,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        }
+    ]
 }

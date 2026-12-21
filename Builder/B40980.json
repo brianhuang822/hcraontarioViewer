@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B40980",
+            "Account_Number": "B40980",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "McKenzie Building Group Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "McKenzie Building Group Inc.",
             "OPERATINGNAME": "McKenzie Homes",
             "CITY": "London",
-            "HCRA_INITIALLICENSEDATE": "2010-12-24",
+            "HCRA_INITIALLICENSEDATE": "2010-12-24 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-12-01 20:00:09.000 +0000",
-            "Expiry Date": "2024-12-25",
+            "HCRA_LICENSERENEWEDON": "2026-11-25T16:34:19.000Z",
+            "Expiry_Date": "2027-12-25 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "15 Cuddy Boulevard",
             "TELEPHONE": "519-850-7712",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.mckenziehomes.ca",
             "EMAIL": "office@mckenziehomes.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 295,
+            "SUMM_FREEHOLD": 263,
             "SUMM_CONDO": 22,
-            "SUMM_TOTAL": 317,
+            "SUMM_TOTAL": 285,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -72,15 +72,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Towns at Victoria Flats",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Towns at Victoria Flats",
+            "Project_Status": "In Progress",
             "Location": "LONDON",
             "Address": " 2-22 2427 Daisy Bend, 2-44 3025 Doyle Dr. ",
-            "# of Units": 33,
-            "# of Terminations": null,
+            "#_of_Units": 33,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

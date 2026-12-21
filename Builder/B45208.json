@@ -1,30 +1,30 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B45208",
+            "Account_Number": "B45208",
             "Umbrella": "The Aragon Group",
-            "Umbrella ID": "8437",
-            "VB_NAME": "Aragon (Wellesley) Development (Ontario) Corporation",
+            "Umbrella_ID": "8437",
+            "VB_Name": "Aragon (Wellesley) Development (Ontario) Corporation",
             "OPERATINGNAME": null,
             "CITY": "Hamilton",
-            "HCRA_INITIALLICENSEDATE": "2016-04-05",
+            "HCRA_INITIALLICENSEDATE": "2016-04-05 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-14 14:04:26.000 +0000",
-            "Expiry Date": "2024-04-06",
+            "HCRA_LICENSERENEWEDON": "2026-02-06T19:09:09.000Z",
+            "Expiry_Date": "2027-04-06 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "35 King Street East",
             "TELEPHONE": "416-531-6361",
             "FAX": "416-531-3659",
             "WEBSITEURL": " ",
             "EMAIL": "kneedoba@aragon.ca",
-            "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
-            "TAB": null,
-            "BREACH": null,
+            "ACCOUNTNUMBER": "B45208",
+            "Total_Outstanding_Amount": 0,
+            "TAB": 0,
+            "BREACH": 0,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 177,
-            "SUMM_TOTAL": 177,
-            "SUMM_CC": 0,
+            "SUMM_CONDO": 178,
+            "SUMM_TOTAL": 178,
+            "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -180,15 +180,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "81 Wellesley",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "81 Wellesley",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 81 Wellesley St. E. ",
-            "# of Units": 179,
-            "# of Terminations": null,
+            "Address": "81 Wellesley St. E.",
+            "#_of_Units": 179,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2023-08-31 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48057",
+            "Account_Number": "B48057",
             "Umbrella": "Rankin Construction",
-            "Umbrella ID": "12549524",
-            "VB_NAME": "SouthPort Condos Inc. ",
+            "Umbrella_ID": "12549524",
+            "VB_Name": "SouthPort Condos Inc. ",
             "OPERATINGNAME": null,
             "CITY": "St. Catharines",
-            "HCRA_INITIALLICENSEDATE": "2020-11-05",
+            "HCRA_INITIALLICENSEDATE": "2020-11-05 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-14 16:00:40.000 +0000",
-            "Expiry Date": "2024-11-06",
+            "HCRA_LICENSERENEWEDON": "2026-09-08T20:04:11.000Z",
+            "Expiry_Date": "2027-11-06 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "20 Corporate Park Drive",
             "TELEPHONE": "905-684-1111",
@@ -18,12 +18,12 @@
             "WEBSITEURL": null,
             "EMAIL": "jfrank@rankinconstruction.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 74,
+            "SUMM_TOTAL": 74,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -141,15 +141,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "SouthPort Condos",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "SouthPort Condos",
+            "Project_Status": "Completed",
             "Location": "PORT COLBORNE",
-            "Address": " 118 West St. ",
-            "# of Units": 74,
-            "# of Terminations": null,
+            "Address": "118 West St.",
+            "#_of_Units": 74,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2024-10-16 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

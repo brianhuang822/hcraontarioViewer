@@ -1,51 +1,54 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Oben Flats",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 6,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Oben Flats",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 91,
+            "TotalUnits": "681",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "3695971.12",
             "ADDRESS": "160 Pears Avenue",
             "TELEPHONE": "416-633-6236",
             "FAX": "416/863-1009",
             "WEBSITEURL": "obenflats.com",
             "EMAIL": "jb@obenflats.com",
             "SUMM_FREEHOLD": 6,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 6,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_CONDO": 81,
+            "SUMM_TOTAL": 87,
+            "SUMM_CC": 91,
+            "SUMM_MINOR": 34,
+            "SUMM_MINOR_AMT": 3695971.12,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 3695971.12
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Harbord Towns GP Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B43834",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Oben Build Inc.",
+            "MemberOperatingName": "Oben Build Inc.",
+            "MemberVBNum": "B60644",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Van Kirk Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B43837",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Van Kirk Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B43837",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Oben Build Inc.",
-            "MEMBEROPERATINGNAME": "Oben Build Inc.",
-            "MEMBERVBNUM": "B60644",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Harbord Towns GP Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B43834",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -74,15 +77,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Oben Flats - Harbord Towns",
-            "Account Number": "B43834",
-            "Project Status": null,
+            "Condo_Project_Name": "Oben Flats - Harbord Towns",
+            "Account_Number": "B43834",
+            "Project_Status": "Pending",
             "Location": "TORONTO",
             "Address": "354 Harbord St.",
-            "# of Units": 6,
-            "# of Terminations": null,
+            "#_of_Units": 6,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ]
 }

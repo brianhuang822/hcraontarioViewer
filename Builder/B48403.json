@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48403",
+            "Account_Number": "B48403",
             "Umbrella": "FRAM Building Group",
-            "Umbrella ID": "1480",
-            "VB_NAME": "Fram Slokker 55 Port GP Inc.",
+            "Umbrella_ID": "1480",
+            "VB_Name": "Fram Slokker 55 Port GP Inc.",
             "OPERATINGNAME": null,
             "CITY": "Mississauga",
-            "HCRA_INITIALLICENSEDATE": "2020-08-11",
+            "HCRA_INITIALLICENSEDATE": "2020-08-11 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-08-02 13:45:49.000 +0000",
-            "Expiry Date": "2024-08-12",
+            "HCRA_LICENSERENEWEDON": "2026-06-29T19:16:49.000Z",
+            "Expiry_Date": "2027-08-12 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "141 Lakeshore Road East",
             "TELEPHONE": "416-505-3662",
             "FAX": null,
             "WEBSITEURL": "https://framslokker.com/",
             "EMAIL": "tserrafero@framgroup.com",
-            "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
-            "TAB": null,
-            "BREACH": null,
+            "ACCOUNTNUMBER": "B48403",
+            "Total_Outstanding_Amount": 0,
+            "TAB": 0,
+            "BREACH": 0,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 31,
             "SUMM_TOTAL": 31,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_CC": 1,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 1185.84,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 1185.84
         }
     ],
     "builderPDOs": [
@@ -587,15 +587,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "55 Port",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "55 Port",
+            "Project_Status": "Completed",
             "Location": "MISSISSAUGA",
-            "Address": " 55 Port St. E. ",
-            "# of Units": 31,
-            "# of Terminations": null,
+            "Address": "55 Port St. E.",
+            "#_of_Units": 31,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2023-09-14"
+            "Last_Status_Update": "2023-09-14 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

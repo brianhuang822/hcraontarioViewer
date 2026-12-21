@@ -1,39 +1,40 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Stateview Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": 6104.79,
-            "OUTSTANDINGAMTTAB": 0,
-            "BREACH": 6104.79,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 2,
-            "TOTALUNITS": 8,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Stateview Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": 400256.79,
+            "OutstandingAmtTab": 0,
+            "Breach": 400256.79,
+            "LowRise": null,
+            "ChargeableConciliation": 6,
+            "TotalUnits": "30",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "275147.22",
             "ADDRESS": null,
             "TELEPHONE": null,
             "FAX": null,
             "WEBSITEURL": null,
             "EMAIL": null,
-            "SUMM_FREEHOLD": 8,
+            "SUMM_FREEHOLD": 3,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 8,
-            "SUMM_CC": 2,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_TOTAL": 3,
+            "SUMM_CC": 6,
+            "SUMM_MINOR": 4,
+            "SUMM_MINOR_AMT": 275147.22,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 275147.22
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Stateview Construction Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41428",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Stateview Construction Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41428",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": "LICENSE EXPIRED DURING SUSPENSION"
         }
     ],
     "umbrellaProperties": [
@@ -172,15 +173,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "S Collection",
-            "Account Number": "B41428",
-            "Project Status": null,
+            "Condo_Project_Name": "S Collection",
+            "Account_Number": "B41428",
+            "Project_Status": "Pending",
             "Location": "VAUGHAN",
             "Address": " 8331 Islington Ave. ",
-            "# of Units": 12,
-            "# of Terminations": null,
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ]
 }

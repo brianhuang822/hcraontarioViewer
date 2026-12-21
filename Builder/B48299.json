@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48299",
+            "Account_Number": "B48299",
             "Umbrella": "Gemterra Homes",
-            "Umbrella ID": "12542258",
-            "VB_NAME": "Gemterra (Woodbine) Inc.",
+            "Umbrella_ID": "12542258",
+            "VB_Name": "Gemterra (Woodbine) Inc.",
             "OPERATINGNAME": null,
             "CITY": "Markham",
-            "HCRA_INITIALLICENSEDATE": "2020-06-01",
+            "HCRA_INITIALLICENSEDATE": "2020-06-01 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-08-17 19:38:02.000 +0000",
-            "Expiry Date": "2024-06-02",
+            "HCRA_LICENSERENEWEDON": "2026-04-07T16:27:53.000Z",
+            "Expiry_Date": "2027-06-02 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "7755 Warden Avenue",
             "TELEPHONE": "905-415-8595",
@@ -18,13 +18,13 @@
             "WEBSITEURL": " ",
             "EMAIL": "yanw@gemterra.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 27,
+            "SUMM_FREEHOLD": 30,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 27,
-            "SUMM_CC": 0,
+            "SUMM_TOTAL": 30,
+            "SUMM_CC": 2,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -91,15 +91,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Mill House By Gemterra",
-            "Project Status": null,
+            "Condo_Project_Name": "Mill House By Gemterra",
+            "Project_Status": "Pending",
             "Location": "MARKHAM",
             "Address": " 9064-9110 Woodbine Ave. ",
-            "# of Units": 33,
-            "# of Terminations": null,
+            "#_of_Units": 33,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B42685",
+            "Account_Number": "B42685",
             "Umbrella": "IN8 Developments",
-            "Umbrella ID": "12538430",
-            "VB_NAME": "In8 (Sage 5) Developments Inc.",
+            "Umbrella_ID": "12538430",
+            "VB_Name": "In8 (Sage 5) Developments Inc.",
             "OPERATINGNAME": null,
             "CITY": "Waterloo",
-            "HCRA_INITIALLICENSEDATE": "2013-03-05",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2024-03-05 05:00:00.000 +0000",
-            "Expiry Date": "2025-03-06",
+            "HCRA_INITIALLICENSEDATE": "2013-03-05 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2025-03-06T06:00:07.000Z",
+            "Expiry_Date": "2025-03-06 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "3-180 Columbia Street West",
             "TELEPHONE": "416-880-7310",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.sagecondos.ca",
             "EMAIL": "darryl@sagecondos.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -307,15 +307,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Sage 5",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Sage 5",
+            "Project_Status": "Completed",
             "Location": "WATERLOO",
             "Address": " 280 Lester St. ",
-            "# of Units": 167,
-            "# of Terminations": null,
+            "#_of_Units": 167,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-03-16"
+            "Last_Status_Update": "2017-03-16 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

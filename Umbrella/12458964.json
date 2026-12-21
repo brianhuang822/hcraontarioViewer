@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Tower Hill",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 6,
-            "TOTALUNITS": 877,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Tower Hill",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 6,
+            "TotalUnits": "422603",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "8500 Leslie Street",
             "TELEPHONE": "416-361-1399",
             "FAX": "416-361-6181",
             "WEBSITEURL": null,
             "EMAIL": "alissao@towerhill.ca",
-            "SUMM_FREEHOLD": 274,
+            "SUMM_FREEHOLD": 422,
             "SUMM_CONDO": 603,
-            "SUMM_TOTAL": 877,
+            "SUMM_TOTAL": 1025,
             "SUMM_CC": 6,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,40 +30,46 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "50 Rosehill Avenue Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B36151",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "336 Spadina Road Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B36152",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2221 Yonge Holdings Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B42718",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "2221 Yonge Holdings Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B42718",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Tower Hill Homes Corporation",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B40993",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Tower Hill Homes Corporation",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B40993",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "336 Spadina Road Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B36152",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Tower Hill Developments (Richmond Hill) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41209",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Tower Hill Developments (Richmond Hill) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41209",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Tower Hill Homes Seaton Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46131",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Tower Hill Homes Seaton Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46131",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "50 Rosehill Avenue Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B36151",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -180,37 +186,37 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "2221 Yonge Condominiums On Yonge at Eglington",
-            "Account Number": "B42718",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "2221 Yonge Condominiums On Yonge at Eglington",
+            "Account_Number": "B42718",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 2221 Yonge St. ",
-            "# of Units": 605,
-            "# of Terminations": null,
+            "Address": "2221 Yonge St.",
+            "#_of_Units": 605,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-06-10"
+            "Last_Status_Update": "2021-06-10 00:00:00"
         },
         {
-            "Condo Project Name": "Churchill Park Condominiums",
-            "Account Number": "B36152",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Churchill Park Condominiums",
+            "Account_Number": "B36152",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "336 Spadina Rd.",
-            "# of Units": 45,
-            "# of Terminations": null,
+            "#_of_Units": 45,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2011-11-09"
+            "Last_Status_Update": "2011-11-09 00:00:00"
         },
         {
-            "Condo Project Name": "Pleasant Boulevard Townhomes",
-            "Account Number": "B36151",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Pleasant Boulevard Townhomes",
+            "Account_Number": "B36151",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "45-107 Pleasant Blvd.",
-            "# of Units": 32,
-            "# of Terminations": null,
+            "#_of_Units": 32,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2008-05-22"
+            "Last_Status_Update": "2008-05-22 00:00:00"
         }
     ]
 }

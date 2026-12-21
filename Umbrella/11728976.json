@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Gareene Homes/VHL Developments",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 5,
-            "TOTALUNITS": 820,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 4910.72,
+            "UmbrellaName": "Gareene Homes/VHL Developments",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 5,
+            "TotalUnits": "0672",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "4910.72",
             "ADDRESS": "200 Yorkland Boulevard",
             "TELEPHONE": "416-391-4870",
             "FAX": "416-391-4967",
             "WEBSITEURL": "https://www.vhldevelopments.com",
             "EMAIL": "info@vhldevelopments.com",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 820,
-            "SUMM_TOTAL": 820,
+            "SUMM_CONDO": 672,
+            "SUMM_TOTAL": 672,
             "SUMM_CC": 5,
             "SUMM_MINOR": 2,
             "SUMM_MINOR_AMT": 4910.72,
@@ -30,34 +30,39 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "V.H.L. Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B27045",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Gareene Homes Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B21525",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "V.H.L. Developments (2150) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41390",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "V.H.L. Developments (2150) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41390",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "V.H.L. Developments (Markham Place) Inc.",
-            "MEMBEROPERATINGNAME": "Markham Place",
-            "MEMBERVBNUM": "B36318",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "V.H.L. Developments (Markham Place) Inc.",
+            "MemberOperatingName": "Markham Place",
+            "MemberVBNum": "B36318",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Gareene Homes Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B21525",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "V.H.L. Developments (Bluffs) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B42275",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "V.H.L. Developments (Bluffs) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B42275",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "V.H.L. Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B27045",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -240,92 +245,92 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "2150 Condos, Phase 3",
-            "Account Number": "B41390",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "2150 Condos, Phase 3",
+            "Account_Number": "B41390",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 2152 Lawrence Ave. E. ",
-            "# of Units": 132,
-            "# of Terminations": null,
+            "Address": "2152 Lawrence Ave. E.",
+            "#_of_Units": 132,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-07-27"
+            "Last_Status_Update": "2020-07-27 00:00:00"
         },
         {
-            "Condo Project Name": "2150 Condos, Phase 2",
-            "Account Number": "B41390",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "2150 Condos, Phase 2",
+            "Account_Number": "B41390",
+            "Project_Status": "Completed",
             "Location": "SCARBOROUGH",
             "Address": " 2150 Lawrence Ave., E. ",
-            "# of Units": 204,
-            "# of Terminations": null,
+            "#_of_Units": 204,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-04-17"
+            "Last_Status_Update": "2020-04-17 00:00:00"
         },
         {
-            "Condo Project Name": "Haven on the Bluffs",
-            "Account Number": "B42275",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Haven on the Bluffs",
+            "Account_Number": "B42275",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 22 East Haven Drive ",
-            "# of Units": 259,
-            "# of Terminations": null,
+            "Address": "22 East Haven Drive",
+            "#_of_Units": 259,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-04-16"
+            "Last_Status_Update": "2019-04-16 00:00:00"
         },
         {
-            "Condo Project Name": "2150",
-            "Account Number": "B41390",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "2150",
+            "Account_Number": "B41390",
+            "Project_Status": "Completed",
             "Location": "SCARBOROUGH",
             "Address": "1328 Birchmount Rd.",
-            "# of Units": 228,
-            "# of Terminations": null,
+            "#_of_Units": 228,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-01-13"
+            "Last_Status_Update": "2016-01-13 00:00:00"
         },
         {
-            "Condo Project Name": "Markham Place, Phase II",
-            "Account Number": "B36318",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Markham Place, Phase II",
+            "Account_Number": "B36318",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "6 Rosebank Dr.",
-            "# of Units": 203,
-            "# of Terminations": null,
+            "#_of_Units": 203,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2011-02-14"
+            "Last_Status_Update": "2011-02-14 00:00:00"
         },
         {
-            "Condo Project Name": "Markham Place",
-            "Account Number": "B36318",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Markham Place",
+            "Account_Number": "B36318",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "8 Rosebank Dr.",
-            "# of Units": 205,
-            "# of Terminations": null,
+            "#_of_Units": 205,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2010-05-04"
+            "Last_Status_Update": "2010-05-04 00:00:00"
         },
         {
-            "Condo Project Name": "SHEPPARD MANORS",
-            "Account Number": "B27045",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "SHEPPARD MANORS",
+            "Account_Number": "B27045",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "778 Sheppard Ave. W.",
-            "# of Units": 42,
-            "# of Terminations": null,
+            "#_of_Units": 42,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2003-01-17"
+            "Last_Status_Update": "2003-01-17 00:00:00"
         },
         {
-            "Condo Project Name": "BAYVIEW SHEPPARD MANORS",
-            "Account Number": "B27045",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "BAYVIEW SHEPPARD MANORS",
+            "Account_Number": "B27045",
+            "Project_Status": "Completed",
             "Location": "NORTH YORK",
             "Address": "9 Greenbriar Rd.",
-            "# of Units": 24,
-            "# of Terminations": null,
+            "#_of_Units": 24,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2000-05-25"
+            "Last_Status_Update": "2000-05-25 00:00:00"
         }
     ]
 }

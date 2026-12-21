@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B62185",
+            "Account_Number": "B62185",
             "Umbrella": "Sunrise",
-            "Umbrella ID": "12539692",
-            "VB_NAME": "Sunrise Acquisitions (Elmvale) Inc.",
+            "Umbrella_ID": "12539692",
+            "VB_Name": "Sunrise Acquisitions (Elmvale) Inc.",
             "OPERATINGNAME": "Sunrise Acquisitions (Elmvale) Inc.",
             "CITY": "Richmond Hill",
-            "HCRA_INITIALLICENSEDATE": "2023-05-11",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-30 14:46:35.000 +0000",
-            "Expiry Date": "2024-05-12",
+            "HCRA_INITIALLICENSEDATE": "2023-05-11 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2025-05-12T05:00:18.000Z",
+            "Expiry_Date": "2025-05-12 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "50 West Wilmot Street, Suite 100",
             "TELEPHONE": "905-597-3333",
@@ -18,7 +18,7 @@
             "WEBSITEURL": null,
             "EMAIL": "info@sunrisehomes.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -188,5 +188,27 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": [],
+    "builderInsolvency": [
+        {
+            "ACCOUNT": "Sunrise Acquisitions (Elmvale) Inc.",
+            "LICENSE_NUMBER": "B62185",
+            "LICENSE_STATUS": "Expired",
+            "OBD_BANNER_POSTED": "Yes",
+            "DOCUMENT_NAME": "Receivership Order",
+            "DOC_SHAREPOINT_URL": "https://hcraontario.sharepoint.com/:b:/s/CRMProdPublic/IQCag9b_Gh3GSbssMW-2NrjCASggH4Tj6mD-g2pD5QQKY9I",
+            "CRM_FLAG_ADDED": "Yes",
+            "RELATED_ENTITIES": "Yes",
+            "INSOLVENCY_PROCEEDING_TYPE": "Receivership",
+            "INSOLVENCY_FIRM": "Rosen Goldberg",
+            "PROJECT_NAMES": null,
+            "INSPECTION_OPENED": "No",
+            "DECISION_DATE": "2024-04-15",
+            "DATE_HCRA_INFORMED": "2024-05-10",
+            "INSOLVENCY_POSTED_DATE": null,
+            "INSOLVENCY_DISSOLVED_DATE": null,
+            "OBD_INTEGRATION_FIELD": "{\"Account\":\"Sunrise Acquisitions (Elmvale) Inc.\",\"licenceNumber\":\"B62185\",\"obdBannerPosted\":\"Yes\",\"DocumentName\":\"Receivership Order\",\"documentSharepointUrl\":\"https://hcraontario.sharepoint.com/:b:/s/CRMProdPublic/IQCag9b_Gh3GSbssMW-2NrjCASggH4Tj6mD-g2pD5QQKY9I\"}"
+        }
+    ]
 }

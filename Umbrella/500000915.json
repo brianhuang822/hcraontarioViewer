@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Urban Legend Group",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 322,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Urban Legend Group",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "0411",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "22 King Street South",
             "TELEPHONE": "519-279-0170",
             "FAX": null,
             "WEBSITEURL": "https://www.uldgroup.ca",
             "EMAIL": "pleveck@urbanlegendgroup.com",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 322,
-            "SUMM_TOTAL": 322,
+            "SUMM_CONDO": 411,
+            "SUMM_TOTAL": 411,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Northbridge Holdings Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46887",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Northbridge Holdings Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46887",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "VanLegend Erb LP",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B60692",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "VanLegend Erb LP",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B60692",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -90,48 +92,48 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Blackstone",
-            "Account Number": "B46887",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Moda",
+            "Account_Number": "B60692",
+            "Project_Status": "Completed",
+            "Location": "WATERLOO",
+            "Address": "312 Erb Street West",
+            "#_of_Units": 93,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2024-06-11 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Blackstone",
+            "Account_Number": "B46887",
+            "Project_Status": "Completed",
             "Location": "WATERLOO",
             "Address": " 247 Northfield Dr. E. ",
-            "# of Units": 79,
-            "# of Terminations": null,
+            "#_of_Units": 79,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-09-14"
+            "Last_Status_Update": "2021-09-14 00:00:00"
         },
         {
-            "Condo Project Name": "Blackstone",
-            "Account Number": "B46887",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Blackstone",
+            "Account_Number": "B46887",
+            "Project_Status": "Completed",
             "Location": "WATERLOO",
-            "Address": "251 Northfield Dr. E.",
-            "# of Units": 116,
-            "# of Terminations": null,
+            "Address": " 251 Northfield Dr. E. ",
+            "#_of_Units": 116,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-04-07"
+            "Last_Status_Update": "2021-04-07 00:00:00"
         },
         {
-            "Condo Project Name": "Blackstone",
-            "Account Number": "B46887",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Blackstone",
+            "Account_Number": "B46887",
+            "Project_Status": "Completed",
             "Location": "WATERLOO",
-            "Address": "255 Northfield Drive E",
-            "# of Units": 70,
-            "# of Terminations": null,
+            "Address": " 255 Northfield Drive E ",
+            "#_of_Units": 70,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-12-09"
-        },
-        {
-            "Condo Project Name": "Moda",
-            "Account Number": "B60692",
-            "Project Status": "In Progress",
-            "Location": "WATERLOO",
-            "Address": " 310, 312, 314, 316 Erb Street West ",
-            "# of Units": 93,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2020-12-09 00:00:00"
         }
     ]
 }

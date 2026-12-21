@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Manorwood Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 43,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Manorwood Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "1431",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "8611 Weston Road",
             "TELEPHONE": "905-850-1188",
             "FAX": null,
             "WEBSITEURL": "www.manorwoodhomes.ca",
             "EMAIL": "carolos@manorwoodhomes.ca",
             "SUMM_FREEHOLD": 14,
-            "SUMM_CONDO": 29,
-            "SUMM_TOTAL": 43,
+            "SUMM_CONDO": 31,
+            "SUMM_TOTAL": 45,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,34 +30,39 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Manorwood Homes Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B43879",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "2501310 Ontario Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B45289",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2798734 Ontario Limited",
-            "MEMBEROPERATINGNAME": "2798734 Ontario Limited",
-            "MEMBERVBNUM": "B60074",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Manorwood Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B43879",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2381423 Ontario Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B45446",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "2798734 Ontario Limited",
+            "MemberOperatingName": "2798734 Ontario Limited",
+            "MemberVBNum": "B60074",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2501310 Ontario Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B45289",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "2789170 Ontario Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48937",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2789170 Ontario Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48937",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "2381423 Ontario Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B45446",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -174,37 +179,37 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Fairways of Meaford",
-            "Account Number": "B48937",
-            "Project Status": "In Progress",
-            "Location": "MEAFORD",
-            "Address": "  Hilton Lane ",
-            "# of Units": 17,
-            "# of Terminations": null,
+            "Condo_Project_Name": "The Baysides",
+            "Account_Number": "B48937",
+            "Project_Status": "Completed",
+            "Location": "THORNBURY",
+            "Address": "11 Bay St.",
+            "#_of_Units": 6,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2023-12-29 00:00:00"
         },
         {
-            "Condo Project Name": "Snowbridge Towns",
-            "Account Number": "B45289",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Snowbridge Towns",
+            "Account_Number": "B45289",
+            "Project_Status": "Completed",
             "Location": "BLUE MOUNTAINS",
             "Address": " 171 Snowbridge Way ",
-            "# of Units": 25,
-            "# of Terminations": null,
+            "#_of_Units": 25,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-11-21"
+            "Last_Status_Update": "2019-11-21 00:00:00"
         },
         {
-            "Condo Project Name": "The Baysides",
-            "Account Number": "B48937",
-            "Project Status": "In Progress",
-            "Location": "THORNBURY",
-            "Address": " 11 Bay St. ",
-            "# of Units": 6,
-            "# of Terminations": null,
+            "Condo_Project_Name": "Fairways of Meaford",
+            "Account_Number": "B48937",
+            "Project_Status": "In Progress",
+            "Location": "MEAFORD",
+            "Address": "Hilton Lane",
+            "#_of_Units": 17,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ]
 }

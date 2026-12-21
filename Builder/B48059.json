@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48059",
+            "Account_Number": "B48059",
             "Umbrella": "Valour Group",
-            "Umbrella ID": "12544082",
-            "VB_NAME": "Ayr Meadows Development Inc.",
+            "Umbrella_ID": "12544082",
+            "VB_Name": "Ayr Meadows Development Inc.",
             "OPERATINGNAME": "Windsong",
             "CITY": "Burlington",
-            "HCRA_INITIALLICENSEDATE": "2023-03-22",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-03-22 19:56:32.000 +0000",
-            "Expiry Date": "2024-03-23",
+            "HCRA_INITIALLICENSEDATE": "2023-03-22 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2026-03-23T05:00:23.000Z",
+            "Expiry_Date": "2026-03-23 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "3410 South Service Road",
             "TELEPHONE": "289-288-3430",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "https://valourgroup.ca/windsong/",
             "EMAIL": "rnorman@valourgroup.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 9,
+            "SUMM_TOTAL": 9,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -189,15 +189,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Windsong",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Windsong",
+            "Project_Status": "Completed",
             "Location": "NORTH DUMFRIES",
-            "Address": " 150 Northumberland ",
-            "# of Units": 26,
-            "# of Terminations": null,
+            "Address": "Ayr Meadows Crescent",
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2024-05-08 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Windsong",
+            "Project_Status": "In Progress",
+            "Location": "NORTH DUMFRIES",
+            "Address": "150 Northumberland St.",
+            "#_of_Units": 14,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B62341",
+            "Account_Number": "B62341",
             "Umbrella": "Trinity Point",
-            "Umbrella ID": "12552868",
-            "VB_NAME": "Everlook Investments Inc.",
+            "Umbrella_ID": "12552868",
+            "VB_Name": "Everlook Investments Inc.",
             "OPERATINGNAME": null,
             "CITY": "Concord",
-            "HCRA_INITIALLICENSEDATE": "2023-07-19",
+            "HCRA_INITIALLICENSEDATE": "2023-07-19 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-07-19 12:44:25.000 +0000",
-            "Expiry Date": "2024-07-20",
+            "HCRA_LICENSERENEWEDON": "2026-09-14T17:48:27.000Z",
+            "Expiry_Date": "2027-07-20 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "8700 Dufferin Street",
             "TELEPHONE": null,
@@ -18,7 +18,7 @@
             "WEBSITEURL": "https://www.trinitypoint.com",
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -200,6 +200,18 @@
             "MEMBERLICENCESTATUS": "Licensed"
         }
     ],
-    "builderCondoProjects": [],
-    "builderConditions": []
+    "builderCondoProjects": [
+        {
+            "Condo_Project_Name": "Noble Residences",
+            "Project_Status": "In Progress",
+            "Location": "VAUGHAN",
+            "Address": "9929 Keele Street",
+            "#_of_Units": 114,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        }
+    ],
+    "builderConditions": [],
+    "builderNOPs": []
 }

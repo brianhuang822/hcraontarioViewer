@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44752",
+            "Account_Number": "B44752",
             "Umbrella": "Lamb Development",
-            "Umbrella ID": "12397209",
-            "VB_NAME": "L Richmond Corp.",
+            "Umbrella_ID": "12397209",
+            "VB_Name": "L Richmond Corp.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2015-10-28",
+            "HCRA_INITIALLICENSEDATE": "2015-10-28 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-10-24 15:34:48.000 +0000",
-            "Expiry Date": "2024-10-29",
-            "RENL_IN_PROCESS_FLAG": "N",
+            "HCRA_LICENSERENEWEDON": "2025-10-28T16:51:07.000Z",
+            "Expiry_Date": "2026-10-29 00:00:00",
+            "RENL_IN_PROCESS_FLAG": "Y",
             "ADDRESS": "778 King Street West",
             "TELEPHONE": "416-368-5262",
             "FAX": "416-368-5114",
-            "WEBSITEURL": " ",
+            "WEBSITEURL": null,
             "EMAIL": "warranty@lambdevcorp.com",
-            "ACCOUNTNUMBER": "B44752",
-            "Total Outstanding Amount": 8771.25,
-            "TAB": 0,
-            "BREACH": 8771.25,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 114,
-            "SUMM_TOTAL": 114,
+            "SUMM_CONDO": 117,
+            "SUMM_TOTAL": 117,
             "SUMM_CC": 1,
             "SUMM_MINOR": 1,
             "SUMM_MINOR_AMT": 7500,
@@ -281,15 +281,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Woodsworth",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Woodsworth",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": " 452-458 Richmond St. W. ",
-            "# of Units": 125,
-            "# of Terminations": null,
+            "#_of_Units": 125,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-06-30"
+            "Last_Status_Update": "2022-06-30 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

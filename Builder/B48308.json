@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48308",
+            "Account_Number": "B48308",
             "Umbrella": "Branthaven Homes",
-            "Umbrella ID": "11374",
-            "VB_NAME": "Branthaven Turnberry Inc.",
+            "Umbrella_ID": "11374",
+            "VB_Name": "Branthaven Turnberry Inc.",
             "OPERATINGNAME": null,
             "CITY": "Burlington",
-            "HCRA_INITIALLICENSEDATE": "2020-06-24",
+            "HCRA_INITIALLICENSEDATE": "2020-06-24 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-26 19:34:43.000 +0000",
-            "Expiry Date": "2024-06-25",
+            "HCRA_LICENSERENEWEDON": "2026-09-04T13:10:22.000Z",
+            "Expiry_Date": "2027-06-25 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "720 Oval Court",
             "TELEPHONE": "905-333-8364",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "https://www.branthaven.com/community/millcroft-burlington/",
             "EMAIL": "dputica@branthaven.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 11,
-            "SUMM_TOTAL": 11,
+            "SUMM_CONDO": 62,
+            "SUMM_TOTAL": 62,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -566,25 +566,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Millcroft Towns",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Millcroft Towns",
+            "Project_Status": "Completed",
             "Location": "BURLINGTON",
-            "Address": " 2273 Turnberry Road ",
-            "# of Units": 34,
-            "# of Terminations": null,
+            "Address": "2273 Turnberry Road",
+            "#_of_Units": 39,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2024-08-01 00:00:00"
         },
         {
-            "Condo Project Name": "Millcroft Towns",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Millcroft Towns",
+            "Project_Status": "Completed",
             "Location": "BURLINGTON",
-            "Address": " 2273 Turnberry Road ",
-            "# of Units": 33,
-            "# of Terminations": null,
+            "Address": "2273 Turnberry Road",
+            "#_of_Units": 28,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2024-01-25 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

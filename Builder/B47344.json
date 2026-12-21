@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47344",
+            "Account_Number": "B47344",
             "Umbrella": "DiCenzo Homes",
-            "Umbrella ID": "12547585",
-            "VB_NAME": "Monterey Heights Development Corporation",
+            "Umbrella_ID": "12547585",
+            "VB_Name": "Monterey Heights Development Corporation",
             "OPERATINGNAME": null,
             "CITY": "Hamilton",
-            "HCRA_INITIALLICENSEDATE": "2019-03-20",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-11-14 20:20:22.000 +0000",
-            "Expiry Date": "2021-08-18",
+            "HCRA_INITIALLICENSEDATE": "2019-03-20 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2026-08-19T05:01:11.000Z",
+            "Expiry_Date": "2021-08-18 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1070 Stone Church Road East",
             "TELEPHONE": "905-575-6969",
@@ -18,7 +18,7 @@
             "WEBSITEURL": null,
             "EMAIL": "lgomez@nexusdevelopments.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -134,35 +134,36 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Monterey Heights",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Monterey Heights",
+            "Project_Status": "Completed",
             "Location": "ANCASTER",
             "Address": " 591 Garner Rd. ",
-            "# of Units": 28,
-            "# of Terminations": null,
+            "#_of_Units": 28,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-01-22"
+            "Last_Status_Update": "2021-01-22 00:00:00"
         },
         {
-            "Condo Project Name": "Monterey Heights",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Monterey Heights",
+            "Project_Status": "Completed",
             "Location": "ANCASTER",
-            "Address": " 591 Garner Rd. ",
-            "# of Units": 79,
-            "# of Terminations": null,
+            "Address": "591 Garner Rd.",
+            "#_of_Units": 79,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-11-04"
+            "Last_Status_Update": "2020-11-04 00:00:00"
         },
         {
-            "Condo Project Name": "Monterey Heights",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Monterey Heights",
+            "Project_Status": "Completed",
             "Location": "ANCASTER",
             "Address": " 591 Garner Rd. ",
-            "# of Units": 51,
-            "# of Terminations": null,
+            "#_of_Units": 51,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-12-12"
+            "Last_Status_Update": "2019-12-12 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

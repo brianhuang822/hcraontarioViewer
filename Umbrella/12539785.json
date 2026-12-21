@@ -1,17 +1,17 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Burnac Group",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 3,
-            "TOTALUNITS": 174,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Burnac Group",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 3,
+            "TotalUnits": "1173",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "44 St. Clair Ave West",
             "TELEPHONE": "416-925-9095",
             "FAX": "416-925-9401",
@@ -30,34 +30,32 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Lakeburn Land Capital Corporation",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B31390",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Burnac Enterprises Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41299",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Burnac Corporation",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B27417",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Lakeburn Land Capital Corporation",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B31390",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Burnac Holdings Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B39045",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Burnac Holdings Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B39045",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Burnac Enterprises Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41299",
-            "MEMBERLICENCESTATUS": "Licensed"
-        },
-        {
-            "MEMBERNAME": "Delisle Properties Limited",
-            "MEMBEROPERATINGNAME": "Thirty Three Delisle Avenue",
-            "MEMBERVBNUM": "B27416",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Delisle Properties Limited",
+            "MemberOperatingName": "Thirty Three Delisle Avenue",
+            "MemberVBNum": "B27416",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -174,48 +172,48 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "The Bedford",
-            "Account Number": "B41299",
-            "Project Status": "In Progress",
-            "Location": "TORONTO",
-            "Address": " 287 Davenport Rd and 141, 143, & 145 Bedford Rd. ",
-            "# of Units": 96,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "South Hill on Madision",
-            "Account Number": "B39045",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "South Hill on Madision",
+            "Account_Number": "B39045",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "377 Madison Ave.",
-            "# of Units": 164,
-            "# of Terminations": null,
+            "#_of_Units": 164,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-10-10"
+            "Last_Status_Update": "2018-10-10 00:00:00"
         },
         {
-            "Condo Project Name": "277 Davenport",
-            "Account Number": "B41299",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "277 Davenport",
+            "Account_Number": "B41299",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "277 Davenport Rd.",
-            "# of Units": 9,
-            "# of Terminations": null,
+            "#_of_Units": 9,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-09-07"
+            "Last_Status_Update": "2018-09-07 00:00:00"
         },
         {
-            "Condo Project Name": "85 BLOOR AT YONGE",
-            "Account Number": "B31390",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "85 BLOOR AT YONGE",
+            "Account_Number": "B31390",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": " 85 Bloor St E ",
-            "# of Units": 252,
-            "# of Terminations": null,
+            "#_of_Units": 252,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2006-01-04"
+            "Last_Status_Update": "2006-01-04 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "The Bedford",
+            "Account_Number": "B41299",
+            "Project_Status": "In Progress",
+            "Location": "TORONTO",
+            "Address": "287 Davenport Rd",
+            "#_of_Units": 63,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B13826",
+            "Account_Number": "B13826",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Sloot Construction Ltd.",
+            "Umbrella_ID": null,
+            "VB_Name": "Sloot Construction Ltd.",
             "OPERATINGNAME": null,
             "CITY": "Arkell",
-            "HCRA_INITIALLICENSEDATE": "1986-06-26",
+            "HCRA_INITIALLICENSEDATE": "1986-06-26 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-12 15:50:05.000 +0000",
-            "Expiry Date": "2024-07-27",
+            "HCRA_LICENSERENEWEDON": "2026-06-04T20:00:46.000Z",
+            "Expiry_Date": "2027-07-27 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "599 Arkell Road",
             "TELEPHONE": "519-836-6142",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.slootconstruction.com",
             "EMAIL": "admin@slootconstruction.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 56,
+            "SUMM_FREEHOLD": 40,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 56,
+            "SUMM_TOTAL": 40,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -72,25 +72,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Green Valley Estates",
-            "Project Status": null,
+            "Condo_Project_Name": "Green Valley Estates",
+            "Project_Status": "Pending",
             "Location": "GUELPH",
             "Address": "15 Yarl Place",
-            "# of Units": 8,
-            "# of Terminations": null,
+            "#_of_Units": 8,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "Fox Run Manors/Fox Run Estates II",
-            "Project Status": null,
+            "Condo_Project_Name": "Fox Run Manors/Fox Run Estates II",
+            "Project_Status": "Pending",
             "Location": "PUSLINCH",
             "Address": "Timberwalk Drive And Brooklyn Lane",
-            "# of Units": 15,
-            "# of Terminations": null,
+            "#_of_Units": 15,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

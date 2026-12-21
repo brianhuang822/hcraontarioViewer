@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47174",
+            "Account_Number": "B47174",
             "Umbrella": "Homes By John Bruce Robinson",
-            "Umbrella ID": "12449872",
-            "VB_NAME": "John Bruce Robinson Properties Inc.",
+            "Umbrella_ID": "12449872",
+            "VB_Name": "John Bruce Robinson Properties Inc.",
             "OPERATINGNAME": null,
             "CITY": "Binbrook",
-            "HCRA_INITIALLICENSEDATE": "2018-09-11",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-08-01 20:56:41.000 +0000",
-            "Expiry Date": "2024-09-12",
+            "HCRA_INITIALLICENSEDATE": "2018-09-11 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2026-09-12T05:00:20.000Z",
+            "Expiry_Date": "2026-09-12 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "2620 Binbrook Road",
             "TELEPHONE": "905-692-1741",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "http://www.homesbyjbr.com",
             "EMAIL": "joelle@homesbyjbr.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 37,
-            "SUMM_TOTAL": 37,
+            "SUMM_CONDO": 48,
+            "SUMM_TOTAL": 48,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -110,25 +110,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Heritage Place",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Heritage Place",
+            "Project_Status": "Completed",
             "Location": "BINBROOK",
-            "Address": " 2620 Binbrook Road ",
-            "# of Units": 12,
-            "# of Terminations": null,
+            "Address": "2620 Binbrook Road",
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2023-11-28"
+            "Last_Status_Update": "2023-11-28 00:00:00"
         },
         {
-            "Condo Project Name": "The Manse",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Manse",
+            "Project_Status": "Completed",
             "Location": "GLANBROOK",
             "Address": " 2605 Binbrook Road East ",
-            "# of Units": 36,
-            "# of Terminations": null,
+            "#_of_Units": 36,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-01-13"
+            "Last_Status_Update": "2021-01-13 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Slubor Group",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 2,
-            "TOTALUNITS": 20,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 974.27,
+            "UmbrellaName": "Slubor Group",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 2,
+            "TotalUnits": "60",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "974.27",
             "ADDRESS": "15 Belsize Dr.",
             "TELEPHONE": "416/841-0368",
             "FAX": "647/343-2588",
             "WEBSITEURL": " ",
             "EMAIL": "evgenyyoni@rogers.com",
-            "SUMM_FREEHOLD": 20,
+            "SUMM_FREEHOLD": 6,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 20,
+            "SUMM_TOTAL": 6,
             "SUMM_CC": 2,
             "SUMM_MINOR": 1,
             "SUMM_MINOR_AMT": 974.27,
@@ -30,22 +30,25 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "On The Avenue Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B42356",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Slubor Group Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B31544",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Slubor Group Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B31544",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "On The Avenue Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B42356",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Slubor Group Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B39129",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Slubor Group Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B39129",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -140,15 +143,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "On The Avenue",
-            "Account Number": "B42356",
-            "Project Status": null,
+            "Condo_Project_Name": "On The Avenue",
+            "Account_Number": "B42356",
+            "Project_Status": "Pending",
             "Location": "TORONTO",
             "Address": "Burnaby Blvd.",
-            "# of Units": 18,
-            "# of Terminations": null,
+            "#_of_Units": 18,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ]
 }

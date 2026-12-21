@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60707",
+            "Account_Number": "B60707",
             "Umbrella": "Valente Development",
-            "Umbrella ID": "12520665",
-            "VB_NAME": "Kingstown Development Inc.",
+            "Umbrella_ID": "12520665",
+            "VB_Name": "Kingstown Development Inc.",
             "OPERATINGNAME": null,
             "CITY": "Windsor",
-            "HCRA_INITIALLICENSEDATE": "2021-11-10",
+            "HCRA_INITIALLICENSEDATE": "2021-11-10 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-12-09 11:21:36.000 +0000",
-            "Expiry Date": "2024-11-11",
+            "HCRA_LICENSERENEWEDON": "2026-12-02T18:59:58.000Z",
+            "Expiry_Date": "2027-11-11 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
-            "ADDRESS": "2985 Dougall Avenue",
-            "TELEPHONE": "519-966-7777",
+            "ADDRESS": "2985 Dougall Ave",
+            "TELEPHONE": "519-966-6157",
             "FAX": "519-972-8271",
             "WEBSITEURL": null,
-            "EMAIL": "jen@valentecorp.com",
+            "EMAIL": "katie@valentecorp.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": null,
-            "SUMM_CONDO": null,
-            "SUMM_TOTAL": null,
-            "SUMM_CC": null,
-            "SUMM_MINOR": null,
-            "SUMM_MINOR_AMT": null,
-            "SUMM_MAJOR": null,
-            "SUMM_MAJOR_AMT": null,
-            "SUMM_TOTAL_CLAIMS": null
+            "SUMM_FREEHOLD": 0,
+            "SUMM_CONDO": 39,
+            "SUMM_TOTAL": 39,
+            "SUMM_CC": 0,
+            "SUMM_MINOR": 0,
+            "SUMM_MINOR_AMT": 0,
+            "SUMM_MAJOR": 0,
+            "SUMM_MAJOR_AMT": 0,
+            "SUMM_TOTAL_CLAIMS": 0
         }
     ],
     "builderPDOs": [
@@ -134,15 +134,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Kingstown Commons",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Kingstown Commons",
+            "Project_Status": "Completed",
             "Location": "KINGSVILLE",
-            "Address": " 190 Main St. E. ",
-            "# of Units": 57,
-            "# of Terminations": null,
+            "Address": "190 Main St. E.",
+            "#_of_Units": 57,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2024-06-10 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

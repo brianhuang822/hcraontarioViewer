@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46320",
+            "Account_Number": "B46320",
             "Umbrella": "Restauri Homes - Chappel",
-            "Umbrella ID": "12546745",
-            "VB_NAME": "2566964 Ontario Inc.",
+            "Umbrella_ID": "12546745",
+            "VB_Name": "2566964 Ontario Inc.",
             "OPERATINGNAME": null,
             "CITY": "Hamilton",
-            "HCRA_INITIALLICENSEDATE": "2017-07-14",
+            "HCRA_INITIALLICENSEDATE": "2017-07-14 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-23 19:55:34.000 +0000",
-            "Expiry Date": "2024-07-15",
+            "HCRA_LICENSERENEWEDON": "2026-06-01T20:31:32.000Z",
+            "Expiry_Date": "2027-07-15 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "161 Rebecca Street",
             "TELEPHONE": "289-389-7707",
@@ -18,7 +18,7 @@
             "WEBSITEURL": " ",
             "EMAIL": "lmdisilvestro@gmail.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 21,
@@ -91,25 +91,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Red Hill Towns",
-            "Project Status": null,
+            "Condo_Project_Name": "Red Hill Towns",
+            "Project_Status": "Pending",
             "Location": "HAMILTON",
             "Address": " 154 & 166 Mount Albion Rd. ",
-            "# of Units": 14,
-            "# of Terminations": null,
+            "#_of_Units": 14,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "Chapple Estates",
-            "Project Status": null,
+            "Condo_Project_Name": "Chapple Estates",
+            "Project_Status": "Pending",
             "Location": "HAMILTON",
             "Address": "120 Vineberg Dr., Units 36 - 40",
-            "# of Units": 5,
-            "# of Terminations": null,
+            "#_of_Units": 5,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

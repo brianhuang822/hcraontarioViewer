@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B7147",
+            "Account_Number": "B7147",
             "Umbrella": "Murchmount Homes",
-            "Umbrella ID": "12547223",
-            "VB_NAME": "Berkfife Limited",
+            "Umbrella_ID": "12547223",
+            "VB_Name": "Berkfife Limited",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "1981-07-21",
+            "HCRA_INITIALLICENSEDATE": "1981-07-21 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-08-25 20:44:03.000 +0000",
-            "Expiry Date": "2024-08-22",
+            "HCRA_LICENSERENEWEDON": "2026-06-25T12:21:09.000Z",
+            "Expiry_Date": "2027-08-22 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "36 York Ridge Road",
             "TELEPHONE": "416-671-7609",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.berkfife.com",
             "EMAIL": "mchung@murchmount.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 3,
+            "SUMM_FREEHOLD": 1,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 3,
+            "SUMM_TOTAL": 1,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -84,15 +84,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "BAUHINIA COURT ON KENNEDY",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "BAUHINIA COURT ON KENNEDY",
+            "Project_Status": "Completed",
             "Location": "SCARBOROUGH",
             "Address": "2351 Kennedy Rd.",
-            "# of Units": 78,
-            "# of Terminations": null,
+            "#_of_Units": 78,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2001-02-22"
+            "Last_Status_Update": "2001-02-22 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

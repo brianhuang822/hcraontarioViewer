@@ -1,24 +1,24 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48347",
+            "Account_Number": "B48347",
             "Umbrella": "Treasure Hill",
-            "Umbrella ID": "12045635",
-            "VB_NAME": "Villalago Residences Inc.",
+            "Umbrella_ID": "12045635",
+            "VB_Name": "Villalago Residences Inc.",
             "OPERATINGNAME": null,
             "CITY": "Vaughan",
-            "HCRA_INITIALLICENSEDATE": "2020-06-01",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-28 15:20:50.000 +0000",
-            "Expiry Date": "2024-06-02",
+            "HCRA_INITIALLICENSEDATE": "2020-06-01 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2024-08-07T18:37:07.000Z",
+            "Expiry_Date": "2024-06-02 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "101 Bradwick Drive",
             "TELEPHONE": "416-987-5500",
             "FAX": "905/326-3600",
             "WEBSITEURL": "treasurehill.com",
-            "EMAIL": "joyceb@treasurehill.com",
+            "EMAIL": "tarion@treasurehill.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 116,
@@ -954,15 +954,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Avant Urban Towns",
-            "Project Status": null,
+            "Condo_Project_Name": "Avant Urban Towns",
+            "Project_Status": "Pending",
             "Location": "CALEDON",
-            "Address": " 9023 5 Side Road ",
-            "# of Units": 104,
-            "# of Terminations": null,
+            "Address": "9023 5 Side Road",
+            "#_of_Units": 104,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B33891",
+            "Account_Number": "B33891",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Tarada Homes Ltd.",
+            "Umbrella_ID": null,
+            "VB_Name": "Tarada Homes Ltd.",
             "OPERATINGNAME": null,
             "CITY": "Thorold",
-            "HCRA_INITIALLICENSEDATE": "2003-11-07",
+            "HCRA_INITIALLICENSEDATE": "2003-11-07 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-09 12:09:20.000 +0000",
-            "Expiry Date": "2024-11-08",
+            "HCRA_LICENSERENEWEDON": "2026-12-07T17:59:22.000Z",
+            "Expiry_Date": "2027-11-08 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "12 Regent Street",
             "TELEPHONE": "905-227-6000",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "https://taradahomes.com",
             "EMAIL": "serge.carpino@sympatico.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
+            "SUMM_FREEHOLD": 1,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_TOTAL": 1,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -85,5 +85,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,17 +1,17 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Sabrina Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": 127803.48,
-            "OUTSTANDINGAMTTAB": 2616.64,
-            "BREACH": 125186.84,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 7,
-            "TOTALUNITS": 18,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 159273.86,
+            "UmbrellaName": "Sabrina Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 7,
+            "TotalUnits": null,
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "156588.86",
             "ADDRESS": "4080 Confederation Parkway",
             "TELEPHONE": "905-566-0944",
             "FAX": null,
@@ -21,49 +21,55 @@
             "SUMM_CONDO": 0,
             "SUMM_TOTAL": 18,
             "SUMM_CC": 7,
-            "SUMM_MINOR": 7,
-            "SUMM_MINOR_AMT": 159273.86,
+            "SUMM_MINOR": 5,
+            "SUMM_MINOR_AMT": 156588.86,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 159273.86
+            "SUMM_TOTAL_CLAIMS": 156588.86
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "F.A Holding Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B43807",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "F.A Holding Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B43807",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Sabrina Property Management Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B42202",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Sabrina Homes (Mayfield Acquisitions) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47387",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Sabrina Homes Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B44355",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Sabrina Property Management Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B42202",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1000395155 Ontario Inc.",
-            "MEMBEROPERATINGNAME": "1000395155 Ontario Inc.",
-            "MEMBERVBNUM": "B61943",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "1000395155 Ontario Inc.",
+            "MemberOperatingName": "1000395155 Ontario Inc.",
+            "MemberVBNum": "B61943",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Sabrina Homes (Burloak Acquisition) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47953",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Sabrina Homes (Burloak Acquisition) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47953",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Sabrina Homes (Mayfield Acquisitions) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47387",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Sabrina Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B44355",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -222,5 +228,17 @@
             "OBC_WARRANTED_DEFECTS": 0
         }
     ],
-    "umbrellaCondoProjects": []
+    "umbrellaCondoProjects": [
+        {
+            "Condo_Project_Name": "Muse Towns",
+            "Account_Number": "B61943",
+            "Project_Status": "In Progress",
+            "Location": "NIAGARA FALLS",
+            "Address": " 2294 Thompson Road ",
+            "#_of_Units": 31,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        }
+    ]
 }

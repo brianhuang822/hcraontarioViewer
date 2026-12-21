@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48224",
+            "Account_Number": "B48224",
             "Umbrella": "NAHID",
-            "Umbrella ID": "12552263",
-            "VB_NAME": "Nahid Corporation",
+            "Umbrella_ID": "12552263",
+            "VB_Name": "Nahid Corporation",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2021-01-15",
+            "HCRA_INITIALLICENSEDATE": "2021-01-15 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-12-12 21:32:32.000 +0000",
-            "Expiry Date": "2025-01-16",
+            "HCRA_LICENSERENEWEDON": "2025-11-27T16:22:37.000Z",
+            "Expiry_Date": "2027-01-16 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "31 Scarsdale Road",
             "TELEPHONE": "647-345-2442",
@@ -18,13 +18,13 @@
             "WEBSITEURL": "https://www.nahidcorp.com",
             "EMAIL": "wlong@nahidcorp.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
+            "SUMM_CONDO": 96,
+            "SUMM_TOTAL": 96,
+            "SUMM_CC": 4,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -135,5 +135,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

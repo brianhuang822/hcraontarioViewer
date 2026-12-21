@@ -1,17 +1,17 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Soloe Development",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 8,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 3150,
+            "UmbrellaName": "Soloe Development",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "08",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "210539.80",
             "ADDRESS": "P.O. Box 20029 Tower Hll",
             "TELEPHONE": "905/883-6457",
             "FAX": "905/883-0431",
@@ -20,26 +20,28 @@
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 8,
             "SUMM_TOTAL": 8,
-            "SUMM_CC": 0,
+            "SUMM_CC": 1,
             "SUMM_MINOR": 1,
-            "SUMM_MINOR_AMT": 3150,
+            "SUMM_MINOR_AMT": 210539.8,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 3150
+            "SUMM_TOTAL_CLAIMS": 210539.8
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "The BTB Group Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B42338",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Gchiar Enterprises Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B43364",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Gchiar Enterprises Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B43364",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "The BTB Group Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B42338",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -156,15 +158,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "The Gables of Bradford",
-            "Account Number": "B43364",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Gables of Bradford",
+            "Account_Number": "B43364",
+            "Project_Status": "Completed",
             "Location": "BRADFORD",
             "Address": "128 Barrie St.",
-            "# of Units": 16,
-            "# of Terminations": null,
+            "#_of_Units": 16,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-05-24"
+            "Last_Status_Update": "2018-05-24 00:00:00"
         }
     ]
 }

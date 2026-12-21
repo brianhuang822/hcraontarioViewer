@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48389",
+            "Account_Number": "B48389",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Brookshore Homes Ltd.",
+            "Umbrella_ID": null,
+            "VB_Name": "Brookshore Homes Ltd.",
             "OPERATINGNAME": null,
-            "CITY": "Woodbridge",
-            "HCRA_INITIALLICENSEDATE": "2020-08-10",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-08-10 04:00:00.000 +0000",
-            "Expiry Date": "2024-08-11",
+            "CITY": "Toronto",
+            "HCRA_INITIALLICENSEDATE": "2020-08-10 00:00:00",
+            "LICENCE_STATUS": "Licensed with Conditions",
+            "HCRA_LICENSERENEWEDON": "2026-11-26T16:14:22.000Z",
+            "Expiry_Date": "2027-11-20 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
-            "ADDRESS": "9980 Keele St.",
-            "TELEPHONE": "289-474-5322",
+            "ADDRESS": "65 Queen St. West, Suite #605",
+            "TELEPHONE": "416-238-5055",
             "FAX": null,
             "WEBSITEURL": "www.brookeshorehomes.ca",
-            "EMAIL": "joetiano@brookshorehomes.ca",
+            "EMAIL": "btannenbaum@tdbadvisory.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 5,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 5,
+            "SUMM_FREEHOLD": 6,
+            "SUMM_CONDO": 5,
+            "SUMM_TOTAL": 11,
             "SUMM_CC": 1,
             "SUMM_MINOR": 1,
             "SUMM_MINOR_AMT": 6348.85,
@@ -72,15 +72,42 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Allure in Barrie",
-            "Project Status": null,
+            "Condo_Project_Name": "Allure in Barrie",
+            "Project_Status": "Pending",
             "Location": "BARRIE",
-            "Address": " 8 Teck Road ",
-            "# of Units": 17,
-            "# of Terminations": null,
+            "Address": "8 Teck Road",
+            "#_of_Units": 17,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [
+        {
+            "HCRA_DESCRIPTION": "Under the receivership of TDB Restructuring Limited, all licensed activities of Brookshore Homes Ltd. are restricted, exclusively, to the vending of:\n \n• 3 Hampton Lane \n• 4 Hampton Lane \n• 5 Hampton Lane \n• 9 Hampton Lane \n• 11 Hampton Lane \n• 13 Hampton Lane \n• 15 Hampton Lane \n• 10 Hampton Lane \n• 7 Hampton Lane",
+            "HCRA_EFFECTIVEDATE": "2026-11-25T05:00:00.000Z"
+        }
+    ],
+    "builderNOPs": [],
+    "builderInsolvency": [
+        {
+            "ACCOUNT": "Brookshore Homes Ltd.",
+            "LICENSE_NUMBER": "B48389",
+            "LICENSE_STATUS": "Licensed with Conditions",
+            "OBD_BANNER_POSTED": "Yes",
+            "DOCUMENT_NAME": "",
+            "DOC_SHAREPOINT_URL": "https://hcraontario.sharepoint.com/:b:/s/CRMProdPublic/IQCnmKzuW6ZATLdTBSny6CebAe86hhvHOkvPaHyiV3NJ_Vs",
+            "CRM_FLAG_ADDED": "Yes",
+            "RELATED_ENTITIES": "No",
+            "INSOLVENCY_PROCEEDING_TYPE": "Receivership",
+            "INSOLVENCY_FIRM": "TDB Restructuring",
+            "PROJECT_NAMES": null,
+            "INSPECTION_OPENED": "No",
+            "DECISION_DATE": "2026-11-13",
+            "DATE_HCRA_INFORMED": "2026-12-02",
+            "INSOLVENCY_POSTED_DATE": null,
+            "INSOLVENCY_DISSOLVED_DATE": null,
+            "OBD_INTEGRATION_FIELD": "{\"Account\":\"Brookshore Homes Ltd.\",\"licenceNumber\":\"B48389\",\"obdBannerPosted\":\"Yes\",\"DocumentName\":\"\",\"documentSharepointUrl\":\"https://hcraontario.sharepoint.com/:b:/s/CRMProdPublic/IQCnmKzuW6ZATLdTBSny6CebAe86hhvHOkvPaHyiV3NJ_Vs\"}"
+        }
+    ]
 }

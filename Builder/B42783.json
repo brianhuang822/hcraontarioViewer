@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B42783",
+            "Account_Number": "B42783",
             "Umbrella": "Great Gulf Homes",
-            "Umbrella ID": "1487",
-            "VB_NAME": "RVLP Property Ltd.",
+            "Umbrella_ID": "1487",
+            "VB_Name": "RVLP Property Ltd.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2013-04-16",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-26 20:21:52.000 +0000",
-            "Expiry Date": "2024-04-17",
+            "HCRA_INITIALLICENSEDATE": "2013-04-16 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2025-04-17T05:00:29.000Z",
+            "Expiry_Date": "2025-04-17 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "351 King Street East",
             "TELEPHONE": "416-449-1340",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "http://www.greatgulf.com",
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 692,
-            "SUMM_TOTAL": 692,
+            "SUMM_CONDO": 693,
+            "SUMM_TOTAL": 693,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -1173,25 +1173,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Yonge & Rich",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Yonge & Rich",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 20 Lombard St, ",
-            "# of Units": 166,
-            "# of Terminations": null,
+            "Address": "20 Lombard St,",
+            "#_of_Units": 166,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-10-29"
+            "Last_Status_Update": "2021-10-29 00:00:00"
         },
         {
-            "Condo Project Name": "Yonge & Rich",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Yonge & Rich",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 25 Richmond St., E. ",
-            "# of Units": 528,
-            "# of Terminations": null,
+            "Address": "25 Richmond St., E.",
+            "#_of_Units": 528,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-07-21"
+            "Last_Status_Update": "2021-07-21 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

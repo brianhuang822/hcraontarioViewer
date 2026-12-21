@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B2667",
+            "Account_Number": "B2667",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Artisan Developments Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Artisan Developments Inc.",
             "OPERATINGNAME": "Artisan Developments Inc.",
             "CITY": "Sault Ste Marie",
-            "HCRA_INITIALLICENSEDATE": "1985-04-12",
+            "HCRA_INITIALLICENSEDATE": "1985-04-12 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-03-24 14:46:18.000 +0000",
-            "Expiry Date": "2024-04-13",
+            "HCRA_LICENSERENEWEDON": "2026-06-03T19:43:42.000Z",
+            "Expiry_Date": "2027-04-13 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "15 Prince Charles Crescent",
             "TELEPHONE": "705-942-4663",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "frank.vairo@shaw.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
+            "SUMM_FREEHOLD": 1,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_TOTAL": 1,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -113,5 +113,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

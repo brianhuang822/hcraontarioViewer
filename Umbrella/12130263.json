@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Canalfa Towers At Liberty Village",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": 8771.25,
-            "OUTSTANDINGAMTTAB": 0,
-            "BREACH": 8771.25,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 1153,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 7500,
-            "ADDRESS": "49 East Liberty Street, Unit 309",
+            "UmbrellaName": "Canalfa Towers At Liberty Village",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "0313",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "7500.00",
+            "ADDRESS": "49 East Liberty Street",
             "TELEPHONE": "416-214-5581",
             "FAX": "416-537-6094",
             "WEBSITEURL": "www.liveinliberty.com",
             "EMAIL": "eric@canalfa.com",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 1153,
-            "SUMM_TOTAL": 1153,
+            "SUMM_CONDO": 313,
+            "SUMM_TOTAL": 313,
             "SUMM_CC": 0,
             "SUMM_MINOR": 1,
             "SUMM_MINOR_AMT": 7500,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "CanAlfa Liberty Village Homes Inc.",
-            "MEMBEROPERATINGNAME": "Liberty Village",
-            "MEMBERVBNUM": "B32100",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "CanAlfa Liberty Village Homes Inc.",
+            "MemberOperatingName": "Liberty Village",
+            "MemberVBNum": "B32100",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Towers At Liberty Village Inc.",
-            "MEMBEROPERATINGNAME": "Liberty Village",
-            "MEMBERVBNUM": "B36273",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Towers At Liberty Village Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B36273",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -200,114 +202,114 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Liberty Central By The Lake II",
-            "Account Number": "B36273",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Liberty Central By The Lake II",
+            "Account_Number": "B36273",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 49 East Liberty St. ",
-            "# of Units": 303,
-            "# of Terminations": null,
+            "Address": "49 East Liberty St.",
+            "#_of_Units": 303,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-06-28"
+            "Last_Status_Update": "2021-06-28 00:00:00"
         },
         {
-            "Condo Project Name": "Liberty Central by the Lake",
-            "Account Number": "B36273",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Liberty Central by the Lake",
+            "Account_Number": "B36273",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "51 East Liberty St.",
-            "# of Units": 386,
-            "# of Terminations": null,
+            "#_of_Units": 386,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2015-11-26"
+            "Last_Status_Update": "2015-11-26 00:00:00"
         },
         {
-            "Condo Project Name": "Liberty Place",
-            "Account Number": "B36273",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Liberty Place",
+            "Account_Number": "B36273",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "150 Liberty Pl.",
-            "# of Units": 466,
-            "# of Terminations": null,
+            "#_of_Units": 466,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2014-04-17"
+            "Last_Status_Update": "2014-04-17 00:00:00"
         },
         {
-            "Condo Project Name": "Liberty on The Park",
-            "Account Number": "B36273",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Liberty on The Park",
+            "Account_Number": "B36273",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "69 Lynn Williams St.",
-            "# of Units": 201,
-            "# of Terminations": null,
+            "#_of_Units": 201,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2013-07-30"
+            "Last_Status_Update": "2013-07-30 00:00:00"
         },
         {
-            "Condo Project Name": "Bliss Condominiums",
-            "Account Number": "B36273",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Bliss Condominiums",
+            "Account_Number": "B36273",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "55 East Liberty St.",
-            "# of Units": 276,
-            "# of Terminations": null,
+            "#_of_Units": 276,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2011-09-01"
+            "Last_Status_Update": "2011-09-01 00:00:00"
         },
         {
-            "Condo Project Name": "Liberty Towers 1 - Upper West Side",
-            "Account Number": "B36273",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Liberty Towers 1 - Upper West Side",
+            "Account_Number": "B36273",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "57 & 59 East Liberty St.",
-            "# of Units": 286,
-            "# of Terminations": null,
+            "#_of_Units": 286,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2011-06-21"
+            "Last_Status_Update": "2011-06-21 00:00:00"
         },
         {
-            "Condo Project Name": "LIBERTY VILLAGE",
-            "Account Number": "B32100",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "LIBERTY VILLAGE",
+            "Account_Number": "B32100",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": " 22-34 Western Battery Rd. ",
-            "# of Units": 139,
-            "# of Terminations": null,
+            "#_of_Units": 139,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2006-02-09"
+            "Last_Status_Update": "2006-02-09 00:00:00"
         },
         {
-            "Condo Project Name": "LIBERTY VILLAGE",
-            "Account Number": "B32100",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "LIBERTY VILLAGE",
+            "Account_Number": "B32100",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "  East Liberty St. /Western Battery Rd. ",
-            "# of Units": 117,
-            "# of Terminations": null,
+            "#_of_Units": 117,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2005-09-14"
+            "Last_Status_Update": "2005-09-14 00:00:00"
         },
         {
-            "Condo Project Name": "LIBERTY VILLAGE",
-            "Account Number": "B32100",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "LIBERTY VILLAGE",
+            "Account_Number": "B32100",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": " 21 Pirandello St. ",
-            "# of Units": 44,
-            "# of Terminations": null,
+            "#_of_Units": 44,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2005-05-02"
+            "Last_Status_Update": "2005-05-02 00:00:00"
         },
         {
-            "Condo Project Name": "LIBERTY VILLAGE",
-            "Account Number": "B32100",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "LIBERTY VILLAGE",
+            "Account_Number": "B32100",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "  Western Battery Rd./East Liberty St. ",
-            "# of Units": 167,
-            "# of Terminations": null,
+            "#_of_Units": 167,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2005-03-11"
+            "Last_Status_Update": "2005-03-11 00:00:00"
         }
     ]
 }

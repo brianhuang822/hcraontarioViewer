@@ -1,17 +1,17 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Pittao Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 2,
-            "TOTALUNITS": 1,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 18374.6,
+            "UmbrellaName": "Pittao Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": null,
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "10850.00",
             "ADDRESS": "22628 Richmond St., R.R.42",
             "TELEPHONE": "5196660721",
             "FAX": "5196662618",
@@ -20,26 +20,28 @@
             "SUMM_FREEHOLD": 1,
             "SUMM_CONDO": 0,
             "SUMM_TOTAL": 1,
-            "SUMM_CC": 2,
-            "SUMM_MINOR": 2,
-            "SUMM_MINOR_AMT": 18374.6,
+            "SUMM_CC": 1,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 10850,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 18374.6
+            "SUMM_TOTAL_CLAIMS": 10850
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Pittao Homes Inc. (1992)",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B14831",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Pittao-Riverview Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B28370",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Pittao-Riverview Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B28370",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Pittao Homes Inc. (1992)",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B14831",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -112,26 +114,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "RIVERVIEW CONDOMINIUMS",
-            "Account Number": "B28370",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "RIVERVIEW CONDOMINIUMS",
+            "Account_Number": "B28370",
+            "Project_Status": "Completed",
             "Location": "LONDON",
             "Address": " 44 Edgevalley Rd. ",
-            "# of Units": 12,
-            "# of Terminations": null,
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2005-03-09"
+            "Last_Status_Update": "2005-03-09 00:00:00"
         },
         {
-            "Condo Project Name": "RIVERVIEW CONDOMINIUMS",
-            "Account Number": "B28370",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "RIVERVIEW CONDOMINIUMS",
+            "Account_Number": "B28370",
+            "Project_Status": "Completed",
             "Location": "LONDON",
             "Address": "44 Edgevalley Rd.",
-            "# of Units": 15,
-            "# of Terminations": null,
+            "#_of_Units": 15,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2000-08-11"
+            "Last_Status_Update": "2000-08-11 00:00:00"
         }
     ]
 }

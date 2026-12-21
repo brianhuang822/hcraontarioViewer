@@ -1,17 +1,17 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Banman Developments",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 60,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Banman Developments",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "600",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "204B-219 Oxford St West",
             "TELEPHONE": "519/913-2470",
             "FAX": null,
@@ -30,28 +30,32 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Banman Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B22947",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Banman Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B22947",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Banman Developments (West) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46256",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Banman Developments (West) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46244",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Banman Developments (West) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46244",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Banman Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B45887",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Banman Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B45887",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Banman Developments (West) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46256",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -146,26 +150,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Brookridge Community",
-            "Account Number": "B45887",
-            "Project Status": null,
-            "Location": "STRATHROY",
-            "Address": "  Queen St. And Lions Park Dr. ",
-            "# of Units": 70,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "BANMAN DEVELOPMENTS",
-            "Account Number": "B22947",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "BANMAN DEVELOPMENTS",
+            "Account_Number": "B22947",
+            "Project_Status": "Completed",
             "Location": "AYLMER",
             "Address": "22 Linwood Dr.",
-            "# of Units": 14,
-            "# of Terminations": null,
+            "#_of_Units": 14,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1994-04-20"
+            "Last_Status_Update": "1994-04-20 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Brookridge Community",
+            "Account_Number": "B45887",
+            "Project_Status": "Pending",
+            "Location": "STRATHROY",
+            "Address": "  Queen St. And Lions Park Dr. ",
+            "#_of_Units": 70,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B45347",
+            "Account_Number": "B45347",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Silvercreek Commercial Builders Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Silvercreek Commercial Builders Inc.",
             "OPERATINGNAME": null,
             "CITY": "Georgetown",
-            "HCRA_INITIALLICENSEDATE": "2016-06-21",
+            "HCRA_INITIALLICENSEDATE": "2016-06-21 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-10-03 16:27:40.000 +0000",
-            "Expiry Date": "2024-06-22",
+            "HCRA_LICENSERENEWEDON": "2026-07-31T16:42:10.000Z",
+            "Expiry_Date": "2027-06-22 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "66 Mill Street",
             "TELEPHONE": "905-877-7194",
@@ -18,13 +18,13 @@
             "WEBSITEURL": "www.silvercreekcommercial.com",
             "EMAIL": "neil@silvercreekcommercial.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 22,
-            "SUMM_TOTAL": 22,
-            "SUMM_CC": 0,
+            "SUMM_CONDO": 23,
+            "SUMM_TOTAL": 23,
+            "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -65,25 +65,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Residences of the Hotel McGibbon",
-            "Project Status": "Cancelled",
-            "Location": "GEORGETOWN",
-            "Address": "71 Main St. S.",
-            "# of Units": 125,
-            "# of Terminations": 101,
+            "Condo_Project_Name": "The Carvalo on College",
+            "Project_Status": "Completed",
+            "Location": "TORONTO",
+            "Address": "871 - 899 College Street",
+            "#_of_Units": 23,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-12-05"
+            "Last_Status_Update": "2024-09-26 00:00:00"
         },
         {
-            "Condo Project Name": "The Carvalo on College",
-            "Project Status": "In Progress",
-            "Location": "TORONTO",
-            "Address": " 871 - 899 College Street ",
-            "# of Units": 23,
-            "# of Terminations": null,
+            "Condo_Project_Name": "The Residences of the Hotel McGibbon",
+            "Project_Status": "Cancelled",
+            "Location": "GEORGETOWN",
+            "Address": "71 Main St. S.",
+            "#_of_Units": 125,
+            "#_of_Terminations": 101,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2018-12-05 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

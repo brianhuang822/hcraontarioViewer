@@ -1,59 +1,61 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Cliffside Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 0,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
-            "ADDRESS": "577 Kingston Road, Suite 104",
+            "UmbrellaName": "Cliffside Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": null,
+            "TotalUnits": null,
+            "CondoCount": null,
+            "TOTAL_CLAIMS": null,
+            "ADDRESS": "577 Kingston Road",
             "TELEPHONE": "416-312-5276",
-            "FAX": null,
+            "FAX": "416-698-6381",
             "WEBSITEURL": "https://www.cliffsidehomes.ca",
             "EMAIL": "finley.mcewen@beachcorealty.com",
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Cliffside Village Developments LP",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B60749",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Paul McArthur",
+            "MemberOperatingName": "McArthur Homes",
+            "MemberVBNum": "B28174",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Paul McArthur",
-            "MEMBEROPERATINGNAME": "McArthur Homes",
-            "MEMBERVBNUM": "B28174",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Cliffside Village Developments LP",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B60749",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "The Cliffton",
-            "Account Number": "B60749",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Cliffton",
+            "Account_Number": "B60749",
+            "Project_Status": "Cancelled",
             "Location": "TORONTO",
             "Address": " 2448-2450 Kingston Road ",
-            "# of Units": 40,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "#_of_Units": 40,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": "Sales threshold not met",
+            "Last_Status_Update": null
         }
     ]
 }

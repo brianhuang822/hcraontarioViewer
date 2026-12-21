@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B61452",
+            "Account_Number": "B61452",
             "Umbrella": "Hawk Development",
-            "Umbrella ID": "500002134",
-            "VB_NAME": "2717981 Ontario Inc.",
+            "Umbrella_ID": "500002134",
+            "VB_Name": "2717981 Ontario Inc.",
             "OPERATINGNAME": "2717981 Ontario Inc.",
             "CITY": "Niagara Falls",
-            "HCRA_INITIALLICENSEDATE": "2023-03-17",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-12-18 15:21:41.000 +0000",
-            "Expiry Date": "2024-03-18",
+            "HCRA_INITIALLICENSEDATE": "2023-03-17 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2026-03-18T05:00:05.000Z",
+            "Expiry_Date": "2026-03-18 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "3659 Stanley Avenue",
             "TELEPHONE": null,
@@ -18,7 +18,7 @@
             "WEBSITEURL": null,
             "EMAIL": "adam@hawkdevelopment.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -77,15 +77,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Parkside 39",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Parkside 39",
+            "Project_Status": "Cancelled",
             "Location": "NIAGARA FALLS",
-            "Address": " 3846 Portage Road ",
-            "# of Units": 39,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Address": "3846 Portage Road",
+            "#_of_Units": 39,
+            "#_of_Terminations": 10,
+            "HCRA_CANCELLATIONREASON": "Vendor unable to obtain satisfactory financing;Sales threshold not met",
+            "Last_Status_Update": "2025-03-12 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

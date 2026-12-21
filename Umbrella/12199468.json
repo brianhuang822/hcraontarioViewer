@@ -1,17 +1,17 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Highcastle Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 7,
-            "TOTALUNITS": 418,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 3771.21,
+            "UmbrellaName": "Highcastle Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 3,
+            "TotalUnits": "36454",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "12728.07",
             "ADDRESS": "7600 Highway 27",
             "TELEPHONE": "905-264-5565",
             "FAX": "905-264-1396",
@@ -20,56 +20,63 @@
             "SUMM_FREEHOLD": 364,
             "SUMM_CONDO": 54,
             "SUMM_TOTAL": 418,
-            "SUMM_CC": 7,
-            "SUMM_MINOR": 1,
-            "SUMM_MINOR_AMT": 3771.21,
+            "SUMM_CC": 3,
+            "SUMM_MINOR": 2,
+            "SUMM_MINOR_AMT": 12728.07,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 3771.21
+            "SUMM_TOTAL_CLAIMS": 12728.07
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "2174372 Ontario Ltd.",
-            "MEMBEROPERATINGNAME": "Highcastle Homes",
-            "MEMBERVBNUM": "B39525",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "6314 Alliston Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46359",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Tas-Mari Inc.",
-            "MEMBEROPERATINGNAME": "Highcastle Homes",
-            "MEMBERVBNUM": "B23293",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "1475934 Ontario Ltd.",
+            "MemberOperatingName": "Master Creek Estates",
+            "MemberVBNum": "B36653",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2144121 Ontario Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B38118",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "2174372 Ontario Ltd.",
+            "MemberOperatingName": "Highcastle Homes",
+            "MemberVBNum": "B39525",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1475934 Ontario Ltd.",
-            "MEMBEROPERATINGNAME": "Master Creek Estates",
-            "MEMBERVBNUM": "B36653",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "2073737 Ontario Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41076",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "6314 Alliston Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46359",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Tas-Mari Inc.",
+            "MemberOperatingName": "Highcastle Homes",
+            "MemberVBNum": "B23293",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2073737 Ontario Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41076",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "2053995 Ontario Ltd",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B36652",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2053995 Ontario Ltd",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B36652",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "2144121 Ontario Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B38118",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -318,26 +325,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Orchards Enclave",
-            "Account Number": "B39525",
-            "Project Status": null,
-            "Location": "CLARINGTON",
-            "Address": "  Bill Hutchinson Crescent ",
-            "# of Units": 54,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "HARMONY VILLAGE",
-            "Account Number": "B23293",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "HARMONY VILLAGE",
+            "Account_Number": "B23293",
+            "Project_Status": "Completed",
             "Location": "OSHAWA",
             "Address": "811 Wilson Rd. N.",
-            "# of Units": 44,
-            "# of Terminations": null,
+            "#_of_Units": 44,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1997-07-29"
+            "Last_Status_Update": "1997-07-29 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Orchards Enclave",
+            "Account_Number": "B39525",
+            "Project_Status": "Pending",
+            "Location": "CLARINGTON",
+            "Address": "  Bill Hutchinson Crescent ",
+            "#_of_Units": 54,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

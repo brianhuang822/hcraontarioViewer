@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48124",
+            "Account_Number": "B48124",
             "Umbrella": "Lancaster Homes",
-            "Umbrella ID": "12112438",
-            "VB_NAME": "LH (Charing Cross) GP Inc. as general partner of and on behalf of LH (Charing Cross) LP",
+            "Umbrella_ID": "12112438",
+            "VB_Name": "LH (Charing Cross) GP Inc. as general partner of and on behalf of LH (Charing Cross) LP",
             "OPERATINGNAME": null,
             "CITY": "Richmond Hill",
-            "HCRA_INITIALLICENSEDATE": "2020-09-08",
+            "HCRA_INITIALLICENSEDATE": "2020-09-08 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-08-17 16:47:24.000 +0000",
-            "Expiry Date": "2024-09-09",
+            "HCRA_LICENSERENEWEDON": "2026-11-02T18:55:42.000Z",
+            "Expiry_Date": "2027-09-09 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "9251 Yonge Street",
             "TELEPHONE": "905-731-6099",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.lancasterhomes.ca",
             "EMAIL": "natalia.dasilva@lancasterhomes.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 110,
+            "SUMM_TOTAL": 110,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -172,15 +172,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Charing Cross Condominiums",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Charing Cross Condominiums",
+            "Project_Status": "Completed",
             "Location": "OSHAWA",
-            "Address": " 385 Arctic Red Drive ",
-            "# of Units": 110,
-            "# of Terminations": null,
+            "Address": "385 Arctic Red Drive",
+            "#_of_Units": 110,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2024-12-02 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

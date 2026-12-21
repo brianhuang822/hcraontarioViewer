@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B42794",
+            "Account_Number": "B42794",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Syncor Contracting Limited",
+            "Umbrella_ID": null,
+            "VB_Name": "Syncor Contracting Limited",
             "OPERATINGNAME": null,
             "CITY": "Thunder Bay",
-            "HCRA_INITIALLICENSEDATE": "2013-04-10",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-03-28 20:42:05.000 +0000",
-            "Expiry Date": "2024-04-11",
+            "HCRA_INITIALLICENSEDATE": "2013-04-10 00:00:00",
+            "LICENCE_STATUS": "Licensed with Conditions",
+            "HCRA_LICENSERENEWEDON": "2026-06-24T19:38:52.000Z",
+            "Expiry_Date": "2027-04-11 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "4115 Mapleward Road",
             "TELEPHONE": "807-475-9990",
             "FAX": "807-475-4314",
             "WEBSITEURL": "https://syncorcontracting.ca/",
             "EMAIL": "don@syncorcontracting.ca",
-            "ACCOUNTNUMBER": "B42794",
-            "Total Outstanding Amount": 84752.21,
-            "TAB": 84752.21,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 27,
-            "SUMM_CONDO": 6,
-            "SUMM_TOTAL": 33,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": 25,
+            "SUMM_CONDO": 5,
+            "SUMM_TOTAL": 30,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -65,15 +65,21 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "695 Weiler Boulevard",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "695 Weiler Boulevard",
+            "Project_Status": "Completed",
             "Location": "THUNDER BAY",
             "Address": "695 Weiler Blvd.",
-            "# of Units": 6,
-            "# of Terminations": null,
+            "#_of_Units": 6,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2015-09-25"
+            "Last_Status_Update": "2015-09-25 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [
+        {
+            "HCRA_DESCRIPTION": "Don Demichele must, at the Licensee’s expense, successfully complete, to the satisfaction of the Registrar, the Customer Service and Tarion Requirements course approved by the Registrar by September 11th, 2026.",
+            "HCRA_EFFECTIVEDATE": "2026-06-23T04:00:00.000Z"
+        }
+    ],
+    "builderNOPs": []
 }

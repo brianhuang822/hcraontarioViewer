@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60718",
+            "Account_Number": "B60718",
             "Umbrella": "Dwellus Homes",
-            "Umbrella ID": "500002416",
-            "VB_NAME": "ACH Custom Homes Inc.",
+            "Umbrella_ID": "500002416",
+            "VB_Name": "ACH Custom Homes Inc.",
             "OPERATINGNAME": "Allard Custom Homes",
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2021-11-17",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-19 11:20:59.000 +0000",
-            "Expiry Date": "2024-11-18",
+            "HCRA_INITIALLICENSEDATE": "2021-11-17 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2026-11-18T06:00:44.000Z",
+            "Expiry_Date": "2026-11-18 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "104 Crockford Boulevard",
             "TELEPHONE": "416-425-1080",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "http://allardhomes.com",
             "EMAIL": "dom@allardhomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": null,
-            "SUMM_CONDO": null,
-            "SUMM_TOTAL": null,
-            "SUMM_CC": null,
-            "SUMM_MINOR": null,
-            "SUMM_MINOR_AMT": null,
-            "SUMM_MAJOR": null,
-            "SUMM_MAJOR_AMT": null,
-            "SUMM_TOTAL_CLAIMS": null
+            "SUMM_FREEHOLD": 1,
+            "SUMM_CONDO": 0,
+            "SUMM_TOTAL": 1,
+            "SUMM_CC": 0,
+            "SUMM_MINOR": 0,
+            "SUMM_MINOR_AMT": 0,
+            "SUMM_MAJOR": 0,
+            "SUMM_MAJOR_AMT": 0,
+            "SUMM_TOTAL_CLAIMS": 0
         }
     ],
     "builderPDOs": [
@@ -76,5 +76,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

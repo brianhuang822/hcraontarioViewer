@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Wyoming Developments",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 143,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Wyoming Developments",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "13138",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "809 Legacy Grove Drive",
             "TELEPHONE": "519-796-8280",
             "FAX": "519-966-3753",
             "WEBSITEURL": "https://www.timberlandhomes.ca",
             "EMAIL": "gpiccioni@timberlandhomes.ca",
-            "SUMM_FREEHOLD": 123,
-            "SUMM_CONDO": 20,
-            "SUMM_TOTAL": 143,
+            "SUMM_FREEHOLD": 131,
+            "SUMM_CONDO": 38,
+            "SUMM_TOTAL": 169,
             "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Wyoming Developments Corp.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B60312",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Timberland General Contractors (Windsor) Inc.",
+            "MemberOperatingName": "Timberland General Contractors (Windsor) Inc.",
+            "MemberVBNum": "B25664",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Timberland General Contractors (Windsor) Inc.",
-            "MEMBEROPERATINGNAME": "Timberland General Contractors (Windsor) Inc.",
-            "MEMBERVBNUM": "B25664",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Wyoming Developments Corp.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B60312",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -310,26 +312,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "1855 North",
-            "Account Number": "B60312",
-            "Project Status": null,
+            "Condo_Project_Name": "1855 North",
+            "Account_Number": "B60312",
+            "Project_Status": "Completed",
             "Location": "LASALLE",
-            "Address": " 1855 Wyoming Avenue ",
-            "# of Units": 40,
-            "# of Terminations": null,
+            "Address": "1855 Wyoming Avenue",
+            "#_of_Units": 40,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "1855 North",
-            "Account Number": "B60312",
-            "Project Status": "Completed",
-            "Location": "LASALLE",
-            "Address": " 1855 Wyoming Avenue ",
-            "# of Units": 40,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2023-10-26"
+            "Last_Status_Update": "2023-10-26 00:00:00"
         }
     ]
 }

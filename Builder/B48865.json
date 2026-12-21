@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48865",
+            "Account_Number": "B48865",
             "Umbrella": "Menkes Developments",
-            "Umbrella ID": "3322",
-            "VB_NAME": "Menkes 771 Yonge Inc.",
+            "Umbrella_ID": "3322",
+            "VB_Name": "Menkes 771 Yonge Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2021-01-19",
+            "HCRA_INITIALLICENSEDATE": "2021-01-19 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2024-01-03 19:26:44.000 +0000",
-            "Expiry Date": "2025-01-20",
+            "HCRA_LICENSERENEWEDON": "2026-12-08T17:34:09.000Z",
+            "Expiry_Date": "2028-01-20 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "4711 Yonge Street",
             "TELEPHONE": "416-491-2222",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.menkes.com",
             "EMAIL": "darlene.williams@menkes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 172,
+            "SUMM_TOTAL": 172,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -988,15 +988,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Adagio",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Adagio",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 771 Yonge Street ",
-            "# of Units": 202,
-            "# of Terminations": null,
+            "Address": "771 Yonge Street",
+            "#_of_Units": 202,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2025-05-01 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B27797",
+            "Account_Number": "B27797",
             "Umbrella": "Toscani Developments",
-            "Umbrella ID": "12540429",
-            "VB_NAME": "Toscani Developments Ltd.",
+            "Umbrella_ID": "12540429",
+            "VB_Name": "Toscani Developments Ltd.",
             "OPERATINGNAME": null,
             "CITY": "Mount Hope",
-            "HCRA_INITIALLICENSEDATE": "1998-11-06",
+            "HCRA_INITIALLICENSEDATE": "1998-11-06 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-28 00:51:47.000 +0000",
-            "Expiry Date": "2024-11-07",
+            "HCRA_LICENSERENEWEDON": "2026-09-09T12:49:52.000Z",
+            "Expiry_Date": "2027-11-07 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "7060 Airport Road",
-            "TELEPHONE": "905-679-4943",
+            "TELEPHONE": "905-570-9515",
             "FAX": "905-679-3231",
             "WEBSITEURL": "http://www.toscanidevelopment.com",
-            "EMAIL": "toscani@nas.net",
-            "ACCOUNTNUMBER": "B27797",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 158,
-            "SUMM_CONDO": 19,
-            "SUMM_TOTAL": 177,
+            "EMAIL": "toscanidevelopments@gmail.com",
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": 81,
+            "SUMM_CONDO": 0,
+            "SUMM_TOTAL": 81,
             "SUMM_CC": 5,
-            "SUMM_MINOR": 1,
-            "SUMM_MINOR_AMT": 10000,
+            "SUMM_MINOR": 4,
+            "SUMM_MINOR_AMT": 92933.69,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 10000
+            "SUMM_TOTAL_CLAIMS": 92933.69
         }
     ],
     "builderPDOs": [
@@ -108,55 +108,56 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Hampton Brook",
-            "Project Status": null,
-            "Location": "MOUNT HOPE",
-            "Address": "9 Hampton Brook Way",
-            "# of Units": 65,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Koppercreek",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Koppercreek",
+            "Project_Status": "Completed",
             "Location": "ANCASTER",
             "Address": "345 Glancaster Rd.,",
-            "# of Units": 23,
-            "# of Terminations": null,
+            "#_of_Units": 23,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2014-01-03"
+            "Last_Status_Update": "2014-01-03 00:00:00"
         },
         {
-            "Condo Project Name": "Koppercreek",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Koppercreek",
+            "Project_Status": "Completed",
             "Location": "ANCASTER",
             "Address": "345 Glancaster Rd.",
-            "# of Units": 7,
-            "# of Terminations": null,
+            "#_of_Units": 7,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2013-08-06"
+            "Last_Status_Update": "2013-08-06 00:00:00"
         },
         {
-            "Condo Project Name": "HIGHLAND PARK CONDOS",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "HIGHLAND PARK CONDOS",
+            "Project_Status": "Completed",
             "Location": "STONEY CREEK",
-            "Address": " 39 Pinewoods Dr. ",
-            "# of Units": 32,
-            "# of Terminations": null,
+            "Address": "39 Pinewoods Dr.",
+            "#_of_Units": 32,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2005-04-13"
+            "Last_Status_Update": "2005-04-13 00:00:00"
         },
         {
-            "Condo Project Name": "HIGHLAND PARK CONDOS",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "HIGHLAND PARK CONDOS",
+            "Project_Status": "Completed",
             "Location": "STONEY CREEK",
-            "Address": " 39 Pinewoods Dr. ",
-            "# of Units": 30,
-            "# of Terminations": null,
+            "Address": "39 Pinewoods Dr.",
+            "#_of_Units": 30,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2004-05-17"
+            "Last_Status_Update": "2004-05-17 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Hampton Brook",
+            "Project_Status": "Pending",
+            "Location": "MOUNT HOPE",
+            "Address": "9 Hampton Brook Way",
+            "#_of_Units": 65,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

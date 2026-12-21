@@ -1,26 +1,26 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "NovaCore Communities",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 3,
-            "TOTALUNITS": 157,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 2043,
+            "UmbrellaName": "NovaCore Communities",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "240",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "2043.00",
             "ADDRESS": "2000 Garth St., Ste 201",
             "TELEPHONE": "905/667-8800",
             "FAX": "905/667-8801",
             "WEBSITEURL": "novacorecommunities.com",
             "EMAIL": "wcampbell@novacorecommnities.com",
-            "SUMM_FREEHOLD": 112,
-            "SUMM_CONDO": 45,
-            "SUMM_TOTAL": 157,
-            "SUMM_CC": 3,
+            "SUMM_FREEHOLD": 24,
+            "SUMM_CONDO": 0,
+            "SUMM_TOTAL": 24,
+            "SUMM_CC": 1,
             "SUMM_MINOR": 1,
             "SUMM_MINOR_AMT": 2043,
             "SUMM_MAJOR": 0,
@@ -30,22 +30,25 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Starward Homes (Heritage Point) Limited",
-            "MEMBEROPERATINGNAME": "Starward Homes (Heritage Point)",
-            "MEMBERVBNUM": "B39715",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Starward Homes (Scenic 2012) Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B42547",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Starward Homes (Country Ridge) Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B42909",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Starward Homes (Country Ridge) Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B42909",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Starward Homes (Scenic 2012) Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B42547",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Starward Homes (Heritage Point) Limited",
+            "MemberOperatingName": "Starward Homes (Heritage Point)",
+            "MemberVBNum": "B39715",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -184,37 +187,37 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Heritage Point",
-            "Account Number": "B39715",
-            "Project Status": null,
+            "Condo_Project_Name": "Scenic Trail",
+            "Account_Number": "B42547",
+            "Project_Status": "Completed",
+            "Location": "HAMILTON",
+            "Address": "53 Redfern Ave.",
+            "#_of_Units": 19,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2014-09-29 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Scenic Trail",
+            "Account_Number": "B42547",
+            "Project_Status": "Completed",
+            "Location": "HAMILTON",
+            "Address": "53 Redfern Ave.",
+            "#_of_Units": 26,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2014-06-19 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Heritage Point",
+            "Account_Number": "B39715",
+            "Project_Status": "Pending",
             "Location": "ST. CATHARINES",
             "Address": "Woodburn Ave.",
-            "# of Units": 26,
-            "# of Terminations": null,
+            "#_of_Units": 26,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Scenic Trail",
-            "Account Number": "B42547",
-            "Project Status": "Completed",
-            "Location": "HAMILTON",
-            "Address": "53 Redfern Ave.",
-            "# of Units": 19,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2014-09-29"
-        },
-        {
-            "Condo Project Name": "Scenic Trail",
-            "Account Number": "B42547",
-            "Project Status": "Completed",
-            "Location": "HAMILTON",
-            "Address": "53 Redfern Ave.",
-            "# of Units": 26,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2014-06-19"
+            "Last_Status_Update": ""
         }
     ]
 }

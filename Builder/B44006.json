@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44006",
+            "Account_Number": "B44006",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Sean Mason Homes (Essa Rd.) Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Sean.ca Inc.",
             "OPERATINGNAME": null,
             "CITY": "Markham",
-            "HCRA_INITIALLICENSEDATE": "2014-10-27",
+            "HCRA_INITIALLICENSEDATE": "2014-10-27 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-11-23 06:09:15.000 +0000",
-            "Expiry Date": "2024-10-28",
+            "HCRA_LICENSERENEWEDON": "2026-09-24T11:01:47.000Z",
+            "Expiry_Date": "2027-10-28 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "3100 Steeles Avenue East",
             "TELEPHONE": "416-881-7949",
             "FAX": null,
             "WEBSITEURL": "www.seanhomes.ca",
             "EMAIL": "sean@seanmasonhomes.com",
-            "ACCOUNTNUMBER": "B44006",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 112,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 112,
+            "SUMM_CONDO": 39,
+            "SUMM_TOTAL": 151,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -65,45 +65,66 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Rainwater",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Rainwater",
+            "Project_Status": "In Progress",
             "Location": "BARRIE",
-            "Address": " 339 Veterans Drive ",
-            "# of Units": 35,
-            "# of Terminations": null,
+            "Address": "1 Rainwater Lane",
+            "#_of_Units": 38,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "Sean",
-            "Project Status": null,
+            "Condo_Project_Name": "405 Essa Rd",
+            "Project_Status": "Pending",
+            "Location": "BARRIE",
+            "Address": "405 Essa Road",
+            "#_of_Units": 132,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "224 Maple",
+            "Project_Status": "Pending",
+            "Location": "BRACEBRIDGE",
+            "Address": "224 Maple Ave",
+            "#_of_Units": 19,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Sean",
+            "Project_Status": "Pending",
             "Location": "BARRIE",
             "Address": "369 & 379 Essa Rd.",
-            "# of Units": 60,
-            "# of Terminations": null,
+            "#_of_Units": 60,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "369 Essa Road, Barrie",
-            "Project Status": null,
+            "Condo_Project_Name": "369 Essa Road, Barrie",
+            "Project_Status": "Pending",
             "Location": "BARRIE",
             "Address": "369 Essa Rd.",
-            "# of Units": 45,
-            "# of Terminations": null,
+            "#_of_Units": 45,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "Rainwater",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Rainwater",
+            "Project_Status": "In Progress",
             "Location": "BARRIE",
-            "Address": " 339 Veterans Drive ",
-            "# of Units": 38,
-            "# of Terminations": null,
+            "Address": "339 Veterans Drive",
+            "#_of_Units": 35,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B12670",
+            "Account_Number": "B12670",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Kenneth Ltd.",
+            "Umbrella_ID": null,
+            "VB_Name": "Kenneth Ltd.",
             "OPERATINGNAME": "Kenneth Homes",
             "CITY": "Niagara on the Lake",
-            "HCRA_INITIALLICENSEDATE": "1986-04-25",
+            "HCRA_INITIALLICENSEDATE": "1986-04-25 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-25 17:24:33.000 +0000",
-            "Expiry Date": "2024-05-26",
+            "HCRA_LICENSERENEWEDON": "2026-07-07T23:25:14.000Z",
+            "Expiry_Date": "2027-05-26 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "481 Queenston Road",
             "TELEPHONE": "905-321-3177",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "https://kennethhomes.ca",
             "EMAIL": "ken@kennethhomes.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 24,
+            "SUMM_FREEHOLD": 23,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 24,
+            "SUMM_TOTAL": 23,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -86,15 +86,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Shamrock Common",
-            "Project Status": null,
+            "Condo_Project_Name": "Shamrock Common",
+            "Project_Status": "Pending",
             "Location": "ST. CATHARINES",
             "Address": " 192 Rykert St ",
-            "# of Units": 9,
-            "# of Terminations": null,
+            "#_of_Units": 9,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

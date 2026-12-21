@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60518",
+            "Account_Number": "B60518",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "MD Developments Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "MD Developments Inc.",
             "OPERATINGNAME": null,
             "CITY": "Innisfil",
-            "HCRA_INITIALLICENSEDATE": "2021-09-28",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-08-01 12:37:15.000 +0000",
-            "Expiry Date": "2024-09-29",
+            "HCRA_INITIALLICENSEDATE": "2021-09-28 00:00:00",
+            "LICENCE_STATUS": "Licensed with Conditions",
+            "HCRA_LICENSERENEWEDON": "2026-10-16T20:28:01.000Z",
+            "Expiry_Date": "2027-09-29 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
-            "ADDRESS": "935 Barton Way",
+            "ADDRESS": "1512 broderick street",
             "TELEPHONE": "647-613-4653",
             "FAX": null,
             "WEBSITEURL": "http://www.mddevelopments.ca",
             "EMAIL": "mddevelopmentsinc@gmail.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 10,
+            "SUMM_TOTAL": 10,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -65,15 +65,42 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "6693-6719 Thorold Stone Road",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "6693-6719 Thorold Stone Road",
+            "Project_Status": "In Progress",
             "Location": "NIAGARA FALLS",
-            "Address": " 6693-6719 Thorold Stone Road ",
-            "# of Units": 16,
-            "# of Terminations": null,
+            "Address": "6701 Thorold Stone Road",
+            "#_of_Units": 16,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [
+        {
+            "HCRA_DESCRIPTION": "Under the receivership of AlixPartners, all licensed activities of MD Developments Inc. are restricted, exclusively, to the vending of:\n\n•\t6701 Thorold Stone Road unit 1, units 3-5, and units 7-14",
+            "HCRA_EFFECTIVEDATE": "2026-10-16T04:00:00.000Z"
+        }
+    ],
+    "builderNOPs": [],
+    "builderInsolvency": [
+        {
+            "ACCOUNT": "MD Developments Inc.",
+            "LICENSE_NUMBER": "B60518",
+            "LICENSE_STATUS": "Licensed with Conditions",
+            "OBD_BANNER_POSTED": "Yes",
+            "DOCUMENT_NAME": "Receivership Order",
+            "DOC_SHAREPOINT_URL": "https://hcraontario.sharepoint.com/:b:/s/CRMProdPublic/IQB_kjoc5y2cSoRvr71URlymAcznwYRHmHF3AtHUqAYL1h0",
+            "CRM_FLAG_ADDED": "Yes",
+            "RELATED_ENTITIES": "No",
+            "INSOLVENCY_PROCEEDING_TYPE": "Receivership",
+            "INSOLVENCY_FIRM": "AlixPartners",
+            "PROJECT_NAMES": null,
+            "INSPECTION_OPENED": "No",
+            "DECISION_DATE": "2026-05-20",
+            "DATE_HCRA_INFORMED": "2026-09-18",
+            "INSOLVENCY_POSTED_DATE": null,
+            "INSOLVENCY_DISSOLVED_DATE": null,
+            "OBD_INTEGRATION_FIELD": "{\"Account\":\"MD Developments Inc.\",\"licenceNumber\":null,\"obdBannerPosted\":\"Yes\",\"DocumentName\":\"Receivership Order\",\"documentSharepointUrl\":\"https://hcraontario.sharepoint.com/:b:/s/CRMProdPublic/IQB_kjoc5y2cSoRvr71URlymAcznwYRHmHF3AtHUqAYL1h0\"}"
+        }
+    ]
 }

@@ -1,63 +1,68 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Dover Coast",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": 85264.18,
-            "OUTSTANDINGAMTTAB": 1589.11,
-            "BREACH": 83675.07,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 25,
-            "TOTALUNITS": 171,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 127753.52,
+            "UmbrellaName": "Dover Coast",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 28,
+            "TotalUnits": "13310",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "201954.71",
             "ADDRESS": "400 North Rivermede Rd., Unit 102",
             "TELEPHONE": "9056604294",
             "FAX": null,
             "WEBSITEURL": "stockworth.ca",
             "EMAIL": "stockworth@aol.com",
-            "SUMM_FREEHOLD": 161,
+            "SUMM_FREEHOLD": 133,
             "SUMM_CONDO": 10,
-            "SUMM_TOTAL": 171,
-            "SUMM_CC": 25,
+            "SUMM_TOTAL": 143,
+            "SUMM_CC": 28,
             "SUMM_MINOR": 18,
-            "SUMM_MINOR_AMT": 127753.52,
+            "SUMM_MINOR_AMT": 201954.71,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 127753.52
+            "SUMM_TOTAL_CLAIMS": 201954.71
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Stockworth Homes Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B43528",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Stockworth Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B43528",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Stockworth Developments Inc.",
-            "MEMBEROPERATINGNAME": "Meadowland Homes",
-            "MEMBERVBNUM": "B27170",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Stockworth Rosewater George Street Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46477",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Stockworth Rosewater George Street Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46477",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Stockworth Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B39138",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2079095 Ontario Ltd.",
-            "MEMBEROPERATINGNAME": "Dover Coast",
-            "MEMBERVBNUM": "B39281",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "2079095 Ontario Ltd.",
+            "MemberOperatingName": "Dover Coast",
+            "MemberVBNum": "B39281",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Stockworth Homes Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B39138",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Stockworth Developments Inc.",
+            "MemberOperatingName": "Meadowland Homes",
+            "MemberVBNum": "B27170",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -306,26 +311,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Prince George Landing",
-            "Account Number": "B46477",
-            "Project Status": "Cancelled",
-            "Location": "BROOKLIN",
-            "Address": "99 Baldwin St.",
-            "# of Units": 81,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": "Receivership/Insolvency",
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Brooklin Mews",
-            "Account Number": "B43528",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Brooklin Mews",
+            "Account_Number": "B43528",
+            "Project_Status": "Completed",
             "Location": "BROOKLIN",
             "Address": "17 Baldwin St.",
-            "# of Units": 10,
-            "# of Terminations": null,
+            "#_of_Units": 10,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-11-21"
+            "Last_Status_Update": "2016-11-21 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Prince George Landing",
+            "Account_Number": "B46477",
+            "Project_Status": "Cancelled",
+            "Location": "BROOKLIN",
+            "Address": "99 Baldwin St.",
+            "#_of_Units": 81,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": "Receivership/Insolvency",
+            "Last_Status_Update": null
         }
     ]
 }

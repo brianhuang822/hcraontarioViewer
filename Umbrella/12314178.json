@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Cityview Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 118,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Cityview Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "530",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "6 Bradwick Drive",
             "TELEPHONE": "416-863-1811",
             "FAX": "905-761-5512",
             "WEBSITEURL": "www.cityviewhomes.ca",
             "EMAIL": "evan@cityviewhomes.ca",
-            "SUMM_FREEHOLD": 118,
+            "SUMM_FREEHOLD": 53,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 118,
+            "SUMM_TOTAL": 53,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,46 +30,53 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Cityview Homes (Waterloo ll) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46523",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Cityview Homes (Waterloo) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41429",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Cityview Homes (Grangehill VII) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41336",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Aberfoyle Meadows Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B36352",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Cityview Homes (Grangehill) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B38593",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Cityview Homes (Thornhill Woods II) Inc.",
+            "MemberOperatingName": "Cityview Homes",
+            "MemberVBNum": "B35460",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Cityview Homes (Thornhill Woods II) Inc.",
-            "MEMBEROPERATINGNAME": "Cityview Homes",
-            "MEMBERVBNUM": "B35460",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Cityview Homes (Waterloo ll) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46523",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Cityview Homes (Thornhill Woods) Inc.",
-            "MEMBEROPERATINGNAME": "Cityview Homes",
-            "MEMBERVBNUM": "B32750",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Cityview Homes (Grangehill VII) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41336",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Cityview Homes (Waterloo) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41429",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Cityview Homes (Grangehill) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B38593",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Aberfoyle Meadows Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B36352",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Cityview Homes (Thornhill Woods) Inc.",
+            "MemberOperatingName": "Cityview Homes",
+            "MemberVBNum": "B32750",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -252,15 +259,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "The Meadows Of Aberfoyle",
-            "Account Number": "B36352",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Meadows Of Aberfoyle",
+            "Account_Number": "B36352",
+            "Project_Status": "Completed",
             "Location": "ABERFOYLE",
             "Address": "Aberfoyle Mill Cres.",
-            "# of Units": 55,
-            "# of Terminations": null,
+            "#_of_Units": 55,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2007-07-10"
+            "Last_Status_Update": "2007-07-10 00:00:00"
         }
     ]
 }

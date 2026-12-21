@@ -1,17 +1,17 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Orchdale Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 8,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Orchdale Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "80",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "6 Willowbrook Road",
             "TELEPHONE": "416-508-4200",
             "FAX": null,
@@ -30,16 +30,25 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Orchdale Homes Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B45069",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Orchdale Homes (Steeles) Inc.",
+            "MemberOperatingName": "Orchdale Homes (Steeles) Inc.",
+            "MemberVBNum": "B63613",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2620301 Ontario Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48237",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "2620301 Ontario Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48237",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "Orchdale Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B45069",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -176,5 +185,17 @@
             "OBC_WARRANTED_DEFECTS": 0
         }
     ],
-    "umbrellaCondoProjects": []
+    "umbrellaCondoProjects": [
+        {
+            "Condo_Project_Name": "Thornhill Heights",
+            "Account_Number": "B63613",
+            "Project_Status": "In Progress",
+            "Location": "MARKHAM",
+            "Address": "330 & 336 Steeles Ave. E.",
+            "#_of_Units": 17,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        }
+    ]
 }

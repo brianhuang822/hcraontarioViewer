@@ -1,51 +1,54 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Cityflats",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": null,
-            "TOTALUNITS": null,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": null,
+            "UmbrellaName": "Cityflats",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "60",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "177 Wellington Street",
             "TELEPHONE": "613-929-7608",
             "FAX": null,
             "WEBSITEURL": "https://www.cityflats.ca",
             "EMAIL": "kelli@cityflats.ca",
-            "SUMM_FREEHOLD": null,
-            "SUMM_CONDO": null,
-            "SUMM_TOTAL": null,
-            "SUMM_CC": null,
-            "SUMM_MINOR": null,
-            "SUMM_MINOR_AMT": null,
-            "SUMM_MAJOR": null,
-            "SUMM_MAJOR_AMT": null,
-            "SUMM_TOTAL_CLAIMS": null
+            "SUMM_FREEHOLD": 6,
+            "SUMM_CONDO": 0,
+            "SUMM_TOTAL": 6,
+            "SUMM_CC": 0,
+            "SUMM_MINOR": 0,
+            "SUMM_MINOR_AMT": 0,
+            "SUMM_MAJOR": 0,
+            "SUMM_MAJOR_AMT": 0,
+            "SUMM_TOTAL_CLAIMS": 0
         }
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "City Flats Homes Inc.",
-            "MEMBEROPERATINGNAME": "City Flats Homes Inc.",
-            "MEMBERVBNUM": "B62157",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Faculty 47 Development GP Inc., as a general partner of and on behalf of Faculty 47 Development LP",
+            "MemberOperatingName": "Faculty 47 Development GP Inc., as a general partner of and on behalf of Faculty 47 Development LP",
+            "MemberVBNum": "B62109",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Faculty 47 Development GP Inc., as a general partner of and on behalf of Faculty 47 Development LP",
-            "MEMBEROPERATINGNAME": "Faculty 47 Development GP Inc., as a general partner of and on behalf of Faculty 47 Development LP",
-            "MEMBERVBNUM": "B62109",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Brockville Apartment GP Inc., as a general partner of and on behalf of Brockville Apartment LP",
+            "MemberOperatingName": "Brockville Apartment GP Inc., as a general partner of and on behalf of Brockville Apartment LP",
+            "MemberVBNum": "B62232",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Brockville Apartment GP Inc., as a general partner of and on behalf of Brockville Apartment LP",
-            "MEMBEROPERATINGNAME": "Brockville Apartment GP Inc., as a general partner of and on behalf of Brockville Apartment LP",
-            "MEMBERVBNUM": "B62232",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "City Flats Homes Inc.",
+            "MemberOperatingName": "City Flats Homes Inc.",
+            "MemberVBNum": "B62157",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [],

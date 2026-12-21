@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47573",
+            "Account_Number": "B47573",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "2583957 Ontario Ltd.",
+            "Umbrella_ID": null,
+            "VB_Name": "2583957 Ontario Ltd.",
             "OPERATINGNAME": "Welcome Home Construction",
             "CITY": "Kitchener",
-            "HCRA_INITIALLICENSEDATE": "2019-07-11",
+            "HCRA_INITIALLICENSEDATE": "2019-07-11 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-19 16:47:59.000 +0000",
-            "Expiry Date": "2024-07-12",
+            "HCRA_LICENSERENEWEDON": "2026-05-15T12:22:21.000Z",
+            "Expiry_Date": "2027-07-12 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "15 Charles Street East",
             "TELEPHONE": "519-760-2224",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "http://www.welcomehome.construction",
             "EMAIL": "riz@welcomehome.construction",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 1,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 1,
+            "SUMM_CONDO": 4,
+            "SUMM_TOTAL": 5,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -79,15 +79,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Cedar Hills",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Cedar Hills",
+            "Project_Status": "Completed",
             "Location": "KITCHENER",
-            "Address": " 17-19 Peter Street ",
-            "# of Units": 10,
-            "# of Terminations": null,
+            "Address": "17 Peter Street",
+            "#_of_Units": 4,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2025-04-16 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

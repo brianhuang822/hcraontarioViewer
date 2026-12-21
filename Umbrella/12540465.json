@@ -1,17 +1,17 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Greenfield Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 2,
-            "TOTALUNITS": 40,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Greenfield Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "1624",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "1085 Wurster Place",
             "TELEPHONE": "519-648-9984",
             "FAX": "519-749-8233",
@@ -20,7 +20,7 @@
             "SUMM_FREEHOLD": 16,
             "SUMM_CONDO": 24,
             "SUMM_TOTAL": 40,
-            "SUMM_CC": 2,
+            "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Octavian A. Rosu & Florica Rosu",
-            "MEMBEROPERATINGNAME": "Greenfield Homes",
-            "MEMBERVBNUM": "B30769",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Octavian A. Rosu & Florica Rosu",
+            "MemberOperatingName": "Greenfield Homes",
+            "MemberVBNum": "B30769",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "A & F Greenfield Homes Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B32239",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "A & F Greenfield Homes Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B32239",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -266,15 +268,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "6VIC",
-            "Account Number": "B32239",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "6VIC",
+            "Account_Number": "B32239",
+            "Project_Status": "Completed",
             "Location": "KITCHENER",
-            "Address": " 598, 604, And 608 Victoria St. S. ",
-            "# of Units": 24,
-            "# of Terminations": null,
+            "Address": "598, 604, And 608 Victoria St. S.",
+            "#_of_Units": 24,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-12-30"
+            "Last_Status_Update": "2022-12-30 00:00:00"
         }
     ]
 }

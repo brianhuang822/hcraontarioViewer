@@ -1,17 +1,17 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Centreville Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 18,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Centreville Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "180",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "60 Marycroft Avenue",
             "TELEPHONE": "905-264-1038",
             "FAX": "905-264-1039",
@@ -30,10 +30,11 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Centreville Development Corporation",
-            "MEMBEROPERATINGNAME": "Centreville Homes",
-            "MEMBERVBNUM": "B37243",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Centreville Development Corporation",
+            "MemberOperatingName": "Centreville Homes",
+            "MemberVBNum": "B37243",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": "COMPLIANCE ORDER ISSUED"
         }
     ],
     "umbrellaProperties": [
@@ -128,15 +129,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Centreville Homes (Essa Road) Inc.",
-            "Account Number": "B37243",
-            "Project Status": null,
+            "Condo_Project_Name": "Centreville Homes (Essa Road) Inc.",
+            "Account_Number": "B37243",
+            "Project_Status": "Pending",
             "Location": "BARRIE",
-            "Address": " 521-525 Essa Road ",
-            "# of Units": 48,
-            "# of Terminations": null,
+            "Address": "521-525 Essa Road",
+            "#_of_Units": 48,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ]
 }

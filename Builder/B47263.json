@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47263",
+            "Account_Number": "B47263",
             "Umbrella": "Devron Developments",
-            "Umbrella ID": "12535446",
-            "VB_NAME": "Devron (YS) Ltd.",
+            "Umbrella_ID": "12535446",
+            "VB_Name": "Devron (YS) Ltd.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2018-10-15",
-            "LICENCE_STATUS": "Licensed with Conditions",
-            "HCRA_LICENSERENEWEDON": "2023-08-21 16:09:45.000 +0000",
-            "Expiry Date": "2023-10-16",
+            "HCRA_INITIALLICENSEDATE": "2018-10-15 00:00:00",
+            "LICENCE_STATUS": "Licensed",
+            "HCRA_LICENSERENEWEDON": "2026-01-28T16:28:01.000Z",
+            "Expiry_Date": "2027-03-07 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "31 Scarsdale Road",
             "TELEPHONE": "416-471-3706",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "ssafapour@devron.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 45,
-            "SUMM_TOTAL": 45,
+            "SUMM_CONDO": 58,
+            "SUMM_TOTAL": 58,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -153,20 +153,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Winslow",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Winslow",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 2781 Yonge St. ",
-            "# of Units": 61,
-            "# of Terminations": null,
+            "Address": "1 Strathgowan Avenue",
+            "#_of_Units": 60,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2024-01-18 00:00:00"
         }
     ],
-    "builderConditions": [
-        {
-            "HCRA_DESCRIPTION": "You agree to hire\u00a0and retain\u00a0a customer service manager with relevant experience to\u00a0manage after sale services, prior to occupancy of condominium units.\u00a0\u00a0\n",
-            "HCRA_EFFECTIVEDATE": null
-        }
-    ]
+    "builderConditions": [],
+    "builderNOPs": []
 }

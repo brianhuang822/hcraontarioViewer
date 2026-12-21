@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Dussin Quality Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 41,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Dussin Quality Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "110",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "270 Springbrook Avenue",
             "TELEPHONE": "905-648-9919",
             "FAX": null,
             "WEBSITEURL": " ",
             "EMAIL": "James@dussinqualityhomes.com",
-            "SUMM_FREEHOLD": 41,
+            "SUMM_FREEHOLD": 11,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 41,
+            "SUMM_TOTAL": 11,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "603997 Ontario Ltd.",
-            "MEMBEROPERATINGNAME": "Dussin Quality Homes",
-            "MEMBERVBNUM": "B11799",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Tony Dussin Construction",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B11027",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Tony Dussin Construction",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B11027",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "603997 Ontario Ltd.",
+            "MemberOperatingName": "Dussin Quality Homes",
+            "MemberVBNum": "B11799",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -178,15 +180,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Park Town East",
-            "Account Number": "B11799",
-            "Project Status": null,
+            "Condo_Project_Name": "Park Town East",
+            "Account_Number": "B11799",
+            "Project_Status": "Pending",
             "Location": "HAMILTON",
             "Address": "615 Rymal Rd., E.",
-            "# of Units": 69,
-            "# of Terminations": null,
+            "#_of_Units": 69,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ]
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48700",
+            "Account_Number": "B48700",
             "Umbrella": "Lindvest",
-            "Umbrella ID": "12540791",
-            "VB_NAME": "Dormlind Developments Limited",
+            "Umbrella_ID": "12540791",
+            "VB_Name": "Dormlind Developments Limited",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2020-11-05",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-13 16:57:38.000 +0000",
-            "Expiry Date": "2024-11-06",
+            "HCRA_INITIALLICENSEDATE": "2020-11-05 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2026-11-06T06:00:32.000Z",
+            "Expiry_Date": "2026-11-06 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "3625 Dufferin Street",
             "TELEPHONE": "416-635-7575",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.lindvest.com",
             "EMAIL": "Ltomizza@lindvest.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 4,
-            "SUMM_TOTAL": 4,
+            "SUMM_CONDO": 27,
+            "SUMM_TOTAL": 27,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -439,15 +439,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Royal Hill",
-            "Project Status": null,
+            "Condo_Project_Name": "Royal Hill",
+            "Project_Status": "Pending",
             "Location": "AURORA",
             "Address": " 14029 Yonge St. ",
-            "# of Units": 27,
-            "# of Terminations": null,
+            "#_of_Units": 27,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

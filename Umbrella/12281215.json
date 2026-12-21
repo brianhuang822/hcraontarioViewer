@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Gentrac",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 38,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Gentrac",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "2012",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "18 Harvey Street",
             "TELEPHONE": "519-842-9090",
             "FAX": "519-842-7989",
             "WEBSITEURL": "www.gentrachomes.com",
             "EMAIL": "gentrac@icigateway.com",
-            "SUMM_FREEHOLD": 26,
+            "SUMM_FREEHOLD": 20,
             "SUMM_CONDO": 12,
-            "SUMM_TOTAL": 38,
+            "SUMM_TOTAL": 32,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Gentrac Building Corporation",
-            "MEMBEROPERATINGNAME": "Gentrac Building Corporation",
-            "MEMBERVBNUM": "B32295",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Permterra Development Corporation",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B38438",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Permterra Development Corporation",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B38438",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Gentrac Building Corporation",
+            "MemberOperatingName": "Gentrac Building Corporation",
+            "MemberVBNum": "B32295",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -288,59 +290,59 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "TBD",
-            "Account Number": "B32295",
-            "Project Status": null,
-            "Location": "LONDON",
-            "Address": "68 Woodholme Close",
-            "# of Units": 3,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Woodhaven Condominiums",
-            "Account Number": "B38438",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Woodhaven Condominiums",
+            "Account_Number": "B38438",
+            "Project_Status": "Completed",
             "Location": "TILLSONBURG",
             "Address": " 5 Wood Haven Dr. ",
-            "# of Units": 4,
-            "# of Terminations": null,
+            "#_of_Units": 4,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-01-20"
+            "Last_Status_Update": "2022-01-20 00:00:00"
         },
         {
-            "Condo Project Name": "Wood Haven",
-            "Account Number": "B38438",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Wood Haven",
+            "Account_Number": "B38438",
+            "Project_Status": "Completed",
             "Location": "TILLSONBURG",
             "Address": " 5 Wood Haven Dr. ",
-            "# of Units": 4,
-            "# of Terminations": null,
+            "#_of_Units": 4,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-11-18"
+            "Last_Status_Update": "2020-11-18 00:00:00"
         },
         {
-            "Condo Project Name": "Wood Haven",
-            "Account Number": "B38438",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Wood Haven",
+            "Account_Number": "B38438",
+            "Project_Status": "Completed",
             "Location": "TILLSONBURG",
             "Address": "Wood Haven Dr.",
-            "# of Units": 4,
-            "# of Terminations": null,
+            "#_of_Units": 4,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-10-31"
+            "Last_Status_Update": "2018-10-31 00:00:00"
         },
         {
-            "Condo Project Name": "Wood Haven",
-            "Account Number": "B38438",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Wood Haven",
+            "Account_Number": "B38438",
+            "Project_Status": "Completed",
             "Location": "TILLSONBURG",
             "Address": "5 Wood Haven Drive",
-            "# of Units": 4,
-            "# of Terminations": null,
+            "#_of_Units": 4,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2008-12-12"
+            "Last_Status_Update": "2008-12-12 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "TBD",
+            "Account_Number": "B32295",
+            "Project_Status": "Pending",
+            "Location": "LONDON",
+            "Address": "68 Woodholme Close",
+            "#_of_Units": 3,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B42856",
+            "Account_Number": "B42856",
             "Umbrella": "Cosmopolitan Homes",
-            "Umbrella ID": "11760268",
-            "VB_NAME": "Cosmopolitan Homes (Niagara) Ltd.",
+            "Umbrella_ID": "11760268",
+            "VB_Name": "Cosmopolitan Homes (Niagara) Ltd.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2013-05-06",
+            "HCRA_INITIALLICENSEDATE": "2013-05-06 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-10-24 06:07:44.000 +0000",
-            "Expiry Date": "2024-05-07",
+            "HCRA_LICENSERENEWEDON": "2026-03-12T13:40:53.000Z",
+            "Expiry_Date": "2027-05-07 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "290 Lawrence Avenue West",
             "TELEPHONE": "416-398-3600",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.cosmopolitanhomes.ca",
             "EMAIL": "hsmith@cosmopolitanhomes.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 62,
@@ -132,15 +132,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Enclave St. Catharines",
-            "Project Status": null,
+            "Condo_Project_Name": "The Enclave St. Catharines",
+            "Project_Status": "Pending",
             "Location": "ST. CATHARINES",
             "Address": " 585 Welland Ave. ",
-            "# of Units": 36,
-            "# of Terminations": null,
+            "#_of_Units": 36,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

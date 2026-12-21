@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Mike W. Voskamp Construction",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 60,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Mike W. Voskamp Construction",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "550",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "169 Ventress Road",
             "TELEPHONE": "905-355-2938",
             "FAX": "(905)355-2938",
             "WEBSITEURL": null,
             "EMAIL": null,
-            "SUMM_FREEHOLD": 56,
-            "SUMM_CONDO": 4,
-            "SUMM_TOTAL": 60,
+            "SUMM_FREEHOLD": 55,
+            "SUMM_CONDO": 0,
+            "SUMM_TOTAL": 55,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Mike W. Voskamp Construction Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B27724",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Mike W. Voskamp Construction Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B27724",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Mike W. Voskamp Construction",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B21010",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Mike W. Voskamp Construction",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B21010",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -288,26 +290,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Keeler Court Condos",
-            "Account Number": "B27724",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Keeler Court Condos",
+            "Account_Number": "B27724",
+            "Project_Status": "Completed",
             "Location": "COLBORNE",
             "Address": "17 George Crt.",
-            "# of Units": 4,
-            "# of Terminations": null,
+            "#_of_Units": 4,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2014-09-22"
+            "Last_Status_Update": "2014-09-22 00:00:00"
         },
         {
-            "Condo Project Name": "Keeler Court Condos",
-            "Account Number": "B27724",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Keeler Court Condos",
+            "Account_Number": "B27724",
+            "Project_Status": "Completed",
             "Location": "COLBORNE",
             "Address": "17 George Crt.",
-            "# of Units": 5,
-            "# of Terminations": null,
+            "#_of_Units": 5,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2012-10-26"
+            "Last_Status_Update": "2012-10-26 00:00:00"
         }
     ]
 }

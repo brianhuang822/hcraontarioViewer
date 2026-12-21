@@ -1,26 +1,26 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "WP Development",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 0,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "WP Development",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": null,
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "7181 Woodbine Avenue",
             "TELEPHONE": "647-876-1104",
             "FAX": null,
             "WEBSITEURL": null,
             "EMAIL": "rtang@wpdevelopment.ca",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
+            "SUMM_CONDO": 263,
+            "SUMM_TOTAL": 263,
+            "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -30,30 +30,32 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "1005 Dundas Street Inc.",
-            "MEMBEROPERATINGNAME": "1005 Dundas Street Inc.",
-            "MEMBERVBNUM": "B60237",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "WP Developments Inc.",
+            "MemberOperatingName": "WP Development",
+            "MemberVBNum": "B60467",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "WP Developments Inc.",
-            "MEMBEROPERATINGNAME": "WP Development",
-            "MEMBERVBNUM": "B60467",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "1005 Dundas Street Inc.",
+            "MemberOperatingName": "1005 Dundas Street Inc.",
+            "MemberVBNum": "B60237",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "The Wilmot",
-            "Account Number": "B60237",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Wilmot",
+            "Account_Number": "B60237",
+            "Project_Status": "Completed",
             "Location": "OAKVILLE",
-            "Address": " 1005 Dundas Street East & 3033 Eighth Line ",
-            "# of Units": 380,
-            "# of Terminations": null,
+            "Address": "1005 Dundas Street East",
+            "#_of_Units": 380,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2026-01-22 00:00:00"
         }
     ]
 }

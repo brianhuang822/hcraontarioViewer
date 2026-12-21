@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B49013",
+            "Account_Number": "B49013",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Lines Construction Management Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Lines Construction Management Inc.",
             "OPERATINGNAME": "Lines Construction Management Inc.",
             "CITY": "Hamilton",
-            "HCRA_INITIALLICENSEDATE": "2021-01-27",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2024-01-23 21:05:21.000 +0000",
-            "Expiry Date": "2025-01-28",
+            "HCRA_INITIALLICENSEDATE": "2021-01-27 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2025-01-28T06:00:07.000Z",
+            "Expiry_Date": "2025-01-28 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "56 Grindstone Way",
             "TELEPHONE": "647-868-0775",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.linescm.com",
             "EMAIL": "ehab@linescm.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 1,
+            "SUMM_FREEHOLD": 2,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 1,
+            "SUMM_TOTAL": 2,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -57,5 +57,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

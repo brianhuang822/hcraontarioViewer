@@ -1,24 +1,24 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60785",
+            "Account_Number": "B60785",
             "Umbrella": "Kingdom Canada",
-            "Umbrella ID": "500000512",
-            "VB_NAME": "Kingdom Markham Project Limited Partnership",
+            "Umbrella_ID": "500000512",
+            "VB_Name": "Kingdom Markham Project Limited Partnership",
             "OPERATINGNAME": null,
             "CITY": "North York",
-            "HCRA_INITIALLICENSEDATE": "2021-12-02",
+            "HCRA_INITIALLICENSEDATE": "2021-12-02 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-12-04 19:50:16.000 +0000",
-            "Expiry Date": "2024-12-03",
-            "RENL_IN_PROCESS_FLAG": "N",
+            "HCRA_LICENSERENEWEDON": "2025-10-08T19:41:19.000Z",
+            "Expiry_Date": "2026-12-03 00:00:00",
+            "RENL_IN_PROCESS_FLAG": "Y",
             "ADDRESS": "3389 Steeles Avenue East",
             "TELEPHONE": "416-502-2345",
             "FAX": "416-497-8989",
             "WEBSITEURL": "http://www.kingdomcanada.com",
             "EMAIL": "jason.yang@kingdomcanada.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -115,15 +115,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Highmount By Kingdom",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Highmount By Kingdom",
+            "Project_Status": "Pending",
             "Location": "MARKHAM",
-            "Address": " 4077-4104 Hwy7 E & Birchmount Rd ",
-            "# of Units": 355,
-            "# of Terminations": null,
+            "Address": "4077&4101 Highway 7 East",
+            "#_of_Units": 550,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Highmount By Kingdom",
+            "Project_Status": "In Progress",
+            "Location": "MARKHAM",
+            "Address": "4077-4104 Hwy7 E & Birchmount Rd",
+            "#_of_Units": 355,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

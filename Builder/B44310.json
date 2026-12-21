@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44310",
+            "Account_Number": "B44310",
             "Umbrella": "Minto",
-            "Umbrella ID": "10382",
-            "VB_NAME": "MC Oakvillage LP By Its General Partner",
+            "Umbrella_ID": "10382",
+            "VB_Name": "MC Oakvillage LP By Its General Partner",
             "OPERATINGNAME": null,
             "CITY": "Ottawa",
-            "HCRA_INITIALLICENSEDATE": "2015-03-19",
+            "HCRA_INITIALLICENSEDATE": "2015-03-19 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-08-30 17:01:13.000 +0000",
-            "Expiry Date": "2024-05-26",
+            "HCRA_LICENSERENEWEDON": "2026-07-14T20:26:07.000Z",
+            "Expiry_Date": "2027-05-26 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "180 Kent Street",
             "TELEPHONE": "613-230-7051",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.minto.com",
             "EMAIL": "sales@minto.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 244,
-            "SUMM_CONDO": 247,
-            "SUMM_TOTAL": 491,
+            "SUMM_CONDO": 875,
+            "SUMM_TOTAL": 1119,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -689,85 +689,66 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Oakvillage by the Woods",
-            "Project Status": null,
+            "Condo_Project_Name": "North Oak at Oakvillage",
+            "Project_Status": "Completed",
+            "Location": "OAKVILLE",
+            "Address": "3071&3079 Trafalgar Road",
+            "#_of_Units": 378,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2025-11-19 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Oakvillage",
+            "Project_Status": "Completed",
+            "Location": "OAKVILLE",
+            "Address": "335 Wheat Bloom Dr.",
+            "#_of_Units": 261,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2024-05-23 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Oakvillage",
+            "Project_Status": "Completed",
+            "Location": "OAKVILLE",
+            "Address": "345 Wheat Boom Dr.",
+            "#_of_Units": 275,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2023-11-06 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "North Oak at Oakvillage 3",
+            "Project_Status": "In Progress",
+            "Location": "OAKVILLE",
+            "Address": "3065 Trafalgar Rd",
+            "#_of_Units": 239,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Oakvillage by the Woods",
+            "Project_Status": "Pending",
+            "Location": "OAKVILLE",
+            "Address": " 3075 Trafalgar Rd. ",
+            "#_of_Units": 32,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Oakvillage",
+            "Project_Status": "Pending",
             "Location": "OAKVILLE",
             "Address": "3075 Trafalgar Rd.",
-            "# of Units": 32,
-            "# of Terminations": null,
+            "#_of_Units": 180,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "North Oak at Oakvillage 3",
-            "Project Status": "In Progress",
-            "Location": "OAKVILLE",
-            "Address": " 3065 Trafalgar Rd ",
-            "# of Units": 239,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Oakvillage",
-            "Project Status": null,
-            "Location": "OAKVILLE",
-            "Address": "3075 Trafalgar Rd.",
-            "# of Units": 180,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Oakvillage",
-            "Project Status": "In Progress",
-            "Location": "OAKVILLE",
-            "Address": " 335 Wheat Bloom Dr. And Trafalgar Rd ",
-            "# of Units": 261,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
-        },
-        {
-            "Condo Project Name": "Oakvillage",
-            "Project Status": "In Progress",
-            "Location": "OAKVILLE",
-            "Address": " 345 Wheat Bloom Dr. ",
-            "# of Units": 175,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
-        },
-        {
-            "Condo Project Name": "North Oak at Oakvillage",
-            "Project Status": "In Progress",
-            "Location": "OAKVILLE",
-            "Address": " 3075 Trafalgar Road ",
-            "# of Units": 166,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
-        },
-        {
-            "Condo Project Name": "Oakvillage",
-            "Project Status": "In Progress",
-            "Location": "OAKVILLE",
-            "Address": " 349 Wheat Boom dr. ",
-            "# of Units": 100,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
-        },
-        {
-            "Condo Project Name": "North Oak at Oakvillage",
-            "Project Status": "In Progress",
-            "Location": "OAKVILLE",
-            "Address": " 3075 Trafalgar Road ",
-            "# of Units": 212,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Edgewood Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 59,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Edgewood Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "2155",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "P.O. Box 5199",
             "TELEPHONE": "705-706-0257",
             "FAX": null,
             "WEBSITEURL": " ",
             "EMAIL": "edgewood@muskoka.com",
-            "SUMM_FREEHOLD": 20,
-            "SUMM_CONDO": 39,
-            "SUMM_TOTAL": 59,
+            "SUMM_FREEHOLD": 21,
+            "SUMM_CONDO": 55,
+            "SUMM_TOTAL": 76,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,16 +30,18 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "1431531 Ontario Ltd.",
-            "MEMBEROPERATINGNAME": "Edge Wood Homes",
-            "MEMBERVBNUM": "B31070",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "2609466 Ontario Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48950",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2609466 Ontario Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48950",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "1431531 Ontario Ltd.",
+            "MemberOperatingName": "Edge Wood Homes",
+            "MemberVBNum": "B31070",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -178,37 +180,48 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Maple Ridge",
-            "Account Number": "B31070",
-            "Project Status": null,
+            "Condo_Project_Name": "Highcrest",
+            "Account_Number": "B48950",
+            "Project_Status": "Completed",
+            "Location": "HUNTSVILLE",
+            "Address": "Jack Street/Black Spruce Street",
+            "#_of_Units": 15,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2024-03-19 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Highcrest",
+            "Account_Number": "B48950",
+            "Project_Status": "Completed",
+            "Location": "HUNTSVILLE",
+            "Address": "Jack Street/Blue Birch Lane",
+            "#_of_Units": 33,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2022-11-25 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Highcrest PH 2",
+            "Account_Number": "B48950",
+            "Project_Status": "In Progress",
+            "Location": "HUNTSVILLE",
+            "Address": "Pine Needle way",
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Maple Ridge",
+            "Account_Number": "B31070",
+            "Project_Status": "Pending",
             "Location": "MUSKOKA LAKES",
             "Address": "35 Kitchen Rd.",
-            "# of Units": 18,
-            "# of Terminations": null,
+            "#_of_Units": 18,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Highcrest",
-            "Account Number": "B48950",
-            "Project Status": "Completed",
-            "Location": "HUNTSVILLE",
-            "Address": " 18 Legacy Lane ",
-            "# of Units": 33,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-11-25"
-        },
-        {
-            "Condo Project Name": "Highcrest",
-            "Account Number": "B48950",
-            "Project Status": "In Progress",
-            "Location": "HUNTSVILLE",
-            "Address": " 46 Hanes Rd ",
-            "# of Units": 15,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ]
 }

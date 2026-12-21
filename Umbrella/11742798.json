@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Lee Development Group",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 407,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Lee Development Group",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": null,
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "7 Lee Centre Drive",
             "TELEPHONE": "416-289-1338",
             "FAX": "416-289-8839",
             "WEBSITEURL": "www.ellipsecondo.com",
             "EMAIL": "pquigley@leedevelopment.com",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 407,
-            "SUMM_TOTAL": 407,
+            "SUMM_CONDO": 976,
+            "SUMM_TOTAL": 976,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,40 +30,46 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "St. Thomas Developments Incorporated",
-            "MEMBEROPERATINGNAME": "One St. Thomas",
-            "MEMBERVBNUM": "B34050",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Queen Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B45027",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Queen Developments (Two) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B48055",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "St. Thomas Developments Incorporated",
+            "MemberOperatingName": "One St. Thomas",
+            "MemberVBNum": "B34050",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Queen Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B45027",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Queen Developments (Two) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B48055",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Convention Plaza Ltd.",
-            "MEMBEROPERATINGNAME": "Ellipse",
-            "MEMBERVBNUM": "B31583",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Lee Corporate Centre Inc.",
+            "MemberOperatingName": "Lee Development Group",
+            "MemberVBNum": "B23597",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "May Tower Developments Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B26393",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Convention Plaza Ltd.",
+            "MemberOperatingName": "Ellipse",
+            "MemberVBNum": "B31583",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Lee Corporate Centre Inc.",
-            "MEMBEROPERATINGNAME": "Lee Development Group",
-            "MEMBERVBNUM": "B23597",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "May Tower Developments Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B26393",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -92,103 +98,103 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "88 North",
-            "Account Number": "B45027",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "88 Queen",
+            "Account_Number": "B48055",
+            "Project_Status": "Completed",
+            "Location": "TORONTO",
+            "Address": "88 Queen St., E.",
+            "#_of_Units": 587,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2025-10-06 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "88 North",
+            "Account_Number": "B45027",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": " 77 Shuter St. ",
-            "# of Units": 407,
-            "# of Terminations": null,
+            "#_of_Units": 407,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-09-04"
+            "Last_Status_Update": "2020-09-04 00:00:00"
         },
         {
-            "Condo Project Name": "One St. Thomas",
-            "Account Number": "B34050",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "One St. Thomas",
+            "Account_Number": "B34050",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "1 St. Thomas St",
-            "# of Units": 77,
-            "# of Terminations": null,
+            "#_of_Units": 77,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2008-03-13"
+            "Last_Status_Update": "2008-03-13 00:00:00"
         },
         {
-            "Condo Project Name": "ELLIPSE II",
-            "Account Number": "B31583",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "ELLIPSE II",
+            "Account_Number": "B31583",
+            "Project_Status": "Completed",
             "Location": "SCARBOROUGH",
             "Address": " 38 Lee Centre Dr ",
-            "# of Units": 383,
-            "# of Terminations": null,
+            "#_of_Units": 383,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2004-12-24"
+            "Last_Status_Update": "2004-12-24 00:00:00"
         },
         {
-            "Condo Project Name": "ELLIPSE I",
-            "Account Number": "B31583",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "ELLIPSE I",
+            "Account_Number": "B31583",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": " 36 Lee Centre Dr. ",
-            "# of Units": 387,
-            "# of Terminations": null,
+            "#_of_Units": 387,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2004-09-02"
+            "Last_Status_Update": "2004-09-02 00:00:00"
         },
         {
-            "Condo Project Name": "MAY TOWER II",
-            "Account Number": "B26393",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "MAY TOWER II",
+            "Account_Number": "B26393",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "11 Lee Centre Dr.",
-            "# of Units": 271,
-            "# of Terminations": null,
+            "#_of_Units": 271,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2002-03-27"
+            "Last_Status_Update": "2002-03-27 00:00:00"
         },
         {
-            "Condo Project Name": "MAY TOWER",
-            "Account Number": "B26393",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "MAY TOWER",
+            "Account_Number": "B26393",
+            "Project_Status": "Completed",
             "Location": "SCARBOROUGH",
             "Address": "1 Lee Centre Dr.",
-            "# of Units": 261,
-            "# of Terminations": null,
+            "#_of_Units": 261,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1999-06-24"
+            "Last_Status_Update": "1999-06-24 00:00:00"
         },
         {
-            "Condo Project Name": "HILLSBOROUGH COURT-TOWER B",
-            "Account Number": "B23597",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "HILLSBOROUGH COURT-TOWER B",
+            "Account_Number": "B23597",
+            "Project_Status": "Completed",
             "Location": "SCARBOROUGH",
             "Address": "8 Lee Centre Dr.Ph 1-Tower b",
-            "# of Units": 236,
-            "# of Terminations": null,
+            "#_of_Units": 236,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1997-05-29"
+            "Last_Status_Update": "1997-05-29 00:00:00"
         },
         {
-            "Condo Project Name": "HILLSBOROUGH COURT-PH1-TOWER A",
-            "Account Number": "B23597",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "HILLSBOROUGH COURT-PH1-TOWER A",
+            "Account_Number": "B23597",
+            "Project_Status": "Completed",
             "Location": "SCARBOROUGH",
             "Address": "18 Lee Centre Drive, Ph 1 Tower a",
-            "# of Units": 228,
-            "# of Terminations": null,
+            "#_of_Units": 228,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1996-07-18"
-        },
-        {
-            "Condo Project Name": "88 Queen",
-            "Account Number": "B48055",
-            "Project Status": "In Progress",
-            "Location": "TORONTO",
-            "Address": " 88 Queen St., E. ",
-            "# of Units": 575,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "1996-07-18 00:00:00"
         }
     ]
 }

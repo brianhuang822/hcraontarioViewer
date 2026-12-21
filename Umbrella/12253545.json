@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Sheldon Creek Developments",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 2,
-            "TOTALUNITS": 59,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Sheldon Creek Developments",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 2,
+            "TotalUnits": "1070",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "75 First Street",
             "TELEPHONE": "519-942-3100",
             "FAX": "519-943-0409",
             "WEBSITEURL": "www.sheldoncreek.com",
             "EMAIL": "accounting@sheldoncreek.com",
-            "SUMM_FREEHOLD": 7,
-            "SUMM_CONDO": 52,
-            "SUMM_TOTAL": 59,
+            "SUMM_FREEHOLD": 10,
+            "SUMM_CONDO": 70,
+            "SUMM_TOTAL": 80,
             "SUMM_CC": 2,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,28 +30,32 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Wild Gray Capital Management Group Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B38424",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Wild Gray Capital Management Group Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B38424",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2500149 Ontario Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47184",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "2500149 Ontario Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47184",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "1602183 Ontario Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B38183",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Sheldon Creek Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B34277",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Sheldon Creek Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B34277",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "1602183 Ontario Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B38183",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -212,81 +216,103 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Six90 Towns",
-            "Account Number": "B34277",
-            "Project Status": null,
-            "Location": "ORANGEVILLE",
-            "Address": " 690 Broadway ",
-            "# of Units": 33,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Midtown",
-            "Account Number": "B47184",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Midtown",
+            "Account_Number": "B47184",
+            "Project_Status": "Completed",
             "Location": "ORANGEVILLE",
             "Address": " 17 Centre Street ",
-            "# of Units": 24,
-            "# of Terminations": null,
+            "#_of_Units": 24,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-01-05"
+            "Last_Status_Update": "2022-01-05 00:00:00"
         },
         {
-            "Condo Project Name": "Pierpoint Place",
-            "Account Number": "B38424",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Pierpoint Place",
+            "Account_Number": "B38424",
+            "Project_Status": "Completed",
             "Location": "FERGUS",
             "Address": "Scotland Rd.",
-            "# of Units": 49,
-            "# of Terminations": null,
+            "#_of_Units": 49,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2013-11-19"
+            "Last_Status_Update": "2013-11-19 00:00:00"
         },
         {
-            "Condo Project Name": "Arbours at Montgomery",
-            "Account Number": "B38424",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Arbours at Montgomery",
+            "Account_Number": "B38424",
+            "Project_Status": "Completed",
             "Location": "ORANGEVILLE",
             "Address": " 60 C Line ",
-            "# of Units": 57,
-            "# of Terminations": null,
+            "#_of_Units": 57,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2009-08-31"
+            "Last_Status_Update": "2009-08-31 00:00:00"
         },
         {
-            "Condo Project Name": "Riverside Condominiums",
-            "Account Number": "B38424",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Riverside Condominiums",
+            "Account_Number": "B38424",
+            "Project_Status": "Completed",
             "Location": "WALKERTON",
             "Address": " 125 William St. North ",
-            "# of Units": 23,
-            "# of Terminations": null,
+            "#_of_Units": 23,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2009-05-29"
+            "Last_Status_Update": "2009-05-29 00:00:00"
         },
         {
-            "Condo Project Name": "TBD",
-            "Account Number": "B34277",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "TBD",
+            "Account_Number": "B34277",
+            "Project_Status": "Completed",
             "Location": "DURHAM",
             "Address": " 301 Park Street West ",
-            "# of Units": 12,
-            "# of Terminations": null,
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2008-05-13"
+            "Last_Status_Update": "2008-05-13 00:00:00"
         },
         {
-            "Condo Project Name": "Parkview Village",
-            "Account Number": "B34277",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Parkview Village",
+            "Account_Number": "B34277",
+            "Project_Status": "Completed",
             "Location": "DURHAM",
             "Address": " 302 Park St. W. ",
-            "# of Units": 8,
-            "# of Terminations": null,
+            "#_of_Units": 8,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2006-08-25"
+            "Last_Status_Update": "2006-08-25 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Diamondview Singles",
+            "Account_Number": "B34277",
+            "Project_Status": "Pending",
+            "Location": "CARP",
+            "Address": "1500 Thomas Argue Road",
+            "#_of_Units": 107,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Arbours Grand",
+            "Account_Number": "B34277",
+            "Project_Status": "In Progress",
+            "Location": "GRAND VALLEY",
+            "Address": "40 - 60 Emma Street S",
+            "#_of_Units": 18,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Six90 Towns",
+            "Account_Number": "B34277",
+            "Project_Status": "Pending",
+            "Location": "ORANGEVILLE",
+            "Address": "690 Broadway",
+            "#_of_Units": 33,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ]
 }

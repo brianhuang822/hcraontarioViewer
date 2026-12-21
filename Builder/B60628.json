@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60628",
+            "Account_Number": "B60628",
             "Umbrella": "Originate",
-            "Umbrella ID": "500000673",
-            "VB_NAME": "699 Sheppard East Inc.",
+            "Umbrella_ID": "500000673",
+            "VB_Name": "699 Sheppard East Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2021-09-28",
+            "HCRA_INITIALLICENSEDATE": "2021-09-28 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-08-15 16:24:50.000 +0000",
-            "Expiry Date": "2024-09-29",
+            "HCRA_LICENSERENEWEDON": "2026-08-07T12:18:55.000Z",
+            "Expiry_Date": "2027-09-29 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1500 Don Mills Road",
             "TELEPHONE": "416-849-2894",
@@ -18,12 +18,12 @@
             "WEBSITEURL": null,
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 174,
+            "SUMM_TOTAL": 174,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -143,15 +143,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Six99 Condos",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Six99 Condos",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 699 Sheppard Ave. East ",
-            "# of Units": 174,
-            "# of Terminations": null,
+            "Address": "699 Sheppard Ave. East",
+            "#_of_Units": 174,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2025-09-29 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

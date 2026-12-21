@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47597",
+            "Account_Number": "B47597",
             "Umbrella": "Aspen Ridge Homes",
-            "Umbrella ID": "3304",
-            "VB_NAME": "Union High Rise Inc.",
+            "Umbrella_ID": "3304",
+            "VB_Name": "Union High Rise Inc.",
             "OPERATINGNAME": null,
             "CITY": "Concord",
-            "HCRA_INITIALLICENSEDATE": "2019-04-17",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-17 17:16:22.000 +0000",
-            "Expiry Date": "2024-04-18",
+            "HCRA_INITIALLICENSEDATE": "2019-04-17 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2025-04-18T05:00:04.000Z",
+            "Expiry_Date": "2025-04-18 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "29 Floral Parkway",
             "TELEPHONE": "905-669-9292",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "https://www.aspenridgehomes.com",
             "EMAIL": "bdixon@aspenridgehomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -508,15 +508,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Margo",
-            "Project Status": "Cancelled",
+            "Condo_Project_Name": "Margo",
+            "Project_Status": "Cancelled",
             "Location": "MARKHAM",
             "Address": "  Bur Oak Ave. & Markham Rd. (SW Corner ",
-            "# of Units": 243,
-            "# of Terminations": 176,
+            "#_of_Units": 243,
+            "#_of_Terminations": 176,
             "HCRA_CANCELLATIONREASON": "Zoning/Site Plan approvals not obtained",
-            "Last Status Update": "2023-01-26"
+            "Last_Status_Update": "2023-01-26 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

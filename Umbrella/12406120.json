@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Gallivan",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 8,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Gallivan",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "60",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "35 Auriga Drive",
             "TELEPHONE": "613-727-0222",
             "FAX": "613-226-3261",
             "WEBSITEURL": "www.gallivandevelopments.com",
             "EMAIL": "info@gallivandevelopments.com",
-            "SUMM_FREEHOLD": 7,
-            "SUMM_CONDO": 1,
-            "SUMM_TOTAL": 8,
+            "SUMM_FREEHOLD": 6,
+            "SUMM_CONDO": 0,
+            "SUMM_TOTAL": 6,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,34 +30,46 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Gallivan Construction Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B35297",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "1000169946 Ontario Corp.",
+            "MemberOperatingName": "Gallivan Development Group",
+            "MemberVBNum": "B63952",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Gallivan Construction Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B21967",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Gallivan Construction Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B27942",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2235330 Ontario Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B40475",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Gallivan Developments Inc.",
+            "MemberOperatingName": "Gallivan Developments Inc.",
+            "MemberVBNum": "B40321",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Gallivan Construction Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B27942",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Gallivan Construction Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B21967",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Gallivan Developments Inc.",
-            "MEMBEROPERATINGNAME": "Gallivan Developments Inc.",
-            "MEMBERVBNUM": "B40321",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "2235330 Ontario Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B40475",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
+        },
+        {
+            "MemberName": "Gallivan Construction Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B35297",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -174,15 +186,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Celestia Condominiums",
-            "Account Number": "B40475",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Celestia Condominiums",
+            "Account_Number": "B40475",
+            "Project_Status": "Completed",
             "Location": "ORLEANS",
             "Address": "310 Centrum Blvd.",
-            "# of Units": 69,
-            "# of Terminations": null,
+            "#_of_Units": 69,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2012-12-31"
+            "Last_Status_Update": "2012-12-31 00:00:00"
         }
     ]
 }

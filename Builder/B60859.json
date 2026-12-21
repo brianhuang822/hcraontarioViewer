@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60859",
+            "Account_Number": "B60859",
             "Umbrella": "Emblem Developments",
-            "Umbrella ID": "12553001",
-            "VB_NAME": "Hamilton II GP Inc.",
-            "OPERATINGNAME": "Hamilton II GP Inc.",
+            "Umbrella_ID": "12553001",
+            "VB_Name": "Hamilton II GP Inc.",
+            "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2022-01-06",
+            "HCRA_INITIALLICENSEDATE": "2022-01-06 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-12-21 20:53:35.000 +0000",
-            "Expiry Date": "2025-01-07",
+            "HCRA_LICENSERENEWEDON": "2026-01-29T23:59:20.000Z",
+            "Expiry_Date": "2027-01-07 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1819 Yonge Street",
             "TELEPHONE": "613-218-9500",
@@ -18,18 +18,18 @@
             "WEBSITEURL": null,
             "EMAIL": "kpashootan@emblemdevcorp.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": null,
-            "SUMM_CONDO": null,
-            "SUMM_TOTAL": null,
-            "SUMM_CC": null,
-            "SUMM_MINOR": null,
-            "SUMM_MINOR_AMT": null,
-            "SUMM_MAJOR": null,
-            "SUMM_MAJOR_AMT": null,
-            "SUMM_TOTAL_CLAIMS": null
+            "SUMM_FREEHOLD": 0,
+            "SUMM_CONDO": 483,
+            "SUMM_TOTAL": 483,
+            "SUMM_CC": 0,
+            "SUMM_MINOR": 0,
+            "SUMM_MINOR_AMT": 0,
+            "SUMM_MAJOR": 0,
+            "SUMM_MAJOR_AMT": 0,
+            "SUMM_TOTAL_CLAIMS": 0
         }
     ],
     "builderPDOs": [
@@ -113,35 +113,36 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Design District",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Design District",
+            "Project_Status": "In Progress",
             "Location": "HAMILTON",
-            "Address": " 41-51 Wilson Street, 97-117 John Street North ",
-            "# of Units": 297,
-            "# of Terminations": null,
+            "Address": "120 Hughson Street North",
+            "#_of_Units": 334,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "The Design District",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Design District",
+            "Project_Status": "In Progress",
             "Location": "HAMILTON",
-            "Address": " 41-51 Wilson Street, 97-117 John Street North ",
-            "# of Units": 300,
-            "# of Terminations": null,
+            "Address": "101 John Street North",
+            "#_of_Units": 300,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "The Design District",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Design District",
+            "Project_Status": "In Progress",
             "Location": "HAMILTON",
-            "Address": " 41-51 Wilson Street, 97-117 John Street North ",
-            "# of Units": 334,
-            "# of Terminations": null,
+            "Address": "91 John Street North",
+            "#_of_Units": 297,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

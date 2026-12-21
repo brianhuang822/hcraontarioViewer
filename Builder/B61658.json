@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B61658",
+            "Account_Number": "B61658",
             "Umbrella": "Menkes Developments",
-            "Umbrella ID": "3322",
-            "VB_NAME": "SVMC Bravo Residences Inc.",
+            "Umbrella_ID": "3322",
+            "VB_Name": "SVMC Bravo Residences Inc.",
             "OPERATINGNAME": "SVMC Bravo Residences Inc.",
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2022-10-14",
+            "HCRA_INITIALLICENSEDATE": "2022-10-14 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-05 17:39:55.000 +0000",
-            "Expiry Date": "2024-10-15",
+            "HCRA_LICENSERENEWEDON": "2026-11-27T19:21:54.000Z",
+            "Expiry_Date": "2027-10-15 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "4711 Yonge Street, Suite 1400",
             "TELEPHONE": "416-491-2222",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "https://www.menkes.com",
             "EMAIL": "customercare@menkes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -1009,35 +1009,36 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Bravo",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Bravo",
+            "Project_Status": "In Progress",
             "Location": "VAUGHAN",
-            "Address": "   ",
-            "# of Units": 543,
-            "# of Terminations": null,
+            "Address": "181 Celebration Avenue",
+            "#_of_Units": 543,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "Bravo",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "BRAVO",
+            "Project_Status": "In Progress",
             "Location": "VAUGHAN",
-            "Address": "  Interchange Way & Commerce Street ",
-            "# of Units": 672,
-            "# of Terminations": null,
+            "Address": "171 Commerce Street",
+            "#_of_Units": 439,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "BRAVO",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Bravo",
+            "Project_Status": "In Progress",
             "Location": "VAUGHAN",
-            "Address": "   ",
-            "# of Units": 439,
-            "# of Terminations": null,
+            "Address": "Interchange Way & Commerce Street",
+            "#_of_Units": 672,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

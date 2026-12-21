@@ -1,24 +1,24 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47522",
+            "Account_Number": "B47522",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Imagine Townhomes GP Inc. on behalf of Imagine Townhomes Limited Partnership",
+            "Umbrella_ID": null,
+            "VB_Name": "Imagine Townhomes GP Inc. on behalf of Imagine Townhomes Limited Partnership",
             "OPERATINGNAME": null,
             "CITY": "Vaughan",
-            "HCRA_INITIALLICENSEDATE": "2019-03-07",
+            "HCRA_INITIALLICENSEDATE": "2019-03-07 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-11-14 17:17:29.000 +0000",
-            "Expiry Date": "2024-03-08",
+            "HCRA_LICENSERENEWEDON": "2026-05-04T20:24:07.000Z",
+            "Expiry_Date": "2027-03-08 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "125 Villarboit Crescent",
             "TELEPHONE": "905-307-8102",
             "FAX": "905-307-8103",
-            "WEBSITEURL": "www.empirecommunities.com",
-            "EMAIL": "dgguizzetti@empirecommunities.com",
+            "WEBSITEURL": "https://www.empirehomes.com",
+            "EMAIL": "smorton@empirehomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 77,
@@ -79,35 +79,36 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Imagine Townhomes Limited Partnership",
-            "Project Status": null,
-            "Location": "NIAGARA FALLS",
-            "Address": " 7913 Kalar Rd. ",
-            "# of Units": 38,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Imagine Townhomes Limited Partnership",
-            "Project Status": null,
+            "Condo_Project_Name": "Imagine Townhomes Limited Partnership",
+            "Project_Status": "Pending",
             "Location": "NIAGARA FALLS",
             "Address": " 8273 Tulip Tree Dr. ",
-            "# of Units": 36,
-            "# of Terminations": null,
+            "#_of_Units": 36,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "Imagine Townhomes Limited Partnership",
-            "Project Status": null,
+            "Condo_Project_Name": "Imagine Townhomes Limited Partnership",
+            "Project_Status": "Pending",
+            "Location": "NIAGARA FALLS",
+            "Address": " 7913 Kalar Rd. ",
+            "#_of_Units": 38,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Imagine Townhomes Limited Partnership",
+            "Project_Status": "Pending",
             "Location": "NIAGARA FALLS",
             "Address": " 7787 Kalar Rd. ",
-            "# of Units": 41,
-            "# of Terminations": null,
+            "#_of_Units": 41,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

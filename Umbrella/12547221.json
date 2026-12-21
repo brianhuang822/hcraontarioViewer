@@ -1,26 +1,26 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Terranata Developments",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 0,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Terranata Developments",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 3,
+            "TotalUnits": "034",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "407 Basaltic Rd.",
             "TELEPHONE": "416/667-8422",
             "FAX": null,
             "WEBSITEURL": " ",
             "EMAIL": "malabaf@bonfield.com",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
+            "SUMM_CONDO": 34,
+            "SUMM_TOTAL": 34,
+            "SUMM_CC": 3,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -30,48 +30,53 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Conacher Kingston Holdings Inc",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41901",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Bondfield Construction Company Limited",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B43511",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Terranata Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B46581",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Conacher Kingston Holdings Inc",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41901",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Terranata The Step Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B44888",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Terranata Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B46581",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Bondfield Construction Company Limited",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B43511",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Conacher Kingston Holdings Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47661",
+            "MemberLicenceStatus": "Refused",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Conacher Kingston Holdings Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47661",
-            "MEMBERLICENCESTATUS": "Refused"
+            "MemberName": "Terranata The Step Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B44888",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "The Step Condo",
-            "Account Number": "B44888",
-            "Project Status": "Cancelled",
+            "Condo_Project_Name": "The Step Condo",
+            "Account_Number": "B44888",
+            "Project_Status": "Cancelled",
             "Location": "TORONTO",
             "Address": " 2849 Islington Avenue ",
-            "# of Units": 111,
-            "# of Terminations": 95,
+            "#_of_Units": 111,
+            "#_of_Terminations": 95,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-04-03"
+            "Last_Status_Update": "2019-04-03 00:00:00"
         }
     ]
 }

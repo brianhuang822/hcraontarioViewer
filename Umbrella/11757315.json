@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Weldan Properties",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 8,
-            "TOTALUNITS": 77,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 9327.94,
+            "UmbrellaName": "Weldan Properties",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 8,
+            "TotalUnits": "018",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "9327.94",
             "ADDRESS": "892 Meadow Wood Rd.",
             "TELEPHONE": "905/281-8579",
             "FAX": "905/201-1116",
             "WEBSITEURL": "www.weldanproperties.com",
             "EMAIL": "mwelton@home.com",
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 77,
-            "SUMM_TOTAL": 77,
+            "SUMM_CONDO": 18,
+            "SUMM_TOTAL": 18,
             "SUMM_CC": 8,
             "SUMM_MINOR": 6,
             "SUMM_MINOR_AMT": 9327.94,
@@ -30,34 +30,39 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Weldan Properties (Fairview) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B31895",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Weldan Properties (Tomken) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B36805",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Weldan Properties (Haig) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41521",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Weldan Properties (Britannia) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B34006",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Weldan Properties (Britannia) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B34006",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Weldan Properties (Haig) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41521",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Weldan Properties (Tomken) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B36805",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Welton Developments Ltd",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B34924",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Welton Developments Ltd",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B34924",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Weldan Properties (Fairview) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B31895",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -152,37 +157,37 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Greenside at Lakeview",
-            "Account Number": "B41521",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Greenside at Lakeview",
+            "Account_Number": "B41521",
+            "Project_Status": "Completed",
             "Location": "MISSISSAUGA",
             "Address": " 1135 Haig Blvd. ",
-            "# of Units": 77,
-            "# of Terminations": null,
+            "#_of_Units": 77,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-08-03"
+            "Last_Status_Update": "2016-08-03 00:00:00"
         },
         {
-            "Condo Project Name": "TREADWELLS DRIVE",
-            "Account Number": "B34924",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "TREADWELLS DRIVE",
+            "Account_Number": "B34924",
+            "Project_Status": "Completed",
             "Location": "MISSISSAUGA",
             "Address": "  Treadwells Dr. ",
-            "# of Units": 32,
-            "# of Terminations": null,
+            "#_of_Units": 32,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2006-09-14"
+            "Last_Status_Update": "2006-09-14 00:00:00"
         },
         {
-            "Condo Project Name": "BRITTANIA",
-            "Account Number": "B34006",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "BRITTANIA",
+            "Account_Number": "B34006",
+            "Project_Status": "Completed",
             "Location": "MISSISSAUGA",
             "Address": " 2270 Brittania Rd ",
-            "# of Units": 28,
-            "# of Terminations": null,
+            "#_of_Units": 28,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2005-12-13"
+            "Last_Status_Update": "2005-12-13 00:00:00"
         }
     ]
 }

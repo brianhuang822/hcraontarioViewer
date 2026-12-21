@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B37498",
+            "Account_Number": "B37498",
             "Umbrella": "Royalton Homes",
-            "Umbrella ID": "12164115",
-            "VB_NAME": "Royalton Homes Inc.",
+            "Umbrella_ID": "12164115",
+            "VB_Name": "Royalton Homes Inc.",
             "OPERATINGNAME": null,
             "CITY": "Collingwood",
-            "HCRA_INITIALLICENSEDATE": "2007-04-18",
+            "HCRA_INITIALLICENSEDATE": "2007-04-18 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-04 18:31:41.000 +0000",
-            "Expiry Date": "2024-04-19",
+            "HCRA_LICENSERENEWEDON": "2026-02-20T21:25:22.000Z",
+            "Expiry_Date": "2027-04-19 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
-            "ADDRESS": "10114 Higway 26, Unit 4",
+            "ADDRESS": "10114 Higway 26",
             "TELEPHONE": "705-446-9000",
             "FAX": "705-446-9001",
             "WEBSITEURL": "www.royaltonhomes.com",
             "EMAIL": "info@royaltonhomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 2,
+            "SUMM_FREEHOLD": 148,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 2,
+            "SUMM_TOTAL": 148,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -165,25 +165,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Willow Creek at Blue",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Willow Creek at Blue",
+            "Project_Status": "Completed",
             "Location": "Blue Mountains",
             "Address": "689616 Monterra Rd.",
-            "# of Units": 15,
-            "# of Terminations": null,
+            "#_of_Units": 15,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2011-07-12"
+            "Last_Status_Update": "2011-07-12 00:00:00"
         },
         {
-            "Condo Project Name": "Willow Creek at Blue",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Willow Creek at Blue",
+            "Project_Status": "Completed",
             "Location": "COLLINGWOOD",
             "Address": "689616 Monterra Rd.",
-            "# of Units": 12,
-            "# of Terminations": null,
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2010-08-26"
+            "Last_Status_Update": "2010-08-26 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

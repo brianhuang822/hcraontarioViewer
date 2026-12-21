@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B41796",
+            "Account_Number": "B41796",
             "Umbrella": "Coughlan Homes",
-            "Umbrella ID": "2484",
-            "VB_NAME": "Coughlan Homes Construction Co. Ltd.",
+            "Umbrella_ID": "2484",
+            "VB_Name": "Coughlan Homes Construction Co. Ltd.",
             "OPERATINGNAME": null,
             "CITY": "Ajax",
-            "HCRA_INITIALLICENSEDATE": "2012-02-16",
+            "HCRA_INITIALLICENSEDATE": "2012-02-16 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-12-31 23:34:02.000 +0000",
-            "Expiry Date": "2025-02-17",
+            "HCRA_LICENSERENEWEDON": "2026-03-26T16:14:46.000Z",
+            "Expiry_Date": "2027-02-17 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "2700 Audley Road",
             "TELEPHONE": "905-427-7703",
             "FAX": "905-427-1611",
             "WEBSITEURL": "www.coughlanhomes.com",
             "EMAIL": "scollins@coughlanhomes.com",
-            "ACCOUNTNUMBER": "B41796",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 343,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": 344,
             "SUMM_CONDO": 213,
-            "SUMM_TOTAL": 556,
+            "SUMM_TOTAL": 557,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -280,15 +280,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Enclave",
-            "Project Status": null,
+            "Condo_Project_Name": "The Enclave",
+            "Project_Status": "Pending",
             "Location": "AJAX",
             "Address": " 1349 Church St. North ",
-            "# of Units": 213,
-            "# of Terminations": null,
+            "#_of_Units": 213,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60073",
+            "Account_Number": "B60073",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Star Residence Ltd.",
+            "Umbrella_ID": null,
+            "VB_Name": "Star Residence Ltd.",
             "OPERATINGNAME": "Star Residence Ltd.",
             "CITY": "Oshawa",
-            "HCRA_INITIALLICENSEDATE": "2021-06-17",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-02 20:35:35.000 +0000",
-            "Expiry Date": "2024-06-18",
+            "HCRA_INITIALLICENSEDATE": "2021-06-17 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2024-06-18T05:00:03.000Z",
+            "Expiry_Date": "2024-06-18 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "111 Court Street",
             "TELEPHONE": "647-985-0071",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "http://www.starresidence.co",
             "EMAIL": "info@starresidence.co",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -65,15 +65,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Rossmont Green",
-            "Project Status": "Cancelled",
+            "Condo_Project_Name": "Rossmont Green",
+            "Project_Status": "Cancelled",
             "Location": "WHITBY",
             "Address": " 812-908 Rossland Road E. ",
-            "# of Units": 160,
-            "# of Terminations": 95,
+            "#_of_Units": 160,
+            "#_of_Terminations": 95,
             "HCRA_CANCELLATIONREASON": "Vendor unable to obtain satisfactory financing;Sales threshold not met",
-            "Last Status Update": "2022-12-08"
+            "Last_Status_Update": "2022-12-08 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

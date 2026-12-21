@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48228",
+            "Account_Number": "B48228",
             "Umbrella": "M5V Developments",
-            "Umbrella ID": "12551758",
-            "VB_NAME": "M5V The Niagara 2 Inc.",
+            "Umbrella_ID": "12551758",
+            "VB_Name": "M5V The Niagara 2 Inc.",
             "OPERATINGNAME": null,
             "CITY": "Kleinburg",
-            "HCRA_INITIALLICENSEDATE": "2020-06-24",
+            "HCRA_INITIALLICENSEDATE": "2020-06-24 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-24 20:51:57.000 +0000",
-            "Expiry Date": "2024-06-25",
+            "HCRA_LICENSERENEWEDON": "2026-05-12T17:17:08.000Z",
+            "Expiry_Date": "2027-06-25 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "10504 Islington Ave",
             "TELEPHONE": "416-986-5800",
@@ -18,12 +18,12 @@
             "WEBSITEURL": null,
             "EMAIL": "sherard@m5vinc.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 56,
+            "SUMM_TOTAL": 56,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -124,15 +124,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Niagara II",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Niagara II",
+            "Project_Status": "Completed",
             "Location": "NIAGARA FALLS",
-            "Address": "  6622 And 6600 McLeod Road ",
-            "# of Units": 60,
-            "# of Terminations": null,
+            "Address": "6622 And 6600 McLeod Road",
+            "#_of_Units": 60,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2025-11-28 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

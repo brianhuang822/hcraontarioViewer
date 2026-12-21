@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46259",
+            "Account_Number": "B46259",
             "Umbrella": "Arista Homes",
-            "Umbrella ID": "3305",
-            "VB_NAME": "Arista Homes (Richmond Hill) Inc.",
+            "Umbrella_ID": "3305",
+            "VB_Name": "Arista Homes (Richmond Hill) Inc.",
             "OPERATINGNAME": null,
             "CITY": "Vaughan",
-            "HCRA_INITIALLICENSEDATE": "2017-05-29",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-25 15:38:44.000 +0000",
-            "Expiry Date": "2024-05-30",
+            "HCRA_INITIALLICENSEDATE": "2017-05-29 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2025-05-30T05:00:11.000Z",
+            "Expiry_Date": "2025-05-30 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "600 Applewood Crescent",
             "TELEPHONE": "905-660-5000",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.aristahomes.com",
             "EMAIL": "amontanaro@aristahomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 159,
+            "SUMM_FREEHOLD": 160,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 159,
+            "SUMM_TOTAL": 160,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -568,5 +568,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

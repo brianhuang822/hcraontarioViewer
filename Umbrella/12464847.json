@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Haastown Holdings Group of Companies",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 113,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Haastown Holdings Group of Companies",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "457",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "170 West Beaver Creek Road",
             "TELEPHONE": "905-889-5011",
             "FAX": "905-889-3182",
             "WEBSITEURL": "www.haastown.com",
             "EMAIL": null,
             "SUMM_FREEHOLD": 4,
-            "SUMM_CONDO": 109,
-            "SUMM_TOTAL": 113,
+            "SUMM_CONDO": 57,
+            "SUMM_TOTAL": 61,
             "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,34 +30,39 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Haastown Holdings (Vaughan) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B44492",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Haastown Holdings Developments Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B37053",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Haastown Holdings (Cambridge 2012) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B42063",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Haastown Holdings (Cambridge 2012) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B42063",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Haastown Holdings (Chandos) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B41068",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Haastown Holdings (Chandos) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B41068",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Haastown Holdings Developments Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B37053",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Haastown Holdings (Vaughan) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B44492",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Haastown Holdings (Kitchener) Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B35487",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Haastown Holdings (Kitchener) Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B35487",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -130,26 +135,26 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "The Grand At Waterscape",
-            "Account Number": "B42063",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Grand At Waterscape",
+            "Account_Number": "B42063",
+            "Project_Status": "Completed",
             "Location": "CAMBRIDGE",
             "Address": " 150 Water St., N. ",
-            "# of Units": 109,
-            "# of Terminations": null,
+            "#_of_Units": 109,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-08-09"
+            "Last_Status_Update": "2016-08-09 00:00:00"
         },
         {
-            "Condo Project Name": "Waterscape On The Grand River",
-            "Account Number": "B37053",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Waterscape On The Grand River",
+            "Account_Number": "B37053",
+            "Project_Status": "Completed",
             "Location": "CAMBRIDGE",
             "Address": "130-170 Water St. N.",
-            "# of Units": 115,
-            "# of Terminations": null,
+            "#_of_Units": 115,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2011-07-08"
+            "Last_Status_Update": "2011-07-08 00:00:00"
         }
     ]
 }

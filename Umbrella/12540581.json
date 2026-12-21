@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Tri-World Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 3,
-            "TOTALUNITS": 105,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 8405,
+            "UmbrellaName": "Tri-World Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 3,
+            "TotalUnits": "5058",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "8405.00",
             "ADDRESS": "3235 Electricity Drive",
             "TELEPHONE": "519-944-4466",
             "FAX": "519-944-3933",
             "WEBSITEURL": " ",
             "EMAIL": "smluno@bellnet.ca",
-            "SUMM_FREEHOLD": 51,
-            "SUMM_CONDO": 54,
-            "SUMM_TOTAL": 105,
+            "SUMM_FREEHOLD": 50,
+            "SUMM_CONDO": 58,
+            "SUMM_TOTAL": 108,
             "SUMM_CC": 3,
             "SUMM_MINOR": 2,
             "SUMM_MINOR_AMT": 8405,
@@ -30,34 +30,39 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "Tri-World Development & Leasing Corp.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B33770",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "A D E Development & Leasing Corp.",
+            "MemberOperatingName": "A D E Development & Leasing Corp.",
+            "MemberVBNum": "B60284",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Tri-World Development & Leasing Corp.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B37345",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Tri-World Development & Leasing Corp.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B37345",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "A D E Development & Leasing Corp.",
-            "MEMBEROPERATINGNAME": "A D E Development & Leasing Corp.",
-            "MEMBERVBNUM": "B60284",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "Pavillion Homes & Development Corp.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B30452",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Pavillion Homes & Development Corp.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B30452",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Tri-World Development & Leasing Corp.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B33770",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "St. Clair - Rhodes Development Corp.",
-            "MEMBEROPERATINGNAME": "St. Clair - Rhodes Development Corp.",
-            "MEMBERVBNUM": "B60903",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "St. Clair - Rhodes Development Corp.",
+            "MemberOperatingName": "St. Clair - Rhodes Development Corp.",
+            "MemberVBNum": "B60903",
+            "MemberLicenceStatus": "Licensed",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -306,48 +311,48 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Lily Mac Estates",
-            "Account Number": "B60284",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Lily Mac Estates",
+            "Account_Number": "B60284",
+            "Project_Status": "Completed",
             "Location": "WINDSOR",
-            "Address": " 596-678 Lily Mac Boulevard ",
-            "# of Units": 18,
-            "# of Terminations": null,
+            "Address": "Lily Mac Boulevard",
+            "#_of_Units": 18,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2023-06-22"
+            "Last_Status_Update": "2023-06-22 00:00:00"
         },
         {
-            "Condo Project Name": "Lily Mac Estates",
-            "Account Number": "B60284",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Lily Mac Estates",
+            "Account_Number": "B60284",
+            "Project_Status": "Completed",
             "Location": "WINDSOR",
-            "Address": "  Lily Mac Boulevard ",
-            "# of Units": 10,
-            "# of Terminations": null,
+            "Address": "Lily Mac Boulevard",
+            "#_of_Units": 10,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-11-02"
+            "Last_Status_Update": "2022-11-02 00:00:00"
         },
         {
-            "Condo Project Name": "233 Watson",
-            "Account Number": "B60903",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "233 Watson",
+            "Account_Number": "B60903",
+            "Project_Status": "Completed",
             "Location": "WINDSOR",
-            "Address": " 233 Watson Ave. ",
-            "# of Units": 24,
-            "# of Terminations": null,
+            "Address": "233 Watson Ave.",
+            "#_of_Units": 24,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-08-02"
+            "Last_Status_Update": "2022-08-02 00:00:00"
         },
         {
-            "Condo Project Name": "Lily Mac Estate",
-            "Account Number": "B60284",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Lily Mac Estate",
+            "Account_Number": "B60284",
+            "Project_Status": "Completed",
             "Location": "WINDSOR",
             "Address": " 502-536 Lily Mac Boulevard ",
-            "# of Units": 8,
-            "# of Terminations": null,
+            "#_of_Units": 8,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-12-17"
+            "Last_Status_Update": "2021-12-17 00:00:00"
         }
     ]
 }

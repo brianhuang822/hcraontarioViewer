@@ -1,25 +1,25 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Simonview Group",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 0,
-            "TOTALUNITS": 14,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Simonview Group",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 0,
+            "TotalUnits": "312",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "234 Heiman Street",
             "TELEPHONE": "519-635-5121",
             "FAX": null,
             "WEBSITEURL": " ",
             "EMAIL": "simonviewhome@hotmail.com",
-            "SUMM_FREEHOLD": 2,
+            "SUMM_FREEHOLD": 3,
             "SUMM_CONDO": 12,
-            "SUMM_TOTAL": 14,
+            "SUMM_TOTAL": 15,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -30,22 +30,25 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "2594026 Ontario Inc.",
-            "MEMBEROPERATINGNAME": "Parkside Luxury Condos",
-            "MEMBERVBNUM": "B46938",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "2594026 Ontario Inc.",
+            "MemberOperatingName": "Parkside Luxury Condos",
+            "MemberVBNum": "B46938",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "2645826 Ontario Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B47745",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Simon View Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B37223",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Simon View Homes Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B37223",
-            "MEMBERLICENCESTATUS": "Licensed"
+            "MemberName": "2645826 Ontario Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B47745",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -118,15 +121,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "PARKSIDE LUXURY CONDOS",
-            "Account Number": "B46938",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "PARKSIDE LUXURY CONDOS",
+            "Account_Number": "B46938",
+            "Project_Status": "Completed",
             "Location": "KITCHENER",
             "Address": "234 HEIMAN STREET",
-            "# of Units": 12,
-            "# of Terminations": null,
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-12-12"
+            "Last_Status_Update": "2019-12-12 00:00:00"
         }
     ]
 }

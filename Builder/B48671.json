@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48671",
+            "Account_Number": "B48671",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "QM Developments Inc., as general partner of and on behalf of QM Developments LP",
+            "Umbrella_ID": null,
+            "VB_Name": "QM Developments Inc., as general partner of and on behalf of QM Developments LP",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2021-01-05",
+            "HCRA_INITIALLICENSEDATE": "2021-01-05 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-11-07 13:34:49.000 +0000",
-            "Expiry Date": "2025-01-06",
+            "HCRA_LICENSERENEWEDON": "2026-11-09T15:52:06.000Z",
+            "Expiry_Date": "2028-01-06 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "26 Soho Street",
             "TELEPHONE": "416-859-5442",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.parallaxcorp.ca",
             "EMAIL": "michael@parallaxcorp.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 324,
+            "SUMM_TOTAL": 324,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -107,15 +107,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Queen Central Condos",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Queen Central Condos",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 90-104 Queen St. E. And 3 Mutual St. ",
-            "# of Units": 369,
-            "# of Terminations": null,
+            "Address": "100 Queen Street East",
+            "#_of_Units": 369,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2026-03-27 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

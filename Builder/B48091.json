@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48091",
-            "Umbrella": "Rivermill Homes",
-            "Umbrella ID": "11898986",
-            "VB_NAME": "Dormer Hill Inc.",
+            "Account_Number": "B48091",
+            "Umbrella": null,
+            "Umbrella_ID": null,
+            "VB_Name": "Dormer Hill Inc.",
             "OPERATINGNAME": "Dormer Homes",
-            "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2020-08-20",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-13 16:57:35.000 +0000",
-            "Expiry Date": "2024-08-21",
+            "CITY": "North York",
+            "HCRA_INITIALLICENSEDATE": "2020-08-20 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2025-11-18T21:01:31.000Z",
+            "Expiry_Date": "2025-08-21 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
-            "ADDRESS": "255 Duncan Mill Road",
+            "ADDRESS": "150 Consumers Road",
             "TELEPHONE": "647-429-7090",
             "FAX": "647-348 8995",
             "WEBSITEURL": "www.dormerhomes.ca",
             "EMAIL": "masoud@dormerhomes.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -270,17 +270,7 @@
             "MEMBERLICENCESTATUS": "Expired"
         }
     ],
-    "builderCondoProjects": [
-        {
-            "Condo Project Name": "Dormer Hill",
-            "Project Status": null,
-            "Location": "AURORA",
-            "Address": " 14029 Yonge St. ",
-            "# of Units": 27,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        }
-    ],
-    "builderConditions": []
+    "builderCondoProjects": [],
+    "builderConditions": [],
+    "builderNOPs": []
 }

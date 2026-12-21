@@ -1,17 +1,17 @@
 {
     "umbrellaSummary": [
         {
-            "UMBRELLANAME": "Luxury Castle Homes",
-            "CITY": null,
-            "INITIALLYLICENSED": null,
-            "OUTSTANDINGAMT": null,
-            "OUTSTANDINGAMTTAB": null,
-            "BREACH": null,
-            "LOWRISE": null,
-            "CHARGEABLECONCILIATION": 1,
-            "TOTALUNITS": 11,
-            "CONDOCOUNT": null,
-            "TOTAL_CLAIMS": 0,
+            "UmbrellaName": "Luxury Castle Homes",
+            "City": null,
+            "InitiallyLicensed": null,
+            "OutstandingAmt": null,
+            "OutstandingAmtTab": null,
+            "Breach": null,
+            "LowRise": null,
+            "ChargeableConciliation": 1,
+            "TotalUnits": "110",
+            "CondoCount": null,
+            "TOTAL_CLAIMS": "0.00",
             "ADDRESS": "19 Artinger Crt.",
             "TELEPHONE": "4169539595",
             "FAX": "4163211044",
@@ -30,22 +30,25 @@
     ],
     "umbrellaMembers": [
         {
-            "MEMBERNAME": "1277773 Ontario Ltd.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B38334",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Saeid Sarrafian",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B38333",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Saeid Sarrafian",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B38333",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "1277773 Ontario Ltd.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B38334",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         },
         {
-            "MEMBERNAME": "Luxury Castle Homes Inc.",
-            "MEMBEROPERATINGNAME": null,
-            "MEMBERVBNUM": "B44540",
-            "MEMBERLICENCESTATUS": "Expired"
+            "MemberName": "Luxury Castle Homes Inc.",
+            "MemberOperatingName": null,
+            "MemberVBNum": "B44540",
+            "MemberLicenceStatus": "Expired",
+            "RegulatoryAction": null
         }
     ],
     "umbrellaProperties": [
@@ -118,15 +121,15 @@
     ],
     "umbrellaCondoProjects": [
         {
-            "Condo Project Name": "Qashaie Luxury Homes",
-            "Account Number": "B44540",
-            "Project Status": null,
+            "Condo_Project_Name": "Qashaie Luxury Homes",
+            "Account_Number": "B44540",
+            "Project_Status": "Pending",
             "Location": "TORONTO",
             "Address": "206-208 Finch Ave. W.",
-            "# of Units": 8,
-            "# of Terminations": null,
+            "#_of_Units": 8,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ]
 }

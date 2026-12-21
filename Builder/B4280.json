@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B4280",
+            "Account_Number": "B4280",
             "Umbrella": "Veltri and Son",
-            "Umbrella ID": "12539857",
-            "VB_NAME": "Marianna Developments, Div. Of Veltri & Son Ltd.",
+            "Umbrella_ID": "12539857",
+            "VB_Name": "Marianna Developments, Div. Of Veltri & Son Ltd.",
             "OPERATINGNAME": "Veltri and Son",
             "CITY": "Bowmanville",
-            "HCRA_INITIALLICENSEDATE": "1976-08-05",
+            "HCRA_INITIALLICENSEDATE": "1976-08-05 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-11 21:12:40.000 +0000",
-            "Expiry Date": "2024-06-23",
+            "HCRA_LICENSERENEWEDON": "2026-07-30T16:36:51.000Z",
+            "Expiry_Date": "2027-06-23 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "68 King Street East",
             "TELEPHONE": "905-623-4172",
             "FAX": "905-623-2257",
             "WEBSITEURL": "www.veltrigroup.com",
             "EMAIL": "construction@veltrigroup.com",
-            "ACCOUNTNUMBER": "B4280",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 24,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": 19,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 24,
+            "SUMM_TOTAL": 19,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -138,15 +138,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "TBD",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "TBD",
+            "Project_Status": "In Progress",
             "Location": "BOWMANVILLE",
             "Address": " 144 Queen St.W. ",
-            "# of Units": 33,
-            "# of Terminations": null,
+            "#_of_Units": 33,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

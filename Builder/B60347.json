@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60347",
+            "Account_Number": "B60347",
             "Umbrella": "JD Development Group",
-            "Umbrella ID": "500000504",
-            "VB_NAME": "2404099 Ontario Limited",
+            "Umbrella_ID": "500000504",
+            "VB_Name": "2404099 Ontario Limited",
             "OPERATINGNAME": null,
             "CITY": "Markham",
-            "HCRA_INITIALLICENSEDATE": "2021-07-08",
+            "HCRA_INITIALLICENSEDATE": "2021-07-08 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-15 18:44:04.000 +0000",
-            "Expiry Date": "2024-07-09",
-            "RENL_IN_PROCESS_FLAG": "N",
+            "HCRA_LICENSERENEWEDON": "2026-08-24T20:41:16.000Z",
+            "Expiry_Date": "2026-07-09 00:00:00",
+            "RENL_IN_PROCESS_FLAG": "Y",
             "ADDRESS": "131 McNabb Street",
             "TELEPHONE": "905-479-9898",
             "FAX": null,
             "WEBSITEURL": "https://www.jddevelopment.ca/",
-            "EMAIL": null,
+            "EMAIL": "julia.zhang@jddevelopment.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 108,
+            "SUMM_TOTAL": 108,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -137,25 +137,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Markdale",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Markdale",
+            "Project_Status": "Completed",
             "Location": "MARKHAM",
-            "Address": " 7200 Markham Road ",
-            "# of Units": 122,
-            "# of Terminations": null,
+            "Address": "Marydale Ave/ Markdale ave/ Denison str",
+            "#_of_Units": 147,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2026-06-18 00:00:00"
         },
         {
-            "Condo Project Name": "The Markdale",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Markdale",
+            "Project_Status": "In Progress",
             "Location": "MARKHAM",
-            "Address": " 7200 Markham Road ",
-            "# of Units": 147,
-            "# of Terminations": null,
+            "Address": "7200 Markham Road",
+            "#_of_Units": 122,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

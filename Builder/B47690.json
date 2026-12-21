@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47690",
+            "Account_Number": "B47690",
             "Umbrella": "Aspen Ridge Homes",
-            "Umbrella ID": "3304",
-            "VB_NAME": "CT12 (Tower I & II) GP Inc. in its capacity as general partner of and on behalf of CT12 (Tower I & II) Limited Partnership",
+            "Umbrella_ID": "3304",
+            "VB_Name": "CT12 (Tower I & II) GP Inc. in its capacity as general partner of and on behalf of CT12 (Tower I & II) Limited Partnership",
             "OPERATINGNAME": null,
             "CITY": "Concord",
-            "HCRA_INITIALLICENSEDATE": "2019-05-29",
+            "HCRA_INITIALLICENSEDATE": "2019-05-29 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-09 13:16:23.000 +0000",
-            "Expiry Date": "2024-05-30",
+            "HCRA_LICENSERENEWEDON": "2026-07-15T21:05:55.000Z",
+            "Expiry_Date": "2027-05-30 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "29 Floral Parkway",
             "TELEPHONE": "905-669-9292",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "info@aspenridgehomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 548,
+            "SUMM_TOTAL": 548,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -536,15 +536,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "One Crosstown",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "One Crosstown",
+            "Project_Status": "In Progress",
             "Location": "NORTH YORK",
-            "Address": " 1150 Eglinton Avenue East ",
-            "# of Units": 687,
-            "# of Terminations": null,
+            "Address": "1 Quarrington Lane",
+            "#_of_Units": 687,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

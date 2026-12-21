@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48787",
+            "Account_Number": "B48787",
             "Umbrella": "Emblem Developments",
-            "Umbrella ID": "12553001",
-            "VB_NAME": "Hamilton I GP Inc.",
+            "Umbrella_ID": "12553001",
+            "VB_Name": "Hamilton I GP Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2021-01-19",
+            "HCRA_INITIALLICENSEDATE": "2021-01-19 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-12-19 21:00:50.000 +0000",
-            "Expiry Date": "2025-01-20",
+            "HCRA_LICENSERENEWEDON": "2026-02-27T16:49:40.000Z",
+            "Expiry_Date": "2027-01-20 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1819 Yonge Street",
             "TELEPHONE": "416-865-8621",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.emblemdevcorp.com",
             "EMAIL": "rraoufi@emblemdevcorp.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 354,
+            "SUMM_TOTAL": 354,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -113,15 +113,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "1 Jarvis",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "1 Jarvis",
+            "Project_Status": "Completed",
             "Location": "HAMILTON",
-            "Address": " 1 Jarvis St. ",
-            "# of Units": 354,
-            "# of Terminations": null,
+            "Address": "1 Jarvis St.",
+            "#_of_Units": 354,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2024-03-11 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60254",
+            "Account_Number": "B60254",
             "Umbrella": "Starward Homes",
-            "Umbrella ID": "11343",
-            "VB_NAME": "Wilson West Development Corporation",
+            "Umbrella_ID": "11343",
+            "VB_Name": "Wilson West Development Corporation",
             "OPERATINGNAME": "Wilson West Development Corporation",
             "CITY": "Hamilton",
-            "HCRA_INITIALLICENSEDATE": "2021-06-11",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-12 19:14:12.000 +0000",
-            "Expiry Date": "2024-06-12",
+            "HCRA_INITIALLICENSEDATE": "2021-06-11 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2025-06-12T05:00:05.000Z",
+            "Expiry_Date": "2025-06-12 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "2000 Garth Street",
             "TELEPHONE": "905-667-8800",
             "FAX": "905-667-8801",
             "WEBSITEURL": "http://www.starwardhomes.com",
             "EMAIL": "heather@starwardhomes.com",
-            "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
-            "TAB": null,
-            "BREACH": null,
+            "ACCOUNTNUMBER": "B60254",
+            "Total_Outstanding_Amount": 0,
+            "TAB": 0,
+            "BREACH": 0,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 30,
-            "SUMM_TOTAL": 30,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_CONDO": 35,
+            "SUMM_TOTAL": 35,
+            "SUMM_CC": 1,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 73082.53,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 73082.53
         }
     ],
     "builderPDOs": [
@@ -311,15 +311,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "belle'ville",
-            "Project Status": null,
+            "Condo_Project_Name": "belle'ville",
+            "Project_Status": "Pending",
             "Location": "ANCASTER",
-            "Address": " 187 Wilson St. W. ",
-            "# of Units": 35,
-            "# of Terminations": null,
+            "Address": "187 Wilson St. W.",
+            "#_of_Units": 35,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }
