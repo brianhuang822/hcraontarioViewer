@@ -64,6 +64,10 @@ def test_clean_city():
     assert pdm.clean_city("NORTH YORK") == "North York"
     assert pdm.clean_city("Collingwood, ON") == "Collingwood"
     assert pdm.clean_city("Niagara-on-the-Lake") == "Niagara-on-the-Lake"
+    # Regression: names ending in "on" used to lose it ("LONDON" -> "Lond").
+    for raw, want in [("LONDON", "London"), ("BRAMPTON", "Brampton"), ("Kingston", "Kingston"),
+                      ("HAMILTON ON", "Hamilton"), ("Milton, Ont.", "Milton"), ("Burlington, Ontario", "Burlington")]:
+        assert pdm.clean_city(raw) == want
 
 
 def test_conviction_classification():
@@ -206,10 +210,24 @@ def test_build_end_to_end(tmp_path):
         {"NAME": "Solo Homes", "ACCOUNTNUMBER": "B2", "ADDRESS_2_CITY": "Ajax", "LICENSESTATUS": "Licensed"},
         {"NAME": "Ghost Inc", "ACCOUNTNUMBER": "B3", "LICENSESTATUS": "Expired"},
         {"NAME": "Anchor Homes", "ACCOUNTNUMBER": "B4", "LICENSESTATUS": "Licensed"},
+        {"NAME": "Gone Bust Homes", "ACCOUNTNUMBER": "B5", "LICENSESTATUS": "Revoked"},
     ])
+    pdo = lambda pid, name, role: {"TOUNIQUENUMBER": pid, "TO": name, "Relationship_Type": role,
+                                   "STATUS": "Active", "PDO_CONTACT_INFO": "555-0100"}
+    _write(root / "Builder" / "B5.json", {"builderSummary": [{"LICENCE_STATUS": "Revoked"}],
+                                          "builderPDOs": [pdo("111", "Pat Doe", "Director")],
+                                          "builderCondoProjects": [{"Condo_Project_Name": "Bust Towers",
+                                                                    "Project_Status": "Cancelled", "Location": "OTTAWA",
+                                                                    "Address": "1 Main St", "#_of_Units": 90}]})
+    _write(root / "PDO" / "222.json", [{"CHARGE_ID": "C1", "CHARGE_TYPE": "ONHWPA - Sec 12", "CHARGE_DATE": "10/29/2012",
+                                         "DISPOSITION_DATE": "4/2/2014", "DISPOSITION_TYPE": "Convicted Suspended Sentence"}])
+    _write(root / "status_history.json", {"B5": [["Licensed", "2024-01-28"], ["Revoked", "2026-12-14"]],
+                                          "B2": [["Licensed", "2024-01-28"]]})
     # A large, exactly-average builder so the fixture's "Ontario average" is realistic.
     _write(root / "Builder" / "B4.json", {"builderSummary": [{"LICENCE_STATUS": "Licensed", "SUMM_TOTAL": 20000,
-                                                               "SUMM_CC": 140, "SUMM_MINOR": 50, "SUMM_MAJOR": 4}]})
+                                                               "SUMM_CC": 140, "SUMM_MINOR": 50, "SUMM_MAJOR": 4}],
+                                          "builderPDOs": [{"TOUNIQUENUMBER": "222", "TO": "Sam Roe",
+                                                           "Relationship Type": "Officer", "STATUS": "Active"}]})
     _write(root / "Umbrella" / "900.json", {
         "umbrellaSummary": [{"UmbrellaName": "Big Group", "SUMM_TOTAL": 5000, "SUMM_CC": 5, "SUMM_MINOR": 2,
                              "SUMM_MAJOR": 0, "OutstandingAmt": None}],
@@ -220,17 +238,67 @@ def test_build_end_to_end(tmp_path):
                                                                "LICENCE_STATUS": "Licensed", "SUMM_TOTAL": 0}]})
     _write(root / "Builder" / "B2.json", {"builderSummary": [{"Umbrella_ID": None, "LICENCE_STATUS": "Licensed",
                                                                "SUMM_TOTAL": 40, "SUMM_CC": 6, "WEBSITEURL": "solo.ca"}],
-                                          "builderConvictions": [], "builderNOPs": []})
+                                          "builderConvictions": [], "builderNOPs": [],
+                                          "builderPDOs": [pdo("111", "Pat Doe", "Principal"),
+                                                          pdo("333", "Sales Person", "Sales & Marketing Contact")]})
     out = tmp_path / "out"
     meta = pdm.build(root=str(root), out_dir=str(out), today=TODAY, verbose=False)
     index = {b["id"]: b for b in json.load(open(out / "index.json"))["b"]}
-    assert meta["total"] == 5 and meta["licensed"] == 3
+    assert meta["total"] == 6 and meta["licensed"] == 3
     assert index["B1"]["g"] == 1 and index["B1"]["un"] == "Big Group" and index["B1"]["r"] > 3.5
     assert index["B2"]["r"] < 3.5 and index["B2"]["c"] == "Ajax"
     assert "r" not in index["B3"]  # no data -> not rated, never a free 5.0
     shard = json.load(open(out / "d" / f"{pdm.shard_of('B2'):02d}.json"))
     assert shard["B2"]["web"] == "https://solo.ca"
     assert shard["B2"]["sb"]["final"] == index["B2"]["r"]
+
+    # People: B2 shares director/principal 111 with revoked B5 -> linked flag, but no score change.
+    assert index["B2"]["f"] & pdm.FLAG_LINKED and not index["B4"].get("f", 0) & pdm.FLAG_LINKED
+    assert shard["B2"]["lk"] == [["B5", "revoked", ["Pat Doe"], 0]] and shard["B2"]["lkn"] == 1
+    assert [p[0] for p in shard["B2"]["pp"]] == ["111"]   # the sales contact is dropped
+    assert "555" not in json.dumps(shard["B2"])            # contact details are never published
+    assert not any("LINK" in a[0] or "people" in a[0].lower() for a in shard["B2"]["sb"]["adj"])
+    b4 = json.load(open(out / "d" / f"{pdm.shard_of('B4'):02d}.json"))["B4"]
+    assert index["B4"]["f"] & pdm.FLAG_PERSON_CONVICTED and b4["pp"][0][4] == 1
+    person = json.load(open(out / "p" / f"{pdm.shard_of('111'):02d}.json"))["111"]
+    assert sorted(b for b, _ in person["b"]) == ["B2", "B5"]
+    assert json.load(open(out / "p" / f"{pdm.shard_of('222'):02d}.json"))["222"]["cv"][0]["s"] == "convicted"
+
+    # Status history, projects, insights, feed.
+    b5 = json.load(open(out / "d" / f"{pdm.shard_of('B5'):02d}.json"))["B5"]
+    assert b5["sh"][-1] == ["Revoked", "2026-12-14"]
+    recent = json.load(open(out / "recent.json"))
+    assert recent["changes"][0]["id"] == "B5" and recent["changes"][0]["since"] == "2024-01-28"
+    projects = json.load(open(out / "projects.json"))
+    assert projects == [["Bust Towers", "Cancelled", "Ottawa", "1 Main St", 90, "B5", "", 0]]
+    insights = json.load(open(out / "insights.json"))
+    assert sum(insights["ratingBins"]) == insights["rated"] == meta["ratedLicensed"]
+    feed = (tmp_path / "feed.xml").read_text()
+    import xml.dom.minidom
+    xml.dom.minidom.parseString(feed)   # well-formed
+    assert "Gone Bust Homes" not in feed  # its change window (2024 -> 2026) is too wide to date
+    ids = [line[4:-5] for line in feed.splitlines() if line.startswith("<id>")]
+    assert ids and not any(" " in i for i in ids)  # Atom ids must be valid IRIs
+
+
+def test_link_people_marks_same_group_and_orders_by_severity():
+    people_of = {"A": {"1": {"n": "Ann", "r": {"Director"}}, "2": {"n": "Bob", "r": {"Officer"}}},
+                 "R": {"1": {"n": "Ann", "r": {"Director"}}},
+                 "O": {"2": {"n": "Bob", "r": {"Officer"}}},
+                 "C": {"3": {"n": "Cy", "r": {"Principal"}}}}
+    reasons = {"R": ["owes"], "O": ["revoked"]}
+    links, builders_of = pdm.link_people(people_of, reasons, {"A": "g1", "R": "g1"})
+    assert [l[0] for l in links["A"]] == ["O", "R"]      # outside-group revoked before same-group owes
+    assert links["A"][1][3] is True and links["A"][0][3] is False
+    assert "C" not in links and builders_of["1"] == ["A", "R"]
+
+
+def test_link_reasons_thresholds():
+    conv = [{"s": "convicted"}]
+    assert pdm.link_reasons("Revoked", "b", [], [], 0) == ["revoked"]
+    assert pdm.link_reasons("NULL/TarionConviction", "x", conv, [], 0) == ["unlicensed"]
+    assert pdm.link_reasons("Expired", "b", [{"s": "withdrawn"}], [], pdm.LINK_OWED_MIN - 1) == []
+    assert pdm.link_reasons("Expired", "b", [], [{"end": "2020-01-01"}], pdm.LINK_OWED_MIN) == ["insolvency", "owes"]
 
 
 # ---- scraper planning -----------------------------------------------------------------------------
@@ -258,9 +326,48 @@ def test_plan_prioritises_licensed_and_skips_fresh(tmp_path, monkeypatch):
         {"ACCOUNTNUMBER": "77", "LICENSESTATUS": "NULL/UMBRELLA"},        # group
     ]
     _write(tmp_path / "Builder" / "B5b.json", {"builderSummary": [{"LICENCE_STATUS": "Licensed"}]})
-    manifest = {"Builder/B7": "2099-01-01T00:00:00Z", "Builder/B5b": "2099-01-01T00:00:00Z"}
+    manifest = {"Builder/B7": "2099-01-01T00:00:00Z", "Builder/B7#pdos": "2099-01-01T00:00:00Z",
+                "Builder/B5b": "2099-01-01T00:00:00Z"}
     jobs = scrape.plan_entities(builders, manifest, "priority", 20)
     ids = [j[2] for j in jobs]
     assert ids[0] == "B4" and "B5" in ids and "77" in ids and "B5b" in ids
     assert "B6" not in ids and "B7" not in ids
     assert "B6" in [j[2] for j in scrape.plan_entities(builders, manifest, "all", 20)]
+
+
+def test_plan_refreshes_people_of_fresh_licensed_builder(tmp_path, monkeypatch):
+    monkeypatch.setattr(scrape, "ROOT", str(tmp_path))
+    _write(tmp_path / "Builder" / "B7.json", {"builderSummary": [{"LICENCE_STATUS": "Licensed"}],
+                                              "builderPDOs": []})
+    builders = [{"ACCOUNTNUMBER": "B7", "LICENSESTATUS": "Licensed"}]
+    manifest = {"Builder/B7": "2099-01-01T00:00:00Z"}   # record fresh, people list from 2024
+    jobs = scrape.plan_entities(builders, manifest, "priority", 20)
+    assert jobs == [(0, "builder", "B7", "Builder", ["builderPDOs"], ["Builder/B7#pdos"])]
+
+
+def test_stagger_spreads_due_dates_but_is_stable():
+    ages = [scrape.stagger_days(f"Builder/B{i}", 28) for i in range(2000)]
+    assert min(ages) >= 14 and max(ages) <= 28
+    assert sum(a < 21 for a in ages) > 700 and sum(a >= 21 for a in ages) > 700
+    assert scrape.stagger_days("Builder/B1", 28) == scrape.stagger_days("Builder/B1", 28)
+
+
+def test_plan_people_only_licensed_control_roles(tmp_path, monkeypatch):
+    monkeypatch.setattr(scrape, "ROOT", str(tmp_path))
+    _write(tmp_path / "Builder" / "B1.json", {"builderPDOs": [
+        {"TOUNIQUENUMBER": "10", "Relationship_Type": "Director"},
+        {"TOUNIQUENUMBER": "11", "Relationship Type": "Sales & Marketing Contact"},
+        {"TOUNIQUENUMBER": "12", "Relationship_Type": "Officer"}]})
+    _write(tmp_path / "Builder" / "B2.json", {"builderPDOs": [{"TOUNIQUENUMBER": "13", "Relationship_Type": "Director"}]})
+    builders = [{"ACCOUNTNUMBER": "B1", "LICENSESTATUS": "Licensed"}, {"ACCOUNTNUMBER": "B2", "LICENSESTATUS": "Expired"}]
+    assert scrape.plan_people(builders, {"PDO/12": "2099-01-01T00:00:00Z"}, 90) == ["10"]
+
+
+def test_status_history_records_changes_once():
+    h = {}
+    scrape.update_status_history(h, [{"ACCOUNTNUMBER": "B1", "LICENSESTATUS": "Licensed"}], "2024-01-28")
+    n = scrape.update_status_history(h, [{"ACCOUNTNUMBER": "B1", "LICENSESTATUS": "Revoked"},
+                                         {"ACCOUNTNUMBER": "B2", "LICENSESTATUS": "Licensed"}], "2026-12-21")
+    scrape.update_status_history(h, [{"ACCOUNTNUMBER": "B1", "LICENSESTATUS": "Revoked"}], "2026-12-28")
+    assert n == 1 and h["B1"] == [["Licensed", "2024-01-28"], ["Revoked", "2026-12-21"]]
+    assert h["B2"] == [["Licensed", "2026-12-21"]]

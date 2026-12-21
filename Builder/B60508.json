@@ -34,32 +34,32 @@
     ],
     "builderPDOs": [
         {
-            "TOUNIQUENUMBER": "600008569",
-            "TO": "Aldo Saccon",
-            "Relationship Type": "Principal",
-            "STATUS": "Active",
-            "PDO_CONTACT_INFO": "416-458-2042"
-        },
-        {
-            "TOUNIQUENUMBER": "600008569",
-            "TO": "Aldo Saccon",
-            "Relationship Type": "Director",
-            "STATUS": "Active",
-            "PDO_CONTACT_INFO": "416-458-2042"
-        },
-        {
             "TOUNIQUENUMBER": "600005537",
             "TO": "Paolo Saccon",
-            "Relationship Type": "Officer",
+            "Relationship_Type": "Director",
             "STATUS": "Active",
             "PDO_CONTACT_INFO": "647-212-0056"
         },
         {
             "TOUNIQUENUMBER": "600005537",
             "TO": "Paolo Saccon",
-            "Relationship Type": "Director",
+            "Relationship_Type": "Officer",
             "STATUS": "Active",
             "PDO_CONTACT_INFO": "647-212-0056"
+        },
+        {
+            "TOUNIQUENUMBER": "600008569",
+            "TO": "Aldo Saccon",
+            "Relationship_Type": "Director",
+            "STATUS": "Active",
+            "PDO_CONTACT_INFO": "416-458-2042"
+        },
+        {
+            "TOUNIQUENUMBER": "600008569",
+            "TO": "Aldo Saccon",
+            "Relationship_Type": "Principal",
+            "STATUS": "Active",
+            "PDO_CONTACT_INFO": "416-458-2042"
         }
     ],
     "builderConvictions": [],

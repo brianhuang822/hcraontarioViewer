@@ -3,8 +3,12 @@
 
 Outputs (all under docs/data/):
   index.json       one compact row per builder / related-company group (loaded up front)
-  d/NN.json        64 detail shards (contact, licence, convictions, notices, ...), lazy-loaded
-  recent.json      HCRA's recent regulatory actions feed
+  d/NN.json        64 detail shards (contact, licence, convictions, notices, people, ...), lazy-loaded
+  p/NN.json        64 people shards: each shared or convicted person's builders and convictions
+  recent.json      HCRA's recent regulatory actions feed + observed licence-status changes
+  projects.json    every condo project HCRA lists, with its builder ("who built my condo?")
+  insights.json    province-wide figures for the Insights page
+  feed.xml         Atom feed of HCRA actions and serious licence-status changes
 
 The rating is this project's own calculation, NOT an HCRA rating. See METHODOLOGY below,
 which is also rendered on the site.
@@ -16,6 +20,7 @@ import os
 import re
 import statistics
 import sys
+import urllib.parse
 from datetime import date, datetime, timezone
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -46,6 +51,28 @@ FLAG_INSOLVENT = 16
 FLAG_OWES = 32
 FLAG_CONDO_CANCELLED = 64
 FLAG_BARRED = 128
+# People flags: shown as red flags but NOT scored (see link_people).
+FLAG_LINKED = 256           # shares a principal/director/officer with a builder that has a serious record
+FLAG_PERSON_CONVICTED = 512  # one of its principals/directors/officers has a personal conviction
+
+SITE_URL = "https://brianhuang822.github.io/hcraontarioViewer/"
+CONTROL_ROLES = ("Principal", "Director", "Officer")   # sales contacts are not linked
+# Why another builder counts as a "serious record" for people links, most serious first.
+LINK_REASONS = {
+    "revoked": "licence revoked",
+    "refused": "licence refused",
+    "suspended": "licence suspended",
+    "unlicensed": "convicted of building without a licence",
+    "convicted": "convicted under the warranty/licensing acts",
+    "insolvency": "insolvency proceeding",
+    "nop": "HCRA proposal to refuse/revoke/suspend",
+    "owes": "owes Tarion for claims it paid",
+}
+LINK_FLAG_REASONS = ("revoked", "refused", "suspended", "unlicensed", "convicted", "insolvency")
+LINK_OWED_MIN = 10000       # small Tarion balances are not treated as a serious record for links
+LINK_SHOW_MAX = 40          # linked builders listed per profile (the total is always given)
+PERSON_BUILDERS_MAX = 150   # builders listed per person
+SERIOUS_STATUS_RE = re.compile(r"Revoked|Refused|Suspended|NOP|Condition|Appeal|Cancelled")
 
 STATUS_CAPS = {
     "Revoked": 1.0,
@@ -123,7 +150,8 @@ def iso_date(v):
 
 def clean_city(v):
     s = text(v)
-    s = re.sub(r",?\s*(ON|ONT|Ontario)\.?$", "", s, flags=re.I).strip(" ,")
+    # The province suffix needs a separator: "London" must not lose its "on".
+    s = re.sub(r"(?:,\s*|\s+)(ON|ONT|Ontario)\.?$", "", s, flags=re.I).strip(" ,")
     if s and (s.isupper() or s.islower()):
         s = " ".join(w.capitalize() if not re.match(r"^(of|the|and)$", w, re.I) or i == 0 else w.lower()
                      for i, w in enumerate(re.split(r"\s+", s.lower())))
@@ -260,6 +288,81 @@ def extract_condos(rows):
         })
     out.sort(key=lambda x: x["d"], reverse=True)
     return out
+
+
+def extract_people(rows):
+    """Active principals, directors and officers: {person id: {"n": name, "r": set(roles)}}.
+
+    Person IDs are HCRA's own (TOUNIQUENUMBER), so links never rely on name matching.
+    Contact details are deliberately not kept.
+    """
+    people = {}
+    for p in rows:
+        role = text(p.get("RELATIONSHIP_TYPE"))
+        pid = text(p.get("TOUNIQUENUMBER"))
+        status = text(p.get("STATUS"))
+        if role not in CONTROL_ROLES or not pid.isdigit() or (status and status != "Active"):
+            continue
+        e = people.setdefault(pid, {"n": text(p.get("TO")), "r": set()})
+        e["r"].add(role)
+    return people
+
+
+def link_reasons(status, kind, charges, insolvency, owed):
+    """Codes from LINK_REASONS that make a builder a 'serious record' for people links."""
+    out = []
+    for st in ("Revoked", "Refused", "Suspended"):
+        if status == st:
+            out.append(st.lower())
+    convicted = any(c["s"] == "convicted" for c in charges)
+    if kind == "x" and convicted:
+        out.append("unlicensed")
+    elif convicted:
+        out.append("convicted")
+    if insolvency:
+        out.append("insolvency")
+    if "NOP" in status or "Under Appeal" in status:
+        out.append("nop")
+    if owed >= LINK_OWED_MIN:
+        out.append("owes")
+    return out
+
+
+def role_rank(roles):
+    return min(CONTROL_ROLES.index(r) for r in roles) if roles else 9
+
+
+def link_people(people_of, reasons_of, group_of):
+    """For each builder, the other builders it shares people with that have a serious record.
+
+    Returns {builder id: [(other id, [reason codes], [person ids], same_group), ...]} sorted
+    most serious first. Builders in the same related-company group are still listed (marked),
+    but only links outside the group set FLAG_LINKED, since a big group's own record already
+    covers its members.
+    """
+    builders_of = {}
+    for bid, people in people_of.items():
+        for pid in people:
+            builders_of.setdefault(pid, []).append(bid)
+    bad_of_person = {pid: [b for b in bids if reasons_of.get(b)] for pid, bids in builders_of.items()}
+    order = {code: i for i, code in enumerate(LINK_REASONS)}
+    links = {}
+    for bid, people in people_of.items():
+        found = {}
+        for pid in people:
+            for other in bad_of_person.get(pid, ()):
+                if other != bid:
+                    found.setdefault(other, []).append(pid)
+        if not found:
+            continue
+        g = group_of.get(bid)
+        rows = []
+        for other, pids in found.items():
+            same = bool(g) and group_of.get(other) == g
+            rows.append((other, reasons_of[other], sorted(pids), same))
+        rows.sort(key=lambda r: (r[3], min(order[c] for c in r[1]), -len(r[2]), r[0]))
+        links[bid] = rows
+    return links, builders_of
 
 
 # ---- rating -----------------------------------------------------------------------------------
@@ -439,6 +542,9 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True):
             e["nops"] = extract_nops(norm_list(raw.get("builderNOPs")))
             e["insolvency"] = extract_insolvency(norm_list(raw.get("builderInsolvency")))
             e["condos"] = extract_condos(norm_list(raw.get("builderCondoProjects")))
+            e["people"] = extract_people(norm_list(raw.get("builderPDOs")))
+            pdo_fx = manifest.get(f"Builder/{eid}#pdos")
+            e["pfx"] = (pdo_fx or (LEGACY_FETCH_DATE if "builderPDOs" in raw else ""))[:10]
         entities.append(e)
 
     names = {e["id"]: text(e["row"].get("NAME")) for e in entities}
@@ -446,19 +552,55 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True):
     log(f"Ontario average per 100 homes: conciliations {pop['cc']*100:.3f}, minor {pop['mi']*100:.3f}, "
         f"major {pop['ma']*100:.4f} (from {pop['homes']:,} homes)")
 
+    # Related-company group of each entity.
+    for e in entities:
+        uid = text(e["summ"].get("UMBRELLA_ID")) if e["k"] != "u" else ""
+        if uid in ("None", "null", "0"):
+            uid = ""
+        e["uid"] = uid or (member_of.get(e["id"], "") if e["k"] != "u" else "")
+
+    # People: links between builders through shared principals/directors/officers.
+    people_of = {e["id"]: e["people"] for e in entities if e.get("people")}
+    reasons_of = {}
+    for e in entities:
+        if e["k"] == "u":
+            continue
+        r = link_reasons(e["st"], e["k"], e["charges"], e["insolvency"], e["own"]["owed"] if e["own"] else 0)
+        if r:
+            reasons_of[e["id"]] = r
+    group_of = {e["id"]: e["uid"] for e in entities if e["uid"]}
+    links, builders_of = link_people(people_of, reasons_of, group_of)
+    person_charges = {}
+    for pid in builders_of:
+        rows = norm_list(load_json(os.path.join(root, "PDO", f"{pid}.json"), []))
+        if rows:
+            charges = extract_charges(rows)
+            if charges:
+                person_charges[pid] = charges
+    status_of = {e["id"]: e["st"] for e in entities}
+    log(f"People: {len(builders_of):,} principals/directors/officers across {len(people_of):,} builders; "
+        f"{sum(1 for v in builders_of.values() if len(v) > 1):,} tied to 2+ builders; "
+        f"{sum(1 for v in person_charges.values() if any(c['s'] == 'convicted' for c in v)):,} with personal convictions; "
+        f"{len(links):,} builders share people with a builder that has a serious record")
+
+    history = load_json(os.path.join(root, "status_history.json"), {}) or {}
+
     # Pass 2: rate, build outputs.
     index, shards = [], [dict() for _ in range(SHARDS)]
     for e in entities:
         row, s, own = e["row"], e["summ"], e["own"]
-        uid = text(s.get("UMBRELLA_ID")) if e["k"] != "u" else ""
-        if uid in ("None", "null", "0"):
-            uid = ""
-        uid = uid or (member_of.get(e["id"], "") if e["k"] != "u" else "")
+        uid = e["uid"]
         uname = text(s.get("UMBRELLA")) or (names.get(uid, "") if uid else "")
         group = umbrella_stats.get(uid) if uid else None
 
         rating, basis, breakdown, flags = rate_entity(
             e["st"], own, group, e["charges"], e["conditions"], e["nops"], e["insolvency"], e["condos"], pop, today)
+        lk = links.get(e["id"], [])
+        if any(any(c in LINK_FLAG_REASONS for c in r[1]) for r in lk):
+            flags |= FLAG_LINKED
+        people = e.get("people") or {}
+        if any(any(c["s"] == "convicted" for c in person_charges.get(pid, [])) for pid in people):
+            flags |= FLAG_PERSON_CONVICTED
 
         basis_h = breakdown["h"] if breakdown and "h" in breakdown else (own["h"] if own else 0)
         entry = {"id": e["id"], "k": e["k"], "n": text(row.get("NAME")) or "Unknown", "st": e["st"]}
@@ -514,6 +656,23 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True):
                 detail[k] = e[k]
         if e["k"] == "u":
             detail["mem"] = sorted(umbrella_members.get(e["id"], []), key=lambda m: m["n"].lower())
+        if people:
+            pp = []
+            for pid, pe in people.items():
+                cv = person_charges.get(pid, [])
+                pp.append([pid, pe["n"], ", ".join(r for r in CONTROL_ROLES if r in pe["r"]),
+                           len(builders_of.get(pid, [])) - 1,
+                           sum(1 for c in cv if c["s"] == "convicted"), sum(1 for c in cv if c["s"] == "charged")])
+            pp.sort(key=lambda x: (-x[4], role_rank(people[x[0]]["r"]), x[1].lower()))
+            detail["pp"] = pp
+            detail["pfx"] = e.get("pfx", "")
+        if lk:
+            detail["lk"] = [[o, ",".join(codes), [people[p]["n"] for p in pids], int(same)]
+                            for o, codes, pids, same in lk[:LINK_SHOW_MAX]]
+            detail["lkn"] = len(lk)
+        hist = history.get(e["id"]) or []
+        if len(hist) > 1:
+            detail["sh"] = hist
         shards[shard_of(e["id"])][e["id"]] = detail
 
     # Recent regulatory actions feed.
@@ -532,6 +691,46 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True):
         })
     recent = [r for r in recent if r["d"]]
     recent.sort(key=lambda r: r["d"], reverse=True)
+
+    # Licence-status changes this site has observed (see scrape.update_status_history).
+    names_by_id = {b["id"]: b["n"] for b in index}
+    changes = []
+    for eid, hist in history.items():
+        for (prev_st, prev_d), (st, d) in zip(hist, hist[1:]):
+            if SERIOUS_STATUS_RE.search(st) or SERIOUS_STATUS_RE.search(prev_st):
+                changes.append({"d": d, "since": prev_d, "id": eid, "n": names_by_id.get(eid, eid),
+                                "from": prev_st, "to": st})
+    changes.sort(key=lambda c: (c["d"], c["id"]), reverse=True)
+
+    # People shards: each person tied to 2+ builders, or with a personal record.
+    pshards = [dict() for _ in range(SHARDS)]
+    for pid, bids in builders_of.items():
+        cv = person_charges.get(pid)
+        if len(bids) < 2 and not cv:
+            continue
+        rows = sorted(bids, key=lambda b: (not status_of.get(b, "").startswith("Licensed"),
+                                            -len(reasons_of.get(b, [])), b))
+        first = people_of[bids[0]][pid]
+        entry = {"n": first["n"],
+                 "b": [[b, ", ".join(r for r in CONTROL_ROLES if r in people_of[b][pid]["r"])]
+                       for b in rows[:PERSON_BUILDERS_MAX]]}
+        if len(rows) > PERSON_BUILDERS_MAX:
+            entry["bn"] = len(rows)
+        if cv:
+            entry["cv"] = cv
+        pshards[shard_of(pid)][pid] = entry
+
+    # Condo projects ("who built my condo?"). Group-level lists repeat their members' projects,
+    # so a project is kept once, under the most specific builder that lists it.
+    projects, seen_proj = [], {}
+    for e in sorted(entities, key=lambda e: e["k"] == "u"):
+        for c in e["condos"]:
+            key = (c["n"].lower(), c["addr"].lower())
+            if not c["n"] or key in seen_proj:
+                continue
+            seen_proj[key] = True
+            projects.append([c["n"], c["st"], c["loc"], c["addr"], c["u"], e["id"], c["d"], c["term"]])
+    projects.sort(key=lambda p: p[0].lower())
 
     # Summary stats.
     licensed = [b for b in index if b["k"] == "b" and b["st"].startswith("Licensed")]
@@ -559,17 +758,118 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True):
                    "shards": SHARDS},
     }
 
+    meta["people"] = {"persons": len(builders_of), "shared": sum(1 for v in builders_of.values() if len(v) > 1),
+                      "linkOwedMin": LINK_OWED_MIN,
+                      "oldestFetch": min((e["pfx"] for e in entities if e.get("pfx")), default="")}
+    meta["projects"] = len(projects)
+    meta["historySince"] = min((h[0][1] for h in history.values() if h), default="")
+    insights = build_insights(index, licensed)
+
     os.makedirs(os.path.join(out_dir, "d"), exist_ok=True)
+    os.makedirs(os.path.join(out_dir, "p"), exist_ok=True)
     dump = lambda obj, p: open(p, "w", encoding="utf-8").write(json.dumps(obj, separators=(",", ":"), ensure_ascii=False))
     dump({"meta": meta, "b": index}, os.path.join(out_dir, "index.json"))
     for i, sh in enumerate(shards):
         dump(sh, os.path.join(out_dir, "d", f"{i:02d}.json"))
-    dump({"date": meta["recentDate"], "items": recent}, os.path.join(out_dir, "recent.json"))
+    for i, sh in enumerate(pshards):
+        dump(sh, os.path.join(out_dir, "p", f"{i:02d}.json"))
+    dump({"date": meta["recentDate"], "items": recent, "changes": changes[:500], "changesTotal": len(changes),
+          "historySince": meta["historySince"]}, os.path.join(out_dir, "recent.json"))
+    dump(projects, os.path.join(out_dir, "projects.json"))
+    dump(insights, os.path.join(out_dir, "insights.json"))
+    with open(os.path.join(os.path.dirname(out_dir.rstrip("/")), "feed.xml"), "w", encoding="utf-8") as f:
+        f.write(atom_feed(recent, changes, meta["generated"], names_by_id, today))
 
     size = os.path.getsize(os.path.join(out_dir, "index.json")) / 1e6
     log(f"Wrote {len(index)} entities ({size:.1f} MB index, {SHARDS} detail shards, {len(recent)} recent actions)")
     log(f"Licensed builders: {len(licensed)}, rated: {len(rated_licensed)}, median rating {meta['medianLicensed']}")
+    lic_flags = {name: sum(1 for b in licensed if b.get("f", 0) & bit)
+                 for name, bit in (("linked", FLAG_LINKED), ("personConvicted", FLAG_PERSON_CONVICTED))}
+    log(f"Licensed builders with people flags: {lic_flags}; {len(projects):,} condo projects; "
+        f"{len(changes):,} serious status changes observed")
     return meta
+
+
+def build_insights(index, licensed):
+    """Province-wide figures for the Insights page (licensed builders unless noted)."""
+    rated = [b for b in licensed if "r" in b]
+    bins = [0] * 10   # 0.5-wide bins: [0.5,1.0) ... [4.5,5.0]
+    for b in rated:
+        bins[min(9, max(0, int((b["r"] - 0.5) / 0.5 + 1e-9)))] += 1
+    flag_names = [("owes", FLAG_OWES), ("conditions", FLAG_CONDITIONS), ("convicted", FLAG_CONVICTED),
+                  ("insolvent", FLAG_INSOLVENT), ("condo", FLAG_CONDO_CANCELLED), ("nop", FLAG_NOP),
+                  ("charged", FLAG_CHARGED), ("linked", FLAG_LINKED), ("personConvicted", FLAG_PERSON_CONVICTED)]
+    flags = [[name, sum(1 for b in licensed if b.get("f", 0) & bit)] for name, bit in flag_names]
+    flags.sort(key=lambda x: -x[1])
+    by_city = {}
+    for b in licensed:
+        if b.get("c"):
+            by_city.setdefault(b["c"], []).append(b)
+    cities = []
+    for city, bs in by_city.items():
+        rs = [b["r"] for b in bs if "r" in b]
+        cities.append([city, len(bs), len(rs), round(statistics.median(rs), 1) if rs else None,
+                       sum(1 for b in bs if b.get("f")), sum(b["h"] for b in bs)])
+    cities.sort(key=lambda c: -c[1])
+    years = {}
+    for b in index:
+        if b["k"] == "b" and b.get("y"):
+            years[b["y"]] = years.get(b["y"], 0) + 1
+    conf = {name: sum(1 for b in rated if b.get("cf") == i) for i, name in enumerate(("low", "medium", "high"))}
+    flagged = sum(1 for b in licensed if b.get("f", 0) & ~FLAG_BARRED)
+    return {"ratingBins": bins, "rated": len(rated), "unrated": len(licensed) - len(rated), "flagged": flagged,
+            "flags": flags, "cities": cities[:40], "firstLicensed": sorted(years.items()),
+            "confidence": conf, "groupBasis": sum(1 for b in rated if b.get("g"))}
+
+
+def _xml(s):
+    return (str(s).replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;").replace('"', "&quot;"))
+
+
+def atom_feed(recent, changes, generated, names_by_id, today, days=120):
+    """Atom feed of HCRA actions and serious status changes seen in the last `days` days.
+
+    Status changes whose observation window is longer than a month (e.g. the initial
+    comparison against the 2024 snapshot) are left out: their date isn't meaningful.
+    """
+    cutoff = (date.fromordinal(today.toordinal() - days)).isoformat()
+    items = []
+    for r in recent:
+        if r["d"] >= cutoff:
+            title = f"{r['n'] or r['id']}: {r['a'] or r['h'] or 'HCRA action'}"
+            link = SITE_URL + "#/b/" + r["id"] if r["id"] else SITE_URL + "#/recent"
+            body = " · ".join(x for x in (r["h"], r["st"], r["doc"]) if x)
+            items.append((r["d"], f"a-{r['id']}-{r['d']}-{r['a']}", title, link, body, r["url"]))
+    for c in changes:
+        try:
+            window = date.fromisoformat(c["d"]).toordinal() - date.fromisoformat(c["since"]).toordinal()
+        except ValueError:
+            continue
+        if c["d"] >= cutoff and window <= 31:
+            title = f"{c['n']}: licence status {c['from']} → {c['to']}"
+            body = f"Changed between {c['since']} and {c['d']} (as observed in the HCRA builder list)."
+            items.append((c["d"], f"s-{c['id']}-{c['d']}-{c['to']}", title, SITE_URL + "#/b/" + c["id"], body, ""))
+    items.sort(key=lambda x: x[0], reverse=True)
+    out = ['<?xml version="1.0" encoding="utf-8"?>',
+           '<feed xmlns="http://www.w3.org/2005/Atom">',
+           "<title>Ontario Builder Lookup (unofficial): HCRA actions and licence changes</title>",
+           f'<link href="{SITE_URL}#/recent"/>',
+           f'<link rel="self" href="{SITE_URL}feed.xml"/>',
+           f"<id>{SITE_URL}feed.xml</id>",
+           f"<updated>{generated}</updated>",
+           "<author><name>Ontario Builder Lookup (unofficial; data from HCRA)</name></author>"]
+    for d, uid, title, link, body, doc in items[:200]:
+        out.append("<entry>")
+        out.append(f"<title>{_xml(title)}</title>")
+        out.append(f'<link href="{_xml(link)}"/>')
+        if doc:
+            out.append(f'<link rel="related" href="{_xml(doc)}"/>')
+        out.append(f"<id>{_xml(SITE_URL + '#' + urllib.parse.quote(uid, safe='-_.'))}</id>")
+        out.append(f"<updated>{d}T00:00:00Z</updated>")
+        out.append(f"<summary>{_xml(body)}</summary>")
+        out.append("</entry>")
+    out.append("</feed>")
+    return "\n".join(out) + "\n"
 
 
 if __name__ == "__main__":

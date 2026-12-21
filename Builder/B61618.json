@@ -34,32 +34,32 @@
     ],
     "builderPDOs": [
         {
-            "TOUNIQUENUMBER": "600012182",
-            "TO": "Jason Kirkconnell",
-            "Relationship Type": "Officer",
-            "STATUS": "Active",
-            "PDO_CONTACT_INFO": "519-389-1652"
-        },
-        {
-            "TOUNIQUENUMBER": "600012182",
-            "TO": "Jason Kirkconnell",
-            "Relationship Type": "Director",
-            "STATUS": "Active",
-            "PDO_CONTACT_INFO": "519-389-1652"
-        },
-        {
             "TOUNIQUENUMBER": "335836",
             "TO": "Dale Walden",
-            "Relationship Type": "Director",
+            "Relationship_Type": "Officer",
             "STATUS": "Active",
             "PDO_CONTACT_INFO": "519-386-5800"
         },
         {
             "TOUNIQUENUMBER": "335836",
             "TO": "Dale Walden",
-            "Relationship Type": "Officer",
+            "Relationship_Type": "Director",
             "STATUS": "Active",
             "PDO_CONTACT_INFO": "519-386-5800"
+        },
+        {
+            "TOUNIQUENUMBER": "600012182",
+            "TO": "Jason Kirkconnell",
+            "Relationship_Type": "Officer",
+            "STATUS": "Active",
+            "PDO_CONTACT_INFO": "519-389-1652"
+        },
+        {
+            "TOUNIQUENUMBER": "600012182",
+            "TO": "Jason Kirkconnell",
+            "Relationship_Type": "Director",
+            "STATUS": "Active",
+            "PDO_CONTACT_INFO": "519-389-1652"
         }
     ],
     "builderConvictions": [],

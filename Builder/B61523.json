@@ -34,32 +34,32 @@
     ],
     "builderPDOs": [
         {
-            "TOUNIQUENUMBER": "600013110",
-            "TO": "Daniele Onorati",
-            "Relationship Type": "Director",
-            "STATUS": "Active",
-            "PDO_CONTACT_INFO": "416-805-1393"
-        },
-        {
-            "TOUNIQUENUMBER": "600013110",
-            "TO": "Daniele Onorati",
-            "Relationship Type": "Officer",
-            "STATUS": "Active",
-            "PDO_CONTACT_INFO": "416-805-1393"
-        },
-        {
             "TOUNIQUENUMBER": "600006245",
             "TO": "Robert Onorati",
-            "Relationship Type": "Director",
+            "Relationship_Type": "Officer",
             "STATUS": "Active",
             "PDO_CONTACT_INFO": "416-805-0745"
         },
         {
             "TOUNIQUENUMBER": "600006245",
             "TO": "Robert Onorati",
-            "Relationship Type": "Officer",
+            "Relationship_Type": "Director",
             "STATUS": "Active",
             "PDO_CONTACT_INFO": "416-805-0745"
+        },
+        {
+            "TOUNIQUENUMBER": "600013110",
+            "TO": "Daniele Onorati",
+            "Relationship_Type": "Officer",
+            "STATUS": "Active",
+            "PDO_CONTACT_INFO": "416-805-1393"
+        },
+        {
+            "TOUNIQUENUMBER": "600013110",
+            "TO": "Daniele Onorati",
+            "Relationship_Type": "Director",
+            "STATUS": "Active",
+            "PDO_CONTACT_INFO": "416-805-1393"
         }
     ],
     "builderConvictions": [],

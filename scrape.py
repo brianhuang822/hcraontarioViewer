@@ -9,7 +9,9 @@ Polite, bounded and resumable replacement for the old infinite-loop scraper.
     python scrape.py --dry-run            # show what would be fetched
 
 Raw responses are stored as returned by the API (field names and all) in
-Builder/<id>.json, Umbrella/<id>.json; process_data.py normalises them.
+Builder/<id>.json, Umbrella/<id>.json and PDO/<person id>.json (personal
+convictions of a builder's principals, directors and officers);
+process_data.py normalises them.
 A file is only rewritten when its content changes, so git diffs stay meaningful.
 Fetch dates live in fetch_manifest.json so the UI can show how fresh each record is.
 """
@@ -24,6 +26,7 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
+import zlib
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timedelta, timezone
 
@@ -33,6 +36,7 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 MANIFEST = os.path.join(ROOT, "fetch_manifest.json")
 BUILDERS_LIST = os.path.join(ROOT, "builders.json")
 RECENT_ACTIONS = os.path.join(ROOT, "recent_actions.json")
+STATUS_HISTORY = os.path.join(ROOT, "status_history.json")
 # Date of the original bulk download; used for cache files that predate the manifest.
 LEGACY_FETCH_DATE = "2024-01-28"
 
@@ -52,6 +56,12 @@ UMBRELLA_ENDPOINTS = {
     "umbrellaCondoProjects": "umbrellacondoprojects",
 }
 UNLICENSED_ENDPOINTS = {"unlicensedSummary": "unlicensedsummary"}
+PERSON_ENDPOINT = "pdoConvictions"
+PDO_KEY = "builderPDOs"
+# Roles that tie a person to how a builder is run. Sales contacts are excluded.
+CONTROL_ROLES = {"Principal", "Director", "Officer"}
+# Statuses where we want the builder's people even if it isn't licensed, so links to it can be shown.
+PROBLEM_STATUSES = {"Revoked", "Refused", "Suspended", "Cancelled", "NULL/TarionConviction"}
 
 UMBRELLA = "NULL/UMBRELLA"
 TARION_CONVICTION = "NULL/TarionConviction"
@@ -64,6 +74,25 @@ def now_iso():
 
 def is_licensed(status):
     return bool(status) and status.startswith("Licensed")
+
+
+def stagger_days(key, max_age_days):
+    """Per-entity refresh age between max/2 and max, stable for a key.
+
+    Without this, everything fetched on the same day comes due on the same day,
+    so one weekly run would carry the whole refresh. Different ages make the
+    load drift apart over successive cycles.
+    """
+    frac = (zlib.crc32(key.encode("utf-8")) % 1000) / 1000.0
+    return max_age_days * (0.5 + 0.5 * frac)
+
+
+def is_stale(last, key, max_age_days, now=None):
+    if not last:
+        return True
+    now = now or datetime.now(timezone.utc)
+    cutoff = (now - timedelta(days=stagger_days(key, max_age_days))).strftime("%Y-%m-%dT%H:%M:%SZ")
+    return last < cutoff
 
 
 class RateLimiter:
@@ -188,19 +217,45 @@ def dedupe_builder_list(rows):
     return out
 
 
+def update_status_history(history, rows, seen_on):
+    """Append licence-status changes to history: {id: [[status, first seen], ...]}.
+
+    Dates are when this project first saw the status in HCRA's list, not when HCRA
+    changed it; the previous entry's date bounds when the change happened.
+    Returns the number of entities whose status changed.
+    """
+    changed = 0
+    for r in rows:
+        bid = r.get("ACCOUNTNUMBER")
+        status = r.get("LICENSESTATUS") or ""
+        if not bid or not status:
+            continue
+        hist = history.setdefault(bid, [])
+        if not hist:
+            hist.append([status, seen_on])
+        elif hist[-1][0] != status:
+            hist.append([status, seen_on])
+            changed += 1
+    return changed
+
+
 def cached_info(entity_path):
-    """(cached licence status, set of endpoint keys that held data) for a cache file."""
+    """(cached licence status, set of endpoint keys that held data, set of keys present) for a cache file."""
     data = read_json(entity_path, {}) or {}
     if not isinstance(data, dict):
-        return None, set()
+        return None, set(), set()
     summ = data.get("builderSummary") or []
     status = summ[0].get("LICENCE_STATUS") if summ and isinstance(summ[0], dict) else None
-    return status, {k for k, v in data.items() if v}
+    return status, {k for k, v in data.items() if v}, set(data)
 
 
-def plan_entities(builders, manifest, scope, max_age_days):
-    """Return a list of (priority, kind, id, endpoints) to fetch."""
-    cutoff = (datetime.now(timezone.utc) - timedelta(days=max_age_days)).strftime("%Y-%m-%d")
+def plan_entities(builders, manifest, scope, max_age_days, now=None):
+    """Return a list of (priority, kind, id, folder, endpoints, stamp_keys) to fetch.
+
+    stamp_keys are the manifest keys to set to the fetch time once the job succeeds:
+    "<Folder>/<id>" for the record itself and "<Folder>/<id>#pdos" for its people list,
+    which is tracked separately so people can be refreshed without refetching everything.
+    """
     jobs = []
     for b in builders:
         bid = b["ACCOUNTNUMBER"]
@@ -211,15 +266,27 @@ def plan_entities(builders, manifest, scope, max_age_days):
             kind, folder = "builder", "Builder"
         path = os.path.join(ROOT, folder, f"{bid}.json")
         key = f"{folder}/{bid}"
-        last = manifest.get(key) or (LEGACY_FETCH_DATE if os.path.exists(path) else None)
+        exists = os.path.exists(path)
+        last = manifest.get(key) or (LEGACY_FETCH_DATE if exists else None)
 
-        changed, had_data = False, set()
-        if kind == "builder" and last is not None:
-            prev, had_data = cached_info(path)
+        changed, had_data, present = False, set(), set()
+        if kind == "builder" and exists:
+            prev, had_data, present = cached_info(path)
             changed = prev is not None and prev != status and status != TARION_CONVICTION
-        fresh = last is not None and last[:10] >= cutoff
-        if fresh and not changed:
-            continue  # a licence-status change is always re-fetched, however recent the cache
+        main_due = changed or is_stale(last, key, max_age_days, now)
+
+        # People (principals, directors, officers): wanted for licensed builders, so their
+        # links can be checked, and for builders with a serious record, so links *to* them
+        # can be found. Inactive builders keep what was cached.
+        pdo_key = key + "#pdos"
+        pdo_last = manifest.get(pdo_key) or (LEGACY_FETCH_DATE if PDO_KEY in present else None)
+        wants_pdos = kind == "builder" and (is_licensed(status) or status in PROBLEM_STATUSES or changed
+                                             or not exists)
+        pdo_due = wants_pdos and (
+            pdo_last is None or changed or (is_licensed(status) and is_stale(pdo_last, pdo_key, max_age_days, now)))
+
+        if not main_due and not pdo_due:
+            continue
 
         if kind == "umbrella":
             prio = 1
@@ -237,18 +304,59 @@ def plan_entities(builders, manifest, scope, max_age_days):
             endpoints = ["builderSummary", "builderConvictions", "builderNOPs"]
         if kind == "builder":
             # Re-check anything that previously held data so stale records don't linger.
-            for key in ("builderConditions", "builderConvictions", "builderCondoProjects", "builderInsolvency"):
-                if key in had_data and key not in endpoints:
-                    endpoints.append(key)
+            for k in ("builderConditions", "builderConvictions", "builderCondoProjects", "builderInsolvency"):
+                if k in had_data and k not in endpoints:
+                    endpoints.append(k)
             if b.get("INSOLVENCY_INDICATOR") == "true" and "builderInsolvency" not in endpoints:
                 endpoints.append("builderInsolvency")
 
-        if scope == "priority" and prio == 4:
+        stamps = []
+        if main_due:
+            stamps.append(key)
+        else:
+            endpoints, prio = [], min(prio, 2)   # people-only refresh of an otherwise fresh record
+        if pdo_due:
+            endpoints.append(PDO_KEY)
+            stamps.append(pdo_key)
+
+        if scope == "priority" and prio == 4 and not pdo_due:
             # Unchanged, inactive, already cached: low value for buyers. Use --scope all.
             continue
-        jobs.append((prio, kind, bid, folder, endpoints))
+        jobs.append((prio, kind, bid, folder, endpoints, stamps))
     jobs.sort(key=lambda j: (j[0], j[2]))
     return jobs
+
+
+def plan_people(builders, manifest, max_age_days, now=None):
+    """Person IDs whose personal-conviction record should be (re)fetched.
+
+    Covers the principals, directors and officers of licensed builders: a conviction
+    against one of them is a red flag for the builder a buyer is looking at.
+    """
+    wanted = set()
+    for b in builders:
+        if not is_licensed(b.get("LICENSESTATUS") or ""):
+            continue
+        data = read_json(os.path.join(ROOT, "Builder", f"{b['ACCOUNTNUMBER']}.json"), {}) or {}
+        for p in (data.get(PDO_KEY) or []) if isinstance(data, dict) else []:
+            role = p.get("Relationship_Type") or p.get("Relationship Type")
+            pid = str(p.get("TOUNIQUENUMBER") or "").strip()
+            if pid.isdigit() and role in CONTROL_ROLES:
+                wanted.add(pid)
+    due = []
+    for pid in sorted(wanted):
+        key = f"PDO/{pid}"
+        last = manifest.get(key) or (LEGACY_FETCH_DATE if os.path.exists(os.path.join(ROOT, "PDO", f"{pid}.json")) else None)
+        if is_stale(last, key, max_age_days, now):
+            due.append(pid)
+    return due
+
+
+def fetch_person(client, pid):
+    data = client.get(PERSON_ENDPOINT, {"id": pid})
+    if not isinstance(data, list):
+        raise RuntimeError(f"{PERSON_ENDPOINT} {pid}: unexpected {type(data).__name__}")
+    return write_json_if_changed(os.path.join(ROOT, "PDO", f"{pid}.json"), data)
 
 
 def fetch_entity(client, kind, bid, folder, endpoints):
@@ -264,15 +372,74 @@ def fetch_entity(client, kind, bid, folder, endpoints):
     return changed
 
 
+def run_pool(items, work, label, stamp_keys, manifest, args, client, deadline):
+    """Run work(item) over items with a thread pool; stamp manifest keys on success.
+
+    Returns (done, changed, failed, stopped)."""
+    done = changed = failed = 0
+    stop = threading.Event()
+    lock = threading.Lock()
+    started = time.monotonic()
+    calls_before = client.calls
+
+    def run(item):
+        if stop.is_set() or (deadline and time.monotonic() > deadline):
+            stop.set()
+            return item, None, "skipped"
+        try:
+            return item, work(item), None
+        except CircuitOpen as e:
+            stop.set()
+            return item, None, str(e)
+        except RuntimeError as e:
+            return item, None, str(e)
+
+    with ThreadPoolExecutor(max_workers=args.workers) as pool:
+        futures = [pool.submit(run, it) for it in items]
+        try:
+            for fut in as_completed(futures):
+                item, was_changed, err = fut.result()
+                with lock:
+                    if err == "skipped":
+                        continue
+                    if err:
+                        failed += 1
+                        print(f"  ! {label} {stamp_keys(item)[0] if stamp_keys(item) else item}: {err}", flush=True)
+                        continue
+                    done += 1
+                    changed += bool(was_changed)
+                    stamp = now_iso()
+                    for k in stamp_keys(item):
+                        manifest[k] = stamp
+                    if done % 250 == 0:
+                        write_json_if_changed(MANIFEST, manifest, indent=None)
+                        rate = (client.calls - calls_before) / max(1, time.monotonic() - started)
+                        print(f"  {done}/{len(items)} {label}, {changed} changed, {failed} failed, "
+                              f"{rate:.1f} req/s", flush=True)
+        except KeyboardInterrupt:
+            stop.set()
+            print("Interrupted; saving progress...", flush=True)
+            for f in futures:
+                f.cancel()
+    write_json_if_changed(MANIFEST, manifest, indent=None)
+    print(f"Done ({label}): {done} refreshed ({changed} changed), {failed} failed, "
+          f"{len(items) - done - failed} not attempted", flush=True)
+    return done, changed, failed, stop.is_set()
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--scope", choices=["priority", "all"], default="priority",
                     help="priority: licensed, new, changed, umbrellas, Tarion convictions; all: everything stale")
     ap.add_argument("--max-age-days", type=float, default=20,
-                    help="skip entities fetched more recently than this (default 20)")
+                    help="refresh records older than this; each record gets a stable age between half and all "
+                         "of it so refreshes spread across runs (default 20)")
+    ap.add_argument("--person-max-age-days", type=float, default=90,
+                    help="refresh personal-conviction records of licensed builders' people older than this (default 90)")
+    ap.add_argument("--no-people", action="store_true", help="skip the personal-conviction pass")
     ap.add_argument("--rps", type=float, default=5, help="max requests per second (default 5)")
     ap.add_argument("--workers", type=int, default=6)
-    ap.add_argument("--limit", type=int, default=0, help="max entities this run (0 = no limit)")
+    ap.add_argument("--limit", type=int, default=0, help="max entities (and max people) this run (0 = no limit)")
     ap.add_argument("--time-budget", type=float, default=0, help="stop after N minutes (0 = no limit)")
     ap.add_argument("--skip-list", action="store_true", help="don't refresh builders.json")
     ap.add_argument("--dry-run", action="store_true")
@@ -289,6 +456,10 @@ def main(argv=None):
             sys.exit(f"Builder list looks wrong ({type(rows).__name__}, {len(rows) if hasattr(rows, '__len__') else '?'} rows); aborting")
         rows = dedupe_builder_list(rows)
         write_json_if_changed(BUILDERS_LIST, rows)
+        history = read_json(STATUS_HISTORY, {}) or {}
+        n = update_status_history(history, rows, now_iso()[:10])
+        write_json_if_changed(STATUS_HISTORY, history, indent=None)
+        print(f"  {n} licence-status changes since the last list", flush=True)
         manifest["_list"] = now_iso()
         print(f"  {len(rows)} entities", flush=True)
         try:
@@ -310,58 +481,30 @@ def main(argv=None):
         by_prio[j[0]] = by_prio.get(j[0], 0) + 1
     print(f"Planned {len(jobs)} entities / {calls} API calls by priority {dict(sorted(by_prio.items()))}; "
           f"~{calls / args.rps / 60:.0f} min at {args.rps} rps", flush=True)
-    if args.dry_run or not jobs:
-        return 0
 
-    done = changed = failed = 0
-    stop = threading.Event()
-    lock = threading.Lock()
-    started = time.monotonic()
+    failed_total = done_total = 0
+    stopped = False
+    if jobs and not args.dry_run:
+        d, _, f, stopped = run_pool(
+            jobs, lambda j: fetch_entity(client, j[1], j[2], j[3], j[4]), "entities",
+            lambda j: j[5], manifest, args, client, deadline)
+        done_total += d
+        failed_total += f
 
-    def run(job):
-        if stop.is_set() or (deadline and time.monotonic() > deadline):
-            stop.set()
-            return job, None, "skipped"
-        _, kind, bid, folder, endpoints = job
-        try:
-            return job, fetch_entity(client, kind, bid, folder, endpoints), None
-        except CircuitOpen as e:
-            stop.set()
-            return job, None, str(e)
-        except RuntimeError as e:
-            return job, None, str(e)
+    if not args.no_people and not stopped:
+        people = plan_people(builders, manifest, args.person_max_age_days)
+        if args.limit:
+            people = people[: args.limit]
+        print(f"Planned {len(people)} people (personal convictions); ~{len(people) / args.rps / 60:.0f} min", flush=True)
+        if people and not args.dry_run:
+            d, _, f, stopped = run_pool(
+                people, lambda pid: fetch_person(client, pid), "people",
+                lambda pid: [f"PDO/{pid}"], manifest, args, client, deadline)
+            done_total += d
+            failed_total += f
 
-    with ThreadPoolExecutor(max_workers=args.workers) as pool:
-        futures = [pool.submit(run, j) for j in jobs]
-        try:
-            for fut in as_completed(futures):
-                job, was_changed, err = fut.result()
-                key = f"{job[3]}/{job[2]}"
-                with lock:
-                    if err == "skipped":
-                        continue
-                    if err:
-                        failed += 1
-                        print(f"  ! {key}: {err}", flush=True)
-                        continue
-                    done += 1
-                    changed += bool(was_changed)
-                    manifest[key] = now_iso()
-                    if done % 250 == 0:
-                        write_json_if_changed(MANIFEST, manifest, indent=None)
-                        rate = client.calls / max(1, time.monotonic() - started)
-                        print(f"  {done}/{len(jobs)} entities, {changed} changed, {failed} failed, "
-                              f"{rate:.1f} req/s", flush=True)
-        except KeyboardInterrupt:
-            stop.set()
-            print("Interrupted; saving progress...", flush=True)
-            for f in futures:
-                f.cancel()
-
-    write_json_if_changed(MANIFEST, manifest, indent=None)
-    print(f"Done: {done} refreshed ({changed} changed), {failed} failed, "
-          f"{len(jobs) - done - failed} not attempted, {client.calls} API calls", flush=True)
-    return 1 if failed and not done else 0
+    print(f"Total: {client.calls} API calls", flush=True)
+    return 1 if failed_total and not done_total else 0
 
 
 if __name__ == "__main__":

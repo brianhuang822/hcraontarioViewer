@@ -34,32 +34,32 @@
     ],
     "builderPDOs": [
         {
-            "TOUNIQUENUMBER": "100567634",
-            "TO": "Connie Owen",
-            "Relationship Type": "Officer",
-            "STATUS": "Active",
-            "PDO_CONTACT_INFO": "519-572-6795"
-        },
-        {
-            "TOUNIQUENUMBER": "100567634",
-            "TO": "Connie Owen",
-            "Relationship Type": "Director",
-            "STATUS": "Active",
-            "PDO_CONTACT_INFO": "519-572-6795"
-        },
-        {
             "TOUNIQUENUMBER": "325284",
             "TO": "Jeffrey Owen",
-            "Relationship Type": "Director",
+            "Relationship_Type": "Officer",
             "STATUS": "Active",
             "PDO_CONTACT_INFO": "519-574-2167"
         },
         {
             "TOUNIQUENUMBER": "325284",
             "TO": "Jeffrey Owen",
-            "Relationship Type": "Officer",
+            "Relationship_Type": "Director",
             "STATUS": "Active",
             "PDO_CONTACT_INFO": "519-574-2167"
+        },
+        {
+            "TOUNIQUENUMBER": "100567634",
+            "TO": "Connie Owen",
+            "Relationship_Type": "Officer",
+            "STATUS": "Active",
+            "PDO_CONTACT_INFO": "519-572-6795"
+        },
+        {
+            "TOUNIQUENUMBER": "100567634",
+            "TO": "Connie Owen",
+            "Relationship_Type": "Director",
+            "STATUS": "Active",
+            "PDO_CONTACT_INFO": "519-572-6795"
         }
     ],
     "builderConvictions": [],

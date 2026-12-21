@@ -34,32 +34,32 @@
     ],
     "builderPDOs": [
         {
-            "TOUNIQUENUMBER": "600006063",
-            "TO": "James Brouwer",
-            "Relationship Type": "Director",
-            "STATUS": "Active",
-            "PDO_CONTACT_INFO": "905-373-5195"
-        },
-        {
-            "TOUNIQUENUMBER": "600006063",
-            "TO": "James Brouwer",
-            "Relationship Type": "Principal",
-            "STATUS": "Active",
-            "PDO_CONTACT_INFO": "905-373-5195"
-        },
-        {
             "TOUNIQUENUMBER": "600005348",
             "TO": "Gregory Burnett",
-            "Relationship Type": "Director",
+            "Relationship_Type": "Principal",
             "STATUS": "Active",
             "PDO_CONTACT_INFO": "647-769-7744"
         },
         {
             "TOUNIQUENUMBER": "600005348",
             "TO": "Gregory Burnett",
-            "Relationship Type": "Principal",
+            "Relationship_Type": "Director",
             "STATUS": "Active",
             "PDO_CONTACT_INFO": "647-769-7744"
+        },
+        {
+            "TOUNIQUENUMBER": "600006063",
+            "TO": "James Brouwer",
+            "Relationship_Type": "Principal",
+            "STATUS": "Active",
+            "PDO_CONTACT_INFO": "905-373-5195"
+        },
+        {
+            "TOUNIQUENUMBER": "600006063",
+            "TO": "James Brouwer",
+            "Relationship_Type": "Director",
+            "STATUS": "Active",
+            "PDO_CONTACT_INFO": "905-373-5195"
         }
     ],
     "builderConvictions": [],

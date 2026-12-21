@@ -34,32 +34,32 @@
     ],
     "builderPDOs": [
         {
-            "TOUNIQUENUMBER": "313613",
-            "TO": "Cary Green",
-            "Relationship Type": "Officer",
-            "STATUS": "Active",
-            "PDO_CONTACT_INFO": "416-662-9652"
-        },
-        {
-            "TOUNIQUENUMBER": "313613",
-            "TO": "Cary Green",
-            "Relationship Type": "Director",
-            "STATUS": "Active",
-            "PDO_CONTACT_INFO": "416-662-9652"
-        },
-        {
             "TOUNIQUENUMBER": "339826",
             "TO": "Kevin Green",
-            "Relationship Type": "Officer",
+            "Relationship_Type": "Director",
             "STATUS": "Active",
             "PDO_CONTACT_INFO": "416-486-4270"
         },
         {
             "TOUNIQUENUMBER": "339826",
             "TO": "Kevin Green",
-            "Relationship Type": "Director",
+            "Relationship_Type": "Officer",
             "STATUS": "Active",
             "PDO_CONTACT_INFO": "416-486-4270"
+        },
+        {
+            "TOUNIQUENUMBER": "313613",
+            "TO": "Cary Green",
+            "Relationship_Type": "Director",
+            "STATUS": "Active",
+            "PDO_CONTACT_INFO": "416-662-9652"
+        },
+        {
+            "TOUNIQUENUMBER": "313613",
+            "TO": "Cary Green",
+            "Relationship_Type": "Officer",
+            "STATUS": "Active",
+            "PDO_CONTACT_INFO": "416-662-9652"
         }
     ],
     "builderConvictions": [],

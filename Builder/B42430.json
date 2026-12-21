@@ -34,32 +34,32 @@
     ],
     "builderPDOs": [
         {
-            "TOUNIQUENUMBER": "100138922",
-            "TO": "David Fogolin",
-            "Relationship Type": "Officer",
-            "STATUS": "Active",
-            "PDO_CONTACT_INFO": "416-788-5211"
-        },
-        {
-            "TOUNIQUENUMBER": "100138922",
-            "TO": "David Fogolin",
-            "Relationship Type": "Director",
-            "STATUS": "Active",
-            "PDO_CONTACT_INFO": "416-788-5211"
-        },
-        {
             "TOUNIQUENUMBER": "100138921",
             "TO": "Craig Moore",
-            "Relationship Type": "Officer",
+            "Relationship_Type": "Officer",
             "STATUS": "Active",
             "PDO_CONTACT_INFO": "416-797-1458"
         },
         {
             "TOUNIQUENUMBER": "100138921",
             "TO": "Craig Moore",
-            "Relationship Type": "Director",
+            "Relationship_Type": "Director",
             "STATUS": "Active",
             "PDO_CONTACT_INFO": "416-797-1458"
+        },
+        {
+            "TOUNIQUENUMBER": "100138922",
+            "TO": "David Fogolin",
+            "Relationship_Type": "Director",
+            "STATUS": "Active",
+            "PDO_CONTACT_INFO": "416-788-5211"
+        },
+        {
+            "TOUNIQUENUMBER": "100138922",
+            "TO": "David Fogolin",
+            "Relationship_Type": "Officer",
+            "STATUS": "Active",
+            "PDO_CONTACT_INFO": "416-788-5211"
         }
     ],
     "builderConvictions": [],

@@ -34,32 +34,32 @@
     ],
     "builderPDOs": [
         {
-            "TOUNIQUENUMBER": "12417746",
-            "TO": "Alexander David Tennant",
-            "Relationship Type": "Officer",
-            "STATUS": "Active",
-            "PDO_CONTACT_INFO": "519-471-3662"
-        },
-        {
-            "TOUNIQUENUMBER": "12417746",
-            "TO": "Alexander David Tennant",
-            "Relationship Type": "Director",
-            "STATUS": "Active",
-            "PDO_CONTACT_INFO": "519-471-3662"
-        },
-        {
             "TOUNIQUENUMBER": "12036755",
             "TO": "Richard Morschauser",
-            "Relationship Type": "Director",
+            "Relationship_Type": "Officer",
             "STATUS": "Active",
             "PDO_CONTACT_INFO": "519-577-1474"
         },
         {
             "TOUNIQUENUMBER": "12036755",
             "TO": "Richard Morschauser",
-            "Relationship Type": "Officer",
+            "Relationship_Type": "Director",
             "STATUS": "Active",
             "PDO_CONTACT_INFO": "519-577-1474"
+        },
+        {
+            "TOUNIQUENUMBER": "12417746",
+            "TO": "Alexander Tennant",
+            "Relationship_Type": "Officer",
+            "STATUS": "Active",
+            "PDO_CONTACT_INFO": "519-854-4299"
+        },
+        {
+            "TOUNIQUENUMBER": "12417746",
+            "TO": "Alexander Tennant",
+            "Relationship_Type": "Director",
+            "STATUS": "Active",
+            "PDO_CONTACT_INFO": "519-854-4299"
         }
     ],
     "builderConvictions": [],

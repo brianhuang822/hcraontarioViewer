@@ -34,32 +34,32 @@
     ],
     "builderPDOs": [
         {
-            "TOUNIQUENUMBER": "100320156",
-            "TO": "James Scott Law",
-            "Relationship Type": "Officer",
-            "STATUS": "Active",
-            "PDO_CONTACT_INFO": "416-699-1383"
-        },
-        {
-            "TOUNIQUENUMBER": "100320156",
-            "TO": "James Scott Law",
-            "Relationship Type": "Director",
-            "STATUS": "Active",
-            "PDO_CONTACT_INFO": "416-699-1383"
-        },
-        {
             "TOUNIQUENUMBER": "100320155",
             "TO": "James Robertson",
-            "Relationship Type": "Director",
+            "Relationship_Type": "Officer",
             "STATUS": "Active",
             "PDO_CONTACT_INFO": "905-475-4748"
         },
         {
             "TOUNIQUENUMBER": "100320155",
             "TO": "James Robertson",
-            "Relationship Type": "Officer",
+            "Relationship_Type": "Director",
             "STATUS": "Active",
             "PDO_CONTACT_INFO": "905-475-4748"
+        },
+        {
+            "TOUNIQUENUMBER": "100320156",
+            "TO": "James Scott Law",
+            "Relationship_Type": "Director",
+            "STATUS": "Active",
+            "PDO_CONTACT_INFO": "416-699-1383"
+        },
+        {
+            "TOUNIQUENUMBER": "100320156",
+            "TO": "James Scott Law",
+            "Relationship_Type": "Officer",
+            "STATUS": "Active",
+            "PDO_CONTACT_INFO": "416-699-1383"
         }
     ],
     "builderConvictions": [],

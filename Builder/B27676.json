@@ -34,32 +34,32 @@
     ],
     "builderPDOs": [
         {
-            "TOUNIQUENUMBER": "344221",
-            "TO": "Dino Di Cienzo",
-            "Relationship Type": "Director",
-            "STATUS": "Active",
-            "PDO_CONTACT_INFO": "905-374-4444"
-        },
-        {
-            "TOUNIQUENUMBER": "344221",
-            "TO": "Dino Di Cienzo",
-            "Relationship Type": "Officer",
-            "STATUS": "Active",
-            "PDO_CONTACT_INFO": "905-374-4444"
-        },
-        {
             "TOUNIQUENUMBER": "333747",
             "TO": "Galliano Tiberini",
-            "Relationship Type": "Officer",
+            "Relationship_Type": "Director",
             "STATUS": "Active",
             "PDO_CONTACT_INFO": "905-669-4133"
         },
         {
             "TOUNIQUENUMBER": "333747",
             "TO": "Galliano Tiberini",
-            "Relationship Type": "Director",
+            "Relationship_Type": "Officer",
             "STATUS": "Active",
             "PDO_CONTACT_INFO": "905-669-4133"
+        },
+        {
+            "TOUNIQUENUMBER": "344221",
+            "TO": "Dino Di Cienzo",
+            "Relationship_Type": "Officer",
+            "STATUS": "Active",
+            "PDO_CONTACT_INFO": "905-374-4444"
+        },
+        {
+            "TOUNIQUENUMBER": "344221",
+            "TO": "Dino Di Cienzo",
+            "Relationship_Type": "Director",
+            "STATUS": "Active",
+            "PDO_CONTACT_INFO": "905-374-4444"
         }
     ],
     "builderConvictions": [],
