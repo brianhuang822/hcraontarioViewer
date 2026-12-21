@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B11055",
+            "Account_Number": "B11055",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Tandi Construction Ltd.",
+            "Umbrella_ID": null,
+            "VB_Name": "Tandi Construction Ltd.",
             "OPERATINGNAME": "Tandi Homes",
             "CITY": "Ancaster",
-            "HCRA_INITIALLICENSEDATE": "1977-01-11",
+            "HCRA_INITIALLICENSEDATE": "1977-01-11 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-08-24 20:12:12.000 +0000",
-            "Expiry Date": "2024-10-12",
+            "HCRA_LICENSERENEWEDON": "2026-11-23T21:11:48.000Z",
+            "Expiry_Date": "2027-10-12 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "53 Rousseaux Street",
             "TELEPHONE": "905-648-1858",
             "FAX": null,
             "WEBSITEURL": "www.tandihomes.com",
             "EMAIL": "peter@tandihomes.com",
-            "ACCOUNTNUMBER": "B11055",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 6,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 6,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": 3,
+            "SUMM_CONDO": 5,
+            "SUMM_TOTAL": 8,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -72,25 +72,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Balsam Estates",
-            "Project Status": null,
+            "Condo_Project_Name": "Balsam Estates",
+            "Project_Status": "Pending",
             "Location": "HAMILTON",
-            "Address": " 16 Black Willow Court ",
-            "# of Units": 8,
-            "# of Terminations": null,
+            "Address": "16 Black Willow Court",
+            "#_of_Units": 9,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "Summit Estates",
-            "Project Status": null,
+            "Condo_Project_Name": "Summit Estates",
+            "Project_Status": "Pending",
             "Location": "ANCASTER",
-            "Address": "389 Garner Rd. W.",
-            "# of Units": 3,
-            "# of Terminations": null,
+            "Address": " 389 Garner Rd. W. ",
+            "#_of_Units": 3,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B33992",
+            "Account_Number": "B33992",
             "Umbrella": "James Keating Construction",
-            "Umbrella ID": "12083223",
-            "VB_NAME": "James Keating Construction (1984) Limited",
+            "Umbrella_ID": "12083223",
+            "VB_Name": "James Keating Construction (1984) Limited",
             "OPERATINGNAME": null,
             "CITY": "Elora",
-            "HCRA_INITIALLICENSEDATE": "2003-11-14",
+            "HCRA_INITIALLICENSEDATE": "2003-11-14 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-10-26 03:00:53.000 +0000",
-            "Expiry Date": "2024-11-15",
+            "HCRA_LICENSERENEWEDON": "2026-09-17T13:04:50.000Z",
+            "Expiry_Date": "2027-11-15 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "70 Mathieson Street",
             "TELEPHONE": "519-846-9704",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "tkeating@keatinghomes.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 113,
-            "SUMM_CONDO": 27,
-            "SUMM_TOTAL": 140,
+            "SUMM_FREEHOLD": 122,
+            "SUMM_CONDO": 87,
+            "SUMM_TOTAL": 209,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -148,15 +148,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Allen Suites Condominium",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Allen Suites Condominium",
+            "Project_Status": "Completed",
             "Location": "ELORA",
             "Address": "6492 Gerrie Rd.",
-            "# of Units": 27,
-            "# of Terminations": null,
+            "#_of_Units": 27,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2015-03-04"
+            "Last_Status_Update": "2015-03-04 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

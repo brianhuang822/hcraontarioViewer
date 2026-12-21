@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B24895",
+            "Account_Number": "B24895",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Fairmont Property Corporation Limited",
+            "Umbrella_ID": null,
+            "VB_Name": "Fairmont Property Corporation Limited",
             "OPERATINGNAME": null,
             "CITY": "Aurora",
-            "HCRA_INITIALLICENSEDATE": "1995-08-23",
+            "HCRA_INITIALLICENSEDATE": "1995-08-23 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-28 13:07:34.000 +0000",
-            "Expiry Date": "2024-08-24",
+            "HCRA_LICENSERENEWEDON": "2026-07-10T12:11:08.000Z",
+            "Expiry_Date": "2027-08-24 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "9 Industrial Parkway South, Unit 3",
             "TELEPHONE": "905-841-6161",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.fairmontproperties.ca",
             "EMAIL": "info@fairmontproperties.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
+            "SUMM_FREEHOLD": 1,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_TOTAL": 1,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -71,5 +71,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

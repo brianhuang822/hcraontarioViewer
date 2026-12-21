@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B3410",
+            "Account_Number": "B3410",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Hilden Homes Ltd.",
+            "Umbrella_ID": null,
+            "VB_Name": "Hilden Homes Ltd.",
             "OPERATINGNAME": null,
-            "CITY": "Belleville",
-            "HCRA_INITIALLICENSEDATE": "1985-08-09",
+            "CITY": "Carrying Place",
+            "HCRA_INITIALLICENSEDATE": "1985-08-09 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-07-27 13:25:42.000 +0000",
-            "Expiry Date": "2024-09-10",
+            "HCRA_LICENSERENEWEDON": "2026-11-25T19:08:49.000Z",
+            "Expiry_Date": "2027-09-10 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
-            "ADDRESS": "393 Sidney Street",
-            "TELEPHONE": "613-962-4600",
+            "ADDRESS": "2836 County Road #3",
+            "TELEPHONE": "613-921-2007",
             "FAX": "613-962-4511",
             "WEBSITEURL": "www.hildenhomes.com",
             "EMAIL": "eric@hildenhomes.com",
-            "ACCOUNTNUMBER": "B3410",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 361,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": 307,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 361,
+            "SUMM_TOTAL": 307,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -79,15 +79,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Kingfisher Cove",
-            "Project Status": null,
+            "Condo_Project_Name": "Kingfisher Cove",
+            "Project_Status": "Pending",
             "Location": "QUINTE WEST",
             "Address": "Loyalist Parkway",
-            "# of Units": 22,
-            "# of Terminations": null,
+            "#_of_Units": 22,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

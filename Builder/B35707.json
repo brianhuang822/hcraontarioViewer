@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B35707",
+            "Account_Number": "B35707",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Sonoma Homes Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Sonoma Homes Inc.",
             "OPERATINGNAME": "Sonoma Homes",
             "CITY": "Mount Hope",
-            "HCRA_INITIALLICENSEDATE": "2005-06-15",
+            "HCRA_INITIALLICENSEDATE": "2005-06-15 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-07-07 20:18:04.000 +0000",
-            "Expiry Date": "2024-06-16",
+            "HCRA_LICENSERENEWEDON": "2026-04-21T12:18:27.000Z",
+            "Expiry_Date": "2027-06-16 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "PO Box 100",
             "TELEPHONE": "905-538-2617",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.sonomahomes.ca",
             "EMAIL": "info@sonomahomes.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 154,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 154,
+            "SUMM_FREEHOLD": 110,
+            "SUMM_CONDO": 65,
+            "SUMM_TOTAL": 175,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -107,25 +107,36 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Highlands of Mount Hope",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Highlands of Mount Hope – Condominium 2",
+            "Project_Status": "Pending",
             "Location": "HAMILTON",
-            "Address": "  Homestead Drive ",
-            "# of Units": 67,
-            "# of Terminations": null,
+            "Address": "3311 Homestead Drive",
+            "#_of_Units": 93,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "Style Town Collection",
-            "Project Status": null,
+            "Condo_Project_Name": "Highlands of Mount Hope",
+            "Project_Status": "In Progress",
+            "Location": "HAMILTON",
+            "Address": "Homestead Drive",
+            "#_of_Units": 67,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Style Town Collection",
+            "Project_Status": "Pending",
             "Location": "HAMILTON",
             "Address": "1155 West. 5th St.",
-            "# of Units": 139,
-            "# of Terminations": null,
+            "#_of_Units": 139,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

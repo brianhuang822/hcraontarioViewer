@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B19382",
+            "Account_Number": "B19382",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "889531 Ontario Ltd.",
+            "Umbrella_ID": null,
+            "VB_Name": "889531 Ontario Ltd.",
             "OPERATINGNAME": "M.P. General Contracting",
             "CITY": "St. Thomas",
-            "HCRA_INITIALLICENSEDATE": "1990-03-01",
+            "HCRA_INITIALLICENSEDATE": "1990-03-01 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-03-02 20:44:55.000 +0000",
-            "Expiry Date": "2024-01-30",
-            "RENL_IN_PROCESS_FLAG": "N",
+            "HCRA_LICENSERENEWEDON": "2025-01-25T18:47:01.000Z",
+            "Expiry_Date": "2026-01-30 00:00:00",
+            "RENL_IN_PROCESS_FLAG": "Y",
             "ADDRESS": "103 Gaylord Road",
             "TELEPHONE": "519-633-7119",
             "FAX": "519-659-4551",
             "WEBSITEURL": "www.mpcustomhomes.ca",
             "EMAIL": "mark@mpcustomhomes.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 268,
-            "SUMM_CONDO": 2,
-            "SUMM_TOTAL": 270,
+            "SUMM_CONDO": 12,
+            "SUMM_TOTAL": 280,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -93,15 +93,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "35 Old Course Road",
-            "Project Status": null,
+            "Condo_Project_Name": "35 Old Course Road",
+            "Project_Status": "Pending",
             "Location": "ST. THOMAS",
-            "Address": " 35 Old Course Rd. ",
-            "# of Units": 16,
-            "# of Terminations": null,
+            "Address": "35 Old Course Rd.",
+            "#_of_Units": 16,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

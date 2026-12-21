@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B33636",
+            "Account_Number": "B33636",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "River Street Development Corporation",
+            "Umbrella_ID": null,
+            "VB_Name": "River Street Development Corporation",
             "OPERATINGNAME": null,
             "CITY": "Gananoque",
-            "HCRA_INITIALLICENSEDATE": "2003-09-11",
+            "HCRA_INITIALLICENSEDATE": "2003-09-11 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-07-20 21:17:25.000 +0000",
-            "Expiry Date": "2024-09-12",
+            "HCRA_LICENSERENEWEDON": "2026-11-05T17:38:52.000Z",
+            "Expiry_Date": "2027-09-12 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "310 Nalon Road",
             "TELEPHONE": "613-382-8442",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "claude_hetu@hotmail.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 24,
+            "SUMM_FREEHOLD": 22,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 24,
+            "SUMM_TOTAL": 22,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -93,25 +93,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Oak Place",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Oak Place",
+            "Project_Status": "Completed",
             "Location": "GANANOQUE",
-            "Address": "  Oak St. ",
-            "# of Units": 11,
-            "# of Terminations": null,
+            "Address": "Oak St.",
+            "#_of_Units": 11,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2007-03-20"
+            "Last_Status_Update": "2007-03-20 00:00:00"
         },
         {
-            "Condo Project Name": "OAK STREET",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "OAK STREET",
+            "Project_Status": "Completed",
             "Location": "GANANOQUE",
-            "Address": "  Oak St. ",
-            "# of Units": 12,
-            "# of Terminations": null,
+            "Address": "Oak St.",
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2006-05-02"
+            "Last_Status_Update": "2006-05-02 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

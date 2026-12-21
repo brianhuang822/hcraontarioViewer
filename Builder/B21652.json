@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B21652",
+            "Account_Number": "B21652",
             "Umbrella": "Medway Homes",
-            "Umbrella ID": "10385",
-            "VB_NAME": "Medway Homes Inc.",
-            "OPERATINGNAME": "Medway Homes Inc.",
+            "Umbrella_ID": "10385",
+            "VB_Name": "Medway Homes Inc.",
+            "OPERATINGNAME": null,
             "CITY": "Grand Bend",
-            "HCRA_INITIALLICENSEDATE": "1991-12-16",
+            "HCRA_INITIALLICENSEDATE": "1991-12-16 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-11-21 20:28:23.000 +0000",
-            "Expiry Date": "2024-12-17",
-            "RENL_IN_PROCESS_FLAG": "N",
+            "HCRA_LICENSERENEWEDON": "2025-12-19T17:54:46.000Z",
+            "Expiry_Date": "2026-12-17 00:00:00",
+            "RENL_IN_PROCESS_FLAG": "Y",
             "ADDRESS": "70477 Mollard Line",
             "TELEPHONE": "519-238-5253",
             "FAX": "1-519-850-7132",
             "WEBSITEURL": "www.medwayhomes.ca",
             "EMAIL": "accounting@medwayhomes.ca",
-            "ACCOUNTNUMBER": "B21652",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 121,
-            "SUMM_CONDO": 3,
-            "SUMM_TOTAL": 124,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": 114,
+            "SUMM_CONDO": 15,
+            "SUMM_TOTAL": 129,
             "SUMM_CC": 2,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -84,25 +84,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "South of Main Beach Town Villas",
-            "Project Status": null,
-            "Location": "GRAND BEND",
-            "Address": " 2-10 Coastal Crescent ",
-            "# of Units": 72,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Harbourside Condominiums",
-            "Project Status": null,
+            "Condo_Project_Name": "Harbourside Condominiums",
+            "Project_Status": "Pending",
             "Location": "LAMBTON",
             "Address": " 56 Sunrise Ln. ",
-            "# of Units": 37,
-            "# of Terminations": null,
+            "#_of_Units": 37,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "South of Main Beach Town Villas",
+            "Project_Status": "Pending",
+            "Location": "GRAND BEND",
+            "Address": " 2-10 Coastal Crescent ",
+            "#_of_Units": 72,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

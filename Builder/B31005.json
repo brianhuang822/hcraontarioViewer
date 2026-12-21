@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B31005",
+            "Account_Number": "B31005",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Eastern Construction Company Limited",
+            "Umbrella_ID": null,
+            "VB_Name": "Eastern Construction Company Limited",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2000-10-12",
+            "HCRA_INITIALLICENSEDATE": "2000-10-12 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-13 23:29:52.000 +0000",
-            "Expiry Date": "2024-10-13",
+            "HCRA_LICENSERENEWEDON": "2026-12-09T21:12:05.000Z",
+            "Expiry_Date": "2027-10-13 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "2075 Kennedy Road",
             "TELEPHONE": "416-497-7110",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.easternconstruction.com",
             "EMAIL": "mkibble@easternconstruction.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 16,
+            "SUMM_TOTAL": 16,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -106,5 +106,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

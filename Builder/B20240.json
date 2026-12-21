@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B20240",
+            "Account_Number": "B20240",
             "Umbrella": "Kenalex Development",
-            "Umbrella ID": "8561",
-            "VB_NAME": "Intrigo Holdings Limited",
+            "Umbrella_ID": "8561",
+            "VB_Name": "Intrigo Holdings Limited",
             "OPERATINGNAME": null,
             "CITY": "NORTH BAY",
-            "HCRA_INITIALLICENSEDATE": "1990-07-10",
-            "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2007-06-21 13:31:11.000 +0000",
-            "Expiry Date": null,
+            "HCRA_INITIALLICENSEDATE": "2024-05-28 00:00:00",
+            "LICENCE_STATUS": "Licensed",
+            "HCRA_LICENSERENEWEDON": "2026-03-30T14:42:07.000Z",
+            "Expiry_Date": "2027-05-29 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
-            "ADDRESS": "1017 Jet Ave., P.O. Box 945",
-            "TELEPHONE": "(705)476-1544",
-            "FAX": "(705)476-8201",
+            "ADDRESS": "1017 Jet Avenue",
+            "TELEPHONE": "705-476-1544",
+            "FAX": "705 476-8201",
             "WEBSITEURL": "www.kenalex.ca",
             "EMAIL": "sgraham@kenalax.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
+            "SUMM_FREEHOLD": 16,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_TOTAL": 16,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -273,15 +273,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "DELANEY BAY RESIDENCES",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "DELANEY BAY RESIDENCES",
+            "Project_Status": "Completed",
             "Location": "NORTH BAY",
-            "Address": " 3477 Trout Lake Rd. ",
-            "# of Units": 6,
-            "# of Terminations": null,
+            "Address": "3477 Trout Lake Rd.",
+            "#_of_Units": 6,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2006-06-29"
+            "Last_Status_Update": "2006-06-29 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

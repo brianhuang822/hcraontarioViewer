@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B25841",
+            "Account_Number": "B25841",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Stoneridge Homes Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Stoneridge Homes Inc.",
             "OPERATINGNAME": null,
             "CITY": "London",
-            "HCRA_INITIALLICENSEDATE": "1996-08-29",
+            "HCRA_INITIALLICENSEDATE": "1996-08-29 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-08 14:31:52.000 +0000",
-            "Expiry Date": "2024-08-30",
+            "HCRA_LICENSERENEWEDON": "2026-07-16T11:51:20.000Z",
+            "Expiry_Date": "2027-08-30 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "505 Jarvis Street",
             "TELEPHONE": "519-474-9280",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "dave.stimac@gmail.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 4,
+            "SUMM_FREEHOLD": 2,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 4,
+            "SUMM_TOTAL": 2,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -86,15 +86,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "ANITERRE HEIGHTS",
-            "Project Status": null,
+            "Condo_Project_Name": "ANITERRE HEIGHTS",
+            "Project_Status": "Pending",
             "Location": "LONDON",
             "Address": "505 Jarvis St",
-            "# of Units": 9,
-            "# of Terminations": null,
+            "#_of_Units": 9,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

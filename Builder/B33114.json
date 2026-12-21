@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B33114",
+            "Account_Number": "B33114",
             "Umbrella": "McDonald Group",
-            "Umbrella ID": "12553074",
-            "VB_NAME": "2003603 Ontario Corporation",
+            "Umbrella_ID": "12553074",
+            "VB_Name": "2003603 Ontario Corporation",
             "OPERATINGNAME": "McDonald Homes",
             "CITY": "Brighton",
-            "HCRA_INITIALLICENSEDATE": "2003-03-14",
+            "HCRA_INITIALLICENSEDATE": "2003-03-14 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-03-22 17:45:19.000 +0000",
-            "Expiry Date": "2024-03-15",
+            "HCRA_LICENSERENEWEDON": "2026-05-13T18:23:55.000Z",
+            "Expiry_Date": "2027-03-15 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "668 Hansen Road",
             "TELEPHONE": "613-475-5555",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.mcdonaldhomes.ca",
             "EMAIL": "david@mcdonaldhomes.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 538,
-            "SUMM_CONDO": 5,
-            "SUMM_TOTAL": 543,
+            "SUMM_FREEHOLD": 545,
+            "SUMM_CONDO": 8,
+            "SUMM_TOTAL": 553,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -84,15 +84,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Towns on Arthur",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Towns on Arthur",
+            "Project_Status": "Completed",
             "Location": "COLBORNE",
-            "Address": " 15 Arthur St. ",
-            "# of Units": 12,
-            "# of Terminations": null,
+            "Address": "15 Arthur St.",
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-12-08"
+            "Last_Status_Update": "2022-12-08 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B27794",
+            "Account_Number": "B27794",
             "Umbrella": "Waverly Homes",
-            "Umbrella ID": "12534108",
-            "VB_NAME": "1307823 Ontario Inc.",
+            "Umbrella_ID": "12534108",
+            "VB_Name": "1307823 Ontario Inc.",
             "OPERATINGNAME": "Waverly Homes",
             "CITY": "Komoka",
-            "HCRA_INITIALLICENSEDATE": "1998-10-21",
+            "HCRA_INITIALLICENSEDATE": "1998-10-21 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-01 03:19:03.000 +0000",
-            "Expiry Date": "2024-10-22",
+            "HCRA_LICENSERENEWEDON": "2026-12-01T14:47:30.000Z",
+            "Expiry_Date": "2027-10-22 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "22862 Komoka Road",
             "TELEPHONE": "519-913-0714",
             "FAX": "519-913-1679",
             "WEBSITEURL": "www.waverlyhomes.ca",
             "EMAIL": "yasser@waverlyhomes.ca",
-            "ACCOUNTNUMBER": "B27794",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 120,
-            "SUMM_CONDO": 54,
-            "SUMM_TOTAL": 174,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": 107,
+            "SUMM_CONDO": 62,
+            "SUMM_TOTAL": 169,
             "SUMM_CC": 3,
             "SUMM_MINOR": 1,
             "SUMM_MINOR_AMT": 6073.37,
@@ -96,55 +96,46 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "1820 Canvas Way Condominiums",
-            "Project Status": null,
-            "Location": "LONDON",
-            "Address": " 1820 Canvas Way ",
-            "# of Units": 20,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Soleil",
-            "Project Status": "In Progress",
-            "Location": "CORUNNA",
-            "Address": "   ",
-            "# of Units": 66,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Eden at Applewood",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Eden at Applewood",
+            "Project_Status": "Completed",
             "Location": "LONDON",
             "Address": "  Kleinburg Drive ",
-            "# of Units": 37,
-            "# of Terminations": null,
+            "#_of_Units": 37,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-12-16"
+            "Last_Status_Update": "2020-12-16 00:00:00"
         },
         {
-            "Condo Project Name": "Eden at Applewood",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Eden at Applewood",
+            "Project_Status": "Completed",
             "Location": "LONDON",
             "Address": "  Blocks 9 & 11 Plan 33M-749 ",
-            "# of Units": 17,
-            "# of Terminations": null,
+            "#_of_Units": 17,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-03-31"
+            "Last_Status_Update": "2020-03-31 00:00:00"
         },
         {
-            "Condo Project Name": "Coronation Park",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Coronation Park",
+            "Project_Status": "Completed",
             "Location": "LONDON",
             "Address": "Coronation Dr.",
-            "# of Units": 16,
-            "# of Terminations": null,
+            "#_of_Units": 16,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2005-12-12"
+            "Last_Status_Update": "2005-12-12 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "1820 Canvas Way Condominiums",
+            "Project_Status": "Pending",
+            "Location": "LONDON",
+            "Address": " 1820 Canvas Way ",
+            "#_of_Units": 20,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

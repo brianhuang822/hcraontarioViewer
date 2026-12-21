@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B36037",
+            "Account_Number": "B36037",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Bice Builders Ltd.",
+            "Umbrella_ID": null,
+            "VB_Name": "Bice Builders Ltd.",
             "OPERATINGNAME": "Bice Builders Ltd.",
             "CITY": "Niagara On The Lake",
-            "HCRA_INITIALLICENSEDATE": "2005-12-13",
+            "HCRA_INITIALLICENSEDATE": "2005-12-13 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-10-19 21:36:30.000 +0000",
-            "Expiry Date": "2024-12-14",
-            "RENL_IN_PROCESS_FLAG": "N",
+            "HCRA_LICENSERENEWEDON": "2026-01-15T20:21:01.000Z",
+            "Expiry_Date": "2026-12-14 00:00:00",
+            "RENL_IN_PROCESS_FLAG": "Y",
             "ADDRESS": "657 East West Line",
             "TELEPHONE": "905-933-3848",
             "FAX": null,
             "WEBSITEURL": "www.bicebuilders.com",
             "EMAIL": "joshbice@bicebuilders.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 82,
+            "SUMM_FREEHOLD": 48,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 82,
+            "SUMM_TOTAL": 48,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -107,25 +107,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Legacy Landing",
-            "Project Status": "In Progress",
-            "Location": "NIAGARA ON THE LAKE",
-            "Address": " 1849 Creek Rd. ",
-            "# of Units": 10,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Butler's Gardens",
-            "Project Status": null,
+            "Condo_Project_Name": "Butler's Gardens",
+            "Project_Status": "Pending",
             "Location": "NIAGARA ON THE LAKE",
             "Address": "590 Mississauga Rd.",
-            "# of Units": 7,
-            "# of Terminations": null,
+            "#_of_Units": 7,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Legacy Landing",
+            "Project_Status": "In Progress",
+            "Location": "NIAGARA ON THE LAKE",
+            "Address": " 1849 Creek Rd. ",
+            "#_of_Units": 10,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

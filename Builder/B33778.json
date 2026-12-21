@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B33778",
+            "Account_Number": "B33778",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "1475022 Ontario Inc.",
-            "OPERATINGNAME": "MG Homes",
+            "Umbrella_ID": null,
+            "VB_Name": "1475022 Ontario Inc.",
+            "OPERATINGNAME": null,
             "CITY": "Barrie",
-            "HCRA_INITIALLICENSEDATE": "2003-08-29",
+            "HCRA_INITIALLICENSEDATE": "2003-08-29 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-07-24 17:54:51.000 +0000",
-            "Expiry Date": "2024-08-30",
+            "HCRA_LICENSERENEWEDON": "2026-11-20T15:14:39.000Z",
+            "Expiry_Date": "2027-08-30 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "P.O. Box 28016",
             "TELEPHONE": "705-720-4117",
             "FAX": "705-812-1780",
             "WEBSITEURL": "customhomesbymg.com",
-            "EMAIL": "wendy@exton.ca",
+            "EMAIL": "mghomes@live.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 25,
+            "SUMM_FREEHOLD": 17,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 25,
+            "SUMM_TOTAL": 17,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -72,15 +72,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "VL Condo",
-            "Project Status": null,
+            "Condo_Project_Name": "VL Condo",
+            "Project_Status": "Pending",
             "Location": "PORT MCNICOLL",
-            "Address": " 42,44,45 Swan Lane ",
-            "# of Units": 3,
-            "# of Terminations": null,
+            "Address": "42,44,45 Swan Lane",
+            "#_of_Units": 3,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

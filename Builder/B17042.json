@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B17042",
+            "Account_Number": "B17042",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Fairpark Homes Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Fairpark Homes Inc.",
             "OPERATINGNAME": null,
             "CITY": "Gormley",
-            "HCRA_INITIALLICENSEDATE": "1989-03-29",
+            "HCRA_INITIALLICENSEDATE": "1989-03-29 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-17 20:07:01.000 +0000",
-            "Expiry Date": "2024-03-30",
+            "HCRA_LICENSERENEWEDON": "2026-05-19T20:56:39.000Z",
+            "Expiry_Date": "2027-03-30 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "2561 Stouffville Road",
             "TELEPHONE": "905-642-1600",
             "FAX": "905-642-1602",
             "WEBSITEURL": "www.fairgatehomes.com",
             "EMAIL": "tony@fairgatehomes.com",
-            "ACCOUNTNUMBER": "B17042",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 128,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": 101,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 128,
+            "SUMM_TOTAL": 101,
             "SUMM_CC": 1,
             "SUMM_MINOR": 1,
             "SUMM_MINOR_AMT": 7500,
@@ -72,15 +72,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Estates on the Ravine",
-            "Project Status": null,
+            "Condo_Project_Name": "Estates on the Ravine",
+            "Project_Status": "Pending",
             "Location": "MARKHAM",
             "Address": "Alma Walker Way",
-            "# of Units": 8,
-            "# of Terminations": null,
+            "#_of_Units": 8,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

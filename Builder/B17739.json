@@ -1,30 +1,30 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B17739",
+            "Account_Number": "B17739",
             "Umbrella": "Dunpar Homes",
-            "Umbrella ID": "11631315",
-            "VB_NAME": "Dunpar Developments Inc.",
+            "Umbrella_ID": "11631315",
+            "VB_Name": "Dunpar Developments Inc.",
             "OPERATINGNAME": "Dunpar Homes",
             "CITY": "Etobicoke",
-            "HCRA_INITIALLICENSEDATE": "1989-04-12",
+            "HCRA_INITIALLICENSEDATE": "1989-04-12 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-29 20:52:15.000 +0000",
-            "Expiry Date": "2024-04-13",
+            "HCRA_LICENSERENEWEDON": "2026-05-13T17:48:15.000Z",
+            "Expiry_Date": "2027-04-13 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "105 Six Point Road",
             "TELEPHONE": "416-236-9800",
             "FAX": "416-236-9080",
             "WEBSITEURL": "www.dunparhomes.com",
-            "EMAIL": "service@dunpar.ca",
-            "ACCOUNTNUMBER": "B17739",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 2,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 2,
-            "SUMM_CC": 0,
+            "EMAIL": "s.cansdale@dunpar.ca",
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": 106,
+            "SUMM_CONDO": 58,
+            "SUMM_TOTAL": 164,
+            "SUMM_CC": 2,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -204,85 +204,86 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Parkview Trail",
-            "Project Status": null,
-            "Location": "MISSISSAUGA",
-            "Address": "1820-1850 Burnhamthorpe Rd., E.",
-            "# of Units": 104,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Sand Beach",
-            "Project Status": null,
-            "Location": "ETOBICOKE",
-            "Address": "Nautical Ln.",
-            "# of Units": 8,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Parkview Trail Phase 2",
-            "Project Status": null,
-            "Location": "MISSISSAUGA",
-            "Address": "1810 Burnhamthorpe Rd. E.",
-            "# of Units": 27,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Bloorview Village- 2",
-            "Project Status": null,
-            "Location": "TORONTO",
-            "Address": "1100 Islington Ave.",
-            "# of Units": 100,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "TBD",
-            "Project Status": null,
-            "Location": "ETOBICOKE",
-            "Address": "  Beaverdale Rd. ",
-            "# of Units": 0,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Oakville Ravine Towns By Dunpar",
-            "Project Status": "Cancelled",
+            "Condo_Project_Name": "Oakville Ravine Towns By Dunpar",
+            "Project_Status": "Cancelled",
             "Location": "OAKVILLE",
             "Address": " 1020, 1024, 1028, 1032 & 1042 Sixth Line ",
-            "# of Units": 63,
-            "# of Terminations": null,
+            "#_of_Units": 63,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": "Zoning/Site Plan approvals not obtained",
-            "Last Status Update": "2022-02-24"
+            "Last_Status_Update": "2022-02-24 00:00:00"
         },
         {
-            "Condo Project Name": "Riverside Village, Phase II",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Riverside Village, Phase II",
+            "Project_Status": "Completed",
             "Location": "WOODBRIDGE",
             "Address": "Nease Lane",
-            "# of Units": 58,
-            "# of Terminations": null,
+            "#_of_Units": 58,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2011-03-31"
+            "Last_Status_Update": "2011-03-31 00:00:00"
         },
         {
-            "Condo Project Name": "Riverside Village, Phase I",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Riverside Village, Phase I",
+            "Project_Status": "Completed",
             "Location": "WOODBRIDGE",
             "Address": "Powseland Cres.",
-            "# of Units": 56,
-            "# of Terminations": null,
+            "#_of_Units": 56,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2011-02-10"
+            "Last_Status_Update": "2011-02-10 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Sand Beach",
+            "Project_Status": "Pending",
+            "Location": "ETOBICOKE",
+            "Address": "Nautical Ln.",
+            "#_of_Units": 8,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Parkview Trail Phase 2",
+            "Project_Status": "Pending",
+            "Location": "MISSISSAUGA",
+            "Address": "1810 Burnhamthorpe Rd. E.",
+            "#_of_Units": 27,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "TBD",
+            "Project_Status": "Pending",
+            "Location": "ETOBICOKE",
+            "Address": "  Beaverdale Rd. ",
+            "#_of_Units": 0,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Bloorview Village- 2",
+            "Project_Status": "Pending",
+            "Location": "TORONTO",
+            "Address": "1100 Islington Ave.",
+            "#_of_Units": 100,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Parkview Trail",
+            "Project_Status": "Pending",
+            "Location": "MISSISSAUGA",
+            "Address": "1820-1850 Burnhamthorpe Rd., E.",
+            "#_of_Units": 104,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

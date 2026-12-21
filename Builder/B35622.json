@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B35622",
+            "Account_Number": "B35622",
             "Umbrella": "Shane Baghai Homes",
-            "Umbrella ID": "1454",
-            "VB_NAME": "Shane B Inc.",
+            "Umbrella_ID": "1454",
+            "VB_Name": "Shane B Inc.",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2005-04-27",
+            "HCRA_INITIALLICENSEDATE": "2005-04-27 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-23 18:43:46.000 +0000",
-            "Expiry Date": "2024-06-10",
+            "HCRA_LICENSERENEWEDON": "2026-04-13T19:40:13.000Z",
+            "Expiry_Date": "2027-06-10 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "25 Park Lane Circle",
             "TELEPHONE": "416-449-5994",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.shanebaghai.ca",
             "EMAIL": "marvin@shanebaghai.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 34,
-            "SUMM_TOTAL": 34,
+            "SUMM_CONDO": 35,
+            "SUMM_TOTAL": 35,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -180,55 +180,56 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Leaside Manor",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Leaside Manor",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 3 Southvale Dr. ",
-            "# of Units": 38,
-            "# of Terminations": null,
+            "Address": "3 Southvale Dr.",
+            "#_of_Units": 38,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-02-24"
+            "Last_Status_Update": "2021-02-24 00:00:00"
         },
         {
-            "Condo Project Name": "St. Gabriel Manor",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "St. Gabriel Manor",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "676 Sheppard Ave. E.",
-            "# of Units": 96,
-            "# of Terminations": null,
+            "#_of_Units": 96,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2011-10-14"
+            "Last_Status_Update": "2011-10-14 00:00:00"
         },
         {
-            "Condo Project Name": "St.Gabriel - Tower A",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "St.Gabriel - Tower A",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "650 Sheppard Ave. E.",
-            "# of Units": 169,
-            "# of Terminations": null,
+            "#_of_Units": 169,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2009-05-28"
+            "Last_Status_Update": "2009-05-28 00:00:00"
         },
         {
-            "Condo Project Name": "St. Gabriel - Towers B & C",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "St. Gabriel - Towers B & C",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "660 & 662 Sheppard Ave. E.",
-            "# of Units": 253,
-            "# of Terminations": null,
+            "#_of_Units": 253,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2009-01-29"
+            "Last_Status_Update": "2009-01-29 00:00:00"
         },
         {
-            "Condo Project Name": "St. Gabriel - Townhouses",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "St. Gabriel - Townhouses",
+            "Project_Status": "Completed",
             "Location": "NORTH YORK",
             "Address": "23/25/27 Elkhorn Dr.",
-            "# of Units": 23,
-            "# of Terminations": null,
+            "#_of_Units": 23,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2008-04-30"
+            "Last_Status_Update": "2008-04-30 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

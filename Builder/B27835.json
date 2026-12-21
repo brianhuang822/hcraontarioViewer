@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B27835",
+            "Account_Number": "B27835",
             "Umbrella": "Greenbriar Partnership",
-            "Umbrella ID": "10947",
-            "VB_NAME": "Cable Bridge Enterprises Limited",
+            "Umbrella_ID": "10947",
+            "VB_Name": "Cable Bridge Enterprises Limited",
             "OPERATINGNAME": null,
             "CITY": "Alliston",
-            "HCRA_INITIALLICENSEDATE": "1998-11-19",
+            "HCRA_INITIALLICENSEDATE": "1998-11-19 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-10-10 21:06:04.000 +0000",
-            "Expiry Date": "2024-11-20",
+            "HCRA_LICENSERENEWEDON": "2026-09-24T11:01:28.000Z",
+            "Expiry_Date": "2027-11-20 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "6015 Highway 89",
             "TELEPHONE": "705-434-5285",
@@ -18,13 +18,13 @@
             "WEBSITEURL": "www.briarhill.on.ca",
             "EMAIL": "bbates@nottawasagaresort.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 29,
-            "SUMM_TOTAL": 29,
-            "SUMM_CC": 0,
+            "SUMM_CONDO": 224,
+            "SUMM_TOTAL": 224,
+            "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -138,25 +138,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "BRIARHILL",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "BRIARHILL",
+            "Project_Status": "Completed",
             "Location": "ALLISTON",
             "Address": "2 Briar Hill Heights",
-            "# of Units": 32,
-            "# of Terminations": null,
+            "#_of_Units": 32,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2012-10-24"
+            "Last_Status_Update": "2012-10-24 00:00:00"
         },
         {
-            "Condo Project Name": "RENAISSANCE I",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "RENAISSANCE I",
+            "Project_Status": "Completed",
             "Location": "ALLISTON",
-            "Address": " 78 Sunset Blvd. ",
-            "# of Units": 32,
-            "# of Terminations": null,
+            "Address": "78 Sunset Blvd.",
+            "#_of_Units": 32,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2006-12-20"
+            "Last_Status_Update": "2006-12-20 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

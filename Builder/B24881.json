@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B24881",
+            "Account_Number": "B24881",
             "Umbrella": "Dawn Victoria Homes",
-            "Umbrella ID": "3310",
-            "VB_NAME": "Dawn Victoria Homes (Brantford) Limited",
+            "Umbrella_ID": "3310",
+            "VB_Name": "Dawn Victoria Homes (Brantford) Limited",
             "OPERATINGNAME": "Dawn Victoria Homes",
             "CITY": "Burlington",
-            "HCRA_INITIALLICENSEDATE": "1995-06-29",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-26 16:52:31.000 +0000",
-            "Expiry Date": "2024-06-30",
+            "HCRA_INITIALLICENSEDATE": "1995-06-29 00:00:00",
+            "LICENCE_STATUS": "Licensed with Conditions",
+            "HCRA_LICENSERENEWEDON": "2026-11-09T14:27:45.000Z",
+            "Expiry_Date": "2027-06-30 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1550 Yorkton Court",
             "TELEPHONE": "905-637-1777",
             "FAX": "905-637-1790",
-            "WEBSITEURL": "www.dawnvictoria.com",
+            "WEBSITEURL": "https://www.dawnvictoriahomes.com",
             "EMAIL": "don@dawnvictoriahomes.com",
-            "ACCOUNTNUMBER": "B24881",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 29,
-            "SUMM_CONDO": 122,
-            "SUMM_TOTAL": 151,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": 0,
+            "SUMM_CONDO": 211,
+            "SUMM_TOTAL": 211,
             "SUMM_CC": 5,
-            "SUMM_MINOR": 1,
-            "SUMM_MINOR_AMT": 2237.85,
+            "SUMM_MINOR": 2,
+            "SUMM_MINOR_AMT": 5087.85,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 2237.85
+            "SUMM_TOTAL_CLAIMS": 5087.85
         }
     ],
     "builderPDOs": [
@@ -115,75 +115,81 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Harbour West",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Brantwood Village",
+            "Project_Status": "Completed",
+            "Location": "BRANTFORD",
+            "Address": "677 Park Road North",
+            "#_of_Units": 86,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2024-08-27 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Locke Street Towns",
+            "Project_Status": "Completed",
+            "Location": "HAMILTON",
+            "Address": "Poulette St / Blanshard St",
+            "#_of_Units": 27,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2023-03-28 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Harbour West",
+            "Project_Status": "Completed",
             "Location": "HAMILTON",
             "Address": "290 Barton St. W.",
-            "# of Units": 34,
-            "# of Terminations": null,
+            "#_of_Units": 34,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-12-27"
+            "Last_Status_Update": "2017-12-27 00:00:00"
         },
         {
-            "Condo Project Name": "West Village",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "West Village",
+            "Project_Status": "Completed",
             "Location": "BURLINGTON",
             "Address": "70 Plains W.",
-            "# of Units": 43,
-            "# of Terminations": null,
+            "#_of_Units": 43,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-06-17"
+            "Last_Status_Update": "2016-06-17 00:00:00"
         },
         {
-            "Condo Project Name": "THE NORTH MORRISON HOUSE",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "THE NORTH MORRISON HOUSE",
+            "Project_Status": "Completed",
             "Location": "OAKVILLE",
             "Address": "390 Upper Middle Rd.",
-            "# of Units": 15,
-            "# of Terminations": null,
+            "#_of_Units": 15,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2006-07-14"
+            "Last_Status_Update": "2006-07-14 00:00:00"
         },
         {
-            "Condo Project Name": "SCENIC WOODS",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "SCENIC WOODS",
+            "Project_Status": "Completed",
             "Location": "BRANTFORD",
             "Address": "34 Hardy Road",
-            "# of Units": 16,
-            "# of Terminations": null,
+            "#_of_Units": 16,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1995-01-04"
+            "Last_Status_Update": "1995-01-04 00:00:00"
         },
         {
-            "Condo Project Name": "Brantwood Village",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Brantwood Village",
+            "Project_Status": "In Progress",
             "Location": "BRANTFORD",
-            "Address": " 677 Park Rd. N. ",
-            "# of Units": 40,
-            "# of Terminations": null,
+            "Address": "677 Park Rd. N.",
+            "#_of_Units": 0,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
-        },
-        {
-            "Condo Project Name": "Locke Street Towns",
-            "Project Status": "In Progress",
-            "Location": "HAMILTON",
-            "Address": " 85 Poulette St. ",
-            "# of Units": 27,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
-        },
-        {
-            "Condo Project Name": "Brantwood Village",
-            "Project Status": "In Progress",
-            "Location": "BRANTFORD",
-            "Address": " 1-677 Powerline Rd. ",
-            "# of Units": 46,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [
+        {
+            "HCRA_DESCRIPTION": "Karen Galloway must, at the Licensee’s expense, successfully complete, to the satisfaction of the Registrar, the Customer Service and Tarion Requirement course approved by the Registrar by January 19, 2027",
+            "HCRA_EFFECTIVEDATE": "2026-11-06T05:00:00.000Z"
+        }
+    ],
+    "builderNOPs": []
 }

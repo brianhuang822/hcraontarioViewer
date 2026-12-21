@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B31070",
+            "Account_Number": "B31070",
             "Umbrella": "Edgewood Homes",
-            "Umbrella ID": "12553147",
-            "VB_NAME": "1431531 Ontario Ltd.",
+            "Umbrella_ID": "12553147",
+            "VB_Name": "1431531 Ontario Ltd.",
             "OPERATINGNAME": "Edge Wood Homes",
             "CITY": "Huntsville",
-            "HCRA_INITIALLICENSEDATE": "2000-10-12",
+            "HCRA_INITIALLICENSEDATE": "2000-10-12 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-07 20:41:18.000 +0000",
-            "Expiry Date": "2024-10-13",
+            "HCRA_LICENSERENEWEDON": "2026-09-04T19:59:19.000Z",
+            "Expiry_Date": "2027-10-13 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "P.O. Box 5199",
             "TELEPHONE": "705-706-0257",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "edgewood@muskoka.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 20,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 20,
+            "SUMM_FREEHOLD": 21,
+            "SUMM_CONDO": 55,
+            "SUMM_TOTAL": 76,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -77,15 +77,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Maple Ridge",
-            "Project Status": null,
+            "Condo_Project_Name": "Maple Ridge",
+            "Project_Status": "Pending",
             "Location": "MUSKOKA LAKES",
             "Address": "35 Kitchen Rd.",
-            "# of Units": 18,
-            "# of Terminations": null,
+            "#_of_Units": 18,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

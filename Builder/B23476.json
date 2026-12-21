@@ -1,30 +1,30 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B23476",
+            "Account_Number": "B23476",
             "Umbrella": "Forever Homes",
-            "Umbrella ID": "12484618",
-            "VB_NAME": "Forever Homes Inc.",
+            "Umbrella_ID": "12484618",
+            "VB_Name": "Forever Homes Inc.",
             "OPERATINGNAME": null,
             "CITY": "London",
-            "HCRA_INITIALLICENSEDATE": "1993-12-15",
+            "HCRA_INITIALLICENSEDATE": "1993-12-15 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-10-17 20:06:04.000 +0000",
-            "Expiry Date": "2024-12-16",
+            "HCRA_LICENSERENEWEDON": "2026-11-16T14:33:17.000Z",
+            "Expiry_Date": "2027-12-16 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1956 Mallard Road",
             "TELEPHONE": "519-686-3075",
             "FAX": "519-686-6249",
             "WEBSITEURL": "www.foreverhomes.ca",
             "EMAIL": "info@foreverhomes.ca",
-            "ACCOUNTNUMBER": "B23476",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 261,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": 214,
             "SUMM_CONDO": 21,
-            "SUMM_TOTAL": 282,
-            "SUMM_CC": 3,
+            "SUMM_TOTAL": 235,
+            "SUMM_CC": 2,
             "SUMM_MINOR": 1,
             "SUMM_MINOR_AMT": 49757.42,
             "SUMM_MAJOR": 0,
@@ -218,15 +218,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "1870 Aldersbrook",
-            "Project Status": null,
+            "Condo_Project_Name": "1870 Aldersbrook",
+            "Project_Status": "Pending",
             "Location": "LONDON",
             "Address": " 1870 Aldersbrook Gate ",
-            "# of Units": 27,
-            "# of Terminations": null,
+            "#_of_Units": 27,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

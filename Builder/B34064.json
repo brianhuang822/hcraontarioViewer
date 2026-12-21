@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B34064",
+            "Account_Number": "B34064",
             "Umbrella": "SBH-WBE",
-            "Umbrella ID": "12551581",
-            "VB_NAME": "Sandbank Homes Inc.",
+            "Umbrella_ID": "12551581",
+            "VB_Name": "Sandbank Homes Inc.",
             "OPERATINGNAME": null,
             "CITY": "Wellington",
-            "HCRA_INITIALLICENSEDATE": "2003-12-24",
+            "HCRA_INITIALLICENSEDATE": "2003-12-24 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2024-01-01 00:17:44.000 +0000",
-            "Expiry Date": "2024-12-25",
+            "HCRA_LICENSERENEWEDON": "2026-04-08T13:39:20.000Z",
+            "Expiry_Date": "2026-12-25 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "14 Empire Boulevard",
             "TELEPHONE": "613-471-0302",
@@ -18,18 +18,18 @@
             "WEBSITEURL": " ",
             "EMAIL": "grahams@sandbankhomes.com",
             "ACCOUNTNUMBER": "B34064",
-            "Total Outstanding Amount": 378194.56,
-            "TAB": 250381.12,
-            "BREACH": 127813.44,
-            "SUMM_FREEHOLD": 243,
+            "Total_Outstanding_Amount": 342008.88,
+            "TAB": 267419.85,
+            "BREACH": 74589.03,
+            "SUMM_FREEHOLD": 205,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 243,
+            "SUMM_TOTAL": 205,
             "SUMM_CC": 12,
-            "SUMM_MINOR": 6,
-            "SUMM_MINOR_AMT": 115419.23,
+            "SUMM_MINOR": 8,
+            "SUMM_MINOR_AMT": 148529.23,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 115419.23
+            "SUMM_TOTAL_CLAIMS": 148529.23
         }
     ],
     "builderPDOs": [
@@ -105,15 +105,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Lyfe Townhomes",
-            "Project Status": null,
+            "Condo_Project_Name": "Lyfe Townhomes",
+            "Project_Status": "Pending",
             "Location": "PICTON",
             "Address": "39 Downes Ave",
-            "# of Units": 16,
-            "# of Terminations": null,
+            "#_of_Units": 16,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

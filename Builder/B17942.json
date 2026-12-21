@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B17942",
+            "Account_Number": "B17942",
             "Umbrella": "Spallacci Group",
-            "Umbrella ID": "3483",
-            "VB_NAME": "Spallacci & Sons Limited",
+            "Umbrella_ID": "3483",
+            "VB_Name": "Spallacci & Sons Limited",
             "OPERATINGNAME": null,
             "CITY": "Hamilton",
-            "HCRA_INITIALLICENSEDATE": "1989-05-08",
+            "HCRA_INITIALLICENSEDATE": "1989-05-08 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-17 21:10:30.000 +0000",
-            "Expiry Date": "2024-05-09",
+            "HCRA_LICENSERENEWEDON": "2026-06-09T13:57:58.000Z",
+            "Expiry_Date": "2027-05-09 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1 James Street South",
             "TELEPHONE": "905-389-6421",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.spallaccigroup.com",
             "EMAIL": "info@spallaccigroup.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 125,
+            "SUMM_FREEHOLD": 147,
             "SUMM_CONDO": 79,
-            "SUMM_TOTAL": 204,
+            "SUMM_TOTAL": 226,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -129,25 +129,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Simona Place",
-            "Project Status": null,
-            "Location": "HAMILTON",
-            "Address": "280 - 344 Rymal Rd. W.",
-            "# of Units": 31,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "101 Locke",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "101 Locke",
+            "Project_Status": "Completed",
             "Location": "HAMILTON",
             "Address": "101 Locke St. S.",
-            "# of Units": 80,
-            "# of Terminations": null,
+            "#_of_Units": 80,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-07-26"
+            "Last_Status_Update": "2019-07-26 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Simona Place",
+            "Project_Status": "Pending",
+            "Location": "HAMILTON",
+            "Address": "280 - 344 Rymal Rd. W.",
+            "#_of_Units": 31,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

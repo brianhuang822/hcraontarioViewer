@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B21317",
+            "Account_Number": "B21317",
             "Umbrella": "Freure Homes",
-            "Umbrella ID": "1481",
-            "VB_NAME": "Freure Nantucket Village Limited",
+            "Umbrella_ID": "1481",
+            "VB_Name": "Freure Nantucket Village Limited",
             "OPERATINGNAME": null,
             "CITY": "Kitchener",
-            "HCRA_INITIALLICENSEDATE": "1991-10-19",
+            "HCRA_INITIALLICENSEDATE": "1991-10-19 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-05 14:55:49.000 +0000",
-            "Expiry Date": "2024-08-01",
+            "HCRA_LICENSERENEWEDON": "2026-06-03T12:22:24.000Z",
+            "Expiry_Date": "2027-08-01 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "501 Krug Street",
             "TELEPHONE": "519-578-7771",
             "FAX": "519-578-1981",
             "WEBSITEURL": "www.freure.com",
             "EMAIL": "dfreure@freure.com",
-            "ACCOUNTNUMBER": "B21317",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 280,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": 218,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 280,
+            "SUMM_TOTAL": 218,
             "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -240,15 +240,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Woodcrest",
-            "Project Status": null,
+            "Condo_Project_Name": "Woodcrest",
+            "Project_Status": "Pending",
             "Location": "KITCHENER",
             "Address": " 15 Tartan Ave. ",
-            "# of Units": 93,
-            "# of Terminations": null,
+            "#_of_Units": 93,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

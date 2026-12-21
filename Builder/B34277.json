@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B34277",
+            "Account_Number": "B34277",
             "Umbrella": "Sheldon Creek Developments",
-            "Umbrella ID": "12253545",
-            "VB_NAME": "Sheldon Creek Developments Inc.",
+            "Umbrella_ID": "12253545",
+            "VB_Name": "Sheldon Creek Developments Inc.",
             "OPERATINGNAME": null,
             "CITY": "Orangeville",
-            "HCRA_INITIALLICENSEDATE": "2004-10-13",
+            "HCRA_INITIALLICENSEDATE": "2004-10-13 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-11 16:52:24.000 +0000",
-            "Expiry Date": "2024-10-14",
+            "HCRA_LICENSERENEWEDON": "2026-08-24T20:57:39.000Z",
+            "Expiry_Date": "2027-10-14 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "75 First Street",
             "TELEPHONE": "519-942-3100",
@@ -18,13 +18,13 @@
             "WEBSITEURL": "www.sheldoncreek.com",
             "EMAIL": "accounting@sheldoncreek.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 7,
-            "SUMM_CONDO": 18,
-            "SUMM_TOTAL": 25,
-            "SUMM_CC": 0,
+            "SUMM_FREEHOLD": 10,
+            "SUMM_CONDO": 70,
+            "SUMM_TOTAL": 80,
+            "SUMM_CC": 2,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -143,35 +143,56 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Six90 Towns",
-            "Project Status": null,
-            "Location": "ORANGEVILLE",
-            "Address": " 690 Broadway ",
-            "# of Units": 33,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "TBD",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "TBD",
+            "Project_Status": "Completed",
             "Location": "DURHAM",
             "Address": " 301 Park Street West ",
-            "# of Units": 12,
-            "# of Terminations": null,
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2008-05-13"
+            "Last_Status_Update": "2008-05-13 00:00:00"
         },
         {
-            "Condo Project Name": "Parkview Village",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Parkview Village",
+            "Project_Status": "Completed",
             "Location": "DURHAM",
             "Address": " 302 Park St. W. ",
-            "# of Units": 8,
-            "# of Terminations": null,
+            "#_of_Units": 8,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2006-08-25"
+            "Last_Status_Update": "2006-08-25 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Diamondview Singles",
+            "Project_Status": "Pending",
+            "Location": "CARP",
+            "Address": "1500 Thomas Argue Road",
+            "#_of_Units": 107,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Arbours Grand",
+            "Project_Status": "In Progress",
+            "Location": "GRAND VALLEY",
+            "Address": "40 - 60 Emma Street S",
+            "#_of_Units": 18,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Six90 Towns",
+            "Project_Status": "Pending",
+            "Location": "ORANGEVILLE",
+            "Address": "690 Broadway",
+            "#_of_Units": 33,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

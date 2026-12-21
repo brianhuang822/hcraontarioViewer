@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B20770",
+            "Account_Number": "B20770",
             "Umbrella": "DiCarlo Custom Homes",
-            "Umbrella ID": "12458071",
-            "VB_NAME": "DiCarlo Custom Homes Ltd.",
+            "Umbrella_ID": "12458071",
+            "VB_Name": "DiCarlo Custom Homes Ltd.",
             "OPERATINGNAME": null,
             "CITY": "Stoney Creek",
-            "HCRA_INITIALLICENSEDATE": "1991-04-05",
+            "HCRA_INITIALLICENSEDATE": "1991-04-05 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-14 15:10:15.000 +0000",
-            "Expiry Date": "2024-04-06",
+            "HCRA_LICENSERENEWEDON": "2026-05-06T19:30:53.000Z",
+            "Expiry_Date": "2027-04-06 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "10 Fernview Court",
             "TELEPHONE": "905-681-0589",
             "FAX": "905-635-6715",
             "WEBSITEURL": "www.dicarlohomes.com",
-            "EMAIL": "john@dicarlohomes.com",
+            "EMAIL": "info@dicarlohomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 20,
+            "SUMM_FREEHOLD": 2,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 20,
+            "SUMM_TOTAL": 2,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -162,35 +162,36 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Aldershot Towne Manors",
-            "Project Status": null,
-            "Location": "BURLINGTON",
-            "Address": "315 Plains Rd. East",
-            "# of Units": 17,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "The Vintage Collection Bungalows",
-            "Project Status": null,
-            "Location": "SMITHVILLE",
-            "Address": "225 West St.",
-            "# of Units": 20,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "TANSLEY PLACE",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "TANSLEY PLACE",
+            "Project_Status": "Completed",
             "Location": "BURLINGTON",
             "Address": "2252 Walker'S Line",
-            "# of Units": 12,
-            "# of Terminations": null,
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1994-09-02"
+            "Last_Status_Update": "1994-09-02 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Aldershot Towne Manors",
+            "Project_Status": "Pending",
+            "Location": "BURLINGTON",
+            "Address": "315 Plains Rd. East",
+            "#_of_Units": 17,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "The Vintage Collection Bungalows",
+            "Project_Status": "Pending",
+            "Location": "SMITHVILLE",
+            "Address": "225 West St.",
+            "#_of_Units": 20,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B25059",
-            "Umbrella": "DeHaan Homes",
-            "Umbrella ID": "12552901",
-            "VB_NAME": "DeHaan Homes Inc.",
+            "Account_Number": "B25059",
+            "Umbrella": null,
+            "Umbrella_ID": null,
+            "VB_Name": "DeHaan Homes Inc.",
             "OPERATINGNAME": null,
             "CITY": "Ridgeville",
-            "HCRA_INITIALLICENSEDATE": "1995-08-21",
+            "HCRA_INITIALLICENSEDATE": "1995-08-21 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-08-01 21:45:14.000 +0000",
-            "Expiry Date": "2024-08-22",
+            "HCRA_LICENSERENEWEDON": "2026-06-29T14:18:10.000Z",
+            "Expiry_Date": "2027-08-22 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "P.O. Box 142",
             "TELEPHONE": "905-892-6518",
             "FAX": "905-892-8809",
             "WEBSITEURL": "www.dehaanhomes.ca",
             "EMAIL": "arie.dehaan@dehaanhomes.ca",
-            "ACCOUNTNUMBER": "B25059",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 131,
-            "SUMM_CONDO": 24,
-            "SUMM_TOTAL": 155,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": 125,
+            "SUMM_CONDO": 29,
+            "SUMM_TOTAL": 154,
             "SUMM_CC": 1,
-            "SUMM_MINOR": 2,
-            "SUMM_MINOR_AMT": 156380.27,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 155071.3,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 156380.27
+            "SUMM_TOTAL_CLAIMS": 155071.3
         }
     ],
     "builderPDOs": [
@@ -91,65 +91,76 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Early Dawn Estates",
-            "Project Status": null,
-            "Location": "LINCOLN",
-            "Address": "3545 Campden Rd.",
-            "# of Units": 14,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Canboro Place",
-            "Project Status": null,
-            "Location": "FONTHILL",
-            "Address": " 190 Canboro Road ",
-            "# of Units": 14,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Lakeland Landing",
-            "Project Status": null,
-            "Location": "GRIMSBY",
-            "Address": "61 Lake St.",
-            "# of Units": 10,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Crossings on the Twenty",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Crossings on the Twenty",
+            "Project_Status": "Completed",
             "Location": "SMITHVILLE",
-            "Address": " 6288 Townline Rd. ",
-            "# of Units": 24,
-            "# of Terminations": null,
+            "Address": "6288 Townline Rd.",
+            "#_of_Units": 24,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-11-29"
+            "Last_Status_Update": "2022-11-29 00:00:00"
         },
         {
-            "Condo Project Name": "MAPLE CREEK LANDING",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "MAPLE CREEK LANDING",
+            "Project_Status": "Completed",
             "Location": "DUNNVILLE",
             "Address": " 1041 Pine St ",
-            "# of Units": 16,
-            "# of Terminations": null,
+            "#_of_Units": 16,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2007-10-12"
+            "Last_Status_Update": "2007-10-12 00:00:00"
         },
         {
-            "Condo Project Name": "MAPLE CREEK LANDING",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "MAPLE CREEK LANDING",
+            "Project_Status": "Completed",
             "Location": "DUNNVILLE",
             "Address": " 1041 Pine St. ",
-            "# of Units": 17,
-            "# of Terminations": null,
+            "#_of_Units": 17,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2006-08-14"
+            "Last_Status_Update": "2006-08-14 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Lakeland Landing",
+            "Project_Status": "Pending",
+            "Location": "GRIMSBY",
+            "Address": "61 Lake St.",
+            "#_of_Units": 10,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Canboro Place",
+            "Project_Status": "Pending",
+            "Location": "FONTHILL",
+            "Address": " 190 Canboro Road ",
+            "#_of_Units": 14,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Early Dawn Estates",
+            "Project_Status": "Pending",
+            "Location": "LINCOLN",
+            "Address": "3545 Campden Rd.",
+            "#_of_Units": 14,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Crossings on the Twenty North",
+            "Project_Status": "Pending",
+            "Location": "WEST LINCOLN",
+            "Address": "St. Catharines St, Smithville",
+            "#_of_Units": 10,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

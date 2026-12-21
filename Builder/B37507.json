@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B37507",
+            "Account_Number": "B37507",
             "Umbrella": "Cosmopolitan Homes",
-            "Umbrella ID": "11760268",
-            "VB_NAME": "Cosmopolitan Custom Homes Inc.",
+            "Umbrella_ID": "11760268",
+            "VB_Name": "Cosmopolitan Custom Homes Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2007-04-09",
+            "HCRA_INITIALLICENSEDATE": "2007-04-09 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-10-24 06:07:42.000 +0000",
-            "Expiry Date": "2024-04-10",
+            "HCRA_LICENSERENEWEDON": "2026-05-31T14:07:29.000Z",
+            "Expiry_Date": "2027-04-10 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "290 Lawrence Avenue West",
             "TELEPHONE": "416-398-3600",
             "FAX": "905-762-0134",
             "WEBSITEURL": "www.cosmopolitanhomes.ca",
             "EMAIL": "hsmith@cosmopolitanhomes.ca",
-            "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
-            "TAB": null,
-            "BREACH": null,
+            "ACCOUNTNUMBER": "B37507",
+            "Total_Outstanding_Amount": 187062.92,
+            "TAB": 0,
+            "BREACH": 187062.92,
             "SUMM_FREEHOLD": 6,
             "SUMM_CONDO": 0,
             "SUMM_TOTAL": 6,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_CC": 1,
+            "SUMM_MINOR": 3,
+            "SUMM_MINOR_AMT": 375650.37,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 375650.37
         }
     ],
     "builderPDOs": [
@@ -124,5 +124,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

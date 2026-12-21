@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B36584",
+            "Account_Number": "B36584",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "2096924 Ontario Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "2096924 Ontario Inc.",
             "OPERATINGNAME": "Ritz Homes",
             "CITY": "Kitchener",
-            "HCRA_INITIALLICENSEDATE": "2006-05-09",
+            "HCRA_INITIALLICENSEDATE": "2006-05-09 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-14 17:57:01.000 +0000",
-            "Expiry Date": "2024-05-10",
+            "HCRA_LICENSERENEWEDON": "2026-06-22T23:53:51.000Z",
+            "Expiry_Date": "2027-05-10 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
-            "ADDRESS": "379 Queen Street South",
+            "ADDRESS": "230 The Boardwalk",
             "TELEPHONE": "519-465-6705",
             "FAX": "519-748-2217",
             "WEBSITEURL": "ritzhomes.ca",
             "EMAIL": "paul@ritzhomes.ca",
-            "ACCOUNTNUMBER": "B36584",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 126,
-            "SUMM_CONDO": 8,
-            "SUMM_TOTAL": 134,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": 155,
+            "SUMM_CONDO": 13,
+            "SUMM_TOTAL": 168,
             "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -72,25 +72,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Southpoint Developments",
-            "Project Status": null,
+            "Condo_Project_Name": "Southpoint Developments",
+            "Project_Status": "Pending",
             "Location": "CAMBRIDGE",
             "Address": "   ",
-            "# of Units": 19,
-            "# of Terminations": null,
+            "#_of_Units": 19,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Southpoint Developments",
-            "Project Status": null,
-            "Location": "CAMBRIDGE",
-            "Address": "   ",
-            "# of Units": 12,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

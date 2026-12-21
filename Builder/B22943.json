@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B22943",
+            "Account_Number": "B22943",
             "Umbrella": "Marshall Homes",
-            "Umbrella ID": "11919345",
-            "VB_NAME": "Marshall Homes Corporation",
+            "Umbrella_ID": "11919345",
+            "VB_Name": "Marshall Homes Corporation",
             "OPERATINGNAME": null,
             "CITY": "Pickering",
-            "HCRA_INITIALLICENSEDATE": "1993-03-30",
+            "HCRA_INITIALLICENSEDATE": "1993-03-30 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-17 16:01:25.000 +0000",
-            "Expiry Date": "2024-03-31",
+            "HCRA_LICENSERENEWEDON": "2026-02-05T14:49:49.000Z",
+            "Expiry_Date": "2027-03-31 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1295 Wharf Street",
             "TELEPHONE": "905-420-1500",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.marshallhomes.ca",
             "EMAIL": "sue@marshallhomes.ca",
             "ACCOUNTNUMBER": "B22943",
-            "Total Outstanding Amount": 0,
+            "Total_Outstanding_Amount": 0,
             "TAB": 0,
             "BREACH": 0,
-            "SUMM_FREEHOLD": 188,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 188,
-            "SUMM_CC": 1,
-            "SUMM_MINOR": 2,
-            "SUMM_MINOR_AMT": 14100,
+            "SUMM_FREEHOLD": 147,
+            "SUMM_CONDO": 136,
+            "SUMM_TOTAL": 283,
+            "SUMM_CC": 5,
+            "SUMM_MINOR": 5,
+            "SUMM_MINOR_AMT": 53046.36,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 14100
+            "SUMM_TOTAL_CLAIMS": 53046.36
         }
     ],
     "builderPDOs": [
@@ -132,25 +132,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "NEXT",
-            "Project Status": null,
-            "Location": "PICKERING",
-            "Address": " 390-422 Finch Ave. ",
-            "# of Units": 42,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Riverside Enclaves",
-            "Project Status": null,
+            "Condo_Project_Name": "Riverside Enclaves",
+            "Project_Status": "Pending",
             "Location": "AJAX",
             "Address": "Rossland Rd.",
-            "# of Units": 48,
-            "# of Terminations": null,
+            "#_of_Units": 48,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "NEXT",
+            "Project_Status": "Pending",
+            "Location": "PICKERING",
+            "Address": " 390-422 Finch Ave. ",
+            "#_of_Units": 42,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

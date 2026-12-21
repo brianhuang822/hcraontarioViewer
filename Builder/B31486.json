@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B31486",
+            "Account_Number": "B31486",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Bird Construction Company Limited",
+            "Umbrella_ID": null,
+            "VB_Name": "Bird Construction Company Limited",
             "OPERATINGNAME": null,
             "CITY": "Mississauga",
-            "HCRA_INITIALLICENSEDATE": "2001-05-10",
+            "HCRA_INITIALLICENSEDATE": "2001-05-10 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-12 12:52:27.000 +0000",
-            "Expiry Date": "2024-05-11",
+            "HCRA_LICENSERENEWEDON": "2026-10-22T21:00:24.000Z",
+            "Expiry_Date": "2027-05-11 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "5700 Explorer Drive",
             "TELEPHONE": "905-602-4122",
@@ -18,13 +18,13 @@
             "WEBSITEURL": "www.bird.ca",
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
+            "SUMM_CONDO": 1487,
+            "SUMM_TOTAL": 1487,
+            "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -99,5 +99,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,30 +1,30 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B21812",
+            "Account_Number": "B21812",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Crosspoint Estates Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Crosspoint Estates Inc.",
             "OPERATINGNAME": null,
             "CITY": "Mississauga",
-            "HCRA_INITIALLICENSEDATE": "1992-03-05",
+            "HCRA_INITIALLICENSEDATE": "1992-03-05 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2024-01-11 15:44:07.000 +0000",
-            "Expiry Date": "2025-03-06",
+            "HCRA_LICENSERENEWEDON": "2026-01-27T21:58:43.000Z",
+            "Expiry_Date": "2027-03-06 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "4890 Tomken Road",
             "TELEPHONE": "905-206-1001",
             "FAX": "905-206-0228",
             "WEBSITEURL": "www.dezenhomes.ca",
             "EMAIL": "rosemary@dezenrealty.com",
-            "ACCOUNTNUMBER": "B21812",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 16,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": 1,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 16,
-            "SUMM_CC": 1,
+            "SUMM_TOTAL": 1,
+            "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -79,25 +79,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "ROYAL QUEEN",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "ROYAL QUEEN",
+            "Project_Status": "Completed",
             "Location": "ETOBICOKE",
             "Address": "694,696,698,700 The Queensway",
-            "# of Units": 8,
-            "# of Terminations": null,
+            "#_of_Units": 8,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1999-09-21"
+            "Last_Status_Update": "1999-09-21 00:00:00"
         },
         {
-            "Condo Project Name": "BRISTOL & MCLAUGHLIN",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "BRISTOL & MCLAUGHLIN",
+            "Project_Status": "Completed",
             "Location": "MISSISSAUGA",
             "Address": "550 Steddick Court",
-            "# of Units": 64,
-            "# of Terminations": null,
+            "#_of_Units": 64,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1995-01-25"
+            "Last_Status_Update": "1995-01-25 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

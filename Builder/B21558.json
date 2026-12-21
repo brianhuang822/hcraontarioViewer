@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B21558",
+            "Account_Number": "B21558",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Goodman Homes Limited",
+            "Umbrella_ID": null,
+            "VB_Name": "Goodman Homes Limited",
             "OPERATINGNAME": null,
             "CITY": "Woodstock",
-            "HCRA_INITIALLICENSEDATE": "1991-11-04",
+            "HCRA_INITIALLICENSEDATE": "1991-11-04 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-10-18 19:23:38.000 +0000",
-            "Expiry Date": "2024-11-05",
+            "HCRA_LICENSERENEWEDON": "2026-10-08T17:50:14.000Z",
+            "Expiry_Date": "2027-11-05 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "233 Tamarack Boulevard",
             "TELEPHONE": "519-537-2783",
             "FAX": "519-539-4638",
-            "WEBSITEURL": "www.goodmanhomesltd.net",
+            "WEBSITEURL": null,
             "EMAIL": "goodajhomes@hotmail.com",
-            "ACCOUNTNUMBER": "B21558",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 103,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 103,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": 73,
+            "SUMM_CONDO": 23,
+            "SUMM_TOTAL": 96,
             "SUMM_CC": 4,
             "SUMM_MINOR": 1,
             "SUMM_MINOR_AMT": 25250.92,
@@ -65,35 +65,36 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "CEDAR CREEK VILLAS",
-            "Project Status": "Completed",
-            "Location": "WOODSTOCK",
-            "Address": "  Ferguson Dr. ",
-            "# of Units": 9,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2004-05-18"
-        },
-        {
-            "Condo Project Name": "CEDAR CREEK VILLAS",
-            "Project Status": "Completed",
-            "Location": "WOODSTOCK",
-            "Address": "  Ferguson Dr. ",
-            "# of Units": 8,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2003-12-16"
-        },
-        {
-            "Condo Project Name": "CEDAR CREEK VILLAS",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "CEDAR CREEK VILLAS",
+            "Project_Status": "Completed",
             "Location": "WOODSTOCK",
             "Address": "Ferguson Dr.",
-            "# of Units": 4,
-            "# of Terminations": null,
+            "#_of_Units": 9,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2003-07-07"
+            "Last_Status_Update": "2004-05-18 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "CEDAR CREEK VILLAS",
+            "Project_Status": "Completed",
+            "Location": "WOODSTOCK",
+            "Address": "Ferguson Dr.",
+            "#_of_Units": 8,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2003-12-16 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "CEDAR CREEK VILLAS",
+            "Project_Status": "Completed",
+            "Location": "WOODSTOCK",
+            "Address": "Ferguson Dr.",
+            "#_of_Units": 4,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2003-07-07 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

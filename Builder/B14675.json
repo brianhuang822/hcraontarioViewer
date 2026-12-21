@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B14675",
+            "Account_Number": "B14675",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Harasym Homes Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Harasym Homes Inc.",
             "OPERATINGNAME": null,
             "CITY": "London",
-            "HCRA_INITIALLICENSEDATE": "1978-10-10",
+            "HCRA_INITIALLICENSEDATE": "1978-10-10 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-08 16:41:51.000 +0000",
-            "Expiry Date": "2024-10-11",
+            "HCRA_LICENSERENEWEDON": "2026-08-20T11:34:03.000Z",
+            "Expiry_Date": "2027-10-11 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "P.O. Box 28030",
             "TELEPHONE": "519-472-5400",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "harasymhomesinc.com",
             "EMAIL": "aleck@aleckharasymhomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 75,
+            "SUMM_FREEHOLD": 64,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 75,
+            "SUMM_TOTAL": 64,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -79,25 +79,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "North Lambeth",
-            "Project Status": null,
-            "Location": "LONDON",
-            "Address": "7222 Clayton Walk",
-            "# of Units": 8,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "WOODLAND HILL",
-            "Project Status": null,
+            "Condo_Project_Name": "WOODLAND HILL",
+            "Project_Status": "Pending",
             "Location": "LONDON",
             "Address": " 27 Northcrest Dr ",
-            "# of Units": 7,
-            "# of Terminations": null,
+            "#_of_Units": 7,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "North Lambeth",
+            "Project_Status": "Pending",
+            "Location": "LONDON",
+            "Address": "7222 Clayton Walk",
+            "#_of_Units": 8,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

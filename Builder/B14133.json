@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B14133",
-            "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "P.K. Custom Homes Inc.",
+            "Account_Number": "B14133",
+            "Umbrella": "P.K. Homes",
+            "Umbrella_ID": "500003509",
+            "VB_Name": "P.K. Homes Inc.",
             "OPERATINGNAME": null,
             "CITY": "Waterloo",
-            "HCRA_INITIALLICENSEDATE": "1988-01-22",
+            "HCRA_INITIALLICENSEDATE": "1988-01-22 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-12-13 14:43:59.000 +0000",
-            "Expiry Date": "2025-01-23",
+            "HCRA_LICENSERENEWEDON": "2026-02-27T21:27:02.000Z",
+            "Expiry_Date": "2027-01-23 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "P.O. Box 33070, Ira Needles Boulevard",
             "TELEPHONE": "519-998-9188",
             "FAX": null,
-            "WEBSITEURL": "www.pkcustomhomes.ca",
-            "EMAIL": "info@pkcustomhomes.ca",
+            "WEBSITEURL": "https://www.pkhomes.ca",
+            "EMAIL": "info@pkhomes.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 74,
-            "SUMM_CONDO": 14,
-            "SUMM_TOTAL": 88,
+            "SUMM_FREEHOLD": 78,
+            "SUMM_CONDO": 15,
+            "SUMM_TOTAL": 93,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -79,15 +79,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Mclaren Meadows",
-            "Project Status": null,
+            "Condo_Project_Name": "Mclaren Meadows",
+            "Project_Status": "Pending",
             "Location": "LISTOWEL",
             "Address": " 19 Mclaren Avenue North ",
-            "# of Units": 15,
-            "# of Terminations": null,
+            "#_of_Units": 15,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

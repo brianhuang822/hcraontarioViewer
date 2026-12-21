@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B31016",
+            "Account_Number": "B31016",
             "Umbrella": "Great West Developments",
-            "Umbrella ID": "1488",
-            "VB_NAME": "Southoak Estates Inc.",
-            "OPERATINGNAME": "Great West/Castle Rock",
+            "Umbrella_ID": "1488",
+            "VB_Name": "Southoak Estates Inc.",
+            "OPERATINGNAME": null,
             "CITY": "Markham",
-            "HCRA_INITIALLICENSEDATE": "2000-09-22",
+            "HCRA_INITIALLICENSEDATE": "2000-09-22 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-29 20:05:09.000 +0000",
-            "Expiry Date": "2024-05-02",
+            "HCRA_LICENSERENEWEDON": "2026-03-11T20:31:43.000Z",
+            "Expiry_Date": "2027-05-02 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "200 Cachet Woods Court",
             "TELEPHONE": "905-887-5859",
@@ -18,12 +18,12 @@
             "WEBSITEURL": null,
             "EMAIL": "gwdinc@bellnet.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 56,
+            "SUMM_FREEHOLD": 1,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 56,
+            "SUMM_TOTAL": 1,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -132,15 +132,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Golden Mills Phase 22",
-            "Project Status": null,
+            "Condo_Project_Name": "Golden Mills Phase 22",
+            "Project_Status": "Pending",
             "Location": "MARKHAM",
             "Address": "Denison & Markham Rds.",
-            "# of Units": 58,
-            "# of Terminations": null,
+            "#_of_Units": 58,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

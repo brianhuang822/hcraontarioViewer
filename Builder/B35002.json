@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B35002",
+            "Account_Number": "B35002",
             "Umbrella": "Phoenix Homes",
-            "Umbrella ID": "12083224",
-            "VB_NAME": "DCR/Phoenix Development Corporation Limited",
+            "Umbrella_ID": "12083224",
+            "VB_Name": "DCR/Phoenix Development Corporation Limited",
             "OPERATINGNAME": null,
             "CITY": "Ottawa",
-            "HCRA_INITIALLICENSEDATE": "2004-10-25",
+            "HCRA_INITIALLICENSEDATE": "2004-10-25 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-12-13 20:04:23.000 +0000",
-            "Expiry Date": "2024-10-26",
+            "HCRA_LICENSERENEWEDON": "2026-08-31T13:41:55.000Z",
+            "Expiry_Date": "2027-10-26 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "18 Bentley Avenue",
             "TELEPHONE": "613-723-9227",
-            "FAX": "1-613-723-2235",
+            "FAX": "613-723-2235",
             "WEBSITEURL": " ",
             "EMAIL": "ahalpren@phoenixhomes.ca",
             "ACCOUNTNUMBER": "B35002",
-            "Total Outstanding Amount": 3947.07,
+            "Total_Outstanding_Amount": 0,
             "TAB": 0,
-            "BREACH": 3947.07,
-            "SUMM_FREEHOLD": 537,
+            "BREACH": 0,
+            "SUMM_FREEHOLD": 579,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 537,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 2,
-            "SUMM_MINOR_AMT": 10990,
+            "SUMM_TOTAL": 579,
+            "SUMM_CC": 8,
+            "SUMM_MINOR": 12,
+            "SUMM_MINOR_AMT": 169318.93,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 10990
+            "SUMM_TOTAL_CLAIMS": 169318.93
         }
     ],
     "builderPDOs": [
@@ -336,15 +336,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Town of Jack Pine",
-            "Project Status": null,
+            "Condo_Project_Name": "Town of Jack Pine",
+            "Project_Status": "Pending",
             "Location": "OTTAWA",
             "Address": "4016 Richmond Rd.",
-            "# of Units": 60,
-            "# of Terminations": null,
+            "#_of_Units": 60,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

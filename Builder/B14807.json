@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B14807",
+            "Account_Number": "B14807",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Walter Ostojic & Sons Limited",
+            "Umbrella_ID": null,
+            "VB_Name": "Walter Ostojic & Sons Limited",
             "OPERATINGNAME": null,
             "CITY": "St. Thomas",
-            "HCRA_INITIALLICENSEDATE": "1981-09-23",
+            "HCRA_INITIALLICENSEDATE": "1981-09-23 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-12-19 15:12:51.000 +0000",
-            "Expiry Date": "2024-11-24",
+            "HCRA_LICENSERENEWEDON": "2026-10-01T13:09:09.000Z",
+            "Expiry_Date": "2027-11-24 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "76 Progress Drive",
             "TELEPHONE": "519-633-9746",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "joeostojic@sympatico.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 7,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 7,
+            "SUMM_FREEHOLD": 13,
+            "SUMM_CONDO": 3,
+            "SUMM_TOTAL": 16,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -98,6 +98,18 @@
             "MEMBERLICENCESTATUS": null
         }
     ],
-    "builderCondoProjects": [],
-    "builderConditions": []
+    "builderCondoProjects": [
+        {
+            "Condo_Project_Name": "21 Park Ave",
+            "Project_Status": "Pending",
+            "Location": "ST. THOMAS",
+            "Address": "21 Park Avenue",
+            "#_of_Units": 6,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        }
+    ],
+    "builderConditions": [],
+    "builderNOPs": []
 }

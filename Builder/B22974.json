@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B22974",
+            "Account_Number": "B22974",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Deterco Builders Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Deterco Builders Inc.",
             "OPERATINGNAME": "Deterco Builders",
             "CITY": "Puslinch",
-            "HCRA_INITIALLICENSEDATE": "1993-07-06",
+            "HCRA_INITIALLICENSEDATE": "1993-07-06 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-07-04 19:14:02.000 +0000",
-            "Expiry Date": "2024-07-07",
+            "HCRA_LICENSERENEWEDON": "2026-08-21T15:06:15.000Z",
+            "Expiry_Date": "2027-07-07 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "4604 Sideroad 12 North",
             "TELEPHONE": "519-654-2505",
@@ -18,8 +18,8 @@
             "WEBSITEURL": " ",
             "EMAIL": null,
             "ACCOUNTNUMBER": "B22974",
-            "Total Outstanding Amount": 24271.8,
-            "TAB": 24271.8,
+            "Total_Outstanding_Amount": 0,
+            "TAB": 0,
             "BREACH": 0,
             "SUMM_FREEHOLD": 25,
             "SUMM_CONDO": 0,
@@ -27,9 +27,9 @@
             "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_MAJOR": 1,
+            "SUMM_MAJOR_AMT": 325009.68,
+            "SUMM_TOTAL_CLAIMS": 325009.68
         }
     ],
     "builderPDOs": [
@@ -71,5 +71,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

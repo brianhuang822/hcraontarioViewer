@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B32295",
+            "Account_Number": "B32295",
             "Umbrella": "Gentrac",
-            "Umbrella ID": "12281215",
-            "VB_NAME": "Gentrac Building Corporation",
+            "Umbrella_ID": "12281215",
+            "VB_Name": "Gentrac Building Corporation",
             "OPERATINGNAME": "Gentrac Building Corporation",
             "CITY": "Tillsonburg",
-            "HCRA_INITIALLICENSEDATE": "2002-04-30",
+            "HCRA_INITIALLICENSEDATE": "2002-04-30 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2024-01-13 14:24:06.000 +0000",
-            "Expiry Date": "2024-05-01",
+            "HCRA_LICENSERENEWEDON": "2026-03-26T13:26:43.000Z",
+            "Expiry_Date": "2027-05-01 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "18 Harvey Street",
             "TELEPHONE": "519-842-9090",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.gentrachomes.com",
             "EMAIL": "gentrac@icigateway.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 26,
+            "SUMM_FREEHOLD": 20,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 26,
+            "SUMM_TOTAL": 20,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -91,15 +91,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "TBD",
-            "Project Status": null,
+            "Condo_Project_Name": "TBD",
+            "Project_Status": "Pending",
             "Location": "LONDON",
             "Address": "68 Woodholme Close",
-            "# of Units": 3,
-            "# of Terminations": null,
+            "#_of_Units": 3,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

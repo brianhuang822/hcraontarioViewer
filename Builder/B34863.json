@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B34863",
+            "Account_Number": "B34863",
             "Umbrella": "Freed Developments",
-            "Umbrella ID": "11769855",
-            "VB_NAME": "Muskoka Bay Development Corporation",
+            "Umbrella_ID": "11769855",
+            "VB_Name": "Muskoka Bay Development Corporation",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2004-10-06",
+            "HCRA_INITIALLICENSEDATE": "2004-10-06 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-08-21 15:56:51.000 +0000",
-            "Expiry Date": "2024-10-07",
+            "HCRA_LICENSERENEWEDON": "2026-08-28T20:36:12.000Z",
+            "Expiry_Date": "2027-10-07 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "552 Wellington Street West",
             "TELEPHONE": null,
             "FAX": "416-781-5567",
             "WEBSITEURL": "www.muskokabay.com",
             "EMAIL": "teena@freeddevelopments.com",
-            "ACCOUNTNUMBER": "B34863",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 23,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": 18,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 23,
+            "SUMM_TOTAL": 18,
             "SUMM_CC": 3,
             "SUMM_MINOR": 1,
             "SUMM_MINOR_AMT": 2567.2,
@@ -377,15 +377,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "MUSKOKA BAY",
-            "Project Status": null,
+            "Condo_Project_Name": "MUSKOKA BAY",
+            "Project_Status": "Pending",
             "Location": "MUSKOKA LAKES",
             "Address": "Carrick Trail",
-            "# of Units": 70,
-            "# of Terminations": null,
+            "#_of_Units": 70,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

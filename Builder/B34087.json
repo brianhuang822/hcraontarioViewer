@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B34087",
+            "Account_Number": "B34087",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Habitat for Humanity Waterloo Region Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Habitat for Humanity Waterloo Region Inc.",
             "OPERATINGNAME": null,
             "CITY": "Waterloo",
-            "HCRA_INITIALLICENSEDATE": "2004-01-07",
+            "HCRA_INITIALLICENSEDATE": "2004-01-07 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-11-22 15:13:10.000 +0000",
-            "Expiry Date": "2025-01-08",
-            "RENL_IN_PROCESS_FLAG": "N",
+            "HCRA_LICENSERENEWEDON": "2024-11-20T17:23:53.000Z",
+            "Expiry_Date": "2026-01-08 00:00:00",
+            "RENL_IN_PROCESS_FLAG": "Y",
             "ADDRESS": "120 Northfield Drive East",
             "TELEPHONE": "519-747-0664",
             "FAX": "519-747-2153",
             "WEBSITEURL": "http://www.habitatwr.ca",
             "EMAIL": "bioannidis@habitatwr.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 2,
-            "SUMM_CONDO": 43,
-            "SUMM_TOTAL": 45,
+            "SUMM_CONDO": 36,
+            "SUMM_TOTAL": 38,
             "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -191,65 +191,66 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Kehl Street",
-            "Project Status": "Completed",
-            "Location": "KITCHENER",
-            "Address": " 242 Kehl St. ",
-            "# of Units": 12,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-08-01"
-        },
-        {
-            "Condo Project Name": "Kehl Street",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Kehl Street",
+            "Project_Status": "Completed",
             "Location": "KITCHENER",
             "Address": "242 Kehl St.",
-            "# of Units": 15,
-            "# of Terminations": null,
+            "#_of_Units": 18,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-05-01"
+            "Last_Status_Update": "2024-11-25 00:00:00"
         },
         {
-            "Condo Project Name": "Howe",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Kehl Street",
+            "Project_Status": "Completed",
+            "Location": "KITCHENER",
+            "Address": " 242 Kehl St. ",
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2019-08-01 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Kehl Street",
+            "Project_Status": "Completed",
+            "Location": "KITCHENER",
+            "Address": "242 Kehl St.",
+            "#_of_Units": 15,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2018-05-01 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Howe",
+            "Project_Status": "Completed",
             "Location": "WATERLOO",
             "Address": "Howe Dr",
-            "# of Units": 16,
-            "# of Terminations": null,
+            "#_of_Units": 16,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2015-08-04"
+            "Last_Status_Update": "2015-08-04 00:00:00"
         },
         {
-            "Condo Project Name": "Cherry Street Condominiums",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Cherry Street Condominiums",
+            "Project_Status": "Completed",
             "Location": "KITCHENER",
             "Address": "170 Cherry St",
-            "# of Units": 19,
-            "# of Terminations": null,
+            "#_of_Units": 19,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2010-11-12"
+            "Last_Status_Update": "2010-11-12 00:00:00"
         },
         {
-            "Condo Project Name": "Kehl Street",
-            "Project Status": "In Progress",
-            "Location": "KITCHENER",
-            "Address": " 242 Kehl St. ",
-            "# of Units": 12,
-            "# of Terminations": null,
+            "Condo_Project_Name": "Shantz Hill Towns",
+            "Project_Status": "In Progress",
+            "Location": "CAMBRIDGE",
+            "Address": "325 Shantz Hill Road",
+            "#_of_Units": 24,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
-        },
-        {
-            "Condo Project Name": "Kehl Street",
-            "Project Status": "In Progress",
-            "Location": "KITCHENER",
-            "Address": " 242 Kehl St. ",
-            "# of Units": 6,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

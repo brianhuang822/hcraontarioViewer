@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B34465",
+            "Account_Number": "B34465",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Northridge Homes Ltd.",
-            "OPERATINGNAME": "Northridge Homes Ltd.",
+            "Umbrella_ID": null,
+            "VB_Name": "Northridge Homes Ltd.",
+            "OPERATINGNAME": null,
             "CITY": "Orangeville",
-            "HCRA_INITIALLICENSEDATE": "2004-05-10",
+            "HCRA_INITIALLICENSEDATE": "2004-05-10 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-19 19:26:47.000 +0000",
-            "Expiry Date": "2024-05-11",
+            "HCRA_LICENSERENEWEDON": "2026-06-25T19:14:57.000Z",
+            "Expiry_Date": "2027-05-11 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "695 Riddell Road",
             "TELEPHONE": "519-943-0188",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.northridgehomes.ca",
             "EMAIL": "accounts@northridgehomes.ca",
             "ACCOUNTNUMBER": "B34465",
-            "Total Outstanding Amount": 0,
+            "Total_Outstanding_Amount": 0,
             "TAB": 0,
             "BREACH": 0,
-            "SUMM_FREEHOLD": 56,
+            "SUMM_FREEHOLD": 70,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 56,
-            "SUMM_CC": 0,
+            "SUMM_TOTAL": 70,
+            "SUMM_CC": 2,
             "SUMM_MINOR": 1,
-            "SUMM_MINOR_AMT": 37298.64,
+            "SUMM_MINOR_AMT": 14474.92,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 37298.64
+            "SUMM_TOTAL_CLAIMS": 14474.92
         }
     ],
     "builderPDOs": [
@@ -78,5 +78,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

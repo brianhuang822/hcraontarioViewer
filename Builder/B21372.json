@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B21372",
+            "Account_Number": "B21372",
             "Umbrella": "Mattamy Homes",
-            "Umbrella ID": "3337",
-            "VB_NAME": "Mattamy (Upper Glen Abbey) Limited",
-            "OPERATINGNAME": "UGA Phases 1 - 8",
+            "Umbrella_ID": "3337",
+            "VB_Name": "Mattamy (Upper Glen Abbey) Limited",
+            "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "1991-09-12",
+            "HCRA_INITIALLICENSEDATE": "1991-09-12 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-07-28 15:48:31.000 +0000",
-            "Expiry Date": "2024-09-13",
+            "HCRA_LICENSERENEWEDON": "2026-11-09T15:40:09.000Z",
+            "Expiry_Date": "2027-09-13 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "66 Wellington Street West",
             "TELEPHONE": "416-637-0900",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.mattamyhomes.com",
             "EMAIL": "renee.medeiros@mattamycorp.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -2015,35 +2015,36 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Preserve",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Preserve",
+            "Project_Status": "Completed",
             "Location": "OAKVILLE",
             "Address": " 2450 Charlie Common ",
-            "# of Units": 4,
-            "# of Terminations": null,
+            "#_of_Units": 4,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-07-04"
+            "Last_Status_Update": "2022-07-04 00:00:00"
         },
         {
-            "Condo Project Name": "Upper Glen Abbey",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Upper Glen Abbey",
+            "Project_Status": "Completed",
             "Location": "OAKVILLE",
             "Address": "2614 Dashwood Drive",
-            "# of Units": 53,
-            "# of Terminations": null,
+            "#_of_Units": 53,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2009-05-05"
+            "Last_Status_Update": "2009-05-05 00:00:00"
         },
         {
-            "Condo Project Name": "The Preserve",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Preserve",
+            "Project_Status": "In Progress",
             "Location": "OAKVILLE",
-            "Address": " 2477 Charlie Common ",
-            "# of Units": 12,
-            "# of Terminations": null,
+            "Address": "2477-2493 Charlie Common",
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

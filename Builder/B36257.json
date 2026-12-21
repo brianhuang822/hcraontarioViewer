@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B36257",
+            "Account_Number": "B36257",
             "Umbrella": "Mattamy Homes",
-            "Umbrella ID": "3337",
-            "VB_NAME": "Mattamy (Ninth Line) Limited",
-            "OPERATINGNAME": "Wheler's On Main (Stouffville)",
+            "Umbrella_ID": "3337",
+            "VB_Name": "Mattamy (Ninth Line) Limited",
+            "OPERATINGNAME": "Mattamy (Ninth Line) Limited",
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2021-05-05",
+            "HCRA_INITIALLICENSEDATE": "2021-05-05 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-14 20:57:02.000 +0000",
-            "Expiry Date": "2024-05-06",
+            "HCRA_LICENSERENEWEDON": "2026-03-09T13:47:08.000Z",
+            "Expiry_Date": "2027-05-06 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "66 Wellington Street West",
             "TELEPHONE": "416-637-1225",
             "FAX": "647-347-7658",
             "WEBSITEURL": "www.mattamyhomes.com",
             "EMAIL": "renee.medeiros@mattamcorp.com",
-            "ACCOUNTNUMBER": "B36257",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 13,
-            "SUMM_CONDO": 52,
-            "SUMM_TOTAL": 65,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": 15,
+            "SUMM_CONDO": 128,
+            "SUMM_TOTAL": 143,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -2008,25 +2008,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Nine South - Phase 1",
-            "Project Status": null,
+            "Condo_Project_Name": "The Nine South - Phase 2",
+            "Project_Status": "In Progress",
             "Location": "MISSISSAUGA",
-            "Address": " 5150 Ninth Line ",
-            "# of Units": 82,
-            "# of Terminations": null,
+            "Address": "Ninth Line & Eglinton Ave. W",
+            "#_of_Units": 46,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "The Nine South - Phase 2",
-            "Project Status": null,
+            "Condo_Project_Name": "The Nine South - Phase 1",
+            "Project_Status": "Pending",
             "Location": "MISSISSAUGA",
-            "Address": "  Ninth Line & Eglinton Ave. W ",
-            "# of Units": 46,
-            "# of Terminations": null,
+            "Address": " 5150 Ninth Line ",
+            "#_of_Units": 82,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

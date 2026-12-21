@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B26766",
-            "Umbrella": "Horizons Group",
-            "Umbrella ID": "12552425",
-            "VB_NAME": "Blockwood Construction Co. Ltd.",
+            "Account_Number": "B26766",
+            "Umbrella": null,
+            "Umbrella_ID": null,
+            "VB_Name": "Blockwood Construction Co. Ltd.",
             "OPERATINGNAME": null,
             "CITY": "Markham",
-            "HCRA_INITIALLICENSEDATE": "1997-09-11",
+            "HCRA_INITIALLICENSEDATE": "1997-09-11 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-25 20:12:33.000 +0000",
-            "Expiry Date": "2024-11-02",
+            "HCRA_LICENSERENEWEDON": "2026-09-08T13:41:24.000Z",
+            "Expiry_Date": "2027-11-02 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "12 Peter Street",
             "TELEPHONE": "416-854-6880",
@@ -18,13 +18,13 @@
             "WEBSITEURL": "www.blockwood.ca",
             "EMAIL": "danny@blockwood.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
+            "SUMM_CONDO": 180,
+            "SUMM_TOTAL": 180,
+            "SUMM_CC": 3,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -114,5 +114,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

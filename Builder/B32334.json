@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B32334",
+            "Account_Number": "B32334",
             "Umbrella": "Mutual Development",
-            "Umbrella ID": "12196195",
-            "VB_NAME": "1483008 Ontario Inc.",
-            "OPERATINGNAME": "Harbour Walk",
-            "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2002-08-08",
+            "Umbrella_ID": "12196195",
+            "VB_Name": "1483008 Ontario Inc.",
+            "OPERATINGNAME": null,
+            "CITY": "Scarborough",
+            "HCRA_INITIALLICENSEDATE": "2002-08-08 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-19 13:51:31.000 +0000",
-            "Expiry Date": "2024-08-09",
+            "HCRA_LICENSERENEWEDON": "2026-08-20T20:08:19.000Z",
+            "Expiry_Date": "2027-08-09 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
-            "ADDRESS": "2131 Lawrence Avenue East",
+            "ADDRESS": "1295 Morningside Avenue",
             "TELEPHONE": "416-491-1711",
             "FAX": "416-491-7574",
             "WEBSITEURL": "http://www.mutualdevelopments.com",
             "EMAIL": "mbowering@mutualdevelopments.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
+            "SUMM_FREEHOLD": 26,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 5,
-            "SUMM_MINOR_AMT": 158677.97,
+            "SUMM_TOTAL": 26,
+            "SUMM_CC": 14,
+            "SUMM_MINOR": 6,
+            "SUMM_MINOR_AMT": 202345.45,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 158677.97
+            "SUMM_TOTAL_CLAIMS": 202345.45
         }
     ],
     "builderPDOs": [
@@ -89,35 +89,36 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "HARBOUR WALK III",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "HARBOUR WALK III",
+            "Project_Status": "Completed",
             "Location": "COBOURG",
-            "Address": " 148 Third St ",
-            "# of Units": 67,
-            "# of Terminations": null,
+            "Address": "148 Third St",
+            "#_of_Units": 67,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2008-09-23"
+            "Last_Status_Update": "2008-09-23 00:00:00"
         },
         {
-            "Condo Project Name": "HARBOUR WALK",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "HARBOUR WALK",
+            "Project_Status": "Completed",
             "Location": "COBOURG",
             "Address": "125 Third St",
-            "# of Units": 36,
-            "# of Terminations": null,
+            "#_of_Units": 36,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2005-11-10"
+            "Last_Status_Update": "2005-11-10 00:00:00"
         },
         {
-            "Condo Project Name": "HARBOUR WALK",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "HARBOUR WALK",
+            "Project_Status": "Completed",
             "Location": "COBOURG",
             "Address": "145 Third St",
-            "# of Units": 69,
-            "# of Terminations": null,
+            "#_of_Units": 69,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2005-04-27"
+            "Last_Status_Update": "2005-04-27 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

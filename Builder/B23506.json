@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B23506",
+            "Account_Number": "B23506",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Habitat for Humanity Heartland Ontario Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Habitat for Humanity Heartland Ontario Inc.",
             "OPERATINGNAME": null,
             "CITY": "London",
-            "HCRA_INITIALLICENSEDATE": "1993-10-26",
+            "HCRA_INITIALLICENSEDATE": "1993-10-26 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2024-01-22 16:33:09.000 +0000",
-            "Expiry Date": "2024-10-27",
+            "HCRA_LICENSERENEWEDON": "2024-09-27T21:10:44.000Z",
+            "Expiry_Date": "2025-10-27 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "611 Wonderland Road North",
             "TELEPHONE": "519-455-6623",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "habitat4home.ca",
             "EMAIL": "info@habitat4home.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 34,
+            "SUMM_FREEHOLD": 27,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 34,
+            "SUMM_TOTAL": 27,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -142,45 +142,46 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "200 Brantwood Park",
-            "Project Status": null,
-            "Location": "BRANTFORD",
-            "Address": " 200 Brantwood Park Rd. ",
-            "# of Units": 16,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "200 Brantwood Park",
-            "Project Status": null,
-            "Location": "BRANTFORD",
-            "Address": " 200 Brantwood Park Rd. ",
-            "# of Units": 16,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "200 Brantwood Park",
-            "Project Status": "In Progress",
-            "Location": "BRANTFORD",
-            "Address": " 200 Brantwood Park Rd. ",
-            "# of Units": 24,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
-        },
-        {
-            "Condo Project Name": "Heartland on the Thames",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Heartland on the Thames",
+            "Project_Status": "In Progress",
             "Location": "LONDON",
-            "Address": " 1697 Highbury Rd. N. ",
-            "# of Units": 20,
-            "# of Terminations": null,
+            "Address": "1697 Highbury Rd. N.",
+            "#_of_Units": 20,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "200 Brantwood Park",
+            "Project_Status": "In Progress",
+            "Location": "BRANTFORD",
+            "Address": " 200 Brantwood Park Rd. ",
+            "#_of_Units": 24,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "200 Brantwood Park",
+            "Project_Status": "Pending",
+            "Location": "BRANTFORD",
+            "Address": "200 Brantwood Park Rd.",
+            "#_of_Units": 16,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "200 Brantwood Park",
+            "Project_Status": "Pending",
+            "Location": "BRANTFORD",
+            "Address": "200 Brantwood Park Rd.",
+            "#_of_Units": 16,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B14741",
+            "Account_Number": "B14741",
             "Umbrella": "Wastell Builders",
-            "Umbrella ID": "10650",
-            "VB_NAME": "Wastell Builders Inc.",
+            "Umbrella_ID": "10650",
+            "VB_Name": "Wastell Builders Inc.",
             "OPERATINGNAME": null,
             "CITY": "London",
-            "HCRA_INITIALLICENSEDATE": "1979-12-20",
+            "HCRA_INITIALLICENSEDATE": "1979-12-20 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-12-01 04:57:48.000 +0000",
-            "Expiry Date": "2024-12-21",
+            "HCRA_LICENSERENEWEDON": "2026-10-26T13:59:37.000Z",
+            "Expiry_Date": "2027-12-21 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1895 Blue Heron Drive",
             "TELEPHONE": "519-850-0020",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.wastell.ca",
             "EMAIL": "maryann@wastell.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 8,
-            "SUMM_CONDO": 57,
-            "SUMM_TOTAL": 65,
+            "SUMM_FREEHOLD": 1,
+            "SUMM_CONDO": 72,
+            "SUMM_TOTAL": 73,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -96,15 +96,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Kokomo Beach Club",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Kokomo Beach Club",
+            "Project_Status": "Completed",
             "Location": "PORT STANLEY",
-            "Address": " 100 The Promenade ",
-            "# of Units": 68,
-            "# of Terminations": null,
+            "Address": "100 The Promenade",
+            "#_of_Units": 68,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2024-07-12 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Kokomo",
+            "Project_Status": "Pending",
+            "Location": "PORT STANLEY",
+            "Address": "29 Harbour Way",
+            "#_of_Units": 24,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

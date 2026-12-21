@@ -1,31 +1,31 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B17233",
+            "Account_Number": "B17233",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "564787 Ontario Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "564787 Ontario Inc.",
             "OPERATINGNAME": "Lang Const.",
             "CITY": "Cobourg",
-            "HCRA_INITIALLICENSEDATE": "1989-03-22",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2024-01-17 15:33:15.000 +0000",
-            "Expiry Date": "2025-02-22",
+            "HCRA_INITIALLICENSEDATE": "1989-03-22 00:00:00",
+            "LICENCE_STATUS": "Licensed with Conditions",
+            "HCRA_LICENSERENEWEDON": "2026-11-16T19:53:54.000Z",
+            "Expiry_Date": "2027-02-22 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "2478 Bill Lang Road",
             "TELEPHONE": "905-372-1797",
             "FAX": "905-372-5747",
             "WEBSITEURL": "www.langconstruction.ca",
             "EMAIL": "john@langconstruction.ca",
-            "ACCOUNTNUMBER": "B17233",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 16,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": 21,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 16,
+            "SUMM_TOTAL": 21,
             "SUMM_CC": 2,
-            "SUMM_MINOR": 3,
+            "SUMM_MINOR": 2,
             "SUMM_MINOR_AMT": 78766.11,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
@@ -92,5 +92,11 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [
+        {
+            "HCRA_DESCRIPTION": "564787 Ontario Inc. must provide evidence, to the satisfaction of the Registrar, that it has obtained the following competencies by December 18, 2026:\n\n1.\tOntario Building Codes\n2.\tConstruction Technology\n\nIn addition, 564787 Ontario Inc. must provide evidence, to the satisfaction of the Registrar, that it has obtained the following competencies by February 18, 2027:\n\n3.\tBusiness Planning and Management\n4.\tFinancial Planning and Management\n5.\tProject Management and Supervision\n6.\tLegal Issues in Housing\n7.\tCustomer Service and Tarion Requirements\n\nUntil 564787 Ontario Inc. has met these conditions, they shall not act as a builder or vendor, as defined by the Ontario New Home Warranties Plan Act and the New Home Construction Licensing Act, 2017. \n\nExcept in relation to the following homes: \n1.\t500 County Road 2, Welcome ON\n2.\t318 Clyde Street, Cobourg ON\n3.\t13930 County Road 2, Colborne ON\n4.\t3141 Williamson Road, Cobourg, ON",
+            "HCRA_EFFECTIVEDATE": "2026-11-13T05:00:00.000Z"
+        }
+    ],
+    "builderNOPs": []
 }

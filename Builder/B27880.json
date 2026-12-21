@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B27880",
+            "Account_Number": "B27880",
             "Umbrella": "DQI",
-            "Umbrella ID": "12547706",
-            "VB_NAME": "D.Q.I. Design Quorum Incorporated",
+            "Umbrella_ID": "12547706",
+            "VB_Name": "D.Q.I. Design Quorum Incorporated",
             "OPERATINGNAME": "D.Q.I.",
             "CITY": "OAKVILLE",
-            "HCRA_INITIALLICENSEDATE": "1999-03-29",
+            "HCRA_INITIALLICENSEDATE": "1999-03-29 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-04 18:03:50.000 +0000",
-            "Expiry Date": "2024-03-30",
+            "HCRA_LICENSERENEWEDON": "2026-02-03T13:37:37.000Z",
+            "Expiry_Date": "2027-03-30 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "447 Kerr St.",
             "TELEPHONE": "905-339-0223",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "dqi.ca",
             "EMAIL": "dqi@dqi.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 4,
+            "SUMM_TOTAL": 4,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -115,25 +115,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "TBD",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "TBD",
+            "Project_Status": "Completed",
             "Location": "OAKVILLE",
             "Address": "459 Kerr St.",
-            "# of Units": 6,
-            "# of Terminations": null,
+            "#_of_Units": 6,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2012-09-04"
+            "Last_Status_Update": "2012-09-04 00:00:00"
         },
         {
-            "Condo Project Name": "Kerr Street Studios",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Kerr Street Studios",
+            "Project_Status": "Completed",
             "Location": "OAKVILLE",
             "Address": "459 Kerr St",
-            "# of Units": 23,
-            "# of Terminations": null,
+            "#_of_Units": 23,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2007-03-05"
+            "Last_Status_Update": "2007-03-05 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

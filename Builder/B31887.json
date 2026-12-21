@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B31887",
+            "Account_Number": "B31887",
             "Umbrella": "Condos On Broadway",
-            "Umbrella ID": "12542254",
-            "VB_NAME": "Cesta Developments Inc.",
-            "OPERATINGNAME": "Cesta Developments",
-            "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2001-11-08",
+            "Umbrella_ID": "12542254",
+            "VB_Name": "Cesta Developments Inc.",
+            "OPERATINGNAME": null,
+            "CITY": "Caledon",
+            "HCRA_INITIALLICENSEDATE": "2001-11-08 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2024-01-25 21:52:29.000 +0000",
-            "Expiry Date": "2024-11-09",
+            "HCRA_LICENSERENEWEDON": "2026-11-23T17:09:39.000Z",
+            "Expiry_Date": "2027-11-09 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
-            "ADDRESS": "536 Queens Drive",
+            "ADDRESS": "P.O Box 41",
             "TELEPHONE": "905-873-3335",
             "FAX": "905-873-0325",
             "WEBSITEURL": "cestadevelopments.com",
             "EMAIL": "info@cestadevelopments.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 42,
+            "SUMM_FREEHOLD": 19,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 42,
+            "SUMM_TOTAL": 19,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -96,15 +96,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "6995 Glory Crt.",
-            "Project Status": null,
+            "Condo_Project_Name": "6995 Glory Crt.",
+            "Project_Status": "Pending",
             "Location": "MISSISSAUGA",
             "Address": "6995 Glory Crt.",
-            "# of Units": 10,
-            "# of Terminations": null,
+            "#_of_Units": 10,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

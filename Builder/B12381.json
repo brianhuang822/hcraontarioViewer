@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B12381",
+            "Account_Number": "B12381",
             "Umbrella": "Pinewood Group",
-            "Umbrella ID": "12539719",
-            "VB_NAME": "Pinewood Homes (Niagara) Ltd.",
+            "Umbrella_ID": "12539719",
+            "VB_Name": "Pinewood Homes (Niagara) Ltd.",
             "OPERATINGNAME": null,
             "CITY": "Niagara Falls",
-            "HCRA_INITIALLICENSEDATE": "1978-02-28",
+            "HCRA_INITIALLICENSEDATE": "1978-02-28 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2024-01-16 16:45:25.000 +0000",
-            "Expiry Date": "2025-03-01",
+            "HCRA_LICENSERENEWEDON": "2026-01-27T15:20:26.000Z",
+            "Expiry_Date": "2027-03-01 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "2125 Fruitbelt Parkway",
             "TELEPHONE": "905-262-2222",
             "FAX": "1-905-262-8272",
             "WEBSITEURL": "pinewoodniagarabuilders.ca",
             "EMAIL": "michael.jr@pinewoodniagarabuilders.ca",
-            "ACCOUNTNUMBER": "B12381",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 310,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": 262,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 310,
+            "SUMM_TOTAL": 262,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -108,65 +108,66 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Smart Townes 2",
-            "Project Status": null,
-            "Location": "NIAGARA FALLS",
-            "Address": "6118 Kelsey Cres.",
-            "# of Units": 63,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Arbour Vale",
-            "Project Status": null,
-            "Location": "ST. CATHARINES",
-            "Address": "61 Village Rd.",
-            "# of Units": 55,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Smart Townes III",
-            "Project Status": null,
-            "Location": "NIAGARA FALLS",
-            "Address": "7768 Ascot Cir.",
-            "# of Units": 98,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Smart Townes",
-            "Project Status": null,
-            "Location": "NIAGARA FALLS",
-            "Address": "6117 Kelsey Cres.",
-            "# of Units": 38,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "The Wow",
-            "Project Status": null,
-            "Location": "NIAGARA FALLS",
-            "Address": "7796 Ascot Cir.",
-            "# of Units": 60,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Rockspring Gardens",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Rockspring Gardens",
+            "Project_Status": "Completed",
             "Location": "NIAGARA FALLS",
             "Address": "6334 Desanka Ave",
-            "# of Units": 26,
-            "# of Terminations": null,
+            "#_of_Units": 26,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2007-11-06"
+            "Last_Status_Update": "2007-11-06 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Smart Townes",
+            "Project_Status": "Pending",
+            "Location": "NIAGARA FALLS",
+            "Address": "6117 Kelsey Cres.",
+            "#_of_Units": 38,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "The Wow",
+            "Project_Status": "Pending",
+            "Location": "NIAGARA FALLS",
+            "Address": "7796 Ascot Cir.",
+            "#_of_Units": 60,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Arbour Vale",
+            "Project_Status": "Pending",
+            "Location": "ST. CATHARINES",
+            "Address": "61 Village Rd.",
+            "#_of_Units": 55,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Smart Townes III",
+            "Project_Status": "Pending",
+            "Location": "NIAGARA FALLS",
+            "Address": "7768 Ascot Cir.",
+            "#_of_Units": 98,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Smart Townes 2",
+            "Project_Status": "Pending",
+            "Location": "NIAGARA FALLS",
+            "Address": "6118 Kelsey Cres.",
+            "#_of_Units": 63,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B33163",
+            "Account_Number": "B33163",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Majestic Homes Ltd.",
+            "Umbrella_ID": null,
+            "VB_Name": "Majestic Homes Ltd.",
             "OPERATINGNAME": "Majestic Homes",
             "CITY": "Kitchener",
-            "HCRA_INITIALLICENSEDATE": "2003-03-13",
+            "HCRA_INITIALLICENSEDATE": "2003-03-13 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2024-01-14 13:37:19.000 +0000",
-            "Expiry Date": "2025-03-14",
+            "HCRA_LICENSERENEWEDON": "2026-01-27T18:03:46.000Z",
+            "Expiry_Date": "2027-03-14 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "55 Newcastle Drive",
             "TELEPHONE": "519-729-2728",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.majestichomes.ca",
             "EMAIL": "razvan.constan@rogers.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 29,
+            "SUMM_FREEHOLD": 25,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 29,
+            "SUMM_TOTAL": 25,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -86,15 +86,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Innerkip Greens",
-            "Project Status": null,
+            "Condo_Project_Name": "Innerkip Greens",
+            "Project_Status": "Pending",
             "Location": "INNERKIP",
             "Address": " 44 Main Street East ",
-            "# of Units": 25,
-            "# of Terminations": null,
+            "#_of_Units": 25,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

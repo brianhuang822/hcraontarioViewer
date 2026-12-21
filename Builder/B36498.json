@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B36498",
+            "Account_Number": "B36498",
             "Umbrella": "Podium Developments",
-            "Umbrella ID": "12539680",
-            "VB_NAME": "Podium Development Corp.",
+            "Umbrella_ID": "12539680",
+            "VB_Name": "Podium Development Corp.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2006-06-16",
+            "HCRA_INITIALLICENSEDATE": "2006-06-16 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-14 14:51:08.000 +0000",
-            "Expiry Date": "2024-06-17",
+            "HCRA_LICENSERENEWEDON": "2026-04-20T18:15:42.000Z",
+            "Expiry_Date": "2027-06-17 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "3 Bridgman Avenue",
             "TELEPHONE": "416-792-6114",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "podiumdevelopments.com",
             "EMAIL": "info@podiumdevelopments.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_FREEHOLD": 125,
+            "SUMM_CONDO": 475,
+            "SUMM_TOTAL": 600,
+            "SUMM_CC": 7,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 7600,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 7600
         }
     ],
     "builderPDOs": [
@@ -197,5 +197,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

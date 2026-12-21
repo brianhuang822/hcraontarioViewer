@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B11799",
+            "Account_Number": "B11799",
             "Umbrella": "Dussin Quality Homes",
-            "Umbrella ID": "12539981",
-            "VB_NAME": "603997 Ontario Ltd.",
+            "Umbrella_ID": "12539981",
+            "VB_Name": "603997 Ontario Ltd.",
             "OPERATINGNAME": "Dussin Quality Homes",
             "CITY": "Ancaster",
-            "HCRA_INITIALLICENSEDATE": "1986-07-24",
+            "HCRA_INITIALLICENSEDATE": "1986-07-24 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-08-04 22:15:02.000 +0000",
-            "Expiry Date": "2024-09-25",
+            "HCRA_LICENSERENEWEDON": "2026-08-04T13:29:44.000Z",
+            "Expiry_Date": "2027-09-25 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "270 Springbrook Avenue",
             "TELEPHONE": "905-648-9919",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.dussinqualityhomes.com",
             "EMAIL": "james@dussinqualityhomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 41,
+            "SUMM_FREEHOLD": 11,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 41,
+            "SUMM_TOTAL": 11,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -77,15 +77,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Park Town East",
-            "Project Status": null,
+            "Condo_Project_Name": "Park Town East",
+            "Project_Status": "Pending",
             "Location": "HAMILTON",
             "Address": "615 Rymal Rd., E.",
-            "# of Units": 69,
-            "# of Terminations": null,
+            "#_of_Units": 69,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

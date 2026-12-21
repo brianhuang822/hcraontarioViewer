@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B30919",
+            "Account_Number": "B30919",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Guenther Homes Inc.",
-            "OPERATINGNAME": "Guenther Homes",
+            "Umbrella_ID": null,
+            "VB_Name": "Guenther Homes Inc.",
+            "OPERATINGNAME": null,
             "CITY": "Aylmer",
-            "HCRA_INITIALLICENSEDATE": "2000-10-11",
+            "HCRA_INITIALLICENSEDATE": "2000-10-11 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-05 16:31:58.000 +0000",
-            "Expiry Date": "2024-10-12",
+            "HCRA_LICENSERENEWEDON": "2026-08-28T17:12:16.000Z",
+            "Expiry_Date": "2027-10-12 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "10709 Hacienda Road",
             "TELEPHONE": "519-877-7458",
             "FAX": "519-877-7459",
             "WEBSITEURL": "www.guentherhomes.ca",
-            "EMAIL": "info@guentherhomes.ca",
-            "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
-            "TAB": null,
-            "BREACH": null,
-            "SUMM_FREEHOLD": 31,
+            "EMAIL": "peter@guentherhomes.ca",
+            "ACCOUNTNUMBER": "B30919",
+            "Total_Outstanding_Amount": 318779.19,
+            "TAB": 0,
+            "BREACH": 318779.19,
+            "SUMM_FREEHOLD": 32,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 31,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_TOTAL": 32,
+            "SUMM_CC": 2,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 359818.91,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 359818.91
         }
     ],
     "builderPDOs": [
@@ -64,5 +64,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

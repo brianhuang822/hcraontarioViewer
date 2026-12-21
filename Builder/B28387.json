@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B28387",
+            "Account_Number": "B28387",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "The Upper Deck Company Limited",
+            "Umbrella_ID": null,
+            "VB_Name": "The Upper Deck Company Limited",
             "OPERATINGNAME": "W.E. Kidd Construction",
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "1999-07-14",
+            "HCRA_INITIALLICENSEDATE": "1999-07-14 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-15 16:17:18.000 +0000",
-            "Expiry Date": "2024-07-15",
+            "HCRA_LICENSERENEWEDON": "2026-05-21T12:10:21.000Z",
+            "Expiry_Date": "2027-07-15 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "118 Roxborough Drive",
             "TELEPHONE": "416-823-4414",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "billkidd56@gmail.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
+            "SUMM_FREEHOLD": 1,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_TOTAL": 1,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -71,5 +71,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

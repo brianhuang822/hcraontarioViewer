@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B30663",
+            "Account_Number": "B30663",
             "Umbrella": "Coscorp Master Builder",
-            "Umbrella ID": "11692307",
-            "VB_NAME": "Coscorp Inc.",
+            "Umbrella_ID": "11692307",
+            "VB_Name": "Coscorp Inc.",
             "OPERATINGNAME": "Coscorp",
             "CITY": "Mississauga",
-            "HCRA_INITIALLICENSEDATE": "2000-05-12",
+            "HCRA_INITIALLICENSEDATE": "2000-05-12 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-27 15:41:18.000 +0000",
-            "Expiry Date": "2024-05-13",
+            "HCRA_LICENSERENEWEDON": "2026-03-23T21:27:39.000Z",
+            "Expiry_Date": "2027-05-13 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "6625 Kitimat Road",
             "TELEPHONE": "905-821-3666",
@@ -18,13 +18,13 @@
             "WEBSITEURL": "www.coscorp.ca",
             "EMAIL": "PCostigan@coscorp.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
+            "SUMM_FREEHOLD": 528,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
+            "SUMM_TOTAL": 528,
+            "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -233,5 +233,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

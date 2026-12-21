@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B11774",
+            "Account_Number": "B11774",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Bevco Homes Ltd.",
+            "Umbrella_ID": null,
+            "VB_Name": "Bevco Homes Ltd.",
             "OPERATINGNAME": null,
             "CITY": "Ancaster",
-            "HCRA_INITIALLICENSEDATE": "1985-04-12",
+            "HCRA_INITIALLICENSEDATE": "1985-04-12 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-18 13:55:18.000 +0000",
-            "Expiry Date": "2024-04-13",
+            "HCRA_LICENSERENEWEDON": "2026-02-13T14:49:18.000Z",
+            "Expiry_Date": "2027-04-13 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "7 Cedar Grove Court",
             "TELEPHONE": "905-304-0188",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "bevcohomes.ca",
             "EMAIL": "fernando@bevcohomes.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 91,
-            "SUMM_CONDO": 21,
-            "SUMM_TOTAL": 112,
+            "SUMM_FREEHOLD": 90,
+            "SUMM_CONDO": 38,
+            "SUMM_TOTAL": 128,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -65,85 +65,96 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "WALNUT GROVE OF ANCASTER",
-            "Project Status": null,
-            "Location": "ANCASTER",
-            "Address": "195 Wilson St., W.",
-            "# of Units": 12,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Fernridge Estates Simcoe",
-            "Project Status": null,
-            "Location": "SIMCOE",
-            "Address": " 545 Queensway West ",
-            "# of Units": 50,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Fern Ridge Estates",
-            "Project Status": null,
-            "Location": "BURLINGTON",
-            "Address": "299,313 Plains Rd. W.",
-            "# of Units": 19,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "33 Jarvis",
-            "Project Status": null,
+            "Condo_Project_Name": "Fern Ridge Estates",
+            "Project_Status": "Completed",
             "Location": "BRANTFORD",
-            "Address": "33 Jarvis St.",
-            "# of Units": 23,
-            "# of Terminations": null,
+            "Address": "60 Dufferin Ave.",
+            "#_of_Units": 14,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2015-12-09 00:00:00"
         },
         {
-            "Condo Project Name": "TBD",
-            "Project Status": null,
+            "Condo_Project_Name": "Fern Ridge Estates",
+            "Project_Status": "Completed",
+            "Location": "BRANTFORD",
+            "Address": "60 Dufferin Ave.",
+            "#_of_Units": 7,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2014-03-12 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "VALLEY CREEK ESTATE",
+            "Project_Status": "Completed",
+            "Location": "BURLINGTON",
+            "Address": "2166 Headon Rd",
+            "#_of_Units": 18,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2005-07-12 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "TBD",
+            "Project_Status": "Pending",
             "Location": "HAMILTON",
             "Address": "231 York Rd.",
-            "# of Units": 6,
-            "# of Terminations": null,
+            "#_of_Units": 6,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "Fern Ridge Estates",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Legacy on Vine",
+            "Project_Status": "Pending",
+            "Location": "ST. CATHARINES",
+            "Address": "292 Vine St",
+            "#_of_Units": 83,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "33 Jarvis",
+            "Project_Status": "Pending",
             "Location": "BRANTFORD",
-            "Address": "60 Dufferin Ave.",
-            "# of Units": 14,
-            "# of Terminations": null,
+            "Address": "33 Jarvis St.",
+            "#_of_Units": 23,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2015-12-09"
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "Fern Ridge Estates",
-            "Project Status": "Completed",
-            "Location": "BRANTFORD",
-            "Address": "60 Dufferin Ave.",
-            "# of Units": 7,
-            "# of Terminations": null,
+            "Condo_Project_Name": "Fernridge Estates Simcoe",
+            "Project_Status": "Pending",
+            "Location": "SIMCOE",
+            "Address": " 545 Queensway West ",
+            "#_of_Units": 50,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2014-03-12"
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "VALLEY CREEK ESTATE",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Fern Ridge Estates",
+            "Project_Status": "Pending",
             "Location": "BURLINGTON",
-            "Address": " 2166 Headon Rd ",
-            "# of Units": 18,
-            "# of Terminations": null,
+            "Address": "299,313 Plains Rd. W.",
+            "#_of_Units": 19,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2005-07-12"
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "WALNUT GROVE OF ANCASTER",
+            "Project_Status": "Pending",
+            "Location": "ANCASTER",
+            "Address": "195 Wilson St., W.",
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

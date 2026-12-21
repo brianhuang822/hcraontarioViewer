@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B32971",
+            "Account_Number": "B32971",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Prominent Homes Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Prominent Homes Inc.",
             "OPERATINGNAME": "Prominent Homes",
             "CITY": "Simcoe",
-            "HCRA_INITIALLICENSEDATE": "2002-11-28",
+            "HCRA_INITIALLICENSEDATE": "2002-11-28 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-10-26 16:49:50.000 +0000",
-            "Expiry Date": "2024-11-29",
-            "RENL_IN_PROCESS_FLAG": "N",
+            "HCRA_LICENSERENEWEDON": "2026-01-12T15:29:52.000Z",
+            "Expiry_Date": "2026-11-29 00:00:00",
+            "RENL_IN_PROCESS_FLAG": "Y",
             "ADDRESS": "363 Ireland Road",
             "TELEPHONE": "519-426-9186",
             "FAX": "519-426-4618",
             "WEBSITEURL": "www.prominenthomesont.com",
             "EMAIL": "nettie@phomes.ca",
             "ACCOUNTNUMBER": "B32971",
-            "Total Outstanding Amount": 307.89,
-            "TAB": 307.89,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 152,
+            "Total_Outstanding_Amount": 368603.07,
+            "TAB": 24181.02,
+            "BREACH": 344422.05,
+            "SUMM_FREEHOLD": 147,
             "SUMM_CONDO": 26,
-            "SUMM_TOTAL": 178,
+            "SUMM_TOTAL": 173,
             "SUMM_CC": 2,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 367111.42,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 367111.42
         }
     ],
     "builderPDOs": [
@@ -114,25 +114,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Fairway Estates(Norfolk Condo Corp.No.24)",
-            "Project Status": null,
-            "Location": "NORFOLK",
-            "Address": "89 St. Michael's St.",
-            "# of Units": 1,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Eden Hill Condominiums",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Eden Hill Condominiums",
+            "Project_Status": "Completed",
             "Location": "WATERFORD",
             "Address": " 1-26 Winterberry Lane ",
-            "# of Units": 26,
-            "# of Terminations": null,
+            "#_of_Units": 26,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-11-05"
+            "Last_Status_Update": "2020-11-05 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Fairway Estates(Norfolk Condo Corp.No.24)",
+            "Project_Status": "Pending",
+            "Location": "NORFOLK",
+            "Address": "89 St. Michael's St.",
+            "#_of_Units": 1,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

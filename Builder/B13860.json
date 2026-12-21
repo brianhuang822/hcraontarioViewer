@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B13860",
+            "Account_Number": "B13860",
             "Umbrella": "Dick Masse Homes",
-            "Umbrella ID": "12197404",
-            "VB_NAME": "Dick Masse Homes Ltd.",
+            "Umbrella_ID": "12197404",
+            "VB_Name": "Dick Masse Homes Ltd.",
             "OPERATINGNAME": null,
             "CITY": "St. Marys",
-            "HCRA_INITIALLICENSEDATE": "1986-07-30",
+            "HCRA_INITIALLICENSEDATE": "1986-07-30 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-08-15 20:36:44.000 +0000",
-            "Expiry Date": "2024-10-01",
+            "HCRA_LICENSERENEWEDON": "2026-11-17T22:38:42.000Z",
+            "Expiry_Date": "2027-10-01 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
-            "ADDRESS": "17014 Elginfield Rd",
+            "ADDRESS": "17014 Elginfield Road",
             "TELEPHONE": "519-461-0138",
             "FAX": "(519)461-1726",
             "WEBSITEURL": "www.dickmassehomes.ca",
             "EMAIL": "rich@dickmassehomes.ca",
-            "ACCOUNTNUMBER": "B13860",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 95,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": 84,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 95,
+            "SUMM_TOTAL": 84,
             "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -77,15 +77,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Woodlands",
-            "Project Status": null,
+            "Condo_Project_Name": "The Woodlands",
+            "Project_Status": "Pending",
             "Location": "DORCHESTER",
             "Address": "107 Quail Run Dr.",
-            "# of Units": 10,
-            "# of Terminations": null,
+            "#_of_Units": 10,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }
