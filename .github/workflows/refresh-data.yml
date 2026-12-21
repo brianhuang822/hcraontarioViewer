@@ -3,8 +3,14 @@ name: Refresh HCRA data
 # Weekly: refreshes the builder list, anything new or with a changed licence status, and any
 # licensed builder / related-company group due for a refresh (each gets a stable age between 14 and
 # 27 days, so the load spreads across runs), plus licensed builders' principals/directors/officers
-# and, every ~90 days, their personal-conviction records. Then rebuilds docs/data, runs the tests
-# and commits. Runs only on the default branch.
+# and, every ~90 days, their personal-conviction records, plus up to 2,500 inactive builders
+# (oldest first, each every ~3-6 months). Then rebuilds docs/data, which also appends to the
+# rating and condo history files, runs the tests and commits. Runs only on the default branch.
+#
+# Safeguards: the scraper won't save a builder list that shrank sharply, and process_data.py
+# refuses to publish if key figures fall sharply vs the last build. Either fails this job,
+# so nothing is committed and the site keeps the last good data (and shows a "data is N days
+# old" notice after two weeks). If the drop is real, rerun manually with "force" ticked.
 on:
   schedule:
     - cron: "41 7 * * 1"   # Mondays 07:41 UTC (02:41 Toronto)
@@ -18,6 +24,10 @@ on:
       max_age_days:
         description: "Refresh entities older than this many days (each gets a stable age between half and all of it)"
         default: "27"
+      force:
+        description: "Publish even if the builder list shrank or the data checks fail (only if the change is real)"
+        default: false
+        type: boolean
 
 permissions:
   contents: write
@@ -45,10 +55,11 @@ jobs:
           python scrape.py
           --scope "${{ inputs.scope || 'priority' }}"
           --max-age-days "${{ inputs.max_age_days || '27' }}"
-          --rps 5 --workers 6 --time-budget 300
+          --rps 5 --workers 6 --time-budget 300 --inactive-per-run 2500
+          ${{ inputs.force && '--allow-shrink' || '' }}
 
-      - name: Build site data
-        run: python process_data.py
+      - name: Build site data (refuses to publish data that looks broken)
+        run: python process_data.py ${{ inputs.force && '--force' || '' }}
 
       - name: Test
         run: python -m pytest -q tests
@@ -58,7 +69,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A builders.json fetch_manifest.json recent_actions.json status_history.json Builder Umbrella PDO docs/data docs/feed.xml
+          git add -A builders.json fetch_manifest.json recent_actions.json status_history.json rating_history.json condo_history.json Builder Umbrella PDO docs/data docs/feed.xml
           if git diff --cached --quiet; then
             echo "No data changes."
             echo "pushed=false" >> "$GITHUB_OUTPUT"

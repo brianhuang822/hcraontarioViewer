@@ -239,6 +239,11 @@ h1, h2, h3 { line-height: 1.2; }
 .pill { display: inline-block; min-width: 1.4em; padding: 0 5px; border-radius: 99px; background: var(--accent); color: var(--accent-ink); font-size: .72rem; font-weight: 700; text-align: center; line-height: 1.5; }
 .watch-notice { background: var(--surface); border-left: 4px solid var(--accent); border-radius: 8px; padding: 10px 14px; margin: 0 0 14px; box-shadow: var(--shadow); font-size: .9rem; }
 .watch-notice[hidden] { display: none; }
+.stale-notice { background: var(--surface); border-left: 4px solid var(--serious); border-radius: 8px; padding: 10px 14px; margin: 0 0 14px; box-shadow: var(--shadow); font-size: .9rem; }
+.stale-notice[hidden] { display: none; }
+.tag-mini.warn { border-color: var(--serious); color: var(--ink); }
+.tbl.hist td, .tbl.hist th { white-space: nowrap; }
+.tbl.hist td:last-child { white-space: normal; min-width: 10em; }
 .watch-item { margin: 10px 0; }
 .watch-item .card { box-shadow: none; border-color: var(--hair); }
 .watch-item.changed .card { border-color: var(--accent); }

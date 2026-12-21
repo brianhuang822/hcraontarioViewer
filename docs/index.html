@@ -47,6 +47,7 @@
     <div class="kpi"><span class="kpi-label">HCRA builder list as of</span><span class="kpi-value" id="kDate">–</span></div>
   </section>
 
+  <p class="stale-notice" id="staleNotice" hidden></p>
   <p class="watch-notice" id="watchNotice" role="status" hidden></p>
 
   <!-- SEARCH -->
@@ -105,6 +106,7 @@
             <option value="convicted">Convicted</option>
             <option value="pconv">Director/officer convicted</option>
             <option value="linked">Linked to problem builder</option>
+            <option value="phoenix">Licensed after a linked problem</option>
             <option value="charged">Open charges</option>
             <option value="conditions">Licence conditions</option>
             <option value="owes">Owes Tarion</option>
@@ -247,7 +249,7 @@
     </table>
 
     <h3>4. People links and personal convictions (shown, not scored)</h3>
-    <p>HCRA publishes each builder's principals, directors and officers with its own ID for each person. This site uses that ID, never name matching, to find builders that share people. A builder is flagged <strong>Linked to problem builder</strong> when it shares someone with a builder whose licence was revoked, refused or suspended, that was convicted under Ontario new-home law, that was convicted of building without a licence, or that went through an insolvency proceeding. Links to builders with a pending HCRA proposal or that owe Tarion $10,000 or more are listed but don't set the flag. <strong>Director/officer convicted</strong> means a current principal, director or officer has a personal conviction on HCRA's record. <span id="peopleStats"></span></p>
+    <p>HCRA publishes each builder's principals, directors and officers with its own ID for each person. This site uses that ID, never name matching, to find builders that share people. A builder is flagged <strong>Linked to problem builder</strong> when it shares someone with a builder whose licence was revoked, refused or suspended, that was convicted under Ontario new-home law, that was convicted of building without a licence, or that went through an insolvency proceeding. Links to builders with a pending HCRA proposal or that owe Tarion $10,000 or more are listed but don't set the flag. <strong>Licensed after a linked problem</strong> means the builder was first licensed <em>after</em> a builder sharing one of its people already had one of those records on file, the pattern sometimes called a "phoenix" company. The date used is the earliest one HCRA's data supports: a conviction, an insolvency filing, an HCRA proposal, or the day a revoked, refused or suspended status was first seen in HCRA's list (the action itself may be older). When the order can't be shown from the data, the flag isn't set. <strong>Director/officer convicted</strong> means a current principal, director or officer has a personal conviction on HCRA's record. <span id="peopleStats"></span></p>
     <p>These flags <strong>don't change the rating</strong>. A link isn't wrongdoing, and HCRA's records don't say why each licence was refused or revoked. HCRA itself must consider the past conduct of an applicant's officers, directors and interested persons before granting a licence (New Home Construction Licensing Act, 2017, s. 38). Use the links to ask better questions, and read the linked builder's official profile. Sales contacts aren't included, and phone numbers aren't published here.</p>
 
     <h3>5. Confidence</h3>
@@ -261,7 +263,11 @@
       <li>Most active builders are refreshed regularly. Some long-inactive builders' details were last fetched <span id="oldestFetch">earlier</span>, and each profile shows its own fetch date.</li>
       <li>Things HCRA doesn't publish aren't here: online reviews, lawsuits, delays, quality of finishes.</li>
       <li>Licence status history starts from a January 2024 snapshot of HCRA's list. Each later change is dated to the week this site first saw it.</li>
+      <li>If the weekly refresh from HCRA stops, a notice at the top of the page says how old the data is. A refresh whose numbers drop sharply (a sign of a failed download) is not published.</li>
     </ul>
+
+    <h3>History</h3>
+    <p>Each weekly refresh keeps a copy of every builder's rating, warranty figures and red flags whenever they change, and of every condo project's status. Profiles show a <strong>Record over time</strong> table once there's more than one copy. The earliest copy is from a January 2024 download of HCRA's directory. Its ratings use today's method on the figures as they were then, measured against that time's Ontario average. HCRA gives no date for pending or in-progress condo projects, so those show how long this site has seen the same status.</p>
 
     <h3>Watchlist and feed</h3>
     <p>The watchlist lives only in your browser (local storage), and nothing about you is sent anywhere. The <a href="feed.xml">Atom/RSS feed</a> lists HCRA's recent actions and licence changes of the kind shown under HCRA actions.</p>

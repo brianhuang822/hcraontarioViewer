@@ -202,8 +202,19 @@ def _write(path, obj):
         json.dump(obj, f)
 
 
+def _index(out):
+    """Both halves of the split index, by id; also checks the split itself."""
+    first = json.load(open(out / "index.json"))
+    more = json.load(open(out / "index-more.json"))
+    assert all(b["k"] == "u" or b["st"].startswith("Licensed") for b in first["b"])
+    assert not any(b["k"] == "u" or b["st"].startswith("Licensed") for b in more["b"])
+    assert first["meta"]["more"] == len(more["b"])
+    return {b["id"]: b for b in first["b"] + more["b"]}
+
+
 def test_build_end_to_end(tmp_path):
     root = tmp_path
+    _write(root / "fetch_manifest.json", {"_list": "2026-12-21T07:41:00Z"})
     _write(root / "builders.json", [
         {"NAME": "Big Group", "ACCOUNTNUMBER": "900", "LICENSESTATUS": "NULL/UMBRELLA"},
         {"NAME": "Project Co (Lot 1) Ltd", "ACCOUNTNUMBER": "B1", "ADDRESS_2_CITY": "TORONTO", "LICENSESTATUS": "Licensed"},
@@ -237,14 +248,15 @@ def test_build_end_to_end(tmp_path):
     _write(root / "Builder" / "B1.json", {"builderSummary": [{"Umbrella": "Big Group", "Umbrella ID": "900",
                                                                "LICENCE_STATUS": "Licensed", "SUMM_TOTAL": 0}]})
     _write(root / "Builder" / "B2.json", {"builderSummary": [{"Umbrella_ID": None, "LICENCE_STATUS": "Licensed",
-                                                               "SUMM_TOTAL": 40, "SUMM_CC": 6, "WEBSITEURL": "solo.ca"}],
+                                                               "SUMM_TOTAL": 40, "SUMM_CC": 6, "WEBSITEURL": "solo.ca",
+                                                               "HCRA_INITIALLICENSEDATE": "2026-12-20 00:00:00"}],
                                           "builderConvictions": [], "builderNOPs": [],
                                           "builderPDOs": [pdo("111", "Pat Doe", "Principal"),
                                                           pdo("333", "Sales Person", "Sales & Marketing Contact")]})
     out = tmp_path / "out"
     meta = pdm.build(root=str(root), out_dir=str(out), today=TODAY, verbose=False)
-    index = {b["id"]: b for b in json.load(open(out / "index.json"))["b"]}
-    assert meta["total"] == 6 and meta["licensed"] == 3
+    index = _index(out)
+    assert meta["total"] == 6 and meta["licensed"] == 3 and meta["more"] == 2
     assert index["B1"]["g"] == 1 and index["B1"]["un"] == "Big Group" and index["B1"]["r"] > 3.5
     assert index["B2"]["r"] < 3.5 and index["B2"]["c"] == "Ajax"
     assert "r" not in index["B3"]  # no data -> not rated, never a free 5.0
@@ -253,8 +265,11 @@ def test_build_end_to_end(tmp_path):
     assert shard["B2"]["sb"]["final"] == index["B2"]["r"]
 
     # People: B2 shares director/principal 111 with revoked B5 -> linked flag, but no score change.
+    # B2 was first licensed (Dec 20) after B5's revoked status was on HCRA's list (Dec 14) -> phoenix.
     assert index["B2"]["f"] & pdm.FLAG_LINKED and not index["B4"].get("f", 0) & pdm.FLAG_LINKED
-    assert shard["B2"]["lk"] == [["B5", "revoked", ["Pat Doe"], 0]] and shard["B2"]["lkn"] == 1
+    assert index["B2"]["f"] & pdm.FLAG_PHOENIX and not index["B4"].get("f", 0) & pdm.FLAG_PHOENIX
+    assert shard["B2"]["lk"] == [["B5", "revoked", ["Pat Doe"], 0, "2026-12-14", "revoked", 1]]
+    assert shard["B2"]["lkn"] == 1
     assert [p[0] for p in shard["B2"]["pp"]] == ["111"]   # the sales contact is dropped
     assert "555" not in json.dumps(shard["B2"])            # contact details are never published
     assert not any("LINK" in a[0] or "people" in a[0].lower() for a in shard["B2"]["sb"]["adj"])
@@ -270,7 +285,7 @@ def test_build_end_to_end(tmp_path):
     recent = json.load(open(out / "recent.json"))
     assert recent["changes"][0]["id"] == "B5" and recent["changes"][0]["since"] == "2024-01-28"
     projects = json.load(open(out / "projects.json"))
-    assert projects == [["Bust Towers", "Cancelled", "Ottawa", "1 Main St", 90, "B5", "", 0]]
+    assert projects == [["Bust Towers", "Cancelled", "Ottawa", "1 Main St", 90, "B5", "", 0, ""]]
     insights = json.load(open(out / "insights.json"))
     assert sum(insights["ratingBins"]) == insights["rated"] == meta["ratedLicensed"]
     feed = (tmp_path / "feed.xml").read_text()
@@ -279,6 +294,33 @@ def test_build_end_to_end(tmp_path):
     assert "Gone Bust Homes" not in feed  # its change window (2024 -> 2026) is too wide to date
     ids = [line[4:-5] for line in feed.splitlines() if line.startswith("<id>")]
     assert ids and not any(" " in i for i in ids)  # Atom ids must be valid IRIs
+
+    # History: one copy per record so far, none shown on profiles yet.
+    rh = json.load(open(root / "rating_history.json"))
+    assert rh["B2"] == [["2026-12-21", index["B2"]["r"], 40, 6, 0, 0, 0, index["B2"]["f"]]]
+    assert "B3" not in rh and "rh" not in shard["B2"]
+    assert json.load(open(root / "condo_history.json")) == {"bust towers|1 main st": [["Cancelled", "2026-12-21"]]}
+
+    # Same day again: nothing new. A week later with more claims: a second copy, shown on the profile.
+    pdm.build(root=str(root), out_dir=str(out), today=TODAY, verbose=False)
+    assert json.load(open(root / "rating_history.json")) == rh
+    _write(root / "fetch_manifest.json", {"_list": "2026-12-28T07:41:00Z"})
+    b2 = json.load(open(root / "Builder" / "B2.json"))
+    b2["builderSummary"][0]["SUMM_MINOR"] = 3
+    _write(root / "Builder" / "B2.json", b2)
+    pdm.build(root=str(root), out_dir=str(out), today=TODAY, verbose=False)
+    shard = json.load(open(out / "d" / f"{pdm.shard_of('B2'):02d}.json"))
+    assert [h[0] for h in shard["B2"]["rh"]] == ["2026-12-21", "2026-12-28"] and shard["B2"]["rh"][-1][4] == 3
+    assert "rh" not in json.load(open(out / "d" / f"{pdm.shard_of('B4'):02d}.json"))["B4"]   # unchanged
+
+    # A list that suddenly lost most licensed builders is refused, and nothing is written.
+    before = (out / "index.json").read_text()
+    rows = json.load(open(root / "builders.json"))
+    _write(root / "builders.json", [r for r in rows if r["ACCOUNTNUMBER"] not in ("B1", "B2")])
+    with pytest.raises(pdm.DataCheckError, match="licensed fell"):
+        pdm.build(root=str(root), out_dir=str(out), today=TODAY, verbose=False)
+    assert (out / "index.json").read_text() == before
+    assert pdm.build(root=str(root), out_dir=str(out), today=TODAY, verbose=False, force=True)["licensed"] == 1
 
 
 def test_link_people_marks_same_group_and_orders_by_severity():
@@ -291,6 +333,72 @@ def test_link_people_marks_same_group_and_orders_by_severity():
     assert [l[0] for l in links["A"]] == ["O", "R"]      # outside-group revoked before same-group owes
     assert links["A"][1][3] is True and links["A"][0][3] is False
     assert "C" not in links and builders_of["1"] == ["A", "R"]
+
+
+def test_problem_date_picks_earliest_documented_event():
+    nops = [{"d": "2021-05-01"}]
+    conv = [{"s": "convicted", "dd": "2019-03-02", "cd": "2018-01-01"}, {"s": "withdrawn", "dd": "2010-01-01", "cd": ""}]
+    hist = [["Licensed", "2024-01-28"], ["Revoked", "2026-12-14"]]
+    assert pdm.problem_date(["revoked"], [], nops, [], hist) == ("2021-05-01", "nop")
+    assert pdm.problem_date(["revoked"], [], [], [], hist) == ("2026-12-14", "revoked")
+    assert pdm.problem_date(["revoked", "convicted"], conv, nops, [], hist) == ("2019-03-02", "conv")
+    assert pdm.problem_date(["insolvency"], [], [], [{"d": ""}, {"d": "2015-06-30"}], []) == ("2015-06-30", "ins")
+    assert pdm.problem_date(["revoked"], [], [], [], [["Licensed", "2024-01-28"]]) is None   # no date: no claim
+
+
+def test_phoenix_links_need_a_record_dated_before_first_licence():
+    rows = [("X", ["revoked"], ["1"], False), ("Y", ["owes"], ["1"], False), ("Z", ["insolvency"], ["2"], True)]
+    dates = {"X": ("2020-01-01", "nop"), "Y": ("2000-01-01", "nop"), "Z": ("2023-06-01", "ins")}
+    assert pdm.phoenix_links("2022-01-01", rows, dates) == {"X"}        # Y's reason doesn't count; Z is later
+    assert pdm.phoenix_links("2024-01-01", rows, dates) == {"X", "Z"}   # same-group counts too
+    assert pdm.phoenix_links("2019-01-01", rows, dates) == set()
+    assert pdm.phoenix_links("", rows, dates) == set()
+
+
+def test_rating_history_ignores_small_drift_and_replaces_same_day():
+    h = {}
+    snap = [3.5, 100, 1, 0, 0, 0, 0]
+    assert pdm.update_rating_history(h, {"B1": snap, "B2": None}, "2024-01-28") == 1
+    assert pdm.update_rating_history(h, {"B1": [3.6] + snap[1:]}, "2026-12-21") == 0   # Ontario average drift
+    assert pdm.update_rating_history(h, {"B1": [3.8] + snap[1:]}, "2026-12-21") == 1   # a real move
+    assert pdm.update_rating_history(h, {"B1": [3.9, 120, 1, 0, 0, 0, 0]}, "2026-12-21") == 1  # rebuilt same day
+    assert h == {"B1": [["2024-01-28"] + snap, ["2026-12-21", 3.9, 120, 1, 0, 0, 0, 0]]}
+    pdm.update_rating_history(h, {"B1": snap}, "2026-12-21")       # same day, back to the old values
+    assert h["B1"] == [["2024-01-28"] + snap]
+    pdm.update_rating_history(h, {"B1": snap[:-1] + [256]}, "2026-12-28")   # a new red flag alone counts
+    assert len(h["B1"]) == 2
+    pdm.update_rating_history(h, {"B1": snap}, "2026-01-01")       # older data never rewrites history
+    assert len(h["B1"]) == 2 and pdm.rating_snapshot(None, None, 0) is None
+
+
+def test_condo_history_tracks_first_seen_of_each_status():
+    h = {}
+    pdm.update_condo_history(h, {"a|1": "In Progress"}, "2024-01-28")
+    pdm.update_condo_history(h, {"a|1": "In Progress", "b|2": "Pending"}, "2026-12-21")
+    pdm.update_condo_history(h, {"a|1": "Completed"}, "2026-12-28")
+    pdm.update_condo_history(h, {"a|1": "Completed"}, "2027-01-04")
+    assert h == {"a|1": [["In Progress", "2024-01-28"], ["Completed", "2026-12-28"]], "b|2": [["Pending", "2026-12-21"]]}
+
+
+def test_dump_by_line_is_valid_json_with_one_key_per_line(tmp_path):
+    p = str(tmp_path / "h.json")
+    assert pdm.dump_by_line({"b": [[1, None]], "a": [["x", "2024-01-28"]]}, p)
+    assert open(p).read().splitlines()[1].startswith('"a":')
+    assert json.load(open(p)) == {"a": [["x", "2024-01-28"]], "b": [[1, None]]}
+    assert not pdm.dump_by_line({"a": [["x", "2024-01-28"]], "b": [[1, None]]}, p)   # unchanged: not rewritten
+
+
+def test_sanity_problems():
+    good = {"total": 48000, "licensed": 7000, "ratedLicensed": 5100, "popHomes": 470000, "projects": 7900,
+            "people": {"persons": 55000}, "listDate": "2026-12-21"}
+    assert pdm.sanity_problems(good, None) == [] and pdm.sanity_problems(good, good) == []
+    week = dict(good, licensed=6900, ratedLicensed=5050, listDate="2026-12-28")
+    assert pdm.sanity_problems(week, good) == []
+    broken = dict(good, ratedLicensed=1200, popHomes=90000, people={"persons": 100})
+    msgs = " | ".join(pdm.sanity_problems(broken, good))
+    assert "rated" in msgs and "popHomes" in msgs and "persons" in msgs
+    assert pdm.sanity_problems(dict(good, listDate="2026-01-01"), good)   # older data than what's live
+    assert pdm.sanity_problems({"total": 6, "licensed": 3, "ratedLicensed": 1}, None) == []   # tiny fixtures pass
 
 
 def test_link_reasons_thresholds():
@@ -333,6 +441,45 @@ def test_plan_prioritises_licensed_and_skips_fresh(tmp_path, monkeypatch):
     assert ids[0] == "B4" and "B5" in ids and "77" in ids and "B5b" in ids
     assert "B6" not in ids and "B7" not in ids
     assert "B6" in [j[2] for j in scrape.plan_entities(builders, manifest, "all", 20)]
+
+
+def test_plan_adds_capped_inactive_backlog_oldest_first(tmp_path, monkeypatch):
+    monkeypatch.setattr(scrape, "ROOT", str(tmp_path))
+    builders = []
+    for i in range(5):
+        _write(tmp_path / "Builder" / f"B{i}.json", {"builderSummary": [{"LICENCE_STATUS": "Expired"}]})
+        builders.append({"ACCOUNTNUMBER": f"B{i}", "LICENSESTATUS": "Expired"})
+    manifest = {"Builder/B0": "2026-12-01T00:00:00Z",   # fresh: not due at a 180-day age
+                "Builder/B1": "2026-01-01T00:00:00Z",   # due
+                "Builder/B2": "2025-01-01T00:00:00Z"}   # due, older; B3 and B4 date from the 2024 cache
+    now = scrape.datetime(2026, 12, 21, tzinfo=scrape.timezone.utc)
+    plan = lambda cap: [j[2] for j in scrape.plan_entities(builders, manifest, "priority", 20, now=now,
+                                                            inactive_max_age_days=180, inactive_cap=cap)]
+    assert plan(0) == []
+    assert plan(3) == ["B2", "B3", "B4"]          # oldest first: 2024 cache, then 2025
+    assert plan(10) == ["B1", "B2", "B3", "B4"]
+    assert "B0" in [j[2] for j in scrape.plan_entities(builders, manifest, "all", 20, now=now)]
+
+
+def test_list_problems_refuses_a_shrunken_list():
+    old = [{"ACCOUNTNUMBER": f"B{i}", "LICENSESTATUS": "Licensed" if i < 50 else "Expired"} for i in range(100)]
+    assert scrape.list_problems(old, old) == [] and scrape.list_problems(old, []) == []
+    assert scrape.list_problems(old[:80], old)                     # lost 20% of entities
+    unlicensed = [dict(r, LICENSESTATUS="Expired") for r in old]
+    assert "licensed" in scrape.list_problems(unlicensed, old)[0]
+
+
+def test_empty_summary_does_not_overwrite_cached_record(tmp_path, monkeypatch):
+    monkeypatch.setattr(scrape, "ROOT", str(tmp_path))
+    _write(tmp_path / "Builder" / "B1.json", {"builderSummary": [{"SUMM_TOTAL": 10}]})
+
+    class Fake:
+        def get(self, path, params=None):
+            return []
+    with pytest.raises(RuntimeError, match="empty summary"):
+        scrape.fetch_entity(Fake(), "builder", "B1", "Builder", ["builderSummary"])
+    assert json.load(open(tmp_path / "Builder" / "B1.json"))["builderSummary"] == [{"SUMM_TOTAL": 10}]
+    assert scrape.fetch_entity(Fake(), "builder", "B1", "Builder", ["builderConvictions"])   # other lists may be empty
 
 
 def test_plan_refreshes_people_of_fresh_licensed_builder(tmp_path, monkeypatch):
