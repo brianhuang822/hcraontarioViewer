@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60351",
+            "Account_Number": "B60351",
             "Umbrella": "Lanterra Developments",
-            "Umbrella ID": "12380291",
-            "VB_NAME": "Lanterra 263 Adelaide Developments Limited",
+            "Umbrella_ID": "12380291",
+            "VB_Name": "Lanterra 263 Adelaide Developments Limited",
             "OPERATINGNAME": "Lanterra 263 Adelaide Developments Limited",
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2021-07-16",
+            "HCRA_INITIALLICENSEDATE": "2021-07-16 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-17 13:10:41.000 +0000",
-            "Expiry Date": "2024-07-17",
+            "HCRA_LICENSERENEWEDON": "2026-09-10T16:16:27.000Z",
+            "Expiry_Date": "2027-07-17 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "2811 Dufferin Street",
             "TELEPHONE": "416-635-7424",
@@ -18,18 +18,18 @@
             "WEBSITEURL": null,
             "EMAIL": "mdebrincat@lanterradev.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -333,15 +333,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Natasha The Residences",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Natasha The Residences",
+            "Project_Status": "In Progress",
             "Location": "TORONTO",
-            "Address": " 263 Adelaide Street ",
-            "# of Units": 420,
-            "# of Terminations": null,
+            "Address": "263 Adelaide Street",
+            "#_of_Units": 420,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

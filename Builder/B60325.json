@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60325",
-            "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Oak & Noble Developments Inc.",
+            "Account_Number": "B60325",
+            "Umbrella": "Oak & Noble",
+            "Umbrella_ID": "500002983",
+            "VB_Name": "Oak & Noble Developments Inc.",
             "OPERATINGNAME": null,
-            "CITY": "West Montrose",
-            "HCRA_INITIALLICENSEDATE": "2021-06-30",
+            "CITY": "Waterloo",
+            "HCRA_INITIALLICENSEDATE": "2021-06-30 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-02 20:07:46.000 +0000",
-            "Expiry Date": "2024-07-01",
+            "HCRA_LICENSERENEWEDON": "2026-09-11T15:00:10.000Z",
+            "Expiry_Date": "2027-07-01 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
-            "ADDRESS": "21 Granbridge Drive",
+            "ADDRESS": "225 Bathurst Drive",
             "TELEPHONE": "519-572-1353",
             "FAX": null,
-            "WEBSITEURL": null,
-            "EMAIL": "nathan@hallmanbuildingco.ca",
-            "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
-            "TAB": null,
-            "BREACH": null,
+            "WEBSITEURL": "https://www.oakandnoble.ca",
+            "EMAIL": "nathan@oakandnoble.ca",
+            "ACCOUNTNUMBER": "B60325",
+            "Total_Outstanding_Amount": 0,
+            "TAB": 0,
+            "BREACH": 0,
             "SUMM_FREEHOLD": 5,
             "SUMM_CONDO": 0,
             "SUMM_TOTAL": 5,
-            "SUMM_CC": 1,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_CC": 4,
+            "SUMM_MINOR": 2,
+            "SUMM_MINOR_AMT": 29289.37,
+            "SUMM_MAJOR": 1,
+            "SUMM_MAJOR_AMT": 37705.06,
+            "SUMM_TOTAL_CLAIMS": 66994.43
         }
     ],
     "builderPDOs": [
@@ -77,27 +77,7 @@
             "MEMBERLICENCESTATUS": null
         }
     ],
-    "builderCondoProjects": [
-        {
-            "Condo Project Name": "Millside Towns",
-            "Project Status": "In Progress",
-            "Location": "WELLESLEY",
-            "Address": " 1016 Doering St. ",
-            "# of Units": 15,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Millside Towns",
-            "Project Status": "In Progress",
-            "Location": "WELLESLEY",
-            "Address": " 1016 Doering St. ",
-            "# of Units": 7,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        }
-    ],
-    "builderConditions": []
+    "builderCondoProjects": [],
+    "builderConditions": [],
+    "builderNOPs": []
 }

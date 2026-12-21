@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60169",
+            "Account_Number": "B60169",
             "Umbrella": "Emblem Developments",
-            "Umbrella ID": "12553001",
-            "VB_NAME": "Mississauga II GP Inc.",
+            "Umbrella_ID": "12553001",
+            "VB_Name": "Mississauga II GP Inc.",
             "OPERATINGNAME": "Mississauga II GP Inc.",
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2021-05-25",
+            "HCRA_INITIALLICENSEDATE": "2021-05-25 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-20 16:27:02.000 +0000",
-            "Expiry Date": "2024-05-26",
+            "HCRA_LICENSERENEWEDON": "2026-03-30T14:45:03.000Z",
+            "Expiry_Date": "2027-05-26 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1819 Yonge Street",
             "TELEPHONE": "416-865-8620",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "http://www.emblemdevcorp.com",
             "EMAIL": "kpashootan@emblemdevcorp.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 405,
+            "SUMM_TOTAL": 405,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -113,15 +113,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Arte",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Arte",
+            "Project_Status": "Completed",
             "Location": "MISSISSAUGA",
-            "Address": " 3009 Novar Road ",
-            "# of Units": 427,
-            "# of Terminations": null,
+            "Address": "Novar Road / Agnes Street",
+            "#_of_Units": 427,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2025-09-04 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

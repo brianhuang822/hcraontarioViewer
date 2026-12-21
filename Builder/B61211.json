@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B61211",
+            "Account_Number": "B61211",
             "Umbrella": "Edenbrook Homes",
-            "Umbrella ID": "11247",
-            "VB_NAME": "Edenbrook (Niagara) Inc.",
-            "OPERATINGNAME": "Edenbrook (Niagara) Inc.",
+            "Umbrella_ID": "11247",
+            "VB_Name": "Edenbrook (Niagara) Inc.",
+            "OPERATINGNAME": null,
             "CITY": "Concord",
-            "HCRA_INITIALLICENSEDATE": "2022-04-13",
+            "HCRA_INITIALLICENSEDATE": "2022-04-13 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-07-21 13:36:48.000 +0000",
-            "Expiry Date": "2024-04-14",
+            "HCRA_LICENSERENEWEDON": "2026-05-28T19:38:37.000Z",
+            "Expiry_Date": "2027-04-14 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "260 Edgeley Boulevard",
             "TELEPHONE": "905-738-9177",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "https://www.edenbrookhomes.com",
             "EMAIL": "office@edenbrookhomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -189,15 +189,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Rivertowns In Niagara",
-            "Project Status": null,
+            "Condo_Project_Name": "Rivertowns In Niagara",
+            "Project_Status": "Pending",
             "Location": "NIAGARA FALLS",
             "Address": "  Mears Crescent ",
-            "# of Units": 45,
-            "# of Terminations": null,
+            "#_of_Units": 45,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

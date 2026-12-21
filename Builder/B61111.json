@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B61111",
+            "Account_Number": "B61111",
             "Umbrella": "Pine Valley",
-            "Umbrella ID": "12543889",
-            "VB_NAME": "Pine Valley Beaverton Homes Ltd.",
+            "Umbrella_ID": "12543889",
+            "VB_Name": "Pine Valley Beaverton Homes Ltd.",
             "OPERATINGNAME": "Pine Valley Beaverton Homes Ltd.",
             "CITY": "Mississauga",
-            "HCRA_INITIALLICENSEDATE": "2022-03-18",
+            "HCRA_INITIALLICENSEDATE": "2022-03-18 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-03-23 20:54:55.000 +0000",
-            "Expiry Date": "2024-03-19",
+            "HCRA_LICENSERENEWEDON": "2026-02-02T15:53:59.000Z",
+            "Expiry_Date": "2027-03-19 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "2444 Haines Road",
             "TELEPHONE": "905-277-5050",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "https://www.pinevalleyestatesltd.com",
             "EMAIL": "mpiazza@pinevalleyestatesltd.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -138,5 +138,33 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": [
+        {
+            "NOP_ID": "155",
+            "LICENCE_NUMBER": "B61111",
+            "VB_IN_COMPLIANCE": "true",
+            "LICENCE_ACTION": "NOP to Make a Compliance Order",
+            "STATUS_REASON": "Licensed",
+            "LICENSE_STATUS_DISPLAY_OBD": "Licensed",
+            "LICENSE_STATUS_SEQ": "3",
+            "LIC_ACTN_RNK": "1",
+            "DUE_DATE": "2025-03-24T00:00:00.000Z",
+            "COMPLETED_BY": null,
+            "CREATED_ON_DATE": "2025-11-25T00:00:00.000Z",
+            "SHOW_ON_OBD_FLAG": "true",
+            "LIC_JOIN_FLAG": "true",
+            "DATE_ISSUED": "2025-03-24T00:00:00.000Z",
+            "PROFILE_BANNER": "NOTICE OF PROPOSAL TO MAKE A COMPLIANCE ORDER ISSUED",
+            "CUSTOMER_VALUE": "Pine Valley Beaverton Homes Ltd.",
+            "OBD_HEADER_VALUE": "COMPLIANCE ORDER",
+            "ACTION_VALUE": "NOP to Make a Compliance Order",
+            "DOCUMENT_NAME": "Notice of Proposal to Make a Compliance Order",
+            "SHAREPOINT_URL": "https://hcraontario.sharepoint.com/:b:/s/CRMProdPublic/IQAGDdhG8R5VQ6B2fFfp0QGaAVuXL5PrrInBs_2R_Buxcfw",
+            "SYS_CREATION_USERID": "sqladminuser",
+            "SYS_CREATION_TS": "2026-12-20T05:05:46.527Z",
+            "SYS_LAST_MODIFIED_USERID": "sqladminuser",
+            "SYS_LAST_MODIFIED_TS": "2026-12-20T05:05:46.527Z"
+        }
+    ]
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60140",
+            "Account_Number": "B60140",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Taska Construction Ltd.",
+            "Umbrella_ID": null,
+            "VB_Name": "Taska Construction Ltd.",
             "OPERATINGNAME": null,
             "CITY": "Limoges",
-            "HCRA_INITIALLICENSEDATE": "2021-06-22",
+            "HCRA_INITIALLICENSEDATE": "2021-06-22 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-03 19:24:14.000 +0000",
-            "Expiry Date": "2024-06-23",
+            "HCRA_LICENSERENEWEDON": "2026-05-22T13:23:02.000Z",
+            "Expiry_Date": "2027-06-23 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "108 Asselin Street",
             "TELEPHONE": "613-868-7663",
@@ -18,18 +18,18 @@
             "WEBSITEURL": null,
             "EMAIL": "chris@taskacon.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 1,
             "SUMM_CONDO": 0,
             "SUMM_TOTAL": 1,
             "SUMM_CC": 1,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 2392,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 2392
         }
     ],
     "builderPDOs": [
@@ -71,5 +71,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B62099",
+            "Account_Number": "B62099",
             "Umbrella": "Harhay Construction Management",
-            "Umbrella ID": "11913566",
-            "VB_NAME": "900 TEM Inc., as general partner of and on behalf of 900 TEM Limited Partnership",
+            "Umbrella_ID": "11913566",
+            "VB_Name": "900 TEM Inc., as general partner of and on behalf of 900 TEM Limited Partnership",
             "OPERATINGNAME": "900 TEM Inc., as general partner of and on behalf of 900 TEM Limited Partnership",
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2023-04-12",
+            "HCRA_INITIALLICENSEDATE": "2023-04-12 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-12 19:19:41.000 +0000",
-            "Expiry Date": "2024-04-13",
+            "HCRA_LICENSERENEWEDON": "2026-03-20T20:30:46.000Z",
+            "Expiry_Date": "2027-04-13 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "540 Richmond Street West",
             "TELEPHONE": "416-626-7141",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "https://www.harhay.ca",
             "EMAIL": "charhay@harhay.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -209,6 +209,18 @@
             "MEMBERLICENCESTATUS": "Expired"
         }
     ],
-    "builderCondoProjects": [],
-    "builderConditions": []
+    "builderCondoProjects": [
+        {
+            "Condo_Project_Name": "The 9Hundred Signature Residences by Harhay Developments",
+            "Project_Status": "Cancelled",
+            "Location": "ETOBICOKE",
+            "Address": "900 - 940 The East Mall",
+            "#_of_Units": 386,
+            "#_of_Terminations": 140,
+            "HCRA_CANCELLATIONREASON": "Vendor unable to obtain satisfactory financing;Sales threshold not met",
+            "Last_Status_Update": null
+        }
+    ],
+    "builderConditions": [],
+    "builderNOPs": []
 }

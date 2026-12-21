@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B61871",
+            "Account_Number": "B61871",
             "Umbrella": "Treasure Hill",
-            "Umbrella ID": "12045635",
-            "VB_NAME": "Jacada Properties Inc.",
+            "Umbrella_ID": "12045635",
+            "VB_Name": "Jacada Properties Inc.",
             "OPERATINGNAME": "Jacada Properties Inc.",
             "CITY": "Vaughan",
-            "HCRA_INITIALLICENSEDATE": "2023-01-31",
+            "HCRA_INITIALLICENSEDATE": "2023-01-31 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2024-01-22 19:54:05.000 +0000",
-            "Expiry Date": "2025-02-01",
+            "HCRA_LICENSERENEWEDON": "2026-03-17T16:52:27.000Z",
+            "Expiry_Date": "2027-02-01 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "101 Bradwick Drive",
             "TELEPHONE": "416-987-5500",
             "FAX": null,
             "WEBSITEURL": "https://treasurehill.com",
-            "EMAIL": "joyceb@treasurehill.com",
+            "EMAIL": "tarion@treasurehill.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": null,
-            "SUMM_CONDO": null,
-            "SUMM_TOTAL": null,
-            "SUMM_CC": null,
-            "SUMM_MINOR": null,
-            "SUMM_MINOR_AMT": null,
-            "SUMM_MAJOR": null,
-            "SUMM_MAJOR_AMT": null,
-            "SUMM_TOTAL_CLAIMS": null
+            "SUMM_FREEHOLD": 0,
+            "SUMM_CONDO": 217,
+            "SUMM_TOTAL": 217,
+            "SUMM_CC": 0,
+            "SUMM_MINOR": 0,
+            "SUMM_MINOR_AMT": 0,
+            "SUMM_MAJOR": 0,
+            "SUMM_MAJOR_AMT": 0,
+            "SUMM_TOTAL_CLAIMS": 0
         }
     ],
     "builderPDOs": [
@@ -952,6 +952,18 @@
             "MEMBERLICENCESTATUS": "Licensed"
         }
     ],
-    "builderCondoProjects": [],
-    "builderConditions": []
+    "builderCondoProjects": [
+        {
+            "Condo_Project_Name": "Jacada Properties Inc.",
+            "Project_Status": "Pending",
+            "Location": "RICHMOND HILL",
+            "Address": "1577-1621 Major Mackenzie",
+            "#_of_Units": 217,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        }
+    ],
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60808",
+            "Account_Number": "B60808",
             "Umbrella": "HIP Developments",
-            "Umbrella ID": "12538605",
-            "VB_NAME": "HIP Post LP",
-            "OPERATINGNAME": "HIP Post LP",
+            "Umbrella_ID": "12538605",
+            "VB_Name": "HIP Post LP",
+            "OPERATINGNAME": null,
             "CITY": "Waterloo",
-            "HCRA_INITIALLICENSEDATE": "2021-12-01",
+            "HCRA_INITIALLICENSEDATE": "2021-12-01 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-10-25 14:59:22.000 +0000",
-            "Expiry Date": "2024-12-02",
+            "HCRA_LICENSERENEWEDON": "2026-10-30T18:53:16.000Z",
+            "Expiry_Date": "2027-12-02 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "700 Rupert Street",
             "TELEPHONE": "519-886-8855",
@@ -18,7 +18,7 @@
             "WEBSITEURL": null,
             "EMAIL": "christine@hipdevelopments.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -232,15 +232,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Strata",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Strata",
+            "Project_Status": "In Progress",
             "Location": "WATERLOO",
-            "Address": " 70 King Street North ",
-            "# of Units": 243,
-            "# of Terminations": null,
+            "Address": "70 King Street North",
+            "#_of_Units": 243,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

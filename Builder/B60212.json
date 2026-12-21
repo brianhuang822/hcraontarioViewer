@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60212",
+            "Account_Number": "B60212",
             "Umbrella": "Sierra Homes",
-            "Umbrella ID": "12001595",
-            "VB_NAME": "4005 Hickory Drive Ltd.",
+            "Umbrella_ID": "12001595",
+            "VB_Name": "4005 Hickory Drive Ltd.",
             "OPERATINGNAME": "4005 Hickory Drive Ltd.",
             "CITY": "North York",
-            "HCRA_INITIALLICENSEDATE": "2021-05-20",
+            "HCRA_INITIALLICENSEDATE": "2021-05-20 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-20 04:00:00.000 +0000",
-            "Expiry Date": "2024-05-21",
+            "HCRA_LICENSERENEWEDON": "2026-03-23T21:30:15.000Z",
+            "Expiry_Date": "2027-05-21 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1090 Don Mills Road",
             "TELEPHONE": "416-642-0032",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "http://www.sierra.ca",
             "EMAIL": "leigh@sierra.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 102,
+            "SUMM_TOTAL": 102,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -213,15 +213,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Applewood Towns",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Applewood Towns",
+            "Project_Status": "Completed",
             "Location": "MISSISSAUGA",
-            "Address": " 4005 Hickory Drive ",
-            "# of Units": 102,
-            "# of Terminations": null,
+            "Address": "Hickory Drive",
+            "#_of_Units": 102,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2024-12-09 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

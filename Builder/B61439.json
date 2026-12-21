@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B61439",
+            "Account_Number": "B61439",
             "Umbrella": "Plazacorp Investments",
-            "Umbrella ID": "10076",
-            "VB_NAME": "Maitland Residences Corp.",
+            "Umbrella_ID": "10076",
+            "VB_Name": "Maitland Residences Corp.",
             "OPERATINGNAME": "Maitland Residences Corp.",
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2022-05-26",
+            "HCRA_INITIALLICENSEDATE": "2022-05-26 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-27 15:40:19.000 +0000",
-            "Expiry Date": "2024-05-27",
+            "HCRA_LICENSERENEWEDON": "2026-04-01T13:02:12.000Z",
+            "Expiry_Date": "2027-05-27 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "10 Wanless Avenue",
             "TELEPHONE": "416-481-2222",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "https://www.pureplaza.com",
             "EMAIL": "info@plazacorp.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -458,15 +458,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Yonge at Wellesley Station",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Yonge at Wellesley Station",
+            "Project_Status": "In Progress",
             "Location": "TORONTO",
-            "Address": " 22-28 Maitland Street ",
-            "# of Units": 502,
-            "# of Terminations": null,
+            "Address": "22-28 Maitland Street",
+            "#_of_Units": 502,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

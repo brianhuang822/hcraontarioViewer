@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60038",
+            "Account_Number": "B60038",
             "Umbrella": "Minto",
-            "Umbrella ID": "10382",
-            "VB_NAME": "Minto (Harmony Road) Limited Partnership, by its general partner Minto (Harmony Road) GP Inc.",
+            "Umbrella_ID": "10382",
+            "VB_Name": "Minto (Harmony Road) Limited Partnership, by its general partner Minto (Harmony Road) GP Inc.",
             "OPERATINGNAME": "Minto (Harmony Road) Limited Partnership, by its general partner Minto (Harmony Road) GP Inc.",
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2021-03-29",
+            "HCRA_INITIALLICENSEDATE": "2021-03-29 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-07-14 15:37:16.000 +0000",
-            "Expiry Date": "2024-03-30",
+            "HCRA_LICENSERENEWEDON": "2026-02-02T18:43:07.000Z",
+            "Expiry_Date": "2027-03-30 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "4101 Yonge Street",
             "TELEPHONE": "416-977-0777",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "https://www.minto.com",
             "EMAIL": "sales@minto.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 49,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 49,
+            "SUMM_FREEHOLD": 111,
+            "SUMM_CONDO": 167,
+            "SUMM_TOTAL": 278,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -689,15 +689,36 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Heights of Harmony Phase 2A",
-            "Project Status": null,
+            "Condo_Project_Name": "Heights of Harmony Phase 2A",
+            "Project_Status": "In Progress",
             "Location": "OSHAWA",
-            "Address": " 2466 Harmony Road North ",
-            "# of Units": 168,
-            "# of Terminations": null,
+            "Address": "2466 Harmony Road North",
+            "#_of_Units": 168,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Heights Of Harmony Phase 2B",
+            "Project_Status": "In Progress",
+            "Location": "OSHAWA",
+            "Address": "2466 Harmony Road North",
+            "#_of_Units": 72,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Heights Of Harmony Phase 2B",
+            "Project_Status": "In Progress",
+            "Location": "OSHAWA",
+            "Address": "2466 Harmony Road North",
+            "#_of_Units": 64,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

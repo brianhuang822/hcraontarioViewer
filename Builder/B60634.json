@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60634",
-            "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Evergreen Estates Inc.",
+            "Account_Number": "B60634",
+            "Umbrella": "Tarbutt Construction",
+            "Umbrella_ID": "12548078",
+            "VB_Name": "Evergreen Estates Inc.",
             "OPERATINGNAME": "Evergreen Estates Inc.",
             "CITY": "Grimsby",
-            "HCRA_INITIALLICENSEDATE": "2021-10-04",
+            "HCRA_INITIALLICENSEDATE": "2021-10-04 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-10-24 13:56:17.000 +0000",
-            "Expiry Date": "2024-10-05",
+            "HCRA_LICENSERENEWEDON": "2026-11-17T14:53:43.000Z",
+            "Expiry_Date": "2027-10-05 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "189 South Service Road",
             "TELEPHONE": "905-945-1748",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "http://www.evergreenestatehomes.ca",
             "EMAIL": "jim@tarbutt.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": null,
-            "SUMM_CONDO": null,
-            "SUMM_TOTAL": null,
-            "SUMM_CC": null,
-            "SUMM_MINOR": null,
-            "SUMM_MINOR_AMT": null,
-            "SUMM_MAJOR": null,
-            "SUMM_MAJOR_AMT": null,
-            "SUMM_TOTAL_CLAIMS": null
+            "SUMM_FREEHOLD": 1,
+            "SUMM_CONDO": 15,
+            "SUMM_TOTAL": 16,
+            "SUMM_CC": 0,
+            "SUMM_MINOR": 0,
+            "SUMM_MINOR_AMT": 0,
+            "SUMM_MAJOR": 0,
+            "SUMM_MAJOR_AMT": 0,
+            "SUMM_TOTAL_CLAIMS": 0
         }
     ],
     "builderPDOs": [
@@ -72,15 +72,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Evergreen Estates Homes",
-            "Project Status": null,
+            "Condo_Project_Name": "Evergreen Estates Homes",
+            "Project_Status": "Pending",
             "Location": "GRIMSBY",
-            "Address": " 9-11 Kerman Avenue ",
-            "# of Units": 44,
-            "# of Terminations": null,
+            "Address": "9-11 Kerman Avenue",
+            "#_of_Units": 40,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

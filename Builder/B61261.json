@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B61261",
+            "Account_Number": "B61261",
             "Umbrella": "Great Gulf Homes",
-            "Umbrella ID": "1487",
-            "VB_NAME": "GG Duncan Inc.",
+            "Umbrella_ID": "1487",
+            "VB_Name": "GG Duncan Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2022-04-07",
+            "HCRA_INITIALLICENSEDATE": "2022-04-07 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-26 20:21:56.000 +0000",
-            "Expiry Date": "2024-04-08",
+            "HCRA_LICENSERENEWEDON": "2026-05-26T21:42:29.000Z",
+            "Expiry_Date": "2027-04-08 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "351 King Street East, 13th Floor",
             "TELEPHONE": "416-449-1340",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "https://www.greatgulf.com",
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -1201,15 +1201,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Forma",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Forma",
+            "Project_Status": "In Progress",
             "Location": "TORONTO",
-            "Address": " 266 King Street West ",
-            "# of Units": 864,
-            "# of Terminations": null,
+            "Address": "266 King Street West",
+            "#_of_Units": 855,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

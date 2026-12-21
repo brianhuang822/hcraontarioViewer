@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60747",
+            "Account_Number": "B60747",
             "Umbrella": "Paradise Homes",
-            "Umbrella ID": "3478",
-            "VB_NAME": "PD Wellington (Homes) Inc.",
+            "Umbrella_ID": "3478",
+            "VB_Name": "PD Wellington (Homes) Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2021-11-09",
+            "HCRA_INITIALLICENSEDATE": "2021-11-09 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-10-31 05:00:29.000 +0000",
-            "Expiry Date": "2024-11-10",
+            "HCRA_LICENSERENEWEDON": "2026-11-20T22:24:48.000Z",
+            "Expiry_Date": "2027-11-10 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1 Herons Hill Way",
             "TELEPHONE": "416-756-1972",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "http://www.paradisedevelopments.com",
             "EMAIL": "info@paradisedevelopments.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 18,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 18,
+            "SUMM_FREEHOLD": 31,
+            "SUMM_CONDO": 81,
+            "SUMM_TOTAL": 112,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -637,25 +637,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Aurora Trails East",
-            "Project Status": null,
+            "Condo_Project_Name": "Aurora Trails West",
+            "Project_Status": "In Progress",
             "Location": "AURORA",
-            "Address": "  Wellington Street E & Mavrinac Boulevard ",
-            "# of Units": 81,
-            "# of Terminations": null,
+            "Address": "Wellington St & Mavrinac Blvd",
+            "#_of_Units": 130,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "Aurora Trails West",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Aurora Trails East",
+            "Project_Status": "Pending",
             "Location": "AURORA",
-            "Address": "  Wellington St & Mavrinac Blvd ",
-            "# of Units": 130,
-            "# of Terminations": null,
+            "Address": "Wellington Street E & Mavrinac Boulevard",
+            "#_of_Units": 81,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

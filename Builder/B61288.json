@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B61288",
+            "Account_Number": "B61288",
             "Umbrella": "Starlane Homes",
-            "Umbrella ID": "3489",
-            "VB_NAME": "Fiano Crest Builders Corp.",
+            "Umbrella_ID": "3489",
+            "VB_Name": "Fiano Crest Builders Corp.",
             "OPERATINGNAME": "Fiano Crest Builders Corp.",
             "CITY": "Vaughan",
-            "HCRA_INITIALLICENSEDATE": "2022-04-21",
+            "HCRA_INITIALLICENSEDATE": "2022-04-21 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-05 21:20:08.000 +0000",
-            "Expiry Date": "2024-04-22",
+            "HCRA_LICENSERENEWEDON": "2026-05-25T18:02:01.000Z",
+            "Expiry_Date": "2027-04-22 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "8600 Dufferin Street",
             "TELEPHONE": "416-736-8854",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "http://www.starlanehomes.com",
             "EMAIL": "annaritar@starlanehomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": null,
-            "SUMM_CONDO": null,
-            "SUMM_TOTAL": null,
-            "SUMM_CC": null,
-            "SUMM_MINOR": null,
-            "SUMM_MINOR_AMT": null,
-            "SUMM_MAJOR": null,
-            "SUMM_MAJOR_AMT": null,
-            "SUMM_TOTAL_CLAIMS": null
+            "SUMM_FREEHOLD": 89,
+            "SUMM_CONDO": 0,
+            "SUMM_TOTAL": 89,
+            "SUMM_CC": 0,
+            "SUMM_MINOR": 0,
+            "SUMM_MINOR_AMT": 0,
+            "SUMM_MAJOR": 0,
+            "SUMM_MAJOR_AMT": 0,
+            "SUMM_TOTAL_CLAIMS": 0
         }
     ],
     "builderPDOs": [
@@ -1131,5 +1131,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

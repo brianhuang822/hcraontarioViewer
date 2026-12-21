@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60437",
+            "Account_Number": "B60437",
             "Umbrella": "Concord CityPlace",
-            "Umbrella ID": "12143241",
-            "VB_NAME": "Concord Properties Developments Corp.",
+            "Umbrella_ID": "12143241",
+            "VB_Name": "Concord Properties Developments Corp.",
             "OPERATINGNAME": "Concord Properties Developments Corp.",
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2021-09-13",
+            "HCRA_INITIALLICENSEDATE": "2021-09-13 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-07-25 17:27:16.000 +0000",
-            "Expiry Date": "2024-09-14",
+            "HCRA_LICENSERENEWEDON": "2026-07-20T16:43:26.000Z",
+            "Expiry_Date": "2027-09-14 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "82 Queens Wharf Road",
             "TELEPHONE": "416-813-0333",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "http://www.concordadex.com",
             "EMAIL": "Omair.Qubti@concordadex.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -194,25 +194,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Concord Sky",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Concord Sky",
+            "Project_Status": "In Progress",
             "Location": "TORONTO",
-            "Address": " 363-373 Yonge Street ",
-            "# of Units": 507,
-            "# of Terminations": null,
+            "Address": "363 Yonge Street",
+            "#_of_Units": 842,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "Concord Sky",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Concord Sky",
+            "Project_Status": "In Progress",
             "Location": "TORONTO",
-            "Address": " 363-373 Yonge Street ",
-            "# of Units": 614,
-            "# of Terminations": null,
+            "Address": "385 Yonge Street",
+            "#_of_Units": 566,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

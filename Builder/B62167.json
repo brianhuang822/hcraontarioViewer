@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B62167",
+            "Account_Number": "B62167",
             "Umbrella": "CentreCourt Developments",
-            "Umbrella ID": "12542233",
-            "VB_NAME": "PTC T3 Inc. as general partner of and on behalf of PTC T3 LP",
+            "Umbrella_ID": "12542233",
+            "VB_Name": "PTC T3 Inc. as general partner of and on behalf of PTC T3 LP",
             "OPERATINGNAME": "PTC T3 Inc. as general partner of and on behalf of PTC T3 LP",
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2023-05-09",
+            "HCRA_INITIALLICENSEDATE": "2023-05-09 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-09 12:43:51.000 +0000",
-            "Expiry Date": "2024-05-10",
+            "HCRA_LICENSERENEWEDON": "2026-06-30T19:35:08.000Z",
+            "Expiry_Date": "2027-05-10 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "134 Peter Street",
             "TELEPHONE": "416-324-2499",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "https://www.centrecourt.com/",
             "EMAIL": "jlevinoff@centrecourt.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -479,15 +479,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Pickering City Centre Condos Tower 3",
-            "Project Status": null,
+            "Condo_Project_Name": "Pickering City Centre Condos Tower 3",
+            "Project_Status": "Pending",
             "Location": "PICKERING",
-            "Address": " 1355 Kingston Road ",
-            "# of Units": 585,
-            "# of Terminations": null,
+            "Address": "1355 Kingston Road",
+            "#_of_Units": 585,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

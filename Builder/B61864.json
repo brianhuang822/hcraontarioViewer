@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B61864",
+            "Account_Number": "B61864",
             "Umbrella": "Liberty Development",
-            "Umbrella ID": "11687838",
-            "VB_NAME": "1979352 Ontario Inc. in its capacity as general partner of and on behalf of 2901 Hwy 7 Phase 1 LP",
-            "OPERATINGNAME": "1979352 Ontario Inc. in its capacity as general partner of and on behalf of 2901 Hwy 7 Phase 1 LP",
+            "Umbrella_ID": "11687838",
+            "VB_Name": "1979352 Ontario Inc. in its capacity as general partner of and on behalf of 2901 Hwy 7 Phase 1 LP",
+            "OPERATINGNAME": null,
             "CITY": "Markham",
-            "HCRA_INITIALLICENSEDATE": "2023-01-18",
+            "HCRA_INITIALLICENSEDATE": "2023-01-18 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-11-27 15:42:16.000 +0000",
-            "Expiry Date": "2025-01-19",
+            "HCRA_LICENSERENEWEDON": "2026-02-27T17:54:19.000Z",
+            "Expiry_Date": "2027-01-19 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "3601 Highway 7 East",
             "TELEPHONE": "905-350-0100",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "https://libertydevelopment.ca",
             "EMAIL": "tarionadministrator@libertydevelopment.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -489,25 +489,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "2901 Hwy 7 Phase 1 LP",
-            "Project Status": null,
+            "Condo_Project_Name": "2901 Hwy 7 Phase 1 LP",
+            "Project_Status": "Pending",
             "Location": "VAUGHAN",
-            "Address": " 2871 Highway 7 W., ",
-            "# of Units": 485,
-            "# of Terminations": null,
+            "Address": "2871 Highway 7 W.",
+            "#_of_Units": 635,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "2901 Hwy 7 Phase 1 LP",
-            "Project Status": null,
+            "Condo_Project_Name": "2901 Hwy 7 Phase 1 LP",
+            "Project_Status": "Pending",
             "Location": "VAUGHAN",
-            "Address": " 2871 Highway 7 W. ",
-            "# of Units": 635,
-            "# of Terminations": null,
+            "Address": "2871 Highway 7 W.,",
+            "#_of_Units": 485,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

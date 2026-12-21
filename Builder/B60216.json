@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60216",
+            "Account_Number": "B60216",
             "Umbrella": "Symel",
-            "Umbrella ID": "500000286",
-            "VB_NAME": "Profile (HT) Inc.",
-            "OPERATINGNAME": "Profile (HT) Inc.",
+            "Umbrella_ID": "500000286",
+            "VB_Name": "Profile (HT) Inc.",
+            "OPERATINGNAME": null,
             "CITY": "Markham",
-            "HCRA_INITIALLICENSEDATE": "2021-05-25",
+            "HCRA_INITIALLICENSEDATE": "2021-05-25 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-19 18:15:02.000 +0000",
-            "Expiry Date": "2024-05-26",
+            "HCRA_LICENSERENEWEDON": "2026-08-17T20:24:36.000Z",
+            "Expiry_Date": "2027-05-26 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "30 Royal Crest Court",
             "TELEPHONE": "416-904-7400",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "http://www.profiledevelopments.ca",
             "EMAIL": "info@profiledevelopments.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 73,
+            "SUMM_TOTAL": 73,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -91,15 +91,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Huntingdale Towns",
-            "Project Status": null,
+            "Condo_Project_Name": "Huntingdale Towns",
+            "Project_Status": "Pending",
             "Location": "TORONTO",
-            "Address": " 3051-3079 Pharmacy Ave ",
-            "# of Units": 81,
-            "# of Terminations": null,
+            "Address": "3051-3079 Pharmacy Ave",
+            "#_of_Units": 81,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

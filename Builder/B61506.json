@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B61506",
+            "Account_Number": "B61506",
             "Umbrella": "Camrost-Felcorp",
-            "Umbrella ID": "1462",
-            "VB_NAME": "Raglan Building Group Inc.",
+            "Umbrella_ID": "1462",
+            "VB_Name": "Raglan Building Group Inc.",
             "OPERATINGNAME": "Raglan Building Group Inc.",
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2022-07-21",
+            "HCRA_INITIALLICENSEDATE": "2022-07-21 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-07-07 19:23:59.000 +0000",
-            "Expiry Date": "2024-07-22",
+            "HCRA_LICENSERENEWEDON": "2026-09-30T02:51:23.000Z",
+            "Expiry_Date": "2027-07-22 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "95 St. Clair Avenue West",
             "TELEPHONE": "416-486-1961",
@@ -18,7 +18,7 @@
             "WEBSITEURL": null,
             "EMAIL": "scarpino@camrost.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -485,15 +485,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Raglan House",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Raglan House",
+            "Project_Status": "In Progress",
             "Location": "TORONTO",
-            "Address": " 77 Raglan Ave ",
-            "# of Units": 320,
-            "# of Terminations": null,
+            "Address": "77 Raglan Ave",
+            "#_of_Units": 320,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

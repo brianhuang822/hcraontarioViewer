@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60671",
+            "Account_Number": "B60671",
             "Umbrella": "Gable View Homes",
-            "Umbrella ID": "500000895",
-            "VB_NAME": "Milton Thompson Road Development G. P. Inc.",
+            "Umbrella_ID": "500000895",
+            "VB_Name": "Milton Thompson Road Development G. P. Inc.",
             "OPERATINGNAME": "Milton Thompson Road Development G. P. Inc.",
             "CITY": "Burlington",
-            "HCRA_INITIALLICENSEDATE": "2022-03-03",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2024-01-05 19:51:36.000 +0000",
-            "Expiry Date": "2025-03-04",
+            "HCRA_INITIALLICENSEDATE": "2022-03-03 00:00:00",
+            "LICENCE_STATUS": "Licensed with Conditions",
+            "HCRA_LICENSERENEWEDON": "2026-09-11T20:01:18.000Z",
+            "Expiry_Date": "2027-03-04 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1100 Burloak Drive",
             "TELEPHONE": "905-336-8953",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "http://www.gableviewhomes.com",
             "EMAIL": "info@east97.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -91,15 +91,21 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Residence on Kennedy Circle",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Residence on Kennedy Circle",
+            "Project_Status": "Cancelled",
             "Location": "MILTON",
-            "Address": " 1001 Kennedy Circle ",
-            "# of Units": 83,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Address": "1001 Kennedy Circle",
+            "#_of_Units": 83,
+            "#_of_Terminations": 8,
+            "HCRA_CANCELLATIONREASON": "Vendor unable to obtain satisfactory financing;Sales threshold not met",
+            "Last_Status_Update": "2023-12-29 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [
+        {
+            "HCRA_DESCRIPTION": "Milton Thompson Road Development G. P. Inc. must provide evidence, to the satisfaction of the Registrar, that it has obtained the following competencies by January 20, 2027:\n\n1.\tOntario Building Codes\n2.\tConstruction Technology\n\nUntil Milton Thompson Road Development G. P. Inc. has met these conditions, they shall not act as a builder or vendor, as defined by the Ontario New Home Warranties Plan Act and the New Home Construction Licensing Act, 2017.",
+            "HCRA_EFFECTIVEDATE": "2026-09-11T04:00:00.000Z"
+        }
+    ],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B62483",
+            "Account_Number": "B62483",
             "Umbrella": "Greenpark Homes",
-            "Umbrella ID": "1489",
-            "VB_NAME": "Bancos Homes Corp.",
+            "Umbrella_ID": "1489",
+            "VB_Name": "Bancos Homes Corp.",
             "OPERATINGNAME": null,
             "CITY": "Concord",
-            "HCRA_INITIALLICENSEDATE": "2023-09-01",
+            "HCRA_INITIALLICENSEDATE": "2023-09-01 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-01 15:27:43.000 +0000",
-            "Expiry Date": "2024-09-02",
+            "HCRA_LICENSERENEWEDON": "2026-07-10T16:08:51.000Z",
+            "Expiry_Date": "2027-09-02 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "8700 Dufferin Street",
             "TELEPHONE": "416-661-5329",
@@ -18,7 +18,7 @@
             "WEBSITEURL": null,
             "EMAIL": "saversa@greenpark.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -3779,6 +3779,18 @@
             "MEMBERLICENCESTATUS": "Expired"
         }
     ],
-    "builderCondoProjects": [],
-    "builderConditions": []
+    "builderCondoProjects": [
+        {
+            "Condo_Project_Name": "Bancos Homes",
+            "Project_Status": "Pending",
+            "Location": "TORONTO",
+            "Address": "46 & 54 Touraine",
+            "#_of_Units": 16,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        }
+    ],
+    "builderConditions": [],
+    "builderNOPs": []
 }

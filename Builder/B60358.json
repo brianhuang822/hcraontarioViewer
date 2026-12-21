@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60358",
+            "Account_Number": "B60358",
             "Umbrella": "Rankin Construction",
-            "Umbrella ID": "12549524",
-            "VB_NAME": "The Waterway Inc.",
+            "Umbrella_ID": "12549524",
+            "VB_Name": "The Waterway Inc.",
             "OPERATINGNAME": "The Waterway Inc.",
             "CITY": "St. Catharines",
-            "HCRA_INITIALLICENSEDATE": "2021-07-08",
+            "HCRA_INITIALLICENSEDATE": "2021-07-08 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-02 16:53:58.000 +0000",
-            "Expiry Date": "2024-07-09",
+            "HCRA_LICENSERENEWEDON": "2026-08-27T19:00:52.000Z",
+            "Expiry_Date": "2027-07-09 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "20 Corporate Park Drive",
             "TELEPHONE": "905-684-1111",
@@ -18,12 +18,12 @@
             "WEBSITEURL": null,
             "EMAIL": "jfrank@rankinconstruction.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 30,
+            "SUMM_TOTAL": 30,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -141,15 +141,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Waterway Condominiums",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Waterway Condominiums",
+            "Project_Status": "Completed",
             "Location": "WELLAND",
-            "Address": " 119 Lincoln St. ",
-            "# of Units": 30,
-            "# of Terminations": null,
+            "Address": "119 Lincoln St.",
+            "#_of_Units": 30,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2024-10-10 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B61667",
-            "Umbrella": "Inspiration Point Developments",
-            "Umbrella ID": "500002307",
-            "VB_NAME": "Inspiration Point Towns Inc.",
+            "Account_Number": "B61667",
+            "Umbrella": null,
+            "Umbrella_ID": null,
+            "VB_Name": "Inspiration Point Towns Inc.",
             "OPERATINGNAME": "Inspiration Point Towns Inc.",
             "CITY": "Mississauga",
-            "HCRA_INITIALLICENSEDATE": "2023-05-24",
+            "HCRA_INITIALLICENSEDATE": "2023-05-24 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-24 12:59:09.000 +0000",
-            "Expiry Date": "2024-05-25",
+            "HCRA_LICENSERENEWEDON": "2026-04-16T12:37:31.000Z",
+            "Expiry_Date": "2027-05-25 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "4020A Sladeview Crescent",
             "TELEPHONE": "905-607-9600",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "https://trisectconstruction.com/",
             "EMAIL": "tbutkovic@trisectconstruction.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": null,
-            "SUMM_CONDO": null,
-            "SUMM_TOTAL": null,
-            "SUMM_CC": null,
-            "SUMM_MINOR": null,
-            "SUMM_MINOR_AMT": null,
-            "SUMM_MAJOR": null,
-            "SUMM_MAJOR_AMT": null,
-            "SUMM_TOTAL_CLAIMS": null
+            "SUMM_FREEHOLD": 0,
+            "SUMM_CONDO": 6,
+            "SUMM_TOTAL": 6,
+            "SUMM_CC": 0,
+            "SUMM_MINOR": 0,
+            "SUMM_MINOR_AMT": 0,
+            "SUMM_MAJOR": 0,
+            "SUMM_MAJOR_AMT": 0,
+            "SUMM_TOTAL_CLAIMS": 0
         }
     ],
     "builderPDOs": [
@@ -84,15 +84,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Inspiration Point Towns",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Inspiration Point Towns",
+            "Project_Status": "In Progress",
             "Location": "GRIMSBY",
-            "Address": " 15 Lake Street ",
-            "# of Units": 8,
-            "# of Terminations": null,
+            "Address": "HANDS INLET",
+            "#_of_Units": 8,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

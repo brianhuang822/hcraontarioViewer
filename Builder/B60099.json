@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60099",
+            "Account_Number": "B60099",
             "Umbrella": "Arianna Developments",
-            "Umbrella ID": "500000568",
-            "VB_NAME": "Madan-Arianna Developments Inc.",
+            "Umbrella_ID": "500000568",
+            "VB_Name": "Madan-Arianna Developments Inc.",
             "OPERATINGNAME": "Madan-Arianna Developments Inc.",
             "CITY": "Mississauga",
-            "HCRA_INITIALLICENSEDATE": "2021-07-27",
+            "HCRA_INITIALLICENSEDATE": "2021-07-27 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-28 15:32:49.000 +0000",
-            "Expiry Date": "2024-07-28",
+            "HCRA_LICENSERENEWEDON": "2026-09-17T16:52:09.000Z",
+            "Expiry_Date": "2027-07-28 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "145 Traders Boulevard East",
             "TELEPHONE": "905-268-0150",
             "FAX": "905-507-9193",
             "WEBSITEURL": null,
             "EMAIL": "amadan@madanca.com",
-            "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
-            "TAB": null,
-            "BREACH": null,
+            "ACCOUNTNUMBER": "B60099",
+            "Total_Outstanding_Amount": 0,
+            "TAB": 0,
+            "BREACH": 0,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_CONDO": 9,
+            "SUMM_TOTAL": 9,
+            "SUMM_CC": 1,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 4983.96,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 4983.96
         }
     ],
     "builderPDOs": [
@@ -105,15 +105,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "2154 Walkers Line",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "2154 Walkers Line",
+            "Project_Status": "Completed",
             "Location": "BURLINGTON",
-            "Address": " 2154 Walkers Line ",
-            "# of Units": 9,
-            "# of Terminations": null,
+            "Address": "Carter Common",
+            "#_of_Units": 9,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2025-04-23 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

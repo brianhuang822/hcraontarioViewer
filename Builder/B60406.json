@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60406",
+            "Account_Number": "B60406",
             "Umbrella": "Freed Developments",
-            "Umbrella ID": "11769855",
-            "VB_NAME": "Muskoka Bay Resort Residences 2 Corp.",
+            "Umbrella_ID": "11769855",
+            "VB_Name": "Muskoka Bay Resort Residences 2 Corp.",
             "OPERATINGNAME": "Muskoka Bay Resort Residences 2 Corp.",
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2021-07-20",
+            "HCRA_INITIALLICENSEDATE": "2021-07-20 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-09 18:26:40.000 +0000",
-            "Expiry Date": "2024-07-21",
+            "HCRA_LICENSERENEWEDON": "2026-06-04T19:59:50.000Z",
+            "Expiry_Date": "2027-07-21 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "552 Wellington Street West",
             "TELEPHONE": "416-781-5699",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "http://www.freeddevelopments.com",
             "EMAIL": "teena@freeddevelopments.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 68,
+            "SUMM_TOTAL": 68,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -377,15 +377,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Muskoka Bay Resort Residences 2 Corp.",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Muskoka Bay Resort Residences 2 Corp.",
+            "Project_Status": "In Progress",
             "Location": "GRAVENHURST",
-            "Address": " 100 Carrick Trail ",
-            "# of Units": 88,
-            "# of Terminations": null,
+            "Address": "100 Carrick Trail",
+            "#_of_Units": 88,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

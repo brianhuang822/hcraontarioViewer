@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60920",
+            "Account_Number": "B60920",
             "Umbrella": "Fieldgate Developments",
-            "Umbrella ID": "3450",
-            "VB_NAME": "Mile Creek Homes Limited",
+            "Umbrella_ID": "3450",
+            "VB_Name": "Mile Creek Homes Limited",
             "OPERATINGNAME": "Mile Creek Homes Limited",
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2022-01-31",
+            "HCRA_INITIALLICENSEDATE": "2022-01-31 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-02-27 17:43:20.000 +0000",
-            "Expiry Date": "2024-02-01",
+            "HCRA_LICENSERENEWEDON": "2026-12-10T14:14:08.000Z",
+            "Expiry_Date": "2028-02-01 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "5400 Yonge Street",
             "TELEPHONE": "416-227-2220",
@@ -18,18 +18,18 @@
             "WEBSITEURL": null,
             "EMAIL": "steved@fieldgatehomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": null,
-            "SUMM_CONDO": null,
-            "SUMM_TOTAL": null,
-            "SUMM_CC": null,
-            "SUMM_MINOR": null,
-            "SUMM_MINOR_AMT": null,
-            "SUMM_MAJOR": null,
-            "SUMM_MAJOR_AMT": null,
-            "SUMM_TOTAL_CLAIMS": null
+            "SUMM_FREEHOLD": 146,
+            "SUMM_CONDO": 0,
+            "SUMM_TOTAL": 146,
+            "SUMM_CC": 1,
+            "SUMM_MINOR": 0,
+            "SUMM_MINOR_AMT": 0,
+            "SUMM_MAJOR": 0,
+            "SUMM_MAJOR_AMT": 0,
+            "SUMM_TOTAL_CLAIMS": 0
         }
     ],
     "builderPDOs": [
@@ -1926,5 +1926,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

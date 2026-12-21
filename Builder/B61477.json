@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B61477",
+            "Account_Number": "B61477",
             "Umbrella": "Prime Sky Domus",
-            "Umbrella ID": "500001574",
-            "VB_NAME": "Prime Sky Inc.",
+            "Umbrella_ID": "500001574",
+            "VB_Name": "Prime Sky Inc.",
             "OPERATINGNAME": "Prime Sky Inc.",
             "CITY": "Kitchener",
-            "HCRA_INITIALLICENSEDATE": "2022-07-06",
+            "HCRA_INITIALLICENSEDATE": "2022-07-06 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-07 04:21:31.000 +0000",
-            "Expiry Date": "2024-07-07",
+            "HCRA_LICENSERENEWEDON": "2026-05-22T13:22:08.000Z",
+            "Expiry_Date": "2027-07-07 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "869 Thomas Slee Drive",
             "TELEPHONE": "519-504-3930",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "https://primesky.ca",
             "EMAIL": "info@primesky.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -103,6 +103,18 @@
             "MEMBERLICENCESTATUS": "Licensed"
         }
     ],
-    "builderCondoProjects": [],
-    "builderConditions": []
+    "builderCondoProjects": [
+        {
+            "Condo_Project_Name": "Kehl Lane Townhomes",
+            "Project_Status": "In Progress",
+            "Location": "KITCHENER",
+            "Address": "172 Kehl Street",
+            "#_of_Units": 5,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        }
+    ],
+    "builderConditions": [],
+    "builderNOPs": []
 }

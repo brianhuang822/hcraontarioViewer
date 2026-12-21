@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60122",
+            "Account_Number": "B60122",
             "Umbrella": "Regal Crest Homes",
-            "Umbrella ID": "3482",
-            "VB_NAME": "Sedgewick (RCH) Development Inc.",
-            "OPERATINGNAME": "Sedgewick (RCH) Development Inc.",
+            "Umbrella_ID": "3482",
+            "VB_Name": "Sedgewick (RCH) Development Inc.",
+            "OPERATINGNAME": null,
             "CITY": "Concord",
-            "HCRA_INITIALLICENSEDATE": "2021-05-20",
+            "HCRA_INITIALLICENSEDATE": "2021-05-20 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-14 12:55:21.000 +0000",
-            "Expiry Date": "2024-05-21",
+            "HCRA_LICENSERENEWEDON": "2026-07-10T19:25:43.000Z",
+            "Expiry_Date": "2027-05-21 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "171 Basaltic Road",
             "TELEPHONE": "905-669-5003",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "http://regalcresthomes.com",
             "EMAIL": "dot@regalcresthomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
+            "SUMM_FREEHOLD": 7,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_TOTAL": 7,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -841,5 +841,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

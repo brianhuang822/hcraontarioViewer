@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B61314",
+            "Account_Number": "B61314",
             "Umbrella": "Brock View Group",
-            "Umbrella ID": "12551744",
-            "VB_NAME": "Brock View Cottages Inc.",
+            "Umbrella_ID": "12551744",
+            "VB_Name": "Brock View Cottages Inc.",
             "OPERATINGNAME": "Brock View Cottages Inc.",
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2022-06-28",
+            "HCRA_INITIALLICENSEDATE": "2022-06-28 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-01 15:01:10.000 +0000",
-            "Expiry Date": "2024-06-29",
+            "HCRA_LICENSERENEWEDON": "2026-08-27T16:06:29.000Z",
+            "Expiry_Date": "2027-06-29 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "27 Chicora Avenue",
             "TELEPHONE": "416-702-7021",
@@ -18,7 +18,7 @@
             "WEBSITEURL": null,
             "EMAIL": "david@braveinvestment.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 1,
@@ -101,6 +101,18 @@
             "MEMBERLICENCESTATUS": "Expired"
         }
     ],
-    "builderCondoProjects": [],
-    "builderConditions": []
+    "builderCondoProjects": [
+        {
+            "Condo_Project_Name": "Hibbard",
+            "Project_Status": "In Progress",
+            "Location": "RIDGEWAY",
+            "Address": "3819 Hibbard St.",
+            "#_of_Units": 19,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        }
+    ],
+    "builderConditions": [],
+    "builderNOPs": []
 }

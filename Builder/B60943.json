@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60943",
+            "Account_Number": "B60943",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Richardson Group Dunnville Ltd.",
+            "Umbrella_ID": null,
+            "VB_Name": "Richardson Group Dunnville Ltd.",
             "OPERATINGNAME": "Richardson Group Dunnville Ltd.",
             "CITY": "Brampton",
-            "HCRA_INITIALLICENSEDATE": "2022-02-04",
+            "HCRA_INITIALLICENSEDATE": "2022-02-04 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-12-28 17:20:59.000 +0000",
-            "Expiry Date": "2025-02-05",
+            "HCRA_LICENSERENEWEDON": "2025-12-30T13:35:57.000Z",
+            "Expiry_Date": "2027-02-05 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "23 Guest Street",
             "TELEPHONE": "416-871-8330",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "https://www.RichardsonGroup.ca",
             "EMAIL": "mark@richardsongroup.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -72,15 +72,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Grand River Towns",
-            "Project Status": null,
+            "Condo_Project_Name": "Grand River Towns",
+            "Project_Status": "In Progress",
             "Location": "DUNNVILLE",
-            "Address": " 114 Cross St. E. ",
-            "# of Units": 39,
-            "# of Terminations": null,
+            "Address": "114 Cross St. E.",
+            "#_of_Units": 39,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60668",
+            "Account_Number": "B60668",
             "Umbrella": "CentreCourt Developments",
-            "Umbrella ID": "12542233",
-            "VB_NAME": "CentreCourt Construction (Sheppard) Inc.",
+            "Umbrella_ID": "12542233",
+            "VB_Name": "CentreCourt Construction (Sheppard) Inc.",
             "OPERATINGNAME": "CentreCourt Construction (Sheppard) Inc.",
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2021-11-11",
+            "HCRA_INITIALLICENSEDATE": "2021-11-11 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-23 03:37:28.000 +0000",
-            "Expiry Date": "2024-11-12",
+            "HCRA_LICENSERENEWEDON": "2026-11-17T21:02:04.000Z",
+            "Expiry_Date": "2027-11-12 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "134 Peter Street",
             "TELEPHONE": "416-324-5400",
@@ -18,18 +18,18 @@
             "WEBSITEURL": null,
             "EMAIL": "jlevinoff@centrecourt.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": null,
-            "SUMM_CONDO": null,
-            "SUMM_TOTAL": null,
-            "SUMM_CC": null,
-            "SUMM_MINOR": null,
-            "SUMM_MINOR_AMT": null,
-            "SUMM_MAJOR": null,
-            "SUMM_MAJOR_AMT": null,
-            "SUMM_TOTAL_CLAIMS": null
+            "SUMM_FREEHOLD": 0,
+            "SUMM_CONDO": 411,
+            "SUMM_TOTAL": 411,
+            "SUMM_CC": 0,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 3897.4,
+            "SUMM_MAJOR": 0,
+            "SUMM_MAJOR_AMT": 0,
+            "SUMM_TOTAL_CLAIMS": 3897.4
         }
     ],
     "builderPDOs": [
@@ -450,5 +450,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

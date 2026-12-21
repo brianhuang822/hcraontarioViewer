@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60965",
+            "Account_Number": "B60965",
             "Umbrella": "Andrin Group",
-            "Umbrella ID": "8435",
-            "VB_NAME": "Andrin Nova Towns Limited",
+            "Umbrella_ID": "8435",
+            "VB_Name": "Andrin Nova Towns Limited",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2022-10-14",
+            "HCRA_INITIALLICENSEDATE": "2022-10-14 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-11-27 13:50:34.000 +0000",
-            "Expiry Date": "2024-10-15",
+            "HCRA_LICENSERENEWEDON": "2026-09-01T13:01:51.000Z",
+            "Expiry_Date": "2027-10-15 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "26 Lesmill Road",
             "TELEPHONE": "416-733-3128",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "https://andrinhomes.com",
             "EMAIL": "amarchildon@andrinhomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -547,6 +547,18 @@
             "MEMBERLICENCESTATUS": "Expired"
         }
     ],
-    "builderCondoProjects": [],
-    "builderConditions": []
+    "builderCondoProjects": [
+        {
+            "Condo_Project_Name": "Nova Towns",
+            "Project_Status": "Pending",
+            "Location": "NEWMARKET",
+            "Address": "Bathurst Street and Sykes Road",
+            "#_of_Units": 92,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        }
+    ],
+    "builderConditions": [],
+    "builderNOPs": []
 }

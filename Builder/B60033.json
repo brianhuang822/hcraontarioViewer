@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60033",
+            "Account_Number": "B60033",
             "Umbrella": "Lifetime Developments/BLVD Developments",
-            "Umbrella ID": "11690534",
-            "VB_NAME": "500 Dupont Street Holdings Limited",
-            "OPERATINGNAME": "500 Dupont Street Holdings Limited",
+            "Umbrella_ID": "11690534",
+            "VB_Name": "500 Dupont Street Holdings Limited",
+            "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2021-04-12",
+            "HCRA_INITIALLICENSEDATE": "2021-04-12 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-12 19:26:08.000 +0000",
-            "Expiry Date": "2024-04-13",
+            "HCRA_LICENSERENEWEDON": "2026-05-29T02:58:53.000Z",
+            "Expiry_Date": "2027-04-13 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "49 Jackes Avenue",
             "TELEPHONE": "416-987-3344",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "http://lifetimedevelopments.com",
             "EMAIL": "reza@lifetimedevelopments.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 146,
+            "SUMM_TOTAL": 146,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -369,15 +369,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Oscar Residences",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Oscar Residences",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 500 Dupont Street ",
-            "# of Units": 155,
-            "# of Terminations": null,
+            "Address": "500 Dupont Street",
+            "#_of_Units": 155,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2024-05-09 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

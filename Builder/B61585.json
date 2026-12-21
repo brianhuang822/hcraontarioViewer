@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B61585",
+            "Account_Number": "B61585",
             "Umbrella": "Originate",
-            "Umbrella ID": "500000673",
-            "VB_NAME": "Originate (Bathurst & Richmond) Inc.",
+            "Umbrella_ID": "500000673",
+            "VB_Name": "Originate (Bathurst & Richmond) Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2022-09-21",
+            "HCRA_INITIALLICENSEDATE": "2022-09-21 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-07-28 14:59:19.000 +0000",
-            "Expiry Date": "2024-09-22",
+            "HCRA_LICENSERENEWEDON": "2026-08-07T12:19:02.000Z",
+            "Expiry_Date": "2027-09-22 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "2 St. Clair Avenue East",
             "TELEPHONE": "416-849-2894",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "https://originate.build",
             "EMAIL": "info@originate.build",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -143,15 +143,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Reside Condos",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Reside Condos",
+            "Project_Status": "Cancelled",
             "Location": "TORONTO",
-            "Address": " 627 Richmond St West ",
-            "# of Units": 216,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Address": "627 Richmond St West",
+            "#_of_Units": 216,
+            "#_of_Terminations": 20,
+            "HCRA_CANCELLATIONREASON": "Zoning/Site Plan approvals not obtained;Other",
+            "Last_Status_Update": "2026-02-20 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60617",
+            "Account_Number": "B60617",
             "Umbrella": "Pemberton Group",
-            "Umbrella ID": "9739",
-            "VB_NAME": "Pem (Yorkville) Holdings Inc.",
+            "Umbrella_ID": "9739",
+            "VB_Name": "Pem (Yorkville) Holdings Inc.",
             "OPERATINGNAME": null,
             "CITY": "Concord",
-            "HCRA_INITIALLICENSEDATE": "2021-09-23",
+            "HCRA_INITIALLICENSEDATE": "2021-09-23 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-15 16:01:53.000 +0000",
-            "Expiry Date": "2024-09-24",
+            "HCRA_LICENSERENEWEDON": "2026-11-20T17:58:13.000Z",
+            "Expiry_Date": "2027-09-24 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "7300 Keele Street",
             "TELEPHONE": "905-760-1111",
@@ -18,18 +18,18 @@
             "WEBSITEURL": null,
             "EMAIL": "dmatera@smc1991.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -1082,25 +1082,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Pemberton",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Pemberton",
+            "Project_Status": "In Progress",
             "Location": "TORONTO",
-            "Address": " 33 Yorkville Ave. ",
-            "# of Units": 761,
-            "# of Terminations": null,
+            "Address": "33 Yorkville Ave.",
+            "#_of_Units": 761,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "The Pemberton",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Pemberton",
+            "Project_Status": "In Progress",
             "Location": "TORONTO",
-            "Address": " 31 Yorkville Ave. ",
-            "# of Units": 382,
-            "# of Terminations": null,
+            "Address": "31 Yorkville Ave.",
+            "#_of_Units": 382,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

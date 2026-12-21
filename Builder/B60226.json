@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60226",
+            "Account_Number": "B60226",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Essence Homes Ltd.",
+            "Umbrella_ID": null,
+            "VB_Name": "Essence Homes Ltd.",
             "OPERATINGNAME": null,
             "CITY": "Mississauga",
-            "HCRA_INITIALLICENSEDATE": "2021-05-27",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-23 15:51:31.000 +0000",
-            "Expiry Date": "2024-05-28",
-            "RENL_IN_PROCESS_FLAG": "N",
+            "HCRA_INITIALLICENSEDATE": "2021-05-27 00:00:00",
+            "LICENCE_STATUS": "Licensed - NOP Under Appeal",
+            "HCRA_LICENSERENEWEDON": "2025-04-16T17:53:34.000Z",
+            "Expiry_Date": "2026-05-28 00:00:00",
+            "RENL_IN_PROCESS_FLAG": "Y",
             "ADDRESS": "2345 Argentia Road",
             "TELEPHONE": "416-670-4510",
             "FAX": null,
             "WEBSITEURL": "http://www.theessencegroup.ca",
             "EMAIL": "nouman@theessencegroup.ca",
-            "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
-            "TAB": null,
-            "BREACH": null,
-            "SUMM_FREEHOLD": 0,
+            "ACCOUNTNUMBER": "B60226",
+            "Total_Outstanding_Amount": 172287.54,
+            "TAB": 0,
+            "BREACH": 172287.54,
+            "SUMM_FREEHOLD": 9,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_TOTAL": 9,
+            "SUMM_CC": 57,
+            "SUMM_MINOR": 29,
+            "SUMM_MINOR_AMT": 2851054.18,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 2851054.18
         }
     ],
     "builderPDOs": [
@@ -100,15 +100,43 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Trafalger Meadows",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Trafalger Meadows",
+            "Project_Status": "In Progress",
             "Location": "GEORGETOWN",
-            "Address": " 1157-11605 Trafalgar Rd ",
-            "# of Units": 131,
-            "# of Terminations": null,
+            "Address": "1157-11605 Trafalgar Rd",
+            "#_of_Units": 131,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": [
+        {
+            "NOP_ID": "235",
+            "LICENCE_NUMBER": "B60226",
+            "VB_IN_COMPLIANCE": "false",
+            "LICENCE_ACTION": "NOP Compliance Order - Under Appeal",
+            "STATUS_REASON": "Licensed",
+            "LICENSE_STATUS_DISPLAY_OBD": "Licensed - NOP Under Appeal",
+            "LICENSE_STATUS_SEQ": "2",
+            "LIC_ACTN_RNK": "1",
+            "DUE_DATE": "2026-07-31T00:00:00.000Z",
+            "COMPLETED_BY": null,
+            "CREATED_ON_DATE": "2026-08-19T00:00:00.000Z",
+            "SHOW_ON_OBD_FLAG": "true",
+            "LIC_JOIN_FLAG": "true",
+            "DATE_ISSUED": "2026-07-31T00:00:00.000Z",
+            "PROFILE_BANNER": "NOTICE OF PROPOSAL TO MAKE A COMPLIANCE ORDER-UNDER APPEAL",
+            "CUSTOMER_VALUE": "Essence Homes Ltd.",
+            "OBD_HEADER_VALUE": "COMPLIANCE ORDER",
+            "ACTION_VALUE": "NOP Compliance Order - Under Appeal",
+            "DOCUMENT_NAME": "Notice of Proposal to Make a Compliance Order",
+            "SHAREPOINT_URL": "https://hcraontario.sharepoint.com/:b:/s/CRMProdPublic/IQD1dseII4fPQpwt9S77sNmhAePp_GTbsAg6WC3uOeXg_Tg",
+            "SYS_CREATION_USERID": "sqladminuser",
+            "SYS_CREATION_TS": "2026-12-20T05:05:46.527Z",
+            "SYS_LAST_MODIFIED_USERID": "sqladminuser",
+            "SYS_LAST_MODIFIED_TS": "2026-12-20T05:05:46.527Z"
+        }
+    ]
 }

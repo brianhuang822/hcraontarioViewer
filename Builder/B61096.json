@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B61096",
+            "Account_Number": "B61096",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Montclair Developments Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Montclair Developments Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2022-04-04",
+            "HCRA_INITIALLICENSEDATE": "2022-04-04 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-03-30 15:27:41.000 +0000",
-            "Expiry Date": "2024-04-05",
+            "HCRA_LICENSERENEWEDON": "2026-02-20T13:29:08.000Z",
+            "Expiry_Date": "2027-04-05 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "26 Soho Street, Suite 300",
             "TELEPHONE": "416-944-0968",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "https://www.parallaxcorp.ca",
             "EMAIL": "Stafford@Parallaxcorp.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": null,
-            "SUMM_CONDO": null,
-            "SUMM_TOTAL": null,
-            "SUMM_CC": null,
-            "SUMM_MINOR": null,
-            "SUMM_MINOR_AMT": null,
-            "SUMM_MAJOR": null,
-            "SUMM_MAJOR_AMT": null,
-            "SUMM_TOTAL_CLAIMS": null
+            "SUMM_FREEHOLD": 0,
+            "SUMM_CONDO": 199,
+            "SUMM_TOTAL": 199,
+            "SUMM_CC": 0,
+            "SUMM_MINOR": 0,
+            "SUMM_MINOR_AMT": 0,
+            "SUMM_MAJOR": 0,
+            "SUMM_MAJOR_AMT": 0,
+            "SUMM_TOTAL_CLAIMS": 0
         }
     ],
     "builderPDOs": [
@@ -107,15 +107,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "South Forest Hill Residences",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "South Forest Hill Residences",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 63-91 Montclair Ave. ",
-            "# of Units": 430,
-            "# of Terminations": null,
+            "Address": "89 Montclair Ave.",
+            "#_of_Units": 421,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2026-06-11 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

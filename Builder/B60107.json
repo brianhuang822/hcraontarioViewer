@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60107",
+            "Account_Number": "B60107",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Rosecity Home Builders Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Rosecity Home Builders Inc.",
             "OPERATINGNAME": null,
             "CITY": "Windsor",
-            "HCRA_INITIALLICENSEDATE": "2021-08-03",
+            "HCRA_INITIALLICENSEDATE": "2021-08-03 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-07-18 14:14:54.000 +0000",
-            "Expiry Date": "2024-08-04",
+            "HCRA_LICENSERENEWEDON": "2026-11-04T17:54:15.000Z",
+            "Expiry_Date": "2027-08-04 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "3001 Dougall Avenue",
             "TELEPHONE": null,
@@ -18,12 +18,12 @@
             "WEBSITEURL": null,
             "EMAIL": "rosecityhomebuilders@gmail.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
+            "SUMM_FREEHOLD": 2,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_TOTAL": 2,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -113,5 +113,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

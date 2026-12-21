@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B61379",
+            "Account_Number": "B61379",
             "Umbrella": "LIV Communities",
-            "Umbrella ID": "11637806",
-            "VB_NAME": "LIV (Conklin) Inc. as General Partner of and on behalf of LIV (Conklin) LP",
+            "Umbrella_ID": "11637806",
+            "VB_Name": "LIV (Conklin) Inc. as General Partner of and on behalf of LIV (Conklin) LP",
             "OPERATINGNAME": null,
             "CITY": "Burlington",
-            "HCRA_INITIALLICENSEDATE": "2023-09-01",
+            "HCRA_INITIALLICENSEDATE": "2023-09-01 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-01 15:14:32.000 +0000",
-            "Expiry Date": "2024-09-02",
+            "HCRA_LICENSERENEWEDON": "2026-10-20T21:04:23.000Z",
+            "Expiry_Date": "2027-09-02 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1005 Skyview Drive",
             "TELEPHONE": "289-245-1300",
@@ -18,18 +18,18 @@
             "WEBSITEURL": null,
             "EMAIL": "ccaisse@livhere.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": null,
-            "SUMM_CONDO": null,
-            "SUMM_TOTAL": null,
-            "SUMM_CC": null,
-            "SUMM_MINOR": null,
-            "SUMM_MINOR_AMT": null,
-            "SUMM_MAJOR": null,
-            "SUMM_MAJOR_AMT": null,
-            "SUMM_TOTAL_CLAIMS": null
+            "SUMM_FREEHOLD": 0,
+            "SUMM_CONDO": 51,
+            "SUMM_TOTAL": 51,
+            "SUMM_CC": 0,
+            "SUMM_MINOR": 0,
+            "SUMM_MINOR_AMT": 0,
+            "SUMM_MAJOR": 0,
+            "SUMM_MAJOR_AMT": 0,
+            "SUMM_TOTAL_CLAIMS": 0
         }
     ],
     "builderPDOs": [
@@ -197,15 +197,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Electric Grand Towns",
-            "Project Status": null,
+            "Condo_Project_Name": "Electric Grand Towns",
+            "Project_Status": "In Progress",
             "Location": "BRANTFORD",
-            "Address": " 313 Conklin Road ",
-            "# of Units": 89,
-            "# of Terminations": null,
+            "Address": "313 Conklin Road",
+            "#_of_Units": 89,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

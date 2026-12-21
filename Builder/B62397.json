@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B62397",
+            "Account_Number": "B62397",
             "Umbrella": "Hanna Homes",
-            "Umbrella ID": "500002499",
-            "VB_NAME": "St. Anthony Development Group Ltd.",
+            "Umbrella_ID": "500002498",
+            "VB_Name": "St. Anthony Development Group Ltd.",
             "OPERATINGNAME": "St. Anthony Development Group Ltd.",
             "CITY": "Burlington",
-            "HCRA_INITIALLICENSEDATE": "2023-08-04",
+            "HCRA_INITIALLICENSEDATE": "2023-08-04 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-08-04 16:58:55.000 +0000",
-            "Expiry Date": "2024-08-05",
+            "HCRA_LICENSERENEWEDON": "2026-07-06T14:00:26.000Z",
+            "Expiry_Date": "2027-08-05 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1160 Blair Road",
             "TELEPHONE": "647-938-0770",
@@ -18,49 +18,18 @@
             "WEBSITEURL": null,
             "EMAIL": "mmkenginc@gmail.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": null,
-            "SUMM_CONDO": null,
-            "SUMM_TOTAL": null,
-            "SUMM_CC": null,
-            "SUMM_MINOR": null,
-            "SUMM_MINOR_AMT": null,
-            "SUMM_MAJOR": null,
-            "SUMM_MAJOR_AMT": null,
-            "SUMM_TOTAL_CLAIMS": null
-        },
-        {
-            "Account Number": "B62397",
-            "Umbrella": "Hanna Homes",
-            "Umbrella ID": "500002498",
-            "VB_NAME": "St. Anthony Development Group Ltd.",
-            "OPERATINGNAME": "St. Anthony Development Group Ltd.",
-            "CITY": "Burlington",
-            "HCRA_INITIALLICENSEDATE": "2023-08-04",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-08-04 16:58:55.000 +0000",
-            "Expiry Date": "2024-08-05",
-            "RENL_IN_PROCESS_FLAG": "N",
-            "ADDRESS": "1160 Blair Road",
-            "TELEPHONE": "647-938-0770",
-            "FAX": null,
-            "WEBSITEURL": null,
-            "EMAIL": "mmkenginc@gmail.com",
-            "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
-            "TAB": null,
-            "BREACH": null,
-            "SUMM_FREEHOLD": null,
-            "SUMM_CONDO": null,
-            "SUMM_TOTAL": null,
-            "SUMM_CC": null,
-            "SUMM_MINOR": null,
-            "SUMM_MINOR_AMT": null,
-            "SUMM_MAJOR": null,
-            "SUMM_MAJOR_AMT": null,
-            "SUMM_TOTAL_CLAIMS": null
+            "SUMM_FREEHOLD": 0,
+            "SUMM_CONDO": 0,
+            "SUMM_TOTAL": 0,
+            "SUMM_CC": 0,
+            "SUMM_MINOR": 0,
+            "SUMM_MINOR_AMT": 0,
+            "SUMM_MAJOR": 0,
+            "SUMM_MAJOR_AMT": 0,
+            "SUMM_TOTAL_CLAIMS": 0
         }
     ],
     "builderPDOs": [
@@ -113,6 +82,18 @@
             "MEMBERLICENCESTATUS": "Licensed"
         }
     ],
-    "builderCondoProjects": [],
-    "builderConditions": []
+    "builderCondoProjects": [
+        {
+            "Condo_Project_Name": "Chicopee Heights Development",
+            "Project_Status": "Pending",
+            "Location": "KITCHENER",
+            "Address": "99-109 North Hill Place",
+            "#_of_Units": 4,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        }
+    ],
+    "builderConditions": [],
+    "builderNOPs": []
 }

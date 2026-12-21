@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60265",
+            "Account_Number": "B60265",
             "Umbrella": "River Creek Developments",
-            "Umbrella ID": "500000410",
-            "VB_NAME": "Aspire Sturgeon Developments Inc.",
+            "Umbrella_ID": "500000410",
+            "VB_Name": "Aspire Sturgeon Developments Inc.",
             "OPERATINGNAME": "Aspire Sturgeon Developments Inc.",
             "CITY": "Mount Hope",
-            "HCRA_INITIALLICENSEDATE": "2021-06-14",
+            "HCRA_INITIALLICENSEDATE": "2021-06-14 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-14 16:51:10.000 +0000",
-            "Expiry Date": "2024-06-15",
+            "HCRA_LICENSERENEWEDON": "2026-04-22T11:46:26.000Z",
+            "Expiry_Date": "2027-06-15 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "93 Provident Way",
             "TELEPHONE": "365-292-0148",
@@ -18,12 +18,12 @@
             "WEBSITEURL": null,
             "EMAIL": "sturgeonviewestates@hotmail.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 3,
+            "SUMM_TOTAL": 3,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -103,15 +103,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Sturgeon View Estates",
-            "Project Status": null,
+            "Condo_Project_Name": "Sturgeon View Estates",
+            "Project_Status": "Pending",
             "Location": "Kawartha Lakes",
-            "Address": " 27 Avalon Drive ",
-            "# of Units": 25,
-            "# of Terminations": null,
+            "Address": "27 Avalon Drive",
+            "#_of_Units": 24,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

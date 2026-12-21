@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60084",
+            "Account_Number": "B60084",
             "Umbrella": "Icon Homes",
-            "Umbrella ID": "12539094",
-            "VB_NAME": "Amberlea Creek Developments Inc.",
+            "Umbrella_ID": "12539094",
+            "VB_Name": "Amberlea Creek Developments Inc.",
             "OPERATINGNAME": "Amberlea Creek Developments Inc.",
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2021-06-07",
+            "HCRA_INITIALLICENSEDATE": "2021-06-07 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-18 17:43:55.000 +0000",
-            "Expiry Date": "2024-06-08",
+            "HCRA_LICENSERENEWEDON": "2026-06-25T18:00:05.000Z",
+            "Expiry_Date": "2027-06-08 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "609 Marlee Avenue",
             "TELEPHONE": "416-546-8288",
@@ -18,12 +18,12 @@
             "WEBSITEURL": null,
             "EMAIL": "ac@iconhomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 81,
+            "SUMM_TOTAL": 81,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -227,15 +227,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Central District",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Central District",
+            "Project_Status": "Completed",
             "Location": "PICKERING",
-            "Address": " 760-770 Kingston Road ",
-            "# of Units": 88,
-            "# of Terminations": null,
+            "Address": "755 Omega Drive",
+            "#_of_Units": 87,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2024-10-23 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

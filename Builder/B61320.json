@@ -1,24 +1,24 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B61320",
+            "Account_Number": "B61320",
             "Umbrella": "Branthaven Homes",
-            "Umbrella ID": "11374",
-            "VB_NAME": "Branthaven Ninth Line Inc.",
+            "Umbrella_ID": "11374",
+            "VB_Name": "Branthaven Ninth Line Inc.",
             "OPERATINGNAME": "Branthaven Ninth Line Inc.",
             "CITY": "Burlington",
-            "HCRA_INITIALLICENSEDATE": "2022-05-05",
+            "HCRA_INITIALLICENSEDATE": "2022-05-05 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-16 12:53:29.000 +0000",
-            "Expiry Date": "2024-05-06",
+            "HCRA_LICENSERENEWEDON": "2026-07-15T21:39:47.000Z",
+            "Expiry_Date": "2027-05-06 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "720 Oval Court",
             "TELEPHONE": "905-333-8364",
             "FAX": "905-333-1720",
             "WEBSITEURL": null,
-            "EMAIL": "dputica@branthaven.com",
+            "EMAIL": "cpirpamer@branthaven.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -559,15 +559,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "High Line Condos",
-            "Project Status": null,
+            "Condo_Project_Name": "High Line Condos",
+            "Project_Status": "Cancelled",
             "Location": "MISSISSAUGA",
-            "Address": " 5160-5170 Ninth Line ",
-            "# of Units": 205,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Address": "5160-5170 Ninth Line",
+            "#_of_Units": 205,
+            "#_of_Terminations": 52,
+            "HCRA_CANCELLATIONREASON": "Sales threshold not met",
+            "Last_Status_Update": "2026-07-08 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

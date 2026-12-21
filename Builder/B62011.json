@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B62011",
+            "Account_Number": "B62011",
             "Umbrella": "Liberty Development",
-            "Umbrella ID": "11687838",
-            "VB_NAME": "1988378 Ontario Inc. in its capacity as general partner of and on behalf of 5085 Hurontario LP",
+            "Umbrella_ID": "11687838",
+            "VB_Name": "1988378 Ontario Inc. in its capacity as general partner of and on behalf of 5085 Hurontario LP",
             "OPERATINGNAME": "1988378 Ontario Inc. in its capacity as general partner of and on behalf of 5085 Hurontario LP",
             "CITY": "Markham",
-            "HCRA_INITIALLICENSEDATE": "2023-03-08",
+            "HCRA_INITIALLICENSEDATE": "2023-03-08 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-03-08 19:18:41.000 +0000",
-            "Expiry Date": "2024-03-09",
+            "HCRA_LICENSERENEWEDON": "2026-02-06T21:17:15.000Z",
+            "Expiry_Date": "2027-03-09 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "3601 Highway 7 East",
             "TELEPHONE": "905-350-0100",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "https://www.libertydevelopment.ca",
             "EMAIL": "tarionadministrator@libertydevelopment.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -489,15 +489,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "5085 Hurontario",
-            "Project Status": null,
+            "Condo_Project_Name": "5085 Hurontario",
+            "Project_Status": "In Progress",
             "Location": "MISSISSAUGA",
-            "Address": " 5085 Hurontario St. & 35 Armdale Rd. ",
-            "# of Units": 709,
-            "# of Terminations": null,
+            "Address": "5085 Hurontario St. & 35 Armdale Rd.",
+            "#_of_Units": 709,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60879",
+            "Account_Number": "B60879",
             "Umbrella": "Tiffany Park Homes",
-            "Umbrella ID": "11656309",
-            "VB_NAME": "Tiffany Park Homes (Richmond Hill) Ltd.",
+            "Umbrella_ID": "11656309",
+            "VB_Name": "Tiffany Park Homes (Richmond Hill) Ltd.",
             "OPERATINGNAME": null,
             "CITY": "North York",
-            "HCRA_INITIALLICENSEDATE": "2022-02-01",
+            "HCRA_INITIALLICENSEDATE": "2022-02-01 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2024-01-03 21:12:54.000 +0000",
-            "Expiry Date": "2025-02-02",
+            "HCRA_LICENSERENEWEDON": "2025-12-04T13:39:28.000Z",
+            "Expiry_Date": "2027-02-02 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "601 Magnetic Drive",
             "TELEPHONE": "416-665-8880",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "https://tiffanyparkhomes.com",
             "EMAIL": "rowena@tiffanyparkhomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -290,15 +290,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Champion's Run",
-            "Project Status": null,
+            "Condo_Project_Name": "Champion's Run",
+            "Project_Status": "Pending",
             "Location": "RICHMOND HILL",
             "Address": " 11333 Leslie St. ",
-            "# of Units": 160,
-            "# of Terminations": null,
+            "#_of_Units": 160,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

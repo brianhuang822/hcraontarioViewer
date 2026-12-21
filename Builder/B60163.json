@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60163",
+            "Account_Number": "B60163",
             "Umbrella": "Fernbrook Homes",
-            "Umbrella ID": "1478",
-            "VB_NAME": "Fernbrook Homes (Milton Go) Construction Limited",
+            "Umbrella_ID": "1478",
+            "VB_Name": "Fernbrook Homes (Milton Go) Construction Limited",
             "OPERATINGNAME": null,
             "CITY": "Concord",
-            "HCRA_INITIALLICENSEDATE": "2021-05-03",
+            "HCRA_INITIALLICENSEDATE": "2021-05-03 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-28 12:49:00.000 +0000",
-            "Expiry Date": "2024-05-04",
+            "HCRA_LICENSERENEWEDON": "2026-03-30T14:43:26.000Z",
+            "Expiry_Date": "2027-05-04 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "2220 Highway 7 West",
             "TELEPHONE": "416-667-0447",
@@ -18,12 +18,12 @@
             "WEBSITEURL": null,
             "EMAIL": "bpoon@fernbrookhomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 426,
+            "SUMM_TOTAL": 426,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -2044,25 +2044,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Millhouse Condominiums \u2013 Phase II",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Millhouse Condominiums",
+            "Project_Status": "In Progress",
             "Location": "MILTON",
-            "Address": " 125 Nipissing Road ",
-            "# of Units": 218,
-            "# of Terminations": null,
+            "Address": "115 Nippissing Road",
+            "#_of_Units": 488,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "The Millhouse Condominiums",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Millhouse Condominiums – Phase II",
+            "Project_Status": "In Progress",
             "Location": "MILTON",
-            "Address": " 115 Nippissing Road ",
-            "# of Units": 457,
-            "# of Terminations": null,
+            "Address": "125 Nipissing Road",
+            "#_of_Units": 238,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

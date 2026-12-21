@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B61169",
+            "Account_Number": "B61169",
             "Umbrella": "Greenpark Homes",
-            "Umbrella ID": "1489",
-            "VB_NAME": "Ossory Properties Corp.",
+            "Umbrella_ID": "1489",
+            "VB_Name": "Ossory Properties Corp.",
             "OPERATINGNAME": "Ossory Properties Corp.",
             "CITY": "Concord",
-            "HCRA_INITIALLICENSEDATE": "2022-03-29",
+            "HCRA_INITIALLICENSEDATE": "2022-03-29 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-14 03:16:59.000 +0000",
-            "Expiry Date": "2024-03-30",
+            "HCRA_LICENSERENEWEDON": "2026-02-26T03:05:55.000Z",
+            "Expiry_Date": "2027-03-30 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "8700 Dufferin Street",
             "TELEPHONE": "416-661-5329",
@@ -18,7 +18,7 @@
             "WEBSITEURL": null,
             "EMAIL": "saversa@greenpark.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -3788,15 +3788,36 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Thompson Towers",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Thompson Towers",
+            "Project_Status": "In Progress",
             "Location": "MILTON",
-            "Address": " 950 & 990 Drew Centre ",
-            "# of Units": 559,
-            "# of Terminations": null,
+            "Address": "950 Drew Centre",
+            "#_of_Units": 277,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Soleil Tower",
+            "Project_Status": "In Progress",
+            "Location": "MILTON",
+            "Address": "970 Drew Centre",
+            "#_of_Units": 314,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Thompson Towers",
+            "Project_Status": "In Progress",
+            "Location": "MILTON",
+            "Address": "990 Drew Centre",
+            "#_of_Units": 282,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

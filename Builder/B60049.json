@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60049",
+            "Account_Number": "B60049",
             "Umbrella": "Angil Development Group",
-            "Umbrella ID": "500000403",
-            "VB_NAME": "2587499 Ontario Inc.",
+            "Umbrella_ID": "500000403",
+            "VB_Name": "2587499 Ontario Inc.",
             "OPERATINGNAME": null,
             "CITY": "Markham",
-            "HCRA_INITIALLICENSEDATE": "2021-06-11",
+            "HCRA_INITIALLICENSEDATE": "2021-06-11 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-13 22:21:50.000 +0000",
-            "Expiry Date": "2024-06-12",
+            "HCRA_LICENSERENEWEDON": "2026-07-31T14:24:06.000Z",
+            "Expiry_Date": "2027-06-12 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "7100 Woodbine Avenue",
             "TELEPHONE": "647-526-2436",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "https://www.angildevelopment.com/",
             "EMAIL": "info@angildevelopment.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -115,15 +115,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Simcoe Garden",
-            "Project Status": null,
+            "Condo_Project_Name": "Simcoe Garden",
+            "Project_Status": "Pending",
             "Location": "WEST GWILLIMBURY",
             "Address": " 539 Simcoe Rd ",
-            "# of Units": 71,
-            "# of Terminations": null,
+            "#_of_Units": 71,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

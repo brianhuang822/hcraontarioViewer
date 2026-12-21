@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B62095",
+            "Account_Number": "B62095",
             "Umbrella": "Granite Homes East",
-            "Umbrella ID": "11787328",
-            "VB_NAME": "Granite Homes (816 Woolwich Street) Ltd.",
+            "Umbrella_ID": "11787328",
+            "VB_Name": "Granite Homes (816 Woolwich Street) Ltd.",
             "OPERATINGNAME": "Granite Homes (816 Woolwich Street) Ltd.",
             "CITY": "Guelph",
-            "HCRA_INITIALLICENSEDATE": "2023-04-26",
+            "HCRA_INITIALLICENSEDATE": "2023-04-26 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-26 15:09:44.000 +0000",
-            "Expiry Date": "2024-04-27",
+            "HCRA_LICENSERENEWEDON": "2026-03-10T22:20:26.000Z",
+            "Expiry_Date": "2027-04-27 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "7 Edinburgh Road South",
             "TELEPHONE": "519-822-3988",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "https://www.granitehomes.ca",
             "EMAIL": "mark.godman@granitehomes.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": null,
-            "SUMM_CONDO": null,
-            "SUMM_TOTAL": null,
-            "SUMM_CC": null,
-            "SUMM_MINOR": null,
-            "SUMM_MINOR_AMT": null,
-            "SUMM_MAJOR": null,
-            "SUMM_MAJOR_AMT": null,
-            "SUMM_TOTAL_CLAIMS": null
+            "SUMM_FREEHOLD": 0,
+            "SUMM_CONDO": 101,
+            "SUMM_TOTAL": 101,
+            "SUMM_CC": 0,
+            "SUMM_MINOR": 0,
+            "SUMM_MINOR_AMT": 0,
+            "SUMM_MAJOR": 0,
+            "SUMM_MAJOR_AMT": 0,
+            "SUMM_TOTAL_CLAIMS": 0
         }
     ],
     "builderPDOs": [
@@ -215,35 +215,66 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Northside",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Northside",
+            "Project_Status": "Completed",
             "Location": "GUELPH",
-            "Address": " 824 Woolwich Street ",
-            "# of Units": 24,
-            "# of Terminations": null,
+            "Address": "824 Woolwich Street",
+            "#_of_Units": 24,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2026-09-18 00:00:00"
         },
         {
-            "Condo Project Name": "Northside",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Northside",
+            "Project_Status": "Completed",
             "Location": "GUELPH",
-            "Address": " 824 Woolwich Street ",
-            "# of Units": 32,
-            "# of Terminations": null,
+            "Address": "824 Woolwich Street",
+            "#_of_Units": 24,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2026-01-27 00:00:00"
         },
         {
-            "Condo Project Name": "Northside",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Northside",
+            "Project_Status": "Completed",
             "Location": "GUELPH",
-            "Address": " 824 Woolwich Street ",
-            "# of Units": 32,
-            "# of Terminations": null,
+            "Address": "824 Woolwich Street",
+            "#_of_Units": 32,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2025-07-21 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Northside",
+            "Project_Status": "Completed",
+            "Location": "GUELPH",
+            "Address": "824 Woolwich Street",
+            "#_of_Units": 32,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2025-03-25 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Northside",
+            "Project_Status": "Pending",
+            "Location": "GUELPH",
+            "Address": "842 Woolwich Street",
+            "#_of_Units": 56,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Northside",
+            "Project_Status": "In Progress",
+            "Location": "GUELPH",
+            "Address": "824 Woolwich street",
+            "#_of_Units": 32,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

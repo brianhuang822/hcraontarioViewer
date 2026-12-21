@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60334",
+            "Account_Number": "B60334",
             "Umbrella": "Madison Homes",
-            "Umbrella ID": "11757137",
-            "VB_NAME": "Madison Church Richmond Limited",
+            "Umbrella_ID": "11757137",
+            "VB_Name": "Madison Church Richmond Limited",
             "OPERATINGNAME": "Madison Church Richmond Limited",
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2021-07-06",
+            "HCRA_INITIALLICENSEDATE": "2021-07-06 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-08 14:40:08.000 +0000",
-            "Expiry Date": "2024-07-07",
+            "HCRA_LICENSERENEWEDON": "2026-05-25T19:42:24.000Z",
+            "Expiry_Date": "2027-07-07 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "369 Rimrock Road",
             "TELEPHONE": "416-661-4000",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "http://www.madisongroup.ca",
             "EMAIL": "Jennifer@madisongroup.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 92,
+            "SUMM_TOTAL": 92,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -367,15 +367,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Alias",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Alias",
+            "Project_Status": "In Progress",
             "Location": "TORONTO",
-            "Address": " 120 Church Street ",
-            "# of Units": 546,
-            "# of Terminations": null,
+            "Address": "120 Church Street",
+            "#_of_Units": 592,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

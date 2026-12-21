@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B62254",
+            "Account_Number": "B62254",
             "Umbrella": "Edenshaw",
-            "Umbrella ID": "12551550",
-            "VB_NAME": "Edenshaw Enfield Developments Limited",
+            "Umbrella_ID": "12551550",
+            "VB_Name": "Edenshaw Enfield Developments Limited",
             "OPERATINGNAME": "Edenshaw Enfield Developments Limited",
             "CITY": "Mississauga",
-            "HCRA_INITIALLICENSEDATE": "2023-06-14",
+            "HCRA_INITIALLICENSEDATE": "2023-06-14 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-14 13:17:15.000 +0000",
-            "Expiry Date": "2024-06-15",
+            "HCRA_LICENSERENEWEDON": "2026-05-07T12:15:20.000Z",
+            "Expiry_Date": "2027-06-15 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "129 Lakeshore Road East",
             "TELEPHONE": "905-990-3500",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "https://edenshaw.com",
             "EMAIL": "joe.marchello@edenshaw.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -120,15 +120,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Kuro",
-            "Project Status": null,
+            "Condo_Project_Name": "Kuro",
+            "Project_Status": "Pending",
             "Location": "MISSISSAUGA",
-            "Address": " 3600 Hurontario Street ",
-            "# of Units": 583,
-            "# of Terminations": null,
+            "Address": "3600 Hurontario Street",
+            "#_of_Units": 583,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

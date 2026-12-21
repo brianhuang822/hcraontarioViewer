@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B62016",
+            "Account_Number": "B62016",
             "Umbrella": "Thomas Young Builders",
-            "Umbrella ID": "500002114",
-            "VB_NAME": "TYB Enterprises Inc.",
+            "Umbrella_ID": "500002114",
+            "VB_Name": "TYB Enterprises Inc.",
             "OPERATINGNAME": "TYB Enterprises Inc.",
             "CITY": "Echo Bay",
-            "HCRA_INITIALLICENSEDATE": "2023-03-09",
+            "HCRA_INITIALLICENSEDATE": "2023-03-09 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2024-01-23 17:01:34.000 +0000",
-            "Expiry Date": "2025-03-10",
-            "RENL_IN_PROCESS_FLAG": "N",
+            "HCRA_LICENSERENEWEDON": "2025-01-20T15:31:44.000Z",
+            "Expiry_Date": "2026-03-10 00:00:00",
+            "RENL_IN_PROCESS_FLAG": "Y",
             "ADDRESS": "110 Margaret Street",
             "TELEPHONE": "705-987-3664",
             "FAX": null,
             "WEBSITEURL": null,
-            "EMAIL": "s_young2@sympatico.ca",
+            "EMAIL": "syoung@tybinc.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 1,
+            "SUMM_FREEHOLD": 2,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 1,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_TOTAL": 2,
+            "SUMM_CC": 1,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 29780.18,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 29780.18
         }
     ],
     "builderPDOs": [
@@ -90,5 +90,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

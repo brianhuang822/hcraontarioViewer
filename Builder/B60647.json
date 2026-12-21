@@ -1,24 +1,24 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60647",
+            "Account_Number": "B60647",
             "Umbrella": "Marlin Spring",
-            "Umbrella ID": "12545250",
-            "VB_NAME": "Dandaw Developments Limited",
+            "Umbrella_ID": "12545250",
+            "VB_Name": "Dandaw Developments Limited",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2021-10-12",
+            "HCRA_INITIALLICENSEDATE": "2021-10-12 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-08-14 17:29:17.000 +0000",
-            "Expiry Date": "2024-10-13",
+            "HCRA_LICENSERENEWEDON": "2026-10-23T20:19:26.000Z",
+            "Expiry_Date": "2027-10-13 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
-            "ADDRESS": "2 St. Clair Avenue West",
+            "ADDRESS": "2300 Yonge Street",
             "TELEPHONE": "416-619-3550",
             "FAX": null,
             "WEBSITEURL": null,
-            "EMAIL": "ngriffiths@marlinspring.com",
+            "EMAIL": "cgoncalves@marlinspring.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -323,25 +323,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Dawes Phase 2",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Dawes Phase 1",
+            "Project_Status": "In Progress",
             "Location": "TORONTO",
-            "Address": " 22 Dawes Road ",
-            "# of Units": 255,
-            "# of Terminations": null,
+            "Address": "20 Dawes Road",
+            "#_of_Units": 376,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "The Dawes Phase 1",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Dawes Phase 2",
+            "Project_Status": "In Progress",
             "Location": "TORONTO",
-            "Address": " 20 Dawes Road ",
-            "# of Units": 376,
-            "# of Terminations": null,
+            "Address": "22 Dawes Road",
+            "#_of_Units": 255,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

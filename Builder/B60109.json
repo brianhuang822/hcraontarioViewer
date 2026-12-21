@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60109",
+            "Account_Number": "B60109",
             "Umbrella": "Altree",
-            "Umbrella ID": "500000221",
-            "VB_NAME": "Highland Trail Developments Limited",
-            "OPERATINGNAME": "Highland Trail Developments Limited",
+            "Umbrella_ID": "500000221",
+            "VB_Name": "Highland Trail Developments Limited",
+            "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2021-05-10",
+            "HCRA_INITIALLICENSEDATE": "2021-05-10 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-19 16:27:43.000 +0000",
-            "Expiry Date": "2024-05-11",
+            "HCRA_LICENSERENEWEDON": "2026-06-27T17:06:27.000Z",
+            "Expiry_Date": "2027-05-11 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
-            "ADDRESS": "2828 Bathurst Street",
+            "ADDRESS": "670 Caledonia Road",
             "TELEPHONE": "416-722-9007",
             "FAX": null,
             "WEBSITEURL": "http://altreedevelopments.com",
             "EMAIL": "jdebrincat@altreedev.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 357,
+            "SUMM_TOTAL": 357,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -132,25 +132,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Highland Commons",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Highland Commons",
+            "Project_Status": "In Progress",
             "Location": "SCARBOROUGH",
-            "Address": " 1625 Military Trail ",
-            "# of Units": 276,
-            "# of Terminations": null,
+            "Address": "1625 Military Trail",
+            "#_of_Units": 276,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "Highland Commons",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Highland Commons",
+            "Project_Status": "In Progress",
             "Location": "SCARBOROUGH",
-            "Address": " 1635 Military Trail ",
-            "# of Units": 263,
-            "# of Terminations": null,
+            "Address": "1635 Military Trail",
+            "#_of_Units": 263,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

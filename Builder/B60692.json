@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60692",
+            "Account_Number": "B60692",
             "Umbrella": "Urban Legend Group",
-            "Umbrella ID": "500000915",
-            "VB_NAME": "VanLegend Erb LP",
+            "Umbrella_ID": "500000915",
+            "VB_Name": "VanLegend Erb LP",
             "OPERATINGNAME": null,
             "CITY": "Waterloo",
-            "HCRA_INITIALLICENSEDATE": "2021-11-10",
+            "HCRA_INITIALLICENSEDATE": "2021-11-10 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-10-23 13:19:59.000 +0000",
-            "Expiry Date": "2024-11-11",
-            "RENL_IN_PROCESS_FLAG": "N",
+            "HCRA_LICENSERENEWEDON": "2025-11-25T21:11:42.000Z",
+            "Expiry_Date": "2026-11-11 00:00:00",
+            "RENL_IN_PROCESS_FLAG": "Y",
             "ADDRESS": "22 King Street South",
             "TELEPHONE": "519-279-0170",
             "FAX": "519-279-0171",
             "WEBSITEURL": null,
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": null,
-            "SUMM_CONDO": null,
-            "SUMM_TOTAL": null,
-            "SUMM_CC": null,
-            "SUMM_MINOR": null,
-            "SUMM_MINOR_AMT": null,
-            "SUMM_MAJOR": null,
-            "SUMM_MAJOR_AMT": null,
-            "SUMM_TOTAL_CLAIMS": null
+            "SUMM_FREEHOLD": 0,
+            "SUMM_CONDO": 89,
+            "SUMM_TOTAL": 89,
+            "SUMM_CC": 0,
+            "SUMM_MINOR": 0,
+            "SUMM_MINOR_AMT": 0,
+            "SUMM_MAJOR": 0,
+            "SUMM_MAJOR_AMT": 0,
+            "SUMM_TOTAL_CLAIMS": 0
         }
     ],
     "builderPDOs": [
@@ -84,15 +84,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Moda",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Moda",
+            "Project_Status": "Completed",
             "Location": "WATERLOO",
-            "Address": " 310, 312, 314, 316 Erb Street West ",
-            "# of Units": 93,
-            "# of Terminations": null,
+            "Address": "312 Erb Street West",
+            "#_of_Units": 93,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2024-06-11 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

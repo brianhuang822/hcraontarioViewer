@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B61843",
+            "Account_Number": "B61843",
             "Umbrella": "CedarOak Homes",
-            "Umbrella ID": "12544590",
-            "VB_NAME": "Chieftan Development Corporation",
+            "Umbrella_ID": "12544590",
+            "VB_Name": "Chieftan Development Corporation",
             "OPERATINGNAME": "Chieftan Development Corporation",
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2023-02-14",
+            "HCRA_INITIALLICENSEDATE": "2023-02-14 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-12-18 17:19:27.000 +0000",
-            "Expiry Date": "2025-02-15",
+            "HCRA_LICENSERENEWEDON": "2026-01-05T16:14:28.000Z",
+            "Expiry_Date": "2027-02-15 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "23 Lesmill Road",
             "TELEPHONE": "416-291-9036",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "https://www.cedaroakhomes.ca",
             "EMAIL": "dmbrand@cedaroakhomes.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": null,
-            "SUMM_CONDO": null,
-            "SUMM_TOTAL": null,
-            "SUMM_CC": null,
-            "SUMM_MINOR": null,
-            "SUMM_MINOR_AMT": null,
-            "SUMM_MAJOR": null,
-            "SUMM_MAJOR_AMT": null,
-            "SUMM_TOTAL_CLAIMS": null
+            "SUMM_FREEHOLD": 20,
+            "SUMM_CONDO": 0,
+            "SUMM_TOTAL": 20,
+            "SUMM_CC": 0,
+            "SUMM_MINOR": 0,
+            "SUMM_MINOR_AMT": 0,
+            "SUMM_MAJOR": 0,
+            "SUMM_MAJOR_AMT": 0,
+            "SUMM_TOTAL_CLAIMS": 0
         }
     ],
     "builderPDOs": [
@@ -119,5 +119,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

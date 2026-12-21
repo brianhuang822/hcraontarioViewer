@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60749",
+            "Account_Number": "B60749",
             "Umbrella": "Cliffside Homes",
-            "Umbrella ID": "500000972",
-            "VB_NAME": "Cliffside Village Developments LP",
+            "Umbrella_ID": "500000972",
+            "VB_Name": "Cliffside Village Developments LP",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2021-11-24",
+            "HCRA_INITIALLICENSEDATE": "2021-11-24 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-10-27 17:20:43.000 +0000",
-            "Expiry Date": "2024-11-25",
+            "HCRA_LICENSERENEWEDON": "2026-10-15T12:07:36.000Z",
+            "Expiry_Date": "2027-11-25 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "577 Kingston Road, Suite 104",
             "TELEPHONE": "416-628-9980",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "https://cliffsidehomes.ca",
             "EMAIL": "finley.mcewen@beachcorealty.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -91,15 +91,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Cliffton",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Cliffton",
+            "Project_Status": "Cancelled",
             "Location": "TORONTO",
             "Address": " 2448-2450 Kingston Road ",
-            "# of Units": 40,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "#_of_Units": 40,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": "Sales threshold not met",
+            "Last_Status_Update": null
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

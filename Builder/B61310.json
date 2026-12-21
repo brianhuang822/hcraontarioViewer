@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B61310",
+            "Account_Number": "B61310",
             "Umbrella": "Centra Homes",
-            "Umbrella ID": "12540535",
-            "VB_NAME": "Barbertown Ventures GP Inc., in its capacity as general partner of and on behalf of Barbertown Ventures Limited Partnership",
+            "Umbrella_ID": "12540535",
+            "VB_Name": "Barbertown Ventures GP Inc., in its capacity as general partner of and on behalf of Barbertown Ventures Limited Partnership",
             "OPERATINGNAME": "Barbertown Ventures GP Inc., in its capacity as general partner of and on behalf of Barbertown Ventures Limited Partnership",
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2022-05-11",
+            "HCRA_INITIALLICENSEDATE": "2022-05-11 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-13 18:43:41.000 +0000",
-            "Expiry Date": "2024-05-12",
+            "HCRA_LICENSERENEWEDON": "2026-03-25T13:03:09.000Z",
+            "Expiry_Date": "2027-05-12 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
-            "ADDRESS": "201-125 Norfinch Drive",
+            "ADDRESS": "125 Norfinch Drive",
             "TELEPHONE": "416-663-1455",
             "FAX": "416-352-8708",
             "WEBSITEURL": null,
             "EMAIL": "paul@centradevelopments.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": null,
-            "SUMM_CONDO": null,
-            "SUMM_TOTAL": null,
-            "SUMM_CC": null,
-            "SUMM_MINOR": null,
-            "SUMM_MINOR_AMT": null,
-            "SUMM_MAJOR": null,
-            "SUMM_MAJOR_AMT": null,
-            "SUMM_TOTAL_CLAIMS": null
+            "SUMM_FREEHOLD": 0,
+            "SUMM_CONDO": 4,
+            "SUMM_TOTAL": 4,
+            "SUMM_CC": 0,
+            "SUMM_MINOR": 0,
+            "SUMM_MINOR_AMT": 0,
+            "SUMM_MAJOR": 0,
+            "SUMM_MAJOR_AMT": 0,
+            "SUMM_TOTAL_CLAIMS": 0
         }
     ],
     "builderPDOs": [
@@ -163,15 +163,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Artisan Towns",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Artisan Towns",
+            "Project_Status": "In Progress",
             "Location": "MISSISSAUGA",
-            "Address": " 1725 Barbertown Road ",
-            "# of Units": 75,
-            "# of Terminations": null,
+            "Address": "1725 Barbertown Road",
+            "#_of_Units": 75,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

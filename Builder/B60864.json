@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60864",
+            "Account_Number": "B60864",
             "Umbrella": "Sundance Homes",
-            "Umbrella ID": "11767482",
-            "VB_NAME": "Sundance (Richmond Hill) Estates Inc.",
+            "Umbrella_ID": "11767482",
+            "VB_Name": "Sundance (Richmond Hill) Estates Inc.",
             "OPERATINGNAME": "Sundance Richmond Hill Partnership",
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2022-01-07",
+            "HCRA_INITIALLICENSEDATE": "2022-01-07 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-11-10 16:39:47.000 +0000",
-            "Expiry Date": "2025-01-08",
+            "HCRA_LICENSERENEWEDON": "2026-11-09T15:44:21.000Z",
+            "Expiry_Date": "2028-01-08 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "6 Forest Laneway, Suite C1",
             "TELEPHONE": "905-307-2220",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "http://www.sundancehome.com",
             "EMAIL": "aszpindel@sundancehome.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": null,
-            "SUMM_CONDO": null,
-            "SUMM_TOTAL": null,
-            "SUMM_CC": null,
-            "SUMM_MINOR": null,
-            "SUMM_MINOR_AMT": null,
-            "SUMM_MAJOR": null,
-            "SUMM_MAJOR_AMT": null,
-            "SUMM_TOTAL_CLAIMS": null
+            "SUMM_FREEHOLD": 11,
+            "SUMM_CONDO": 0,
+            "SUMM_TOTAL": 11,
+            "SUMM_CC": 0,
+            "SUMM_MINOR": 0,
+            "SUMM_MINOR_AMT": 0,
+            "SUMM_MAJOR": 0,
+            "SUMM_MAJOR_AMT": 0,
+            "SUMM_TOTAL_CLAIMS": 0
         }
     ],
     "builderPDOs": [
@@ -212,5 +212,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

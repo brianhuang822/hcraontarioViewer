@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B61963",
+            "Account_Number": "B61963",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Winchester Design Build Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Winchester Design Build Inc.",
             "OPERATINGNAME": "Winchester Design Build Inc.",
             "CITY": "North York",
-            "HCRA_INITIALLICENSEDATE": "2023-03-02",
+            "HCRA_INITIALLICENSEDATE": "2023-03-02 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2024-01-03 16:11:19.000 +0000",
-            "Expiry Date": "2025-03-03",
+            "HCRA_LICENSERENEWEDON": "2026-02-02T16:00:10.000Z",
+            "Expiry_Date": "2027-03-03 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "789 Don Mills Road",
             "TELEPHONE": "437-778-8230",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "https://www.winchesterdesignbuild.com",
             "EMAIL": "info@winchesterdesignbuild.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": null,
-            "SUMM_CONDO": null,
-            "SUMM_TOTAL": null,
-            "SUMM_CC": null,
-            "SUMM_MINOR": null,
-            "SUMM_MINOR_AMT": null,
-            "SUMM_MAJOR": null,
-            "SUMM_MAJOR_AMT": null,
-            "SUMM_TOTAL_CLAIMS": null
+            "SUMM_FREEHOLD": 1,
+            "SUMM_CONDO": 0,
+            "SUMM_TOTAL": 1,
+            "SUMM_CC": 0,
+            "SUMM_MINOR": 0,
+            "SUMM_MINOR_AMT": 0,
+            "SUMM_MAJOR": 0,
+            "SUMM_MAJOR_AMT": 0,
+            "SUMM_TOTAL_CLAIMS": 0
         }
     ],
     "builderPDOs": [
@@ -92,5 +92,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

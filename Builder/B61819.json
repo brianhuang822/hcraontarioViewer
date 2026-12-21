@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B61819",
+            "Account_Number": "B61819",
             "Umbrella": "Pegah",
-            "Umbrella ID": "12456315",
-            "VB_NAME": "2462529 Ontario Inc.",
+            "Umbrella_ID": "12456315",
+            "VB_Name": "2462529 Ontario Inc.",
             "OPERATINGNAME": "2462529 Ontario Inc.",
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2023-01-26",
+            "HCRA_INITIALLICENSEDATE": "2023-01-26 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-12-14 20:12:27.000 +0000",
-            "Expiry Date": "2024-01-27",
+            "HCRA_LICENSERENEWEDON": "2026-02-09T20:38:45.000Z",
+            "Expiry_Date": "2027-01-27 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
-            "ADDRESS": "5050 Dufferin St.",
-            "TELEPHONE": "416-720-7212",
+            "ADDRESS": "5050 Dufferin Street",
+            "TELEPHONE": "416-739-9300",
             "FAX": "4167399300",
             "WEBSITEURL": "https://www.formatgroup.ca",
             "EMAIL": "bsarshar@formatgroup.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": null,
-            "SUMM_CONDO": null,
-            "SUMM_TOTAL": null,
-            "SUMM_CC": null,
-            "SUMM_MINOR": null,
-            "SUMM_MINOR_AMT": null,
-            "SUMM_MAJOR": null,
-            "SUMM_MAJOR_AMT": null,
-            "SUMM_TOTAL_CLAIMS": null
+            "SUMM_FREEHOLD": 0,
+            "SUMM_CONDO": 2,
+            "SUMM_TOTAL": 2,
+            "SUMM_CC": 0,
+            "SUMM_MINOR": 0,
+            "SUMM_MINOR_AMT": 0,
+            "SUMM_MAJOR": 0,
+            "SUMM_MAJOR_AMT": 0,
+            "SUMM_TOTAL_CLAIMS": 0
         }
     ],
     "builderPDOs": [
@@ -151,15 +151,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Kirtling Estates",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Kirtling Estates",
+            "Project_Status": "In Progress",
             "Location": "TORONTO",
-            "Address": " 16 Kirtling Place ",
-            "# of Units": 7,
-            "# of Terminations": null,
+            "Address": "16 Kirtling Place",
+            "#_of_Units": 7,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

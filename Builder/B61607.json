@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B61607",
+            "Account_Number": "B61607",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Grandbuild Homes Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Grandbuild Homes Inc.",
             "OPERATINGNAME": "Grandbuild Homes Inc.",
             "CITY": "Mississauga",
-            "HCRA_INITIALLICENSEDATE": "2022-09-14",
+            "HCRA_INITIALLICENSEDATE": "2022-09-14 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-11-23 16:59:44.000 +0000",
-            "Expiry Date": "2024-09-15",
+            "HCRA_LICENSERENEWEDON": "2026-11-30T17:53:20.000Z",
+            "Expiry_Date": "2027-09-15 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "3027 Lafontaine Road",
             "TELEPHONE": "647-774-2531",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "https://grandbuildhomes.com",
             "EMAIL": "grandbuildhomes@gmail.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -64,5 +64,33 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": [
+        {
+            "NOP_ID": "233",
+            "LICENCE_NUMBER": "B61607",
+            "VB_IN_COMPLIANCE": "false",
+            "LICENCE_ACTION": "Administrative Penalty",
+            "STATUS_REASON": "Licensed",
+            "LICENSE_STATUS_DISPLAY_OBD": "Licensed",
+            "LICENSE_STATUS_SEQ": "3",
+            "LIC_ACTN_RNK": "1",
+            "DUE_DATE": "2026-07-31T00:00:00.000Z",
+            "COMPLETED_BY": null,
+            "CREATED_ON_DATE": "2026-08-10T00:00:00.000Z",
+            "SHOW_ON_OBD_FLAG": "true",
+            "LIC_JOIN_FLAG": "true",
+            "DATE_ISSUED": "2026-07-31T00:00:00.000Z",
+            "PROFILE_BANNER": "ADMINISTRATIVE PENALTY",
+            "CUSTOMER_VALUE": "Grandbuild Homes Inc.",
+            "OBD_HEADER_VALUE": "ADMINISTRATIVE PENALTY",
+            "ACTION_VALUE": "Administrative Penalty",
+            "DOCUMENT_NAME": "Administrative Penalty",
+            "SHAREPOINT_URL": "https://hcraontario.sharepoint.com/:b:/s/CRMProdPublic/IQDbrGB9DkD1Rq0EtKdWUqVWAd3B1Sr5khJHSm39Codblc0",
+            "SYS_CREATION_USERID": "sqladminuser",
+            "SYS_CREATION_TS": "2026-12-20T05:05:46.527Z",
+            "SYS_LAST_MODIFIED_USERID": "sqladminuser",
+            "SYS_LAST_MODIFIED_TS": "2026-12-20T05:05:46.527Z"
+        }
+    ]
 }

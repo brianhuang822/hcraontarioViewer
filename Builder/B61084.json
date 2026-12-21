@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B61084",
+            "Account_Number": "B61084",
             "Umbrella": "Fifth Avenue Homes",
-            "Umbrella ID": "12552185",
-            "VB_NAME": "Fifth Avenue Homes (King West) Inc.",
+            "Umbrella_ID": "12552185",
+            "VB_Name": "Fifth Avenue Homes (King West) Inc.",
             "OPERATINGNAME": null,
             "CITY": "Woodbridge",
-            "HCRA_INITIALLICENSEDATE": "2022-02-23",
+            "HCRA_INITIALLICENSEDATE": "2022-02-23 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2024-01-08 14:23:12.000 +0000",
-            "Expiry Date": "2025-02-24",
+            "HCRA_LICENSERENEWEDON": "2025-12-30T13:36:08.000Z",
+            "Expiry_Date": "2027-02-24 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "101B Roytec Road",
             "TELEPHONE": "641-500-7724",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "http://www.fifthavenuehomes.ca",
             "EMAIL": "info@fifthavenuehomes.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 6,
-            "SUMM_TOTAL": 6,
+            "SUMM_CONDO": 26,
+            "SUMM_TOTAL": 26,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -127,15 +127,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Fifth Avenue Homes, Richmond Hill Phase 2",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Fifth Avenue Homes, Richmond Hill Phase 2",
+            "Project_Status": "In Progress",
             "Location": "RICHMOND HILL",
-            "Address": " 4,6,8,10 McCachen Steet ",
-            "# of Units": 36,
-            "# of Terminations": null,
+            "Address": "4,6,8,10 McCachen Steet",
+            "#_of_Units": 36,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

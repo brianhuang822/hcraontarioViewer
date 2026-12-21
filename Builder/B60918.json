@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60918",
+            "Account_Number": "B60918",
             "Umbrella": "CentreCourt Developments",
-            "Umbrella ID": "12542233",
-            "VB_NAME": "Aukland Residences Inc. as general partner of and on behalf of Aukland Residences LP",
+            "Umbrella_ID": "12542233",
+            "VB_Name": "Aukland Residences Inc. as general partner of and on behalf of Aukland Residences LP",
             "OPERATINGNAME": "Aukland Residences Inc. as general partner of and on behalf of Aukland Residences LP",
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2022-01-31",
+            "HCRA_INITIALLICENSEDATE": "2022-01-31 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2024-01-12 13:18:57.000 +0000",
-            "Expiry Date": "2025-02-01",
+            "HCRA_LICENSERENEWEDON": "2026-12-17T16:56:03.000Z",
+            "Expiry_Date": "2028-02-01 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "134 Peter Street",
             "TELEPHONE": "416-324-5400",
@@ -18,18 +18,18 @@
             "WEBSITEURL": null,
             "EMAIL": "gandal@centrecourt.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": null,
-            "SUMM_CONDO": null,
-            "SUMM_TOTAL": null,
-            "SUMM_CC": null,
-            "SUMM_MINOR": null,
-            "SUMM_MINOR_AMT": null,
-            "SUMM_MAJOR": null,
-            "SUMM_MAJOR_AMT": null,
-            "SUMM_TOTAL_CLAIMS": null
+            "SUMM_FREEHOLD": 0,
+            "SUMM_CONDO": 300,
+            "SUMM_TOTAL": 300,
+            "SUMM_CC": 0,
+            "SUMM_MINOR": 0,
+            "SUMM_MINOR_AMT": 0,
+            "SUMM_MAJOR": 0,
+            "SUMM_MAJOR_AMT": 0,
+            "SUMM_TOTAL_CLAIMS": 0
         }
     ],
     "builderPDOs": [
@@ -472,15 +472,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Kipling Station Condos",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Kipling Station Condos",
+            "Project_Status": "In Progress",
             "Location": "ETOBICOKE",
-            "Address": " 5251 Dundas Street West ",
-            "# of Units": 552,
-            "# of Terminations": null,
+            "Address": "5251 Dundas Street West",
+            "#_of_Units": 563,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

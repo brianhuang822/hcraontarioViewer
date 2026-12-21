@@ -1,24 +1,24 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B61653",
+            "Account_Number": "B61653",
             "Umbrella": "Minto",
-            "Umbrella ID": "10382",
-            "VB_NAME": "Minto (3526 Lakeshore) Inc.",
+            "Umbrella_ID": "10382",
+            "VB_Name": "Minto (3526 Lakeshore) Inc.",
             "OPERATINGNAME": "Minto (3526 Lakeshore) Inc.",
             "CITY": "Ottawa",
-            "HCRA_INITIALLICENSEDATE": "2022-12-01",
+            "HCRA_INITIALLICENSEDATE": "2022-12-01 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-12-22 14:11:19.000 +0000",
-            "Expiry Date": "2024-12-02",
-            "RENL_IN_PROCESS_FLAG": "N",
+            "HCRA_LICENSERENEWEDON": "2026-01-12T18:20:12.000Z",
+            "Expiry_Date": "2026-12-02 00:00:00",
+            "RENL_IN_PROCESS_FLAG": "Y",
             "ADDRESS": "180 Kent Street",
             "TELEPHONE": "613-230-7051",
             "FAX": null,
             "WEBSITEURL": null,
             "EMAIL": "sales@minto.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -689,35 +689,36 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Westshore",
-            "Project Status": null,
+            "Condo_Project_Name": "Westshore",
+            "Project_Status": "In Progress",
             "Location": "TORONTO",
-            "Address": " 3526 Lakeshore Blvd. ",
-            "# of Units": 196,
-            "# of Terminations": null,
+            "Address": "3526 Lakeshore Blvd.",
+            "#_of_Units": 196,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "Westshore",
-            "Project Status": null,
+            "Condo_Project_Name": "Westshore",
+            "Project_Status": "In Progress",
             "Location": "TORONTO",
-            "Address": " 3526 Lakeshore Blvd. ",
-            "# of Units": 6,
-            "# of Terminations": null,
+            "Address": "3526 Lakeshore Blvd",
+            "#_of_Units": 138,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "Westshore",
-            "Project Status": null,
+            "Condo_Project_Name": "Westshore",
+            "Project_Status": "In Progress",
             "Location": "TORONTO",
-            "Address": " 3526 Lakeshore Blvd ",
-            "# of Units": 138,
-            "# of Terminations": null,
+            "Address": "3526 Lakeshore Blvd.",
+            "#_of_Units": 6,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60762",
+            "Account_Number": "B60762",
             "Umbrella": "Mattamy Homes",
-            "Umbrella ID": "3337",
-            "VB_NAME": "Hounslow Holdings Inc.",
+            "Umbrella_ID": "3337",
+            "VB_Name": "Hounslow Holdings Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2021-11-16",
+            "HCRA_INITIALLICENSEDATE": "2021-11-16 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-10-10 18:40:34.000 +0000",
-            "Expiry Date": "2024-11-17",
+            "HCRA_LICENSERENEWEDON": "2026-11-15T21:11:45.000Z",
+            "Expiry_Date": "2027-11-17 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "66 Wellington Street West",
             "TELEPHONE": "416-637-0900",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "https://www.mattamyhomes.com",
             "EMAIL": "renee.medeiros@mattamycorp.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -1999,6 +1999,18 @@
             "MEMBERLICENCESTATUS": "Licensed"
         }
     ],
-    "builderCondoProjects": [],
-    "builderConditions": []
+    "builderCondoProjects": [
+        {
+            "Condo_Project_Name": "28 Hounslow",
+            "Project_Status": "Pending",
+            "Location": "TORONTO",
+            "Address": "28 Hounslow Avenue",
+            "#_of_Units": 198,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        }
+    ],
+    "builderConditions": [],
+    "builderNOPs": []
 }

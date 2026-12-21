@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B62433",
+            "Account_Number": "B62433",
             "Umbrella": "Brightstone Developments",
-            "Umbrella ID": "500002697",
-            "VB_NAME": "Argyle Residences Corp.",
+            "Umbrella_ID": "500002697",
+            "VB_Name": "Argyle Residences Corp.",
             "OPERATINGNAME": "Argyle Residences Corp.",
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2023-08-18",
+            "HCRA_INITIALLICENSEDATE": "2023-08-18 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-08-18 15:46:37.000 +0000",
-            "Expiry Date": "2024-08-19",
+            "HCRA_LICENSERENEWEDON": "2026-10-30T20:18:43.000Z",
+            "Expiry_Date": "2027-09-05 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "10 Wanless Avenue",
             "TELEPHONE": "416-481-2222",
@@ -18,7 +18,7 @@
             "WEBSITEURL": null,
             "EMAIL": "ybohbot@plazacorp.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -96,6 +96,18 @@
             "MEMBERLICENCESTATUS": "Licensed"
         }
     ],
-    "builderCondoProjects": [],
-    "builderConditions": []
+    "builderCondoProjects": [
+        {
+            "Condo_Project_Name": "OG Urban Towns",
+            "Project_Status": "Pending",
+            "Location": "MISSISSAUGA",
+            "Address": "2512-2532 Argyle Road",
+            "#_of_Units": 101,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        }
+    ],
+    "builderConditions": [],
+    "builderNOPs": []
 }

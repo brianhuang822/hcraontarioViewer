@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B61258",
+            "Account_Number": "B61258",
             "Umbrella": "Cachet Estate Homes",
-            "Umbrella ID": "9947",
-            "VB_NAME": "Cachet Developments (Binbrook) Inc.",
+            "Umbrella_ID": "9947",
+            "VB_Name": "Cachet Developments (Binbrook) Inc.",
             "OPERATINGNAME": "Cachet Developments (Binbrook) Inc.",
             "CITY": "Mississauga",
-            "HCRA_INITIALLICENSEDATE": "2022-09-14",
+            "HCRA_INITIALLICENSEDATE": "2022-09-14 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-18 15:55:53.000 +0000",
-            "Expiry Date": "2024-09-15",
-            "RENL_IN_PROCESS_FLAG": "N",
+            "HCRA_LICENSERENEWEDON": "2025-09-24T17:52:08.000Z",
+            "Expiry_Date": "2026-09-15 00:00:00",
+            "RENL_IN_PROCESS_FLAG": "Y",
             "ADDRESS": "2555 Meadowpine Boulevard",
             "TELEPHONE": "905-764-1983",
             "FAX": "905-764-3872",
             "WEBSITEURL": "https://www.cachethomes.com",
-            "EMAIL": "marilyn@cachethomes.com",
+            "EMAIL": "finance@cachethomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": null,
-            "SUMM_CONDO": null,
-            "SUMM_TOTAL": null,
-            "SUMM_CC": null,
-            "SUMM_MINOR": null,
-            "SUMM_MINOR_AMT": null,
-            "SUMM_MAJOR": null,
-            "SUMM_MAJOR_AMT": null,
-            "SUMM_TOTAL_CLAIMS": null
+            "SUMM_FREEHOLD": 206,
+            "SUMM_CONDO": 0,
+            "SUMM_TOTAL": 206,
+            "SUMM_CC": 0,
+            "SUMM_MINOR": 0,
+            "SUMM_MINOR_AMT": 0,
+            "SUMM_MAJOR": 0,
+            "SUMM_MAJOR_AMT": 0,
+            "SUMM_TOTAL_CLAIMS": 0
         }
     ],
     "builderPDOs": [
@@ -477,6 +477,18 @@
             "MEMBERLICENCESTATUS": "Licensed"
         }
     ],
-    "builderCondoProjects": [],
-    "builderConditions": []
+    "builderCondoProjects": [
+        {
+            "Condo_Project_Name": "Cachet Binbrook",
+            "Project_Status": "Pending",
+            "Location": "BINBROOK",
+            "Address": "3105 Fletcher Road",
+            "#_of_Units": 120,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        }
+    ],
+    "builderConditions": [],
+    "builderNOPs": []
 }

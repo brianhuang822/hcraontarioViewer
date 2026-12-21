@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B62655",
+            "Account_Number": "B62655",
             "Umbrella": "Arista Homes",
-            "Umbrella ID": "3305",
-            "VB_NAME": "Arista Homes (Castlemile) Inc.",
+            "Umbrella_ID": "3305",
+            "VB_Name": "Arista Homes (Castlemile) Inc.",
             "OPERATINGNAME": "Arista Homes (Castlemile) Inc.",
             "CITY": "Vaughan",
-            "HCRA_INITIALLICENSEDATE": "2023-11-29",
+            "HCRA_INITIALLICENSEDATE": "2023-11-29 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-11-29 14:26:21.000 +0000",
-            "Expiry Date": "2024-11-30",
-            "RENL_IN_PROCESS_FLAG": "N",
+            "HCRA_LICENSERENEWEDON": "2025-12-03T16:54:55.000Z",
+            "Expiry_Date": "2026-11-30 00:00:00",
+            "RENL_IN_PROCESS_FLAG": "Y",
             "ADDRESS": "600 Applewood Crescent",
             "TELEPHONE": "905-660-5000",
             "FAX": "905-660-8805",
             "WEBSITEURL": "https://www.aristahomes.com",
             "EMAIL": "amontanaro@aristahomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": null,
-            "SUMM_CONDO": null,
-            "SUMM_TOTAL": null,
-            "SUMM_CC": null,
-            "SUMM_MINOR": null,
-            "SUMM_MINOR_AMT": null,
-            "SUMM_MAJOR": null,
-            "SUMM_MAJOR_AMT": null,
-            "SUMM_TOTAL_CLAIMS": null
+            "SUMM_FREEHOLD": 47,
+            "SUMM_CONDO": 0,
+            "SUMM_TOTAL": 47,
+            "SUMM_CC": 0,
+            "SUMM_MINOR": 0,
+            "SUMM_MINOR_AMT": 0,
+            "SUMM_MAJOR": 0,
+            "SUMM_MAJOR_AMT": 0,
+            "SUMM_TOTAL_CLAIMS": 0
         }
     ],
     "builderPDOs": [
@@ -568,5 +568,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

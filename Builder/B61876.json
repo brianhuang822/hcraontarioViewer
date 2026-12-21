@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B61876",
+            "Account_Number": "B61876",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Wood Village Homes Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Wood Village Homes Inc.",
             "OPERATINGNAME": "Wood Village Homes Inc.",
             "CITY": "Burlington",
-            "HCRA_INITIALLICENSEDATE": "2023-01-26",
+            "HCRA_INITIALLICENSEDATE": "2023-01-26 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-11-29 19:16:01.000 +0000",
-            "Expiry Date": "2025-01-27",
+            "HCRA_LICENSERENEWEDON": "2026-12-01T15:04:41.000Z",
+            "Expiry_Date": "2028-01-27 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "2465 Walkers Line",
             "TELEPHONE": "647-864-0971",
@@ -18,18 +18,18 @@
             "WEBSITEURL": null,
             "EMAIL": "Basel.hatabeh@gmail.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": null,
-            "SUMM_CONDO": null,
-            "SUMM_TOTAL": null,
-            "SUMM_CC": null,
-            "SUMM_MINOR": null,
-            "SUMM_MINOR_AMT": null,
-            "SUMM_MAJOR": null,
-            "SUMM_MAJOR_AMT": null,
-            "SUMM_TOTAL_CLAIMS": null
+            "SUMM_FREEHOLD": 0,
+            "SUMM_CONDO": 2,
+            "SUMM_TOTAL": 2,
+            "SUMM_CC": 0,
+            "SUMM_MINOR": 0,
+            "SUMM_MINOR_AMT": 0,
+            "SUMM_MAJOR": 0,
+            "SUMM_MAJOR_AMT": 0,
+            "SUMM_TOTAL_CLAIMS": 0
         }
     ],
     "builderPDOs": [
@@ -86,15 +86,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Saffron Valley",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Saffron Valley",
+            "Project_Status": "In Progress",
             "Location": "FONTHILL",
-            "Address": " 224 Walker Road ",
-            "# of Units": 21,
-            "# of Terminations": null,
+            "Address": "224 Walker Road",
+            "#_of_Units": 2,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

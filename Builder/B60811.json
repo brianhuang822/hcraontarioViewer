@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60811",
+            "Account_Number": "B60811",
             "Umbrella": "IN8 Developments",
-            "Umbrella ID": "12538430",
-            "VB_NAME": "30 Francis Kitchener Incorporated",
+            "Umbrella_ID": "12538430",
+            "VB_Name": "30 Francis Kitchener Incorporated",
             "OPERATINGNAME": null,
             "CITY": "Waterloo",
-            "HCRA_INITIALLICENSEDATE": "2021-11-29",
+            "HCRA_INITIALLICENSEDATE": "2021-11-29 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-10-04 18:38:19.000 +0000",
-            "Expiry Date": "2024-11-30",
+            "HCRA_LICENSERENEWEDON": "2026-10-08T11:44:31.000Z",
+            "Expiry_Date": "2027-11-30 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "3-180 Columbia St W",
             "TELEPHONE": "519-954-8868",
@@ -18,18 +18,18 @@
             "WEBSITEURL": null,
             "EMAIL": "eva@sagecondos.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": null,
-            "SUMM_CONDO": null,
-            "SUMM_TOTAL": null,
-            "SUMM_CC": null,
-            "SUMM_MINOR": null,
-            "SUMM_MINOR_AMT": null,
-            "SUMM_MAJOR": null,
-            "SUMM_MAJOR_AMT": null,
-            "SUMM_TOTAL_CLAIMS": null
+            "SUMM_FREEHOLD": 0,
+            "SUMM_CONDO": 448,
+            "SUMM_TOTAL": 448,
+            "SUMM_CC": 0,
+            "SUMM_MINOR": 0,
+            "SUMM_MINOR_AMT": 0,
+            "SUMM_MAJOR": 0,
+            "SUMM_MAJOR_AMT": 0,
+            "SUMM_TOTAL_CLAIMS": 0
         }
     ],
     "builderPDOs": [
@@ -335,15 +335,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "TEK Tower",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "TEK Tower",
+            "Project_Status": "In Progress",
             "Location": "KITCHENER",
-            "Address": " 30 Francis Street ",
-            "# of Units": 549,
-            "# of Terminations": null,
+            "Address": "30 Francis Street",
+            "#_of_Units": 549,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

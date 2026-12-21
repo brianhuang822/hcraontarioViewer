@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B61138",
+            "Account_Number": "B61138",
             "Umbrella": "Camrost-Felcorp",
-            "Umbrella ID": "1462",
-            "VB_NAME": "Exchange S Building Group Inc.",
+            "Umbrella_ID": "1462",
+            "VB_Name": "Exchange S Building Group Inc.",
             "OPERATINGNAME": "Exchange S Building Group Inc.",
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2022-03-03",
+            "HCRA_INITIALLICENSEDATE": "2022-03-03 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2024-01-08 17:06:35.000 +0000",
-            "Expiry Date": "2025-03-04",
+            "HCRA_LICENSERENEWEDON": "2026-04-23T14:57:21.000Z",
+            "Expiry_Date": "2027-03-04 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "95 St. Clair Avenue West",
             "TELEPHONE": "416-486-1961",
@@ -18,18 +18,18 @@
             "WEBSITEURL": null,
             "EMAIL": "scarpino@camrost.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": null,
-            "SUMM_CONDO": null,
-            "SUMM_TOTAL": null,
-            "SUMM_CC": null,
-            "SUMM_MINOR": null,
-            "SUMM_MINOR_AMT": null,
-            "SUMM_MAJOR": null,
-            "SUMM_MAJOR_AMT": null,
-            "SUMM_TOTAL_CLAIMS": null
+            "SUMM_FREEHOLD": 0,
+            "SUMM_CONDO": 109,
+            "SUMM_TOTAL": 109,
+            "SUMM_CC": 0,
+            "SUMM_MINOR": 0,
+            "SUMM_MINOR_AMT": 0,
+            "SUMM_MAJOR": 0,
+            "SUMM_MAJOR_AMT": 0,
+            "SUMM_TOTAL_CLAIMS": 0
         }
     ],
     "builderPDOs": [
@@ -485,15 +485,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "EXS",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "EXS",
+            "Project_Status": "Completed",
             "Location": "MISSISSAUGA",
-            "Address": " 181 City Centre Dr. ",
-            "# of Units": 263,
-            "# of Terminations": null,
+            "Address": "City Centre Dr / The Exchange",
+            "#_of_Units": 263,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2026-04-27 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

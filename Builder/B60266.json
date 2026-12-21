@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60266",
+            "Account_Number": "B60266",
             "Umbrella": "Palumbo Homes",
-            "Umbrella ID": "3371",
-            "VB_NAME": "2638477 Ontario Ltd.",
-            "OPERATINGNAME": "2638477 Ontario Ltd.",
+            "Umbrella_ID": "3371",
+            "VB_Name": "2638477 Ontario Ltd.",
+            "OPERATINGNAME": "Aura Kilworth",
             "CITY": "London",
-            "HCRA_INITIALLICENSEDATE": "2021-06-18",
+            "HCRA_INITIALLICENSEDATE": "2021-06-18 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-01 20:04:45.000 +0000",
-            "Expiry Date": "2024-06-19",
+            "HCRA_LICENSERENEWEDON": "2026-08-25T13:26:31.000Z",
+            "Expiry_Date": "2027-06-19 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1055 Sarnia Road",
             "TELEPHONE": "519-439-4142",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "http://palumbohomes.ca",
             "EMAIL": "marco@palumbohomes.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -189,15 +189,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Aura Condos",
-            "Project Status": null,
+            "Condo_Project_Name": "Aura Condos",
+            "Project_Status": "Pending",
             "Location": "KILWORTH HEIGHTS",
-            "Address": " 175 Doan Drive ",
-            "# of Units": 68,
-            "# of Terminations": null,
+            "Address": "175 Doan Drive",
+            "#_of_Units": 68,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B62047",
+            "Account_Number": "B62047",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Cope Group Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Cope Group Inc.",
             "OPERATINGNAME": "Cope Group Inc.",
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2023-03-16",
+            "HCRA_INITIALLICENSEDATE": "2023-03-16 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-03-16 13:31:10.000 +0000",
-            "Expiry Date": "2024-03-17",
+            "HCRA_LICENSERENEWEDON": "2026-05-12T13:37:11.000Z",
+            "Expiry_Date": "2027-03-17 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "33 Davies Avenue",
             "TELEPHONE": "416-466-0600",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "https://copegroup.ca",
             "EMAIL": "miles@copegroup.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": null,
-            "SUMM_CONDO": null,
-            "SUMM_TOTAL": null,
-            "SUMM_CC": null,
-            "SUMM_MINOR": null,
-            "SUMM_MINOR_AMT": null,
-            "SUMM_MAJOR": null,
-            "SUMM_MAJOR_AMT": null,
-            "SUMM_TOTAL_CLAIMS": null
+            "SUMM_FREEHOLD": 0,
+            "SUMM_CONDO": 9,
+            "SUMM_TOTAL": 9,
+            "SUMM_CC": 0,
+            "SUMM_MINOR": 0,
+            "SUMM_MINOR_AMT": 0,
+            "SUMM_MAJOR": 0,
+            "SUMM_MAJOR_AMT": 0,
+            "SUMM_TOTAL_CLAIMS": 0
         }
     ],
     "builderPDOs": [
@@ -78,5 +78,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

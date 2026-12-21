@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B61030",
+            "Account_Number": "B61030",
             "Umbrella": "Signature Communities",
-            "Umbrella ID": "12530954",
-            "VB_NAME": "Cengar Developments Inc. as general partner of and on behalf of Cengar Developments LP",
+            "Umbrella_ID": "12530954",
+            "VB_Name": "Cengar Developments Inc. as general partner of and on behalf of Cengar Developments LP",
             "OPERATINGNAME": "Cengar Developments Inc. as general partner of and on behalf of Cengar Developments LP",
             "CITY": "Maple",
-            "HCRA_INITIALLICENSEDATE": "2022-02-14",
+            "HCRA_INITIALLICENSEDATE": "2022-02-14 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2024-01-09 01:20:03.000 +0000",
-            "Expiry Date": "2025-02-15",
+            "HCRA_LICENSERENEWEDON": "2026-01-05T15:07:48.000Z",
+            "Expiry_Date": "2027-02-15 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "45 Rodinea Road",
             "TELEPHONE": "905-695-0822",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "https://www.signaturecommunities.ca",
             "EMAIL": "smizzi@signaturecommunities.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -223,15 +223,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Discoverie",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Discoverie",
+            "Project_Status": "Cancelled",
             "Location": "FORT ERIE",
             "Address": " 7 CENTRAL AVE ",
-            "# of Units": 230,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "#_of_Units": 230,
+            "#_of_Terminations": 5,
+            "HCRA_CANCELLATIONREASON": "Vendor unable to obtain satisfactory financing",
+            "Last_Status_Update": "2024-12-18 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B62760",
+            "Account_Number": "B62760",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Reval Construction Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Reval Construction Inc.",
             "OPERATINGNAME": "Reval Construction Inc.",
             "CITY": "Ottawa",
-            "HCRA_INITIALLICENSEDATE": "2023-12-08",
-            "LICENCE_STATUS": "Licensed with Conditions",
-            "HCRA_LICENSERENEWEDON": "2023-12-08 20:57:57.000 +0000",
-            "Expiry Date": "2024-12-09",
-            "RENL_IN_PROCESS_FLAG": "N",
-            "ADDRESS": "22 Caesar Avenue",
+            "HCRA_INITIALLICENSEDATE": "2023-12-08 00:00:00",
+            "LICENCE_STATUS": "Licensed",
+            "HCRA_LICENSERENEWEDON": "2026-01-08T15:59:40.000Z",
+            "Expiry_Date": "2026-12-09 00:00:00",
+            "RENL_IN_PROCESS_FLAG": "Y",
+            "ADDRESS": "1 Little Road",
             "TELEPHONE": "613-422-7272",
             "FAX": null,
             "WEBSITEURL": "http://www.reval.ca",
             "EMAIL": "info@reval.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": null,
-            "SUMM_CONDO": null,
-            "SUMM_TOTAL": null,
-            "SUMM_CC": null,
-            "SUMM_MINOR": null,
-            "SUMM_MINOR_AMT": null,
-            "SUMM_MAJOR": null,
-            "SUMM_MAJOR_AMT": null,
-            "SUMM_TOTAL_CLAIMS": null
+            "SUMM_FREEHOLD": 2,
+            "SUMM_CONDO": 0,
+            "SUMM_TOTAL": 2,
+            "SUMM_CC": 0,
+            "SUMM_MINOR": 0,
+            "SUMM_MINOR_AMT": 0,
+            "SUMM_MAJOR": 0,
+            "SUMM_MAJOR_AMT": 0,
+            "SUMM_TOTAL_CLAIMS": 0
         }
     ],
     "builderPDOs": [
@@ -87,8 +87,9 @@
     "builderCondoProjects": [],
     "builderConditions": [
         {
-            "HCRA_DESCRIPTION": "Reval Construction Inc. must apply to enroll the following home with the Tarion Warranty Corporation before January 8, 2024:\n\n\u2022 246 Byron Avenue, Ottawa, ON K1Z 6Y8",
-            "HCRA_EFFECTIVEDATE": "2023-12-08 05:00:00.000 +0000"
+            "HCRA_DESCRIPTION": "Condition \"Met\" on July 18, 2024\n\nReval Construction Inc. must apply to enroll the following home with the Tarion Warranty Corporation before January 8, 2024:\n\n• 246 Byron Avenue, Ottawa, ON K1Z 6Y8",
+            "HCRA_EFFECTIVEDATE": "2023-12-08T05:00:00.000Z"
         }
-    ]
+    ],
+    "builderNOPs": []
 }
