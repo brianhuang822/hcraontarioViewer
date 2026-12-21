@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47060",
+            "Account_Number": "B47060",
             "Umbrella": "CentreCourt Developments",
-            "Umbrella ID": "12542233",
-            "VB_NAME": "Jarvis Residences Inc. as general partner of and on behalf of Jarvis Residences Limited Partnership",
+            "Umbrella_ID": "12542233",
+            "VB_Name": "Jarvis Residences Inc. as general partner of and on behalf of Jarvis Residences Limited Partnership",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2021-01-14",
+            "HCRA_INITIALLICENSEDATE": "2021-01-14 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-12-11 16:42:28.000 +0000",
-            "Expiry Date": "2025-01-15",
+            "HCRA_LICENSERENEWEDON": "2026-12-17T16:55:57.000Z",
+            "Expiry_Date": "2028-01-15 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "134 Peter Street",
             "TELEPHONE": "416-324-5400",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "gandal@centrecourt.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 589,
+            "SUMM_TOTAL": 589,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -479,15 +479,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Prime Condos",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Prime Condos",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 319 Jarvis St. ",
-            "# of Units": 595,
-            "# of Terminations": null,
+            "Address": "319 Jarvis St.",
+            "#_of_Units": 595,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2024-01-15 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

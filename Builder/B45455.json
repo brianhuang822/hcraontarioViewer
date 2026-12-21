@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B45455",
+            "Account_Number": "B45455",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "River Rock Construction Ltd.",
+            "Umbrella_ID": null,
+            "VB_Name": "River Rock Construction Ltd.",
             "OPERATINGNAME": null,
             "CITY": "Otterville",
-            "HCRA_INITIALLICENSEDATE": "2016-08-31",
+            "HCRA_INITIALLICENSEDATE": "2016-08-31 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-07-20 18:35:10.000 +0000",
-            "Expiry Date": "2024-09-01",
+            "HCRA_LICENSERENEWEDON": "2026-10-23T20:31:54.000Z",
+            "Expiry_Date": "2027-09-01 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "225827 Otterville Road",
             "TELEPHONE": "519-788-3145",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.rrcl.build",
             "EMAIL": "dan@rrcl.build",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 6,
-            "SUMM_CONDO": 4,
-            "SUMM_TOTAL": 10,
+            "SUMM_CONDO": 9,
+            "SUMM_TOTAL": 15,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -72,15 +72,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Sea Breeze Villas",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Sea Breeze Villas",
+            "Project_Status": "Completed",
             "Location": "PORT DOVER",
             "Address": " 16 Somerset Dr. ",
-            "# of Units": 4,
-            "# of Terminations": null,
+            "#_of_Units": 4,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-02-11"
+            "Last_Status_Update": "2019-02-11 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

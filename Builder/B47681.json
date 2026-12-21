@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47681",
+            "Account_Number": "B47681",
             "Umbrella": "DiCarlo Custom Homes",
-            "Umbrella ID": "12458071",
-            "VB_NAME": "2531820 Ontario Inc.",
+            "Umbrella_ID": "12458071",
+            "VB_Name": "2531820 Ontario Inc.",
             "OPERATINGNAME": "Gala Burlington",
             "CITY": "Stoney Creek",
-            "HCRA_INITIALLICENSEDATE": "2019-07-15",
+            "HCRA_INITIALLICENSEDATE": "2019-07-15 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-08 15:29:37.000 +0000",
-            "Expiry Date": "2024-07-16",
+            "HCRA_LICENSERENEWEDON": "2026-08-31T18:36:05.000Z",
+            "Expiry_Date": "2027-07-16 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "10 Fernview Court",
             "TELEPHONE": "905-681-0589",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.dicarlohomes.com",
             "EMAIL": "info@dicarlohomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
+            "SUMM_FREEHOLD": 16,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_TOTAL": 16,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -127,15 +127,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Gala Burlington",
-            "Project Status": null,
+            "Condo_Project_Name": "Gala Burlington",
+            "Project_Status": "Pending",
             "Location": "BURLINGTON",
             "Address": " 607 Dynes Rd. ",
-            "# of Units": 20,
-            "# of Terminations": null,
+            "#_of_Units": 20,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

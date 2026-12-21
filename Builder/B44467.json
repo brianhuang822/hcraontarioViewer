@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44467",
+            "Account_Number": "B44467",
             "Umbrella": "S & A Developments",
-            "Umbrella ID": "12542831",
-            "VB_NAME": "Phantom Developments Teagarden Limited",
+            "Umbrella_ID": "12542831",
+            "VB_Name": "Phantom Developments Teagarden Limited",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2015-04-30",
+            "HCRA_INITIALLICENSEDATE": "2015-04-30 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-31 17:45:17.000 +0000",
-            "Expiry Date": "2024-05-01",
+            "HCRA_LICENSERENEWEDON": "2026-05-31T14:09:34.000Z",
+            "Expiry_Date": "2027-05-01 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "207 Weston Road",
             "TELEPHONE": "416-762-4314",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "maria@sa-dev.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 112,
+            "SUMM_TOTAL": 112,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -98,15 +98,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Teagarden Condominiums",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Teagarden Condominiums",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 2 Teagarden Crt. ",
-            "# of Units": 128,
-            "# of Terminations": null,
+            "Address": "2 Teagarden Crt.",
+            "#_of_Units": 128,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2025-04-30 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

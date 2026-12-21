@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46440",
+            "Account_Number": "B46440",
             "Umbrella": "Hillsview Building",
-            "Umbrella ID": "12540212",
-            "VB_NAME": "CVD Hillside Inc.",
+            "Umbrella_ID": "12540212",
+            "VB_Name": "CVD Hillside Inc.",
             "OPERATINGNAME": null,
             "CITY": "Concord",
-            "HCRA_INITIALLICENSEDATE": "2017-09-07",
+            "HCRA_INITIALLICENSEDATE": "2017-09-07 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-07-19 13:20:08.000 +0000",
-            "Expiry Date": "2024-09-08",
+            "HCRA_LICENSERENEWEDON": "2026-07-27T20:26:01.000Z",
+            "Expiry_Date": "2027-09-08 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "445 Edgeley Blvd.",
             "TELEPHONE": "905-660-2789",
@@ -18,13 +18,13 @@
             "WEBSITEURL": null,
             "EMAIL": "paul@cvdgroup.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 18,
-            "SUMM_TOTAL": 18,
-            "SUMM_CC": 0,
+            "SUMM_FREEHOLD": 14,
+            "SUMM_CONDO": 23,
+            "SUMM_TOTAL": 37,
+            "SUMM_CC": 3,
             "SUMM_MINOR": 1,
             "SUMM_MINOR_AMT": 60256.7,
             "SUMM_MAJOR": 0,
@@ -189,15 +189,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Blue Mountain Towns",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Blue Mountain Towns",
+            "Project_Status": "Completed",
             "Location": "COLLINGWOOD",
-            "Address": " 1-18 Crosswinds Boulevard, ",
-            "# of Units": 18,
-            "# of Terminations": null,
+            "Address": "1-18 Crosswinds Boulevard,",
+            "#_of_Units": 18,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2023-01-13"
+            "Last_Status_Update": "2023-01-13 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,24 +1,24 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44102",
+            "Account_Number": "B44102",
             "Umbrella": "Averton Residential",
-            "Umbrella ID": "11698397",
-            "VB_NAME": "Averton (Brock) Limited",
+            "Umbrella_ID": "11698397",
+            "VB_Name": "Averton (Brock) Limited",
             "OPERATINGNAME": null,
             "CITY": "Concord",
-            "HCRA_INITIALLICENSEDATE": "2014-11-21",
+            "HCRA_INITIALLICENSEDATE": "2014-11-21 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-10-10 13:53:32.000 +0000",
-            "Expiry Date": "2024-11-22",
+            "HCRA_LICENSERENEWEDON": "2026-12-10T22:46:29.000Z",
+            "Expiry_Date": "2027-11-22 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "161 Pennsylvania Avenue",
             "TELEPHONE": "416-740-5544",
             "FAX": "416-740-5220",
             "WEBSITEURL": "www.averton.ca",
-            "EMAIL": "m@averton.ca",
+            "EMAIL": "vbadmin@averton.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -319,35 +319,36 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Main Street Seaton (Phase 2B)",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Main Street Seaton (Phase 2B)",
+            "Project_Status": "Completed",
             "Location": "PICKERING",
-            "Address": " 2675+2699 Brock Rd. ",
-            "# of Units": 102,
-            "# of Terminations": null,
+            "Address": "2675+2699 Brock Rd.",
+            "#_of_Units": 102,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-12-20"
+            "Last_Status_Update": "2019-12-20 00:00:00"
         },
         {
-            "Condo Project Name": "Main Street Seaton",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Main Street Seaton",
+            "Project_Status": "Completed",
             "Location": "PICKERING",
             "Address": "2675-2699 Brock Rd.",
-            "# of Units": 76,
-            "# of Terminations": null,
+            "#_of_Units": 76,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-11-27"
+            "Last_Status_Update": "2018-11-27 00:00:00"
         },
         {
-            "Condo Project Name": "Main Street Seaton",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Main Street Seaton",
+            "Project_Status": "Completed",
             "Location": "PICKERING",
             "Address": "2400-2410 Nantucket Chase",
-            "# of Units": 108,
-            "# of Terminations": null,
+            "#_of_Units": 108,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-07-05"
+            "Last_Status_Update": "2018-07-05 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

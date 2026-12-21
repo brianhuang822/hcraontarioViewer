@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48698",
+            "Account_Number": "B48698",
             "Umbrella": "Quadcam Development Group",
-            "Umbrella ID": "12541433",
-            "VB_NAME": "The Westmount Boutique Residences Inc. as general partner of and on behalf of The Westmount Boutique Residences Limited Partnership",
+            "Umbrella_ID": "12541433",
+            "VB_Name": "The Westmount Boutique Residences Inc. as general partner of and on behalf of The Westmount Boutique Residences Limited Partnership",
             "OPERATINGNAME": null,
             "CITY": "Vaughan",
-            "HCRA_INITIALLICENSEDATE": "2021-01-19",
+            "HCRA_INITIALLICENSEDATE": "2021-01-19 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-12-21 14:02:41.000 +0000",
-            "Expiry Date": "2025-01-20",
+            "HCRA_LICENSERENEWEDON": "2026-11-25T16:27:11.000Z",
+            "Expiry_Date": "2028-01-20 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "77 Woodstream Boulevard",
             "TELEPHONE": "905-850-8883",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "jemac@quadcam.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 69,
+            "SUMM_TOTAL": 69,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -101,15 +101,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Westmount Boutique Residences",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Westmount Boutique Residences",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 700, 702, 714 & 716 Sheppard Ave. W. ",
-            "# of Units": 134,
-            "# of Terminations": null,
+            "Address": "700 Sheppard Ave. W.",
+            "#_of_Units": 133,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2025-09-23 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

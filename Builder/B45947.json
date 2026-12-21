@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B45947",
+            "Account_Number": "B45947",
             "Umbrella": "Sierra Homes",
-            "Umbrella ID": "12001595",
-            "VB_NAME": "Woodbridge Park Limited",
+            "Umbrella_ID": "12001595",
+            "VB_Name": "Woodbridge Park Limited",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2017-01-31",
+            "HCRA_INITIALLICENSEDATE": "2017-01-31 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-12-22 20:29:40.000 +0000",
-            "Expiry Date": "2025-02-01",
+            "HCRA_LICENSERENEWEDON": "2025-12-03T17:07:25.000Z",
+            "Expiry_Date": "2027-02-01 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1090 Don Mills Road",
             "TELEPHONE": "416-642-0032",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.sierra.ca",
             "EMAIL": "leigh@sierra.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 249,
@@ -185,15 +185,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "WoodBridge Park",
-            "Project Status": null,
+            "Condo_Project_Name": "WoodBridge Park",
+            "Project_Status": "Pending",
             "Location": "VAUGHAN",
             "Address": "5390 Steeles Ave., W.",
-            "# of Units": 249,
-            "# of Terminations": null,
+            "#_of_Units": 249,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

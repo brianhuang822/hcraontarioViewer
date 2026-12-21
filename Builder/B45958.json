@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B45958",
+            "Account_Number": "B45958",
             "Umbrella": "Glenview Homes (Ottawa)",
-            "Umbrella ID": "12542690",
-            "VB_NAME": "Glenview Homes (Cedarview) Ltd.",
+            "Umbrella_ID": "12542690",
+            "VB_Name": "Glenview Homes (Cedarview) Ltd.",
             "OPERATINGNAME": "Glenview Homes",
             "CITY": "Ottawa",
-            "HCRA_INITIALLICENSEDATE": "2017-02-07",
+            "HCRA_INITIALLICENSEDATE": "2017-02-07 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-12-18 16:44:47.000 +0000",
-            "Expiry Date": "2025-02-08",
+            "HCRA_LICENSERENEWEDON": "2026-12-15T15:49:56.000Z",
+            "Expiry_Date": "2028-02-08 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "190 O'Connor Street",
             "TELEPHONE": "613-748-3700",
             "FAX": "613-748-3289",
             "WEBSITEURL": "www.glenviewhomes.com",
             "EMAIL": "jshabinsky@glenview.ca",
-            "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
-            "TAB": null,
-            "BREACH": null,
-            "SUMM_FREEHOLD": 220,
+            "ACCOUNTNUMBER": "B45958",
+            "Total_Outstanding_Amount": 0,
+            "TAB": 0,
+            "BREACH": 0,
+            "SUMM_FREEHOLD": 227,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 220,
+            "SUMM_TOTAL": 227,
             "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 33334.95,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 33334.95
         }
     ],
     "builderPDOs": [
@@ -190,5 +190,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

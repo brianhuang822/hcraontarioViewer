@@ -1,30 +1,30 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46506",
+            "Account_Number": "B46506",
             "Umbrella": "HIP Developments",
-            "Umbrella ID": "12538605",
-            "VB_NAME": "HIP Southworks Inc.",
+            "Umbrella_ID": "12538605",
+            "VB_Name": "HIP Southworks Inc.",
             "OPERATINGNAME": null,
             "CITY": "Waterloo",
-            "HCRA_INITIALLICENSEDATE": "2018-01-16",
+            "HCRA_INITIALLICENSEDATE": "2018-01-16 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-08 20:35:16.000 +0000",
-            "Expiry Date": "2024-06-16",
+            "HCRA_LICENSERENEWEDON": "2026-05-14T12:17:05.000Z",
+            "Expiry_Date": "2027-06-16 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "700 Rupert Street, Unit A",
             "TELEPHONE": "519-886-8855",
             "FAX": null,
             "WEBSITEURL": "www.hipdevelopments.com",
             "EMAIL": "scott@hipdevelopments.com",
-            "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
-            "TAB": null,
-            "BREACH": null,
+            "ACCOUNTNUMBER": "B46506",
+            "Total_Outstanding_Amount": 0,
+            "TAB": 0,
+            "BREACH": 0,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 376,
-            "SUMM_TOTAL": 376,
-            "SUMM_CC": 0,
+            "SUMM_CONDO": 382,
+            "SUMM_TOTAL": 382,
+            "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -239,25 +239,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Gaslight Condos",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Gaslight Condos Tower 2",
+            "Project_Status": "Completed",
             "Location": "CAMBRIDGE",
-            "Address": " 50 Grand Avenue ",
-            "# of Units": 196,
-            "# of Terminations": null,
+            "Address": "15 Glebe St.",
+            "#_of_Units": 196,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2023-02-10"
+            "Last_Status_Update": "2023-06-06 00:00:00"
         },
         {
-            "Condo Project Name": "Gaslight Condos Tower 2",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Gaslight Condos",
+            "Project_Status": "Completed",
             "Location": "CAMBRIDGE",
-            "Address": " 15 Glebe St. ",
-            "# of Units": 196,
-            "# of Terminations": null,
+            "Address": "50 Grand Avenue",
+            "#_of_Units": 196,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2023-02-10 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

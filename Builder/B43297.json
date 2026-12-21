@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B43297",
+            "Account_Number": "B43297",
             "Umbrella": "Fernbrook Homes",
-            "Umbrella ID": "1478",
-            "VB_NAME": "Fernbrook Homes (Strachan) Limited",
+            "Umbrella_ID": "1478",
+            "VB_Name": "Fernbrook Homes (Strachan) Limited",
             "OPERATINGNAME": null,
             "CITY": "Concord",
-            "HCRA_INITIALLICENSEDATE": "2013-10-24",
+            "HCRA_INITIALLICENSEDATE": "2013-10-24 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-07-10 14:35:57.000 +0000",
-            "Expiry Date": "2024-07-02",
+            "HCRA_LICENSERENEWEDON": "2026-08-27T18:41:40.000Z",
+            "Expiry_Date": "2027-07-02 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "2220 Highway 7 West",
             "TELEPHONE": "416-667-0447",
             "FAX": "416-667-8747",
             "WEBSITEURL": "www.fernbrookhomes.com",
             "EMAIL": "bpoon@fernbrookhomes.com",
-            "ACCOUNTNUMBER": "B43297",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 718,
-            "SUMM_TOTAL": 718,
-            "SUMM_CC": 2,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_CONDO": 744,
+            "SUMM_TOTAL": 744,
+            "SUMM_CC": 3,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 7500,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 7500
         }
     ],
     "builderPDOs": [
@@ -2058,25 +2058,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Playground Condos",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Playground Condos",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 50 Ordnance St. ",
-            "# of Units": 432,
-            "# of Terminations": null,
+            "Address": "50 Ordnance St.",
+            "#_of_Units": 432,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-06-18"
+            "Last_Status_Update": "2021-06-18 00:00:00"
         },
         {
-            "Condo Project Name": "Garrison Point",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Garrison Point",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 30 Ordnance Street ",
-            "# of Units": 312,
-            "# of Terminations": null,
+            "Address": "30 Ordnance Street",
+            "#_of_Units": 312,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-02-22"
+            "Last_Status_Update": "2021-02-22 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

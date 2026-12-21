@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B45041",
+            "Account_Number": "B45041",
             "Umbrella": "Summit View Homes",
-            "Umbrella ID": "12019160",
-            "VB_NAME": "Frontdoor Developments Inc.",
+            "Umbrella_ID": "12019160",
+            "VB_Name": "Frontdoor Developments Inc.",
             "OPERATINGNAME": null,
             "CITY": "Richmond Hill",
-            "HCRA_INITIALLICENSEDATE": "2016-01-26",
+            "HCRA_INITIALLICENSEDATE": "2016-01-26 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-12-19 19:58:54.000 +0000",
-            "Expiry Date": "2025-01-27",
+            "HCRA_LICENSERENEWEDON": "2026-12-01T14:55:44.000Z",
+            "Expiry_Date": "2028-01-27 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1 West Pearce Street",
             "TELEPHONE": "905-886-8287",
             "FAX": "905-886-7283",
             "WEBSITEURL": "frontdoordevelopments.com",
             "EMAIL": "info@frontdoordevelopments.com",
-            "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
-            "TAB": null,
-            "BREACH": null,
+            "ACCOUNTNUMBER": "B45041",
+            "Total_Outstanding_Amount": 0,
+            "TAB": 0,
+            "BREACH": 0,
             "SUMM_FREEHOLD": 116,
-            "SUMM_CONDO": 29,
-            "SUMM_TOTAL": 145,
+            "SUMM_CONDO": 33,
+            "SUMM_TOTAL": 149,
             "SUMM_CC": 5,
-            "SUMM_MINOR": 1,
-            "SUMM_MINOR_AMT": 6035.82,
+            "SUMM_MINOR": 5,
+            "SUMM_MINOR_AMT": 66346.8,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 6035.82
+            "SUMM_TOTAL_CLAIMS": 66346.8
         }
     ],
     "builderPDOs": [
@@ -146,25 +146,36 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Oxford Hill",
-            "Project Status": null,
-            "Location": "RICHMOND HILL",
-            "Address": "6-40 Kingsville Ln, 6-38 Latchford  & 3, 5-20 LaSalle .",
-            "# of Units": 71,
-            "# of Terminations": null,
+            "Condo_Project_Name": "St. Clair Village",
+            "Project_Status": "In Progress",
+            "Location": "TORONTO",
+            "Address": "177 Caledonia Road",
+            "#_of_Units": 41,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "St. Clair Village",
-            "Project Status": "In Progress",
-            "Location": "TORONTO",
-            "Address": " 177 Caledonia Road ",
-            "# of Units": 41,
-            "# of Terminations": null,
+            "Condo_Project_Name": "Cam Fella 2",
+            "Project_Status": "Pending",
+            "Location": "WHITCHURCH-STOUFFVILLE",
+            "Address": "268 Cam Fella Blvd",
+            "#_of_Units": 44,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Oxford Hill",
+            "Project_Status": "Pending",
+            "Location": "RICHMOND HILL",
+            "Address": "6-40 Kingsville Ln, 6-38 Latchford  & 3, 5-20 LaSalle .",
+            "#_of_Units": 71,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

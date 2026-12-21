@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48374",
-            "Umbrella": "Plazacorp Investments",
-            "Umbrella ID": "10076",
-            "VB_NAME": "Briar Hill Avenue Road Residences Corp.",
+            "Account_Number": "B48374",
+            "Umbrella": "Brightstone Developments",
+            "Umbrella_ID": "500002697",
+            "VB_Name": "Briar Hill Avenue Road Residences Corp.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2020-12-17",
+            "HCRA_INITIALLICENSEDATE": "2020-12-17 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-10-26 20:44:55.000 +0000",
-            "Expiry Date": "2024-12-18",
+            "HCRA_LICENSERENEWEDON": "2026-10-30T20:32:00.000Z",
+            "Expiry_Date": "2027-12-18 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "10 Wanless Avenue",
             "TELEPHONE": "416-481-2222",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "pureplaza.com",
             "EMAIL": "jmarmer@plazacorp.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 2,
+            "SUMM_TOTAL": 2,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -451,15 +451,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Briar Hill Avenue Road Residences Corp",
-            "Project Status": null,
+            "Condo_Project_Name": "Briar Hill Avenue Road Residences Corp",
+            "Project_Status": "Pending",
             "Location": "TORONTO",
             "Address": " 370, 372 Briar Hill Ave & 1171 - 1179 Avenue Rd. ",
-            "# of Units": 7,
-            "# of Terminations": null,
+            "#_of_Units": 7,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

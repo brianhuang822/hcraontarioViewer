@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48923",
+            "Account_Number": "B48923",
             "Umbrella": "The Rockport Group",
-            "Umbrella ID": "10383",
-            "VB_NAME": "Rockport Yonge and Manor Inc.",
+            "Umbrella_ID": "10383",
+            "VB_Name": "Rockport Yonge and Manor Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2021-01-19",
+            "HCRA_INITIALLICENSEDATE": "2021-01-19 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-12-20 03:04:11.000 +0000",
-            "Expiry Date": "2025-01-20",
+            "HCRA_LICENSERENEWEDON": "2026-01-30T17:19:59.000Z",
+            "Expiry_Date": "2027-01-20 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "170 The Donway West",
             "TELEPHONE": "416-444-7391",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.rockportgroup.net",
             "EMAIL": "clara@rockportgroup.net",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 38,
+            "SUMM_TOTAL": 38,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -232,15 +232,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Davisville",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Davisville",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 8 Manor Road W. ",
-            "# of Units": 76,
-            "# of Terminations": null,
+            "Address": "8 Manor Road W.",
+            "#_of_Units": 76,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2025-09-11 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

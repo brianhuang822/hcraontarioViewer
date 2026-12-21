@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48103",
+            "Account_Number": "B48103",
             "Umbrella": "Minto",
-            "Umbrella ID": "10382",
-            "VB_NAME": "Metropia Minto (Sixteenth) Holdings Inc.",
+            "Umbrella_ID": "10382",
+            "VB_Name": "Metropia Minto (Sixteenth) Holdings Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2020-01-31",
+            "HCRA_INITIALLICENSEDATE": "2020-01-31 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-09 15:27:59.000 +0000",
-            "Expiry Date": "2024-05-26",
+            "HCRA_LICENSERENEWEDON": "2026-07-12T17:44:31.000Z",
+            "Expiry_Date": "2027-05-26 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
-            "ADDRESS": "807-2300 Yonge Street",
+            "ADDRESS": "2300 Yonge Street",
             "TELEPHONE": "416-977-0777",
             "FAX": null,
             "WEBSITEURL": " ",
             "EMAIL": "sales@minto.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 404,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 404,
+            "SUMM_FREEHOLD": 657,
+            "SUMM_CONDO": 98,
+            "SUMM_TOTAL": 755,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -563,15 +563,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Union Village",
-            "Project Status": null,
+            "Condo_Project_Name": "Union Village",
+            "Project_Status": "Pending",
             "Location": "MARKHAM",
             "Address": " 4134 16th Ave. ",
-            "# of Units": 98,
-            "# of Terminations": null,
+            "#_of_Units": 98,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

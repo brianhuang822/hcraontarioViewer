@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B45628",
+            "Account_Number": "B45628",
             "Umbrella": "Bayview-Wellington Homes",
-            "Umbrella ID": "10302",
-            "VB_NAME": "Alcona Capital Properties Inc.",
+            "Umbrella_ID": "10302",
+            "VB_Name": "Alcona Capital Properties Inc.",
             "OPERATINGNAME": null,
             "CITY": "Vaughan",
-            "HCRA_INITIALLICENSEDATE": "2016-09-02",
+            "HCRA_INITIALLICENSEDATE": "2016-09-02 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-08-15 19:11:04.000 +0000",
-            "Expiry Date": "2024-09-03",
+            "HCRA_LICENSERENEWEDON": "2026-07-07T12:03:20.000Z",
+            "Expiry_Date": "2027-09-03 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "111 Creditstone Road",
             "TELEPHONE": "905-695-0661",
@@ -18,13 +18,13 @@
             "WEBSITEURL": "www.bwhomes.ca",
             "EMAIL": "aminatel@bwhomes.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 193,
+            "SUMM_FREEHOLD": 203,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 193,
-            "SUMM_CC": 1,
+            "SUMM_TOTAL": 203,
+            "SUMM_CC": 2,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -230,15 +230,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Alcona Shores",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Alcona Shores",
+            "Project_Status": "In Progress",
             "Location": "INNISFIL",
             "Address": "  20th Side Road & Innisfil Beach Road ",
-            "# of Units": 32,
-            "# of Terminations": null,
+            "#_of_Units": 32,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

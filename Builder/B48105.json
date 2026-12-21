@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48105",
+            "Account_Number": "B48105",
             "Umbrella": "Andrin Group",
-            "Umbrella ID": "8435",
-            "VB_NAME": "Andrin Glenway Urban Towns Limited",
+            "Umbrella_ID": "8435",
+            "VB_Name": "Andrin Glenway Urban Towns Limited",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2021-01-19",
+            "HCRA_INITIALLICENSEDATE": "2021-01-19 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2024-01-03 16:20:41.000 +0000",
-            "Expiry Date": "2025-01-20",
+            "HCRA_LICENSERENEWEDON": "2026-02-24T18:36:15.000Z",
+            "Expiry_Date": "2027-01-20 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "26 Lesmill Road",
             "TELEPHONE": "416-733-3128",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "https://andrinhomes.com",
             "EMAIL": "amarchildon@andrinhomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 291,
+            "SUMM_TOTAL": 291,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -563,15 +563,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Glenway Urban Towns",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Glenway Urban Towns",
+            "Project_Status": "Completed",
             "Location": "NEWMARKET",
-            "Address": " 1 1 Mitchell Place ",
-            "# of Units": 304,
-            "# of Terminations": null,
+            "Address": "Lytham Green Circle",
+            "#_of_Units": 304,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2025-05-06 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

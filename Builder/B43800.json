@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B43800",
+            "Account_Number": "B43800",
             "Umbrella": "Melchers Custom Homes",
-            "Umbrella ID": "12541788",
-            "VB_NAME": "Melchers Developments Inc.",
+            "Umbrella_ID": "12541788",
+            "VB_Name": "Melchers Developments Inc.",
             "OPERATINGNAME": null,
             "CITY": "Komoka",
-            "HCRA_INITIALLICENSEDATE": "2014-07-30",
+            "HCRA_INITIALLICENSEDATE": "2014-07-30 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-07-17 02:20:22.000 +0000",
-            "Expiry Date": "2024-07-31",
+            "HCRA_LICENSERENEWEDON": "2026-10-19T19:00:26.000Z",
+            "Expiry_Date": "2027-07-31 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "22662 Komoka Road",
             "TELEPHONE": "519-473-4149",
@@ -18,13 +18,13 @@
             "WEBSITEURL": "www.melchersconstruction.com",
             "EMAIL": "chris@melchersconstruction.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 212,
+            "SUMM_FREEHOLD": 244,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 212,
-            "SUMM_CC": 1,
+            "SUMM_TOTAL": 244,
+            "SUMM_CC": 2,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -105,15 +105,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Parkview Heights",
-            "Project Status": null,
+            "Condo_Project_Name": "Parkview Heights",
+            "Project_Status": "Pending",
             "Location": "KOMOKA",
             "Address": "10038 Oxbow Dr.",
-            "# of Units": 17,
-            "# of Terminations": null,
+            "#_of_Units": 17,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

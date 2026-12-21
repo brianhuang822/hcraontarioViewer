@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48821",
+            "Account_Number": "B48821",
             "Umbrella": "Fernbrook Homes",
-            "Umbrella ID": "1478",
-            "VB_NAME": "Fernbrook Homes (Milton one) Limited & Fernbrook Home (Milton one) Construction Limited",
+            "Umbrella_ID": "1478",
+            "VB_Name": "Fernbrook Homes (Milton one) Limited & Fernbrook Home (Milton one) Construction Limited",
             "OPERATINGNAME": null,
             "CITY": "Concord",
-            "HCRA_INITIALLICENSEDATE": "2020-12-04",
+            "HCRA_INITIALLICENSEDATE": "2020-12-04 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-10-27 15:51:03.000 +0000",
-            "Expiry Date": "2024-12-05",
+            "HCRA_LICENSERENEWEDON": "2026-11-17T17:58:13.000Z",
+            "Expiry_Date": "2027-12-05 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "2220 Highway 7 West",
             "TELEPHONE": "416-667-0447",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "bpoon@fernbrookhomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 254,
+            "SUMM_TOTAL": 254,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -2051,15 +2051,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Crawford",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Crawford",
+            "Project_Status": "Completed",
             "Location": "MILTON",
-            "Address": " 1565-1597 Roseway ",
-            "# of Units": 254,
-            "# of Terminations": null,
+            "Address": "1565-1597 Roseway",
+            "#_of_Units": 254,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2025-02-03 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

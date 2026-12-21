@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46699",
+            "Account_Number": "B46699",
             "Umbrella": "Winzen",
-            "Umbrella ID": "11738955",
-            "VB_NAME": "Winzen Residential Homes Limited ",
+            "Umbrella_ID": "11738955",
+            "VB_Name": "Winzen Residential Homes Limited ",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2017-12-19",
+            "HCRA_INITIALLICENSEDATE": "2017-12-19 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-11-13 16:16:54.000 +0000",
-            "Expiry Date": "2024-12-20",
-            "RENL_IN_PROCESS_FLAG": "N",
+            "HCRA_LICENSERENEWEDON": "2026-01-21T21:54:58.000Z",
+            "Expiry_Date": "2026-12-20 00:00:00",
+            "RENL_IN_PROCESS_FLAG": "Y",
             "ADDRESS": "30 Algie Avenue",
             "TELEPHONE": "416-253-5900",
             "FAX": null,
             "WEBSITEURL": " ",
             "EMAIL": "bzenkovich@winzen.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 58,
-            "SUMM_CONDO": 85,
-            "SUMM_TOTAL": 143,
+            "SUMM_CONDO": 87,
+            "SUMM_TOTAL": 145,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -228,25 +228,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Echo Park",
-            "Project Status": null,
+            "Condo_Project_Name": "Echo Park Residences",
+            "Project_Status": "In Progress",
             "Location": "BRANTFORD",
             "Address": "1 Cumberland",
-            "# of Units": 60,
-            "# of Terminations": null,
+            "#_of_Units": 53,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "Echo Park Residences",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Echo Park",
+            "Project_Status": "Pending",
             "Location": "BRANTFORD",
-            "Address": " 1 Cumberland ",
-            "# of Units": 53,
-            "# of Terminations": null,
+            "Address": "1 Cumberland",
+            "#_of_Units": 60,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47445",
+            "Account_Number": "B47445",
             "Umbrella": "Kingdom Canada",
-            "Umbrella ID": "500000512",
-            "VB_NAME": "Kingdom Scarborough Project Limited Partnership",
+            "Umbrella_ID": "500000512",
+            "VB_Name": "Kingdom Scarborough Project Limited Partnership",
             "OPERATINGNAME": null,
             "CITY": "North York",
-            "HCRA_INITIALLICENSEDATE": "2019-04-26",
+            "HCRA_INITIALLICENSEDATE": "2019-04-26 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-04 21:37:57.000 +0000",
-            "Expiry Date": "2024-04-27",
+            "HCRA_LICENSERENEWEDON": "2026-05-29T18:40:58.000Z",
+            "Expiry_Date": "2027-04-27 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "3389 Steeles Avenue East",
             "TELEPHONE": "416-502-2345",
@@ -18,13 +18,13 @@
             "WEBSITEURL": "https://www.kingdomcanada.com",
             "EMAIL": "jason.yang@kingdomcanada.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 555,
-            "SUMM_TOTAL": 555,
-            "SUMM_CC": 0,
+            "SUMM_CONDO": 658,
+            "SUMM_TOTAL": 658,
+            "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -115,25 +115,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "K Square",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "K Square",
+            "Project_Status": "Completed",
             "Location": "SCARBOROUGH",
-            "Address": " 2035 Kennedy Rd. ",
-            "# of Units": 371,
-            "# of Terminations": null,
+            "Address": "Kennedy Rd.",
+            "#_of_Units": 658,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
-        },
-        {
-            "Condo Project Name": "K Square",
-            "Project Status": "In Progress",
-            "Location": "SCARBOROUGH",
-            "Address": " 2035 Kennedy Rd. ",
-            "# of Units": 287,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2024-07-24 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

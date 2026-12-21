@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48722",
+            "Account_Number": "B48722",
             "Umbrella": "Lamb Development",
-            "Umbrella ID": "12397209",
-            "VB_NAME": "Lamb Bauhaus Inc.",
+            "Umbrella_ID": "12397209",
+            "VB_Name": "Lamb Bauhaus Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2021-01-20",
+            "HCRA_INITIALLICENSEDATE": "2021-01-20 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-10-24 15:31:07.000 +0000",
-            "Expiry Date": "2023-01-21",
-            "RENL_IN_PROCESS_FLAG": "Y",
+            "HCRA_LICENSERENEWEDON": "2026-02-25T16:13:28.000Z",
+            "Expiry_Date": "2027-01-21 00:00:00",
+            "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "778 King Street West",
             "TELEPHONE": "416-368-5262",
             "FAX": null,
             "WEBSITEURL": " ",
-            "EMAIL": "nate@lambdevcorp.com",
+            "EMAIL": "planner@lambdevcorp.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 173,
+            "SUMM_TOTAL": 173,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -295,15 +295,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Bauhaus",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Bauhaus",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 284 King Street East ",
-            "# of Units": 216,
-            "# of Terminations": null,
+            "Address": "284 King Street East",
+            "#_of_Units": 219,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2026-04-14 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

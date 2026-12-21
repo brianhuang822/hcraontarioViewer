@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47594",
+            "Account_Number": "B47594",
             "Umbrella": "The Kaitlin Group",
-            "Umbrella ID": "12267407",
-            "VB_NAME": "Modo Bowmanville Towns Ltd.",
+            "Umbrella_ID": "12267407",
+            "VB_Name": "Modo Bowmanville Towns Ltd.",
             "OPERATINGNAME": null,
             "CITY": "North York",
-            "HCRA_INITIALLICENSEDATE": "2019-05-15",
+            "HCRA_INITIALLICENSEDATE": "2019-05-15 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-28 20:42:22.000 +0000",
-            "Expiry Date": "2024-05-16",
+            "HCRA_LICENSERENEWEDON": "2026-07-24T12:32:40.000Z",
+            "Expiry_Date": "2027-05-16 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "220 Duncan Mill Road",
             "TELEPHONE": "905-642-7050",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.kaitlincorp.com",
             "EMAIL": "info@kaitlincorp.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 92,
+            "SUMM_FREEHOLD": 103,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 92,
+            "SUMM_TOTAL": 103,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -355,15 +355,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Modo North Bowmanville Towns",
-            "Project Status": null,
+            "Condo_Project_Name": "Modo North Bowmanville Towns",
+            "Project_Status": "Pending",
             "Location": "CLARINGTON",
             "Address": "   ",
-            "# of Units": 112,
-            "# of Terminations": null,
+            "#_of_Units": 112,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

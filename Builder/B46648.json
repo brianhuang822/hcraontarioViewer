@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46648",
+            "Account_Number": "B46648",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "7603860 Canada Inc.",
-            "OPERATINGNAME": null,
+            "Umbrella_ID": null,
+            "VB_Name": "7603860 Canada Inc.",
+            "OPERATINGNAME": "Stonepay Deerview Heights",
             "CITY": "Pickering",
-            "HCRA_INITIALLICENSEDATE": "2019-01-29",
+            "HCRA_INITIALLICENSEDATE": "2019-01-29 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2024-01-03 17:48:06.000 +0000",
-            "Expiry Date": "2025-01-30",
+            "HCRA_LICENSERENEWEDON": "2026-03-11T20:55:03.000Z",
+            "Expiry_Date": "2027-01-30 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1465 Pickering Parkway",
             "TELEPHONE": "514-624-5373",
@@ -18,13 +18,13 @@
             "WEBSITEURL": "www.stonepay.com",
             "EMAIL": "info@stonepay.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
+            "SUMM_CONDO": 49,
+            "SUMM_TOTAL": 49,
+            "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -86,15 +86,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "DeerView Heights",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "DeerView Heights",
+            "Project_Status": "Completed",
             "Location": "PICKERING",
-            "Address": " 1655 Palmer's Sawmill Rd. Intersection Four Seasons Ln. ",
-            "# of Units": 137,
-            "# of Terminations": null,
+            "Address": "1655 Palmer's Sawmill Rd",
+            "#_of_Units": 137,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2024-11-12 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46349",
+            "Account_Number": "B46349",
             "Umbrella": "Tribute Communities",
-            "Umbrella ID": "10301",
-            "VB_NAME": "Tribute (Fergus) Limited",
+            "Umbrella_ID": "10301",
+            "VB_Name": "Tribute (Fergus) Limited",
             "OPERATINGNAME": null,
             "CITY": "Pickering",
-            "HCRA_INITIALLICENSEDATE": "2017-07-06",
+            "HCRA_INITIALLICENSEDATE": "2017-07-06 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-14 13:40:55.000 +0000",
-            "Expiry Date": "2024-08-02",
+            "HCRA_LICENSERENEWEDON": "2026-09-29T21:12:17.000Z",
+            "Expiry_Date": "2027-08-02 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1815 Ironstone Manor",
             "TELEPHONE": "905-839-3500",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.tributecommunities.com",
             "EMAIL": "gus.s@mytribute.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 267,
+            "SUMM_FREEHOLD": 412,
             "SUMM_CONDO": 15,
-            "SUMM_TOTAL": 282,
+            "SUMM_TOTAL": 427,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -1370,15 +1370,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Storybrook in the Town of Fergus",
-            "Project Status": null,
+            "Condo_Project_Name": "Storybrook in the Town of Fergus",
+            "Project_Status": "Pending",
             "Location": "WELLINGTON",
             "Address": "Kirvan St.",
-            "# of Units": 47,
-            "# of Terminations": null,
+            "#_of_Units": 47,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

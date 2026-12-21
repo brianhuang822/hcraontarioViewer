@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B43893",
+            "Account_Number": "B43893",
             "Umbrella": "Georgian International Builders",
-            "Umbrella ID": "12543594",
-            "VB_NAME": "Braestone Estates Inc.",
+            "Umbrella_ID": "12543594",
+            "VB_Name": "Braestone Estates Inc.",
             "OPERATINGNAME": null,
             "CITY": "Barrie",
-            "HCRA_INITIALLICENSEDATE": "2014-09-19",
+            "HCRA_INITIALLICENSEDATE": "2014-09-19 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-07 14:47:53.000 +0000",
-            "Expiry Date": "2024-09-20",
+            "HCRA_LICENSERENEWEDON": "2026-11-06T21:06:26.000Z",
+            "Expiry_Date": "2027-09-20 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "55 Mulcaster Street",
             "TELEPHONE": "705-730-5900",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "http://www.braestone.ca",
             "EMAIL": "customercare@georgiancommunities.ca",
             "ACCOUNTNUMBER": "B43893",
-            "Total Outstanding Amount": 1754.25,
-            "TAB": 1754.25,
+            "Total_Outstanding_Amount": 0,
+            "TAB": 0,
             "BREACH": 0,
             "SUMM_FREEHOLD": 164,
-            "SUMM_CONDO": 44,
-            "SUMM_TOTAL": 208,
+            "SUMM_CONDO": 57,
+            "SUMM_TOTAL": 221,
             "SUMM_CC": 3,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_MINOR": 5,
+            "SUMM_MINOR_AMT": 119268.38,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 119268.38
         }
     ],
     "builderPDOs": [
@@ -127,35 +127,36 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Braestone",
-            "Project Status": null,
+            "Condo_Project_Name": "Braestone",
+            "Project_Status": "Pending",
             "Location": "BARRIE",
             "Address": "85 Bayfield  St., Ste. 500",
-            "# of Units": 59,
-            "# of Terminations": null,
+            "#_of_Units": 59,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "Braestone",
-            "Project Status": null,
+            "Condo_Project_Name": "Braestone",
+            "Project_Status": "Pending",
             "Location": "ORO-MEDONTE",
             "Address": "Thoroughbred Dr. And Morgan Dr.",
-            "# of Units": 59,
-            "# of Terminations": null,
+            "#_of_Units": 59,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "Braestone Estates",
-            "Project Status": null,
+            "Condo_Project_Name": "Braestone Estates",
+            "Project_Status": "Pending",
             "Location": "BARRIE",
-            "Address": " 85 Bayfield Street ",
-            "# of Units": 64,
-            "# of Terminations": null,
+            "Address": "85 Bayfield Street",
+            "#_of_Units": 64,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

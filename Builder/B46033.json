@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46033",
+            "Account_Number": "B46033",
             "Umbrella": "Solotex",
-            "Umbrella ID": "12461578",
-            "VB_NAME": "1682 Victoria Park Avenue Inc.",
+            "Umbrella_ID": "12461578",
+            "VB_Name": "1682 Victoria Park Avenue Inc.",
             "OPERATINGNAME": null,
-            "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2017-06-09",
+            "CITY": "Toronto",
+            "HCRA_INITIALLICENSEDATE": "2017-06-09 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-07-06 14:39:55.000 +0000",
-            "Expiry Date": "2024-06-10",
+            "HCRA_LICENSERENEWEDON": "2025-05-02T16:00:43.000Z",
+            "Expiry_Date": "2026-06-10 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "3830 Bathurst Street",
             "TELEPHONE": "416-398-1171",
@@ -18,13 +18,13 @@
             "WEBSITEURL": " ",
             "EMAIL": "pgoldfischer@solotexgroup.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
+            "SUMM_CONDO": 89,
+            "SUMM_TOTAL": 89,
+            "SUMM_CC": 2,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -96,15 +96,37 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Vic Towns",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Vic Towns",
+            "Project_Status": "Completed",
             "Location": "NORTH YORK",
-            "Address": " 1648-1682 Victoria Park Ave. ",
-            "# of Units": 147,
-            "# of Terminations": null,
+            "Address": "1650-1680 Victoria Park Ave.",
+            "#_of_Units": 147,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2025-09-29 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": [],
+    "builderInsolvency": [
+        {
+            "ACCOUNT": "1682 Victoria Park Avenue Inc.",
+            "LICENSE_NUMBER": "B46033",
+            "LICENSE_STATUS": "Licensed",
+            "OBD_BANNER_POSTED": "Yes",
+            "DOCUMENT_NAME": "",
+            "DOC_SHAREPOINT_URL": "https://hcraontario.sharepoint.com/:b:/s/CRMProdPublic/IQAla9OU9FN1SaHbdLI-QYwpAZPaSR4KTrCswRyva7-O098",
+            "CRM_FLAG_ADDED": "Yes",
+            "RELATED_ENTITIES": "No",
+            "INSOLVENCY_PROCEEDING_TYPE": "CCAA",
+            "INSOLVENCY_FIRM": "Albert Gelman Inc",
+            "PROJECT_NAMES": null,
+            "INSPECTION_OPENED": "Yes",
+            "DECISION_DATE": "2026-07-17",
+            "DATE_HCRA_INFORMED": "2026-07-28",
+            "INSOLVENCY_POSTED_DATE": null,
+            "INSOLVENCY_DISSOLVED_DATE": null,
+            "OBD_INTEGRATION_FIELD": "{\"Account\":\"1682 Victoria Park Avenue Inc.\",\"licenceNumber\":\"B46033\",\"obdBannerPosted\":\"Yes\",\"DocumentName\":\"\",\"documentSharepointUrl\":\"https://hcraontario.sharepoint.com/:b:/s/CRMProdPublic/IQAla9OU9FN1SaHbdLI-QYwpAZPaSR4KTrCswRyva7-O098\"}"
+        }
+    ]
 }

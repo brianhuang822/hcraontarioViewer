@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47596",
+            "Account_Number": "B47596",
             "Umbrella": "Lanterra Developments",
-            "Umbrella ID": "12380291",
-            "VB_NAME": "Lanterra 4000 Eglinton Realty Limited ",
+            "Umbrella_ID": "12380291",
+            "VB_Name": "Lanterra 4000 Eglinton Realty Limited ",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2019-05-31",
+            "HCRA_INITIALLICENSEDATE": "2019-05-31 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-09 15:44:45.000 +0000",
-            "Expiry Date": "2024-06-01",
+            "HCRA_LICENSERENEWEDON": "2026-10-29T12:36:36.000Z",
+            "Expiry_Date": "2027-06-01 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "2811 Dufferin Street",
             "TELEPHONE": "416-635-7424",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "mdebrincat@lanterradev.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 558,
+            "SUMM_TOTAL": 558,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -319,25 +319,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Notting Hill",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Notting Hill",
+            "Project_Status": "In Progress",
             "Location": "TORONTO",
-            "Address": " 4000 Eglinton Ave. W. ",
-            "# of Units": 708,
-            "# of Terminations": null,
+            "Address": "4000 Eglinton Ave. W.",
+            "#_of_Units": 756,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "Notting Hill",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Notting Hill",
+            "Project_Status": "In Progress",
             "Location": "TORONTO",
-            "Address": " 4000 Eglinton Ave. W. ",
-            "# of Units": 567,
-            "# of Terminations": null,
+            "Address": "4000 Eglinton Ave. W.",
+            "#_of_Units": 611,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46976",
+            "Account_Number": "B46976",
             "Umbrella": "Winzen",
-            "Umbrella ID": "11738955",
-            "VB_NAME": "Winzen Niagara Homes Limited ",
+            "Umbrella_ID": "11738955",
+            "VB_Name": "Winzen Niagara Homes Limited",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2018-05-17",
+            "HCRA_INITIALLICENSEDATE": "2018-05-17 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-26 03:14:39.000 +0000",
-            "Expiry Date": "2024-05-18",
+            "HCRA_LICENSERENEWEDON": "2026-07-29T20:59:50.000Z",
+            "Expiry_Date": "2027-05-18 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "30 Algie Avenue",
             "TELEPHONE": "416-253-5900",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.winzen.ca",
             "EMAIL": "bzenkovich@winzen.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 59,
-            "SUMM_CONDO": 47,
-            "SUMM_TOTAL": 106,
+            "SUMM_CONDO": 45,
+            "SUMM_TOTAL": 104,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -235,25 +235,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Cannery District Phase II (Part II)",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Cannery District - Phase 2",
+            "Project_Status": "Completed",
             "Location": "NIAGARA FALLS",
-            "Address": " 6705 Cropp Street ",
-            "# of Units": 36,
-            "# of Terminations": null,
+            "Address": "6705 Cropp Street",
+            "#_of_Units": 72,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2023-10-28 00:00:00"
         },
         {
-            "Condo Project Name": "Cannery District - Phase 2",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Cannery District Phase II (Part II)",
+            "Project_Status": "In Progress",
             "Location": "NIAGARA FALLS",
-            "Address": " 6705 Cropp Street ",
-            "# of Units": 72,
-            "# of Terminations": null,
+            "Address": "6705 Cropp Street",
+            "#_of_Units": 36,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2023-10-28"
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

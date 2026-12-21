@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47994",
+            "Account_Number": "B47994",
             "Umbrella": "CTN Developments",
-            "Umbrella ID": "12548042",
-            "VB_NAME": "CTN Jane Inc.",
+            "Umbrella_ID": "12548042",
+            "VB_Name": "CTN Jane Inc.",
             "OPERATINGNAME": null,
             "CITY": "North York",
-            "HCRA_INITIALLICENSEDATE": "2020-11-05",
+            "HCRA_INITIALLICENSEDATE": "2020-11-05 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-15 16:39:26.000 +0000",
-            "Expiry Date": "2024-11-06",
+            "HCRA_LICENSERENEWEDON": "2026-09-08T20:00:45.000Z",
+            "Expiry_Date": "2027-11-06 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1315 Finch Avenue West",
             "TELEPHONE": "416-848-4848",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "michael@ctndevelopments.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 123,
+            "SUMM_TOTAL": 123,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -110,15 +110,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Yorkwoods Condos",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Yorkwoods Condos",
+            "Project_Status": "In Progress",
             "Location": "NORTH YORK",
-            "Address": " 2839 Jane St. ",
-            "# of Units": 190,
-            "# of Terminations": null,
+            "Address": "2825 Jane St.",
+            "#_of_Units": 190,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

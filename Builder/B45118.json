@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B45118",
+            "Account_Number": "B45118",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Harrison Flats Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Harrison Flats Inc.",
             "OPERATINGNAME": null,
             "CITY": "Caledonia",
-            "HCRA_INITIALLICENSEDATE": "2016-07-27",
+            "HCRA_INITIALLICENSEDATE": "2016-07-27 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-12 19:05:22.000 +0000",
-            "Expiry Date": "2024-07-28",
+            "HCRA_LICENSERENEWEDON": "2026-06-16T13:56:29.000Z",
+            "Expiry_Date": "2027-07-28 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "140 Argyle Street South",
             "TELEPHONE": "905-741-0946",
@@ -18,7 +18,7 @@
             "WEBSITEURL": " ",
             "EMAIL": "karenwinegard@hotmail.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -100,25 +100,36 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Harrison Flats",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Harrison Flats",
+            "Project_Status": "Completed",
             "Location": "CALEDONIA",
             "Address": "65 Haddington St.",
-            "# of Units": 24,
-            "# of Terminations": null,
+            "#_of_Units": 24,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-12-12"
+            "Last_Status_Update": "2018-12-12 00:00:00"
         },
         {
-            "Condo Project Name": "Harrison Flats Condominium",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Harrison Flats Condominium",
+            "Project_Status": "Completed",
             "Location": "CALEDONIA",
             "Address": "61 Haddington St.",
-            "# of Units": 24,
-            "# of Terminations": null,
+            "#_of_Units": 24,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-12-12"
+            "Last_Status_Update": "2017-12-12 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "The Grandview Condominiums",
+            "Project_Status": "In Progress",
+            "Location": "CALEDONIA",
+            "Address": "80 Caithness Street West",
+            "#_of_Units": 24,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

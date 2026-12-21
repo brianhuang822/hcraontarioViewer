@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B45256",
-            "Umbrella": "Silver Crest Homes",
-            "Umbrella ID": "12327920",
-            "VB_NAME": "Eastrose Homes (GMG Build) Inc.",
+            "Account_Number": "B45256",
+            "Umbrella": null,
+            "Umbrella_ID": null,
+            "VB_Name": "Eastrose Construction & Project Management Inc.",
             "OPERATINGNAME": null,
-            "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2016-05-09",
+            "CITY": "North York",
+            "HCRA_INITIALLICENSEDATE": "2016-05-09 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-09 04:00:00.000 +0000",
-            "Expiry Date": "2024-05-10",
+            "HCRA_LICENSERENEWEDON": "2026-06-03T18:30:10.000Z",
+            "Expiry_Date": "2027-05-10 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
-            "ADDRESS": "4936 Yonge Street",
+            "ADDRESS": "4936 Yonge St, Unit 708",
             "TELEPHONE": "416-519-7022",
             "FAX": null,
             "WEBSITEURL": "www.eastrosehomes.com",
             "EMAIL": "info@eastrosehomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 6,
-            "SUMM_CONDO": 14,
-            "SUMM_TOTAL": 20,
+            "SUMM_FREEHOLD": 7,
+            "SUMM_CONDO": 16,
+            "SUMM_TOTAL": 23,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -110,15 +110,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Liberty North",
-            "Project Status": null,
+            "Condo_Project_Name": "Liberty North",
+            "Project_Status": "Pending",
             "Location": "BOWMANVILLE",
             "Address": " 273 Liberty St. N. (Liberty N. And Longworth Ave. ",
-            "# of Units": 22,
-            "# of Terminations": null,
+            "#_of_Units": 16,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

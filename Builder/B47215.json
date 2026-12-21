@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47215",
+            "Account_Number": "B47215",
             "Umbrella": "M City Condominiums",
-            "Umbrella ID": "12546366",
-            "VB_NAME": "Rogers M City III Development Limited",
+            "Umbrella_ID": "12546366",
+            "VB_Name": "Rogers M City III Development Limited",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2018-10-28",
+            "HCRA_INITIALLICENSEDATE": "2018-10-28 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2024-01-09 21:17:14.000 +0000",
-            "Expiry Date": "2024-10-29",
+            "HCRA_LICENSERENEWEDON": "2026-12-01T14:53:24.000Z",
+            "Expiry_Date": "2027-10-29 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "333 Bloor Street East",
             "TELEPHONE": "416-935-2666",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "john.anderton@rci.rogers.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 904,
+            "SUMM_TOTAL": 904,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -167,15 +167,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "M City Condominiums Phase III",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "M City Condominiums Phase III",
+            "Project_Status": "In Progress",
             "Location": "MISSISSAUGA",
-            "Address": " 3980 Confederation Pkwy. ",
-            "# of Units": 948,
-            "# of Terminations": null,
+            "Address": "448 Burnhamthorpe Road West",
+            "#_of_Units": 948,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

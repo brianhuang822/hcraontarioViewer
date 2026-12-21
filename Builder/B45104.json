@@ -1,30 +1,30 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B45104",
+            "Account_Number": "B45104",
             "Umbrella": "Huron Creek Holdings",
-            "Umbrella ID": "12549945",
-            "VB_NAME": "Huron Creek Holdings Corp.",
+            "Umbrella_ID": "12549945",
+            "VB_Name": "Huron Creek Holdings Corp.",
             "OPERATINGNAME": null,
             "CITY": "Kitchener",
-            "HCRA_INITIALLICENSEDATE": "2016-02-18",
+            "HCRA_INITIALLICENSEDATE": "2016-02-18 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-03-16 18:15:15.000 +0000",
-            "Expiry Date": "2024-02-19",
+            "HCRA_LICENSERENEWEDON": "2026-03-27T18:15:23.000Z",
+            "Expiry_Date": "2027-02-19 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "35 Trillium Drive",
             "TELEPHONE": "226-240-3737",
             "FAX": "226-240-3727",
             "WEBSITEURL": "www.huroncreek.com",
             "EMAIL": "rick.martins@huroncreek.com",
-            "ACCOUNTNUMBER": "B45104",
-            "Total Outstanding Amount": 8771.25,
-            "TAB": 0,
-            "BREACH": 8771.25,
-            "SUMM_FREEHOLD": 221,
-            "SUMM_CONDO": 27,
-            "SUMM_TOTAL": 248,
-            "SUMM_CC": 1,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": 267,
+            "SUMM_CONDO": 95,
+            "SUMM_TOTAL": 362,
+            "SUMM_CC": 2,
             "SUMM_MINOR": 1,
             "SUMM_MINOR_AMT": 7500,
             "SUMM_MAJOR": 0,
@@ -105,45 +105,156 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Huron Garden",
-            "Project Status": null,
-            "Location": "KITCHENER",
-            "Address": "137-145 Rochefort",
-            "# of Units": 5,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Portside At Woodway Trails",
-            "Project Status": null,
-            "Location": "SIMCOE",
-            "Address": "Donlu Dr.",
-            "# of Units": 97,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Stanley Park Towns",
-            "Project Status": null,
-            "Location": "SIMCOE",
-            "Address": " 150 Stanley St. ",
-            "# of Units": 30,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "WAV West Acres Villas",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "WAV West Acres Villas",
+            "Project_Status": "Completed",
             "Location": "KITCHENER",
             "Address": "42 West Acres Cres.",
-            "# of Units": 27,
-            "# of Terminations": null,
+            "#_of_Units": 27,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-07-10"
+            "Last_Status_Update": "2017-07-10 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Edgewood Urban Towns",
+            "Project_Status": "Pending",
+            "Location": "KITCHENER",
+            "Address": "2155 Strasburg Road",
+            "#_of_Units": 22,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Stanley Park Towns",
+            "Project_Status": "Pending",
+            "Location": "SIMCOE",
+            "Address": " 150 Stanley St. ",
+            "#_of_Units": 30,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Edgewood Urban Towns",
+            "Project_Status": "Pending",
+            "Location": "KITCHENER",
+            "Address": "2155 Strasburg Road",
+            "#_of_Units": 18,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Sonnets & Studios Towns of Shakespeare",
+            "Project_Status": "Pending",
+            "Location": "SHAKESPEARE",
+            "Address": "Kings Hwy No 8 and James St.",
+            "#_of_Units": 8,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Edgewood Urban Towns",
+            "Project_Status": "Pending",
+            "Location": "KITCHENER",
+            "Address": "2155 Strasburg Road",
+            "#_of_Units": 35,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Edgewood Urban Towns",
+            "Project_Status": "Pending",
+            "Location": "KITCHENER",
+            "Address": "2155 Strasburg Road",
+            "#_of_Units": 22,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Portside At Woodway Trails",
+            "Project_Status": "Pending",
+            "Location": "SIMCOE",
+            "Address": "Donlu Dr.",
+            "#_of_Units": 97,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Edgewood Urban Towns",
+            "Project_Status": "Pending",
+            "Location": "KITCHENER",
+            "Address": "2155 Strasburg Road",
+            "#_of_Units": 18,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Huron Garden",
+            "Project_Status": "Pending",
+            "Location": "KITCHENER",
+            "Address": "137-145 Rochefort",
+            "#_of_Units": 5,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Edgewood Urban Towns",
+            "Project_Status": "Pending",
+            "Location": "KITCHENER",
+            "Address": "2155 Strasburg Road",
+            "#_of_Units": 18,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Meadow Brook Towns",
+            "Project_Status": "Pending",
+            "Location": "WATERLOO",
+            "Address": "Nafzinger and Doering",
+            "#_of_Units": 48,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Edgewood Urban Towns",
+            "Project_Status": "Pending",
+            "Location": "KITCHENER",
+            "Address": "2155 Strasburg Road",
+            "#_of_Units": 22,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Edgewood Urban Towns",
+            "Project_Status": "Pending",
+            "Location": "KITCHENER",
+            "Address": "2155 Strasburg Road",
+            "#_of_Units": 22,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Edgewood Urban Towns",
+            "Project_Status": "Pending",
+            "Location": "KITCHENER",
+            "Address": "2155 Strasburg Road",
+            "#_of_Units": 18,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

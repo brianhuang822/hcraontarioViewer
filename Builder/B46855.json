@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46855",
+            "Account_Number": "B46855",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "1684677 Ontario Ltd.",
+            "Umbrella_ID": null,
+            "VB_Name": "1684677 Ontario Ltd.",
             "OPERATINGNAME": "Oravec Homes",
             "CITY": "Sarnia",
-            "HCRA_INITIALLICENSEDATE": "2018-04-11",
+            "HCRA_INITIALLICENSEDATE": "2018-04-11 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-03-23 19:59:43.000 +0000",
-            "Expiry Date": "2024-04-12",
+            "HCRA_LICENSERENEWEDON": "2026-02-17T15:20:39.000Z",
+            "Expiry_Date": "2027-04-12 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "6374 Blackwell Side Road",
             "TELEPHONE": "519-333-7753",
@@ -18,12 +18,12 @@
             "WEBSITEURL": null,
             "EMAIL": "robbieo@hotmail.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 82,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 82,
+            "SUMM_FREEHOLD": 105,
+            "SUMM_CONDO": 2,
+            "SUMM_TOTAL": 107,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -70,6 +70,28 @@
             "MEMBERLICENCESTATUS": null
         }
     ],
-    "builderCondoProjects": [],
-    "builderConditions": []
+    "builderCondoProjects": [
+        {
+            "Condo_Project_Name": "The residences of sawmill creek",
+            "Project_Status": "Pending",
+            "Location": "CAMLACHIE",
+            "Address": "6736 St. Andres Circle",
+            "#_of_Units": 5,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "the residences of sawmill creek",
+            "Project_Status": "Pending",
+            "Location": "CAMLACHIE",
+            "Address": "3828 Turnberry Lane",
+            "#_of_Units": 13,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        }
+    ],
+    "builderConditions": [],
+    "builderNOPs": []
 }

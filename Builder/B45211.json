@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B45211",
+            "Account_Number": "B45211",
             "Umbrella": "Sapphire Homes",
-            "Umbrella ID": "12544536",
-            "VB_NAME": "Sapphire Construction of Niagara Inc.",
+            "Umbrella_ID": "12544536",
+            "VB_Name": "Sapphire Construction of Niagara Inc.",
             "OPERATINGNAME": null,
             "CITY": "St. Catharines",
-            "HCRA_INITIALLICENSEDATE": "2016-04-04",
+            "HCRA_INITIALLICENSEDATE": "2016-04-04 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-03 14:08:41.000 +0000",
-            "Expiry Date": "2024-04-05",
+            "HCRA_LICENSERENEWEDON": "2026-05-12T20:50:18.000Z",
+            "Expiry_Date": "2027-04-05 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1871 King Street",
             "TELEPHONE": "905-685-8589",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.sapphireconstruction.ca",
             "EMAIL": "info@sapphireconstruction.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 3,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 3,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_FREEHOLD": 9,
+            "SUMM_CONDO": 31,
+            "SUMM_TOTAL": 40,
+            "SUMM_CC": 2,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 500,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 500
         }
     ],
     "builderPDOs": [
@@ -107,5 +107,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

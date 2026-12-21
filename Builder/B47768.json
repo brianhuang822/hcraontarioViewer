@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47768",
+            "Account_Number": "B47768",
             "Umbrella": "The TVM Group",
-            "Umbrella ID": "12552295",
-            "VB_NAME": "TVM 195 Hunter Street East Inc.",
+            "Umbrella_ID": "12552295",
+            "VB_Name": "TVM 195 Hunter Street East Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2019-08-21",
+            "HCRA_INITIALLICENSEDATE": "2019-08-21 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-07-18 14:16:31.000 +0000",
-            "Expiry Date": "2024-08-22",
+            "HCRA_LICENSERENEWEDON": "2026-10-20T22:24:07.000Z",
+            "Expiry_Date": "2027-08-22 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "801 Eglinton Avenue West",
             "TELEPHONE": "416-256-4394",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.tvm.ca",
             "EMAIL": "asofer@tvm.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 90,
+            "SUMM_TOTAL": 90,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -103,15 +103,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "East City Condos",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "East City Condos",
+            "Project_Status": "Completed",
             "Location": "PETERBOROUGH",
-            "Address": " 195 Hunter Street East ",
-            "# of Units": 93,
-            "# of Terminations": null,
+            "Address": "195 Hunter Street East",
+            "#_of_Units": 93,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2024-11-08 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

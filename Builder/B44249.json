@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44249",
+            "Account_Number": "B44249",
             "Umbrella": "Dunpar Homes",
-            "Umbrella ID": "11631315",
-            "VB_NAME": "1319284 Ontario Inc.",
+            "Umbrella_ID": "11631315",
+            "VB_Name": "1319284 Ontario Inc.",
             "OPERATINGNAME": null,
             "CITY": "Etobicoke",
-            "HCRA_INITIALLICENSEDATE": "2015-01-22",
+            "HCRA_INITIALLICENSEDATE": "2015-01-22 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-12-07 17:18:50.000 +0000",
-            "Expiry Date": "2025-01-23",
+            "HCRA_LICENSERENEWEDON": "2026-01-30T17:32:41.000Z",
+            "Expiry_Date": "2027-01-23 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "105 Six Point Road",
             "TELEPHONE": "416-236-9800",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.dunparhomes.com",
             "EMAIL": "service@dunpar.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 106,
@@ -197,15 +197,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Trafalgar Ridge",
-            "Project Status": null,
+            "Condo_Project_Name": "Trafalgar Ridge",
+            "Project_Status": "Pending",
             "Location": "OAKVILLE",
             "Address": "2158, 2168, 2180 & 2192 Trafalgar Rd.",
-            "# of Units": 112,
-            "# of Terminations": null,
+            "#_of_Units": 112,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

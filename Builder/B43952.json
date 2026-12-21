@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B43952",
+            "Account_Number": "B43952",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "2428812 Ontario Ltd.",
+            "Umbrella_ID": null,
+            "VB_Name": "2428812 Ontario Ltd.",
             "OPERATINGNAME": "Werrington Homes",
             "CITY": "London",
-            "HCRA_INITIALLICENSEDATE": "2014-12-15",
+            "HCRA_INITIALLICENSEDATE": "2014-12-15 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-11-20 17:54:12.000 +0000",
-            "Expiry Date": "2024-12-16",
+            "HCRA_LICENSERENEWEDON": "2026-11-04T16:33:59.000Z",
+            "Expiry_Date": "2027-12-16 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "140 Ann Street",
             "TELEPHONE": "226-781-0494",
@@ -18,12 +18,12 @@
             "WEBSITEURL": null,
             "EMAIL": "admin@werringtonhomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 199,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 199,
+            "SUMM_FREEHOLD": 221,
+            "SUMM_CONDO": 54,
+            "SUMM_TOTAL": 275,
             "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -77,6 +77,28 @@
             "MEMBERLICENCESTATUS": null
         }
     ],
-    "builderCondoProjects": [],
-    "builderConditions": []
+    "builderCondoProjects": [
+        {
+            "Condo_Project_Name": "Carroll Creek",
+            "Project_Status": "In Progress",
+            "Location": "STRATHROY",
+            "Address": "101 Swales Ave.",
+            "#_of_Units": 40,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "North Woods Townhomes",
+            "Project_Status": "Pending",
+            "Location": "LONDON",
+            "Address": "1837-1899 Dalmagarry",
+            "#_of_Units": 29,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        }
+    ],
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B43429",
+            "Account_Number": "B43429",
             "Umbrella": "Qwest Homes",
-            "Umbrella ID": "12540711",
-            "VB_NAME": "Qwest Homes Inc.",
+            "Umbrella_ID": "12540711",
+            "VB_Name": "Qwest Homes Inc.",
             "OPERATINGNAME": null,
             "CITY": "Dorchester",
-            "HCRA_INITIALLICENSEDATE": "2014-01-29",
+            "HCRA_INITIALLICENSEDATE": "2014-01-29 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-12-12 01:17:30.000 +0000",
-            "Expiry Date": "2025-01-30",
+            "HCRA_LICENSERENEWEDON": "2026-02-27T21:07:07.000Z",
+            "Expiry_Date": "2027-01-30 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
-            "ADDRESS": "5058 Marion Street",
+            "ADDRESS": "242 Ron Allen Drive",
             "TELEPHONE": "519-521-0153",
             "FAX": null,
             "WEBSITEURL": "www.qwesthomes.ca",
             "EMAIL": "carl@qwesthomes.ca",
-            "ACCOUNTNUMBER": "B43429",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 97,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": 77,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 97,
-            "SUMM_CC": 3,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_TOTAL": 77,
+            "SUMM_CC": 4,
+            "SUMM_MINOR": 2,
+            "SUMM_MINOR_AMT": 13962.58,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 13962.58
         }
     ],
     "builderPDOs": [
@@ -117,15 +117,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Queen's Landing",
-            "Project Status": null,
+            "Condo_Project_Name": "Queen's Landing",
+            "Project_Status": "Pending",
             "Location": "LONDON",
             "Address": "2810 Sheffield Pl.",
-            "# of Units": 5,
-            "# of Terminations": null,
+            "#_of_Units": 5,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

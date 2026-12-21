@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46768",
+            "Account_Number": "B46768",
             "Umbrella": "Aoyuan",
-            "Umbrella ID": "12552951",
-            "VB_NAME": "2591260 Ontario Inc.",
+            "Umbrella_ID": "12552951",
+            "VB_Name": "2591260 Ontario Inc.",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2018-06-05",
+            "HCRA_INITIALLICENSEDATE": "2018-06-05 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-23 19:14:15.000 +0000",
-            "Expiry Date": "2024-06-06",
+            "HCRA_LICENSERENEWEDON": "2026-04-29T12:50:44.000Z",
+            "Expiry_Date": "2027-06-06 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "Suite 1000 - 5160 Yonge Street",
             "TELEPHONE": "416-363-6688",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.aoyuaninternational.com",
             "EMAIL": "yang.fan@aoyuangroup.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 5,
-            "SUMM_TOTAL": 5,
+            "SUMM_CONDO": 770,
+            "SUMM_TOTAL": 770,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -105,15 +105,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "M2M Condos",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "M2M Condos",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 5799 Yonge Street ",
-            "# of Units": 808,
-            "# of Terminations": null,
+            "Address": "7 Golden Lion Height",
+            "#_of_Units": 808,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2024-02-13 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

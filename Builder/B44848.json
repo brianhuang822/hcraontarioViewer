@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44848",
+            "Account_Number": "B44848",
             "Umbrella": "Hirsh Development Group",
-            "Umbrella ID": "12548840",
-            "VB_NAME": "Hirsh Luxury Developments Inc.",
+            "Umbrella_ID": "12548840",
+            "VB_Name": "Hirsh Luxury Developments Inc.",
             "OPERATINGNAME": "Hirsh Luxury Developments Inc.",
-            "CITY": "Oakville",
-            "HCRA_INITIALLICENSEDATE": "2022-11-09",
+            "CITY": "Burlington",
+            "HCRA_INITIALLICENSEDATE": "2022-11-09 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-21 17:38:45.000 +0000",
-            "Expiry Date": "2024-11-10",
+            "HCRA_LICENSERENEWEDON": "2026-09-11T14:10:52.000Z",
+            "Expiry_Date": "2027-11-10 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
-            "ADDRESS": "220 Lakeshore Road East",
+            "ADDRESS": "3077 New St",
             "TELEPHONE": "866-788-5112",
             "FAX": "888/315-8698",
             "WEBSITEURL": "https://www.hirshdevelopmentgroup.com/",
             "EMAIL": "simon@hirshdesigns.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 16,
+            "SUMM_TOTAL": 16,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -72,15 +72,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "200 Russell Hill",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "200 Russell Hill",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 200 Russell Hill Rd ",
-            "# of Units": 20,
-            "# of Terminations": null,
+            "Address": "200 Russell Hill Rd",
+            "#_of_Units": 20,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2026-03-02 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

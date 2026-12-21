@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47380",
+            "Account_Number": "B47380",
             "Umbrella": "Camrost-Felcorp",
-            "Umbrella ID": "1462",
-            "VB_NAME": "Exchange Building Group Inc.",
+            "Umbrella_ID": "1462",
+            "VB_Name": "Exchange Building Group Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2019-03-29",
+            "HCRA_INITIALLICENSEDATE": "2019-03-29 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-03-24 19:25:08.000 +0000",
-            "Expiry Date": "2024-03-30",
+            "HCRA_LICENSERENEWEDON": "2026-02-13T14:48:19.000Z",
+            "Expiry_Date": "2027-03-30 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "95 St. Clair Avenue",
             "TELEPHONE": "416-486-1961",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "scarpino@camrost.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 574,
+            "SUMM_TOTAL": 574,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -499,15 +499,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Residences at Exchange District",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Residences at Exchange District",
+            "Project_Status": "Completed",
             "Location": "MISSISSAUGA",
-            "Address": " 151 City Centre Dr. ",
-            "# of Units": 596,
-            "# of Terminations": null,
+            "Address": "4015 The Exchange",
+            "#_of_Units": 592,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2026-09-15 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

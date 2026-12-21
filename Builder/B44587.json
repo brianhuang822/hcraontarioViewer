@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44587",
+            "Account_Number": "B44587",
             "Umbrella": "Fernbrook Homes",
-            "Umbrella ID": "1478",
-            "VB_NAME": "FMC Front Street Developments Inc.",
+            "Umbrella_ID": "1478",
+            "VB_Name": "FMC Front Street Developments Inc.",
             "OPERATINGNAME": null,
             "CITY": "Concord",
-            "HCRA_INITIALLICENSEDATE": "2015-08-18",
+            "HCRA_INITIALLICENSEDATE": "2015-08-18 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-07-10 20:53:01.000 +0000",
-            "Expiry Date": "2024-08-19",
+            "HCRA_LICENSERENEWEDON": "2026-10-08T20:45:58.000Z",
+            "Expiry_Date": "2027-08-19 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "2220 Highway 7 West, Unit 5",
             "TELEPHONE": "416-667-0447",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.fernbrookhomes.com",
             "EMAIL": "bpoon@fernbrookhomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 475,
-            "SUMM_TOTAL": 475,
+            "SUMM_CONDO": 481,
+            "SUMM_TOTAL": 481,
             "SUMM_CC": 1,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 2802.82,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 2802.82
         }
     ],
     "builderPDOs": [
@@ -2051,15 +2051,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "158 Front",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "158 Front",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 158 Front St., E. ",
-            "# of Units": 490,
-            "# of Terminations": null,
+            "Address": "158 Front St., E.",
+            "#_of_Units": 490,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-10-18"
+            "Last_Status_Update": "2022-10-18 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

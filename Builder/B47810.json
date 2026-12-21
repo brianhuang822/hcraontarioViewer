@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47810",
+            "Account_Number": "B47810",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Fae Development and Construction Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Fae Development and Construction Inc.",
             "OPERATINGNAME": null,
             "CITY": "Cambridge",
-            "HCRA_INITIALLICENSEDATE": "2019-10-24",
+            "HCRA_INITIALLICENSEDATE": "2019-10-24 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-05 19:41:13.000 +0000",
-            "Expiry Date": "2024-10-25",
+            "HCRA_LICENSERENEWEDON": "2026-11-27T21:38:08.000Z",
+            "Expiry_Date": "2027-10-25 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "400 Avenue Road",
             "TELEPHONE": "519-807-5019",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "fae@rogers.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 7,
+            "SUMM_TOTAL": 7,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -79,15 +79,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Blair Woods",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Blair Woods",
+            "Project_Status": "Completed",
             "Location": "CAMBRIDGE",
-            "Address": " 264 Blair Rd. ",
-            "# of Units": 10,
-            "# of Terminations": null,
+            "Address": "264 Blair Rd.",
+            "#_of_Units": 10,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2024-11-08 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47932",
+            "Account_Number": "B47932",
             "Umbrella": "Genesis Building",
-            "Umbrella ID": "1482",
-            "VB_NAME": "Cedarcove Developments Inc.",
+            "Umbrella_ID": "1482",
+            "VB_Name": "Cedarcove Developments Inc.",
             "OPERATINGNAME": "Cedarcove Developments Inc.",
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2019-11-18",
+            "HCRA_INITIALLICENSEDATE": "2019-11-18 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-10-05 14:08:33.000 +0000",
-            "Expiry Date": "2024-11-19",
+            "HCRA_LICENSERENEWEDON": "2026-10-01T13:24:05.000Z",
+            "Expiry_Date": "2027-11-19 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1 Yorkdale Road",
             "TELEPHONE": "416-229-9757",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "https://www.genesishomes.ca",
             "EMAIL": "stsang@genesishomes.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 67,
-            "SUMM_CONDO": 28,
-            "SUMM_TOTAL": 95,
+            "SUMM_FREEHOLD": 69,
+            "SUMM_CONDO": 103,
+            "SUMM_TOTAL": 172,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -285,45 +285,46 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Village Standard Condo Stage One (Phase 2)",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Village Standard Condo Stage One (Phase 2)",
+            "Project_Status": "Completed",
             "Location": "CALEDON",
-            "Address": " 12500 Kennedy Road ",
-            "# of Units": 21,
-            "# of Terminations": null,
+            "Address": "Kennedy Road / Springdale Avenue",
+            "#_of_Units": 21,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2026-05-21 00:00:00"
         },
         {
-            "Condo Project Name": "The Village",
-            "Project Status": null,
+            "Condo_Project_Name": "The Village, Caledon",
+            "Project_Status": "Completed",
+            "Location": "CALEDON",
+            "Address": "Joseph Halbert Pl./Springdale Ave./Dougall Ave.",
+            "#_of_Units": 55,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2025-05-30 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "The Village",
+            "Project_Status": "Completed",
+            "Location": "CALEDON",
+            "Address": "Springdale Avenue / Ormand Terrace",
+            "#_of_Units": 28,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2023-10-06 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "The Village",
+            "Project_Status": "Pending",
             "Location": "CALEDON",
             "Address": "  Kennedy Rd. And Dougall Ave. ",
-            "# of Units": 69,
-            "# of Terminations": null,
+            "#_of_Units": 69,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "The Village",
-            "Project Status": "Completed",
-            "Location": "CALEDON",
-            "Address": " 12500 Kennedy Rd. And Dougall Ave. ",
-            "# of Units": 28,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2023-10-06"
-        },
-        {
-            "Condo Project Name": "The Village, Caledon",
-            "Project Status": "In Progress",
-            "Location": "CALEDON",
-            "Address": " 12500 Kennedy Road ",
-            "# of Units": 55,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

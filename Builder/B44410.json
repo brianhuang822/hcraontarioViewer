@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44410",
+            "Account_Number": "B44410",
             "Umbrella": "Riverview",
-            "Umbrella ID": "12539404",
-            "VB_NAME": "Pinevest Homes (Hampton Trails) Inc.",
-            "OPERATINGNAME": null,
+            "Umbrella_ID": "12539404",
+            "VB_Name": "Pinevest Homes (Hampton Trails) Inc.",
+            "OPERATINGNAME": "Pinevest Homes (Hampton Trails) Inc.",
             "CITY": "Paris",
-            "HCRA_INITIALLICENSEDATE": "2015-05-14",
+            "HCRA_INITIALLICENSEDATE": "2015-05-14 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-16 17:21:55.000 +0000",
-            "Expiry Date": "2024-05-15",
+            "HCRA_LICENSERENEWEDON": "2026-04-07T16:10:28.000Z",
+            "Expiry_Date": "2027-05-15 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1 Grand River Street North",
             "TELEPHONE": "519-442-1786",
             "FAX": "1-519-442-5438",
             "WEBSITEURL": "www.pinevesthomes.com",
-            "EMAIL": "brad@pinevest.ca",
+            "EMAIL": "ben@pinevest.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 36,
+            "SUMM_FREEHOLD": 35,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 36,
+            "SUMM_TOTAL": 35,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -146,15 +146,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "HAMPTON TRAILS",
-            "Project Status": null,
+            "Condo_Project_Name": "HAMPTON TRAILS",
+            "Project_Status": "Pending",
             "Location": "PARIS",
             "Address": "30 BALMORAL STREET",
-            "# of Units": 12,
-            "# of Terminations": null,
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

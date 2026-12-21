@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B43314",
+            "Account_Number": "B43314",
             "Umbrella": "Camrost-Felcorp",
-            "Umbrella ID": "1462",
-            "VB_NAME": "200 Cumberland Building Group Inc.",
+            "Umbrella_ID": "1462",
+            "VB_Name": "200 Cumberland Building Group Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2013-11-12",
+            "HCRA_INITIALLICENSEDATE": "2013-11-12 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-11-12 05:00:00.000 +0000",
-            "Expiry Date": "2024-11-13",
+            "HCRA_LICENSERENEWEDON": "2026-10-02T12:23:53.000Z",
+            "Expiry_Date": "2027-11-13 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "95 St. Clair Avenue West",
             "TELEPHONE": "416-486-1961",
             "FAX": "416-486-6653",
             "WEBSITEURL": "www.camrost.com",
             "EMAIL": "alee@camrost.com",
-            "ACCOUNTNUMBER": "B43314",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 296,
-            "SUMM_TOTAL": 296,
+            "SUMM_CONDO": 298,
+            "SUMM_TOTAL": 298,
             "SUMM_CC": 1,
             "SUMM_MINOR": 1,
             "SUMM_MINOR_AMT": 11630,
@@ -492,25 +492,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Private Residences at Yorkville",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Private Residences at Yorkville",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 200 Cumberland St. ",
-            "# of Units": 47,
-            "# of Terminations": null,
+            "Address": "200 Cumberland St.",
+            "#_of_Units": 47,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-04-14"
+            "Last_Status_Update": "2021-04-14 00:00:00"
         },
         {
-            "Condo Project Name": "Cumberland Tower",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Cumberland Tower",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 188 Cumberland St. ",
-            "# of Units": 255,
-            "# of Terminations": null,
+            "Address": "188 Cumberland St.",
+            "#_of_Units": 255,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-06-04"
+            "Last_Status_Update": "2020-06-04 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

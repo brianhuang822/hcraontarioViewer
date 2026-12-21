@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47833",
+            "Account_Number": "B47833",
             "Umbrella": "Digreen Homes",
-            "Umbrella ID": "12547564",
-            "VB_NAME": "DH Countryside Inc.",
+            "Umbrella_ID": "12547564",
+            "VB_Name": "DH Countryside Inc.",
             "OPERATINGNAME": null,
             "CITY": "Markham",
-            "HCRA_INITIALLICENSEDATE": "2019-09-12",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-08-04 15:25:14.000 +0000",
-            "Expiry Date": "2024-09-13",
+            "HCRA_INITIALLICENSEDATE": "2019-09-12 00:00:00",
+            "LICENCE_STATUS": "Licensed with Conditions",
+            "HCRA_LICENSERENEWEDON": "2026-07-14T13:11:49.000Z",
+            "Expiry_Date": "2025-09-13 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
-            "ADDRESS": "327 Renfrew Drive",
+            "ADDRESS": "80 Micro Court",
             "TELEPHONE": "905-513-7999",
             "FAX": null,
-            "WEBSITEURL": " ",
+            "WEBSITEURL": null,
             "EMAIL": "amasood@digram.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 34,
+            "SUMM_FREEHOLD": 36,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 34,
+            "SUMM_TOTAL": 36,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -126,5 +126,15 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [
+        {
+            "HCRA_DESCRIPTION": "The Licensee must provide monthly reports updating the HCRA on progress made regarding outstanding conditions to obtain subdivision agreement and progress on securing construction financing. Reporting obligation to remain in effect until subdivision agreement is issued, and confirmation of construction financing is provided.",
+            "HCRA_EFFECTIVEDATE": "2026-07-10T00:00:00.000Z"
+        },
+        {
+            "HCRA_DESCRIPTION": "The Licensee must, for a period of five (5) years from the effective date of this condition, notify the Registrar in writing within five (5) days of becoming aware of any material financial stress event, being any event or circumstance that has impaired, or may reasonably be expected to impair, the Licensee’s financial responsibility in the conduct of its business, including, without limitation:\n\na.\tthe withdrawal, suspension, non renewal, or material reduction of any financing or credit facility;\nb.\tany default, or reservation of rights under any loan, mortgage, or security agreement;\nc.\tthe receipt of any notice of enforcement, demand for repayment, or intention to exercise remedies by a lender or secured creditor;\nd.\tthe commencement or threatened commencement of receivership, foreclosure, power of sale, or similar enforcement proceedings;\ne.\tan inability to fund construction costs as they become due, other than through purchaser deposits; or\nf.\tany other financial event or development that would reasonably call into question the Licensee’s financial responsibility.",
+            "HCRA_EFFECTIVEDATE": "2026-07-10T00:00:00.000Z"
+        }
+    ],
+    "builderNOPs": []
 }

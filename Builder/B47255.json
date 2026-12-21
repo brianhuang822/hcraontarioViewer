@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47255",
+            "Account_Number": "B47255",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "JEC Properties Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "JEC Properties Inc.",
             "OPERATINGNAME": null,
             "CITY": "Burlington",
-            "HCRA_INITIALLICENSEDATE": "2018-11-02",
+            "HCRA_INITIALLICENSEDATE": "2018-11-02 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-11 22:12:54.000 +0000",
-            "Expiry Date": "2024-11-03",
+            "HCRA_LICENSERENEWEDON": "2026-09-11T14:16:16.000Z",
+            "Expiry_Date": "2027-11-03 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "5341 John Lucas Drive",
             "TELEPHONE": "905-783-5454",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "http://jecproperties.com",
             "EMAIL": "stefan@JECproperties.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 7,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 7,
+            "SUMM_FREEHOLD": 8,
+            "SUMM_CONDO": 3,
+            "SUMM_TOTAL": 11,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -79,15 +79,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Slessor Gardens",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Sky Terraces",
+            "Project_Status": "Completed",
             "Location": "GRIMSBY",
-            "Address": " 84 Livingston Ave ",
-            "# of Units": 14,
-            "# of Terminations": null,
+            "Address": "2 Slessor Blvd",
+            "#_of_Units": 14,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2026-06-29 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Sky Terraces - Phase 2",
+            "Project_Status": "Pending",
+            "Location": "GRIMSBY",
+            "Address": "5 Slessor Blvd.",
+            "#_of_Units": 8,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

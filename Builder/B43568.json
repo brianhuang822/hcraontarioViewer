@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B43568",
+            "Account_Number": "B43568",
             "Umbrella": "Dawn Victoria Homes",
-            "Umbrella ID": "3310",
-            "VB_NAME": "Dawn Victoria Homes (Oakville) Limited",
+            "Umbrella_ID": "3310",
+            "VB_Name": "Dawn Victoria Homes (Oakville) Limited",
             "OPERATINGNAME": null,
             "CITY": "Burlington",
-            "HCRA_INITIALLICENSEDATE": "2014-06-02",
+            "HCRA_INITIALLICENSEDATE": "2014-06-02 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-10-11 13:45:44.000 +0000",
-            "Expiry Date": "2024-06-03",
+            "HCRA_LICENSERENEWEDON": "2026-04-10T12:25:53.000Z",
+            "Expiry_Date": "2027-06-03 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1550 Yorkton Court",
             "TELEPHONE": "905-637-1777",
@@ -18,13 +18,13 @@
             "WEBSITEURL": "www.dawnvictoriahomes.ca",
             "EMAIL": "kgalloway@dawnvictoriahomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 84,
-            "SUMM_TOTAL": 84,
-            "SUMM_CC": 0,
+            "SUMM_CONDO": 91,
+            "SUMM_TOTAL": 91,
+            "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -115,45 +115,46 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Brantwood Village",
-            "Project Status": "In Progress",
-            "Location": "BRANTFORD",
-            "Address": " 677 Park Road ",
-            "# of Units": 86,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Tannery",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Tannery",
+            "Project_Status": "Completed",
             "Location": "WATERDOWN",
             "Address": "219 Dundas St. E.",
-            "# of Units": 40,
-            "# of Terminations": null,
+            "#_of_Units": 40,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-04-15"
+            "Last_Status_Update": "2019-04-15 00:00:00"
         },
         {
-            "Condo Project Name": "Ivy",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Ivy",
+            "Project_Status": "Completed",
             "Location": "BURLINGTON",
             "Address": "405 Plains Rd. E.",
-            "# of Units": 25,
-            "# of Terminations": null,
+            "#_of_Units": 25,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-05-28"
+            "Last_Status_Update": "2018-05-28 00:00:00"
         },
         {
-            "Condo Project Name": "181 Plains Road",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "181 Plains Road",
+            "Project_Status": "Completed",
             "Location": "BURLINGTON",
             "Address": "181 Plains Rd. W.",
-            "# of Units": 51,
-            "# of Terminations": null,
+            "#_of_Units": 51,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2013-12-19"
+            "Last_Status_Update": "2013-12-19 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Brantwood Village",
+            "Project_Status": "In Progress",
+            "Location": "BRANTFORD",
+            "Address": "677 Park Road",
+            "#_of_Units": 86,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

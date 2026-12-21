@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B43939",
+            "Account_Number": "B43939",
             "Umbrella": "Fusion Homes",
-            "Umbrella ID": "12541837",
-            "VB_NAME": "2278560 Ontario Inc.",
+            "Umbrella_ID": "12541837",
+            "VB_Name": "2278560 Ontario Inc.",
             "OPERATINGNAME": "5 Arthur Street Developments",
             "CITY": "Guelph",
-            "HCRA_INITIALLICENSEDATE": "2014-10-03",
+            "HCRA_INITIALLICENSEDATE": "2014-10-03 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-08-15 19:58:41.000 +0000",
-            "Expiry Date": "2024-10-04",
+            "HCRA_LICENSERENEWEDON": "2026-08-21T12:41:55.000Z",
+            "Expiry_Date": "2027-10-04 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "500 Hanlon Creek Boulevard",
             "TELEPHONE": "519-826-6700",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.fusionhomes.com",
             "EMAIL": "rscott@fusionhomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 388,
-            "SUMM_TOTAL": 388,
+            "SUMM_CONDO": 561,
+            "SUMM_TOTAL": 561,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -77,45 +77,46 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Metalworks",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Anthem at The Metalworks",
+            "Project_Status": "Completed",
             "Location": "GUELPH",
-            "Address": " 73 Arthur St. ",
-            "# of Units": 124,
-            "# of Terminations": null,
+            "Address": "93 Arthur Street, South",
+            "#_of_Units": 193,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-11-23"
+            "Last_Status_Update": "2025-08-13 00:00:00"
         },
         {
-            "Condo Project Name": "Studio at the Metalworks",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Metalworks",
+            "Project_Status": "Completed",
+            "Location": "GUELPH",
+            "Address": "73 Arthur St.",
+            "#_of_Units": 124,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2021-11-23 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Studio at the Metalworks",
+            "Project_Status": "Completed",
             "Location": "GUELPH",
             "Address": " 63 Arthur St.S. ",
-            "# of Units": 132,
-            "# of Terminations": null,
+            "#_of_Units": 132,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-07-10"
+            "Last_Status_Update": "2019-07-10 00:00:00"
         },
         {
-            "Condo Project Name": "The Metalworks",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Metalworks",
+            "Project_Status": "Completed",
             "Location": "GUELPH",
             "Address": "53 Arthur Street S.",
-            "# of Units": 133,
-            "# of Terminations": null,
+            "#_of_Units": 133,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-11-06"
-        },
-        {
-            "Condo Project Name": "Anthem at The Metalworks",
-            "Project Status": "In Progress",
-            "Location": "GUELPH",
-            "Address": " 93 Arthur Street, South ",
-            "# of Units": 193,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2017-11-06 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

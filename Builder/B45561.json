@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B45561",
+            "Account_Number": "B45561",
             "Umbrella": "Khanani Developments Group",
-            "Umbrella ID": "500001571",
-            "VB_NAME": "Khanani Developments Inc.",
+            "Umbrella_ID": "500001571",
+            "VB_Name": "Khanani Developments Inc.",
             "OPERATINGNAME": null,
             "CITY": "Woodbridge",
-            "HCRA_INITIALLICENSEDATE": "2016-09-27",
+            "HCRA_INITIALLICENSEDATE": "2016-09-27 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-27 04:00:00.000 +0000",
-            "Expiry Date": "2024-09-28",
+            "HCRA_LICENSERENEWEDON": "2026-09-29T16:26:53.000Z",
+            "Expiry_Date": "2027-09-28 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "27 Roytec Road",
             "TELEPHONE": "416-875-4007",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "http://www.khananidevelopments.com",
             "EMAIL": "bilal@khananidevelopments.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 23,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 23,
+            "SUMM_FREEHOLD": 31,
+            "SUMM_CONDO": 9,
+            "SUMM_TOTAL": 40,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -96,15 +96,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Harmony Crossings",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Harmony Crossings",
+            "Project_Status": "In Progress",
             "Location": "MISSISSAUGA",
-            "Address": " 6618 Harmony Hill ",
-            "# of Units": 13,
-            "# of Terminations": null,
+            "Address": "6635/6636 Clock Court",
+            "#_of_Units": 13,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B43724",
+            "Account_Number": "B43724",
             "Umbrella": "Marz Homes",
-            "Umbrella ID": "12040714",
-            "VB_NAME": "Marz Homes (Crystal Beach) Inc.",
+            "Umbrella_ID": "12040714",
+            "VB_Name": "Marz Homes (Crystal Beach) Inc.",
             "OPERATINGNAME": null,
             "CITY": "Stoney Creek",
-            "HCRA_INITIALLICENSEDATE": "2014-05-20",
+            "HCRA_INITIALLICENSEDATE": "2014-05-20 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-21 20:50:34.000 +0000",
-            "Expiry Date": "2024-05-21",
+            "HCRA_LICENSERENEWEDON": "2026-03-30T14:47:12.000Z",
+            "Expiry_Date": "2027-05-21 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "825 North Service Road",
             "TELEPHONE": "905-662-3039",
             "FAX": "905-662-9130",
             "WEBSITEURL": "www.marzhomes.com",
-            "EMAIL": "camb@marzhomes.com",
+            "EMAIL": "accounting@marzhomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 129,
-            "SUMM_CONDO": 16,
-            "SUMM_TOTAL": 145,
+            "SUMM_FREEHOLD": 158,
+            "SUMM_CONDO": 23,
+            "SUMM_TOTAL": 181,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -314,25 +314,36 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Shores, Condominium Phase 2, Clubhouse",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Shores, Condominium Phase 2, Clubhouse",
+            "Project_Status": "Completed",
             "Location": "CRYSTAL BEACH",
-            "Address": " 29 Cyclone Way ",
-            "# of Units": 3,
-            "# of Terminations": null,
+            "Address": "29 Cyclone Way",
+            "#_of_Units": 3,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2025-07-10 00:00:00"
         },
         {
-            "Condo Project Name": "\"The Shores\"",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "\"The Shores\"",
+            "Project_Status": "Completed",
             "Location": "CRYSTAL BEACH",
-            "Address": "  Ridgeway Rd And Ryan Ave ",
-            "# of Units": 20,
-            "# of Terminations": null,
+            "Address": "Shores Lane",
+            "#_of_Units": 20,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2023-08-04"
+            "Last_Status_Update": "2023-08-04 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "South Coast Square",
+            "Project_Status": "Pending",
+            "Location": "CRYSTAL BEACH",
+            "Address": "412 Ridgeway Road",
+            "#_of_Units": 11,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

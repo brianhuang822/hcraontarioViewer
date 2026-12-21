@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B45779",
+            "Account_Number": "B45779",
             "Umbrella": "Eden Oak Homes",
-            "Umbrella ID": "3448",
-            "VB_NAME": "OBD Developments Inc.",
+            "Umbrella_ID": "3448",
+            "VB_Name": "OBD Developments Inc.",
             "OPERATINGNAME": "OBD Developments Inc.",
             "CITY": "Mississauga",
-            "HCRA_INITIALLICENSEDATE": "2017-05-18",
+            "HCRA_INITIALLICENSEDATE": "2017-05-18 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-05 15:31:00.000 +0000",
-            "Expiry Date": "2024-05-19",
+            "HCRA_LICENSERENEWEDON": "2026-03-23T13:24:01.000Z",
+            "Expiry_Date": "2027-05-19 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1443 Hurontario Street",
             "TELEPHONE": "905-274-5500",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.edenoak.com",
             "EMAIL": "romas@edenoak.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 89,
+            "SUMM_FREEHOLD": 104,
             "SUMM_CONDO": 3,
-            "SUMM_TOTAL": 92,
+            "SUMM_TOTAL": 107,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -285,85 +285,86 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Oak Bay Summerside",
-            "Project Status": null,
-            "Location": "GEORGIAN BAY",
-            "Address": " 200 Golf Course Rd. ",
-            "# of Units": 52,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Woodland Collection",
-            "Project Status": null,
-            "Location": "PORT SEVERN",
-            "Address": "County Trail And Mauna Village Dr.",
-            "# of Units": 26,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Oak Bay Waterside",
-            "Project Status": null,
-            "Location": "GEORGIAN BAY",
-            "Address": " 200 Golf Course Rd. ",
-            "# of Units": 29,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Oak Bay Marina Village",
-            "Project Status": null,
-            "Location": "PORT SEVERN",
-            "Address": "65 Marina Village Dr.",
-            "# of Units": 52,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Oak Bay Summerside",
-            "Project Status": null,
-            "Location": "GEORGIAN BAY",
-            "Address": " 200 Golf Course Rd. ",
-            "# of Units": 57,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Oak Bay Summerside",
-            "Project Status": null,
-            "Location": "GEORGIAN BAY",
-            "Address": " 200 Golf Course Rd. ",
-            "# of Units": 31,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Oak Bay Summerside",
-            "Project Status": null,
-            "Location": "GEORGIAN BAY",
-            "Address": " 200 Golf Course Rd. ",
-            "# of Units": 33,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Inventory Condo Villas",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Inventory Condo Villas",
+            "Project_Status": "Completed",
             "Location": "GEORGIAN BAY",
             "Address": "Carnoustie Ln. And Mulligan Ln.",
-            "# of Units": 5,
-            "# of Terminations": null,
+            "#_of_Units": 5,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2015-04-07"
+            "Last_Status_Update": "2015-04-07 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Oak Bay Summerside",
+            "Project_Status": "Pending",
+            "Location": "GEORGIAN BAY",
+            "Address": "200 Golf Course Rd.",
+            "#_of_Units": 57,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Oak Bay Marina Village",
+            "Project_Status": "Pending",
+            "Location": "PORT SEVERN",
+            "Address": "65 Marina Village Dr.",
+            "#_of_Units": 52,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Woodland Collection",
+            "Project_Status": "Pending",
+            "Location": "PORT SEVERN",
+            "Address": "County Trail And Mauna Village Dr.",
+            "#_of_Units": 26,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Oak Bay Summerside",
+            "Project_Status": "Pending",
+            "Location": "GEORGIAN BAY",
+            "Address": "200 Golf Course Rd.",
+            "#_of_Units": 31,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Oak Bay Waterside",
+            "Project_Status": "Pending",
+            "Location": "GEORGIAN BAY",
+            "Address": " 200 Golf Course Rd. ",
+            "#_of_Units": 29,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Oak Bay Summerside",
+            "Project_Status": "Pending",
+            "Location": "GEORGIAN BAY",
+            "Address": " 200 Golf Course Rd. ",
+            "#_of_Units": 33,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Oak Bay Summerside",
+            "Project_Status": "Pending",
+            "Location": "GEORGIAN BAY",
+            "Address": "200 Golf Course Rd.",
+            "#_of_Units": 52,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

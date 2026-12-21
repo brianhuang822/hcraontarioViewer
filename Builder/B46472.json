@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46472",
+            "Account_Number": "B46472",
             "Umbrella": "Aspen Ridge Homes",
-            "Umbrella ID": "3304",
-            "VB_NAME": "Church Street (ARH) Developments Inc., in its capacity as general partner of and on behalf of Church Street (ARH) Developments Limited Partnership",
+            "Umbrella_ID": "3304",
+            "VB_Name": "Church Street (ARH) Developments Inc., in its capacity as general partner of and on behalf of Church Street (ARH) Developments Limited Partnership",
             "OPERATINGNAME": null,
             "CITY": "Concord",
-            "HCRA_INITIALLICENSEDATE": "2017-09-25",
+            "HCRA_INITIALLICENSEDATE": "2017-09-25 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-12-19 16:01:35.000 +0000",
-            "Expiry Date": "2025-02-02",
+            "HCRA_LICENSERENEWEDON": "2026-12-10T15:44:18.000Z",
+            "Expiry_Date": "2028-02-02 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "29 Floral Parkway",
             "TELEPHONE": "905-669-9292",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "https://www.aspenridgehomes.com",
             "EMAIL": "info@aspenridgehomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 370,
+            "SUMM_TOTAL": 370,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -515,15 +515,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Charles at Church",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Charles at Church",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 628 -636 Church St. ",
-            "# of Units": 375,
-            "# of Terminations": null,
+            "Address": "634 Church St.",
+            "#_of_Units": 403,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2026-02-24 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

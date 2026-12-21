@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44396",
+            "Account_Number": "B44396",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Metropole Developments Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Metropole Developments Inc.",
             "OPERATINGNAME": "Metropole Developments Inc",
             "CITY": "Richmond Hill",
-            "HCRA_INITIALLICENSEDATE": "2015-06-08",
+            "HCRA_INITIALLICENSEDATE": "2015-06-08 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-08 19:18:17.000 +0000",
-            "Expiry Date": "2024-06-09",
-            "RENL_IN_PROCESS_FLAG": "N",
-            "ADDRESS": "1595 16th Avenue",
+            "HCRA_LICENSERENEWEDON": "2025-06-20T17:35:12.000Z",
+            "Expiry_Date": "2026-06-09 00:00:00",
+            "RENL_IN_PROCESS_FLAG": "Y",
+            "ADDRESS": "PO Box 53023  Thornhill RPO Royal Orchard,",
             "TELEPHONE": "647-476-7212",
             "FAX": null,
             "WEBSITEURL": "http://www.metropolegroup.ca",
             "EMAIL": "info@metropolegroup.ca",
             "ACCOUNTNUMBER": "B44396",
-            "Total Outstanding Amount": 0,
+            "Total_Outstanding_Amount": 125721.25,
             "TAB": 0,
-            "BREACH": 0,
+            "BREACH": 125721.25,
             "SUMM_FREEHOLD": 6,
             "SUMM_CONDO": 0,
             "SUMM_TOTAL": 6,
-            "SUMM_CC": 1,
-            "SUMM_MINOR": 1,
-            "SUMM_MINOR_AMT": 8755,
+            "SUMM_CC": 2,
+            "SUMM_MINOR": 2,
+            "SUMM_MINOR_AMT": 116255,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 8755
+            "SUMM_TOTAL_CLAIMS": 116255
         }
     ],
     "builderPDOs": [
@@ -93,15 +93,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Harris Gate",
-            "Project Status": null,
+            "Condo_Project_Name": "Harris Gate",
+            "Project_Status": "Pending",
             "Location": "RICHMOND HILL",
-            "Address": " 40 - 60 Harris Avenue ",
-            "# of Units": 38,
-            "# of Terminations": null,
+            "Address": "40 - 60 Harris Avenue",
+            "#_of_Units": 38,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

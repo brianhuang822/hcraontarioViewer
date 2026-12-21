@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48217",
+            "Account_Number": "B48217",
             "Umbrella": "Sunrise",
-            "Umbrella ID": "12539692",
-            "VB_NAME": "Sunrise Acquisitions (Barrie) Inc.",
+            "Umbrella_ID": "12539692",
+            "VB_Name": "Sunrise Acquisitions (Barrie) Inc.",
             "OPERATINGNAME": "Sunrise Acquisitions (Barrie) Inc.",
             "CITY": "Richmond Hill",
-            "HCRA_INITIALLICENSEDATE": "2023-03-02",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-30 14:45:01.000 +0000",
-            "Expiry Date": "2024-03-03",
+            "HCRA_INITIALLICENSEDATE": "2023-03-02 00:00:00",
+            "LICENCE_STATUS": "Licensed with Conditions",
+            "HCRA_LICENSERENEWEDON": "2026-04-28T17:04:30.000Z",
+            "Expiry_Date": "2027-03-03 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "50 West Wilmot Street",
             "TELEPHONE": "905-597-3333",
@@ -18,12 +18,12 @@
             "WEBSITEURL": null,
             "EMAIL": "info@sunrisehomes.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 11,
+            "SUMM_TOTAL": 11,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -104,7 +104,47 @@
             "PDO_CONTACT_INFO": "416-399-2869"
         }
     ],
-    "builderConvictions": [],
+    "builderConvictions": [
+        {
+            "CHARGE_ID": "INV-50000611-CHG-005",
+            "CHARGE_AGAINST": "Sunrise Acquisitions (Barrie) Inc.",
+            "CHARGE_DATE": "10/16/2025",
+            "DISPOSITION_DATE": null,
+            "THE_FINE_": null,
+            "CHARGE_TYPE": "ONHWPA - Section 6 - Illegally acted as a Vendor of a new home",
+            "VICTIM_SURCHARGE_AMOUNT_": null,
+            "CHARGE_CREATE_DATE": null,
+            "DISPOSITION_TYPE": null,
+            "INVESTIGATION_": "INV-50000611",
+            "ORGANIZATION_NAME": null,
+            "PERSON_NAME": null,
+            "CITY_OFFENCE": "Barrie",
+            "CITY_DEFENCE": "Richmond Hill",
+            "VB_NUMBER": "B48217",
+            "PERSON_ID": null,
+            "IS_VB_IN_OBD": "Y",
+            "IS_PERSON_IN_OBD": null,
+            "IS_ORGANIZATION_IN_OBD": null,
+            "ORGANIZATION_ID": null,
+            "LABEL": null,
+            "OFFENSE_LOWER_MUNICIPALITY_NAME": null,
+            "INFORMATION_NUMBER": null,
+            "DEFENDANT_FIRST_NAME": null,
+            "DEFENDANT_LAST_NAME": null,
+            "CONVICTION_DESCRIPTION": null,
+            "FROM_OFFENCE_DATE": null,
+            "TO_OFFENCE_DATE": null,
+            "RESULT_FROM_TRIAL": null,
+            "TOTAL_FINE_AMOUNT": null,
+            "FINE_AMOUNT_ON_APPEAL": null,
+            "CHARGE_TIME": null,
+            "PROBATION_ORDER": null,
+            "PROBATION_TERM": null,
+            "UNDER_APPEAL": null,
+            "UMBRELLA": null,
+            "UMBRELLA_ID": null
+        }
+    ],
     "builderMembers": [
         {
             "Account Number": "B48217",
@@ -217,15 +257,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Station Towns",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Station Towns",
+            "Project_Status": "In Progress",
             "Location": "BARRIE",
-            "Address": " 521-531 Big Bay Point Rd. ",
-            "# of Units": 58,
-            "# of Terminations": null,
+            "Address": "521-531 Big Bay Point Rd.",
+            "#_of_Units": 58,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48519",
+            "Account_Number": "B48519",
             "Umbrella": "Port Picton Homes",
-            "Umbrella ID": "12553172",
-            "VB_NAME": "1974692 Ontario Inc.",
+            "Umbrella_ID": "12553172",
+            "VB_Name": "1974692 Ontario Inc.",
             "OPERATINGNAME": null,
             "CITY": "Picton",
-            "HCRA_INITIALLICENSEDATE": "2021-01-26",
+            "HCRA_INITIALLICENSEDATE": "2021-01-26 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-12-13 16:14:10.000 +0000",
-            "Expiry Date": "2025-01-27",
+            "HCRA_LICENSERENEWEDON": "2026-03-11T20:26:12.000Z",
+            "Expiry_Date": "2027-01-27 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "141 Main Street",
             "TELEPHONE": "613-476-9084",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.portpicton.ca",
             "EMAIL": "davin@reach.net",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 32,
-            "SUMM_TOTAL": 32,
+            "SUMM_CONDO": 44,
+            "SUMM_TOTAL": 44,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -77,25 +77,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Port Picton Taylor Building",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Port Picton Taylor Building",
+            "Project_Status": "Completed",
             "Location": "PICTON",
-            "Address": " 12 Clara Drive ",
-            "# of Units": 42,
-            "# of Terminations": null,
+            "Address": "12 Clara Drive",
+            "#_of_Units": 39,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2026-02-06 00:00:00"
         },
         {
-            "Condo Project Name": "Port Picton, Carter House Block 203",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Port Picton, Carter House Block 203",
+            "Project_Status": "Completed",
             "Location": "PICTON",
-            "Address": " 97 Bridge St. ",
-            "# of Units": 38,
-            "# of Terminations": null,
+            "Address": "17 Cleave Ave.",
+            "#_of_Units": 38,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2023-11-16"
+            "Last_Status_Update": "2023-11-16 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

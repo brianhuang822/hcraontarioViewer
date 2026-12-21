@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B45679",
-            "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Royal Living Development Group Inc.",
+            "Account_Number": "B45679",
+            "Umbrella": "Royal Living",
+            "Umbrella_ID": "500003321",
+            "VB_Name": "Royal Living Development Group Inc.",
             "OPERATINGNAME": null,
             "CITY": "Hamilton",
-            "HCRA_INITIALLICENSEDATE": "2016-10-28",
+            "HCRA_INITIALLICENSEDATE": "2016-10-28 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-28 20:36:08.000 +0000",
-            "Expiry Date": "2024-10-29",
+            "HCRA_LICENSERENEWEDON": "2026-11-30T22:19:52.000Z",
+            "Expiry_Date": "2027-10-29 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1059 Upper James Street",
             "TELEPHONE": "289-755-7500",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.royalliving.ca",
             "EMAIL": "alex.arbab@royalldgroup.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 10,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 10,
+            "SUMM_CONDO": 82,
+            "SUMM_TOTAL": 92,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -72,25 +72,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Common Element Condo Project",
-            "Project Status": null,
+            "Condo_Project_Name": "PEAK Condos",
+            "Project_Status": "Completed",
             "Location": "HAMILTON",
-            "Address": "   ",
-            "# of Units": 10,
-            "# of Terminations": null,
+            "Address": "1936 Rymal Rd. East.",
+            "#_of_Units": 93,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2025-03-03 00:00:00"
         },
         {
-            "Condo Project Name": "PEAK Condos",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Common Element Condo Project",
+            "Project_Status": "Pending",
             "Location": "HAMILTON",
-            "Address": " 1936 Rymal Rd. East. ",
-            "# of Units": 93,
-            "# of Terminations": null,
+            "Address": "   ",
+            "#_of_Units": 10,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

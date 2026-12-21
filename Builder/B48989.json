@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48989",
+            "Account_Number": "B48989",
             "Umbrella": "Desozio Homes",
-            "Umbrella ID": "12109091",
-            "VB_NAME": "Harmony on Twenty Properties Inc.",
+            "Umbrella_ID": "12109091",
+            "VB_Name": "Harmony on Twenty Properties Inc.",
             "OPERATINGNAME": null,
             "CITY": "Hamilton",
-            "HCRA_INITIALLICENSEDATE": "2021-01-27",
+            "HCRA_INITIALLICENSEDATE": "2021-01-27 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-03-07 18:34:17.000 +0000",
-            "Expiry Date": "2024-01-28",
+            "HCRA_LICENSERENEWEDON": "2026-03-06T06:24:14.000Z",
+            "Expiry_Date": "2027-01-28 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1423 Upper Ottawa",
             "TELEPHONE": "905-318-6990",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.desoziohomes.com",
             "EMAIL": "info@desoziohomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
+            "SUMM_FREEHOLD": 7,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_TOTAL": 7,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -177,15 +177,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Harmony on Twenty",
-            "Project Status": null,
+            "Condo_Project_Name": "Harmony on Twenty",
+            "Project_Status": "Pending",
             "Location": "HAMILTON",
             "Address": " 9694 Twenty Road West ",
-            "# of Units": 71,
-            "# of Terminations": null,
+            "#_of_Units": 71,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

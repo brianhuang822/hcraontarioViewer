@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46159",
+            "Account_Number": "B46159",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Southside Estates Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Southside Estates Inc.",
             "OPERATINGNAME": "Southside Estates Inc.",
             "CITY": "St Jacobs",
-            "HCRA_INITIALLICENSEDATE": "2017-04-24",
+            "HCRA_INITIALLICENSEDATE": "2017-04-24 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-21 15:08:28.000 +0000",
-            "Expiry Date": "2024-04-25",
+            "HCRA_LICENSERENEWEDON": "2026-03-09T19:29:04.000Z",
+            "Expiry_Date": "2027-04-25 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1020 Old Scout Place",
             "TELEPHONE": "519-664-2642",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "sales@conestogocarpenters.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 30,
-            "SUMM_CONDO": 12,
-            "SUMM_TOTAL": 42,
+            "SUMM_FREEHOLD": 31,
+            "SUMM_CONDO": 29,
+            "SUMM_TOTAL": 60,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -93,35 +93,36 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Block 17",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Block 19",
+            "Project_Status": "Completed",
             "Location": "MILVERTON",
-            "Address": " 25 Murray Crt. ",
-            "# of Units": 12,
-            "# of Terminations": null,
+            "Address": "33 Murray Crt.",
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2023-08-31"
+            "Last_Status_Update": "2025-07-03 00:00:00"
         },
         {
-            "Condo Project Name": "Block 22",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Block 17",
+            "Project_Status": "Completed",
             "Location": "MILVERTON",
-            "Address": " 20 Murray Crt. ",
-            "# of Units": 6,
-            "# of Terminations": null,
+            "Address": "25 Murray Crt.",
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-07-05"
+            "Last_Status_Update": "2023-08-31 00:00:00"
         },
         {
-            "Condo Project Name": "Block 19",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Block 22",
+            "Project_Status": "Completed",
             "Location": "MILVERTON",
-            "Address": " 33 Murray Crt. ",
-            "# of Units": 12,
-            "# of Terminations": null,
+            "Address": "20 Murray Crt.",
+            "#_of_Units": 6,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2022-07-05 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

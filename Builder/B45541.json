@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B45541",
+            "Account_Number": "B45541",
             "Umbrella": "Great Gulf Homes",
-            "Umbrella ID": "1487",
-            "VB_NAME": "GG Eight Cumberland Inc.",
+            "Umbrella_ID": "1487",
+            "VB_Name": "GG Eight Cumberland Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2016-08-10",
+            "HCRA_INITIALLICENSEDATE": "2016-08-10 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-07-19 19:58:56.000 +0000",
-            "Expiry Date": "2024-08-11",
+            "HCRA_LICENSERENEWEDON": "2026-10-19T21:55:18.000Z",
+            "Expiry_Date": "2027-08-11 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "351 King Street East, 13th Floor",
             "TELEPHONE": "416-449-1340",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.greatgulf.com",
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 256,
-            "SUMM_TOTAL": 256,
+            "SUMM_CONDO": 394,
+            "SUMM_TOTAL": 394,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -1159,15 +1159,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "8 Cumberland",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "8 Cumberland",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 8 Cumberland Street ",
-            "# of Units": 399,
-            "# of Terminations": null,
+            "Address": "8 Cumberland Street",
+            "#_of_Units": 400,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2024-02-01 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

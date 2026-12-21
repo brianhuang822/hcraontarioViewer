@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47160",
+            "Account_Number": "B47160",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Sher Markham Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Sher Markham Inc.",
             "OPERATINGNAME": null,
-            "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2018-10-09",
+            "CITY": "Markham",
+            "HCRA_INITIALLICENSEDATE": "2018-10-09 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-08-15 20:44:16.000 +0000",
-            "Expiry Date": "2024-10-10",
+            "HCRA_LICENSERENEWEDON": "2026-08-13T12:23:09.000Z",
+            "Expiry_Date": "2027-10-10 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
-            "ADDRESS": "38 Trolley Crescent",
-            "TELEPHONE": "416-865-0862",
+            "ADDRESS": "5 Ernie Amsler Court",
+            "TELEPHONE": "416-616-8533",
             "FAX": null,
             "WEBSITEURL": " ",
             "EMAIL": "shakeel@shercorp.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 103,
+            "SUMM_TOTAL": 103,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -65,15 +65,37 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "EverHome Markham",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "EverHome Markham",
+            "Project_Status": "In Progress",
             "Location": "MARKHAM",
-            "Address": " 9704 McCowan Rd. ",
-            "# of Units": 131,
-            "# of Terminations": null,
+            "Address": "9700 McCowan Rd.",
+            "#_of_Units": 131,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": [],
+    "builderInsolvency": [
+        {
+            "ACCOUNT": "Sher Markham Inc.",
+            "LICENSE_NUMBER": "B47160",
+            "LICENSE_STATUS": "Licensed",
+            "OBD_BANNER_POSTED": "Yes",
+            "DOCUMENT_NAME": "",
+            "DOC_SHAREPOINT_URL": "https://hcraontario.sharepoint.com/:b:/s/CRMProdPublic/IQBHzJxOpY7tRIwkkM0coAYsAdgrMQ0wezd3dA2QxkNoKV8",
+            "CRM_FLAG_ADDED": "Yes",
+            "RELATED_ENTITIES": "No",
+            "INSOLVENCY_PROCEEDING_TYPE": "Receivership",
+            "INSOLVENCY_FIRM": "Grant Thornton",
+            "PROJECT_NAMES": null,
+            "INSPECTION_OPENED": "No",
+            "DECISION_DATE": "2026-10-14",
+            "DATE_HCRA_INFORMED": "2026-10-21",
+            "INSOLVENCY_POSTED_DATE": null,
+            "INSOLVENCY_DISSOLVED_DATE": null,
+            "OBD_INTEGRATION_FIELD": "{\"Account\":\"Sher Markham Inc.\",\"licenceNumber\":\"B47160\",\"obdBannerPosted\":\"Yes\",\"DocumentName\":\"\",\"documentSharepointUrl\":\"https://hcraontario.sharepoint.com/:b:/s/CRMProdPublic/IQBHzJxOpY7tRIwkkM0coAYsAdgrMQ0wezd3dA2QxkNoKV8\"}"
+        }
+    ]
 }

@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46897",
-            "Umbrella": "Growth Social House Novel",
-            "Umbrella ID": "12552508",
-            "VB_NAME": "Growth Social House Inc.",
-            "OPERATINGNAME": null,
-            "CITY": "ST. CATHARINES",
-            "HCRA_INITIALLICENSEDATE": "2018-06-26",
-            "LICENCE_STATUS": "Suspended",
-            "HCRA_LICENSERENEWEDON": "2024-01-24 20:56:29.000 +0000",
-            "Expiry Date": "2021-06-27",
-            "RENL_IN_PROCESS_FLAG": "Y",
-            "ADDRESS": "1725 Third Street Louth",
+            "Account_Number": "B46897",
+            "Umbrella": null,
+            "Umbrella_ID": null,
+            "VB_Name": "Growth Social House Inc.",
+            "OPERATINGNAME": "Newcastle Communities",
+            "CITY": "Thorold",
+            "HCRA_INITIALLICENSEDATE": "2018-06-26 00:00:00",
+            "LICENCE_STATUS": "Licensed",
+            "HCRA_LICENSERENEWEDON": "2026-08-13T19:08:17.000Z",
+            "Expiry_Date": "2027-06-27 00:00:00",
+            "RENL_IN_PROCESS_FLAG": "N",
+            "ADDRESS": "21 George street",
             "TELEPHONE": "905-329-3280",
             "FAX": null,
-            "WEBSITEURL": "http://newcastlecommunities.com",
+            "WEBSITEURL": "https://newcastle communities",
             "EMAIL": "chris@newcastlecommunities.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 7,
-            "SUMM_CONDO": 96,
-            "SUMM_TOTAL": 103,
+            "SUMM_FREEHOLD": 8,
+            "SUMM_CONDO": 100,
+            "SUMM_TOTAL": 108,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -84,30 +84,36 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Clifton Modern Towns",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Clifton Modern Towns",
+            "Project_Status": "Completed",
             "Location": "NIAGARA FALLS",
-            "Address": " 4263 Fourth Ave. ",
-            "# of Units": 50,
-            "# of Terminations": null,
+            "Address": "4263 Fourth Ave.",
+            "#_of_Units": 50,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2023-04-03"
+            "Last_Status_Update": "2023-10-03 00:00:00"
         },
         {
-            "Condo Project Name": "The Clifton Modern Towns",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Clifton Modern Towns",
+            "Project_Status": "Completed",
             "Location": "NIAGARA FALLS",
-            "Address": " 4261 Fourth Ave. ",
-            "# of Units": 50,
-            "# of Terminations": null,
+            "Address": "4263 Fourth Ave.",
+            "#_of_Units": 50,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2023-04-03 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Stanley Stacks",
+            "Project_Status": "In Progress",
+            "Location": "NIAGARA FALLS",
+            "Address": "2220 Stanley Ave",
+            "#_of_Units": 27,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": [
-        {
-            "HCRA_DESCRIPTION": "Growth Social House Inc. cannot act as a vendor or builder of new homes other than 4263 Fourth Avenue, Niagara Falls, ON ",
-            "HCRA_EFFECTIVEDATE": "2023-10-23 04:00:00.000 +0000"
-        }
-    ]
+    "builderConditions": [],
+    "builderNOPs": []
 }

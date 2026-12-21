@@ -1,30 +1,30 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47072",
+            "Account_Number": "B47072",
             "Umbrella": "Arcons Group",
-            "Umbrella ID": "12550279",
-            "VB_NAME": "ASA Development Inc.",
+            "Umbrella_ID": "12550279",
+            "VB_Name": "ASA Development Inc.",
             "OPERATINGNAME": null,
             "CITY": "Markham",
-            "HCRA_INITIALLICENSEDATE": "2018-06-22",
+            "HCRA_INITIALLICENSEDATE": "2018-06-22 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-08-16 13:12:44.000 +0000",
-            "Expiry Date": "2024-06-23",
+            "HCRA_LICENSERENEWEDON": "2026-04-27T17:04:29.000Z",
+            "Expiry_Date": "2027-06-23 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "100 Allstate Parkway",
             "TELEPHONE": "905-604-0404",
             "FAX": "905-604-0304",
             "WEBSITEURL": " ",
             "EMAIL": "accountspayable@asadevelopment.ca",
-            "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
-            "TAB": null,
-            "BREACH": null,
+            "ACCOUNTNUMBER": "B47072",
+            "Total_Outstanding_Amount": 0,
+            "TAB": 0,
+            "BREACH": 0,
             "SUMM_FREEHOLD": 40,
             "SUMM_CONDO": 0,
             "SUMM_TOTAL": 40,
-            "SUMM_CC": 1,
+            "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -98,15 +98,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Corner Stone Towns Lefroy",
-            "Project Status": null,
+            "Condo_Project_Name": "Harvie Road",
+            "Project_Status": "Pending",
+            "Location": "BARRIE",
+            "Address": " 108 Harvie Road ",
+            "#_of_Units": 20,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Corner Stone Towns Lefroy",
+            "Project_Status": "Pending",
             "Location": "INNISFIL",
             "Address": " 1053 20 Sideroad ",
-            "# of Units": 18,
-            "# of Terminations": null,
+            "#_of_Units": 18,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

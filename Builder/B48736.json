@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48736",
-            "Umbrella": "Grandgrace Development",
-            "Umbrella ID": "500002577",
-            "VB_NAME": "Jefferson Properties Limited Partnership",
+            "Account_Number": "B48736",
+            "Umbrella": null,
+            "Umbrella_ID": null,
+            "VB_Name": "Jefferson Properties Limited Partnership",
             "OPERATINGNAME": null,
             "CITY": "Concord",
-            "HCRA_INITIALLICENSEDATE": "2021-01-18",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-19 18:54:00.000 +0000",
-            "Expiry Date": "2024-10-01",
-            "RENL_IN_PROCESS_FLAG": "N",
+            "HCRA_INITIALLICENSEDATE": "2021-01-18 00:00:00",
+            "LICENCE_STATUS": "Licensed with Conditions",
+            "HCRA_LICENSERENEWEDON": "2025-10-07T20:33:34.000Z",
+            "Expiry_Date": "2026-10-01 00:00:00",
+            "RENL_IN_PROCESS_FLAG": "Y",
             "ADDRESS": "8000 Jane Street",
             "TELEPHONE": "647-989-0515",
             "FAX": null,
             "WEBSITEURL": null,
             "EMAIL": "james@grandgracedevelopment.com",
-            "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
-            "TAB": null,
-            "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "ACCOUNTNUMBER": "B48736",
+            "Total_Outstanding_Amount": 0,
+            "TAB": 0,
+            "BREACH": 0,
+            "SUMM_FREEHOLD": 29,
+            "SUMM_CONDO": 60,
+            "SUMM_TOTAL": 89,
+            "SUMM_CC": 28,
+            "SUMM_MINOR": 28,
+            "SUMM_MINOR_AMT": 2782694.4,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 2782694.4
         }
     ],
     "builderPDOs": [
@@ -84,25 +84,52 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Richmond Hill Grace",
-            "Project Status": null,
+            "Condo_Project_Name": "Richmond Hill Grace",
+            "Project_Status": "Completed",
             "Location": "RICHMOND HILL",
-            "Address": " 39 Jefferson Side Road ",
-            "# of Units": 36,
-            "# of Terminations": null,
+            "Address": "Jefferson Side Road / Bancroft Lane",
+            "#_of_Units": 60,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2025-12-16 00:00:00"
         },
         {
-            "Condo Project Name": "Richmond Hill Grace",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Richmond Hill Grace",
+            "Project_Status": "Pending",
             "Location": "RICHMOND HILL",
-            "Address": " 39 Jefferson Side Road ",
-            "# of Units": 60,
-            "# of Terminations": null,
+            "Address": "39 Jefferson Side Road",
+            "#_of_Units": 36,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [
+        {
+            "HCRA_DESCRIPTION": "Under the receivership of Albert Gelman Inc., all licensed activities of Jefferson Properties Limited Partnership are restricted, exclusively, to the completion of:\n_____________________________________________________________________\nStreet Name                   |    Address                             |      Unit      \n_____________________________________________________________________\nJefferson Side Road          53, 55, 57, 59, 61, 65, 67,          N/A\n                                          69, 71, 73, 75, 77\n_____________________________________________________________________\nJefferson Side Road            51                                           101-120\n_____________________________________________________________________\nKerns Lane                          5, 7, 9, 11, 15, 17                     N/A\n_____________________________________________________________________\nBancroft Lane                     6, 7, 8, 9, 10, 11, 12, 14,           N/A\n                                           15,16, 17, 19, 21, 23, 25,\n                                           27, 29, 31\n_____________________________________________________________________\nBancroft Lane                     3                                              201-220\n_____________________________________________________________________\nBancroft Lane                     5                                              301-320\n_____________________________________________________________________",
+            "HCRA_EFFECTIVEDATE": "2025-06-09T12:00:00.000Z"
+        }
+    ],
+    "builderNOPs": [],
+    "builderInsolvency": [
+        {
+            "ACCOUNT": "Jefferson Properties Limited Partnership",
+            "LICENSE_NUMBER": "B48736",
+            "LICENSE_STATUS": "Licensed with Conditions",
+            "OBD_BANNER_POSTED": "Yes",
+            "DOCUMENT_NAME": "Receivership Order",
+            "DOC_SHAREPOINT_URL": "https://hcraontario.sharepoint.com/:b:/s/CRMProdPublic/IQC7X8K1N-FTTaDKqSGZ3JgZAbv63YdJrgwDbFtSgbfmyWQ",
+            "CRM_FLAG_ADDED": "Yes",
+            "RELATED_ENTITIES": "Yes",
+            "INSOLVENCY_PROCEEDING_TYPE": "Receivership",
+            "INSOLVENCY_FIRM": "Albert Gelman",
+            "PROJECT_NAMES": null,
+            "INSPECTION_OPENED": "Yes",
+            "DECISION_DATE": "2023-12-21",
+            "DATE_HCRA_INFORMED": "2024-02-21",
+            "INSOLVENCY_POSTED_DATE": null,
+            "INSOLVENCY_DISSOLVED_DATE": null,
+            "OBD_INTEGRATION_FIELD": "{\"Account\":\"Jefferson Properties Limited Partnership\",\"licenceNumber\":\"B48736\",\"obdBannerPosted\":\"Yes\",\"DocumentName\":\"Receivership Order\",\"documentSharepointUrl\":\"https://hcraontario.sharepoint.com/:b:/s/CRMProdPublic/IQC7X8K1N-FTTaDKqSGZ3JgZAbv63YdJrgwDbFtSgbfmyWQ\"}"
+        }
+    ]
 }

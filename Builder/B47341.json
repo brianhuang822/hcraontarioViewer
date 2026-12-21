@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47341",
+            "Account_Number": "B47341",
             "Umbrella": "Blythwood Homes",
-            "Umbrella ID": "12538621",
-            "VB_NAME": "Blythwood Homes Oaks Inc.",
+            "Umbrella_ID": "12538621",
+            "VB_Name": "Blythwood Homes Oaks Inc.",
             "OPERATINGNAME": "Blythwood Homes Oaks Inc.",
             "CITY": "Niagara Falls",
-            "HCRA_INITIALLICENSEDATE": "2019-01-24",
+            "HCRA_INITIALLICENSEDATE": "2019-01-24 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-11-28 15:43:44.000 +0000",
-            "Expiry Date": "2025-01-25",
+            "HCRA_LICENSERENEWEDON": "2026-11-27T14:21:10.000Z",
+            "Expiry_Date": "2028-01-25 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "7058 Ridgewood Crescent",
             "TELEPHONE": "289-296-4495",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "http://blythwoodhomes.ca/communities/the-oaks/",
             "EMAIL": "alexandra@blythwoodhomes.ca",
             "ACCOUNTNUMBER": "B47341",
-            "Total Outstanding Amount": 0,
+            "Total_Outstanding_Amount": 0,
             "TAB": 0,
             "BREACH": 0,
-            "SUMM_FREEHOLD": 90,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 90,
+            "SUMM_FREEHOLD": 99,
+            "SUMM_CONDO": 17,
+            "SUMM_TOTAL": 116,
             "SUMM_CC": 3,
             "SUMM_MINOR": 1,
             "SUMM_MINOR_AMT": 14807.62,
@@ -170,25 +170,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Oaks at Six Mile Creek",
-            "Project Status": null,
+            "Condo_Project_Name": "The Oaks at Six Mile Creek",
+            "Project_Status": "Pending",
             "Location": "RIDGEWAY",
-            "Address": "  Butternut Crescent ",
-            "# of Units": 20,
-            "# of Terminations": null,
+            "Address": "Butternut Crescent",
+            "#_of_Units": 20,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "The Oaks Towns Vacant Land Condominium",
-            "Project Status": null,
+            "Condo_Project_Name": "The Oaks Towns Vacant Land Condominium",
+            "Project_Status": "Pending",
             "Location": "RIDGEWAY",
             "Address": "  Thunder Bay Rd. & Prospect Point Rd.S. ",
-            "# of Units": 25,
-            "# of Terminations": null,
+            "#_of_Units": 25,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

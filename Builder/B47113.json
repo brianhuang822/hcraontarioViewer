@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47113",
+            "Account_Number": "B47113",
             "Umbrella": "Hanna Homes",
-            "Umbrella ID": "500002737",
-            "VB_NAME": "Hanna Homes Construction Inc.",
+            "Umbrella_ID": "500002498",
+            "VB_Name": "Hanna Homes Construction Inc.",
             "OPERATINGNAME": null,
             "CITY": "Ancaster",
-            "HCRA_INITIALLICENSEDATE": "2018-11-07",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-10-20 18:50:48.000 +0000",
-            "Expiry Date": "2024-11-08",
-            "RENL_IN_PROCESS_FLAG": "N",
+            "HCRA_INITIALLICENSEDATE": "2018-11-07 00:00:00",
+            "LICENCE_STATUS": "Licensed with Conditions",
+            "HCRA_LICENSERENEWEDON": "2026-01-09T02:02:32.000Z",
+            "Expiry_Date": "2026-11-08 00:00:00",
+            "RENL_IN_PROCESS_FLAG": "Y",
             "ADDRESS": "126 McGregor Crescent",
             "TELEPHONE": "647-938-0770",
             "FAX": "289-295-0202",
             "WEBSITEURL": " ",
             "EMAIL": "mmkenginc@gmail.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_FREEHOLD": 1,
+            "SUMM_CONDO": 3,
+            "SUMM_TOTAL": 4,
+            "SUMM_CC": 1,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 40000,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 40000
         }
     ],
     "builderPDOs": [
@@ -76,5 +76,15 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [
+        {
+            "HCRA_DESCRIPTION": "Condition \"Met\" on October 17, 2025.\n\nAkram Hanna must, at the Licensee's expense, successfully complete, to the satisfaction of the Registrar, the Customer Service and Tarion Requirements course, approved by the Registrar, by June 30, 2025.",
+            "HCRA_EFFECTIVEDATE": "2025-04-02T04:00:00.000Z"
+        },
+        {
+            "HCRA_DESCRIPTION": "Akram Hanna will, to the satisfaction of the Registrar, participate in a compliance monitoring program for the construction of new homes for a period of two years starting March 24, 2025.",
+            "HCRA_EFFECTIVEDATE": "2025-04-02T04:00:00.000Z"
+        }
+    ],
+    "builderNOPs": []
 }

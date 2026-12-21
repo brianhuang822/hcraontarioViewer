@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46198",
+            "Account_Number": "B46198",
             "Umbrella": "Madison Homes",
-            "Umbrella ID": "11757137",
-            "VB_NAME": "35 Mercer Limited",
+            "Umbrella_ID": "11757137",
+            "VB_Name": "35 Mercer Limited",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2017-06-06",
+            "HCRA_INITIALLICENSEDATE": "2017-06-06 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-29 15:43:11.000 +0000",
-            "Expiry Date": "2024-06-07",
+            "HCRA_LICENSERENEWEDON": "2026-05-08T20:42:03.000Z",
+            "Expiry_Date": "2027-06-07 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "369 Rimrock Road",
             "TELEPHONE": "416-661-4000",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.madisongroup.ca",
             "EMAIL": "jennifer@madisongroup.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 192,
-            "SUMM_TOTAL": 192,
+            "SUMM_CONDO": 653,
+            "SUMM_TOTAL": 653,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -395,15 +395,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Nobu Residences Toronto",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Nobu Residences Toronto",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 15-35 Mercer Street ",
-            "# of Units": 659,
-            "# of Terminations": null,
+            "Address": "Mercer Street",
+            "#_of_Units": 657,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2024-03-11 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48553",
+            "Account_Number": "B48553",
             "Umbrella": "Context",
-            "Umbrella ID": "11848069",
-            "VB_NAME": "RC Ashbridge Inc.",
+            "Umbrella_ID": "11848069",
+            "VB_Name": "RC Ashbridge Inc.",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2020-10-01",
+            "HCRA_INITIALLICENSEDATE": "2020-10-01 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-08-14 15:04:27.000 +0000",
-            "Expiry Date": "2024-10-02",
+            "HCRA_LICENSERENEWEDON": "2026-08-06T12:10:00.000Z",
+            "Expiry_Date": "2027-10-02 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "229 Yonge Street",
             "TELEPHONE": "416-863-0202",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.context.ca",
             "EMAIL": "nthiessen@context.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 351,
+            "SUMM_TOTAL": 351,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -340,15 +340,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Queen Ashbridge Condominiums",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Queen Ashbridge Condominiums",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 1050 Eastern Avenue ",
-            "# of Units": 366,
-            "# of Terminations": null,
+            "Address": "1050 Eastern Avenue",
+            "#_of_Units": 367,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2026-03-20 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

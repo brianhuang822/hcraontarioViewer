@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46971",
+            "Account_Number": "B46971",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "2620617 Ontario Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "2620617 Ontario Inc.",
             "OPERATINGNAME": "Bereal Construction Consulting",
             "CITY": "Niagara Falls",
-            "HCRA_INITIALLICENSEDATE": "2021-01-26",
-            "LICENCE_STATUS": "Licensed with Conditions",
-            "HCRA_LICENSERENEWEDON": "2024-01-26 22:04:45.000 +0000",
-            "Expiry Date": "2025-01-27",
+            "HCRA_INITIALLICENSEDATE": "2021-01-26 00:00:00",
+            "LICENCE_STATUS": "Licensed",
+            "HCRA_LICENSERENEWEDON": "2026-05-14T12:30:52.000Z",
+            "Expiry_Date": "2027-01-27 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
-            "ADDRESS": "5790 Robinson Street",
+            "ADDRESS": "5981 Bentley Common",
             "TELEPHONE": "416-818-3151",
             "FAX": null,
             "WEBSITEURL": null,
             "EMAIL": "info@berealdevelop.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
+            "SUMM_FREEHOLD": 7,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_TOTAL": 7,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -100,24 +100,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Fallsview Townhomes",
-            "Project Status": null,
+            "Condo_Project_Name": "Fallsview Townhomes",
+            "Project_Status": "Pending",
             "Location": "NIAGARA FALLS",
             "Address": " 5820 Robinson St. ",
-            "# of Units": 34,
-            "# of Terminations": null,
+            "#_of_Units": 34,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": [
-        {
-            "HCRA_DESCRIPTION": "Michael Kellil\u00a0or\u00a0George\u00a0Bahdi\u00a0shall be an officer of 2620617 Ontario Inc.\u00a0\u00a0",
-            "HCRA_EFFECTIVEDATE": null
-        },
-        {
-            "HCRA_DESCRIPTION": "Gord\u00a0Pahlbod\u00a0shall not act as a director or officer of 2620617 Ontario Inc.\u00a0\u00a0",
-            "HCRA_EFFECTIVEDATE": null
-        }
-    ]
+    "builderConditions": [],
+    "builderNOPs": []
 }

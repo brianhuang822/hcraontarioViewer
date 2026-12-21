@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B45595",
+            "Account_Number": "B45595",
             "Umbrella": "FRAM Building Group",
-            "Umbrella ID": "1480",
-            "VB_NAME": "F.S. Collingwood Development Ltd.",
+            "Umbrella_ID": "1480",
+            "VB_Name": "F.S. Collingwood Development Ltd.",
             "OPERATINGNAME": null,
             "CITY": "Mississauga",
-            "HCRA_INITIALLICENSEDATE": "2016-09-09",
+            "HCRA_INITIALLICENSEDATE": "2016-09-09 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-21 19:04:53.000 +0000",
-            "Expiry Date": "2024-07-31",
+            "HCRA_LICENSERENEWEDON": "2026-09-25T11:36:46.000Z",
+            "Expiry_Date": "2027-07-31 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "141 Lakeshore Road East",
             "TELEPHONE": "416-747-9661",
-            "FAX": "416/747-9899",
+            "FAX": "416-747-9899",
             "WEBSITEURL": "http://framslokker.com",
             "EMAIL": "tserrafero@framgroup.com",
-            "ACCOUNTNUMBER": "B45595",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 80,
-            "SUMM_TOTAL": 80,
+            "SUMM_CONDO": 96,
+            "SUMM_TOTAL": 96,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -559,65 +559,76 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Shipyards (Harbourfront Collection)",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Shipyards (Harbourfront Collection)",
+            "Project_Status": "Completed",
             "Location": "COLLINGWOOD",
-            "Address": " 2-20 Huronic Lane And Pine St. ",
-            "# of Units": 13,
-            "# of Terminations": null,
+            "Address": "2-20 Huronic Lane And Pine St.",
+            "#_of_Units": 13,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-10-25"
+            "Last_Status_Update": "2021-10-25 00:00:00"
         },
         {
-            "Condo Project Name": "The Shipyards- Side Launch 2",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Shipyards- Side Launch 2",
+            "Project_Status": "Completed",
             "Location": "COLLINGWOOD",
-            "Address": "  Emerson Mews ",
-            "# of Units": 11,
-            "# of Terminations": null,
+            "Address": "Emerson Mews",
+            "#_of_Units": 11,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-01-11"
+            "Last_Status_Update": "2021-01-11 00:00:00"
         },
         {
-            "Condo Project Name": "The Shipyards- Phase 4 (E-South)",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Shipyards- Phase 4 (E-South)",
+            "Project_Status": "Completed",
             "Location": "COLLINGWOOD",
             "Address": " 2, 6 Shipyard Lane ",
-            "# of Units": 14,
-            "# of Terminations": null,
+            "#_of_Units": 14,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-03-27"
+            "Last_Status_Update": "2020-03-27 00:00:00"
         },
         {
-            "Condo Project Name": "The Shipyards- Phase 3(E-North)",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Shipyards- Phase 3(E-North)",
+            "Project_Status": "Completed",
             "Location": "COLLINGWOOD",
             "Address": "North Pine St./Side Launch Way",
-            "# of Units": 14,
-            "# of Terminations": null,
+            "#_of_Units": 14,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-09-26"
+            "Last_Status_Update": "2019-09-26 00:00:00"
         },
         {
-            "Condo Project Name": "The Shipyards - Mackinaw Village",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Shipyards - Mackinaw Village",
+            "Project_Status": "Completed",
             "Location": "COLLINGWOOD",
             "Address": "North Pine St., Side Launch Way",
-            "# of Units": 12,
-            "# of Terminations": null,
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-11-20"
+            "Last_Status_Update": "2018-11-20 00:00:00"
         },
         {
-            "Condo Project Name": "Shipyards - Mackinaw Village",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Shipyards - Mackinaw Village",
+            "Project_Status": "Completed",
             "Location": "COLLINGWOOD",
             "Address": "North Pine St., Side Launch Way",
-            "# of Units": 16,
-            "# of Terminations": null,
+            "#_of_Units": 16,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-02-15"
+            "Last_Status_Update": "2018-02-15 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Collingwood Quay",
+            "Project_Status": "In Progress",
+            "Location": "COLLINGWOOD",
+            "Address": "Block 6 Side Launch Way",
+            "#_of_Units": 100,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

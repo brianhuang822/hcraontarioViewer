@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B43466",
+            "Account_Number": "B43466",
             "Umbrella": "Lindvest",
-            "Umbrella ID": "12540791",
-            "VB_NAME": "Lindvest Properties (Cornell) Limited",
+            "Umbrella_ID": "12540791",
+            "VB_Name": "Lindvest Properties (Cornell) Limited",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2014-02-12",
+            "HCRA_INITIALLICENSEDATE": "2014-02-12 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-03-22 20:12:10.000 +0000",
-            "Expiry Date": "2024-02-13",
+            "HCRA_LICENSERENEWEDON": "2026-12-17T16:57:08.000Z",
+            "Expiry_Date": "2028-02-13 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "3625 Dufferin Street",
             "TELEPHONE": "416-635-7575",
             "FAX": "416-630-3095",
             "WEBSITEURL": "www.lindvest.com",
             "EMAIL": "ltomizza@lindvest.com",
-            "ACCOUNTNUMBER": "B43466",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": 3,
             "SUMM_CONDO": 442,
-            "SUMM_TOTAL": 442,
+            "SUMM_TOTAL": 445,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -425,25 +425,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Grand Cornell Brownstones",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Grand Cornell Brownstones",
+            "Project_Status": "Completed",
             "Location": "MARKHAM",
-            "Address": "  HWY 7 & Stoney Stanton Road ",
-            "# of Units": 192,
-            "# of Terminations": null,
+            "Address": "Westmeath Lane/Gable Hurst Way",
+            "#_of_Units": 192,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-02-06"
+            "Last_Status_Update": "2020-02-06 00:00:00"
         },
         {
-            "Condo Project Name": "Grand Cornell Brownstones",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Grand Cornell Brownstones",
+            "Project_Status": "Completed",
             "Location": "MARKHAM",
-            "Address": " 2 Dunsheath Way ",
-            "# of Units": 250,
-            "# of Terminations": null,
+            "Address": "2 Dunsheath Way",
+            "#_of_Units": 250,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-12-19"
+            "Last_Status_Update": "2018-12-19 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

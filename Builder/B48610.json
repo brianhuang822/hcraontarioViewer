@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48610",
+            "Account_Number": "B48610",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Kendel Homes Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Kendel Homes Inc.",
             "OPERATINGNAME": null,
             "CITY": "Sarnia",
-            "HCRA_INITIALLICENSEDATE": "2021-01-18",
+            "HCRA_INITIALLICENSEDATE": "2021-01-18 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-12-22 19:18:07.000 +0000",
-            "Expiry Date": "2025-01-19",
+            "HCRA_LICENSERENEWEDON": "2026-11-27T21:16:51.000Z",
+            "Expiry_Date": "2028-01-19 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1707 Blackwell Rd.",
             "TELEPHONE": "519-381-4055",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.kendelhomes.ca",
             "EMAIL": "ryan@kendelhomes.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 7,
-            "SUMM_TOTAL": 7,
+            "SUMM_FREEHOLD": 9,
+            "SUMM_CONDO": 25,
+            "SUMM_TOTAL": 34,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -86,15 +86,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Walnut Grove",
-            "Project Status": null,
+            "Condo_Project_Name": "Walnut Grove",
+            "Project_Status": "Pending",
             "Location": "CORUNNA",
-            "Address": " 435 Queen Street ",
-            "# of Units": 36,
-            "# of Terminations": null,
+            "Address": "435 Queen Street",
+            "#_of_Units": 36,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48966",
-            "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Zonix Kent Inc.",
+            "Account_Number": "B48966",
+            "Umbrella": "Zonix Group",
+            "Umbrella_ID": "500003319",
+            "VB_Name": "Zonix Kent Inc.",
             "OPERATINGNAME": null,
             "CITY": "Thornhill",
-            "HCRA_INITIALLICENSEDATE": "2021-01-25",
+            "HCRA_INITIALLICENSEDATE": "2021-01-25 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-12-05 15:40:15.000 +0000",
-            "Expiry Date": "2025-01-26",
+            "HCRA_LICENSERENEWEDON": "2025-12-03T19:26:47.000Z",
+            "Expiry_Date": "2027-01-26 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "44 Steeles Avenue East",
-            "TELEPHONE": "647-933-9022",
+            "TELEPHONE": null,
             "FAX": null,
             "WEBSITEURL": "www.zonix.ca",
             "EMAIL": "info@zonix.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_FREEHOLD": 6,
+            "SUMM_CONDO": 4,
+            "SUMM_TOTAL": 10,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -100,15 +100,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "King Hill Homes",
-            "Project Status": null,
+            "Condo_Project_Name": "King Hill Homes",
+            "Project_Status": "Pending",
             "Location": "RICHMOND HILL",
-            "Address": " 356 King Road ",
-            "# of Units": 4,
-            "# of Terminations": null,
+            "Address": "356 King Road",
+            "#_of_Units": 4,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

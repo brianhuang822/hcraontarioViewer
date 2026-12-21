@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44899",
+            "Account_Number": "B44899",
             "Umbrella": "Greenpark Homes",
-            "Umbrella ID": "1489",
-            "VB_NAME": "Dulcina Investments Inc.",
+            "Umbrella_ID": "1489",
+            "VB_Name": "Dulcina Investments Inc.",
             "OPERATINGNAME": null,
             "CITY": "Concord",
-            "HCRA_INITIALLICENSEDATE": "2021-05-03",
+            "HCRA_INITIALLICENSEDATE": "2021-05-03 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-12 14:32:28.000 +0000",
-            "Expiry Date": "2024-05-04",
+            "HCRA_LICENSERENEWEDON": "2026-03-13T19:40:46.000Z",
+            "Expiry_Date": "2027-05-04 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "8700 Dufferin Street",
             "TELEPHONE": "416-661-5989",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.greenparkhomes.com",
             "EMAIL": "saversa@greenpark.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 318,
+            "SUMM_TOTAL": 318,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -3781,15 +3781,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The 5th at Charisma",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The 5th at Charisma",
+            "Project_Status": "Completed",
             "Location": "VAUGHAN",
-            "Address": " 27 Korda Gate ",
-            "# of Units": 342,
-            "# of Terminations": null,
+            "Address": "27 Korda Gate",
+            "#_of_Units": 342,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2026-04-15 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

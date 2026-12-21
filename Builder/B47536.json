@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47536",
+            "Account_Number": "B47536",
             "Umbrella": "Freed Developments",
-            "Umbrella ID": "11769855",
-            "VB_NAME": "ANX 1 GP INC.",
+            "Umbrella_ID": "11769855",
+            "VB_Name": "ANX 1 GP INC.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2019-11-07",
+            "HCRA_INITIALLICENSEDATE": "2019-11-07 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-14 16:47:06.000 +0000",
-            "Expiry Date": "2024-11-08",
+            "HCRA_LICENSERENEWEDON": "2026-11-27T21:36:39.000Z",
+            "Expiry_Date": "2027-11-08 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "552 Wellington Street West",
             "TELEPHONE": "416-781-5699",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.freeddevelopments.com",
             "EMAIL": "teena@freeddevelopments.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 1,
-            "SUMM_TOTAL": 1,
+            "SUMM_CONDO": 92,
+            "SUMM_TOTAL": 92,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -377,15 +377,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "AnX",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "AnX",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 316-332 Dupont St. ",
-            "# of Units": 118,
-            "# of Terminations": null,
+            "Address": "322 Dupont St.",
+            "#_of_Units": 115,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2026-08-21 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

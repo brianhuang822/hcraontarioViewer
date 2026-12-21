@@ -1,30 +1,30 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44731",
+            "Account_Number": "B44731",
             "Umbrella": "The Regional Group",
-            "Umbrella ID": "12265680",
-            "VB_NAME": "Greystone Village Inc.",
+            "Umbrella_ID": "12265680",
+            "VB_Name": "Greystone Village Inc.",
             "OPERATINGNAME": null,
             "CITY": "Ottawa",
-            "HCRA_INITIALLICENSEDATE": "2015-09-23",
+            "HCRA_INITIALLICENSEDATE": "2015-09-23 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-08-29 19:28:46.000 +0000",
-            "Expiry Date": "2024-09-24",
+            "HCRA_LICENSERENEWEDON": "2026-08-13T18:53:33.000Z",
+            "Expiry_Date": "2027-09-24 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1737 Woodward Drive",
             "TELEPHONE": "613-230-2100",
             "FAX": "613-230-2100",
             "WEBSITEURL": "www.greystonevillage.ca",
-            "EMAIL": "kpicard@regionalgroup.com",
+            "EMAIL": "eshepheard@eqhomes.ca",
             "ACCOUNTNUMBER": "B44731",
-            "Total Outstanding Amount": 9414.48,
-            "TAB": 9414.48,
+            "Total_Outstanding_Amount": 1130,
+            "TAB": 1130,
             "BREACH": 0,
             "SUMM_FREEHOLD": 135,
-            "SUMM_CONDO": 197,
-            "SUMM_TOTAL": 332,
-            "SUMM_CC": 2,
+            "SUMM_CONDO": 256,
+            "SUMM_TOTAL": 391,
+            "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -323,45 +323,56 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The River Terraces II",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Spencer",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
-            "Address": " 570 De Mazenod Ave. ",
-            "# of Units": 97,
-            "# of Terminations": null,
+            "Address": "360 Deschatelets Ave.",
+            "#_of_Units": 85,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-06-25"
+            "Last_Status_Update": "2025-02-19 00:00:00"
         },
         {
-            "Condo Project Name": "River Terraces Tower One",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The River Terraces II",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
-            "Address": " 530 De Mazenod Ave. ",
-            "# of Units": 102,
-            "# of Terminations": null,
+            "Address": "570 De Mazenod Ave.",
+            "#_of_Units": 97,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-05-06"
+            "Last_Status_Update": "2021-06-25 00:00:00"
         },
         {
-            "Condo Project Name": "The Grove At Greystone",
-            "Project Status": "Cancelled",
+            "Condo_Project_Name": "River Terraces Tower One",
+            "Project_Status": "Completed",
+            "Location": "OTTAWA",
+            "Address": "530 De Mazenod Ave.",
+            "#_of_Units": 102,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2020-05-06 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "The Grove At Greystone",
+            "Project_Status": "Cancelled",
             "Location": "OTTAWA",
             "Address": "375 Avenue Deschatelets",
-            "# of Units": 18,
-            "# of Terminations": 2,
+            "#_of_Units": 18,
+            "#_of_Terminations": 2,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-02-25"
+            "Last_Status_Update": "2019-02-25 00:00:00"
         },
         {
-            "Condo Project Name": "The Spencer",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Forecourt Towns",
+            "Project_Status": "In Progress",
             "Location": "OTTAWA",
-            "Address": " 360 Deschatelets Ave. ",
-            "# of Units": 85,
-            "# of Terminations": null,
+            "Address": "295 & 355 Deschateletes Avenue",
+            "#_of_Units": 30,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

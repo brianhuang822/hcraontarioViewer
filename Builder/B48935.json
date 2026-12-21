@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48935",
+            "Account_Number": "B48935",
             "Umbrella": "Plazacorp Investments",
-            "Umbrella ID": "10076",
-            "VB_NAME": "5858 Yonge Residences Corp.",
+            "Umbrella_ID": "10076",
+            "VB_Name": "5858 Yonge Residences Corp.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2021-01-18",
+            "HCRA_INITIALLICENSEDATE": "2021-01-18 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-19 20:30:23.000 +0000",
-            "Expiry Date": "2024-01-19",
-            "RENL_IN_PROCESS_FLAG": "Y",
+            "HCRA_LICENSERENEWEDON": "2026-01-30T04:05:42.000Z",
+            "Expiry_Date": "2027-01-19 00:00:00",
+            "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "10 Wanless Avenue",
             "TELEPHONE": "416-481-2222",
             "FAX": "416-481-8000",
             "WEBSITEURL": "www.pureplaza.com",
             "EMAIL": "info@plazacorp.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 366,
+            "SUMM_TOTAL": 366,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -451,15 +451,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "5858 Yonge Street",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "5858 Yonge Street",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 5858 Yonge Street ",
-            "# of Units": 407,
-            "# of Terminations": null,
+            "Address": "5858 Yonge Street",
+            "#_of_Units": 407,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2026-07-14 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

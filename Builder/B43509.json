@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B43509",
+            "Account_Number": "B43509",
             "Umbrella": "Saberwood Homes",
-            "Umbrella ID": "11686",
-            "VB_NAME": "2077060 Ontario Inc.",
+            "Umbrella_ID": "11686",
+            "VB_Name": "2077060 Ontario Inc.",
             "OPERATINGNAME": null,
             "CITY": "Vaughan",
-            "HCRA_INITIALLICENSEDATE": "2014-02-12",
+            "HCRA_INITIALLICENSEDATE": "2014-02-12 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-12-22 17:41:45.000 +0000",
-            "Expiry Date": "2025-02-13",
+            "HCRA_LICENSERENEWEDON": "2026-03-31T20:11:50.000Z",
+            "Expiry_Date": "2027-02-13 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "40 Snidercroft Road",
             "TELEPHONE": "905-761-8690",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.saberwoodhomes.com",
             "EMAIL": "saberwood@bellnet.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 333,
-            "SUMM_CONDO": 7,
-            "SUMM_TOTAL": 340,
+            "SUMM_FREEHOLD": 254,
+            "SUMM_CONDO": 72,
+            "SUMM_TOTAL": 326,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -127,25 +127,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Heartlake Village",
-            "Project Status": null,
-            "Location": "BRAMPTON",
-            "Address": "10234 Heart Lake Rd.",
-            "# of Units": 350,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "On the Mark Markham",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "On the Mark Markham",
+            "Project_Status": "In Progress",
             "Location": "MARKHAM",
             "Address": " 0 Markland Street ",
-            "# of Units": 32,
-            "# of Terminations": null,
+            "#_of_Units": 32,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Heartlake Village",
+            "Project_Status": "Pending",
+            "Location": "BRAMPTON",
+            "Address": "10234 Heart Lake Rd.",
+            "#_of_Units": 350,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

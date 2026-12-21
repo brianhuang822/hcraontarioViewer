@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46225",
+            "Account_Number": "B46225",
             "Umbrella": "MacPherson Builders",
-            "Umbrella ID": "9852",
-            "VB_NAME": "MacPherson Builders (Stayner) Limited",
+            "Umbrella_ID": "9852",
+            "VB_Name": "MacPherson Builders (Stayner) Limited",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2017-05-16",
+            "HCRA_INITIALLICENSEDATE": "2017-05-16 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-04 23:41:03.000 +0000",
-            "Expiry Date": "2024-05-17",
+            "HCRA_LICENSERENEWEDON": "2026-07-28T19:10:22.000Z",
+            "Expiry_Date": "2027-05-17 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "5525 Eglinton Avenue West",
             "TELEPHONE": "905-882-8000",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.macphersonbuilders.com",
             "EMAIL": "jackie@macphersonbuilders.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 68,
+            "SUMM_FREEHOLD": 187,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 68,
+            "SUMM_TOTAL": 187,
             "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 34145.88,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 34145.88
         }
     ],
     "builderPDOs": [
@@ -174,5 +174,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

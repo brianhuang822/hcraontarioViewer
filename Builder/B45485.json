@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B45485",
+            "Account_Number": "B45485",
             "Umbrella": "TrinityStar Developments",
-            "Umbrella ID": "500001971",
-            "VB_NAME": "TrinityStar Developments Inc.",
+            "Umbrella_ID": "500001971",
+            "VB_Name": "TrinityStar Developments Inc.",
             "OPERATINGNAME": null,
             "CITY": "Etobicoke",
-            "HCRA_INITIALLICENSEDATE": "2022-01-19",
+            "HCRA_INITIALLICENSEDATE": "2022-01-19 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-11-23 21:14:47.000 +0000",
-            "Expiry Date": "2025-01-20",
+            "HCRA_LICENSERENEWEDON": "2024-11-22T20:13:12.000Z",
+            "Expiry_Date": "2026-01-20 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "155 Rexdale Boulevard",
             "TELEPHONE": "647-654-2027",
             "FAX": null,
             "WEBSITEURL": "www.trinitystar.ca",
             "EMAIL": "dunstan.peter@trinitytechinc.ca",
-            "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
-            "TAB": null,
-            "BREACH": null,
+            "ACCOUNTNUMBER": "B45485",
+            "Total_Outstanding_Amount": 0,
+            "TAB": 0,
+            "BREACH": 0,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 0,
             "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_CC": 1,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 100000,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 100000
         }
     ],
     "builderPDOs": [
@@ -83,5 +83,27 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": [],
+    "builderInsolvency": [
+        {
+            "ACCOUNT": "TrinityStar Developments Inc.",
+            "LICENSE_NUMBER": "B45485",
+            "LICENSE_STATUS": "Licensed",
+            "OBD_BANNER_POSTED": "Yes",
+            "DOCUMENT_NAME": "Receivership Order",
+            "DOC_SHAREPOINT_URL": "https://hcraontario.sharepoint.com/:b:/s/CRMProdPublic/Eey1M_lK3rRHg__wOLS1jU0BVlb_PhVtLS8ZInxuYvQNuw",
+            "CRM_FLAG_ADDED": "Yes",
+            "RELATED_ENTITIES": "No",
+            "INSOLVENCY_PROCEEDING_TYPE": "Receivership",
+            "INSOLVENCY_FIRM": "TDB Restructuring Limited",
+            "PROJECT_NAMES": null,
+            "INSPECTION_OPENED": "Yes",
+            "DECISION_DATE": "2025-10-10",
+            "DATE_HCRA_INFORMED": "2025-10-16",
+            "INSOLVENCY_POSTED_DATE": null,
+            "INSOLVENCY_DISSOLVED_DATE": null,
+            "OBD_INTEGRATION_FIELD": "{\"Account\":\"TrinityStar Developments Inc.\",\"licenceNumber\":\"B45485\",\"obdBannerPosted\":\"Yes\",\"DocumentName\":\"Receivership Order\",\"documentSharepointUrl\":\"https://hcraontario.sharepoint.com/:b:/s/CRMProdPublic/Eey1M_lK3rRHg__wOLS1jU0BVlb_PhVtLS8ZInxuYvQNuw\"}"
+        }
+    ]
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48430",
+            "Account_Number": "B48430",
             "Umbrella": "Harhay Construction Management",
-            "Umbrella ID": "11913566",
-            "VB_NAME": "4127 Dundas West Limited ",
+            "Umbrella_ID": "11913566",
+            "VB_Name": "4127 Dundas West Limited ",
             "OPERATINGNAME": "Kingsway Crescent ",
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2020-09-14",
+            "HCRA_INITIALLICENSEDATE": "2020-09-14 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-08-10 21:45:16.000 +0000",
-            "Expiry Date": "2024-09-15",
+            "HCRA_LICENSERENEWEDON": "2026-08-14T18:10:15.000Z",
+            "Expiry_Date": "2027-09-15 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "540 Richmond Street West",
             "TELEPHONE": "416-626-7141",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "kingswaycrescent.ca",
             "EMAIL": "charhay@harhay.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 56,
-            "SUMM_TOTAL": 56,
+            "SUMM_CONDO": 74,
+            "SUMM_TOTAL": 74,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -218,15 +218,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Kingsway Crescent",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Kingsway Crescent",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 4125-4133 Dundas St. W. ",
-            "# of Units": 102,
-            "# of Terminations": null,
+            "Address": "160 Kingsway Crescent",
+            "#_of_Units": 102,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2024-05-17 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

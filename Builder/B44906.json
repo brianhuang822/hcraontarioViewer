@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44906",
+            "Account_Number": "B44906",
             "Umbrella": "The Kaitlin Group",
-            "Umbrella ID": "12267407",
-            "VB_NAME": "Bowmanville Lakebreeze Towns Ltd.",
+            "Umbrella_ID": "12267407",
+            "VB_Name": "Bowmanville Lakebreeze Towns Ltd.",
             "OPERATINGNAME": null,
             "CITY": "North York",
-            "HCRA_INITIALLICENSEDATE": "2015-10-26",
+            "HCRA_INITIALLICENSEDATE": "2015-10-26 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-10-11 13:29:54.000 +0000",
-            "Expiry Date": "2024-10-27",
+            "HCRA_LICENSERENEWEDON": "2026-12-18T15:13:32.000Z",
+            "Expiry_Date": "2027-10-27 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "220 Duncan Mill Road",
             "TELEPHONE": "905-642-7050",
             "FAX": "905-642-8820",
             "WEBSITEURL": "www.kaitlincorp.com",
             "EMAIL": "info@kaitlincorp.com",
-            "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
-            "TAB": null,
-            "BREACH": null,
-            "SUMM_FREEHOLD": 83,
-            "SUMM_CONDO": 79,
-            "SUMM_TOTAL": 162,
+            "ACCOUNTNUMBER": "B44906",
+            "Total_Outstanding_Amount": 0,
+            "TAB": 0,
+            "BREACH": 0,
+            "SUMM_FREEHOLD": 97,
+            "SUMM_CONDO": 80,
+            "SUMM_TOTAL": 177,
             "SUMM_CC": 6,
-            "SUMM_MINOR": 2,
-            "SUMM_MINOR_AMT": 57974.53,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 61474.53,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 57974.53
+            "SUMM_TOTAL_CLAIMS": 61474.53
         }
     ],
     "builderPDOs": [
@@ -355,35 +355,46 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Lakebreeze",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Lakebreeze",
+            "Project_Status": "Completed",
             "Location": "CLARINGTON",
-            "Address": " 79-110 Caspian Square, ",
-            "# of Units": 32,
-            "# of Terminations": null,
+            "Address": "Port Darlington Rd / Caspian Sq",
+            "#_of_Units": 10,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2023-06-06 00:00:00"
         },
         {
-            "Condo Project Name": "Lakebreeze",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Lakebreeze",
+            "Project_Status": "Completed",
             "Location": "CLARINGTON",
-            "Address": " 605-653 Port Darlington Road ",
-            "# of Units": 16,
-            "# of Terminations": null,
+            "Address": "639 - 653 Port Darlington Road",
+            "#_of_Units": 49,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2023-01-27 00:00:00"
         },
         {
-            "Condo Project Name": "Lakebreeze",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Lakebreeze",
+            "Project_Status": "Completed",
             "Location": "CLARINGTON",
-            "Address": "   ",
-            "# of Units": 32,
-            "# of Terminations": null,
+            "Address": "621 - 691 Port Darlington Road",
+            "#_of_Units": 8,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2021-09-15 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Lakebreeze",
+            "Project_Status": "Completed",
+            "Location": "CLARINGTON",
+            "Address": "1-26 Depew Lane",
+            "#_of_Units": 13,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2021-04-13 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

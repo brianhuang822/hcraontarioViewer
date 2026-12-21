@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46920",
+            "Account_Number": "B46920",
             "Umbrella": "Caivan Communities",
-            "Umbrella ID": "12548395",
-            "VB_NAME": "Caivan (Orleans Village) Limited",
+            "Umbrella_ID": "12548395",
+            "VB_Name": "Caivan (Orleans Village) Limited",
             "OPERATINGNAME": null,
             "CITY": "Nepean",
-            "HCRA_INITIALLICENSEDATE": "2018-08-24",
+            "HCRA_INITIALLICENSEDATE": "2018-08-24 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-07-19 12:26:16.000 +0000",
-            "Expiry Date": "2024-08-25",
+            "HCRA_LICENSERENEWEDON": "2026-07-13T20:57:21.000Z",
+            "Expiry_Date": "2027-08-25 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "3713 Borrisokane Road",
             "TELEPHONE": "613-518-1864",
             "FAX": null,
             "WEBSITEURL": "www.caivan.com",
             "EMAIL": "brian.creech@caivan.com",
-            "ACCOUNTNUMBER": "B46920",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 447,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 447,
+            "SUMM_CONDO": 122,
+            "SUMM_TOTAL": 569,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -240,6 +240,48 @@
             "MEMBERLICENCESTATUS": "Licensed"
         }
     ],
-    "builderCondoProjects": [],
-    "builderConditions": []
+    "builderCondoProjects": [
+        {
+            "Condo_Project_Name": "Orleans Village",
+            "Project_Status": "Pending",
+            "Location": "OTTAWA",
+            "Address": "245 LaMarche",
+            "#_of_Units": 88,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Orleans Village",
+            "Project_Status": "In Progress",
+            "Location": "OTTAWA",
+            "Address": "Innes Road and Lamarche Avenue",
+            "#_of_Units": 280,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Orleans Village",
+            "Project_Status": "In Progress",
+            "Location": "OTTAWA",
+            "Address": "Cerceau Private",
+            "#_of_Units": 60,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Orleans Village",
+            "Project_Status": "Pending",
+            "Location": "OTTAWA",
+            "Address": "245 LaMarche",
+            "#_of_Units": 48,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        }
+    ],
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47219",
+            "Account_Number": "B47219",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "2283500 Ontario Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "2283500 Ontario Inc.",
             "OPERATINGNAME": null,
             "CITY": "London",
-            "HCRA_INITIALLICENSEDATE": "2018-09-06",
+            "HCRA_INITIALLICENSEDATE": "2018-09-06 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-07-25 20:36:03.000 +0000",
-            "Expiry Date": "2024-09-07",
+            "HCRA_LICENSERENEWEDON": "2026-07-22T20:22:48.000Z",
+            "Expiry_Date": "2027-09-07 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "486 Oxford Street East",
             "TELEPHONE": "519-851-4914",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "http://www.urbansignature.ca",
             "EMAIL": "office@urbansignature.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 40,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 40,
+            "SUMM_FREEHOLD": 53,
+            "SUMM_CONDO": 8,
+            "SUMM_TOTAL": 61,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -70,6 +70,18 @@
             "MEMBERLICENCESTATUS": null
         }
     ],
-    "builderCondoProjects": [],
-    "builderConditions": []
+    "builderCondoProjects": [
+        {
+            "Condo_Project_Name": "Acadia Towns",
+            "Project_Status": "Pending",
+            "Location": "LONDON",
+            "Address": "235 Kennington Way",
+            "#_of_Units": 41,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        }
+    ],
+    "builderConditions": [],
+    "builderNOPs": []
 }

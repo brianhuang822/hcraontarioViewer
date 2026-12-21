@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48442",
+            "Account_Number": "B48442",
             "Umbrella": "Centennial Construction",
-            "Umbrella ID": "12543394",
-            "VB_NAME": "Centennial Homes (Niagara) Inc.",
+            "Umbrella_ID": "12543394",
+            "VB_Name": "Centennial Homes (Niagara) Inc.",
             "OPERATINGNAME": null,
             "CITY": "Niagara On The Lake",
-            "HCRA_INITIALLICENSEDATE": "2020-07-13",
+            "HCRA_INITIALLICENSEDATE": "2020-07-13 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-15 21:47:30.000 +0000",
-            "Expiry Date": "2024-07-14",
+            "HCRA_LICENSERENEWEDON": "2026-08-28T22:19:16.000Z",
+            "Expiry_Date": "2027-07-14 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "353 Townline Road",
             "TELEPHONE": "905-708-0123",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.centennialhomesniagara.com",
             "EMAIL": "ddilalla@centennialconstruction.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 200,
-            "SUMM_CONDO": 45,
-            "SUMM_TOTAL": 245,
+            "SUMM_FREEHOLD": 308,
+            "SUMM_CONDO": 211,
+            "SUMM_TOTAL": 519,
             "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -110,35 +110,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Education Village",
-            "Project Status": null,
+            "Condo_Project_Name": "Dorchester Townhomes",
+            "Project_Status": "In Progress",
+            "Location": "NIAGARA FALLS",
+            "Address": "5646 Dorchester Road",
+            "#_of_Units": 67,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Education Village",
+            "Project_Status": "Pending",
             "Location": "WELLAND",
             "Address": " 160&168 Quaker Rd ",
-            "# of Units": 62,
-            "# of Terminations": null,
+            "#_of_Units": 62,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Riverfront Community",
-            "Project Status": null,
-            "Location": "NIAGARA FALLS",
-            "Address": "   ",
-            "# of Units": 214,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Dorchester Townhomes",
-            "Project Status": null,
-            "Location": "NIAGARA FALLS",
-            "Address": " 5646 Dorchester Road ",
-            "# of Units": 67,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

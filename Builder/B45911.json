@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B45911",
+            "Account_Number": "B45911",
             "Umbrella": "M City Condominiums",
-            "Umbrella ID": "12546366",
-            "VB_NAME": "Rogers M City I Development Limited",
+            "Umbrella_ID": "12546366",
+            "VB_Name": "Rogers M City I Development Limited",
             "OPERATINGNAME": "Rogers M City I Development Limited",
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2017-03-21",
+            "HCRA_INITIALLICENSEDATE": "2017-03-21 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2024-01-09 21:17:12.000 +0000",
-            "Expiry Date": "2024-03-22",
+            "HCRA_LICENSERENEWEDON": "2026-05-19T15:47:55.000Z",
+            "Expiry_Date": "2027-03-22 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "333 Bloor Street East",
             "TELEPHONE": "416-935-2666",
@@ -18,13 +18,13 @@
             "WEBSITEURL": " ",
             "EMAIL": "john.anderton@rci.rogers.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 769,
-            "SUMM_TOTAL": 769,
-            "SUMM_CC": 0,
+            "SUMM_CONDO": 776,
+            "SUMM_TOTAL": 776,
+            "SUMM_CC": 2,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -160,15 +160,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "M City",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "M City",
+            "Project_Status": "Completed",
             "Location": "MISSISSAUGA",
-            "Address": " 3980 Confederation Pky. ",
-            "# of Units": 781,
-            "# of Terminations": null,
+            "Address": "3900 Confederation Pky.",
+            "#_of_Units": 781,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2024-06-17 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

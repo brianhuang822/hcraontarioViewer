@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47916",
+            "Account_Number": "B47916",
             "Umbrella": "Minto",
-            "Umbrella ID": "10382",
-            "VB_NAME": "Minto (89 Church) GP Inc.",
+            "Umbrella_ID": "10382",
+            "VB_Name": "Minto (89 Church) GP Inc.",
             "OPERATINGNAME": null,
             "CITY": "Ottawa",
-            "HCRA_INITIALLICENSEDATE": "2019-10-27",
+            "HCRA_INITIALLICENSEDATE": "2019-10-27 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-15 13:52:15.000 +0000",
-            "Expiry Date": "2024-05-26",
+            "HCRA_LICENSERENEWEDON": "2026-07-22T18:22:34.000Z",
+            "Expiry_Date": "2027-05-26 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "180 Kent Street",
             "TELEPHONE": "416-977-0777",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "sales@minto.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 418,
+            "SUMM_TOTAL": 418,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -689,15 +689,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Saint",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Saint",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 89,97&99 CHURCH STREET ",
-            "# of Units": 418,
-            "# of Terminations": null,
+            "Address": "89 Church St",
+            "#_of_Units": 418,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2025-07-03 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

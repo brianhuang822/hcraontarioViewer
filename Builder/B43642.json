@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B43642",
+            "Account_Number": "B43642",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "1683021 Ontario Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "1683021 Ontario Inc.",
             "OPERATINGNAME": null,
             "CITY": "St. Catharines",
-            "HCRA_INITIALLICENSEDATE": "2014-05-16",
+            "HCRA_INITIALLICENSEDATE": "2014-05-16 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-07-24 16:33:08.000 +0000",
-            "Expiry Date": "2024-07-17",
+            "HCRA_LICENSERENEWEDON": "2026-05-20T12:20:29.000Z",
+            "Expiry_Date": "2027-07-17 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "16 Countryside Drive",
             "TELEPHONE": "905-684-0487",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "dom@sirignanocontracting.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 6,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 6,
+            "SUMM_FREEHOLD": 3,
+            "SUMM_CONDO": 6,
+            "SUMM_TOTAL": 9,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -93,15 +93,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Vineyard Square",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Vineyard Square",
+            "Project_Status": "Completed",
             "Location": "ST. DAVIDS",
-            "Address": " 1397 YORK RD AND 242 & 246 FOUR MILE CREEK RD ",
-            "# of Units": 11,
-            "# of Terminations": null,
+            "Address": "1397 YORK RD AND 242 & 246 FOUR MILE CREEK RD",
+            "#_of_Units": 6,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2023-11-29 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

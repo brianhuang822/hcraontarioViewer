@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46914",
+            "Account_Number": "B46914",
             "Umbrella": "Concord CityPlace",
-            "Umbrella ID": "12143241",
-            "VB_NAME": "Concord Widmer Ltd.",
+            "Umbrella_ID": "12143241",
+            "VB_Name": "Concord Widmer Ltd.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2018-04-26",
+            "HCRA_INITIALLICENSEDATE": "2018-04-26 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-26 20:04:30.000 +0000",
-            "Expiry Date": "2024-04-27",
+            "HCRA_LICENSERENEWEDON": "2026-04-10T18:37:45.000Z",
+            "Expiry_Date": "2027-04-27 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "82 Queens Wharf Road",
             "TELEPHONE": "416-813-0333",
@@ -18,12 +18,12 @@
             "WEBSITEURL": null,
             "EMAIL": "therese.tran@concordadex.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 218,
-            "SUMM_TOTAL": 218,
+            "SUMM_CONDO": 426,
+            "SUMM_TOTAL": 426,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -194,15 +194,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Widmer",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Widmer",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 38 Widmer Street ",
-            "# of Units": 426,
-            "# of Terminations": null,
+            "Address": "38 Widmer Street",
+            "#_of_Units": 426,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2024-02-16 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

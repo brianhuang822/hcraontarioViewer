@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B45849",
+            "Account_Number": "B45849",
             "Umbrella": "Dunpar Homes",
-            "Umbrella ID": "11631315",
-            "VB_NAME": "1241461 Ontario Inc.",
+            "Umbrella_ID": "11631315",
+            "VB_Name": "1241461 Ontario Inc.",
             "OPERATINGNAME": "Lake Shore Village",
             "CITY": "Etobicoke",
-            "HCRA_INITIALLICENSEDATE": "2016-11-24",
+            "HCRA_INITIALLICENSEDATE": "2016-11-24 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-10-03 15:25:15.000 +0000",
-            "Expiry Date": "2024-11-25",
+            "HCRA_LICENSERENEWEDON": "2026-09-28T23:52:14.000Z",
+            "Expiry_Date": "2027-11-25 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "105 Six Point Road",
             "TELEPHONE": "416-236-9800",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.dunparhomes.com",
             "EMAIL": "service@dunpar.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 71,
@@ -197,15 +197,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Lake Shore Village",
-            "Project Status": null,
+            "Condo_Project_Name": "Lake Shore Village",
+            "Project_Status": "Pending",
             "Location": "TORONTO",
             "Address": "68 Daisy Ave.",
-            "# of Units": 73,
-            "# of Terminations": null,
+            "#_of_Units": 73,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

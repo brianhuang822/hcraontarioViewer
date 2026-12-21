@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47640",
+            "Account_Number": "B47640",
             "Umbrella": "Marlin Spring",
-            "Umbrella ID": "12545250",
-            "VB_NAME": "Harmony Taylor Developments Limited",
+            "Umbrella_ID": "12545250",
+            "VB_Name": "Harmony Taylor Developments Limited",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2019-07-04",
+            "HCRA_INITIALLICENSEDATE": "2019-07-04 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-08 16:16:32.000 +0000",
-            "Expiry Date": "2024-07-05",
+            "HCRA_LICENSERENEWEDON": "2026-05-28T12:15:53.000Z",
+            "Expiry_Date": "2027-07-05 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
-            "ADDRESS": "2 St. Clair Avenue West",
+            "ADDRESS": "2300 Yonge Street",
             "TELEPHONE": "416-619-3550",
             "FAX": null,
-            "WEBSITEURL": "marlinspring.com",
-            "EMAIL": "ngriffiths@marlinspring.com",
-            "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
-            "TAB": null,
-            "BREACH": null,
-            "SUMM_FREEHOLD": 209,
+            "WEBSITEURL": "https://www.marlinspring.com",
+            "EMAIL": "cgoncalves@marlinspring.com",
+            "ACCOUNTNUMBER": "B47640",
+            "Total_Outstanding_Amount": 0,
+            "TAB": 0,
+            "BREACH": 0,
+            "SUMM_FREEHOLD": 212,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 209,
+            "SUMM_TOTAL": 212,
             "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 2636.91,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 2636.91
         }
     ],
     "builderPDOs": [
@@ -330,15 +330,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Symphony Towns",
-            "Project Status": null,
+            "Condo_Project_Name": "Symphony Towns",
+            "Project_Status": "Pending",
             "Location": "OSHAWA",
             "Address": " 250 Harmony Road South ",
-            "# of Units": 212,
-            "# of Terminations": null,
+            "#_of_Units": 212,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

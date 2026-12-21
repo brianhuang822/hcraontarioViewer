@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48264",
+            "Account_Number": "B48264",
             "Umbrella": "Chestnut Hill Developments",
-            "Umbrella ID": "9627",
-            "VB_NAME": "Masseto Homes Inc.",
+            "Umbrella_ID": "9627",
+            "VB_Name": "Masseto Homes Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2020-11-02",
+            "HCRA_INITIALLICENSEDATE": "2020-11-02 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-27 16:40:57.000 +0000",
-            "Expiry Date": "2024-11-03",
+            "HCRA_LICENSERENEWEDON": "2026-12-11T03:57:13.000Z",
+            "Expiry_Date": "2027-11-03 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "150 Ferrand Drive",
             "TELEPHONE": "416-499-9995",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.chestnuthilldevelopments.com",
             "EMAIL": "mark.gossin@chestnuthillhomes.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 183,
+            "SUMM_TOTAL": 183,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -489,15 +489,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Dylan",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Dylan",
+            "Project_Status": "Completed",
             "Location": "NORTH YORK",
-            "Address": " 831, 833 & 837 Glencairn Ave & 278 - 282 Hillmount Ave ",
-            "# of Units": 218,
-            "# of Terminations": null,
+            "Address": "556 Marlee Ave",
+            "#_of_Units": 185,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2025-02-03 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

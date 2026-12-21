@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48860",
+            "Account_Number": "B48860",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Cardinal Homes Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Cardinal Homes Inc.",
             "OPERATINGNAME": null,
             "CITY": "London",
-            "HCRA_INITIALLICENSEDATE": "2021-01-11",
+            "HCRA_INITIALLICENSEDATE": "2021-01-11 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-11-17 19:43:21.000 +0000",
-            "Expiry Date": "2025-01-12",
+            "HCRA_LICENSERENEWEDON": "2026-11-13T14:49:06.000Z",
+            "Expiry_Date": "2028-01-12 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "7218 Silver Creek Circle",
             "TELEPHONE": "519-701-1511",
@@ -18,12 +18,12 @@
             "WEBSITEURL": null,
             "EMAIL": "mmoe77_1@hotmail.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 4,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 4,
+            "SUMM_CONDO": 5,
+            "SUMM_TOTAL": 9,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -91,6 +91,18 @@
             "MEMBERLICENCESTATUS": null
         }
     ],
-    "builderCondoProjects": [],
-    "builderConditions": []
+    "builderCondoProjects": [
+        {
+            "Condo_Project_Name": "Lambeth Heights",
+            "Project_Status": "Completed",
+            "Location": "LONDON",
+            "Address": "2500 Main Street",
+            "#_of_Units": 16,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2026-04-10 00:00:00"
+        }
+    ],
+    "builderConditions": [],
+    "builderNOPs": []
 }

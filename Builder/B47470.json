@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47470",
+            "Account_Number": "B47470",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "10091251 Canada Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "10091251 Canada Inc.",
             "OPERATINGNAME": null,
             "CITY": "North York",
-            "HCRA_INITIALLICENSEDATE": "2019-04-30",
+            "HCRA_INITIALLICENSEDATE": "2019-04-30 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-27 14:34:59.000 +0000",
-            "Expiry Date": "2024-05-01",
+            "HCRA_LICENSERENEWEDON": "2026-03-30T20:35:26.000Z",
+            "Expiry_Date": "2027-05-01 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "250 Consumers Road",
             "TELEPHONE": "416-219-6069",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "harry@groupehmv.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 5,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 5,
+            "SUMM_CONDO": 8,
+            "SUMM_TOTAL": 13,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -72,15 +72,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "319 Mortimer Avenue",
-            "Project Status": null,
+            "Condo_Project_Name": "319 Mortimer Avenue",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 319 Mortimer Avenue ",
-            "# of Units": 4,
-            "# of Terminations": null,
+            "Address": "319 Mortimer Avenue",
+            "#_of_Units": 4,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2024-05-03 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "68 Westholme",
+            "Project_Status": "In Progress",
+            "Location": "TORONTO",
+            "Address": "68 Westholme Ave",
+            "#_of_Units": 4,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

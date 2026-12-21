@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46239",
+            "Account_Number": "B46239",
             "Umbrella": "The Kaitlin Group",
-            "Umbrella ID": "12267407",
-            "VB_NAME": "Fifty Five Clarington Ltd.",
+            "Umbrella_ID": "12267407",
+            "VB_Name": "Fifty Five Clarington Ltd.",
             "OPERATINGNAME": null,
             "CITY": "North York",
-            "HCRA_INITIALLICENSEDATE": "2017-08-14",
+            "HCRA_INITIALLICENSEDATE": "2017-08-14 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-18 13:50:21.000 +0000",
-            "Expiry Date": "2026-08-15",
+            "HCRA_LICENSERENEWEDON": "2026-10-13T19:26:38.000Z",
+            "Expiry_Date": "2027-08-15 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "220 Duncan Mill Road",
             "TELEPHONE": "905-642-7050",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.kaitlincorp.com",
             "EMAIL": "info@kaitlincorp.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 342,
+            "SUMM_TOTAL": 342,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -355,35 +355,36 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Modo Condos-51 Clarington Blvd",
-            "Project Status": "Cancelled",
+            "Condo_Project_Name": "Modo Condos- 51 Clarington Blvd.",
+            "Project_Status": "Completed",
+            "Location": "BOWMANVILLE",
+            "Address": "51 Clarington Blvd.",
+            "#_of_Units": 307,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2025-12-23 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Modo Condos - 55 Clarington Blvd.",
+            "Project_Status": "Completed",
+            "Location": "BOWMANVILLE",
+            "Address": "55 Clarington Blvd",
+            "#_of_Units": 133,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2025-02-21 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Modo Condos-51 Clarington Blvd",
+            "Project_Status": "Cancelled",
             "Location": "CLARINGTON",
             "Address": "51 Clarington Blvd.",
-            "# of Units": 180,
-            "# of Terminations": 22,
+            "#_of_Units": 180,
+            "#_of_Terminations": 22,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-12-18"
-        },
-        {
-            "Condo Project Name": "Modo Condos - 55 Clarington Blvd.",
-            "Project Status": "In Progress",
-            "Location": "BOWMANVILLE",
-            "Address": " 55 Clarington Blvd ",
-            "# of Units": 133,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
-        },
-        {
-            "Condo Project Name": "Modo Condos- 51 Clarington Blvd.",
-            "Project Status": "In Progress",
-            "Location": "BOWMANVILLE",
-            "Address": " 51 Clarington Blvd. ",
-            "# of Units": 306,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2018-12-18 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

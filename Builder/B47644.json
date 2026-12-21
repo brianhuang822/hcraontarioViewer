@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47644",
+            "Account_Number": "B47644",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Core CMCC Clonmore (GP) Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Core CMCC Clonmore (GP) Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2019-06-21",
+            "HCRA_INITIALLICENSEDATE": "2019-06-21 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-29 15:21:51.000 +0000",
-            "Expiry Date": "2024-06-22",
+            "HCRA_LICENSERENEWEDON": "2026-12-09T17:27:17.000Z",
+            "Expiry_Date": "2027-06-22 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
-            "ADDRESS": "100 Adelaide Street West",
+            "ADDRESS": "365 Bloor Street East",
             "TELEPHONE": "416-966-2673",
             "FAX": null,
             "WEBSITEURL": null,
             "EMAIL": "laura@coredevelopment.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 100,
+            "SUMM_TOTAL": 100,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -93,15 +93,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Clonmore Urban Towns",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Clonmore Urban Towns",
+            "Project_Status": "In Progress",
             "Location": "SCARBOROUGH",
-            "Address": " 168-184 Clonmore Dr. ",
-            "# of Units": 121,
-            "# of Terminations": null,
+            "Address": "168-184 Clonmore Dr.",
+            "#_of_Units": 121,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

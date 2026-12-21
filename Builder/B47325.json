@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47325",
+            "Account_Number": "B47325",
             "Umbrella": "Hallmark Homes",
-            "Umbrella ID": "500002682",
-            "VB_NAME": "Central Development Lora Bay Inc.",
+            "Umbrella_ID": "500002682",
+            "VB_Name": "Central Development Lora Bay Inc.",
             "OPERATINGNAME": null,
             "CITY": "Oakville",
-            "HCRA_INITIALLICENSEDATE": "2019-06-10",
+            "HCRA_INITIALLICENSEDATE": "2019-06-10 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-02 16:52:07.000 +0000",
-            "Expiry Date": "2024-06-11",
+            "HCRA_LICENSERENEWEDON": "2026-07-31T21:38:38.000Z",
+            "Expiry_Date": "2027-06-11 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1400 Cornwall Road",
             "TELEPHONE": "416-587-3375",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "mliptok@centralts.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 16,
+            "SUMM_TOTAL": 16,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -117,15 +117,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Enclave At Lora Bay",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Enclave At Lora Bay",
+            "Project_Status": "Completed",
             "Location": "THORNBURY",
-            "Address": " 24 Lora Bay ",
-            "# of Units": 16,
-            "# of Terminations": null,
+            "Address": "134 Landry Lane",
+            "#_of_Units": 16,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2024-09-09 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47041",
+            "Account_Number": "B47041",
             "Umbrella": "Homes By John Bruce Robinson",
-            "Umbrella ID": "12449872",
-            "VB_NAME": "John Bruce Robinson Homes Ltd.",
+            "Umbrella_ID": "12449872",
+            "VB_Name": "John Bruce Robinson Homes Ltd.",
             "OPERATINGNAME": null,
             "CITY": "Binbrook",
-            "HCRA_INITIALLICENSEDATE": "2018-06-05",
+            "HCRA_INITIALLICENSEDATE": "2018-06-05 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-08-01 20:56:43.000 +0000",
-            "Expiry Date": "2024-06-06",
+            "HCRA_LICENSERENEWEDON": "2026-04-10T12:27:49.000Z",
+            "Expiry_Date": "2027-06-06 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "2620 Binbrook Road",
             "TELEPHONE": "905-692-1741",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.homesbyjbr.com",
             "EMAIL": "joelle@homesbyjbr.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 42,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 42,
+            "SUMM_FREEHOLD": 99,
+            "SUMM_CONDO": 16,
+            "SUMM_TOTAL": 115,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -108,6 +108,18 @@
             "MEMBERLICENCESTATUS": "Licensed"
         }
     ],
-    "builderCondoProjects": [],
-    "builderConditions": []
+    "builderCondoProjects": [
+        {
+            "Condo_Project_Name": "The Hive - Back-to-Back Townhouses",
+            "Project_Status": "Pending",
+            "Location": "BINBROOK",
+            "Address": "Tanglewood Drive, Zoe Lane, Lloyd Davies Way",
+            "#_of_Units": 38,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        }
+    ],
+    "builderConditions": [],
+    "builderNOPs": []
 }

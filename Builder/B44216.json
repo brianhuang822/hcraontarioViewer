@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44216",
+            "Account_Number": "B44216",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Design-Spec Building Group Ltd.",
+            "Umbrella_ID": null,
+            "VB_Name": "Design-Spec Building Group Ltd.",
             "OPERATINGNAME": "DSBG",
             "CITY": "Vaughan",
-            "HCRA_INITIALLICENSEDATE": "2015-03-17",
+            "HCRA_INITIALLICENSEDATE": "2015-03-17 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-03-29 22:06:03.000 +0000",
-            "Expiry Date": "2024-03-18",
+            "HCRA_LICENSERENEWEDON": "2026-01-27T20:38:06.000Z",
+            "Expiry_Date": "2027-03-18 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "70 Great Gulf Drive",
             "TELEPHONE": "416-367-3724",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "https://www.dsbg.ca",
             "EMAIL": "nick@dsbg.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
+            "SUMM_FREEHOLD": 1,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_TOTAL": 1,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -64,5 +64,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

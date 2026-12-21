@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47562",
+            "Account_Number": "B47562",
             "Umbrella": "Plazacorp Investments",
-            "Umbrella ID": "10076",
-            "VB_NAME": "Bloor Riverview Residences Corp.",
+            "Umbrella_ID": "10076",
+            "VB_Name": "Bloor Riverview Residences Corp.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2019-04-15",
+            "HCRA_INITIALLICENSEDATE": "2019-04-15 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-03-21 18:00:36.000 +0000",
-            "Expiry Date": "2024-03-18",
+            "HCRA_LICENSERENEWEDON": "2026-04-24T15:25:56.000Z",
+            "Expiry_Date": "2027-03-18 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "10 Wanless Avenue",
             "TELEPHONE": "416-481-2222",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.pureplaza.com",
             "EMAIL": "phoebe@plazacorp.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 62,
+            "SUMM_TOTAL": 62,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -451,15 +451,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Bijou",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Bijou",
+            "Project_Status": "In Progress",
             "Location": "TORONTO",
-            "Address": " 2450 Bloor St. W. ",
-            "# of Units": 186,
-            "# of Terminations": null,
+            "Address": "2450 Bloor St. W.",
+            "#_of_Units": 186,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

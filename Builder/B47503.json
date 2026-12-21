@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47503",
+            "Account_Number": "B47503",
             "Umbrella": "Greentown Developments",
-            "Umbrella ID": "12549888",
-            "VB_NAME": "404 and 410 Dundas South Street Inc.",
+            "Umbrella_ID": "12549888",
+            "VB_Name": "404 and 410 Dundas South Street Inc.",
             "OPERATINGNAME": null,
             "CITY": "North York",
-            "HCRA_INITIALLICENSEDATE": "2019-05-24",
+            "HCRA_INITIALLICENSEDATE": "2019-05-24 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-04 17:10:05.000 +0000",
-            "Expiry Date": "2024-05-25",
+            "HCRA_LICENSERENEWEDON": "2026-04-24T18:47:40.000Z",
+            "Expiry_Date": "2027-05-25 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "4711 Yonge Street",
             "TELEPHONE": "416-221-6496",
             "FAX": null,
             "WEBSITEURL": "www.greentowndevelopments.com",
             "EMAIL": "dan@greentowndevelopments.com",
-            "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
-            "TAB": null,
-            "BREACH": null,
-            "SUMM_FREEHOLD": 16,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 16,
-            "SUMM_CC": 1,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "ACCOUNTNUMBER": "B47503",
+            "Total_Outstanding_Amount": 0,
+            "TAB": 0,
+            "BREACH": 0,
+            "SUMM_FREEHOLD": 17,
+            "SUMM_CONDO": 31,
+            "SUMM_TOTAL": 48,
+            "SUMM_CC": 3,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 1507.44,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 1507.44
         }
     ],
     "builderPDOs": [
@@ -105,25 +105,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Urban",
-            "Project Status": null,
+            "Condo_Project_Name": "URBN Condos",
+            "Project_Status": "Completed",
             "Location": "CAMBRIDGE",
-            "Address": " 404 & 410 Dundas Street South ",
-            "# of Units": 18,
-            "# of Terminations": null,
+            "Address": "408 Dundas Street South",
+            "#_of_Units": 38,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2024-07-30 00:00:00"
         },
         {
-            "Condo Project Name": "URBN Condos",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Urban",
+            "Project_Status": "Pending",
             "Location": "CAMBRIDGE",
-            "Address": " 408 Dundas Street South ",
-            "# of Units": 38,
-            "# of Terminations": null,
+            "Address": " 404 & 410 Dundas Street South ",
+            "#_of_Units": 18,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

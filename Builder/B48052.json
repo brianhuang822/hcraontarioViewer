@@ -1,26 +1,26 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48052",
+            "Account_Number": "B48052",
             "Umbrella": "Valente Development",
-            "Umbrella ID": "12520665",
-            "VB_NAME": "Beachside Development Ltd.",
+            "Umbrella_ID": "12520665",
+            "VB_Name": "Beachside Development Ltd.",
             "OPERATINGNAME": null,
             "CITY": "Windsor",
-            "HCRA_INITIALLICENSEDATE": "2020-06-24",
+            "HCRA_INITIALLICENSEDATE": "2020-06-24 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-31 16:51:13.000 +0000",
-            "Expiry Date": "2024-06-25",
+            "HCRA_LICENSERENEWEDON": "2026-04-27T17:07:48.000Z",
+            "Expiry_Date": "2027-06-25 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
-            "ADDRESS": "2985 Dougall Avenue",
+            "ADDRESS": "2985 Dougall Ave",
             "TELEPHONE": "519-966-7930",
             "FAX": "519-972-8271",
             "WEBSITEURL": "www.valentehomes.com",
             "EMAIL": "pvalente@valentecorp.com",
-            "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
-            "TAB": null,
-            "BREACH": null,
+            "ACCOUNTNUMBER": "B48052",
+            "Total_Outstanding_Amount": 0,
+            "TAB": 0,
+            "BREACH": 0,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 71,
             "SUMM_TOTAL": 71,
@@ -113,25 +113,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Beachside Condominiums",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Beachside Condominiums",
+            "Project_Status": "Completed",
             "Location": "LAKESHORE",
             "Address": " 728 Brownstone Dr. ",
-            "# of Units": 58,
-            "# of Terminations": null,
+            "#_of_Units": 58,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-06-02"
+            "Last_Status_Update": "2022-06-02 00:00:00"
         },
         {
-            "Condo Project Name": "Beachside-Brownstones",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Beachside-Brownstones",
+            "Project_Status": "Completed",
             "Location": "LAKESHORE",
             "Address": " 701-743 Brownstone Road. ",
-            "# of Units": 22,
-            "# of Terminations": null,
+            "#_of_Units": 22,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-03-21"
+            "Last_Status_Update": "2022-03-21 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

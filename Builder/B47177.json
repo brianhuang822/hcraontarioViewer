@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47177",
+            "Account_Number": "B47177",
             "Umbrella": "The Kaitlin Group",
-            "Umbrella ID": "12267407",
-            "VB_NAME": "Pentaco Holdings Inc.",
+            "Umbrella_ID": "12267407",
+            "VB_Name": "Pentaco Holdings Inc.",
             "OPERATINGNAME": null,
             "CITY": "North York",
-            "HCRA_INITIALLICENSEDATE": "2019-03-18",
+            "HCRA_INITIALLICENSEDATE": "2019-03-18 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-16 19:05:52.000 +0000",
-            "Expiry Date": "2024-03-19",
+            "HCRA_LICENSERENEWEDON": "2026-04-28T13:03:46.000Z",
+            "Expiry_Date": "2027-03-19 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "220 Duncan Mill Road",
             "TELEPHONE": "905-642-7050",
             "FAX": "1-905-642-8820",
             "WEBSITEURL": "www.kaitlincorp.com",
             "EMAIL": "info@kaitlincorp.com",
-            "ACCOUNTNUMBER": "B47177",
-            "Total Outstanding Amount": 2357.6,
-            "TAB": 2357.6,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 98,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": 104,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 98,
-            "SUMM_CC": 4,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_TOTAL": 104,
+            "SUMM_CC": 3,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 21865,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 21865
         }
     ],
     "builderPDOs": [
@@ -341,15 +341,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Modo South",
-            "Project Status": null,
+            "Condo_Project_Name": "Modo South",
+            "Project_Status": "Pending",
             "Location": "BOWMANVILLE",
             "Address": "1535 Green Rd. &  And Prince William Blvd",
-            "# of Units": 105,
-            "# of Terminations": null,
+            "#_of_Units": 105,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

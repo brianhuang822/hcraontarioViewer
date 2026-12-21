@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47335",
+            "Account_Number": "B47335",
             "Umbrella": "Royal Pine Homes",
-            "Umbrella ID": "3335",
-            "VB_NAME": "Forestside Estates Inc.",
+            "Umbrella_ID": "3335",
+            "VB_Name": "Forestside Estates Inc.",
             "OPERATINGNAME": null,
             "CITY": "Woodbridge",
-            "HCRA_INITIALLICENSEDATE": "2018-11-28",
+            "HCRA_INITIALLICENSEDATE": "2018-11-28 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-10-23 14:55:32.000 +0000",
-            "Expiry Date": "2024-11-29",
+            "HCRA_LICENSERENEWEDON": "2026-11-11T15:01:24.000Z",
+            "Expiry_Date": "2027-11-29 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "3550 Langstaff Road",
             "TELEPHONE": "416-213-7181",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.royalpinehomes.com",
             "EMAIL": "nick@royalpinehomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 73,
-            "SUMM_CONDO": 206,
-            "SUMM_TOTAL": 279,
+            "SUMM_FREEHOLD": 124,
+            "SUMM_CONDO": 207,
+            "SUMM_TOTAL": 331,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -535,15 +535,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "CLAIREVILLE URBAN TOWNS",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "CLAIREVILLE URBAN TOWNS",
+            "Project_Status": "Completed",
             "Location": "BRAMPTON",
-            "Address": " 65, 75, 85 Attmar Dr. ",
-            "# of Units": 207,
-            "# of Terminations": null,
+            "Address": "Attmar Dr",
+            "#_of_Units": 207,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2024-03-12 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

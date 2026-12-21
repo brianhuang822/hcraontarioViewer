@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48777",
+            "Account_Number": "B48777",
             "Umbrella": "Fieldgate Developments",
-            "Umbrella ID": "3450",
-            "VB_NAME": "Dundas Ossington Developments Limited",
+            "Umbrella_ID": "3450",
+            "VB_Name": "Dundas Ossington Developments Limited",
             "OPERATINGNAME": null,
             "CITY": "North York",
-            "HCRA_INITIALLICENSEDATE": "2021-01-20",
+            "HCRA_INITIALLICENSEDATE": "2021-01-20 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-12-11 20:20:19.000 +0000",
-            "Expiry Date": "2025-01-21",
+            "HCRA_LICENSERENEWEDON": "2026-02-19T19:39:28.000Z",
+            "Expiry_Date": "2027-01-21 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "5400 Yonge Street",
             "TELEPHONE": "416-272-2220",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.fieldgatehomes.com",
             "EMAIL": "info@fieldgatehomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 108,
+            "SUMM_TOTAL": 108,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -1967,15 +1967,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "THE TWELVE HUNDRED",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "THE TWELVE HUNDRED",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 1200 Dundas Street West ",
-            "# of Units": 115,
-            "# of Terminations": null,
+            "Address": "5 Lakeview Avenue",
+            "#_of_Units": 115,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2025-10-08 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

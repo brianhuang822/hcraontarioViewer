@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44823",
+            "Account_Number": "B44823",
             "Umbrella": "Mattamy Homes",
-            "Umbrella ID": "3337",
-            "VB_NAME": "Mattamy (Traditions) Limited",
+            "Umbrella_ID": "3337",
+            "VB_Name": "Mattamy (Traditions) Limited",
             "OPERATINGNAME": null,
-            "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2015-09-10",
-            "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2023-05-03 17:23:58.000 +0000",
-            "Expiry Date": null,
+            "CITY": "Toronto",
+            "HCRA_INITIALLICENSEDATE": "2024-08-09 00:00:00",
+            "LICENCE_STATUS": "Licensed",
+            "HCRA_LICENSERENEWEDON": "2026-09-24T18:24:13.000Z",
+            "Expiry_Date": "2027-08-10 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
-            "ADDRESS": "66 Wellington Street W., Ste. 5500",
-            "TELEPHONE": "416/637-0900",
+            "ADDRESS": "66 Wellington Street W.,",
+            "TELEPHONE": "416-637-0900",
             "FAX": "613/831-9060",
             "WEBSITEURL": " ",
             "EMAIL": "renee.medeiros@mattamycorp.com",
-            "ACCOUNTNUMBER": "B44823",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 301,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 301,
+            "SUMM_CONDO": 25,
+            "SUMM_TOTAL": 326,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -1999,6 +1999,18 @@
             "MEMBERLICENCESTATUS": "Expired"
         }
     ],
-    "builderCondoProjects": [],
-    "builderConditions": []
+    "builderCondoProjects": [
+        {
+            "Condo_Project_Name": "Traditions II",
+            "Project_Status": "In Progress",
+            "Location": "OTTAWA",
+            "Address": "1883 Stittsville Main Street",
+            "#_of_Units": 84,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        }
+    ],
+    "builderConditions": [],
+    "builderNOPs": []
 }

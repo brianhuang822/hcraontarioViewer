@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44928",
+            "Account_Number": "B44928",
             "Umbrella": "Van-Del Contracting",
-            "Umbrella ID": "12544255",
-            "VB_NAME": "VanDel Construction Limited",
+            "Umbrella_ID": "12544255",
+            "VB_Name": "VanDel Construction Limited",
             "OPERATINGNAME": null,
             "CITY": "Bloomingdale",
-            "HCRA_INITIALLICENSEDATE": "2016-01-28",
+            "HCRA_INITIALLICENSEDATE": "2016-01-28 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2024-01-09 19:53:06.000 +0000",
-            "Expiry Date": "2025-01-29",
+            "HCRA_LICENSERENEWEDON": "2026-03-06T05:14:10.000Z",
+            "Expiry_Date": "2027-01-29 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "835 Sawmill Road",
             "TELEPHONE": "519-743-4133",
@@ -18,13 +18,13 @@
             "WEBSITEURL": "https://www.vandel.ca",
             "EMAIL": "michael@vandel.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
+            "SUMM_FREEHOLD": 1,
+            "SUMM_CONDO": 151,
+            "SUMM_TOTAL": 152,
+            "SUMM_CC": 2,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -130,5 +130,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

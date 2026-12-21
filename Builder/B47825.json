@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47825",
+            "Account_Number": "B47825",
             "Umbrella": "Caliber Homes",
-            "Umbrella ID": "12025704",
-            "VB_NAME": "Silhouette Aurora Inc.",
+            "Umbrella_ID": "12025704",
+            "VB_Name": "Silhouette Aurora Inc.",
             "OPERATINGNAME": "Silhouette Aurora Inc.",
             "CITY": "Woodbridge",
-            "HCRA_INITIALLICENSEDATE": "2020-10-04",
+            "HCRA_INITIALLICENSEDATE": "2020-10-04 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-03-22 18:47:56.000 +0000",
-            "Expiry Date": "2024-04-02",
+            "HCRA_LICENSERENEWEDON": "2026-03-09T19:22:13.000Z",
+            "Expiry_Date": "2027-04-02 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "51 Roysun Road",
             "TELEPHONE": "905-264-0100",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.caliberhomes.ca",
             "EMAIL": "alisha@caliberhomes.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 29,
+            "SUMM_TOTAL": 29,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -314,15 +314,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "High Park Urban Towns",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "High Park Urban Towns",
+            "Project_Status": "Completed",
             "Location": "AURORA",
-            "Address": " 15086, 15094 & 15106 Yonge St. ",
-            "# of Units": 53,
-            "# of Terminations": null,
+            "Address": "15100 Yonge St.",
+            "#_of_Units": 53,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2026-04-22 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

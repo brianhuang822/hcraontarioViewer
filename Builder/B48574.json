@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48574",
+            "Account_Number": "B48574",
             "Umbrella": "Rise Developments",
-            "Umbrella ID": "12552694",
-            "VB_NAME": "123 Maurice Developments Ltd.",
+            "Umbrella_ID": "12552694",
+            "VB_Name": "123 Maurice Developments Ltd.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2020-10-22",
+            "HCRA_INITIALLICENSEDATE": "2020-10-22 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-08-29 17:06:22.000 +0000",
-            "Expiry Date": "2024-10-23",
+            "HCRA_LICENSERENEWEDON": "2026-08-24T21:00:04.000Z",
+            "Expiry_Date": "2027-10-23 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1962 Yonge Street",
             "TELEPHONE": "416-274-4700",
             "FAX": null,
             "WEBSITEURL": " ",
             "EMAIL": "jsaguy@riseinvestments.ca",
-            "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
-            "TAB": null,
-            "BREACH": null,
+            "ACCOUNTNUMBER": "B48574",
+            "Total_Outstanding_Amount": 0,
+            "TAB": 0,
+            "BREACH": 0,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_CONDO": 48,
+            "SUMM_TOTAL": 48,
+            "SUMM_CC": 6,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 20093.09,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 20093.09
         }
     ],
     "builderPDOs": [
@@ -103,15 +103,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Berkshire Residences",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Berkshire Residences",
+            "Project_Status": "Completed",
             "Location": "OAKVILLE",
-            "Address": " 123 Maurice Dr. ",
-            "# of Units": 55,
-            "# of Terminations": null,
+            "Address": "123 Maurice Dr.",
+            "#_of_Units": 55,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2025-06-26 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46880",
+            "Account_Number": "B46880",
             "Umbrella": "Forest Park Homes",
-            "Umbrella ID": "12042282",
-            "VB_NAME": "Forest Park (Hazelden) Inc.",
+            "Umbrella_ID": "12042282",
+            "VB_Name": "Forest Park (Hazelden) Inc.",
             "OPERATINGNAME": null,
             "CITY": "Ayr",
-            "HCRA_INITIALLICENSEDATE": "2018-05-15",
+            "HCRA_INITIALLICENSEDATE": "2018-05-15 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-24 15:05:49.000 +0000",
-            "Expiry Date": "2024-05-16",
+            "HCRA_LICENSERENEWEDON": "2026-06-23T18:48:29.000Z",
+            "Expiry_Date": "2027-05-16 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "18 Howard Marshall Street",
             "TELEPHONE": "226-642-0777",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "https://www.forestpark.ca",
             "EMAIL": "forestpark@rogers.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 38,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 38,
+            "SUMM_CONDO": 29,
+            "SUMM_TOTAL": 67,
             "SUMM_CC": 1,
             "SUMM_MINOR": 1,
             "SUMM_MINOR_AMT": 7280.87,
@@ -187,15 +187,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Coventry of Stratford",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Coventry of Stratford",
+            "Project_Status": "In Progress",
             "Location": "STRATFORD",
-            "Address": " 520 & 525 Orr Street ",
-            "# of Units": 91,
-            "# of Terminations": null,
+            "Address": "520 & 525 Orr Street",
+            "#_of_Units": 91,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

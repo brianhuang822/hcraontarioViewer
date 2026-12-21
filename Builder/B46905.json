@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46905",
+            "Account_Number": "B46905",
             "Umbrella": "Rose Corporation, The",
-            "Umbrella ID": "3484",
-            "VB_NAME": "The Rose Corporation (Developments)",
+            "Umbrella_ID": "3484",
+            "VB_Name": "The Rose Corporation (Developments)",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2018-04-13",
+            "HCRA_INITIALLICENSEDATE": "2018-04-13 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-20 16:19:52.000 +0000",
-            "Expiry Date": "2024-04-14",
+            "HCRA_LICENSERENEWEDON": "2026-06-22T23:43:51.000Z",
+            "Expiry_Date": "2027-04-14 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "156 Duncan Mill Road",
             "TELEPHONE": "647-504-8145",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.rosecorp.com",
             "EMAIL": "david@rosecorp.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -200,5 +200,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

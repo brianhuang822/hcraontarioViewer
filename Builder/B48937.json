@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48937",
+            "Account_Number": "B48937",
             "Umbrella": "Manorwood Homes",
-            "Umbrella ID": "12544834",
-            "VB_NAME": "2789170 Ontario Limited",
+            "Umbrella_ID": "12544834",
+            "VB_Name": "2789170 Ontario Limited",
             "OPERATINGNAME": null,
             "CITY": "Vaughan",
-            "HCRA_INITIALLICENSEDATE": "2021-01-21",
+            "HCRA_INITIALLICENSEDATE": "2021-01-21 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-12-08 17:02:55.000 +0000",
-            "Expiry Date": "2025-01-22",
+            "HCRA_LICENSERENEWEDON": "2026-02-28T17:01:02.000Z",
+            "Expiry_Date": "2027-01-22 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "8611 Weston Road",
             "TELEPHONE": "905-850-1188",
             "FAX": null,
-            "WEBSITEURL": " ",
+            "WEBSITEURL": null,
             "EMAIL": "Carlos@manorwoodhomes.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 4,
-            "SUMM_TOTAL": 4,
+            "SUMM_CONDO": 6,
+            "SUMM_TOTAL": 6,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -120,25 +120,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Fairways of Meaford",
-            "Project Status": "In Progress",
-            "Location": "MEAFORD",
-            "Address": "  Hilton Lane ",
-            "# of Units": 17,
-            "# of Terminations": null,
+            "Condo_Project_Name": "The Baysides",
+            "Project_Status": "Completed",
+            "Location": "THORNBURY",
+            "Address": "11 Bay St.",
+            "#_of_Units": 6,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2023-12-29 00:00:00"
         },
         {
-            "Condo Project Name": "The Baysides",
-            "Project Status": "In Progress",
-            "Location": "THORNBURY",
-            "Address": " 11 Bay St. ",
-            "# of Units": 6,
-            "# of Terminations": null,
+            "Condo_Project_Name": "Fairways of Meaford",
+            "Project_Status": "In Progress",
+            "Location": "MEAFORD",
+            "Address": "Hilton Lane",
+            "#_of_Units": 17,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47457",
+            "Account_Number": "B47457",
             "Umbrella": "Primont",
-            "Umbrella ID": "3631",
-            "VB_NAME": "Primont (SXSW 1) Inc.",
+            "Umbrella_ID": "3631",
+            "VB_Name": "Primont (SXSW 1) Inc.",
             "OPERATINGNAME": null,
             "CITY": "Richmond Hill",
-            "HCRA_INITIALLICENSEDATE": "2019-05-02",
+            "HCRA_INITIALLICENSEDATE": "2019-05-02 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-19 20:05:35.000 +0000",
-            "Expiry Date": "2024-05-03",
+            "HCRA_LICENSERENEWEDON": "2026-06-17T14:13:11.000Z",
+            "Expiry_Date": "2027-05-03 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "9130 Leslie Street",
             "TELEPHONE": "905-770-7002",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.primont.com",
             "EMAIL": "peter@primont.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 431,
+            "SUMM_TOTAL": 431,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -559,15 +559,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Primont (SXSW 1)",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Primont (SXSW 1)",
+            "Project_Status": "Completed",
             "Location": "VAUGHAN",
-            "Address": " 7082 Islington Avenue ",
-            "# of Units": 547,
-            "# of Terminations": null,
+            "Address": "6/10 Flavelle Trail",
+            "#_of_Units": 568,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2026-11-09 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

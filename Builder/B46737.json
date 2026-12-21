@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46737",
+            "Account_Number": "B46737",
             "Umbrella": "Plazacorp Investments",
-            "Umbrella ID": "10076",
-            "VB_NAME": "Widmer Residences Corp.",
+            "Umbrella_ID": "10076",
+            "VB_Name": "Widmer Residences Corp.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2018-02-05",
+            "HCRA_INITIALLICENSEDATE": "2018-02-05 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-03-20 14:59:25.000 +0000",
-            "Expiry Date": "2024-02-06",
+            "HCRA_LICENSERENEWEDON": "2026-02-06T21:45:41.000Z",
+            "Expiry_Date": "2027-02-06 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "10 Wanless Avenue",
             "TELEPHONE": "416-481-2222",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.pureplaza.com",
             "EMAIL": "phoebe@plazacorp.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 638,
+            "SUMM_TOTAL": 638,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -451,15 +451,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Widmer Residences Corp.",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Widmer Residences Corp.",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 8 & 28 Widmer Street ",
-            "# of Units": 638,
-            "# of Terminations": null,
+            "Address": "8 & 28 Widmer Street",
+            "#_of_Units": 638,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2024-08-19 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

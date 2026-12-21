@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B49011",
+            "Account_Number": "B49011",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "140 Yorkville Corporation",
+            "Umbrella_ID": null,
+            "VB_Name": "140 Yorkville Corporation",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2021-06-07",
+            "HCRA_INITIALLICENSEDATE": "2021-06-07 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-05-11 13:10:19.000 +0000",
-            "Expiry Date": "2024-06-08",
+            "HCRA_LICENSERENEWEDON": "2026-08-26T19:59:28.000Z",
+            "Expiry_Date": "2027-06-08 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "85 Hanna Avenue",
             "TELEPHONE": "416-881-0391",
@@ -18,18 +18,18 @@
             "WEBSITEURL": " ",
             "EMAIL": "Chris.Mihailoff@fcr.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -121,15 +121,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "138 Yorkville",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "138 Yorkville",
+            "Project_Status": "Cancelled",
             "Location": "TORONTO",
-            "Address": " 138 Yorkville Avenue ",
-            "# of Units": 66,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Address": "138 Yorkville Avenue",
+            "#_of_Units": 70,
+            "#_of_Terminations": 6,
+            "HCRA_CANCELLATIONREASON": "Vendor unable to obtain satisfactory financing;Sales threshold not met",
+            "Last_Status_Update": "2026-06-01 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

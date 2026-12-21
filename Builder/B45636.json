@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B45636",
+            "Account_Number": "B45636",
             "Umbrella": "Granite Homes East",
-            "Umbrella ID": "11787328",
-            "VB_NAME": "Granite Homes Guelph Inc.",
+            "Umbrella_ID": "11787328",
+            "VB_Name": "Granite Homes Guelph Inc.",
             "OPERATINGNAME": null,
             "CITY": "Guelph",
-            "HCRA_INITIALLICENSEDATE": "2016-08-30",
+            "HCRA_INITIALLICENSEDATE": "2016-08-30 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-08-11 13:41:13.000 +0000",
-            "Expiry Date": "2024-08-31",
+            "HCRA_LICENSERENEWEDON": "2026-07-16T11:51:45.000Z",
+            "Expiry_Date": "2027-08-31 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "7 Edinburgh Road South",
             "TELEPHONE": "519-822-3988",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.granitehomes.ca",
             "EMAIL": "mark.godman@granitehomes.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 85,
-            "SUMM_CONDO": 57,
-            "SUMM_TOTAL": 142,
+            "SUMM_CONDO": 84,
+            "SUMM_TOTAL": 169,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -201,45 +201,46 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Birches",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Birches",
+            "Project_Status": "Completed",
             "Location": "CAMBRIDGE",
-            "Address": " 405 Myers Road ",
-            "# of Units": 16,
-            "# of Terminations": null,
+            "Address": "405 Myers Road",
+            "#_of_Units": 32,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2023-09-25"
+            "Last_Status_Update": "2023-12-11 00:00:00"
         },
         {
-            "Condo Project Name": "The Birches",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Birches",
+            "Project_Status": "Completed",
             "Location": "CAMBRIDGE",
-            "Address": " 405 Myers Road ",
-            "# of Units": 16,
-            "# of Terminations": null,
+            "Address": "405 Myers Road",
+            "#_of_Units": 16,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2023-06-29"
+            "Last_Status_Update": "2023-09-25 00:00:00"
         },
         {
-            "Condo Project Name": "The Birches",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Birches",
+            "Project_Status": "Completed",
             "Location": "CAMBRIDGE",
-            "Address": " 405 Myers Road ",
-            "# of Units": 20,
-            "# of Terminations": null,
+            "Address": "405 Myers Road",
+            "#_of_Units": 16,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2023-03-31"
+            "Last_Status_Update": "2023-06-29 00:00:00"
         },
         {
-            "Condo Project Name": "The Birches",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Birches",
+            "Project_Status": "Completed",
             "Location": "CAMBRIDGE",
-            "Address": " 405 Myers Road ",
-            "# of Units": 32,
-            "# of Terminations": null,
+            "Address": "405 Myers Road",
+            "#_of_Units": 20,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2023-03-31 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

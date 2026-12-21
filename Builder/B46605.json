@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46605",
+            "Account_Number": "B46605",
             "Umbrella": "Sequoia Grove Homes",
-            "Umbrella ID": "12183524",
-            "VB_NAME": "1000 Elgin East D Inc.",
+            "Umbrella_ID": "12183524",
+            "VB_Name": "1000 Elgin East D Inc.",
             "OPERATINGNAME": null,
             "CITY": "Vaughan",
-            "HCRA_INITIALLICENSEDATE": "2018-01-19",
+            "HCRA_INITIALLICENSEDATE": "2018-01-19 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-12-28 16:06:31.000 +0000",
-            "Expiry Date": "2025-01-20",
+            "HCRA_LICENSERENEWEDON": "2025-11-21T16:57:18.000Z",
+            "Expiry_Date": "2027-01-20 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "8611 Weston Road",
             "TELEPHONE": "905-265-0455",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.seqoiagrovehomes.com",
             "EMAIL": "accounting@sequoiagrovehomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_FREEHOLD": 1,
+            "SUMM_CONDO": 174,
+            "SUMM_TOTAL": 175,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -194,15 +194,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "1000 Elgin East",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "1000 Elgin East",
+            "Project_Status": "Completed",
             "Location": "RICHMOND HILL",
-            "Address": " 1000 Elgin Mills Rd. ",
-            "# of Units": 174,
-            "# of Terminations": null,
+            "Address": "David Eyer Rd & Elgin Mills Rd.",
+            "#_of_Units": 174,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2025-05-12 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B45776",
+            "Account_Number": "B45776",
             "Umbrella": "Camrost-Felcorp",
-            "Umbrella ID": "1462",
-            "VB_NAME": "Foxbar Two Building Group Inc.",
+            "Umbrella_ID": "1462",
+            "VB_Name": "Foxbar Two Building Group Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2017-04-12",
+            "HCRA_INITIALLICENSEDATE": "2017-04-12 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-17 21:02:58.000 +0000",
-            "Expiry Date": "2024-04-13",
+            "HCRA_LICENSERENEWEDON": "2026-05-29T13:53:13.000Z",
+            "Expiry_Date": "2027-04-13 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "95 St. Clair Avenue West",
             "TELEPHONE": "416-486-1961",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "camrost.com",
             "EMAIL": "scarpino@camrost.com",
             "ACCOUNTNUMBER": "B45776",
-            "Total Outstanding Amount": 6578.44,
+            "Total_Outstanding_Amount": 6578.44,
             "TAB": 6578.44,
             "BREACH": 0,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 10,
-            "SUMM_TOTAL": 10,
+            "SUMM_CONDO": 11,
+            "SUMM_TOTAL": 11,
             "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -485,15 +485,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Foxbar Collection Townhomes",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Foxbar Collection Townhomes",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 49-69 Foxbar Rd. ",
-            "# of Units": 11,
-            "# of Terminations": null,
+            "Address": "49-69 Foxbar Rd.",
+            "#_of_Units": 11,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-04-12"
+            "Last_Status_Update": "2022-04-12 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

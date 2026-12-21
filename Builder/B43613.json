@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B43613",
-            "Umbrella": "Solmar Homes",
-            "Umbrella ID": "3302",
-            "VB_NAME": "Solmar (Erin) Inc.",
+            "Account_Number": "B43613",
+            "Umbrella": "Solmar Holdings",
+            "Umbrella_ID": "3302",
+            "VB_Name": "Solmar (Erin) Inc.",
             "OPERATINGNAME": null,
             "CITY": "Concord",
-            "HCRA_INITIALLICENSEDATE": "2014-07-09",
+            "HCRA_INITIALLICENSEDATE": "2014-07-09 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-08-03 21:22:35.000 +0000",
-            "Expiry Date": "2024-07-10",
+            "HCRA_LICENSERENEWEDON": "2026-05-25T19:40:23.000Z",
+            "Expiry_Date": "2027-07-10 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "122 Romina Drive",
             "TELEPHONE": "905-660-9222",
             "FAX": "905-660-4002",
             "WEBSITEURL": "www.solmar.ca",
             "EMAIL": "giuseppep@solmar.ca",
-            "ACCOUNTNUMBER": "B43613",
-            "Total Outstanding Amount": 2572.9,
-            "TAB": 2572.9,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 73,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": 539,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 73,
+            "SUMM_TOTAL": 539,
             "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -300,15 +300,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Windsor",
-            "Project Status": null,
+            "Condo_Project_Name": "The Windsor",
+            "Project_Status": "Pending",
             "Location": "NIAGARA ON THE LAKE",
             "Address": "Anne Street",
-            "# of Units": 58,
-            "# of Terminations": null,
+            "#_of_Units": 58,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

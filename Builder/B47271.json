@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47271",
+            "Account_Number": "B47271",
             "Umbrella": "Reserve Properties",
-            "Umbrella ID": "12447920",
-            "VB_NAME": "The R.W. Development Corporation",
+            "Umbrella_ID": "12447920",
+            "VB_Name": "The R.W. Development Corporation",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2018-10-17",
+            "HCRA_INITIALLICENSEDATE": "2018-10-17 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-14 19:03:25.000 +0000",
-            "Expiry Date": "2024-10-18",
+            "HCRA_LICENSERENEWEDON": "2026-12-09T20:35:43.000Z",
+            "Expiry_Date": "2027-10-18 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "110 Eglinton Avenue East",
             "TELEPHONE": "416-440-2904",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.reserveproperties.ca",
             "EMAIL": "jeff@reserveinvest.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 994,
+            "SUMM_TOTAL": 994,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -167,15 +167,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Line5",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Line5",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 117-127 Broadway Ave ",
-            "# of Units": 1008,
-            "# of Terminations": null,
+            "Address": "117-127 Broadway Ave",
+            "#_of_Units": 1008,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2025-04-10 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

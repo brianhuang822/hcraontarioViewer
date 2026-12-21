@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48014",
+            "Account_Number": "B48014",
             "Umbrella": "Cachet Estate Homes",
-            "Umbrella ID": "9947",
-            "VB_NAME": "Cachet Harbour Development (Dissette) Inc.",
+            "Umbrella_ID": "9947",
+            "VB_Name": "Cachet Harbour Development (Dissette) Inc.",
             "OPERATINGNAME": null,
-            "CITY": "Woodbridge",
-            "HCRA_INITIALLICENSEDATE": "2020-04-06",
+            "CITY": "Mississauga",
+            "HCRA_INITIALLICENSEDATE": "2020-04-06 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-06 04:00:00.000 +0000",
-            "Expiry Date": "2024-04-07",
+            "HCRA_LICENSERENEWEDON": "2026-10-22T19:47:39.000Z",
+            "Expiry_Date": "2027-04-07 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
-            "ADDRESS": "3700 Steeles Avenue West Suite 104",
+            "ADDRESS": "2555 Meadowpine Boulevard",
             "TELEPHONE": "905-764-1983",
             "FAX": null,
             "WEBSITEURL": "http://www.cachethomes.com/",
-            "EMAIL": "marilyn@cachethomes.com",
-            "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
-            "TAB": null,
-            "BREACH": null,
+            "EMAIL": "sam@cachethomes.com",
+            "ACCOUNTNUMBER": "B48014",
+            "Total_Outstanding_Amount": 0,
+            "TAB": 0,
+            "BREACH": 0,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 31,
-            "SUMM_TOTAL": 31,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_CONDO": 122,
+            "SUMM_TOTAL": 122,
+            "SUMM_CC": 3,
+            "SUMM_MINOR": 3,
+            "SUMM_MINOR_AMT": 15773.91,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 15773.91
         }
     ],
     "builderPDOs": [
@@ -479,35 +479,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Cachet Bradford Urban Towns",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Cachet Bradford Urban Towns",
+            "Project_Status": "Completed",
             "Location": "BRADFORD",
-            "Address": " 200 Dissette Street ",
-            "# of Units": 62,
-            "# of Terminations": null,
+            "Address": "200 Dissette Street",
+            "#_of_Units": 122,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Cachet Bradford Urban Towns",
-            "Project Status": "In Progress",
-            "Location": "BRADFORD",
-            "Address": " 200 Dissette Street ",
-            "# of Units": 44,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
-        },
-        {
-            "Condo Project Name": "Cachet Bradford Urban Towns",
-            "Project Status": "In Progress",
-            "Location": "BRADFORD",
-            "Address": " 200 Dissette St. ",
-            "# of Units": 16,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2024-08-22 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

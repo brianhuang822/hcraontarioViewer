@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48008",
+            "Account_Number": "B48008",
             "Umbrella": "CentreCourt Developments",
-            "Umbrella ID": "12542233",
-            "VB_NAME": "CentreCourt Construction (EB) Inc.",
+            "Umbrella_ID": "12542233",
+            "VB_Name": "CentreCourt Construction (EB) Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2019-12-28",
+            "HCRA_INITIALLICENSEDATE": "2019-12-28 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-12-12 18:58:29.000 +0000",
-            "Expiry Date": "2024-12-29",
+            "HCRA_LICENSERENEWEDON": "2026-11-05T13:35:34.000Z",
+            "Expiry_Date": "2027-12-29 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "134 Peter Street",
             "TELEPHONE": "416-324-5400",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "jlevinoff@centrecourt.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 1024,
+            "SUMM_TOTAL": 1024,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -464,5 +464,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

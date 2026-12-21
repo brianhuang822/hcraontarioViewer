@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48092",
+            "Account_Number": "B48092",
             "Umbrella": "Laurier Homes",
-            "Umbrella ID": "1495",
-            "VB_NAME": "Laurier Homes (Richmond Hill) Inc.",
+            "Umbrella_ID": "1495",
+            "VB_Name": "Laurier Homes (Richmond Hill) Inc.",
             "OPERATINGNAME": null,
             "CITY": "Concord",
-            "HCRA_INITIALLICENSEDATE": "2020-08-10",
+            "HCRA_INITIALLICENSEDATE": "2020-08-10 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-20 13:52:46.000 +0000",
-            "Expiry Date": "2024-08-11",
+            "HCRA_LICENSERENEWEDON": "2026-11-03T15:28:07.000Z",
+            "Expiry_Date": "2027-08-11 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "150 Connie Crescent",
             "TELEPHONE": "905-738-2009",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.laurierhomes.com",
             "EMAIL": "charlesvallance@laurierhomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 87,
+            "SUMM_TOTAL": 87,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -294,15 +294,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "High Point Urban Towns",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "High Point Urban Towns",
+            "Project_Status": "Completed",
             "Location": "RICHMOND HILL",
-            "Address": " 44-60 Arnold Cres. ",
-            "# of Units": 88,
-            "# of Terminations": null,
+            "Address": "56 Elizabeth Street South",
+            "#_of_Units": 88,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2025-06-23 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

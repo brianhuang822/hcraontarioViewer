@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48348",
+            "Account_Number": "B48348",
             "Umbrella": "Averton Residential",
-            "Umbrella ID": "11698397",
-            "VB_NAME": "Parkside Towns (Phase 1) Inc.",
+            "Umbrella_ID": "11698397",
+            "VB_Name": "Parkside Towns (Phase 1) Inc.",
             "OPERATINGNAME": null,
             "CITY": "Vaughan",
-            "HCRA_INITIALLICENSEDATE": "2020-10-06",
+            "HCRA_INITIALLICENSEDATE": "2020-10-06 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-05 14:40:20.000 +0000",
-            "Expiry Date": "2024-10-07",
+            "HCRA_LICENSERENEWEDON": "2026-11-27T16:07:40.000Z",
+            "Expiry_Date": "2027-10-07 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "161 Pennsylvania Avenue",
             "TELEPHONE": "416-740-55444",
             "FAX": null,
-            "WEBSITEURL": " ",
-            "EMAIL": "m@averton.ca",
+            "WEBSITEURL": null,
+            "EMAIL": "vbadmin@averton.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 113,
             "SUMM_TOTAL": 113,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_CC": 1,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 7500,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 7500
         }
     ],
     "builderPDOs": [
@@ -347,15 +347,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Parkside Towns",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Parkside Towns",
+            "Project_Status": "Completed",
             "Location": "KITCHENER",
-            "Address": " 83 Elmsdale Rd. - At Ottawa St. ",
-            "# of Units": 116,
-            "# of Terminations": null,
+            "Address": "10 & 20 Palace St.",
+            "#_of_Units": 116,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2023-05-31"
+            "Last_Status_Update": "2023-05-31 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

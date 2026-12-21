@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48838",
+            "Account_Number": "B48838",
             "Umbrella": "National Homes",
-            "Umbrella ID": "2488",
-            "VB_NAME": "National Homes (Brant) Inc.",
+            "Umbrella_ID": "2488",
+            "VB_Name": "National Homes (Brant) Inc.",
             "OPERATINGNAME": null,
             "CITY": "Concord",
-            "HCRA_INITIALLICENSEDATE": "2020-12-23",
+            "HCRA_INITIALLICENSEDATE": "2020-12-23 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-11-14 22:28:19.000 +0000",
-            "Expiry Date": "2024-12-24",
+            "HCRA_LICENSERENEWEDON": "2026-12-04T19:27:13.000Z",
+            "Expiry_Date": "2027-12-24 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "291 Edgeley Boulevard",
             "TELEPHONE": "905-669-9199",
             "FAX": "905-660-9894",
             "WEBSITEURL": "www.nationalhomes.com",
-            "EMAIL": "vilmamartire@nationalhomes.com",
+            "EMAIL": "vwong@nationalhomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 2,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 2,
+            "SUMM_FREEHOLD": 76,
+            "SUMM_CONDO": 134,
+            "SUMM_TOTAL": 210,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -885,15 +885,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Tyandaga Heights on the Park",
-            "Project Status": null,
+            "Condo_Project_Name": "Tyandaga Heights on the Park",
+            "Project_Status": "Pending",
             "Location": "BURLINGTON",
             "Address": " 2100 Brant Street ",
-            "# of Units": 134,
-            "# of Terminations": null,
+            "#_of_Units": 134,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47670",
+            "Account_Number": "B47670",
             "Umbrella": "Tridel",
-            "Umbrella ID": "796",
-            "VB_NAME": "Residences Of The Well Inc.",
+            "Umbrella_ID": "796",
+            "VB_Name": "Residences Of The Well Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2019-06-10",
+            "HCRA_INITIALLICENSEDATE": "2019-06-10 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-06-21 18:41:18.000 +0000",
-            "Expiry Date": "2024-06-11",
+            "HCRA_LICENSERENEWEDON": "2026-09-01T00:07:04.000Z",
+            "Expiry_Date": "2027-06-11 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "4800 Dufferin Street",
             "TELEPHONE": "416-661-9290",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "CMak@Tridel.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 517,
-            "SUMM_TOTAL": 517,
+            "SUMM_CONDO": 752,
+            "SUMM_TOTAL": 752,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -1243,35 +1243,36 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Tridel At The Well - Building C",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Tridel At The Well - Building C",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 455 Wellington St. W. ",
-            "# of Units": 98,
-            "# of Terminations": null,
+            "Address": "455 Wellington St. W.",
+            "#_of_Units": 98,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2024-05-29 00:00:00"
         },
         {
-            "Condo Project Name": "Tridel At The Well Classic Series II - Building D",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Tridel At The Well Classic Series II - Building D",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 480 Front St. W. ",
-            "# of Units": 258,
-            "# of Terminations": null,
+            "Address": "480 Front St. W.",
+            "#_of_Units": 258,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2024-02-15 00:00:00"
         },
         {
-            "Condo Project Name": "Tridel At The Well - Building E",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Tridel At The Well - Building E",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 470 Front St. W. ",
-            "# of Units": 400,
-            "# of Terminations": null,
+            "Address": "470 Front St. W.",
+            "#_of_Units": 400,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2023-12-13 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

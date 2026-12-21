@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47603",
+            "Account_Number": "B47603",
             "Umbrella": "Context",
-            "Umbrella ID": "11848069",
-            "VB_NAME": "New Lawrence Heights 5 Inc.",
+            "Umbrella_ID": "11848069",
+            "VB_Name": "New Lawrence Heights 5 Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2019-04-22",
+            "HCRA_INITIALLICENSEDATE": "2019-04-22 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-11 15:01:10.000 +0000",
-            "Expiry Date": "2024-04-23",
+            "HCRA_LICENSERENEWEDON": "2026-02-23T14:47:34.000Z",
+            "Expiry_Date": "2027-04-23 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "229 Yonge Street",
             "TELEPHONE": "416-863-0202",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "https://www.context.ca/",
             "EMAIL": "nthiessen@context.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 40,
+            "SUMM_TOTAL": 40,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -340,15 +340,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The New Lawrence Heights",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The New Lawrence Heights",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 1-87 Bredon Hill Crt. ",
-            "# of Units": 40,
-            "# of Terminations": null,
+            "Address": "Turtle Island Rd / Lawrence Heights Way,",
+            "#_of_Units": 40,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2025-07-23 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

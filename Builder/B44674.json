@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44674",
+            "Account_Number": "B44674",
             "Umbrella": "Centennial Construction",
-            "Umbrella ID": "12543394",
-            "VB_NAME": "Centennial Construction And Contracting (Niagara)",
+            "Umbrella_ID": "12543394",
+            "VB_Name": "Centennial Construction And Contracting (Niagara)",
             "OPERATINGNAME": "Centennial Homes Niagara Inc.",
             "CITY": "Niagara on the Lake",
-            "HCRA_INITIALLICENSEDATE": "2015-07-30",
+            "HCRA_INITIALLICENSEDATE": "2015-07-30 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-07-30 04:00:00.000 +0000",
-            "Expiry Date": "2024-07-31",
+            "HCRA_LICENSERENEWEDON": "2026-09-17T18:29:25.000Z",
+            "Expiry_Date": "2027-07-31 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "353 Townline Road",
             "TELEPHONE": "905-708-0123",
             "FAX": "905-708-0155",
             "WEBSITEURL": "www.centennialconstruction.ca",
             "EMAIL": "ddilalla@centennialconstruction.ca",
-            "ACCOUNTNUMBER": "B44674",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 290,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": 300,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 290,
+            "SUMM_TOTAL": 300,
             "SUMM_CC": 2,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -117,15 +117,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Carter Creek Estates",
-            "Project Status": null,
+            "Condo_Project_Name": "Carter Creek Estates",
+            "Project_Status": "Pending",
             "Location": "ST. CATHARINES",
             "Address": "60 Canterbury Dr.",
-            "# of Units": 29,
-            "# of Terminations": null,
+            "#_of_Units": 29,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44664",
+            "Account_Number": "B44664",
             "Umbrella": "Hanson Development Group",
-            "Umbrella ID": "12543657",
-            "VB_NAME": "Somerset Gables Inc.",
+            "Umbrella_ID": "12543657",
+            "VB_Name": "Somerset Gables Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2015-09-22",
+            "HCRA_INITIALLICENSEDATE": "2015-09-22 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-08-28 18:51:05.000 +0000",
-            "Expiry Date": "2024-09-23",
+            "HCRA_LICENSERENEWEDON": "2026-08-20T11:32:41.000Z",
+            "Expiry_Date": "2027-09-23 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "5700 Yonge Street",
             "TELEPHONE": "416-733-0902",
             "FAX": "416-733-0925",
             "WEBSITEURL": "www.seasonslittlelake.com",
             "EMAIL": "admin@seasonslittlelake.com",
-            "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
-            "TAB": null,
-            "BREACH": null,
+            "ACCOUNTNUMBER": "B44664",
+            "Total_Outstanding_Amount": 446168.76,
+            "TAB": 0,
+            "BREACH": 446168.76,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 103,
             "SUMM_TOTAL": 103,
-            "SUMM_CC": 1,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_CC": 4,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 391203.85,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 391203.85
         }
     ],
     "builderPDOs": [
@@ -91,35 +91,36 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Seasons on Little Lake",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Seasons on Little Lake",
+            "Project_Status": "Completed",
             "Location": "MIDLAND",
-            "Address": " 16831 Hwy 12 ",
-            "# of Units": 55,
-            "# of Terminations": null,
+            "Address": "Allison Lane",
+            "#_of_Units": 19,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-11-26"
+            "Last_Status_Update": "2024-01-23 00:00:00"
         },
         {
-            "Condo Project Name": "The Seasons on Little Lake",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Seasons on Little Lake",
+            "Project_Status": "Completed",
             "Location": "MIDLAND",
-            "Address": " 16831 Hwy 12 ",
-            "# of Units": 31,
-            "# of Terminations": null,
+            "Address": "16831 Hwy 12",
+            "#_of_Units": 31,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2023-09-05 00:00:00"
         },
         {
-            "Condo Project Name": "The Seasons on Little Lake",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "The Seasons on Little Lake",
+            "Project_Status": "Completed",
             "Location": "MIDLAND",
-            "Address": " 16831 Hwy 12 ",
-            "# of Units": 19,
-            "# of Terminations": null,
+            "Address": "16831 Hwy 12",
+            "#_of_Units": 55,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2021-11-26 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

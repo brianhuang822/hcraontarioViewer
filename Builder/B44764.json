@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44764",
+            "Account_Number": "B44764",
             "Umbrella": "Tricar",
-            "Umbrella ID": "12267660",
-            "VB_NAME": "Tricar Properties Limited",
+            "Umbrella_ID": "12267660",
+            "VB_Name": "Tricar Properties Limited",
             "OPERATINGNAME": null,
             "CITY": "London",
-            "HCRA_INITIALLICENSEDATE": "2015-09-21",
+            "HCRA_INITIALLICENSEDATE": "2015-09-21 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-12-04 14:21:27.000 +0000",
-            "Expiry Date": "2024-09-22",
+            "HCRA_LICENSERENEWEDON": "2026-12-03T19:23:30.000Z",
+            "Expiry_Date": "2027-09-22 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "3800 Colonel Talbot Road",
             "TELEPHONE": "519-652-8900",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "tricar.com",
             "EMAIL": "acarapella@tricar.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 1,
-            "SUMM_CONDO": 1149,
-            "SUMM_TOTAL": 1150,
+            "SUMM_CONDO": 1394,
+            "SUMM_TOTAL": 1395,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -189,135 +189,126 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Deer Ridge Point",
-            "Project Status": "In Progress",
-            "Location": "KITCHENER",
-            "Address": " 4286 King Street ",
-            "# of Units": 168,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Edgewater Condominiums",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Gordon Square III",
+            "Project_Status": "Completed",
             "Location": "GUELPH",
-            "Address": " 71 Wyndham St. S. ",
-            "# of Units": 139,
-            "# of Terminations": null,
+            "Address": "1882 Gordon St.",
+            "#_of_Units": 177,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2023-09-18"
+            "Last_Status_Update": "2026-03-31 00:00:00"
         },
         {
-            "Condo Project Name": "Northlink II Condominiums",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Westdel Condominiums Phase II",
+            "Project_Status": "Completed",
             "Location": "LONDON",
-            "Address": " 480 Callaway Rd. ",
-            "# of Units": 162,
-            "# of Terminations": null,
+            "Address": "1560 Upper West Ave.",
+            "#_of_Units": 52,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2023-05-10"
+            "Last_Status_Update": "2025-03-26 00:00:00"
         },
         {
-            "Condo Project Name": "Gordon Square II",
-            "Project Status": "Completed",
-            "Location": "GUELPH",
-            "Address": " 1880 Gordon St. ",
-            "# of Units": 173,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-05-06"
-        },
-        {
-            "Condo Project Name": "Northlink Condominiums",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Westdel Condominiums (Phase 1)",
+            "Project_Status": "Completed",
             "Location": "LONDON",
-            "Address": " 460 Callaway Rd. ",
-            "# of Units": 132,
-            "# of Terminations": null,
+            "Address": "1975 Fountain Grass Dr.",
+            "#_of_Units": 60,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-03-03"
+            "Last_Status_Update": "2024-05-13 00:00:00"
         },
         {
-            "Condo Project Name": "Gordon Square",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Edgewater Condominiums",
+            "Project_Status": "Completed",
             "Location": "GUELPH",
-            "Address": " 1878 Gordon St. ",
-            "# of Units": 171,
-            "# of Terminations": null,
+            "Address": "71 Wyndham St. S.",
+            "#_of_Units": 139,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-06-07"
+            "Last_Status_Update": "2023-09-18 00:00:00"
         },
         {
-            "Condo Project Name": "Villas of Avon II",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Northlink II Condominiums",
+            "Project_Status": "Completed",
+            "Location": "LONDON",
+            "Address": "480 Callaway Rd.",
+            "#_of_Units": 162,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2023-05-10 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Gordon Square II",
+            "Project_Status": "Completed",
+            "Location": "GUELPH",
+            "Address": "1880 Gordon St.",
+            "#_of_Units": 173,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2022-05-06 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Northlink Condominiums",
+            "Project_Status": "Completed",
+            "Location": "LONDON",
+            "Address": "460 Callaway Rd.",
+            "#_of_Units": 132,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2022-03-03 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Gordon Square",
+            "Project_Status": "Completed",
+            "Location": "GUELPH",
+            "Address": "1878 Gordon St.",
+            "#_of_Units": 171,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2021-06-07 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Villas of Avon II",
+            "Project_Status": "Completed",
             "Location": "STRATFORD",
             "Address": "235 John St.",
-            "# of Units": 50,
-            "# of Terminations": null,
+            "#_of_Units": 50,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-09-23"
+            "Last_Status_Update": "2019-09-23 00:00:00"
         },
         {
-            "Condo Project Name": "Parkwest Condominiums",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Parkwest Condominiums",
+            "Project_Status": "Completed",
             "Location": "LONDON",
             "Address": " 1200 Commissioners Rd. W. ",
-            "# of Units": 128,
-            "# of Terminations": null,
+            "#_of_Units": 128,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-09-10"
+            "Last_Status_Update": "2019-09-10 00:00:00"
         },
         {
-            "Condo Project Name": "Azure",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Azure",
+            "Project_Status": "Completed",
             "Location": "LONDON",
             "Address": " 505 Talbot St. ",
-            "# of Units": 198,
-            "# of Terminations": null,
+            "#_of_Units": 198,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-08-23"
+            "Last_Status_Update": "2018-08-23 00:00:00"
         },
         {
-            "Condo Project Name": "Villas of Avon",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Villas of Avon",
+            "Project_Status": "Completed",
             "Location": "STRATFORD",
             "Address": "255 John St.",
-            "# of Units": 51,
-            "# of Terminations": null,
+            "#_of_Units": 51,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-08-24"
-        },
-        {
-            "Condo Project Name": "The Westdel Condominiums (Phase 1)",
-            "Project Status": "In Progress",
-            "Location": "LONDON",
-            "Address": " 1975 Fountain Grass Dr. ",
-            "# of Units": 70,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
-        },
-        {
-            "Condo Project Name": "Gordon Square III",
-            "Project Status": "In Progress",
-            "Location": "GUELPH",
-            "Address": " 1882 Gordon St. ",
-            "# of Units": 180,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
-        },
-        {
-            "Condo Project Name": "The Westdel Condominiums Phase II",
-            "Project Status": "In Progress",
-            "Location": "LONDON",
-            "Address": " 1560 Upper West Ave. ",
-            "# of Units": 54,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2017-08-24 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

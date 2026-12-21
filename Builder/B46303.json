@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46303",
+            "Account_Number": "B46303",
             "Umbrella": "EBC Group",
-            "Umbrella ID": "12398455",
-            "VB_NAME": "Mapleview Developments Ltd.",
+            "Umbrella_ID": "12398455",
+            "VB_Name": "Mapleview Developments Ltd.",
             "OPERATINGNAME": null,
             "CITY": "Richmond Hill",
-            "HCRA_INITIALLICENSEDATE": "2017-10-02",
+            "HCRA_INITIALLICENSEDATE": "2017-10-02 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-08-25 19:11:56.000 +0000",
-            "Expiry Date": "2024-10-03",
+            "HCRA_LICENSERENEWEDON": "2017-10-02T04:00:00.000Z",
+            "Expiry_Date": "2024-10-03 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "30 Wertheim Court",
             "TELEPHONE": "905-731-5069",
             "FAX": "905-731-5269",
             "WEBSITEURL": "pacedevelopments.com",
             "EMAIL": "ramen@pacedev.ca",
-            "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
-            "TAB": null,
-            "BREACH": null,
+            "ACCOUNTNUMBER": "B46303",
+            "Total_Outstanding_Amount": 17225749.23,
+            "TAB": 17325.77,
+            "BREACH": 17208423.46,
             "SUMM_FREEHOLD": 92,
-            "SUMM_CONDO": 175,
-            "SUMM_TOTAL": 267,
-            "SUMM_CC": 1,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_CONDO": 220,
+            "SUMM_TOTAL": 312,
+            "SUMM_CC": 826,
+            "SUMM_MINOR": 674,
+            "SUMM_MINOR_AMT": 19103288.92,
+            "SUMM_MAJOR": 70,
+            "SUMM_MAJOR_AMT": 875312,
+            "SUMM_TOTAL_CLAIMS": 19978600.92
         }
     ],
     "builderPDOs": [
@@ -234,35 +234,124 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Urban North",
-            "Project Status": null,
+            "Condo_Project_Name": "Urban North",
+            "Project_Status": "Completed",
             "Location": "BARRIE",
-            "Address": " 700 & 725 Mapleview Dr. ",
-            "# of Units": 130,
-            "# of Terminations": null,
+            "Address": "Magnolia Lane",
+            "#_of_Units": 9,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2023-11-23 00:00:00"
         },
         {
-            "Condo Project Name": "Urban North",
-            "Project Status": null,
+            "Condo_Project_Name": "Urban North",
+            "Project_Status": "Completed",
             "Location": "BARRIE",
-            "Address": " 700 & 725 Mapleview Dr. ",
-            "# of Units": 118,
-            "# of Terminations": null,
+            "Address": "Appletree Lane",
+            "#_of_Units": 21,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2023-07-19 00:00:00"
         },
         {
-            "Condo Project Name": "Urban North",
-            "Project Status": "In Progress \u2013 Partial Cancellation of APS",
+            "Condo_Project_Name": "Urban North",
+            "Project_Status": "Cancelled",
             "Location": "BARRIE",
-            "Address": " 700-725 Mapleview Dr. ",
-            "# of Units": 102,
-            "# of Terminations": 9,
+            "Address": "Magnolia Lane / Appletree Lane",
+            "#_of_Units": 60,
+            "#_of_Terminations": 9,
             "HCRA_CANCELLATIONREASON": "Vendor unable to obtain satisfactory financing",
-            "Last Status Update": ""
+            "Last_Status_Update": "2023-03-24 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Urban North",
+            "Project_Status": "In Progress – Partial Cancellation of APS",
+            "Location": "BARRIE",
+            "Address": "Magnolia Lane / Appletree Lane",
+            "#_of_Units": 60,
+            "#_of_Terminations": 9,
+            "HCRA_CANCELLATIONREASON": "Vendor unable to obtain satisfactory financing",
+            "Last_Status_Update": "2023-03-24 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Urban North",
+            "Project_Status": "In Progress",
+            "Location": "BARRIE",
+            "Address": "Appletree Lane",
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Urban North",
+            "Project_Status": "Pending",
+            "Location": "BARRIE",
+            "Address": " 700 & 725 Mapleview Dr. ",
+            "#_of_Units": 118,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Urban North",
+            "Project_Status": "Pending",
+            "Location": "BARRIE",
+            "Address": " 700 & 725 Mapleview Dr. ",
+            "#_of_Units": 130,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": [
+        {
+            "NOP_ID": "71",
+            "LICENCE_NUMBER": "B46303",
+            "VB_IN_COMPLIANCE": "false",
+            "LICENCE_ACTION": "Disciplinary Action issued",
+            "STATUS_REASON": "Licensed",
+            "LICENSE_STATUS_DISPLAY_OBD": "Licensed",
+            "LICENSE_STATUS_SEQ": "3",
+            "LIC_ACTN_RNK": "1",
+            "DUE_DATE": "2023-11-10T00:00:00.000Z",
+            "COMPLETED_BY": null,
+            "CREATED_ON_DATE": "2024-10-11T00:00:00.000Z",
+            "SHOW_ON_OBD_FLAG": "true",
+            "LIC_JOIN_FLAG": "true",
+            "DATE_ISSUED": "2023-10-11T00:00:00.000Z",
+            "PROFILE_BANNER": null,
+            "CUSTOMER_VALUE": "Mapleview Developments Ltd.",
+            "OBD_HEADER_VALUE": "ALLEGATIONS",
+            "ACTION_VALUE": "Disciplinary Action issued",
+            "DOCUMENT_NAME": "Allegations Doc",
+            "SHAREPOINT_URL": "https://hcraontario.sharepoint.com/:b:/s/CRMProdPublic/IQAShnP1wciGSaapr-j8CZfPAcu5KX0f_cH75pfEnJ3UKKs",
+            "SYS_CREATION_USERID": "sqladminuser",
+            "SYS_CREATION_TS": "2026-12-20T05:05:46.527Z",
+            "SYS_LAST_MODIFIED_USERID": "sqladminuser",
+            "SYS_LAST_MODIFIED_TS": "2026-12-20T05:05:46.527Z"
+        }
+    ],
+    "builderInsolvency": [
+        {
+            "ACCOUNT": "Mapleview Developments Ltd.",
+            "LICENSE_NUMBER": "B46303",
+            "LICENSE_STATUS": "Licensed",
+            "OBD_BANNER_POSTED": "Yes",
+            "DOCUMENT_NAME": "Receivership Order",
+            "DOC_SHAREPOINT_URL": "https://hcraontario.sharepoint.com/:b:/s/CRMProdPublic/IQA73CCWiSNfSJK3cD9ckWNKAYfAkVQN6I9t3Ytlw78k5mk",
+            "CRM_FLAG_ADDED": "Yes",
+            "RELATED_ENTITIES": "Yes",
+            "INSOLVENCY_PROCEEDING_TYPE": "Receivership",
+            "INSOLVENCY_FIRM": "KSV Advisory",
+            "PROJECT_NAMES": null,
+            "INSPECTION_OPENED": "Yes",
+            "DECISION_DATE": "2024-03-21",
+            "DATE_HCRA_INFORMED": "2024-04-18",
+            "INSOLVENCY_POSTED_DATE": null,
+            "INSOLVENCY_DISSOLVED_DATE": null,
+            "OBD_INTEGRATION_FIELD": "{\"Account\":\"Mapleview Developments Ltd.\",\"licenceNumber\":\"B46303\",\"obdBannerPosted\":\"Yes\",\"DocumentName\":\"Receivership Order\",\"documentSharepointUrl\":\"https://hcraontario.sharepoint.com/:b:/s/CRMProdPublic/IQA73CCWiSNfSJK3cD9ckWNKAYfAkVQN6I9t3Ytlw78k5mk\"}"
+        }
+    ]
 }

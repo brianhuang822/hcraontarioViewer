@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48537",
+            "Account_Number": "B48537",
             "Umbrella": "Liberty Development",
-            "Umbrella ID": "11687838",
-            "VB_NAME": "1900403 Ontario Inc. in its capacity as general partner of and on behalf of 5081 Hurontario Phase 1 Limited Partnership",
+            "Umbrella_ID": "11687838",
+            "VB_Name": "1900403 Ontario Inc. in its capacity as general partner of and on behalf of 5081 Hurontario Phase 1 Limited Partnership",
             "OPERATINGNAME": null,
             "CITY": "Markham",
-            "HCRA_INITIALLICENSEDATE": "2020-08-19",
+            "HCRA_INITIALLICENSEDATE": "2020-08-19 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-07-06 20:38:40.000 +0000",
-            "Expiry Date": "2024-08-20",
+            "HCRA_LICENSERENEWEDON": "2026-06-29T19:12:53.000Z",
+            "Expiry_Date": "2027-08-20 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "3601 Highway 7 East",
             "TELEPHONE": "905-350-0100",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "libertydevelopment.ca",
             "EMAIL": "tarionadministrator@libertydevelopment.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 501,
+            "SUMM_TOTAL": 501,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -475,15 +475,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "5081 Hurontario St.",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "5081 Hurontario St.",
+            "Project_Status": "Completed",
             "Location": "MISSISSAUGA",
-            "Address": " 5105 Hurontario St. ",
-            "# of Units": 497,
-            "# of Terminations": null,
+            "Address": "5105 Hurontario St.",
+            "#_of_Units": 505,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2026-05-06 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

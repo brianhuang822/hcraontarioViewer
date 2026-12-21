@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47561",
-            "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Umbria Developers Inc.",
+            "Account_Number": "B47561",
+            "Umbrella": "Umbria Construction",
+            "Umbrella_ID": "500003261",
+            "VB_Name": "Umbria Developers Inc.",
             "OPERATINGNAME": null,
             "CITY": "Brampton",
-            "HCRA_INITIALLICENSEDATE": "2019-08-19",
+            "HCRA_INITIALLICENSEDATE": "2019-08-19 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-11-14 13:39:45.000 +0000",
-            "Expiry Date": "2024-08-20",
+            "HCRA_LICENSERENEWEDON": "2026-10-30T17:52:59.000Z",
+            "Expiry_Date": "2027-08-20 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1030 Queen Street West",
             "TELEPHONE": "905-497-8627",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "umbriadevelopers.com",
             "EMAIL": "s.kamal@umbriadevelopers.com",
             "ACCOUNTNUMBER": "B47561",
-            "Total Outstanding Amount": 0,
+            "Total_Outstanding_Amount": 0,
             "TAB": 0,
             "BREACH": 0,
-            "SUMM_FREEHOLD": 75,
+            "SUMM_FREEHOLD": 76,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 75,
-            "SUMM_CC": 4,
+            "SUMM_TOTAL": 76,
+            "SUMM_CC": 2,
             "SUMM_MINOR": 2,
-            "SUMM_MINOR_AMT": 26741.56,
+            "SUMM_MINOR_AMT": 29665.16,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 26741.56
+            "SUMM_TOTAL_CLAIMS": 29665.16
         }
     ],
     "builderPDOs": [
@@ -79,15 +79,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Downtown Aura",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Downtown Aura",
+            "Project_Status": "Cancelled",
             "Location": "BRAMPTON",
             "Address": " 12 Henderson Ave. ",
-            "# of Units": 148,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "#_of_Units": 148,
+            "#_of_Terminations": 70,
+            "HCRA_CANCELLATIONREASON": "Vendor unable to obtain satisfactory financing",
+            "Last_Status_Update": "2024-07-29 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

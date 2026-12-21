@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48002",
+            "Account_Number": "B48002",
             "Umbrella": "Reserve Properties",
-            "Umbrella ID": "12447920",
-            "VB_NAME": "110 Broadway Inc. ",
+            "Umbrella_ID": "12447920",
+            "VB_Name": "110 Broadway Inc. ",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2019-12-23",
+            "HCRA_INITIALLICENSEDATE": "2019-12-23 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-11-08 20:36:48.000 +0000",
-            "Expiry Date": "2024-12-24",
+            "HCRA_LICENSERENEWEDON": "2026-11-27T16:47:45.000Z",
+            "Expiry_Date": "2027-12-24 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "110 Eglinton Avenue East",
             "TELEPHONE": "416-440-2904",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "jeff@reserveinvest.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 689,
+            "SUMM_TOTAL": 689,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -167,15 +167,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Untitled Toronto",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Untitled Toronto",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 110-120 Broadway Ave. ",
-            "# of Units": 751,
-            "# of Terminations": null,
+            "Address": "110-120 Broadway Ave.",
+            "#_of_Units": 870,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2026-03-26 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

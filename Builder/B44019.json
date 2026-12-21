@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44019",
+            "Account_Number": "B44019",
             "Umbrella": "SLV HOMES",
-            "Umbrella ID": "12542087",
-            "VB_NAME": "2430808 Ontario Limited",
+            "Umbrella_ID": "12542087",
+            "VB_Name": "2430808 Ontario Limited",
             "OPERATINGNAME": null,
             "CITY": "Sudbury",
-            "HCRA_INITIALLICENSEDATE": "2014-10-08",
+            "HCRA_INITIALLICENSEDATE": "2014-10-08 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-09-28 20:57:40.000 +0000",
-            "Expiry Date": "2024-10-09",
+            "HCRA_LICENSERENEWEDON": "2026-11-27T21:40:10.000Z",
+            "Expiry_Date": "2027-10-09 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "715 Lorne Street",
             "TELEPHONE": "705-673-3133",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.slvhomes.ca",
             "EMAIL": "accounting@slvhomes.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 64,
+            "SUMM_FREEHOLD": 90,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 64,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_TOTAL": 90,
+            "SUMM_CC": 1,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 6600,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 6600
         }
     ],
     "builderPDOs": [
@@ -71,5 +71,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

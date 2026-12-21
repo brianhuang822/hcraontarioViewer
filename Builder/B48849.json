@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48849",
+            "Account_Number": "B48849",
             "Umbrella": "Sutherland Development Group",
-            "Umbrella ID": "3492",
-            "VB_NAME": "Sixteen Mile Land Corp.",
+            "Umbrella_ID": "3492",
+            "VB_Name": "Sixteen Mile Land Corp.",
             "OPERATINGNAME": null,
             "CITY": "Burlington",
-            "HCRA_INITIALLICENSEDATE": "2021-01-19",
+            "HCRA_INITIALLICENSEDATE": "2021-01-19 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-12-05 20:41:52.000 +0000",
-            "Expiry Date": "2025-01-20",
+            "HCRA_LICENSERENEWEDON": "2026-03-06T19:48:38.000Z",
+            "Expiry_Date": "2027-01-20 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "4151 Morris Drive",
             "TELEPHONE": "905-639-2330",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "sutherland4@bellnet.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 41,
+            "SUMM_TOTAL": 41,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -237,15 +237,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Creekside Condos",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Creekside Condos",
+            "Project_Status": "In Progress",
             "Location": "MILTON",
-            "Address": " 6439 Regional Road 25 ",
-            "# of Units": 108,
-            "# of Terminations": null,
+            "Address": "6415 Regional Road 25",
+            "#_of_Units": 108,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

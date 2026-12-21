@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47413",
+            "Account_Number": "B47413",
             "Umbrella": "Sakmet Developments",
-            "Umbrella ID": "12549482",
-            "VB_NAME": "See Path Group Inc.",
+            "Umbrella_ID": "12549482",
+            "VB_Name": "See Path Group Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2019-01-10",
+            "HCRA_INITIALLICENSEDATE": "2019-01-10 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-12-07 14:55:07.000 +0000",
-            "Expiry Date": "2025-01-11",
+            "HCRA_LICENSERENEWEDON": "2025-12-05T19:33:34.000Z",
+            "Expiry_Date": "2027-01-11 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "305 Milner Avenue",
             "TELEPHONE": "416-752-1109",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.sakmet.ca",
             "EMAIL": "nathan@sakmet.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 4,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 4,
+            "SUMM_FREEHOLD": 5,
+            "SUMM_CONDO": 10,
+            "SUMM_TOTAL": 15,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -117,15 +117,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Manors on Mayfield",
-            "Project Status": null,
+            "Condo_Project_Name": "Manors on Mayfield Whitby",
+            "Project_Status": "In Progress",
             "Location": "WHITBY",
-            "Address": " 780 Garden Street ",
-            "# of Units": 41,
-            "# of Terminations": null,
+            "Address": "780 Garden Street",
+            "#_of_Units": 41,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

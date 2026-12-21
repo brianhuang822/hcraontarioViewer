@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48977",
+            "Account_Number": "B48977",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Marlee Residences Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Marlee Residences Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2021-01-27",
+            "HCRA_INITIALLICENSEDATE": "2021-01-27 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-12-08 19:37:47.000 +0000",
-            "Expiry Date": "2025-01-28",
+            "HCRA_LICENSERENEWEDON": "2026-02-26T20:21:20.000Z",
+            "Expiry_Date": "2027-01-28 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "892A College Street",
             "TELEPHONE": "416-897-7491",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "https://www.livekultura.com",
             "EMAIL": "alex1749inc@gmail.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 19,
+            "SUMM_TOTAL": 19,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -107,15 +107,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Marla on the Park",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Marla on the Park",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 722 Marlee Avenue ",
-            "# of Units": 28,
-            "# of Terminations": null,
+            "Address": "722 Marlee Avenue",
+            "#_of_Units": 28,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2026-06-12 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

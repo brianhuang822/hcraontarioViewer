@@ -1,30 +1,30 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46794",
+            "Account_Number": "B46794",
             "Umbrella": "Wilson Corp",
-            "Umbrella ID": "500002369",
-            "VB_NAME": "5053745 Ontario Inc.",
+            "Umbrella_ID": "500002369",
+            "VB_Name": "5053745 Ontario Inc.",
             "OPERATINGNAME": "Wilson Developments",
             "CITY": "Mount Forest",
-            "HCRA_INITIALLICENSEDATE": "2018-04-25",
+            "HCRA_INITIALLICENSEDATE": "2018-04-25 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-18 18:10:00.000 +0000",
-            "Expiry Date": "2024-04-26",
+            "HCRA_LICENSERENEWEDON": "2026-02-27T13:44:48.000Z",
+            "Expiry_Date": "2027-04-26 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
-            "ADDRESS": "PO Box 7",
+            "ADDRESS": "237 Industrial Drive",
             "TELEPHONE": "519-509-8000",
             "FAX": null,
             "WEBSITEURL": " ",
             "EMAIL": "service@wilsoncorp.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 93,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 93,
-            "SUMM_CC": 0,
+            "SUMM_FREEHOLD": 119,
+            "SUMM_CONDO": 36,
+            "SUMM_TOTAL": 155,
+            "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -105,15 +105,46 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "440 Wellington",
-            "Project Status": null,
+            "Condo_Project_Name": "440 Wellington",
+            "Project_Status": "Completed",
             "Location": "MOUNT FOREST",
-            "Address": " 440 Wellington St E ",
-            "# of Units": 28,
-            "# of Terminations": null,
+            "Address": "440 Wellington St E",
+            "#_of_Units": 28,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2025-08-07 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Trailside",
+            "Project_Status": "Pending",
+            "Location": "MOUNT FOREST",
+            "Address": "461 Wellington St, East",
+            "#_of_Units": 26,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Trailside",
+            "Project_Status": "In Progress",
+            "Location": "MOUNT FOREST",
+            "Address": "461 Wellington St East",
+            "#_of_Units": 24,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Edgeview Mildmay",
+            "Project_Status": "Pending",
+            "Location": "MILDMAY",
+            "Address": "66 Absalom St.",
+            "#_of_Units": 25,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

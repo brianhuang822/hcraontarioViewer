@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47793",
+            "Account_Number": "B47793",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Evepark London GP Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Evepark London GP Inc.",
             "OPERATINGNAME": null,
             "CITY": "St. Jacobs",
-            "HCRA_INITIALLICENSEDATE": "2020-05-29",
+            "HCRA_INITIALLICENSEDATE": "2020-05-29 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-07-25 16:45:30.000 +0000",
-            "Expiry Date": "2024-05-30",
+            "HCRA_LICENSERENEWEDON": "2026-07-30T16:31:09.000Z",
+            "Expiry_Date": "2027-05-30 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "10 Front Street",
             "TELEPHONE": "519-664-3636",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.evepark.ca",
             "EMAIL": "dsatnik@s2etech.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -107,25 +107,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Eve Park London",
-            "Project Status": null,
+            "Condo_Project_Name": "Eve Park London",
+            "Project_Status": "Completed",
             "Location": "LONDON",
-            "Address": " 2062-2112 Lumen Drive ",
-            "# of Units": 42,
-            "# of Terminations": null,
+            "Address": "2062-2112 Lumen Drive",
+            "#_of_Units": 42,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Eve Park London",
-            "Project Status": "In Progress",
-            "Location": "LONDON",
-            "Address": " 2062-2112 Lumen Drive ",
-            "# of Units": 42,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2024-04-09 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

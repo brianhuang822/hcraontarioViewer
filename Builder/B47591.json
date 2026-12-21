@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47591",
+            "Account_Number": "B47591",
             "Umbrella": "Menkes Developments",
-            "Umbrella ID": "3322",
-            "VB_NAME": "Mobilio Residences Inc.",
+            "Umbrella_ID": "3322",
+            "VB_Name": "Mobilio Residences Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2019-04-30",
+            "HCRA_INITIALLICENSEDATE": "2019-04-30 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-21 14:26:06.000 +0000",
-            "Expiry Date": "2024-05-01",
+            "HCRA_LICENSERENEWEDON": "2026-04-10T18:36:33.000Z",
+            "Expiry_Date": "2027-05-01 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "4711 Yonge Street",
             "TELEPHONE": "416-491-2222",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.menkes.com",
             "EMAIL": "customercare@menkes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 745,
-            "SUMM_TOTAL": 745,
+            "SUMM_CONDO": 750,
+            "SUMM_TOTAL": 750,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -1009,35 +1009,36 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Mobilio",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Mobilio",
+            "Project_Status": "Completed",
             "Location": "VAUGHAN",
-            "Address": " 250 Interchange Way ",
-            "# of Units": 283,
-            "# of Terminations": null,
+            "Address": "60 Honeycrisp Crescent",
+            "#_of_Units": 225,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2023-05-05"
+            "Last_Status_Update": "2023-10-23 00:00:00"
         },
         {
-            "Condo Project Name": "Mobilio",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Mobilio",
+            "Project_Status": "Completed",
             "Location": "VAUGHAN",
-            "Address": " 10 Honeycrisp Crescent ",
-            "# of Units": 242,
-            "# of Terminations": null,
+            "Address": "38 Honeycrisp Crescent",
+            "#_of_Units": 283,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2023-03-08"
+            "Last_Status_Update": "2023-05-05 00:00:00"
         },
         {
-            "Condo Project Name": "Mobilio",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Mobilio",
+            "Project_Status": "Completed",
             "Location": "VAUGHAN",
-            "Address": " 250 Interchange Way ",
-            "# of Units": 225,
-            "# of Terminations": null,
+            "Address": "10 Honeycrisp Crescent",
+            "#_of_Units": 242,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2023-03-08 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

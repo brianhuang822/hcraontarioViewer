@@ -1,30 +1,30 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47742",
+            "Account_Number": "B47742",
             "Umbrella": "Gairloch Developments",
-            "Umbrella ID": "12550506",
-            "VB_NAME": "2639 Dundas Dev GP Inc.",
+            "Umbrella_ID": "12550506",
+            "VB_Name": "2639 Dundas Dev GP Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2020-05-08",
+            "HCRA_INITIALLICENSEDATE": "2020-05-08 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-07-05 18:35:36.000 +0000",
-            "Expiry Date": "2024-05-09",
+            "HCRA_LICENSERENEWEDON": "2026-07-02T19:31:44.000Z",
+            "Expiry_Date": "2027-05-09 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
-            "ADDRESS": "18 Hook Avenue",
+            "ADDRESS": "51 Vine Avenue",
             "TELEPHONE": "647-990-7004",
             "FAX": null,
             "WEBSITEURL": "www.gairloch.ca",
             "EMAIL": "andrew@gairloch.ca",
-            "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
-            "TAB": null,
-            "BREACH": null,
+            "ACCOUNTNUMBER": "B47742",
+            "Total_Outstanding_Amount": 0,
+            "TAB": 0,
+            "BREACH": 0,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
+            "SUMM_CONDO": 90,
+            "SUMM_TOTAL": 90,
+            "SUMM_CC": 2,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -151,15 +151,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Junction Point",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Junction Point",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 2639 Dundas St. W. ",
-            "# of Units": 111,
-            "# of Terminations": null,
+            "Address": "2625 Dundas St. W.",
+            "#_of_Units": 111,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2025-01-03 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

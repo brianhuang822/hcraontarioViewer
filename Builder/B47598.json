@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47598",
+            "Account_Number": "B47598",
             "Umbrella": "Menkes Developments",
-            "Umbrella ID": "3322",
-            "VB_NAME": "Mobilio Homes Ltd.",
+            "Umbrella_ID": "3322",
+            "VB_Name": "Mobilio Homes Ltd.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2019-04-30",
+            "HCRA_INITIALLICENSEDATE": "2019-04-30 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-19 15:13:39.000 +0000",
-            "Expiry Date": "2024-05-01",
+            "HCRA_LICENSERENEWEDON": "2026-04-10T18:35:38.000Z",
+            "Expiry_Date": "2027-05-01 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "4711 Yonge Street",
             "TELEPHONE": "416-491-2222",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "http://www.menkes.com",
             "EMAIL": "customercare@menkes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 133,
-            "SUMM_TOTAL": 133,
+            "SUMM_CONDO": 135,
+            "SUMM_TOTAL": 135,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -1009,15 +1009,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Mobilio",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Mobilio",
+            "Project_Status": "Completed",
             "Location": "VAUGHAN",
-            "Address": " 250 Interchange Way ",
-            "# of Units": 135,
-            "# of Terminations": null,
+            "Address": "Honey Crisp Cres./Mable Smith Way/Almond Blossom Mews",
+            "#_of_Units": 135,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2024-01-22 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

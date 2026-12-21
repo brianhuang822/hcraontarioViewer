@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48613",
+            "Account_Number": "B48613",
             "Umbrella": "Tridel",
-            "Umbrella ID": "796",
-            "VB_NAME": "Dundas Alexandra Park Residences Inc.",
+            "Umbrella_ID": "796",
+            "VB_Name": "Dundas Alexandra Park Residences Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2020-09-15",
+            "HCRA_INITIALLICENSEDATE": "2020-09-15 00:00:00",
             "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-10-03 15:20:24.000 +0000",
-            "Expiry Date": "2024-09-16",
+            "HCRA_LICENSERENEWEDON": "2026-08-28T20:42:14.000Z",
+            "Expiry_Date": "2027-09-16 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "4800 Dufferin Street",
             "TELEPHONE": "416-661-9290",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "https://www.tridel.com",
             "EMAIL": "CMak@Tridel.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
+            "SUMM_CONDO": 166,
+            "SUMM_TOTAL": 166,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -1271,15 +1271,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "MRKT Alexandra Park",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "MRKT Alexandra Park",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 111 Denison Ave. ",
-            "# of Units": 188,
-            "# of Terminations": null,
+            "Address": "115 Denison Ave.",
+            "#_of_Units": 188,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2025-11-13 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }
