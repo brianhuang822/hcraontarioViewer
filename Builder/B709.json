@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B709",
+            "Account_Number": "B709",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Shellstar Holdings Limited",
+            "Umbrella_ID": null,
+            "VB_Name": "Shellstar Holdings Limited",
             "OPERATINGNAME": null,
             "CITY": "Carp",
-            "HCRA_INITIALLICENSEDATE": "1983-03-30",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2023-04-13 22:06:56.000 +0000",
-            "Expiry Date": "2024-05-01",
+            "HCRA_INITIALLICENSEDATE": "1983-03-30 00:00:00",
+            "LICENCE_STATUS": "Expired",
+            "HCRA_LICENSERENEWEDON": "2026-05-01T05:00:56.000Z",
+            "Expiry_Date": "2026-05-01 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "PO BOX 530",
             "TELEPHONE": "613-831-9041",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.shellstarholdings.com",
             "EMAIL": "info@shellstarhomes.com",
             "ACCOUNTNUMBER": "B709",
-            "Total Outstanding Amount": 0,
+            "Total_Outstanding_Amount": 0,
             "TAB": 0,
             "BREACH": 0,
-            "SUMM_FREEHOLD": 23,
+            "SUMM_FREEHOLD": 20,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 23,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_TOTAL": 20,
+            "SUMM_CC": 1,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 17525,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 17525
         }
     ],
     "builderPDOs": [
@@ -71,5 +71,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }
