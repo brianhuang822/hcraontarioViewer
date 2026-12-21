@@ -1038,7 +1038,11 @@ function route() {
   const view = currentView();
   for (const v of VIEWS) $(`#view-${v}`).hidden = v !== view;
   for (const a of $$('.tabs a')) {
-    if (a.dataset.view === view) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
+    if (a.dataset.view === view) {
+      a.setAttribute('aria-current', 'page');
+      const tabs = a.parentElement;   // keep the active tab visible when the tab row scrolls (phones)
+      if (tabs.scrollWidth > tabs.clientWidth) tabs.scrollLeft = Math.max(0, a.offsetLeft - tabs.offsetLeft - 16);
+    } else a.removeAttribute('aria-current');
   }
   if (view === 'recent') showRecent();
   if (view === 'condos') showCondos();

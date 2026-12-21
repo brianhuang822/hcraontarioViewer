@@ -291,10 +291,19 @@ h1, h2, h3 { line-height: 1.2; }
   .top-inner { align-items: flex-start; padding-top: 12px; padding-bottom: 6px; gap: 6px; }
   .top h1 { font-size: 1.2rem; }
   .sub { display: none; }
-  .tabs { flex-wrap: nowrap; overflow-x: auto; width: 100%; scrollbar-width: none; margin: 0 -4px; }
+  .tabs { flex-wrap: nowrap; overflow-x: auto; width: 100%; scrollbar-width: none; margin: 0 -4px; padding-right: 24px;
+    -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 28px), transparent); mask-image: linear-gradient(to right, #000 calc(100% - 28px), transparent); }
   .tabs::-webkit-scrollbar { display: none; }
   .tabs a { padding: 6px 8px; font-size: .84rem; white-space: nowrap; flex: none; }
   .hbar-row { grid-template-columns: 9em minmax(40px, 1fr) 3em; }
+  /* condo results stack as cards instead of a wide table */
+  #condoTbl thead { display: none; }
+  #condoTbl tr { display: grid; grid-template-columns: minmax(0, 1fr) auto; border-bottom: 1px solid var(--hair); padding: 8px 0; }
+  #condoTbl td { border: 0; padding: 2px 2px; }
+  #condoTbl td:nth-child(1), #condoTbl td:nth-child(4) { grid-column: 1 / -1; }
+  #condoTbl td.num:not(:empty)::after { content: " units"; color: var(--ink-2); font-weight: 400; }
+  .condo-controls .inline-filter { width: 100%; }
+  .condo-controls input, .condo-controls select { flex: 1; min-width: 0; }
   .view.prose, #view-recent, .view.panel { padding: 4px 12px 16px; }
   .notice { font-size: .76rem; }
   .notice .wrap { padding-top: 6px; padding-bottom: 6px; }

@@ -380,6 +380,7 @@ def run_pool(items, work, label, stamp_keys, manifest, args, client, deadline):
     stop = threading.Event()
     lock = threading.Lock()
     started = time.monotonic()
+    calls_before = client.calls
 
     def run(item):
         if stop.is_set() or (deadline and time.monotonic() > deadline):
@@ -412,7 +413,7 @@ def run_pool(items, work, label, stamp_keys, manifest, args, client, deadline):
                         manifest[k] = stamp
                     if done % 250 == 0:
                         write_json_if_changed(MANIFEST, manifest, indent=None)
-                        rate = client.calls / max(1, time.monotonic() - started)
+                        rate = (client.calls - calls_before) / max(1, time.monotonic() - started)
                         print(f"  {done}/{len(items)} {label}, {changed} changed, {failed} failed, "
                               f"{rate:.1f} req/s", flush=True)
         except KeyboardInterrupt:

@@ -277,6 +277,8 @@ def test_build_end_to_end(tmp_path):
     import xml.dom.minidom
     xml.dom.minidom.parseString(feed)   # well-formed
     assert "Gone Bust Homes" not in feed  # its change window (2024 -> 2026) is too wide to date
+    ids = [line[4:-5] for line in feed.splitlines() if line.startswith("<id>")]
+    assert ids and not any(" " in i for i in ids)  # Atom ids must be valid IRIs
 
 
 def test_link_people_marks_same_group_and_orders_by_severity():

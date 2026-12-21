@@ -20,6 +20,7 @@ import os
 import re
 import statistics
 import sys
+import urllib.parse
 from datetime import date, datetime, timezone
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -863,7 +864,7 @@ def atom_feed(recent, changes, generated, names_by_id, today, days=120):
         out.append(f'<link href="{_xml(link)}"/>')
         if doc:
             out.append(f'<link rel="related" href="{_xml(doc)}"/>')
-        out.append(f"<id>{_xml(SITE_URL + '#' + uid)}</id>")
+        out.append(f"<id>{_xml(SITE_URL + '#' + urllib.parse.quote(uid, safe='-_.'))}</id>")
         out.append(f"<updated>{d}T00:00:00Z</updated>")
         out.append(f"<summary>{_xml(body)}</summary>")
         out.append("</entry>")
