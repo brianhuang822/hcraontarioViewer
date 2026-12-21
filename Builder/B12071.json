@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B12071",
+            "Account_Number": "B12071",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "703275 Ontario Limited.,",
+            "Umbrella_ID": null,
+            "VB_Name": "703275 Ontario Limited.,",
             "OPERATINGNAME": null,
             "CITY": "HAMILTON",
-            "HCRA_INITIALLICENSEDATE": "1976-01-02",
+            "HCRA_INITIALLICENSEDATE": "1976-01-02 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "1989-09-02 09:59:58.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "1989-09-02T09:59:58.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "P.O.Box 4085 Station d",
             "TELEPHONE": "(416)573-3589",
@@ -18,7 +18,7 @@
             "WEBSITEURL": null,
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -93,15 +93,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "165 BOLD ST. CONDO",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "165 BOLD ST. CONDO",
+            "Project_Status": "Completed",
             "Location": "HAMILTON",
             "Address": "165 Bold St.",
-            "# of Units": 24,
-            "# of Terminations": null,
+            "#_of_Units": 24,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1988-06-03"
+            "Last_Status_Update": "1988-06-03 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

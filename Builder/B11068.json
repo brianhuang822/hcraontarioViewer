@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B11068",
+            "Account_Number": "B11068",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Ivan Belbeck",
+            "Umbrella_ID": null,
+            "VB_Name": "Ivan Belbeck",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "9999-12-30",
+            "HCRA_INITIALLICENSEDATE": "9999-12-30 00:00:00",
             "LICENCE_STATUS": "Refused",
-            "HCRA_LICENSERENEWEDON": "1978-11-07 10:59:58.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "1978-11-07T10:59:58.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "TARION",
             "TELEPHONE": "(416)000-0000",
@@ -18,7 +18,7 @@
             "WEBSITEURL": null,
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -57,5 +57,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

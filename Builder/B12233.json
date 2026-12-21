@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B12233",
+            "Account_Number": "B12233",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "591613 Ontario Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "591613 Ontario Inc.",
             "OPERATINGNAME": null,
             "CITY": "DUNDAS",
-            "HCRA_INITIALLICENSEDATE": "9999-12-30",
+            "HCRA_INITIALLICENSEDATE": "9999-12-30 00:00:00",
             "LICENCE_STATUS": "Refused",
-            "HCRA_LICENSERENEWEDON": "1992-06-30 09:59:58.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "1992-06-30T09:59:58.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "153 Old Ancaster Road",
             "TELEPHONE": "(416)627-0864",
@@ -18,7 +18,7 @@
             "WEBSITEURL": null,
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -71,5 +71,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

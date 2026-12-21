@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B1073",
+            "Account_Number": "B1073",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Newcastle Development Corp./ovi",
+            "Umbrella_ID": null,
+            "VB_Name": "Newcastle Development Corp./ovi",
             "OPERATINGNAME": null,
             "CITY": "OTTAWA",
-            "HCRA_INITIALLICENSEDATE": "1985-07-24",
+            "HCRA_INITIALLICENSEDATE": "1985-07-24 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "1991-02-19 10:59:58.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "1991-02-19T10:59:58.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "237 Argyle Avenue, Suite 100",
             "TELEPHONE": "(613)238-7503",
@@ -18,18 +18,18 @@
             "WEBSITEURL": null,
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -86,15 +86,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "VILLAGE SQUARE CONDO",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "VILLAGE SQUARE CONDO",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": "310-320 Crichton St.",
-            "# of Units": 48,
-            "# of Terminations": null,
+            "#_of_Units": 48,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1987-05-08"
+            "Last_Status_Update": "1987-05-08 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

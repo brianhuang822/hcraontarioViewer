@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B11120",
+            "Account_Number": "B11120",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Albert Postma Construction Limited",
+            "Umbrella_ID": null,
+            "VB_Name": "Albert Postma Construction Limited",
             "OPERATINGNAME": "Aldor Homes",
             "CITY": "Dunnville",
-            "HCRA_INITIALLICENSEDATE": "1977-07-19",
+            "HCRA_INITIALLICENSEDATE": "1977-07-19 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2023-07-20 05:00:25.000 +0000",
-            "Expiry Date": "2023-07-20",
+            "HCRA_LICENSERENEWEDON": "2023-07-20T05:00:25.000Z",
+            "Expiry_Date": "2023-07-20 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "745 Marshall Road",
             "TELEPHONE": "905-774-6888",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "aldorhomes.ca",
             "EMAIL": "aldorhomes@gmail.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 41,
+            "SUMM_FREEHOLD": 35,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 41,
+            "SUMM_TOTAL": 35,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -85,5 +85,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

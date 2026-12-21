@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B10462",
+            "Account_Number": "B10462",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "609579 Ontario Ltd.",
+            "Umbrella_ID": null,
+            "VB_Name": "609579 Ontario Ltd.",
             "OPERATINGNAME": "Summit Development",
             "CITY": "ALLISTON",
-            "HCRA_INITIALLICENSEDATE": "9999-12-30",
+            "HCRA_INITIALLICENSEDATE": "9999-12-30 00:00:00",
             "LICENCE_STATUS": "Refused",
-            "HCRA_LICENSERENEWEDON": "1986-09-18 09:59:58.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "1986-09-18T09:59:58.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "18 Victoria St.E. Box 1004",
             "TELEPHONE": "(705)435-3188",
@@ -18,7 +18,7 @@
             "WEBSITEURL": null,
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -64,5 +64,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

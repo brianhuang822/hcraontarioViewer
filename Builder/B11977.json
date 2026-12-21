@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B11977",
+            "Account_Number": "B11977",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "632656 Ontario Limited",
+            "Umbrella_ID": null,
+            "VB_Name": "632656 Ontario Limited",
             "OPERATINGNAME": "Roseland Forest",
             "CITY": "HAMILTON",
-            "HCRA_INITIALLICENSEDATE": "1976-01-02",
+            "HCRA_INITIALLICENSEDATE": "1976-01-02 00:00:00",
             "LICENCE_STATUS": "Revoked",
-            "HCRA_LICENSERENEWEDON": "1989-05-07 09:59:58.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "1989-05-07T09:59:58.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "57 John Street South",
             "TELEPHONE": "416-527-3232",
@@ -18,7 +18,7 @@
             "WEBSITEURL": null,
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -65,15 +65,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": null,
-            "Project Status": "Completed",
+            "Condo_Project_Name": null,
+            "Project_Status": "Completed",
             "Location": "BURLINGTON",
             "Address": "3115 New St.",
-            "# of Units": 34,
-            "# of Terminations": null,
+            "#_of_Units": 34,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1988-11-08"
+            "Last_Status_Update": "1988-11-08 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

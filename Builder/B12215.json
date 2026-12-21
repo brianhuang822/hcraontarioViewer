@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B12215",
+            "Account_Number": "B12215",
             "Umbrella": "Sankar Construction",
-            "Umbrella ID": "12539744",
-            "VB_NAME": "Seeram Sankar",
+            "Umbrella_ID": "12539744",
+            "VB_Name": "Seeram Sankar",
             "OPERATINGNAME": "Sankar Construction",
             "CITY": "BRANTFORD",
-            "HCRA_INITIALLICENSEDATE": "1988-05-16",
+            "HCRA_INITIALLICENSEDATE": "1988-05-16 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2014-05-17 12:00:21.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2014-05-17T12:00:21.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "120 St. Andrews Dr.",
             "TELEPHONE": "519-753-5941",
@@ -18,18 +18,18 @@
             "WEBSITEURL": " ",
             "EMAIL": "samsankar516@hotmail.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 1,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 1,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -81,5 +81,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

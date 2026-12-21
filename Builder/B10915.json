@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B10915",
+            "Account_Number": "B10915",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Future Homes Construction Limited",
+            "Umbrella_ID": null,
+            "VB_Name": "Future Homes Construction Limited",
             "OPERATINGNAME": null,
             "CITY": "HAMILTON",
-            "HCRA_INITIALLICENSEDATE": "1977-02-01",
+            "HCRA_INITIALLICENSEDATE": "1977-02-01 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2000-02-01 23:45:23.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2000-02-01T23:45:23.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "25 Rymal Rd. W.",
             "TELEPHONE": "(905)318-0165",
@@ -18,18 +18,18 @@
             "WEBSITEURL": null,
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -64,5 +64,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

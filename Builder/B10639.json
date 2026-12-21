@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B10639",
+            "Account_Number": "B10639",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Steve Davis Construction Ltd.",
+            "Umbrella_ID": null,
+            "VB_Name": "Steve Davis Construction Ltd.",
             "OPERATINGNAME": null,
             "CITY": "Owen Sound",
-            "HCRA_INITIALLICENSEDATE": "1988-01-20",
+            "HCRA_INITIALLICENSEDATE": "1988-01-20 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2022-08-31 15:30:38.000 +0000",
-            "Expiry Date": "2022-01-08",
+            "HCRA_LICENSERENEWEDON": "2022-08-31T15:30:38.000Z",
+            "Expiry_Date": "2022-01-08 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "452 9th Street East",
             "TELEPHONE": "519-376-2443",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.stevedavisconstuction.ca",
             "EMAIL": "sdavisconstruction@bellnet.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 2,
+            "SUMM_FREEHOLD": 1,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 2,
+            "SUMM_TOTAL": 1,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -71,5 +71,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

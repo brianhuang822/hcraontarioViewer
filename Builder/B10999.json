@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B10999",
+            "Account_Number": "B10999",
             "Umbrella": "Carriage View Construction",
-            "Umbrella ID": "12539247",
-            "VB_NAME": "Zavarella Construction Ltd.",
+            "Umbrella_ID": "12539247",
+            "VB_Name": "Zavarella Construction Ltd.",
             "OPERATINGNAME": null,
             "CITY": "BRANTFORD",
-            "HCRA_INITIALLICENSEDATE": "1977-03-16",
+            "HCRA_INITIALLICENSEDATE": "1977-03-16 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2013-06-14 00:24:27.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2013-06-14T00:24:27.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "14 Kerr Shaver Terr.",
             "TELEPHONE": "519/209-4494",
             "FAX": null,
             "WEBSITEURL": "www.zavarellahomes.com",
             "EMAIL": "d.zavarella@rogers.com",
-            "ACCOUNTNUMBER": "B10999",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -89,25 +89,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Highland Ridge Condominiums",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Highland Ridge Condominiums",
+            "Project_Status": "Completed",
             "Location": "PARIS",
             "Address": "244 Dundas St. W.",
-            "# of Units": 13,
-            "# of Terminations": null,
+            "#_of_Units": 13,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2011-07-29"
+            "Last_Status_Update": "2011-07-29 00:00:00"
         },
         {
-            "Condo Project Name": "Vittoria Terrace Condominiums",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Vittoria Terrace Condominiums",
+            "Project_Status": "Completed",
             "Location": "BRANTFORD",
             "Address": "68 Fairview Drive",
-            "# of Units": 11,
-            "# of Terminations": null,
+            "#_of_Units": 11,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2008-06-11"
+            "Last_Status_Update": "2008-06-11 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

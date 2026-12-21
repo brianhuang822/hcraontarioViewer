@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B10985",
+            "Account_Number": "B10985",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Malatesta Brothers Construction Company Limited",
+            "Umbrella_ID": null,
+            "VB_Name": "Malatesta Brothers Construction Company Limited",
             "OPERATINGNAME": null,
             "CITY": "HAMILTON",
-            "HCRA_INITIALLICENSEDATE": "1977-03-02",
+            "HCRA_INITIALLICENSEDATE": "1977-03-02 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2021-07-31 04:15:21.000 +0000",
-            "Expiry Date": "2021-07-31",
+            "HCRA_LICENSERENEWEDON": "2021-07-31T04:15:21.000Z",
+            "Expiry_Date": "2021-07-31 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "6 Haskins Crt.",
             "TELEPHONE": "905/547-2542",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "goezgino@gmail.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 5,
+            "SUMM_FREEHOLD": 2,
             "SUMM_CONDO": 13,
-            "SUMM_TOTAL": 18,
+            "SUMM_TOTAL": 15,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -121,35 +121,36 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Sherman Heights Condominium",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Sherman Heights Condominium",
+            "Project_Status": "Completed",
             "Location": "HAMILTON",
             "Address": "1354 Upper Sherman Ave.",
-            "# of Units": 14,
-            "# of Terminations": null,
+            "#_of_Units": 14,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-10-06"
+            "Last_Status_Update": "2016-10-06 00:00:00"
         },
         {
-            "Condo Project Name": "Rembrandts South Condominiums",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Rembrandts South Condominiums",
+            "Project_Status": "Completed",
             "Location": "HAMILTON",
             "Address": "1540 Upper Gage Ave.",
-            "# of Units": 11,
-            "# of Terminations": null,
+            "#_of_Units": 11,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2012-05-07"
+            "Last_Status_Update": "2012-05-07 00:00:00"
         },
         {
-            "Condo Project Name": "The Rembrandt Condominiums",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Rembrandt Condominiums",
+            "Project_Status": "Completed",
             "Location": "HAMILTON",
             "Address": "1461 Upper Gage Ave",
-            "# of Units": 17,
-            "# of Terminations": null,
+            "#_of_Units": 17,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2008-04-04"
+            "Last_Status_Update": "2008-04-04 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

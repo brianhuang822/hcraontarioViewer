@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B12169",
+            "Account_Number": "B12169",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "William Curnew",
+            "Umbrella_ID": null,
+            "VB_Name": "William Curnew",
             "OPERATINGNAME": null,
             "CITY": "BRANTFORD",
-            "HCRA_INITIALLICENSEDATE": "9999-12-30",
+            "HCRA_INITIALLICENSEDATE": "9999-12-30 00:00:00",
             "LICENCE_STATUS": "Refused",
-            "HCRA_LICENSERENEWEDON": "1988-01-23 10:59:58.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "1988-01-23T10:59:58.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "108 Balmoral Drive",
             "TELEPHONE": "(519)758-5586",
@@ -18,7 +18,7 @@
             "WEBSITEURL": null,
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -57,5 +57,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

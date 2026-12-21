@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B11098",
+            "Account_Number": "B11098",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Fincup Holdings Ltd.",
+            "Umbrella_ID": null,
+            "VB_Name": "Fincup Holdings Ltd.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "9999-12-30",
+            "HCRA_INITIALLICENSEDATE": "9999-12-30 00:00:00",
             "LICENCE_STATUS": "Refused",
-            "HCRA_LICENSERENEWEDON": "1977-03-11 10:59:58.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "1977-03-11T10:59:58.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "TARION",
             "TELEPHONE": "(416)000-0000",
@@ -18,7 +18,7 @@
             "WEBSITEURL": null,
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -65,15 +65,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "JACKSON ST. CONDO",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "JACKSON ST. CONDO",
+            "Project_Status": "Completed",
             "Location": "HAMILTON",
             "Address": "222 Jackson St. W.",
-            "# of Units": 87,
-            "# of Terminations": null,
+            "#_of_Units": 87,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1977-12-23"
+            "Last_Status_Update": "1977-12-23 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B12250",
+            "Account_Number": "B12250",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "770582 Ontario Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "770582 Ontario Inc.",
             "OPERATINGNAME": "Karol Homes",
             "CITY": "DUNDAS",
-            "HCRA_INITIALLICENSEDATE": "9999-12-30",
+            "HCRA_INITIALLICENSEDATE": "9999-12-30 00:00:00",
             "LICENCE_STATUS": "Refused",
-            "HCRA_LICENSERENEWEDON": "1988-06-25 09:59:58.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "1988-06-25T09:59:58.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "71 Skyline Drive",
             "TELEPHONE": "(416)628-4976",
@@ -18,7 +18,7 @@
             "WEBSITEURL": null,
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -57,5 +57,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }
