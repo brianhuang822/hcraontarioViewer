@@ -21,10 +21,15 @@ def stats(h=0, cc=0, mi=0, ma=0, owed=0):
             "owed": owed, "tab": 0, "breach": 0}
 
 
-def rate(status="Licensed", own=None, group=None, charges=(), conditions=(), nops=(), insolvency=(), condos=(),
-         wr=GOOD):
-    return pdm.rate_entity(status, own, group, list(charges), list(conditions), list(nops),
-                           list(insolvency), list(condos), wr, TODAY)
+def rate(own=None, group=None, wr=GOOD):
+    return pdm.rate_entity(own, group, wr)
+
+
+def warn(status="Licensed", own=None, group=None, shown=None, charges=(), conditions=(), insolvency=(), condos=()):
+    """(flags, warnings, highest level) for a builder; shown is the record its figures come from."""
+    flags, out = pdm.warnings_for(status, own, group, shown or own, list(charges), list(conditions),
+                                  list(insolvency), list(condos), TODAY)
+    return flags, out, max((w[0] for w in out), default=0)
 
 
 # ---- normalisation -------------------------------------------------------------------------
@@ -90,13 +95,10 @@ def test_no_homes_or_too_little_history_is_not_rated():
         assert rating is None and basis is None
 
 
-def test_likely_range_moves_with_red_flags():
-    _, _, sb, _ = rate(own=stats(h=3000))
-    assert sb["final"] == 4.5 and sb["rng"] == [4.0, 4.8] and sb["cap"] is None
-    _, _, sb, _ = rate(status="Licensed with Conditions", own=stats(h=3000))
-    assert sb["final"] == 4.0 and sb["rng"] == [3.5, 4.3]
-    _, _, sb, _ = rate(status="Revoked", own=stats(h=3000))
-    assert sb["final"] == 1.0 and sb["rng"] == [1.0, 1.0]
+def test_score_is_the_warranty_record_alone():
+    rating, _, sb, _ = rate(own=stats(h=3000, owed=500000))
+    assert rating == sb["final"] == 4.5 and sb["rng"] == [4.0, 4.8]
+    assert "adj" not in sb and "cap" not in sb
 
 
 def test_confidence_needs_a_narrow_range_and_enough_homes():
@@ -116,64 +118,85 @@ def test_own_record_preferred_when_large_enough():
     assert basis == "o"
 
 
-def test_revoked_is_capped():
-    rating, _, sb, flags = rate(status="Revoked", own=stats(h=3000))
-    assert rating == 1.0 and sb["cap"] and flags & pdm.FLAG_BARRED
+# ---- licence and money warnings ----------------------------------------------------------------
+def test_clean_builder_has_no_warnings():
+    assert warn(own=stats(h=3000), condos=[{"st": "Completed"}]) == (0, [], 0)
 
 
-def test_insolvency_caps_at_1_5():
-    rating, _, _, flags = rate(own=stats(h=3000), insolvency=[{"end": ""}])
-    assert rating == 1.5 and flags & pdm.FLAG_INSOLVENT
+@pytest.mark.parametrize("status", ["Revoked", "Suspended", "Refused", pdm.TARION_CONVICTION])
+def test_barred_status_is_serious(status):
+    flags, out, level = warn(status=status, own=stats(h=3000))
+    assert flags & pdm.FLAG_BARRED and level == pdm.WARN_SERIOUS and out[0][1] == pdm.BARRED_WARNINGS[status]
 
 
-def test_nop_and_conditions_penalties():
-    base, _, _, _ = rate(own=stats(h=3000))
-    with_nop, _, _, flags = rate(status="Licensed - NOP Under Appeal", own=stats(h=3000))
-    assert flags & pdm.FLAG_NOP and with_nop == pytest.approx(base - 1.0, abs=0.06)
-    with_cond, _, _, flags = rate(status="Licensed with Conditions", own=stats(h=3000))
-    assert flags & pdm.FLAG_CONDITIONS and with_cond == pytest.approx(base - 0.5, abs=0.06)
+def test_insolvency_is_serious_until_it_ends():
+    flags, _, level = warn(own=stats(h=3000), insolvency=[{"end": ""}])
+    assert flags & pdm.FLAG_INSOLVENT and level == pdm.WARN_SERIOUS
+    assert warn(own=stats(h=3000), insolvency=[{"end": "2020-01-01"}]) == (0, [], 0)
 
 
-def test_recent_convictions_weigh_more_than_old():
-    recent = [{"s": "convicted", "dd": "2024-01-01", "cd": "2023-01-01"}]
-    old = [{"s": "convicted", "dd": "2005-01-01", "cd": "2004-01-01"}]
-    r_recent, _, _, _ = rate(own=stats(h=3000), charges=recent)
-    r_old, _, _, _ = rate(own=stats(h=3000), charges=old)
-    assert r_recent < r_old
+def test_nop_is_serious_and_conditions_are_not():
+    flags, _, level = warn(status="Licensed - NOP Under Appeal", own=stats(h=3000))
+    assert flags & pdm.FLAG_NOP and level == pdm.WARN_SERIOUS
+    flags, _, level = warn(status="Licensed with Conditions", own=stats(h=3000))
+    assert flags & pdm.FLAG_CONDITIONS and level == pdm.WARN_SOME
 
 
-def test_owed_penalty_scales_with_size():
-    small, _, sb_small, _ = rate(own=stats(h=100, owed=30000))
-    big, _, sb_big, _ = rate(own=stats(h=30000, owed=30000))
-    assert dict(sb_small["adj"])[next(iter(dict(sb_small["adj"])))] == -1.0
-    assert dict(sb_big["adj"])[next(iter(dict(sb_big["adj"])))] == -0.5
+def test_recent_convictions_are_serious_and_old_ones_are_not():
+    recent = {"s": "convicted", "dd": "2024-01-01", "cd": "2023-01-01"}
+    old = {"s": "convicted", "dd": "2005-01-01", "cd": "2004-01-01"}
+    assert warn(own=stats(h=3000), charges=[recent])[2] == pdm.WARN_SERIOUS
+    assert warn(own=stats(h=3000), charges=[old])[2] == pdm.WARN_SOME
+    flags, out, _ = warn(own=stats(h=3000), charges=[old, recent])
+    assert flags & pdm.FLAG_CONVICTED and [w[0] for w in out] == [pdm.WARN_SERIOUS, pdm.WARN_SOME]
 
 
-def test_group_basis_inherits_group_owed():
-    _, basis, sb, flags = rate(own=stats(h=0), group=stats(h=20000, owed=1000))
-    assert basis == "g" and flags & pdm.FLAG_OWES
-    assert any("Group owes" in a[0] for a in sb["adj"])
+def test_owed_to_tarion_is_judged_against_size():
+    assert warn(own=stats(h=100, owed=30000))[2] == pdm.WARN_SERIOUS
+    assert warn(own=stats(h=30000, owed=30000))[2] == pdm.WARN_SOME
 
 
-def test_flags_without_rating_still_reported():
-    rating, _, sb, flags = rate(status="Unlicensed", own=None,
-                                charges=[{"s": "charged", "dd": "", "cd": "2026-06-23"}])
-    assert rating is None and flags & pdm.FLAG_CHARGED and sb["adj"]
+def test_group_debt_shows_when_the_groups_figures_are_used():
+    group = stats(h=20000, owed=1000)
+    flags, out, _ = warn(own=stats(h=0), group=group, shown=group)
+    assert flags & pdm.FLAG_OWES and "group owes" in out[0][1]
+    assert warn(own=stats(h=500), group=group) == (0, [], 0)
 
 
-def test_cancelled_condo_penalty_scales_with_share():
-    base, _, _, _ = rate(own=stats(h=3000))
-    few, _, _, _ = rate(own=stats(h=3000), condos=[{"st": "Cancelled"}] * 2 + [{"st": "Completed"}] * 172)
-    all_, _, _, _ = rate(own=stats(h=3000), condos=[{"st": "Cancelled"}] * 2)
-    assert base - few == pytest.approx(0.5, abs=0.06)
-    assert base - all_ == pytest.approx(1.5, abs=0.06)
+def test_unrated_builders_still_get_warnings():
+    assert rate(own=None, wr=None)[0] is None
+    flags, out, _ = warn(status="Unlicensed", charges=[{"s": "charged", "dd": "", "cd": "2026-06-23"}])
+    assert flags & pdm.FLAG_CHARGED and out == [[pdm.WARN_SOME, "1 charge not yet resolved"]]
 
 
-def test_cancelled_condo_penalty_is_capped():
-    condos = [{"st": "Cancelled"}] * 5
-    base, _, _, _ = rate(own=stats(h=3000))
-    pen, _, _, flags = rate(own=stats(h=3000), condos=condos)
-    assert flags & pdm.FLAG_CONDO_CANCELLED and base - pen == pytest.approx(1.5, abs=0.06)
+def test_cancelled_condos_are_counted():
+    flags, out, level = warn(own=stats(h=3000), condos=[{"st": "Cancelled"}] * 2 + [{"st": "Completed"}] * 172)
+    assert flags & pdm.FLAG_CONDO_CANCELLED and level == pdm.WARN_SOME
+    assert out == [[pdm.WARN_SOME, "2 of 174 condo projects cancelled"]]
+
+
+def test_awards_reach_member_companies_and_keep_the_winning_year(tmp_path):
+    _write(tmp_path / "awards.json", {"years": {
+        "2019": {"sources": ["f", "w"], "rows": [["Small Volume", "Kelly Homes", 1, "900"], ["Small Volume", "Nobody", 0, ""]]},
+        "2020": {"sources": ["one"], "rows": [["Small Volume", "Kelly Homes", 0, "900"]]}}})
+    awards, sources = pdm.load_awards(str(tmp_path), {"900": [{"id": "B1", "n": "Kelly Homes Ltd."}]})
+    assert awards["900"] == [[2020, "Small Volume", 0, "Kelly Homes", ""], [2019, "Small Volume", 1, "Kelly Homes", ""]]
+    assert [r[4] for r in awards["B1"]] == ["900", "900"] and set(awards) == {"900", "B1"}
+    assert sources == {"2019": ["f", "w"], "2020": ["one", "one"]}
+    assert pdm.load_awards(str(tmp_path / "missing"), {}) == ({}, {})
+
+
+def test_awards_file_is_complete():
+    data = json.load(open(os.path.join(pdm.ROOT, "awards.json"), encoding="utf-8"))
+    known = {b["ACCOUNTNUMBER"] for b in map(pdm.norm_keys, json.load(open(os.path.join(pdm.ROOT, "builders.json"), encoding="utf-8")))}
+    ids = set()
+    for year, block in data["years"].items():
+        assert block["sources"] and all(u.startswith("https://") for u in block["sources"]), year
+        for cat, name, won, eid in block["rows"]:
+            assert cat in ("Small Volume", "Medium Volume", "Large Volume", "High-Rise") and name and won in (0, 1)
+            ids.add(eid)
+    # HCRA may drop or regroup a few over time. That must not block the weekly refresh, but a wave of misses means a typo.
+    assert len(ids - known - {""}) <= 0.1 * len(ids)
 
 
 # ---- shard hash must match the browser --------------------------------------------------------
@@ -231,6 +254,8 @@ def test_build_end_to_end(tmp_path):
                                                                     "Address": "1 Main St", "#_of_Units": 90}]})
     _write(root / "PDO" / "222.json", [{"CHARGE_ID": "C1", "CHARGE_TYPE": "ONHWPA - Sec 12", "CHARGE_DATE": "10/29/2012",
                                          "DISPOSITION_DATE": "4/2/2014", "DISPOSITION_TYPE": "Convicted Suspended Sentence"}])
+    _write(root / "awards.json", {"years": {"2020": {"sources": ["https://x.ca/"], "rows": [
+        ["Large Volume", "Big Group", 0, "900"], ["Small Volume", "Solo Homes", 1, "B2"], ["Small Volume", "Left", 1, "B999"]]}}})
     _write(root / "status_history.json", {"B5": [["Licensed", "2024-01-28"], ["Revoked", "2026-12-14"]],
                                           "B2": [["Licensed", "2024-01-28"]]})
     # A large, exactly-average builder so the fixture's "Ontario average" is realistic.
@@ -265,7 +290,7 @@ def test_build_end_to_end(tmp_path):
     assert shard["B2"]["sb"]["final"] == index["B2"]["r"]
     assert shard["B2"]["yr"] == [[2016, 30, 0, 0, 0, 0], [2024, 10, 0, 6, 0, 0]]
 
-    # People: B2 shares director/principal 111 with revoked B5 -> linked flag, but no score change.
+    # People: B2 shares director/principal 111 with revoked B5 -> linked warning, but no score change.
     # B2 was first licensed (Dec 20) after B5's revoked status was on HCRA's list (Dec 14) -> phoenix.
     assert index["B2"]["f"] & pdm.FLAG_LINKED and not index["B4"].get("f", 0) & pdm.FLAG_LINKED
     assert index["B2"]["f"] & pdm.FLAG_PHOENIX and not index["B4"].get("f", 0) & pdm.FLAG_PHOENIX
@@ -273,7 +298,9 @@ def test_build_end_to_end(tmp_path):
     assert shard["B2"]["lkn"] == 1
     assert [p[0] for p in shard["B2"]["pp"]] == ["111"]   # the sales contact is dropped
     assert "555" not in json.dumps(shard["B2"])            # contact details are never published
-    assert not any("LINK" in a[0] or "people" in a[0].lower() for a in shard["B2"]["sb"]["adj"])
+    assert index["B2"]["w"] == pdm.WARN_SOME and len(shard["B2"]["wn"]) == 2 and "w" not in index["B1"]
+    assert index["B2"]["aw"] == [1, 2020] and index["900"]["aw"] == [0, 2020] and index["B1"]["aw"] == [0, 2020, 1]
+    assert index["B2"]["t"] == "f" and index["B1"]["t"] and "t" not in index["B3"]   # home type for the filter
     b4 = json.load(open(out / "d" / f"{pdm.shard_of('B4'):02d}.json"))["B4"]
     assert index["B4"]["f"] & pdm.FLAG_PERSON_CONVICTED and b4["pp"][0][4] == 1
     person = json.load(open(out / "p" / f"{pdm.shard_of('111'):02d}.json"))["111"]
@@ -283,6 +310,7 @@ def test_build_end_to_end(tmp_path):
     # Status history, projects, insights, feed.
     b5 = json.load(open(out / "d" / f"{pdm.shard_of('B5'):02d}.json"))["B5"]
     assert b5["sh"][-1] == ["Revoked", "2026-12-14"]
+    assert index["B5"]["w"] == pdm.WARN_SERIOUS and b5["wn"][0] == [pdm.WARN_SERIOUS, "Licence revoked"]
     recent = json.load(open(out / "recent.json"))
     assert recent["changes"][0]["id"] == "B5" and recent["changes"][0]["since"] == "2024-01-28"
     projects = json.load(open(out / "projects.json"))
