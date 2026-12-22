@@ -43,7 +43,7 @@
   <section class="kpis" aria-label="Summary">
     <div class="kpi"><span class="kpi-label">Licensed builders</span><span class="kpi-value" id="kLicensed">–</span></div>
     <div class="kpi"><span class="kpi-label">Licensed and rated</span><span class="kpi-value" id="kRated">–</span></div>
-    <div class="kpi"><span class="kpi-label">Median rating, licensed</span><span class="kpi-value" id="kMedian">–</span></div>
+    <div class="kpi"><span class="kpi-label">Too little history to rate</span><span class="kpi-value" id="kFew">–</span></div>
     <div class="kpi"><span class="kpi-label">HCRA builder list as of</span><span class="kpi-value" id="kDate">–</span></div>
   </section>
 
@@ -80,7 +80,8 @@
             <option value="lt3">Below 3.0</option>
             <option value="rated">Rated only</option>
             <option value="own">Rated on its own record</option>
-            <option value="unrated">Not rated</option>
+            <option value="few">Too little history</option>
+            <option value="unrated">No warranty record</option>
           </select>
         </label>
         <label>Homes delivered
@@ -225,14 +226,20 @@
       <li><strong>Minor claims paid</strong>: Tarion paid a warranty claim because the builder didn't.</li>
       <li><strong>Major structural claims paid</strong>: structural defects. These count double.</li>
     </ul>
-    <p>Each rate is compared with the Ontario average across currently licensed builders (per 100 homes: conciliations <span data-pop="cc">–</span>, minor claims <span data-pop="mi">–</span>, major claims <span data-pop="ma">–</span>).</p>
-    <p>Small builders are pulled toward the average. A builder with 5 homes and no claims hasn't proven much, so every rate gets a prior worth <span data-param="priorEvents">1</span> "average" event per metric (empirical-Bayes, Gamma–Poisson shrinkage). The more homes a builder has, the more its own record counts.</p>
-    <p>An exactly average record scores <strong><span data-param="base">3.5</span></strong>. Each halving of the combined issue rate adds <span data-param="perDoubling">1.5</span> points and each doubling subtracts the same, clamped to 0.5–5.</p>
-    <p><strong>3.5 is the average rate, not the middle builder.</strong> A minority of builders account for most of the problems, so most builders do better than the average rate and score above 3.5. To show where a rating really sits, each profile with 50 or more homes also ranks it against <em>similar builders</em>: licensed builders with mostly the same type of home (90%+ freehold, 90%+ condo, or mixed) in the same size band (50–199, 200–999 or 1,000+ homes).</p>
-
-    <h3>2. Which record is used</h3>
-    <p>Many large builders set up a separate numbered company for each project, so a brand-new project company often has no delivered homes yet. If the company has fewer than <span data-param="minOwnHomes">25</span> delivered homes and belongs to a larger <em>related-company group</em> (companies sharing directors or officers), the group's record is used. The card then says "group record". Companies with no warranty data at all are shown as <strong>Not rated</strong>. They don't get a free 5.0.</p>
-
+    <p>The builder's record then gets a score from 1 to 5 by how it ranks against <strong><span id="nEst">about 2,100</span> established licensed builders</strong> (<span data-param="minHistory">25</span>+ homes with their related companies): <strong>5 is the best, 3 is the middle builder and 1 is the worst</strong>. Raw rates aren't comparable as they stand, so a statistical model first makes the comparison fair:</p>
+    <ul>
+      <li><strong>Timing.</strong> Problems usually surface one or two years after a home is delivered. Each year's problems are compared with the homes likely to show problems that year, at that year's Ontario rate. The very worst records are left out of that rate, so one builder's collapse doesn't make everyone else look better.</li>
+      <li><strong>Recent years count more.</strong> A year's weight halves every <span data-param="halfLife">3</span> years.</li>
+      <li><strong>Related companies.</strong> A short record is filled in with the record of the builder's related-company group, because companies run by the same people tend to have similar results.</li>
+      <li><strong>Size.</strong> What's still missing is filled in with the usual result for builders that size. Smaller builders have more problems per home on average, so a small builder with a clean record scores lower than a large one with a clean record. That's a statement about odds, not about that builder's work. The more homes a builder has, the more its own record decides.</li>
+    </ul>
+    <p>The <strong>likely range</strong> shows how sure the score is: given the size of the record, there's about an 80% chance the builder's true standing is inside it. With fewer than <span data-param="minHistory">25</span> homes (including related companies) and no problems, there is <strong>too little history to rate</strong> and no score is shown.</p>
+    <p>Profiles also give the plain figures. For comparison, the Ontario average per 100 homes is <span data-pop="cc">–</span> conciliations, <span data-pop="mi">–</span> minor claims and <span data-pop="ma">–</span> major claims, leaving out the builders with the very worst records (0.1% of homes; one insolvent builder alone had 18% of all conciliations). Profiles with 50 or more homes also rank the rating against <em>similar builders</em>: licensed, the same type of home (90%+ freehold, 90%+ condo, or mixed) and the same size band (50–199, 200–999, 1,000+ homes).</p>
+    <h4>Does it work?</h4>
+    <p>In December 2026 the method was tested on past years: builders were scored on data up to the end of 2021, 2022, 2023 and 2024, then checked against the next two years. Among established builders, the best-scored fifth went on to have 0.2× the average rate of conciliations and the worst-scored fifth 4.9×. That was a clear improvement on the method this site used before. A low score still isn't destiny: about half of the established builders with four or more past problems had no new one in the next two years.</p>
+    <p>The approach follows published work on rating providers fairly: <a href="https://arxiv.org/abs/1510.00842" rel="noopener" target="_blank">George, Ročková, Rosenbaum, Satopää and Silber</a> on hospital death rates (small hospitals should be compared using what's known about small hospitals, with uncertainty shown), Christiansen and Morris (1997) on modelling rates in groups, and <a href="https://ideas.repec.org/a/cup/astinb/v31y2001i02p337-348_00.html" rel="noopener" target="_blank">Pinquet, Guillén and Bolancé (2001)</a> on older claims predicting less. The code and the test are in the <a href="https://github.com/brianhuang822/hcraontarioViewer/blob/main/rating_model.py" rel="noopener" target="_blank">source</a>.</p>
+    <h3>2. Whose figures are shown</h3>
+    <p>Many large builders set up a separate numbered company for each project, so a brand-new project company often has no delivered homes yet. If the company has fewer than <span data-param="minOwnHomes">25</span> delivered homes and belongs to a larger <em>related-company group</em> (companies sharing directors or officers), the card says "group record" and the profile shows the group's figures. Companies with no homes at all are <strong>not rated</strong> instead of getting a free 5.0.</p>
     <h3>3. Regulatory adjustments (this company's own record)</h3>
     <table class="tbl compact">
       <thead><tr><th scope="col">Signal</th><th scope="col">Effect</th></tr></thead>
@@ -254,12 +261,13 @@
     <p>These flags <strong>don't change the rating</strong>. A link isn't wrongdoing, and HCRA's records don't say why each licence was refused or revoked. HCRA itself must consider the past conduct of an applicant's officers, directors and interested persons before granting a licence (New Home Construction Licensing Act, 2017, s. 38). Use the links to ask better questions, and read the linked builder's official profile. Sales contacts aren't included, and phone numbers aren't published here.</p>
 
     <h3>5. Confidence</h3>
-    <p>Low under 50 delivered homes, medium under 500, high at 500 and up. A low-confidence rating near 3.5 mostly means "not enough history to tell".</p>
-
+    <p>High when the likely range is at most 1 point wide, medium up to 2 points, low beyond that. Builders with under 100 homes (including related companies) never get high confidence, and builders under <span data-param="minHistory">25</span> are always low, because one problem can decide their score.</p>
     <h3>Limits you should know</h3>
     <ul>
-      <li>Warranty numbers cover the current calendar year and the 10 before it (now since <span data-param="homesSince">2016</span>). Older history isn't included. HCRA's own page calls these homes "under warranty", but its year-by-year figures show the count includes homes whose 7-year warranty has ended. The oldest year drops out each January, so counts fall then. Some long-inactive builders' figures were saved earlier and cover the 11 years up to then.</li>
+      <li>Warranty numbers cover the current calendar year and the 10 before it (now since <span data-param="homesSince">2016</span>). Older history isn't included. HCRA's own page calls these homes "under warranty", but its year-by-year figures show the count includes homes whose 7-year warranty has ended. The oldest year drops out each January, so counts fall then.</li>
       <li>Chargeable conciliations can include items the builder is still disputing.</li>
+      <li>The score ranks builders against each other. It can move a little when other builders' records change, and it doesn't measure how serious a conciliation was.</li>
+      <li>Condo builders have fewer conciliations and claims per home than freehold builders of the same size, so large condo builders fill the top of the list. To compare like with like, use the "similar builders" line on each profile.</li>
       <li>Group records mix many companies. A good group record doesn't guarantee every project company.</li>
       <li>Most active builders are refreshed regularly. Some long-inactive builders' details were last fetched <span id="oldestFetch">earlier</span>, and each profile shows its own fetch date.</li>
       <li>Things HCRA doesn't publish aren't here: online reviews, lawsuits, delays, quality of finishes.</li>
@@ -268,7 +276,7 @@
     </ul>
 
     <h3>History</h3>
-    <p>Each weekly refresh keeps a copy of every builder's rating, warranty figures and red flags whenever they change, and of every condo project's status. Profiles show a <strong>Record over time</strong> table once there's more than one copy. The earliest copy is from a January 2024 download of HCRA's directory. Its ratings use today's method on the figures as they were then, measured against that time's Ontario average. HCRA gives no date for pending or in-progress condo projects, so those show how long this site has seen the same status.</p>
+    <p>Each weekly refresh keeps a copy of every builder's rating, warranty figures and red flags whenever they change, and of every condo project's status. Profiles show a <strong>Record over time</strong> table once there's more than one copy. The earliest copy is from a January 2024 download of HCRA's directory. Ratings marked * in that table used the method this site had before December 2026 and can't be compared with later ones. The <strong>Year by year</strong> charts come from HCRA's own figures for each calendar year. HCRA gives no date for pending or in-progress condo projects, so those show how long this site has seen the same status.</p>
 
     <h3>Watchlist and feed</h3>
     <p>The watchlist lives only in your browser (local storage), and nothing about you is sent anywhere. The <a href="feed.xml">Atom/RSS feed</a> lists HCRA's recent actions and licence changes of the kind shown under HCRA actions.</p>

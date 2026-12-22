@@ -14,12 +14,13 @@ Outputs (all under docs/data/):
 History it keeps (repo root, appended only when something changes):
   rating_history.json  each builder's rating, warranty figures and red flags over time
   condo_history.json   each condo project's status over time
+It also reads yearly.json (homes and claims by calendar year, kept by scrape.py).
 
 Before writing anything it compares the new figures with the last build and stops with an
 error if the data looks broken (see sanity_problems); pass --force to override.
 
-The rating is this project's own calculation, NOT an HCRA rating. See METHODOLOGY below,
-which is also rendered on the site.
+The rating is this project's own calculation, NOT an HCRA rating. The warranty part is a
+statistical model (rating_model.py); red flags are then deducted (rate_entity).
 """
 
 import argparse
@@ -33,6 +34,8 @@ import sys
 import urllib.parse
 from datetime import date, datetime, timezone
 
+import rating_model as rm
+
 ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT_DIR = os.path.join(ROOT, "docs", "data")
 SHARDS = 64
@@ -42,11 +45,8 @@ UMBRELLA = "NULL/UMBRELLA"
 TARION_CONVICTION = "NULL/TarionConviction"
 
 # ---- rating parameters (documented on the site) -------------------------------------------
-PRIOR_EVENTS = 1.0          # Gamma-Poisson prior: equivalent to one "average" event per metric
-METRIC_WEIGHTS = {"cc": 1.0, "mi": 1.0, "ma": 2.0}
-BASE_SCORE = 3.5            # an exactly-average warranty record
-POINTS_PER_DOUBLING = 1.5   # each doubling (halving) of the issue rate costs (earns) this much
 MIN_OWN_HOMES = 25          # below this, prefer the related-group record when it is larger
+AVERAGE_TRIM = 0.001        # share of homes, with the worst records, left out of the displayed Ontario average
 RECENT_YEARS = 10
 CONDO_BASE = 0.5            # any cancelled condo project ...
 CONDO_SHARE = 1.0           # ... plus this times the share of the builder's condo projects cancelled
@@ -56,7 +56,7 @@ OWED_BIG_PER_HOME = 50      # ... at least this per home on record costs -1.0 in
 # HCRA labels its home counts "under warranty", but its yearly figures (api/builderProperties) show
 # they are the homes delivered in the current calendar year and the 10 before it, and that claims
 # and conciliations are counted over the same years. The oldest year drops out every January.
-HOMES_WINDOW_YEARS = 10
+HOMES_WINDOW_YEARS = rm.WINDOW_YEARS
 
 # "Similar builders" for the percentile shown beside a rating: same kind, home type and size band.
 PEER_BANDS = ((50, 200), (200, 1000), (1000, None))   # homes; smaller records say too little to rank
@@ -98,11 +98,16 @@ BARRED_STATUSES = ("Revoked", "Refused", "Suspended")
 
 # ---- history --------------------------------------------------------------------------------
 RATING_HISTORY = "rating_history.json"
+YEARLY = "yearly.json"
+RATING_METHOD_SINCE = "2026-12-21"   # ratings saved in the history before this used an older method
 CONDO_HISTORY = "condo_history.json"
 RATING_MOVE_MIN = 0.25      # a rating move this big is recorded even if the inputs didn't change
 CONDO_UNCHANGED_YEARS = 2   # pending/in-progress projects unchanged this long are pointed out
 MOVERS_MIN_HOMES = 50       # Insights "biggest moves": own record of at least this many homes, then and now
 MOVERS_MIN_DELTA = 0.5
+MOVERS_YEARS = 2             # ... comparing today with the end of the calendar year this many years back
+CONFIDENCE_WIDTHS = (1.0, 2.0)   # likely range at most this wide: high, medium confidence (else low)
+CONFIDENCE_HOMES = 100           # fewer homes than this (with related companies): medium confidence at most
 
 # ---- sanity checks before publishing ------------------------------------------------------------
 # A build is refused when a figure falls this far below the last published build: that is
@@ -178,6 +183,8 @@ def iso_date(v):
                 y, mo, d = m.groups()
             else:
                 mo, d, y = m.groups()
+            if int(y) >= 9000:     # HCRA's placeholder for "never", e.g. first licensed 9999-12-30
+                return ""
             try:
                 return date(int(y), int(mo), int(d)).isoformat()
             except ValueError:
@@ -523,9 +530,11 @@ def sanity_problems(meta, prev):
     """Reasons to refuse publishing this build, comparing it with the last published meta."""
     out = []
     lic = meta.get("licensed") or 0
-    share = (meta.get("ratedLicensed") or 0) / lic if lic else 0
+    # Builders with too little history to score still have a warranty record, so they count here.
+    recorded = lambda m: (m.get("ratedLicensed") or 0) + (m.get("fewLicensed") or 0)
+    share = recorded(meta) / lic if lic else 0
     if lic >= 1000 and share < SANITY_MIN_RATED_SHARE:
-        out.append(f"only {share:.0%} of licensed builders are rated (expected at least {SANITY_MIN_RATED_SHARE:.0%})")
+        out.append(f"only {share:.0%} of licensed builders have a warranty record (expected at least {SANITY_MIN_RATED_SHARE:.0%})")
     if not prev:
         return out
 
@@ -537,50 +546,106 @@ def sanity_problems(meta, prev):
             out.append(f"{k} fell from {old:,} to {new:,} (more than {1 - ratio:.0%})")
     plic = prev.get("licensed") or 0
     if plic and lic:
-        pshare = (prev.get("ratedLicensed") or 0) / plic
+        pshare = recorded(prev) / plic
         if share < pshare - SANITY_RATED_SHARE_DROP:
-            out.append(f"rated share of licensed builders fell from {pshare:.0%} to {share:.0%}")
+            out.append(f"share of licensed builders with a warranty record fell from {pshare:.0%} to {share:.0%}")
     if (prev.get("listDate") or "") > (meta.get("listDate") or ""):
         out.append(f"builder list date went backwards ({prev.get('listDate')} -> {meta.get('listDate')})")
     return out
 
 
 # ---- rating -----------------------------------------------------------------------------------
+def decimal_year(iso):
+    d = date.fromisoformat(iso)
+    return d.year + (d.timetuple().tm_yday - 1) / 366
+
+
+def yearly_rows(entry):
+    """{2019: [freehold, condo, conciliations, minor, major, minor $, major $]} from a yearly.json entry."""
+    return {int(y): v + [0] * (7 - len(v)) for y, v in entry[1].items()}
+
+
+def use_yearly(own, entry, fetched, list_year):
+    """(stats, yearly rows) with the counts taken from the year-by-year record, for the calendar
+    year of the builder list and the 10 before it. Falls back to (own, None) when the yearly record
+    is older than the summary and no longer adds up to it."""
+    if not own or not entry:
+        return own, None
+    rows = yearly_rows(entry)
+    if fetched > entry[0]:
+        y0 = int(fetched[:4])
+        t = [sum(v[c] for y, v in rows.items() if y0 - HOMES_WINDOW_YEARS <= y <= y0) for c in range(5)]
+        if [t[0] + t[1], t[2], t[3], t[4]] != [own["h"], own["cc"], own["mi"], own["ma"]]:
+            return own, None
+    rows = {y: v for y, v in rows.items() if list_year - HOMES_WINDOW_YEARS <= y <= list_year}
+    fh, co, cc, mi, ma, mia, maa = (sum(v[c] for v in rows.values()) for c in range(7))
+    return dict(own, h=fh + co, fh=fh, co=co, cc=cc, mi=mi, ma=ma, mia=round(mia, 2), maa=round(maa, 2),
+                tca=round(mia + maa, 2)), rows
+
+
+def model_years(own, rows, list_year):
+    """{year: [homes, conciliations, minor, major]} for the model. Without a year-by-year record the
+    totals are spread evenly over the window."""
+    if rows is not None:
+        return {y: [v[0] + v[1], v[2], v[3], v[4]] for y, v in rows.items()}
+    if not own or not (own["h"] or own["cc"] or own["mi"] or own["ma"]):
+        return {}
+    n = HOMES_WINDOW_YEARS + 1
+    return {y: [own[k] / n for k in ("h", "cc", "mi", "ma")] for y in range(list_year - HOMES_WINDOW_YEARS, list_year + 1)}
+
+
 def population_rates(stats_iter):
-    """Homes-weighted Ontario average issue rates per home, from currently licensed builders."""
-    h = cc = mi = ma = 0
-    for s in stats_iter:
-        if s["h"] > 0:
-            h += s["h"]
-            cc += s["cc"]
-            mi += s["mi"]
-            ma += s["ma"]
-    if h == 0:
-        return {"cc": 0.0067, "mi": 0.0024, "ma": 0.00007, "homes": 0}
-    # Guard against a zero rate (would make the prior degenerate).
-    return {"cc": max(cc / h, 1e-5), "mi": max(mi / h, 1e-5), "ma": max(ma / h, 1e-6), "homes": h}
+    """Ontario average problems per home among licensed builders, for display. Leaves out the builders with
+    the worst records that hold AVERAGE_TRIM of the homes: one insolvent builder had 18% of all conciliations."""
+    rows = sorted((s for s in stats_iter if s["h"] > 0), key=lambda s: rm.problems([0, s["cc"], s["mi"], s["ma"]]) / s["h"])
+    homes = sum(s["h"] for s in rows)
+    left = limit = homes * (1 - AVERAGE_TRIM)
+    out = {"cc": 0.0, "mi": 0.0, "ma": 0.0}
+    for s in rows:
+        part = min(1.0, left / s["h"])      # whoever straddles the line counts in proportion
+        for k in out:
+            out[k] += s[k] * part / limit
+        left -= s["h"]
+        if left <= 0:
+            break
+    return {**out, "homes": homes}
 
 
-def warranty_score(s, pop):
-    """Empirical-Bayes (Gamma-Poisson) shrinkage of each issue rate toward the Ontario average,
-    then a log-scale score: average record = 3.5, half the average issue rate = 5.0."""
-    rr = {}
-    for m in ("cc", "mi", "ma"):
-        p = pop[m]
-        k = PRIOR_EVENTS / p                       # prior strength in homes
-        post = (s[m] + PRIOR_EVENTS) / (s["h"] + k)
-        rr[m] = post / p
-    combined = sum(METRIC_WEIGHTS[m] * rr[m] for m in rr) / sum(METRIC_WEIGHTS.values())
-    score = BASE_SCORE - POINTS_PER_DOUBLING * math.log2(combined)
-    return max(0.5, min(5.0, score)), rr, combined
+def warranty_result(model, eid, kind):
+    """The model's score for a builder ("b") or related-company group ("u"), "few" when there's too
+    little history to score (under rm.MIN_HISTORY homes with related companies, and no problems),
+    or None without any homes on record."""
+    if kind == "u":
+        if model.ghomes.get(eid, 0) <= 0:
+            return None
+        size, seen, post = model.ghomes[eid], model.goe[eid][0], model.group_posterior(eid)
+    else:
+        if eid not in model.records or model.size(eid) <= 0:
+            return None
+        g = model.records[eid][0]
+        size, seen = model.size(eid), model.oe[eid][0] + model.goe.get(g, (0, 0))[0]
+        post = model.posterior(eid)
+    if size < rm.MIN_HISTORY and not seen:
+        return "few"
+    out = model.score(post)
+    out["own"] = model.own_share(eid) if kind == "b" else None
+    out["size"] = size
+    return out
 
 
-def confidence(h):
-    return 0 if h < 50 else 1 if h < 500 else 2
+def confidence(wr):
+    """0 low, 1 medium, 2 high, from how wide the likely range of the score is. With few homes a single
+    problem can decide the score, so those never get high confidence, however narrow the range."""
+    width = wr["hi"] - wr["lo"]
+    level = 2 if width <= CONFIDENCE_WIDTHS[0] else 1 if width <= CONFIDENCE_WIDTHS[1] else 0
+    return min(level, 0 if wr["size"] < rm.MIN_HISTORY else 1 if wr["size"] < CONFIDENCE_HOMES else 2)
 
 
-def rate_entity(status, own, group, charges, conditions, nops, insolvency, condos, pop, today):
-    """Returns (rating or None, basis 'o'/'g'/None, breakdown dict, flags)."""
+def rate_entity(status, own, group, charges, conditions, nops, insolvency, condos, wr, today):
+    """Returns (rating or None, basis 'o'/'g'/None, breakdown dict, flags).
+
+    wr is the warranty_result: the model's score, "few" or None. The basis says whose homes the
+    figures shown are: the builder's own, or its group's when it has under MIN_OWN_HOMES itself."""
     flags = 0
     adj = []
 
@@ -637,37 +702,37 @@ def rate_entity(status, own, group, charges, conditions, nops, insolvency, condo
     if status in STATUS_CAPS:
         flags |= FLAG_BARRED
 
-    breakdown = None
-    if stats is None:
+    if stats is None or not isinstance(wr, dict):
         return None, None, {"adj": adj} if adj else None, flags
 
-    ws, rr, combined = warranty_score(stats, pop)
-    final = ws + sum(a[1] for a in adj)
+    total = sum(a[1] for a in adj)
     cap = None
     if active_insolvency:
         cap = ["Insolvency proceeding", 1.5]
     if status in STATUS_CAPS and (cap is None or STATUS_CAPS[status] < cap[1]):
         cap = [f"Licence status: {status_label(status)}", STATUS_CAPS[status]]
-    if cap and final > cap[1]:
-        final = cap[1]
-    else:
+    top = cap[1] if cap else 5.0
+    clip = lambda v: round(max(0.5, min(top, v + total)), 1)
+    if cap and wr["s"] + total <= cap[1]:
         cap = None
-    final = round(max(0.5, min(5.0, final)), 1)
     breakdown = {
         "basis": basis,
         "h": stats["h"], "cc": stats["cc"], "mi": stats["mi"], "ma": stats["ma"],
-        "rr": {k: round(v, 2) for k, v in rr.items()},
-        "rrc": round(combined, 2),
-        "ws": round(ws, 2),
+        "ws": round(wr["s"], 2),            # score from the warranty record alone
+        "x": round(wr["x"], 2),             # estimated problem rate, middle established builder = 1
+        "p": round(wr["p"]),                # % of established licensed builders doing worse
+        "rng": [clip(wr["lo"]), clip(wr["hi"])],
         "adj": adj,
         "cap": cap,
-        "final": final,
+        "final": clip(wr["s"]),
+        "type": peer_type(stats),
     }
-    breakdown["type"] = peer_type(stats)
+    if wr["own"] is not None:
+        breakdown["own"] = round(100 * wr["own"])   # % of the estimate that comes from its own record
     if owed > 0:
         breakdown["owed"] = round(owed, 2)
         breakdown["owedBy"] = owed_by
-    return final, basis, breakdown, flags
+    return breakdown["final"], basis, breakdown, flags
 
 
 def peer_type(stats):
@@ -726,6 +791,9 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
     log = print if verbose else (lambda *a, **k: None)
     builders = load_json(os.path.join(root, "builders.json"), [])
     manifest = load_json(os.path.join(root, "fetch_manifest.json"), {}) or {}
+    yearly = load_json(os.path.join(root, YEARLY), {}) or {}
+    list_date = (manifest.get("_list") or LEGACY_FETCH_DATE)[:10]
+    list_year = int(list_date[:4])
     log(f"{len(builders)} entities in builders.json")
 
     # Pass 1: load raw data, extract everything.
@@ -748,7 +816,7 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
         if kind == "u":
             s = norm_keys((raw.get("umbrellaSummary") or [{}])[0])
             e["summ"] = s
-            e["own"] = summary_stats(s) if s else None
+            e["own"], e["yr"] = use_yearly(summary_stats(s) if s else None, yearly.get(eid), fetched, list_year)
             umbrella_stats[eid] = e["own"]
             mems = []
             for m in norm_list(raw.get("umbrellaMembers")):
@@ -764,7 +832,7 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
         else:
             s = norm_keys((raw.get("builderSummary") or [{}])[0])
             e["summ"] = s
-            e["own"] = summary_stats(s) if s else None
+            e["own"], e["yr"] = use_yearly(summary_stats(s) if s else None, yearly.get(eid), fetched, list_year)
             e["charges"] = extract_charges(norm_list(raw.get("builderConvictions")) + norm_list(raw.get("unlicensedSummary")))
             e["conditions"] = extract_conditions(norm_list(raw.get("builderConditions")))
             e["nops"] = extract_nops(norm_list(raw.get("builderNOPs")))
@@ -777,8 +845,8 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
 
     names = {e["id"]: text(e["row"].get("NAME")) for e in entities}
     pop = population_rates(e["own"] for e in entities if e["k"] == "b" and e["own"] and e["st"].startswith("Licensed"))
-    log(f"Ontario average per 100 homes: conciliations {pop['cc']*100:.3f}, minor {pop['mi']*100:.3f}, "
-        f"major {pop['ma']*100:.4f} (from {pop['homes']:,} homes)")
+    log(f"Ontario average per 100 homes, without the worst 0.1% of homes: conciliations {pop['cc']*100:.3f}, "
+        f"minor {pop['mi']*100:.3f}, major {pop['ma']*100:.4f} ({pop['homes']:,} homes in all)")
 
     # Related-company group of each entity.
     for e in entities:
@@ -786,6 +854,21 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
         if uid in ("None", "null", "0"):
             uid = ""
         e["uid"] = uid or (member_of.get(e["id"], "") if e["k"] != "u" else "")
+
+    # The warranty model (rating_model.py), today and as of a past year for the "biggest moves" list.
+    by_group = {e["id"]: model_years(e["own"], e["yr"], list_year) for e in entities if e["k"] == "u"}
+    by_group = {g: y for g, y in by_group.items() if y}
+    by_builder = {}
+    for e in entities:
+        if e["k"] == "b":
+            y = model_years(e["own"], e["yr"], list_year)
+            if y or e["uid"] in by_group:
+                by_builder[e["id"]] = (e["uid"], y, e["st"].startswith("Licensed"))
+    model = rm.Model(by_builder, by_group, decimal_year(list_date))
+    past = rm.Model(by_builder, by_group, float(list_year - MOVERS_YEARS + 1))
+    b0, b1, b2 = model.curve
+    log(f"Rating model: {len(model.ref):,} established licensed builders; size curve {b0:.2f}, {b1:.2f}, {b2:.3f}; "
+        f"prior strength {model.a:.2f} (builder), {model.a_group:.2f} (group)")
 
     # People: links between builders through shared principals/directors/officers.
     people_of = {e["id"]: e["people"] for e in entities if e.get("people")}
@@ -812,7 +895,6 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
         f"{len(links):,} builders share people with a builder that has a serious record")
 
     history = load_json(os.path.join(root, "status_history.json"), {}) or {}
-    list_date = (manifest.get("_list") or LEGACY_FETCH_DATE)[:10]
 
     # When each builder with a serious record had it on record, for the phoenix-pattern flag.
     pdates = {}
@@ -848,8 +930,9 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
         uname = text(s.get("UMBRELLA")) or (names.get(uid, "") if uid else "")
         group = umbrella_stats.get(uid) if uid else None
 
+        wr = warranty_result(model, e["id"], "u" if e["k"] == "u" else "b")
         rating, basis, breakdown, flags = rate_entity(
-            e["st"], own, group, e["charges"], e["conditions"], e["nops"], e["insolvency"], e["condos"], pop, today)
+            e["st"], own, group, e["charges"], e["conditions"], e["nops"], e["insolvency"], e["condos"], wr, today)
         lk = links.get(e["id"], [])
         if any(any(c in LINK_FLAG_REASONS for c in r[1]) for r in lk):
             flags |= FLAG_LINKED
@@ -874,10 +957,17 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
             entry["c"] = city
         if rating is not None:
             entry["r"] = rating
-            entry["cf"] = confidence(basis_h)
+            entry["cf"] = confidence(wr)
             if basis == "g":
                 entry["g"] = 1
+        elif wr == "few":
+            entry["few"] = 1        # some homes, but too little history for a score
         entry["h"] = own["h"] if own else 0
+        # The site takes it that a record with homes counts them from meta.homesSince, and one without
+        # from its fetch year; s0 is the first year when that isn't so.
+        old_copy = bool(e["fx"]) and int(e["fx"][:4]) != list_year
+        if old_copy and (e["yr"] is None) == bool(entry["h"]):
+            entry["s0"] = (int(e["fx"][:4]) if e["yr"] is None else list_year) - HOMES_WINDOW_YEARS
         if basis == "g":
             entry["gh"] = basis_h
         if flags:
@@ -908,6 +998,8 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
             detail["lic"] = lic
         if own:
             detail["own"] = own
+        if e["yr"]:
+            detail["yr"] = [[y] + v[:5] for y, v in sorted(e["yr"].items()) if any(v[:5])]
         if breakdown:
             detail["sb"] = breakdown
         for k in ("charges", "conditions", "nops", "insolvency", "condos"):
@@ -943,7 +1035,7 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
         rows = []
         for b in index:
             sb = shards[shard_of(b["id"])][b["id"]].get("sb") if b["k"] == kind and "r" in b else None
-            if sb and "h" in sb and (kind == "u" or b["st"].startswith("Licensed")):
+            if sb and (kind == "u" or b["st"].startswith("Licensed")):
                 # A company rated on its group's record is ranked, but isn't counted as a peer:
                 # one group's record would otherwise be counted once per project company.
                 rows.append((b["id"], b["r"], sb["h"], sb["type"], sb["basis"] == "o"))
@@ -1030,15 +1122,17 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
         "total": len(index),
         "licensed": len(licensed),
         "ratedLicensed": len(rated_licensed),
+        "fewLicensed": sum(1 for b in licensed if b.get("few")),
+        "established": len(model.ref),
         "medianLicensed": round(statistics.median(rated_licensed), 2) if rated_licensed else None,
         "statusCounts": dict(sorted(status_counts.items(), key=lambda kv: -kv[1])),
         "pop": {k: round(v * 100, 4) for k, v in pop.items() if k != "homes"},
         "popHomes": pop["homes"],
-        "params": {"priorEvents": PRIOR_EVENTS, "weights": METRIC_WEIGHTS, "base": BASE_SCORE,
-                   "perDoubling": POINTS_PER_DOUBLING, "minOwnHomes": MIN_OWN_HOMES,
+        "methodSince": RATING_METHOD_SINCE,
+        "params": {"minHistory": rm.MIN_HISTORY, "halfLife": rm.HALF_LIFE, "minOwnHomes": MIN_OWN_HOMES,
                    "recentYears": RECENT_YEARS, "owedBig": OWED_BIG, "owedBigPerHome": OWED_BIG_PER_HOME,
                    "condoBase": CONDO_BASE, "condoShare": CONDO_SHARE,
-                   "homesSince": int(list_date[:4]) - HOMES_WINDOW_YEARS,
+                   "homesSince": list_year - HOMES_WINDOW_YEARS,
                    "shards": SHARDS},
     }
 
@@ -1053,7 +1147,7 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
     first_load = [b for b in index if b["k"] == "u" or b["st"].startswith("Licensed")]
     later_load = [b for b in index if not (b["k"] == "u" or b["st"].startswith("Licensed"))]
     meta["more"] = len(later_load)
-    insights = build_insights(index, licensed, rating_hist, list_date)
+    insights = build_insights(index, licensed, rating_movers(licensed, model, past, list_year - MOVERS_YEARS))
 
     # Refuse to publish data that looks broken (a failed fetch, an API change) before writing anything.
     prev = (load_json(os.path.join(out_dir, "index.json"), {}) or {}).get("meta")
@@ -1087,7 +1181,8 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
     log(f"Wrote {len(index)} entities ({len(first_load):,} in a {size:.1f} MB first-load index, {len(later_load):,} "
         f"in a {size2:.1f} MB background index), {SHARDS} detail shards, {len(recent)} recent actions")
     log(f"History: {rating_changes:,} rating records and {condo_changes:,} condo statuses changed as of {list_date}")
-    log(f"Licensed builders: {len(licensed)}, rated: {len(rated_licensed)}, median rating {meta['medianLicensed']}")
+    log(f"Licensed builders: {len(licensed)}, rated: {len(rated_licensed)}, too little history: {meta['fewLicensed']}, "
+        f"median rating {meta['medianLicensed']}")
     lic_flags = {name: sum(1 for b in licensed if b.get("f", 0) & bit)
                  for name, bit in (("linked", FLAG_LINKED), ("personConvicted", FLAG_PERSON_CONVICTED),
                                    ("phoenix", FLAG_PHOENIX))}
@@ -1096,12 +1191,12 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
     return meta
 
 
-def build_insights(index, licensed, rating_hist=None, list_date=""):
+def build_insights(index, licensed, movers=None):
     """Province-wide figures for the Insights page (licensed builders unless noted)."""
     rated = [b for b in licensed if "r" in b]
-    bins = [0] * 10   # 0.5-wide bins: [0.5,1.0) ... [4.5,5.0]
+    bins = [0] * 9   # 0.5-wide bins: [0.5,1.0) ... [4.5,5.0]
     for b in rated:
-        bins[min(9, max(0, int((b["r"] - 0.5) / 0.5 + 1e-9)))] += 1
+        bins[min(8, max(0, int((b["r"] - 0.5) / 0.5 + 1e-9)))] += 1
     flag_names = [("owes", FLAG_OWES), ("conditions", FLAG_CONDITIONS), ("convicted", FLAG_CONVICTED),
                   ("insolvent", FLAG_INSOLVENT), ("condo", FLAG_CONDO_CANCELLED), ("nop", FLAG_NOP),
                   ("charged", FLAG_CHARGED), ("linked", FLAG_LINKED), ("personConvicted", FLAG_PERSON_CONVICTED),
@@ -1124,29 +1219,30 @@ def build_insights(index, licensed, rating_hist=None, list_date=""):
             years[b["y"]] = years.get(b["y"], 0) + 1
     conf = {name: sum(1 for b in rated if b.get("cf") == i) for i, name in enumerate(("low", "medium", "high"))}
     flagged = sum(1 for b in licensed if b.get("f", 0) & ~FLAG_BARRED)
-    return {"ratingBins": bins, "rated": len(rated), "unrated": len(licensed) - len(rated), "flagged": flagged,
+    few = sum(1 for b in licensed if b.get("few"))
+    return {"ratingBins": bins, "rated": len(rated), "few": few, "unrated": len(licensed) - len(rated) - few, "flagged": flagged,
             "flags": flags, "cities": cities[:40], "firstLicensed": sorted(years.items()),
             "confidence": conf, "groupBasis": sum(1 for b in rated if b.get("g")),
-            "movers": rating_movers(licensed, rating_hist or {}, list_date)}
+            "movers": movers}
 
 
-def rating_movers(licensed, rating_hist, list_date, top=10):
-    """How licensed builders' ratings moved since the earliest snapshot, judged only on their own
-    record of MOVERS_MIN_HOMES+ homes both then and now (so small samples don't dominate)."""
-    since = min((h[0][0] for h in rating_hist.values() if h), default="")
-    if not since or since >= list_date:
+def rating_movers(licensed, model, past, year, top=10):
+    """How licensed builders' warranty scores (before red flags) moved since the end of `year`: the same
+    method run on the record up to then. Only builders with MOVERS_MIN_HOMES+ homes of their own both
+    then and now, so small samples don't dominate."""
+    if not model.ref or not past.ref:
         return None
     rows = []
     for b in licensed:
-        h = rating_hist.get(b["id"])
-        if not h or h[0][0] != since or h[0][1] is None or b.get("r") is None or b.get("g"):
+        i = b["id"]
+        if "r" not in b or min(past.homes.get(i, 0), model.homes.get(i, 0)) < MOVERS_MIN_HOMES:
             continue
-        if h[0][2] < MOVERS_MIN_HOMES or b["h"] < MOVERS_MIN_HOMES:
-            continue
-        rows.append([b["id"], h[0][1], b["r"], h[0][2], b["h"]])
-    up = sorted((r for r in rows if r[2] - r[1] >= MOVERS_MIN_DELTA), key=lambda r: (r[1] - r[2], -r[4], r[0]))
-    down = sorted((r for r in rows if r[1] - r[2] >= MOVERS_MIN_DELTA), key=lambda r: (r[2] - r[1], -r[4], r[0]))
-    return {"since": since, "n": len(rows), "up": len(up), "down": len(down), "minDelta": MOVERS_MIN_DELTA,
+        was, now = (round(1 + 4 * m.share_worse(m.rate(i)), 1) for m in (past, model))
+        rows.append([i, was, now, round(past.homes[i]), round(model.homes[i])])
+    move = lambda r: round(r[2] - r[1], 1)
+    up = sorted((r for r in rows if move(r) >= MOVERS_MIN_DELTA), key=lambda r: (-move(r), -r[4], r[0]))
+    down = sorted((r for r in rows if move(r) <= -MOVERS_MIN_DELTA), key=lambda r: (move(r), -r[4], r[0]))
+    return {"since": f"{year}-12-31", "n": len(rows), "up": len(up), "down": len(down), "minDelta": MOVERS_MIN_DELTA,
             "minHomes": MOVERS_MIN_HOMES, "topUp": up[:top], "topDown": down[:top]}
 
 

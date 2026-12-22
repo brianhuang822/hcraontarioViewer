@@ -13,7 +13,7 @@ import process_data as pdm  # noqa: E402
 import scrape  # noqa: E402
 
 TODAY = date(2026, 12, 21)
-POP = {"cc": 0.007, "mi": 0.0025, "ma": 0.0002, "homes": 300000}
+GOOD = {"s": 4.5, "lo": 4.0, "hi": 4.8, "x": 0.3, "p": 88, "own": 0.9, "size": 3000}   # a good warranty record
 
 
 def stats(h=0, cc=0, mi=0, ma=0, owed=0):
@@ -21,9 +21,10 @@ def stats(h=0, cc=0, mi=0, ma=0, owed=0):
             "owed": owed, "tab": 0, "breach": 0}
 
 
-def rate(status="Licensed", own=None, group=None, charges=(), conditions=(), nops=(), insolvency=(), condos=()):
+def rate(status="Licensed", own=None, group=None, charges=(), conditions=(), nops=(), insolvency=(), condos=(),
+         wr=GOOD):
     return pdm.rate_entity(status, own, group, list(charges), list(conditions), list(nops),
-                           list(insolvency), list(condos), POP, TODAY)
+                           list(insolvency), list(condos), wr, TODAY)
 
 
 # ---- normalisation -------------------------------------------------------------------------
@@ -42,6 +43,7 @@ def test_norm_keys_unifies_2024_and_2026_api_field_names():
     ("NULL", ""),
     (None, ""),
     ("garbage", ""),
+    ("9999-12-30", ""),      # HCRA's placeholder for "never licensed"
 ])
 def test_iso_date(raw, expected):
     assert pdm.iso_date(raw) == expected
@@ -82,31 +84,25 @@ def test_conviction_classification():
 
 
 # ---- rating ---------------------------------------------------------------------------------
-def test_average_record_scores_base():
-    s = stats(h=10000, cc=70, mi=25, ma=2)
-    score, rr, combined = pdm.warranty_score(s, POP)
-    assert combined == pytest.approx(1.0, abs=0.02)
-    assert score == pytest.approx(pdm.BASE_SCORE, abs=0.05)
+def test_no_homes_or_too_little_history_is_not_rated():
+    for own, wr in ((stats(h=0), None), (stats(h=5), "few")):
+        rating, basis, _, _ = rate(own=own, wr=wr)
+        assert rating is None and basis is None
 
 
-def test_small_clean_builder_is_near_average_not_five():
-    score, _, _ = pdm.warranty_score(stats(h=5), POP)
-    assert 3.4 < score < 3.8
+def test_likely_range_moves_with_red_flags():
+    _, _, sb, _ = rate(own=stats(h=3000))
+    assert sb["final"] == 4.5 and sb["rng"] == [4.0, 4.8] and sb["cap"] is None
+    _, _, sb, _ = rate(status="Licensed with Conditions", own=stats(h=3000))
+    assert sb["final"] == 4.0 and sb["rng"] == [3.5, 4.3]
+    _, _, sb, _ = rate(status="Revoked", own=stats(h=3000))
+    assert sb["final"] == 1.0 and sb["rng"] == [1.0, 1.0]
 
 
-def test_large_clean_builder_scores_well():
-    score, _, _ = pdm.warranty_score(stats(h=3000), POP)
-    assert score > 4.3
-
-
-def test_bad_record_scores_low():
-    score, _, _ = pdm.warranty_score(stats(h=200, cc=20, mi=8), POP)
-    assert score < 1.5
-
-
-def test_no_homes_is_not_rated():
-    rating, basis, _, _ = rate(own=stats(h=0))
-    assert rating is None and basis is None
+def test_confidence_needs_a_narrow_range_and_enough_homes():
+    wr = lambda width, size: {"lo": 2.0, "hi": 2.0 + width, "size": size}
+    assert [pdm.confidence(wr(w, 5000)) for w in (0.6, 1.5, 3.0)] == [2, 1, 0]
+    assert pdm.confidence(wr(0.1, 60)) == 1 and pdm.confidence(wr(0.1, 10)) == 0
 
 
 def test_group_record_used_when_own_record_is_thin():
@@ -221,8 +217,11 @@ def test_build_end_to_end(tmp_path):
         {"NAME": "Solo Homes", "ACCOUNTNUMBER": "B2", "ADDRESS_2_CITY": "Ajax", "LICENSESTATUS": "Licensed"},
         {"NAME": "Ghost Inc", "ACCOUNTNUMBER": "B3", "LICENSESTATUS": "Expired"},
         {"NAME": "Anchor Homes", "ACCOUNTNUMBER": "B4", "LICENSESTATUS": "Licensed"},
+        {"NAME": "Tiny Homes", "ACCOUNTNUMBER": "B6", "LICENSESTATUS": "Licensed"},
         {"NAME": "Gone Bust Homes", "ACCOUNTNUMBER": "B5", "LICENSESTATUS": "Revoked"},
     ])
+    _write(root / "Builder" / "B6.json", {"builderSummary": [{"LICENCE_STATUS": "Licensed", "SUMM_TOTAL": 4}]})
+    _write(root / "yearly.json", {"B2": ["2026-12-21", {"2016": [30], "2024": [10, 0, 6]}]})
     pdo = lambda pid, name, role: {"TOUNIQUENUMBER": pid, "TO": name, "Relationship_Type": role,
                                    "STATUS": "Active", "PDO_CONTACT_INFO": "555-0100"}
     _write(root / "Builder" / "B5.json", {"builderSummary": [{"LICENCE_STATUS": "Revoked"}],
@@ -256,13 +255,15 @@ def test_build_end_to_end(tmp_path):
     out = tmp_path / "out"
     meta = pdm.build(root=str(root), out_dir=str(out), today=TODAY, verbose=False)
     index = _index(out)
-    assert meta["total"] == 6 and meta["licensed"] == 3 and meta["more"] == 2
+    assert meta["total"] == 7 and meta["licensed"] == 4 and meta["more"] == 2
     assert index["B1"]["g"] == 1 and index["B1"]["un"] == "Big Group" and index["B1"]["r"] > 3.5
-    assert index["B2"]["r"] < 3.5 and index["B2"]["c"] == "Ajax"
+    assert index["B2"]["r"] < 3 and index["B2"]["c"] == "Ajax"
+    assert index["B6"].get("few") == 1 and "r" not in index["B6"] and meta["fewLicensed"] == 1
     assert "r" not in index["B3"]  # no data -> not rated, never a free 5.0
     shard = json.load(open(out / "d" / f"{pdm.shard_of('B2'):02d}.json"))
     assert shard["B2"]["web"] == "https://solo.ca"
     assert shard["B2"]["sb"]["final"] == index["B2"]["r"]
+    assert shard["B2"]["yr"] == [[2016, 30, 0, 0, 0, 0], [2024, 10, 0, 6, 0, 0]]
 
     # People: B2 shares director/principal 111 with revoked B5 -> linked flag, but no score change.
     # B2 was first licensed (Dec 20) after B5's revoked status was on HCRA's list (Dec 14) -> phoenix.
@@ -304,7 +305,7 @@ def test_build_end_to_end(tmp_path):
     # Same day again: nothing new. A week later with more claims: a second copy, shown on the profile.
     pdm.build(root=str(root), out_dir=str(out), today=TODAY, verbose=False)
     assert json.load(open(root / "rating_history.json")) == rh
-    _write(root / "fetch_manifest.json", {"_list": "2026-12-28T07:41:00Z"})
+    _write(root / "fetch_manifest.json", {"_list": "2026-12-28T07:41:00Z", "Builder/B2": "2026-12-28T07:50:00Z"})
     b2 = json.load(open(root / "Builder" / "B2.json"))
     b2["builderSummary"][0]["SUMM_MINOR"] = 3
     _write(root / "Builder" / "B2.json", b2)
@@ -320,7 +321,7 @@ def test_build_end_to_end(tmp_path):
     with pytest.raises(pdm.DataCheckError, match="licensed fell"):
         pdm.build(root=str(root), out_dir=str(out), today=TODAY, verbose=False)
     assert (out / "index.json").read_text() == before
-    assert pdm.build(root=str(root), out_dir=str(out), today=TODAY, verbose=False, force=True)["licensed"] == 1
+    assert pdm.build(root=str(root), out_dir=str(out), today=TODAY, verbose=False, force=True)["licensed"] == 2
 
 
 def test_link_people_marks_same_group_and_orders_by_severity():
@@ -390,14 +391,14 @@ def test_dump_by_line_is_valid_json_with_one_key_per_line(tmp_path):
 
 
 def test_sanity_problems():
-    good = {"total": 48000, "licensed": 7000, "ratedLicensed": 5100, "popHomes": 470000, "projects": 7900,
+    good = {"total": 48000, "licensed": 7000, "ratedLicensed": 3200, "fewLicensed": 1900, "popHomes": 470000, "projects": 7900,
             "people": {"persons": 55000}, "listDate": "2026-12-21"}
     assert pdm.sanity_problems(good, None) == [] and pdm.sanity_problems(good, good) == []
-    week = dict(good, licensed=6900, ratedLicensed=5050, listDate="2026-12-28")
+    week = dict(good, licensed=6900, ratedLicensed=3180, listDate="2026-12-28")
     assert pdm.sanity_problems(week, good) == []
-    broken = dict(good, ratedLicensed=1200, popHomes=90000, people={"persons": 100})
+    broken = dict(good, ratedLicensed=700, fewLicensed=500, popHomes=90000, people={"persons": 100})
     msgs = " | ".join(pdm.sanity_problems(broken, good))
-    assert "rated" in msgs and "popHomes" in msgs and "persons" in msgs
+    assert "warranty record" in msgs and "popHomes" in msgs and "persons" in msgs
     assert pdm.sanity_problems(dict(good, listDate="2026-01-01"), good)   # older data than what's live
     assert pdm.sanity_problems({"total": 6, "licensed": 3, "ratedLicensed": 1}, None) == []   # tiny fixtures pass
 
@@ -546,3 +547,59 @@ def test_peer_ranks_fall_back_across_home_types_and_skip_group_rated():
     assert out["M"]["t"] == "" and out["M"]["n"] == 40 and out["M"]["p"] == 100
     assert out["G"]["n"] == 40 and out["G"]["p"] == 0       # ranked, but not a peer itself
     assert out["F0"]["n"] == 39
+
+
+# ---- year-by-year figures ------------------------------------------------------------------------
+def _yr(y, fh=0, co=0, cc=0, mi="0.00", ma="0.00", amt="0.00"):
+    return {"FOR_CALENDAR_YEAR": y, "Freehold_Posessions": str(fh), "Condo_Unit_Posessions": co, "Chargeable_Conciliation": cc,
+            "#_of_Claims_Minor": mi, "#_of_Claims_Major": ma, "Dollers_paid_in_Claims_Minor": amt, "Dollers_paid_in_Claims_Major": 0}
+
+
+def test_compact_yearly_adds_split_years_and_drops_totals_and_zeros():
+    rows = [_yr("2024", 5), _yr("2023", 2, 1, 1, "2.00", amt="1,500.50"), _yr("2024", 3), _yr("9999", 10, 1, 1), _yr("2020")]
+    assert scrape.compact_yearly(rows) == {"2023": [2, 1, 1, 2, 0, 1500.5], "2024": [8]}
+
+
+def test_plan_yearly_fetches_only_what_changed(tmp_path, monkeypatch):
+    monkeypatch.setattr(scrape, "ROOT", str(tmp_path))
+    summary = lambda h, cc=0: {"builderSummary": [{"SUMM_TOTAL": h, "SUMM_CC": cc}]}
+    ids = {"B1": summary(10), "B2": summary(12), "B3": summary(0), "B4": summary(500), "B5": summary(7), "B6": summary(9)}
+    for i, data in ids.items():
+        _write(tmp_path / "Builder" / f"{i}.json", data)
+    _write(tmp_path / "Umbrella" / "9.json", {"umbrellaSummary": [{"SUMM_TOTAL": 30}]})
+    builders = [{"ACCOUNTNUMBER": i, "LICENSESTATUS": "Licensed"} for i in ids] + [{"ACCOUNTNUMBER": "9", "LICENSESTATUS": scrape.UMBRELLA}]
+    manifest = {f"Builder/{i}": "2027-01-10T00:00:00Z" for i in ids}
+    manifest["Builder/B6"] = "2026-12-01T00:00:00Z"
+    yearly = {"B1": ["2026-12-20", {"2016": [4], "2020": [10]}],   # 2016 left HCRA's window in January: still matches
+              "B2": ["2026-12-20", {"2020": [10]}],                # two homes added since
+              "B5": ["2025-01-01", {"2020": [7]}],                 # matches, but due for its slow recheck
+              "B6": ["2026-12-20", {"2020": [8]}]}                 # newer than the summary: trusted
+    now = scrape.datetime(2027, 1, 12, tzinfo=scrape.timezone.utc)
+    assert scrape.plan_yearly(builders, manifest, yearly, 365, now) == [("Builder", "B4"), ("Umbrella", "9"), ("Builder", "B2"), ("Builder", "B5")]
+
+
+def test_fetch_yearly_keeps_old_data_when_nothing_comes_back():
+    class Client:
+        def __init__(self, rows): self.rows = rows
+        def get(self, path, params): return self.rows
+    yearly = {"B1": ["2026-01-01", {"2020": [7]}]}
+    with pytest.raises(RuntimeError):
+        scrape.fetch_yearly(Client([]), "Builder", "B1", yearly)
+    assert yearly["B1"][1] == {"2020": [7]}
+    assert scrape.fetch_yearly(Client([]), "Builder", "B2", yearly) and yearly["B2"][1] == {}   # nothing in the window
+    assert scrape.fetch_yearly(Client([_yr("2020", 8)]), "Builder", "B1", yearly) and yearly["B1"][1] == {"2020": [8]}
+
+
+def test_use_yearly_prefers_yearly_counts_unless_stale():
+    own = dict(stats(h=99, cc=1), owed=5)
+    entry = ["2026-12-20", {"2014": [50], "2020": [40, 10, 2, 0, 0, 0, 0]}]
+    out, rows = pdm.use_yearly(own, entry, "2024-01-28", 2026)      # older copy, other years: yearly wins
+    assert (out["h"], out["fh"], out["co"], out["cc"], out["owed"]) == (50, 40, 10, 2, 5) and list(rows) == [2020]
+    assert pdm.use_yearly(own, entry, "2026-12-27", 2026) == (own, None)   # summary changed since: keep it
+    assert pdm.model_years(own, None, 2026)[2020][0] == pytest.approx(9)   # totals spread over 11 years
+
+
+def test_ontario_average_ignores_one_collapse():
+    normal = [stats(h=100, cc=1, mi=1) for _ in range(200)]
+    pop = pdm.population_rates(normal + [stats(h=15, cc=900)])
+    assert pop["cc"] == pytest.approx(0.01) and pop["homes"] == 20015

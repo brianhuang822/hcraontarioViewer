@@ -21,6 +21,9 @@ convictions of a builder's principals, directors and officers);
 process_data.py normalises them.
 A file is only rewritten when its content changes, so git diffs stay meaningful.
 Fetch dates live in fetch_manifest.json so the UI can show how fresh each record is.
+
+Year-by-year homes and claims (yearly.json, compact) are fetched for every builder and group
+with homes or claims, then again only when the record's totals no longer match them.
 """
 
 import argparse
@@ -44,6 +47,7 @@ MANIFEST = os.path.join(ROOT, "fetch_manifest.json")
 BUILDERS_LIST = os.path.join(ROOT, "builders.json")
 RECENT_ACTIONS = os.path.join(ROOT, "recent_actions.json")
 STATUS_HISTORY = os.path.join(ROOT, "status_history.json")
+YEARLY = os.path.join(ROOT, "yearly.json")
 # Date of the original bulk download; used for cache files that predate the manifest.
 LEGACY_FETCH_DATE = "2024-01-28"
 
@@ -64,6 +68,12 @@ UMBRELLA_ENDPOINTS = {
 }
 UNLICENSED_ENDPOINTS = {"unlicensedSummary": "unlicensedsummary"}
 PERSON_ENDPOINT = "pdoConvictions"
+YEARLY_ENDPOINTS = {"Builder": "builderProperties", "Umbrella": "umbrellaproperties"}
+# Columns of a yearly.json row (trailing zeros dropped), and how to total them to match a summary.
+YEARLY_FIELDS = ("Freehold_Posessions", "Condo_Unit_Posessions", "Chargeable_Conciliation", "#_of_Claims_Minor",
+                 "#_of_Claims_Major", "Dollers_paid_in_Claims_Minor", "Dollers_paid_in_Claims_Major")
+YEARLY_CHECKS = (("SUMM_TOTAL", (0, 1)), ("SUMM_CC", (2,)), ("SUMM_MINOR", (3,)), ("SUMM_MAJOR", (4,)))
+WINDOW_YEARS = 10      # HCRA's figures cover the calendar year of the fetch and the 10 before it
 PDO_KEY = "builderPDOs"
 # Roles that tie a person to how a builder is run. Sales contacts are excluded.
 CONTROL_ROLES = {"Principal", "Director", "Officer"}
@@ -427,6 +437,81 @@ def fetch_entity(client, kind, bid, folder, endpoints):
     return changed
 
 
+def to_number(v):
+    try:
+        return float(str(v if v is not None else 0).replace(",", "") or 0)
+    except ValueError:
+        return 0.0
+
+
+def compact_yearly(rows):
+    """{"2019": [freehold, condo, conciliations, minor, major, minor $, major $]} from a yearly response.
+
+    HCRA sometimes splits a year over several rows; they are added up. Year 9999 is its total row."""
+    out = {}
+    for r in rows:
+        y = str(r.get("FOR_CALENDAR_YEAR") or "")
+        if not y.isdigit() or y == "9999":
+            continue
+        vals = [to_number(r.get(k)) for k in YEARLY_FIELDS]
+        out[y] = [a + b for a, b in zip(out.get(y, [0.0] * len(vals)), vals)]
+    for y in list(out):
+        vals = [int(v) if v == int(v) else round(v, 2) for v in out[y]]
+        while vals and not vals[-1]:
+            vals.pop()
+        if vals:
+            out[y] = vals
+        else:
+            del out[y]
+    return dict(sorted(out.items()))
+
+
+def yearly_matches(entry, summary, fetched):
+    """Does a yearly.json entry add up to a summary fetched on this date?"""
+    first = int(fetched[:4]) - WINDOW_YEARS
+    rows = [v + [0] * (len(YEARLY_FIELDS) - len(v)) for y, v in entry[1].items() if first <= int(y) <= int(fetched[:4])]
+    return all(abs(sum(r[c] for r in rows for c in cols) - to_number(summary.get(k))) < 0.5 for k, cols in YEARLY_CHECKS)
+
+
+def plan_yearly(builders, manifest, yearly, max_age_days, now=None):
+    """[(folder, id)] whose year-by-year figures are missing or no longer match the record's totals.
+
+    max_age_days is a slow safety net for corrections that move a claim between years."""
+    due = []
+    for b in builders:
+        status = b.get("LICENSESTATUS") or ""
+        if status == TARION_CONVICTION:
+            continue
+        folder, key = ("Umbrella", "umbrellaSummary") if status == UMBRELLA else ("Builder", "builderSummary")
+        bid = b["ACCOUNTNUMBER"]
+        data = read_json(os.path.join(ROOT, folder, f"{bid}.json"), {}) or {}
+        summary = (data.get(key) or [None])[0] if isinstance(data, dict) else None
+        if not isinstance(summary, dict):
+            continue
+        entry = yearly.get(bid)
+        homes = to_number(summary.get("SUMM_TOTAL"))
+        if not entry:
+            if any(to_number(summary.get(k)) for k, _ in YEARLY_CHECKS):
+                due.append((-homes, folder, bid))
+            continue
+        fetched = (manifest.get(f"{folder}/{bid}") or LEGACY_FETCH_DATE)[:10]
+        if (fetched > entry[0] and not yearly_matches(entry, summary, fetched)) or is_stale(entry[0], bid, max_age_days, now):
+            due.append((-homes, folder, bid))
+    return [(folder, bid) for _, folder, bid in sorted(due)]
+
+
+def fetch_yearly(client, folder, bid, yearly):
+    rows = client.get(YEARLY_ENDPOINTS[folder], {"id": bid})
+    first = str(datetime.now(timezone.utc).year - WINDOW_YEARS)
+    expected = any(y >= first for y in (yearly.get(bid) or ["", {}])[1])
+    if not isinstance(rows, list) or (not rows and expected):
+        raise RuntimeError(f"{YEARLY_ENDPOINTS[folder]} {bid}: nothing returned")
+    new = compact_yearly(rows)     # may be empty: every home was delivered before the window
+    changed = not yearly.get(bid) or yearly[bid][1] != new
+    yearly[bid] = [now_iso()[:10], new]
+    return changed
+
+
 def run_pool(items, work, label, stamp_keys, manifest, args, client, deadline):
     """Run work(item) over items with a thread pool; stamp manifest keys on success.
 
@@ -491,6 +576,8 @@ def main(argv=None):
                          "of it so refreshes spread across runs (default 20)")
     ap.add_argument("--person-max-age-days", type=float, default=90,
                     help="refresh personal-conviction records of licensed builders' people older than this (default 90)")
+    ap.add_argument("--yearly-max-age-days", type=float, default=365,
+                    help="recheck year-by-year figures older than this even if the totals still match (default 365)")
     ap.add_argument("--no-people", action="store_true", help="skip the personal-conviction pass")
     ap.add_argument("--inactive-per-run", type=int, default=2500,
                     help="with --scope priority, refresh at most this many inactive builders per run, oldest first (default 2500)")
@@ -558,6 +645,20 @@ def main(argv=None):
             lambda j: j[5], manifest, args, client, deadline)
         done_total += d
         failed_total += f
+
+    if not stopped:
+        yearly = read_json(YEARLY, {}) or {}
+        due = plan_yearly(builders, manifest, yearly, args.yearly_max_age_days)
+        if args.limit:
+            due = due[: args.limit]
+        print(f"Planned {len(due)} year-by-year records; ~{len(due) / args.rps / 60:.0f} min", flush=True)
+        if due and not args.dry_run:
+            d, _, f, stopped = run_pool(
+                due, lambda j: fetch_yearly(client, *j, yearly), "yearly",
+                lambda j: [], manifest, args, client, deadline)
+            write_json_by_line_if_changed(YEARLY, yearly)
+            done_total += d
+            failed_total += f
 
     if not args.no_people and not stopped:
         people = plan_people(builders, manifest, args.person_max_age_days)
