@@ -152,9 +152,10 @@ function ratingLabel(r) {
   if (r >= 2) return 'Below average';
   return 'Poor';
 }
-// HCRA counts homes delivered in the current calendar year and the 10 before it.
-const homesSince = () => (state.meta && state.meta.params.homesSince) || '';
-const deliveredSince = () => (homesSince() ? `delivered since ${homesSince()}` : 'delivered');
+// HCRA counts homes delivered in the current calendar year and the 10 before it, as of the day a
+// record was fetched, so an older copy (some inactive builders) covers earlier years.
+const homesSince = b => (b && b.fx ? Number(b.fx.slice(0, 4)) - 10 : (state.meta && state.meta.params.homesSince) || '');
+const deliveredSince = b => { const y = homesSince(b); return y ? `delivered since ${y}` : 'delivered'; };
 const PEER_TYPES = { f: 'mostly freehold', c: 'mostly condo', m: 'mixed freehold and condo' };
 // Where the rating sits among similar builders ("similar" = kind, home type and size band).
 function peerText(b, sb) {
@@ -514,12 +515,12 @@ function ratingSection(b, d) {
   let basis = '';
   if (b.r == null) {
     basis = b.k === 'u'
-      ? `No homes ${deliveredSince()} across this group, so there is no warranty record to rate.`
-      : `No homes ${deliveredSince()} for this company or a related group, so there is no warranty record to rate. Check the red flags and licence status instead.`;
+      ? `No homes ${deliveredSince(b)} across this group, so there is no warranty record to rate.`
+      : `No homes ${deliveredSince(b)} for this company or a related group, so there is no warranty record to rate. Check the red flags and licence status instead.`;
   } else if (b.g) {
-    basis = `Based on the related-company group record: <button type="button" class="linkish" data-open="${esc(b.u)}">${esc(b.un || 'group')}</button>, ${fmtN(b.gh)} homes ${deliveredSince()}. This company has ${fmtN(b.h)} of its own.`;
+    basis = `Based on the related-company group record: <button type="button" class="linkish" data-open="${esc(b.u)}">${esc(b.un || 'group')}</button>, ${fmtN(b.gh)} homes ${deliveredSince(state.byId.get(b.u))}. This company has ${fmtN(b.h)} of its own.`;
   } else {
-    basis = `Based on this ${b.k === 'u' ? 'group' : 'company'}'s own record: ${fmtN(b.h)} homes ${deliveredSince()}.`;
+    basis = `Based on this ${b.k === 'u' ? 'group' : 'company'}'s own record: ${fmtN(b.h)} homes ${deliveredSince(b)}.`;
   }
   const conf = b.r != null ? ` · ${['Low', 'Medium', 'High'][b.cf]} confidence` : '';
   let html = `<section class="d-sec" aria-labelledby="hRating"><h3 id="hRating">Rating (this site's calculation)</h3>
@@ -548,8 +549,8 @@ function explain(b, d) {
   const sb = d.sb || {};
   const parts = [];
   if (b.r == null) {
-    parts.push(b.k === 'u' ? `No homes ${deliveredSince()} across this group, so there is no warranty record to rate.`
-      : `Not rated: no homes ${deliveredSince()} for this company or a related group.`);
+    parts.push(b.k === 'u' ? `No homes ${deliveredSince(b)} across this group, so there is no warranty record to rate.`
+      : `Not rated: no homes ${deliveredSince(b)} for this company or a related group.`);
   } else {
     const who = sb.basis === 'g' ? `its related group's record (${fmtN(sb.h)} homes)` : `its own record (${fmtN(sb.h)} homes)`;
     let rate = '';
@@ -603,16 +604,16 @@ function warrantyTable(b, d) {
   if (!own && !group) return '';
   const cols = [[b.k === 'u' ? 'This group' : 'This company', own]];
   let groupNote = '';
-  if (group && group.h) groupNote = `<p class="fetch-note">Group record: ${fmtN(group.h)} homes ${deliveredSince()} across <button type="button" class="linkish" data-open="${esc(group.id)}">${esc(group.n)}</button>. Open it for the group's full numbers.</p>`;
+  if (group && group.h) groupNote = `<p class="fetch-note">Group record: ${fmtN(group.h)} homes ${deliveredSince(group)} across <button type="button" class="linkish" data-open="${esc(group.id)}">${esc(group.n)}</button>. Open it for the group's full numbers.</p>`;
   const rows = [
-    [`Homes ${deliveredSince()}`, o => o ? `${fmtN(o.h)}${o.h ? ` <span class="muted">(${fmtN(o.fh)} freehold, ${fmtN(o.co)} condo)</span>` : ''}` : '–'],
+    [`Homes ${deliveredSince(b)}`, o => o ? `${fmtN(o.h)}${o.h ? ` <span class="muted">(${fmtN(o.fh)} freehold, ${fmtN(o.co)} condo)</span>` : ''}` : '–'],
     ['Chargeable conciliations', o => o ? fmtN(o.cc) : '–'],
     ['Minor claims paid', o => o ? `${fmtN(o.mi)}${o.mia ? ` <span class="muted">(${money.format(o.mia)})</span>` : ''}` : '–'],
     ['Major structural claims paid', o => o ? `${fmtN(o.ma)}${o.maa ? ` <span class="muted">(${money.format(o.maa)})</span>` : ''}` : '–'],
     ['Total paid in claims', o => o ? money.format(o.tca || 0) : '–'],
     ['Owed to Tarion (>30 days)', o => o ? (o.owed ? `<b>${money.format(o.owed)}</b>${o.breach || o.tab ? ` <span class="muted">(breach ${money.format(o.breach)}, TAB ${money.format(o.tab)})</span>` : ''}` : money.format(0)) : '–'],
   ];
-  let html = `<section class="d-sec"><h3>Warranty record (Tarion${homesSince() ? `, since ${homesSince()}` : ''})</h3><dl class="kv">`;
+  let html = `<section class="d-sec"><h3>Warranty record (Tarion${homesSince(b) ? `, since ${homesSince(b)}` : ''})</h3><dl class="kv">`;
   for (const [label, fn] of rows) html += `<dt>${label}</dt><dd>${fn(own)}</dd>`;
   return html + `</dl>${groupNote}</section>`;
 }
@@ -1084,7 +1085,7 @@ async function compareTable(pins) {
     ['Rating', (b) => `${scoreRing(b)} <div>${ratingLabel(b.r)}${b.r != null ? ` · ${['low', 'medium', 'high'][b.cf]} confidence` : ''}</div>`],
     ['Vs similar builders', (b, d) => (d.sb && d.sb.peer ? `Rated higher than ${d.sb.peer.p}% <span class="muted">(median ${d.sb.peer.med.toFixed(1)})</span>` : '–')],
     ['Record used', (b) => (b.r == null ? '–' : b.g ? `Group: ${esc(b.un || '')}` : 'Own')],
-    [`Homes ${deliveredSince()}`, (b, d) => (d.sb && d.sb.rr ? fmtN(d.sb.h) + (d.sb.basis === 'g' ? ' (group)' : '') : fmtN(b.h))],
+    ['Homes delivered', (b, d) => (d.sb && d.sb.rr ? fmtN(d.sb.h) + (d.sb.basis === 'g' ? ' (group)' : '') : fmtN(b.h))],
     ['Conciliations / 100 homes', (b, d) => (d.sb && d.sb.rr ? `${per100(d.sb.cc, d.sb.h)} <span class="muted">(${d.sb.rr.cc.toFixed(2)}× avg)</span>` : '–')],
     ['Minor claims / 100 homes', (b, d) => (d.sb && d.sb.rr ? `${per100(d.sb.mi, d.sb.h)} <span class="muted">(${d.sb.rr.mi.toFixed(2)}× avg)</span>` : '–')],
     ['Major claims / 100 homes', (b, d) => (d.sb && d.sb.rr ? `${per100(d.sb.ma, d.sb.h)} <span class="muted">(${d.sb.rr.ma.toFixed(2)}× avg)</span>` : '–')],
