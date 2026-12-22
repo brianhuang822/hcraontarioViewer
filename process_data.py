@@ -12,15 +12,16 @@ Outputs (all under docs/data/):
   feed.xml         Atom feed of HCRA actions and serious licence-status changes
 
 History it keeps (repo root, appended only when something changes):
-  rating_history.json  each builder's rating, warranty figures and red flags over time
+  rating_history.json  each builder's rating, warranty figures and warning flags over time
   condo_history.json   each condo project's status over time
 It also reads yearly.json (homes and claims by calendar year, kept by scrape.py).
 
 Before writing anything it compares the new figures with the last build and stops with an
 error if the data looks broken (see sanity_problems); pass --force to override.
 
-The rating is this project's own calculation, NOT an HCRA rating. The warranty part is a
-statistical model (rating_model.py); red flags are then deducted (rate_entity).
+The rating is this project's own calculation, NOT an HCRA rating. It is a statistical model of the
+warranty record alone (rating_model.py). Licence and money problems are shown next to it as a separate
+warning level (warnings_for), and Tarion's Homeowners' Choice Awards as a badge (awards.json, edited by hand).
 """
 
 import argparse
@@ -48,10 +49,8 @@ TARION_CONVICTION = "NULL/TarionConviction"
 MIN_OWN_HOMES = 25          # below this, prefer the related-group record when it is larger
 AVERAGE_TRIM = 0.001        # share of homes, with the worst records, left out of the displayed Ontario average
 RECENT_YEARS = 10
-CONDO_BASE = 0.5            # any cancelled condo project ...
-CONDO_SHARE = 1.0           # ... plus this times the share of the builder's condo projects cancelled
 OWED_BIG = 25000            # owed to Tarion at/above this AND ...
-OWED_BIG_PER_HOME = 50      # ... at least this per home on record costs -1.0 instead of -0.5
+OWED_BIG_PER_HOME = 50      # ... at least this per home on record is a serious warning
 
 # HCRA labels its home counts "under warranty", but its yearly figures (api/builderProperties) show
 # they are the homes delivered in the current calendar year and the 10 before it, and that claims
@@ -71,7 +70,7 @@ FLAG_INSOLVENT = 16
 FLAG_OWES = 32
 FLAG_CONDO_CANCELLED = 64
 FLAG_BARRED = 128
-# People flags: shown as red flags but NOT scored (see link_people).
+# People warnings (see link_people).
 FLAG_LINKED = 256           # shares a principal/director/officer with a builder that has a serious record
 FLAG_PERSON_CONVICTED = 512  # one of its principals/directors/officers has a personal conviction
 FLAG_PHOENIX = 1024         # first licensed after a builder sharing its people had a serious record
@@ -100,6 +99,7 @@ BARRED_STATUSES = ("Revoked", "Refused", "Suspended")
 RATING_HISTORY = "rating_history.json"
 YEARLY = "yearly.json"
 RATING_METHOD_SINCE = "2026-12-21"   # ratings saved in the history before this used an older method
+RATING_METHOD = 3                    # raise when the score's meaning changes, so watchlists can say so
 CONDO_HISTORY = "condo_history.json"
 RATING_MOVE_MIN = 0.25      # a rating move this big is recorded even if the inputs didn't change
 CONDO_UNCHANGED_YEARS = 2   # pending/in-progress projects unchanged this long are pointed out
@@ -116,12 +116,12 @@ SANITY_MIN_RATIO = {"total": 0.9, "licensed": 0.8, "popHomes": 0.7, "projects": 
 SANITY_MIN_RATED_SHARE = 0.5     # of licensed builders, once there are enough to judge
 SANITY_RATED_SHARE_DROP = 0.15   # max fall in the rated share vs the last build
 
-STATUS_CAPS = {
-    "Revoked": 1.0,
-    "Suspended": 1.0,
-    "Refused": 1.0,
-    TARION_CONVICTION: 1.0,
-}
+# Licence and money warnings are shown next to the score and never change it. As a set they didn't improve its
+# forecast of warranty problems, but some come before a lost licence or insolvency (tools/check_signals.py).
+WARN_SOME, WARN_SERIOUS = 1, 2
+BARRED_WARNINGS = {"Revoked": "Licence revoked", "Suspended": "Licence suspended", "Refused": "Licence refused",
+                   TARION_CONVICTION: "Charged or convicted while unlicensed"}
+AWARDS = "awards.json"
 
 
 # ---- helpers --------------------------------------------------------------------------------
@@ -447,7 +447,7 @@ def rating_snapshot(rating, own, flags):
 
 
 def update_rating_history(history, snaps, on):
-    """Append [date] + snapshot when an entity's inputs or red flags change, or its rating moves
+    """Append [date] + snapshot when an entity's inputs or warning flags change, or its rating moves
     by RATING_MOVE_MIN or more (smaller moves are the Ontario average drifting, not news).
     A second build on the same date replaces that date's entry. Returns the number of entities updated."""
     n = 0
@@ -641,14 +641,12 @@ def confidence(wr):
     return min(level, 0 if wr["size"] < rm.MIN_HISTORY else 1 if wr["size"] < CONFIDENCE_HOMES else 2)
 
 
-def rate_entity(status, own, group, charges, conditions, nops, insolvency, condos, wr, today):
-    """Returns (rating or None, basis 'o'/'g'/None, breakdown dict, flags).
+def rate_entity(own, group, wr):
+    """Returns (rating or None, basis 'o'/'g'/None, breakdown dict or None, stats shown or None).
 
-    wr is the warranty_result: the model's score, "few" or None. The basis says whose homes the
-    figures shown are: the builder's own, or its group's when it has under MIN_OWN_HOMES itself."""
-    flags = 0
-    adj = []
-
+    The rating is the warranty record's score alone. wr is the warranty_result: the model's score, "few"
+    or None. The basis says whose homes the figures shown are: the builder's own, or its group's when it
+    has under MIN_OWN_HOMES itself."""
     basis, stats = None, None
     if own and own["h"] >= MIN_OWN_HOMES:
         basis, stats = "o", own
@@ -656,83 +654,86 @@ def rate_entity(status, own, group, charges, conditions, nops, insolvency, condo
         basis, stats = "g", group
     elif own and own["h"] > 0:
         basis, stats = "o", own
-
-    # Regulatory record (always the entity's own record).
-    convicted = [c for c in charges if c["s"] == "convicted"]
-    pending = [c for c in charges if c["s"] == "charged"]
-    if convicted:
-        flags |= FLAG_CONVICTED
-        recent = [c for c in convicted if (years_ago(c["dd"] or c["cd"], today) or 99) <= RECENT_YEARS]
-        old = len(convicted) - len(recent)
-        if recent:
-            adj.append([f"{len(recent)} conviction(s) in the last {RECENT_YEARS} years", -min(0.75 * len(recent), 2.0)])
-        if old:
-            adj.append([f"{old} older conviction(s)", -min(0.25 * old, 0.5)])
-    if pending:
-        flags |= FLAG_CHARGED
-        adj.append([f"{len(pending)} charge(s) not yet resolved", -min(0.25 * len(pending), 0.5)])
-    if conditions or "Condition" in status:
-        flags |= FLAG_CONDITIONS
-        adj.append(["Conditions on licence", -0.5])
-    if "NOP" in status or "Under Appeal" in status:
-        flags |= FLAG_NOP
-        adj.append(["HCRA proposal to refuse/revoke/suspend pending", -1.0])
-    active_insolvency = [i for i in insolvency if not i["end"]]
-    if active_insolvency:
-        flags |= FLAG_INSOLVENT
-    owed = own["owed"] if own else 0
-    owed_label, owed_by = "Owes Tarion", "o"
-    if basis == "g" and group and group["owed"] > owed:
-        owed, owed_label, owed_by = group["owed"], "Group owes Tarion", "g"
-    if owed > 0:
-        flags |= FLAG_OWES
-        per_home = owed / stats["h"] if stats and stats["h"] else float("inf")
-        big = owed >= OWED_BIG and per_home >= OWED_BIG_PER_HOME
-        adj.append([f"{owed_label} ${owed:,.0f} (claims paid, >30 days)", -1.0 if big else -0.5])
-    cancelled = [c for c in condos if "cancel" in c["st"].lower()]
-    if cancelled:
-        flags |= FLAG_CONDO_CANCELLED
-        full = sum(1 for c in cancelled if c["st"].lower() == "cancelled")
-        partial = len(cancelled) - full
-        # Scale by the share of this builder's condo projects that were cancelled, so 2 of 174
-        # projects isn't punished like 2 of 2. Partial cancellations count half.
-        share = min(1.0, (full + 0.5 * partial) / max(len(condos), 1))
-        delta = -min(CONDO_BASE + CONDO_SHARE * share, CONDO_BASE + CONDO_SHARE)
-        adj.append([f"{len(cancelled)} of {len(condos)} condo project(s) cancelled", round(delta, 2)])
-    if status in STATUS_CAPS:
-        flags |= FLAG_BARRED
-
     if stats is None or not isinstance(wr, dict):
-        return None, None, {"adj": adj} if adj else None, flags
-
-    total = sum(a[1] for a in adj)
-    cap = None
-    if active_insolvency:
-        cap = ["Insolvency proceeding", 1.5]
-    if status in STATUS_CAPS and (cap is None or STATUS_CAPS[status] < cap[1]):
-        cap = [f"Licence status: {status_label(status)}", STATUS_CAPS[status]]
-    top = cap[1] if cap else 5.0
-    clip = lambda v: round(max(0.5, min(top, v + total)), 1)
-    if cap and wr["s"] + total <= cap[1]:
-        cap = None
+        return None, None, None, stats
+    r1 = lambda v: round(v, 1)
     breakdown = {
         "basis": basis,
         "h": stats["h"], "cc": stats["cc"], "mi": stats["mi"], "ma": stats["ma"],
-        "ws": round(wr["s"], 2),            # score from the warranty record alone
         "x": round(wr["x"], 2),             # estimated problem rate, middle established builder = 1
         "p": round(wr["p"]),                # % of established licensed builders doing worse
-        "rng": [clip(wr["lo"]), clip(wr["hi"])],
-        "adj": adj,
-        "cap": cap,
-        "final": clip(wr["s"]),
+        "rng": [r1(wr["lo"]), r1(wr["hi"])],
+        "final": r1(wr["s"]),
         "type": peer_type(stats),
     }
     if wr["own"] is not None:
         breakdown["own"] = round(100 * wr["own"])   # % of the estimate that comes from its own record
+    return breakdown["final"], basis, breakdown, stats
+
+
+def warnings_for(status, own, group, stats, charges, conditions, insolvency, condos, today):
+    """Licence and money warnings: (flags, [[level, text], ...] with the serious ones first).
+
+    Everything is the entity's own record, except what its group owes Tarion when the figures shown
+    are the group's (stats is group)."""
+    flags, out = 0, []
+    if status in BARRED_WARNINGS:
+        flags |= FLAG_BARRED
+        out.append([WARN_SERIOUS, BARRED_WARNINGS[status]])
+    if "NOP" in status or "Under Appeal" in status:
+        flags |= FLAG_NOP
+        out.append([WARN_SERIOUS, "HCRA has proposed to refuse, revoke or suspend the licence"])
+    if any(not i["end"] for i in insolvency):
+        flags |= FLAG_INSOLVENT
+        out.append([WARN_SERIOUS, "Insolvency proceeding under way"])
+    plural = lambda n, word: f"{n} {word}{'' if n == 1 else 's'}"
+    convicted = [c for c in charges if c["s"] == "convicted"]
+    if convicted:
+        flags |= FLAG_CONVICTED
+        recent = sum(1 for c in convicted if (years_ago(c["dd"] or c["cd"], today) or 99) <= RECENT_YEARS)
+        if recent:
+            out.append([WARN_SERIOUS, f"{plural(recent, 'conviction')} under Ontario new-home law in the last {RECENT_YEARS} years"])
+        if len(convicted) > recent:
+            out.append([WARN_SOME, plural(len(convicted) - recent, "older conviction")])
+    pending = sum(1 for c in charges if c["s"] == "charged")
+    if pending:
+        flags |= FLAG_CHARGED
+        out.append([WARN_SOME, f"{plural(pending, 'charge')} not yet resolved"])
+    if conditions or "Condition" in status:
+        flags |= FLAG_CONDITIONS
+        out.append([WARN_SOME, "Conditions on the licence"])
+    owed, who = own["owed"] if own else 0, "Owes"
+    if stats is not None and stats is group and group["owed"] > owed:
+        owed, who = group["owed"], "Its related-company group owes"
     if owed > 0:
-        breakdown["owed"] = round(owed, 2)
-        breakdown["owedBy"] = owed_by
-    return breakdown["final"], basis, breakdown, flags
+        flags |= FLAG_OWES
+        per_home = owed / stats["h"] if stats and stats["h"] else float("inf")
+        serious = owed >= OWED_BIG and per_home >= OWED_BIG_PER_HOME
+        out.append([WARN_SERIOUS if serious else WARN_SOME, f"{who} Tarion ${owed:,.0f} for claims it paid (over 30 days)"])
+    cancelled = sum(1 for c in condos if "cancel" in c["st"].lower())
+    if cancelled:
+        flags |= FLAG_CONDO_CANCELLED
+        out.append([WARN_SOME, f"{cancelled} of {plural(len(condos), 'condo project')} cancelled"])
+    out.sort(key=lambda w: -w[0])
+    return flags, out
+
+
+def load_awards(root, members):
+    """awards.json -> {id: [[year, category, won, builder as announced, group it came through or ""], ...]},
+    newest first. An award to a related-company group also shows on its member companies."""
+    data = load_json(os.path.join(root, AWARDS), {}) or {}
+    out, sources = {}, {}
+    for year, block in (data.get("years") or {}).items():
+        sources[year] = [block["sources"][0], block["sources"][-1]]      # finalists, winners
+        for cat, name, won, eid in block["rows"]:
+            if not eid:
+                continue
+            out.setdefault(eid, []).append([int(year), cat, won, name, ""])
+            for m in members.get(eid, []):
+                out.setdefault(m["id"], []).append([int(year), cat, won, name, eid])
+    for rows in out.values():
+        rows.sort(key=lambda r: (-r[0], -r[2]))
+    return out, sources
 
 
 def peer_type(stats):
@@ -921,6 +922,10 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
                 c["sn"] = h[-1][1]
     rating_hist = load_json(os.path.join(root, RATING_HISTORY), {}) or {}
     snaps = {}
+    awards, award_sources = load_awards(root, umbrella_members)
+    gone = sorted(i for i in awards if i not in status_of)
+    if gone:
+        log(f"Awards: {len(gone)} ids in {AWARDS} are no longer in HCRA's list: {', '.join(gone[:10])}")
 
     # Pass 2: rate, build outputs.
     index, shards = [], [dict() for _ in range(SHARDS)]
@@ -931,18 +936,24 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
         group = umbrella_stats.get(uid) if uid else None
 
         wr = warranty_result(model, e["id"], "u" if e["k"] == "u" else "b")
-        rating, basis, breakdown, flags = rate_entity(
-            e["st"], own, group, e["charges"], e["conditions"], e["nops"], e["insolvency"], e["condos"], wr, today)
+        rating, basis, breakdown, stats = rate_entity(own, group, wr)
+        flags, warn = warnings_for(e["st"], own, group, stats, e["charges"], e["conditions"],
+                                   e["insolvency"], e["condos"], today)
         lk = links.get(e["id"], [])
-        if any(any(c in LINK_FLAG_REASONS for c in r[1]) for r in lk):
+        serious_links = sum(1 for r in lk if any(c in LINK_FLAG_REASONS for c in r[1]))
+        if serious_links:
             flags |= FLAG_LINKED
+            warn.append([WARN_SOME, f"Shares a principal, director or officer with {serious_links} "
+                                    f"builder{'' if serious_links == 1 else 's'} that had a serious record"])
         people = e.get("people") or {}
         if any(any(c["s"] == "convicted" for c in person_charges.get(pid, [])) for pid in people):
             flags |= FLAG_PERSON_CONVICTED
+            warn.append([WARN_SOME, "A current principal, director or officer has a personal conviction"])
         first = iso_date(s.get("HCRA_INITIALLICENSEDATE"))
         phx = phoenix_links(first, lk, pdates) if e["k"] == "b" else set()
         if phx:
             flags |= FLAG_PHOENIX
+            warn.append([WARN_SOME, "First licensed after a linked builder's serious record"])
         snaps[e["id"]] = rating_snapshot(rating, own, flags)
 
         basis_h = breakdown["h"] if breakdown and "h" in breakdown else (own["h"] if own else 0)
@@ -970,8 +981,17 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
             entry["s0"] = (int(e["fx"][:4]) if e["yr"] is None else list_year) - HOMES_WINDOW_YEARS
         if basis == "g":
             entry["gh"] = basis_h
+        if stats and stats["h"]:
+            entry["t"] = peer_type(stats)     # mostly freehold, mostly condo or mixed
         if flags:
             entry["f"] = flags
+        if warn:
+            entry["w"] = max(w[0] for w in warn)
+        aw = awards.get(e["id"])
+        if aw:
+            best = max(aw, key=lambda a: (a[2], a[0], not a[4]))
+            # [1, last year it won] or [0, last year a finalist], then 1 if its group was named and not the company
+            entry["aw"] = [best[2], best[0]] + ([1] if best[4] else [])
         if uid:
             entry["u"] = uid
             if uname:
@@ -1002,6 +1022,12 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
             detail["yr"] = [[y] + v[:5] for y, v in sorted(e["yr"].items()) if any(v[:5])]
         if breakdown:
             detail["sb"] = breakdown
+        if warn:
+            detail["wn"] = warn
+        if stats and stats is group and group["owed"] > (own["owed"] if own else 0):
+            detail["go"] = group["owed"]     # its group owes Tarion this much
+        if aw:
+            detail["aw"] = aw
         for k in ("charges", "conditions", "nops", "insolvency", "condos"):
             if e[k]:
                 detail[k] = e[k]
@@ -1129,9 +1155,10 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
         "pop": {k: round(v * 100, 4) for k, v in pop.items() if k != "homes"},
         "popHomes": pop["homes"],
         "methodSince": RATING_METHOD_SINCE,
+        "method": RATING_METHOD,
+        "awardSources": award_sources,
         "params": {"minHistory": rm.MIN_HISTORY, "halfLife": rm.HALF_LIFE, "minOwnHomes": MIN_OWN_HOMES,
                    "recentYears": RECENT_YEARS, "owedBig": OWED_BIG, "owedBigPerHome": OWED_BIG_PER_HOME,
-                   "condoBase": CONDO_BASE, "condoShare": CONDO_SHARE,
                    "homesSince": list_year - HOMES_WINDOW_YEARS,
                    "shards": SHARDS},
     }
@@ -1194,9 +1221,9 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
 def build_insights(index, licensed, movers=None):
     """Province-wide figures for the Insights page (licensed builders unless noted)."""
     rated = [b for b in licensed if "r" in b]
-    bins = [0] * 9   # 0.5-wide bins: [0.5,1.0) ... [4.5,5.0]
+    bins = [0] * 8   # 0.5-wide bins: [1.0,1.5) ... [4.5,5.0]
     for b in rated:
-        bins[min(8, max(0, int((b["r"] - 0.5) / 0.5 + 1e-9)))] += 1
+        bins[min(7, max(0, int((b["r"] - 1) / 0.5 + 1e-9)))] += 1
     flag_names = [("owes", FLAG_OWES), ("conditions", FLAG_CONDITIONS), ("convicted", FLAG_CONVICTED),
                   ("insolvent", FLAG_INSOLVENT), ("condo", FLAG_CONDO_CANCELLED), ("nop", FLAG_NOP),
                   ("charged", FLAG_CHARGED), ("linked", FLAG_LINKED), ("personConvicted", FLAG_PERSON_CONVICTED),
@@ -1221,13 +1248,14 @@ def build_insights(index, licensed, movers=None):
     flagged = sum(1 for b in licensed if b.get("f", 0) & ~FLAG_BARRED)
     few = sum(1 for b in licensed if b.get("few"))
     return {"ratingBins": bins, "rated": len(rated), "few": few, "unrated": len(licensed) - len(rated) - few, "flagged": flagged,
+            "serious": sum(1 for b in licensed if b.get("w") == WARN_SERIOUS),
             "flags": flags, "cities": cities[:40], "firstLicensed": sorted(years.items()),
             "confidence": conf, "groupBasis": sum(1 for b in rated if b.get("g")),
             "movers": movers}
 
 
 def rating_movers(licensed, model, past, year, top=10):
-    """How licensed builders' warranty scores (before red flags) moved since the end of `year`: the same
+    """How licensed builders' warranty scores moved since the end of `year`: the same
     method run on the record up to then. Only builders with MOVERS_MIN_HOMES+ homes of their own both
     then and now, so small samples don't dominate."""
     if not model.ref or not past.ref:

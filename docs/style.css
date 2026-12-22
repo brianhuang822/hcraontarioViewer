@@ -150,6 +150,21 @@ h1, h2, h3 { line-height: 1.2; }
 .flag { font-weight: 500; }
 .f-bad { --c: var(--critical); }
 .f-warn { --c: var(--serious); }
+.f-award { --c: var(--good); }
+/* warning level: the only solid-filled tag on a card, so it can't be missed next to a good score */
+.warn-pill { display: inline-flex; align-items: center; gap: 4px; font-size: .74rem; font-weight: 700; padding: 2px 8px; border-radius: 6px; white-space: nowrap; }
+.warn-pill i { font-style: normal; }
+.warn-pill.w2 { background: #b42324; color: #fff; }
+.warn-pill.w1 { background: #ffd9c2; color: #4a1f06; }
+.warn-box { border-left: 4px solid var(--serious); background: color-mix(in srgb, var(--serious) 9%, var(--surface)); border-radius: 8px; padding: 10px 12px; }
+.warn-box.w2 { border-left-color: var(--critical); background: color-mix(in srgb, var(--critical) 9%, var(--surface)); }
+.warn-box ul { margin: 8px 0 0; padding-left: 1.2em; font-size: .88rem; }
+.warn-box li + li { margin-top: 3px; }
+.warn-box li.serious { font-weight: 600; }
+.warn-none { margin: 0; font-size: .86rem; color: var(--ink-2); }
+.warn-none b { color: var(--ink); }
+.awards { margin: 0; padding-left: 1.2em; font-size: .88rem; }
+.awards li + li { margin-top: 3px; }
 .conf { letter-spacing: 1px; }
 .conf .on { color: var(--ink); }
 .conf .off { color: var(--axis); }
@@ -177,14 +192,9 @@ h1, h2, h3 { line-height: 1.2; }
 .peer-track { position: relative; height: 6px; border-radius: 3px; background: var(--hair); }
 .peer-track::after { content: ""; position: absolute; left: 50%; top: -3px; bottom: -3px; width: 1px; background: var(--ink-2); }
 .peer-dot { position: absolute; top: 50%; width: 14px; height: 14px; border-radius: 50%; background: var(--ink); border: 2px solid var(--surface); transform: translate(-50%, -50%); z-index: 1; }
-.peer-track::after { left: 55.56%; }
 .peer-range { position: absolute; top: 0; height: 100%; min-width: 6px; border-radius: 3px; background: var(--ink-2); }
 .peer-axis { position: relative; display: flex; justify-content: space-between; color: var(--ink-2); font-size: .7rem; margin-top: 5px; }
 .peer-axis .mid { position: absolute; transform: translateX(-50%); white-space: nowrap; }
-.breakdown { margin-top: 12px; font-size: .86rem; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 12px; }
-.breakdown .v { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
-.breakdown .neg { color: var(--critical-ink); }
-.breakdown .tot { border-top: 1px solid var(--hair); padding-top: 4px; }
 
 /* diverging "vs Ontario average" bars */
 .rr { display: grid; grid-template-columns: 9.5em minmax(80px, 1fr) 4.2em; gap: 6px 10px; align-items: center; font-size: .82rem; margin-top: 10px; }
