@@ -13,7 +13,7 @@ import process_data as pdm  # noqa: E402
 import scrape  # noqa: E402
 
 TODAY = date(2026, 12, 21)
-GOOD = {"s": 4.5, "lo": 4.0, "hi": 4.8, "x": 0.3, "p": 88, "own": 0.9, "size": 3000}   # a good warranty record
+GOOD = {"s": 4.5, "rec": 4.4, "lo": 4.0, "hi": 4.8, "x": 0.3, "p": 88, "own": 0.9, "size": 3000}   # a good warranty record
 
 
 def stats(h=0, cc=0, mi=0, ma=0, owed=0):
@@ -95,15 +95,36 @@ def test_no_homes_or_too_little_history_is_not_rated():
         assert rating is None and basis is None
 
 
-def test_score_is_the_warranty_record_alone():
+def test_homes_from_this_year_are_too_new_to_judge():
+    this_year = pdm.rm.Model({"A": ("", {2026: [103, 0, 0, 0]}, True), "B": ("", {2026: [103, 2, 0, 0]}, True),
+                              "C": ("", {2025: [103, 0, 0, 0]}, True), "D": ("", {2025: [9, 0, 0, 0]}, True)}, {}, 2026.97)
+    out = {i: pdm.warranty_result(this_year, i, "b") for i in "ABCD"}
+    assert out["A"] == "new" and out["D"] == "few"
+    assert isinstance(out["B"], dict) and isinstance(out["C"], dict)      # a problem, or older homes, can be scored
+    assert pdm.confidence(out["B"]) == 0
+
+
+def test_years_in_business_count_from_the_oldest_related_company():
+    since = pdm.business_since([("G", "", "u", ""), ("A", "G", "b", "2020-05-01"), ("B", "G", "b", "1985-01-02"),
+                                ("C", "G", "b", ""), ("D", "", "b", "1900-01-01"), ("E", "", "b", "2001-01-01")])
+    assert since == {"G": ("1985-01-02", True), "A": ("1985-01-02", True), "B": ("1985-01-02", False),
+                     "C": ("1985-01-02", True), "E": ("2001-01-01", False)}      # 1900 means "unknown"
+
+
+def test_share_of_homes_without_a_problem_is_a_minimum():
+    share = lambda h, cc=0, mi=0, ma=0: pdm.clean_share({"h": h, "cc": cc, "mi": mi, "ma": ma})
+    assert share(200) == 100 and share(200, 2, 1, 1) == pytest.approx(98) and share(3, 5) == 0
+
+
+def test_debts_dont_change_the_score():
     rating, _, sb, _ = rate(own=stats(h=3000, owed=500000))
-    assert rating == sb["final"] == 4.5 and sb["rng"] == [4.0, 4.8]
+    assert rating == sb["final"] == 4.5 and sb["rng"] == [4.0, 4.8] and sb["rec"] == 4.4
     assert "adj" not in sb and "cap" not in sb
 
 
 def test_confidence_needs_a_narrow_range_and_enough_homes():
     wr = lambda width, size: {"lo": 2.0, "hi": 2.0 + width, "size": size}
-    assert [pdm.confidence(wr(w, 5000)) for w in (0.6, 1.5, 3.0)] == [2, 1, 0]
+    assert [pdm.confidence(wr(w, 5000)) for w in (1.4, 2.4, 3.0)] == [2, 1, 0]
     assert pdm.confidence(wr(0.1, 60)) == 1 and pdm.confidence(wr(0.1, 10)) == 0
 
 
@@ -288,6 +309,7 @@ def test_build_end_to_end(tmp_path):
     shard = json.load(open(out / "d" / f"{pdm.shard_of('B2'):02d}.json"))
     assert shard["B2"]["web"] == "https://solo.ca"
     assert shard["B2"]["sb"]["final"] == index["B2"]["r"]
+    assert shard["B2"]["sb"]["age"] == ["2026-12-20", 0]
     assert shard["B2"]["yr"] == [[2016, 30, 0, 0, 0, 0], [2024, 10, 0, 6, 0, 0]]
 
     # People: B2 shares director/principal 111 with revoked B5 -> linked warning, but no score change.
@@ -558,11 +580,11 @@ def test_peer_type():
 
 def test_peer_ranks_compare_like_with_like():
     # 40 mid-size freehold builders rated 2.0-3.95 (steps of 0.05), plus condo builders that must not count.
-    rows = [(f"F{i}", round(2 + i * 0.05, 2), 300, "f", True) for i in range(40)]
-    rows += [(f"C{i}", 5.0, 300, "c", True) for i in range(40)]
-    rows += [("small", 1.0, 49, "f", True), ("big", 1.0, 5000, "f", True)]
+    rows = [(f"F{i}", round(2 + i * 0.05, 2), 300, "f", True, 98.0 + i % 2) for i in range(40)]
+    rows += [(f"C{i}", 5.0, 300, "c", True, 100.0) for i in range(40)]
+    rows += [("small", 1.0, 49, "f", True, 50.0), ("big", 1.0, 5000, "f", True, 50.0)]
     out = pdm.peer_ranks(rows)
-    assert out["F0"] == {"p": 0, "n": 39, "t": "f", "lo": 200, "hi": 1000, "med": 3.0}
+    assert out["F0"] == {"p": 0, "n": 39, "t": "f", "lo": 200, "hi": 1000, "med": 3.0, "ok": 98.5}
     assert out["F39"]["p"] == 100
     assert out["C5"]["p"] == 50                     # all tied: the middle, not the bottom or the top
     assert "small" not in out                       # too few homes to rank
@@ -570,7 +592,7 @@ def test_peer_ranks_compare_like_with_like():
 
 
 def test_peer_ranks_fall_back_across_home_types_and_skip_group_rated():
-    rows = [(f"F{i}", 3.0, 100, "f", True) for i in range(40)] + [("M", 4.0, 100, "m", True), ("G", 2.0, 100, "f", False)]
+    rows = [(f"F{i}", 3.0, 100, "f", True, 99.0) for i in range(40)] + [("M", 4.0, 100, "m", True, 99.0), ("G", 2.0, 100, "f", False, 99.0)]
     out = pdm.peer_ranks(rows)
     assert out["M"]["t"] == "" and out["M"]["n"] == 40 and out["M"]["p"] == 100
     assert out["G"]["n"] == 40 and out["G"]["p"] == 0       # ranked, but not a peer itself
