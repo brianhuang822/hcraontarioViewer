@@ -62,6 +62,10 @@ jobs:
       - name: Fetch Toronto building orders
         run: python toronto_orders.py
 
+      # Home pages of licensed builders, each about once a month. Sites that don't answer are skipped.
+      - name: Look for communities pages on builder sites
+        run: python builder_pages.py
+
       - name: Build site data (refuses to publish data that looks broken)
         run: python process_data.py ${{ inputs.force && '--force' || '' }}
 
@@ -73,7 +77,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A builders.json fetch_manifest.json recent_actions.json status_history.json rating_history.json condo_history.json yearly.json toronto_orders.json Builder Umbrella PDO docs/data docs/feed.xml
+          git add -A builders.json fetch_manifest.json recent_actions.json status_history.json rating_history.json condo_history.json yearly.json toronto_orders.json builder_pages.json Builder Umbrella PDO docs/data docs/feed.xml
           if git diff --cached --quiet; then
             echo "No data changes."
             echo "pushed=false" >> "$GITHUB_OUTPUT"

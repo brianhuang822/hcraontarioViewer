@@ -64,7 +64,7 @@ const STATUS_GROUPS = {
   groups: s => s === 'NULL/UMBRELLA',
 };
 
-const DEFAULTS = { q: '', st: 'licensed', r: '', h: '0', t: '', city: '', fl: '', sort: 'rating-desc' };
+const DEFAULTS = { q: '', st: 'licensed', r: '', h: '0', t: '', np: '', city: '', fl: '', sort: 'rating-desc' };
 
 const state = {
   all: [], byId: new Map(), filtered: [], shown: 0, meta: null, fuzzy: false,
@@ -340,6 +340,7 @@ function syncControls() {
   $('#fRating').value = state.f.r;
   $('#fHomes').value = state.f.h;
   $('#fType').value = state.f.t;
+  $('#fNew').value = state.f.np;
   $('#fCity').value = state.f.city;
   $('#fFlags').value = state.f.fl === '1' ? 'any' : state.f.fl;
   for (const c of $$('.chip[data-sort]')) c.setAttribute('aria-pressed', String(c.dataset.sort === state.f.sort));
@@ -370,6 +371,7 @@ function applyFilters() {
     if (city && (b.c || '').toLowerCase() !== city) return false;
     if (minH && homesOf(b) < minH) return false;
     if (f.t && b.t !== f.t) return false;
+    if (f.np && !(f.np === 'condo' ? b.ap : f.np === 'page' ? b.pg : b.ap || b.pg)) return false;
     if (flFn && !flFn(b)) return false;
     if (f.r) {
       const r = b.r;
@@ -581,6 +583,38 @@ function awardSection(b, d) {
     <ul class="awards">${rows}</ul>
     <p class="fetch-note">Based on Tarion's survey of people who had just moved into a new home. ${via ? `Given to its related-company group, <button type="button" class="linkish" data-open="${esc(via[4])}">${esc(nameOf(via[4]))}</button>, not to this company alone. ` : ''}Not part of the score. This site has lists for 2016–2020 and 2026 only.</p></section>`;
 }
+// What it's selling or building now. HCRA lists condo projects only: for houses, the builder's own site is the source.
+const isActiveCondo = (st, name) => /^(Pending|In Progress)/.test(st || '') && !/^\*?$/.test(name || '');
+function projectSearch(name, addr, city, b) {
+  const who = b ? reviewLinks(b).name : '';
+  return `<a href="https://www.google.com/search?q=${encodeURIComponent([name, addr && addr !== '*' ? addr : '', city, 'condo', who].filter(Boolean).join(' '))}" target="_blank" rel="noopener noreferrer nofollow" aria-label="Search the web for ${esc(name)}">Search ↗</a>`;
+}
+const siteName = u => u.replace(/^https?:\/\/(www\.)?/i, '').replace(/\/.*$/, '').toLowerCase();
+function saleLinks(b, d, cls = 'btn') {
+  const web = safeUrl(d.web || d.gw), page = d.pg && safeUrl(d.pg[0]), a = (u, t, c) => `<a class="${c}" href="${esc(u)}" target="_blank" rel="noopener noreferrer nofollow">${t} ↗</a>`;
+  return [page && a(page, `“${esc(d.pg[1])}” page`, cls === 'btn' ? 'btn primary' : cls), web && a(web, `${d.web ? '' : "Group's site: "}${esc(siteName(web))}`, cls)].filter(Boolean);
+}
+function saleSection(b, d) {
+  if (b.k !== 'u' && !/^Licensed/.test(b.st)) return '';
+  const { name } = reviewLinks(b), links = saleLinks(b, d);
+  const list = (d.condos || []).filter(c => isActiveCondo(c.st, c.n)), sites = new Map();
+  for (const c of list) {                    // phases and blocks of one project share a name: show them as one
+    const key = [c.n.toLowerCase(), c.loc, c.st].join('|'), s = sites.get(key);
+    if (!s) sites.set(key, { ...c, k: 1 });
+    else { s.k++; s.u = (s.u || 0) + (c.u || 0); if (s.addr !== c.addr) s.addr = ''; if (!c.sn || c.sn > s.sn) s.sn = c.sn; }
+  }
+  // c.sn is how long the status is known not to have changed: the most recently added first.
+  const shown = [...sites.values()].sort((x, y) => (y.sn || '9').localeCompare(x.sn || '9') || x.n.localeCompare(y.n));
+  if (!links.length) links.push(`<a class="btn" href="https://www.google.com/search?q=${encodeURIComponent(`"${name}" new homes ${b.c || ''} Ontario`)}" target="_blank" rel="noopener noreferrer nofollow">Search for its new homes ↗</a>`);
+  const item = c => `<li><b>${esc(c.n)}</b> ${projectSearch(c.n, c.addr, c.loc, b)}<div class="muted">${[esc([c.addr, c.loc].filter(x => x && x !== '*').join(', ')), c.k > 1 && `${c.k} entries`, c.u && `${fmtN(c.u)} units`, esc(c.st), c.sn && `unchanged since at least ${esc(fmtDate(c.sn))}`].filter(Boolean).join(' · ')}</div></li>`;
+  const first = shown.slice(0, 5), rest = shown.slice(5), group = b.k !== 'u' && b.u ? state.byId.get(b.u) : null;
+  return `<section class="d-sec" aria-labelledby="hSale"><h3 id="hSale">New homes and active projects</h3>
+    <div class="d-actions" style="margin-top:0">${links.join('')}</div>
+    ${list.length ? `<p class="sale-head"><b>${list.length === 1 ? '1 condo project' : `${list.length} condo projects`}</b> HCRA lists as pending or in progress:</p>
+      <ul class="sale">${first.map(item).join('')}</ul>${rest.length ? `<details><summary>Show ${rest.length} more</summary><ul class="sale">${rest.map(item).join('')}</ul></details>` : ''}` : ''}
+    ${group && (group.ap || 0) > list.length ? `<p class="sale-head">Its group lists ${fmtN(group.ap)}: <button type="button" class="linkish" data-open="${esc(group.id)}">${esc(group.n)}</button></p>` : ''}
+    <p class="fetch-note">${d.web || d.gw ? "The website is the one HCRA has on file. This site doesn't check what's on it. " : 'HCRA has no website on file. '}Ontario has no public list of new houses for sale, only condo projects, and HCRA doesn't say if units are still available. Before you pay anything, <a href="#/deposits${b.k === 'u' ? '' : `/${encodeURIComponent(b.id)}`}">check how your deposit is protected</a>.</p></section>`;
+}
 function reviewSection(b) {
   const { name, links } = reviewLinks(b);
   return `<section class="d-sec" aria-labelledby="hReviews"><h3 id="hReviews">Check reviews</h3>
@@ -773,7 +807,7 @@ function listSection(title, items, fn, extra = '') {
 }
 
 function detailBody(b, d) {
-  let html = warningSection(b, d) + ratingSection(b, d) + awardSection(b, d) + reviewSection(b);
+  let html = warningSection(b, d) + ratingSection(b, d) + saleSection(b, d) + awardSection(b, d) + reviewSection(b);
 
   // The records behind the warnings come first: they matter most to a buyer.
   html += listSection('HCRA Notices of Proposal & orders', d.nops, n => `<div class="item">
@@ -1058,6 +1092,7 @@ async function showCondos() {
     $('#condoStatus').innerHTML = '<option value="">Any status</option>' +
       [...counts].sort((a, b) => b[1] - a[1]).map(([st, n]) => `<option value="${esc(st)}">${esc(st)} (${fmtN(n)})</option>`).join('') +
       (still ? `<option value="__still">Pending or in progress, no change in ${CONDO_STILL_YEARS}+ years (${fmtN(still)})</option>` : '') +
+      `<option value="__active">Pending or in progress (${fmtN(state.projects.filter(p => isActiveCondo(p[1], p[0])).length)})</option>` +
       `<option value="__orders">With a Toronto building order (${fmtN(state.projects.filter(hasOrders).length)})</option>`;
     $('#condoNote').innerHTML = CITY_ORDERS_NOTE;
     $('#condoIntro').textContent = `${fmtN(state.projects.length)} condo projects HCRA lists against a builder or related-company group. Search a building name, street or city to see who built it.`;
@@ -1077,7 +1112,7 @@ function renderCondos(reset) {
   if (reset) {
     const toks = queryTokens($('#condoQ').value);
     const st = $('#condoStatus').value;
-    condoRows = state.projects.filter(p => (!st || (st === '__orders' ? hasOrders(p) : st === '__still' ? condoUnchanged(p) : (p[1] || 'Unknown') === st)) &&
+    condoRows = state.projects.filter(p => (!st || (st === '__orders' ? hasOrders(p) : st === '__active' ? isActiveCondo(p[1], p[0]) : st === '__still' ? condoUnchanged(p) : (p[1] || 'Unknown') === st)) &&
       toks.every(t => p._s.includes(' ' + t) || (t.length > 3 && p._s.includes(t))));
     condoShown = 0;
     $('#condoTbl tbody').innerHTML = '';
@@ -1087,7 +1122,7 @@ function renderCondos(reset) {
     const [name, st, city, addr, units, bid, d, term, since, orders] = p;
     const b = state.byId.get(bid);
     const cancelled = /cancel/i.test(st);
-    return `<tr${cancelled ? ' class="hl"' : ''}><td><b>${esc(name)}</b><div class="muted">${esc([addr, city].filter(Boolean).join(', '))}</div>${cityOrders(orders)}</td>
+    return `<tr${cancelled ? ' class="hl"' : ''}><td><b>${esc(name)}</b><div class="muted">${esc([addr, city].filter(Boolean).join(', '))}${isActiveCondo(st, name) ? ` · ${projectSearch(name, addr, city, b)}` : ''}</div>${cityOrders(orders)}</td>
       <td>${esc(st || '–')}${d ? `<div class="muted">${esc(fmtDate(d))}</div>` : since ? `<div class="muted">unchanged since at least ${esc(fmtDate(since))}</div>` : ''}</td>
       <td class="num">${units ? fmtN(units) : ''}${term ? `<div class="muted">${fmtN(term)} terminated</div>` : ''}</td>
       <td>${b ? `<button type="button" class="linkish" data-open="${esc(bid)}">${esc(b.n)}</button><div class="meta">${badge(b.st)}<span>${b.r != null ? b.r.toFixed(1) + '/5' : b.few ? 'Too little history' : 'Not rated'}</span>${warnPill(b.w)}</div>` : esc(bid)}</td></tr>`;
@@ -1248,6 +1283,8 @@ async function compareTable(pins) {
     ['First licensed', (b, d) => esc(fmtDate((d.lic || {}).first) || '–')],
     ['Licence expiry', (b, d) => esc(fmtDate((d.lic || {}).exp) || '–')],
     ['City', (b) => esc(b.c || '–')],
+    ['Active condo projects', (b) => (b.ap ? fmtN(b.ap) : '–')],
+    ['New homes', (b, d) => saleLinks(b, d, 'linkish').join('<br>') || '–'],
     ['Check reviews', (b) => reviewLinks(b).links.map(([l, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer nofollow">${l.replace(' (Google search)', '')} ↗</a>`).join('<br>')],
     ['Official profile', (b) => `<a href="${officialUrl(b)}" target="_blank" rel="noopener">HCRA ↗</a>`],
   ];
@@ -1471,6 +1508,7 @@ function bind() {
   onChange('#fRating', 'r');
   onChange('#fHomes', 'h');
   onChange('#fType', 't');
+  onChange('#fNew', 'np');
   onChange('#fFlags', 'fl');
   $('#fCity').addEventListener('change', e => { state.f.city = e.target.value; writeUrl(); applyFilters(); });
   $('.sortbar').addEventListener('click', e => {

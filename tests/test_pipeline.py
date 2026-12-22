@@ -10,6 +10,7 @@ import pytest
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(1, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "tools"))
+import builder_pages as bp  # noqa: E402
 import process_data as pdm  # noqa: E402
 import scrape  # noqa: E402
 import toronto_orders as to  # noqa: E402
@@ -679,6 +680,41 @@ def test_remainder_of_the_2024_snapshot():
     summary = {"SUMM_TOTAL": 40, "SUMM_CC": 3, "SUMM_MINOR": 0, "SUMM_MAJOR": 0}
     assert list(roy.remainder(summary, yearly)) == [25, 2, 0, 0]
     assert not roy.remainder(dict(summary, SUMM_CC=0), yearly)              # would be negative: not trusted
+
+
+# ---- builders' own sites -----------------------------------------------------------------------------
+def test_find_page_picks_the_link_that_lists_homes():
+    page = """<a href="/">Home</a><a href="/projects/">Projects</a><a href="/past-communities">Past Communities</a>
+              <a class="x" href="/communities"><span>Our&nbsp;Communities</span></a><a href="https://other.ca/communities">Communities</a>
+              <a href="/social">Communities</a><a href="/a.pdf">New Homes</a>"""
+    assert bp.find_page("https://www.x.ca/", page) == ("https://www.x.ca/communities", "Our Communities")
+    assert bp.find_page("https://x.ca", '<a href="projects">Projects</a>') == ("https://x.ca/projects", "Projects")
+    assert bp.find_page("https://x.ca", '<a href="/current">Current Developments</a>')[0] == "https://x.ca/current"
+    for nothing in ("", '<a href="javascript:go()">Communities</a>', '<a href="/">Communities</a>', '<a href="/news">Community News</a>',
+                    '<a href="/x">Sold Out Communities</a>', '<a href="http://[bad">Communities</a>', '<a>Communities</a>'):
+        assert bp.find_page("https://x.ca/", nothing) == ("", "")
+
+
+def test_builder_page_schedule_and_failures():
+    today = date(2026, 12, 22)
+    saved = {"new.ca": ["2026-12-20", "u", "n", 0], "old.ca": ["2026-11-20", "u", "n", 0], "failed.ca": ["2026-12-15", "u", "n", 1]}
+    assert bp.due([*saved, "never.ca"], saved, today) == ["never.ca", "old.ca", "failed.ca"]
+    assert bp.updated(None, ("u", "n"), "d") == ["d", "u", "n", 0]
+    assert bp.updated(["c", "u", "n", 1], None, "d") == ["d", "u", "n", 2]          # one bad day doesn't lose the link
+    assert bp.updated(["c", "u", "n", 2], None, "d") == ["d", "", "", 3]
+    assert bp.site_key("https://WWW.X.ca/en") == "x.ca" and bp.site_key(None) == bp.site_key("") == ""
+
+
+def test_sale_links_use_the_groups_site_when_a_company_has_none():
+    index = [{"id": "G", "k": "u", "st": pdm.UMBRELLA}, {"id": "A", "k": "b", "st": "Licensed", "u": "G"}, {"id": "B", "k": "b", "st": "Licensed", "u": "G"},
+             {"id": "C", "k": "b", "st": "Expired", "u": "G"}]
+    condo = lambda n, st: {"n": n, "st": st}
+    detail = {"G": {}, "A": {"web": "https://www.x.ca/en"}, "C": {"web": "https://c.ca"},
+              "B": {"condos": [condo("Tower", "In Progress"), condo("*", "Pending"), condo("Done", "Completed")]}}
+    pdm.add_sale_links(index, detail.get, {"x.ca": ["2026-12-22", "https://x.ca/communities", "Communities", 0]})
+    assert detail["G"]["gw"] == detail["B"]["gw"] == "https://www.x.ca/en" and "gw" not in detail["A"]
+    assert detail["B"]["pg"] == ["https://x.ca/communities", "Communities"] and index[2]["pg"] == index[2]["ap"] == 1
+    assert "pg" not in index[3] and "gw" not in detail["C"]                      # not licensed: no sales links
 
 
 # ---- Toronto building orders ------------------------------------------------------------------------

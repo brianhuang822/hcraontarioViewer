@@ -102,6 +102,14 @@
             <option value="m">Freehold and condo</option>
           </select>
         </label>
+        <label>New homes
+          <select id="fNew">
+            <option value="">Any</option>
+            <option value="any">Has something to look at</option>
+            <option value="condo">Active condo project</option>
+            <option value="page">Communities page on its site</option>
+          </select>
+        </label>
         <label>City
           <input id="fCity" list="cityList" autocomplete="off" placeholder="Any">
           <datalist id="cityList"></datalist>
@@ -377,6 +385,14 @@
 
     <h3>7. Confidence</h3>
     <p>High when the likely range is at most 1.5 points wide, medium up to 2.5 points, low beyond that. Builders with under 100 homes (including related companies) never get high confidence, and builders under <span data-param="minHistory">25</span> are always low, because one problem can decide their score.</p>
+    <h3>8. New homes and active projects</h3>
+    <p>Ontario has no public list of new houses for sale. HCRA lists condo projects only, so profiles bring together what there is:</p>
+    <ul>
+      <li><strong>Active condo projects</strong>: the ones HCRA lists as pending or in progress. HCRA doesn't say whether units are still for sale, and a few entries haven't changed in years.</li>
+      <li><strong>The builder's own site</strong>: the address HCRA has on file, or the one most of its related companies use. About once a month this site reads that home page and looks for a link that seems to list the builder's homes, such as "Communities" or "Current projects". Prices and availability aren't copied, and sites that refuse automated visits are left alone.</li>
+    </ul>
+    <p>A link isn't a recommendation, and it can be out of date. Check that the company named in your agreement is the licensed one you looked up here.</p>
+
     <h3>Limits you should know</h3>
     <ul>
       <li>Warranty numbers cover the current calendar year and the 10 before it (now since <span data-param="homesSince">2016</span>). The score also uses the few older years this site has saved, but nothing before 2014. HCRA's own page calls these homes "under warranty", but its year-by-year figures show the count includes homes whose 7-year warranty has ended. The oldest year drops out each January, so counts fall then.</li>

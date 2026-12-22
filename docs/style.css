@@ -135,6 +135,9 @@ h1, h2, h3 { line-height: 1.2; }
 .sim b { color: var(--ink); border-bottom: 2px solid var(--c); --c: var(--neutral); }
 .sim b.s-good { --c: var(--good); }
 .sim-row { display: flex; gap: 12px; align-items: center; margin-top: 14px; font-size: .86rem; }
+.sale { margin: 6px 0 0; padding-left: 18px; font-size: .9rem; }
+.sale li { margin-bottom: 8px; }
+.sale-head { font-size: .9rem; margin: 12px 0 0; }
 .older { font-size: .86rem; margin: 10px 0 0; }
 .orders { font-size: .8rem; margin-top: 4px; }
 .orders summary { cursor: pointer; font-weight: 600; }

@@ -37,6 +37,7 @@ import sys
 import urllib.parse
 from datetime import date, datetime, timezone
 
+import builder_pages as bp
 import rating_model as rm
 import toronto_orders as to
 
@@ -103,6 +104,7 @@ RATING_HISTORY = "rating_history.json"
 YEARLY = "yearly.json"
 OLDER = "older_years.json"             # 2014-2015 figures HCRA no longer shows (tools/recover_older_years.py)
 TORONTO_ORDERS = "toronto_orders.json"  # building orders at new buildings (toronto_orders.py)
+BUILDER_PAGES = "builder_pages.json"   # the page on each builder's site that lists its homes (builder_pages.py)
 RATING_METHOD_SINCE = "2026-12-21"   # ratings saved in the history before this used an older method
 RATING_METHOD = 5                    # raise when the score's meaning changes, so watchlists can say so
 CONDO_HISTORY = "condo_history.json"
@@ -825,6 +827,35 @@ def toronto_site(condo, sites):
     return [o for o in site[2] if not done or o[0] <= done]
 
 
+def is_active(condo):
+    """A condo project HCRA lists as pending or in progress, with a name to look it up by."""
+    return condo["st"].startswith(("Pending", "In Progress")) and condo["n"] not in ("", "*")
+
+
+def add_sale_links(index, detail_of, pages):
+    """Where to see what a licensed builder or group is selling. Adds to its detail "gw" (its group's most used
+    website, when HCRA has none for it) and "pg" ([link, name] of the page there that lists its homes), and to its
+    index entry "pg": 1 and "ap" (how many active condo projects HCRA lists for it)."""
+    current = [b for b in index if b["k"] == "u" or b["st"].startswith("Licensed")]
+    used = {}
+    for b in current:
+        web = detail_of(b["id"]).get("web")
+        if web and b.get("u"):
+            used.setdefault(b["u"], {}).setdefault(bp.site_key(web), []).append(web)
+    group_web = {g: min(max(sorted(sites.items()), key=lambda s: len(s[1]))[1], key=lambda u: (len(u), u)) for g, sites in used.items()}
+    for b in current:
+        d = detail_of(b["id"])
+        web = d.get("web") or group_web.get(b["id"] if b["k"] == "u" else b.get("u"))
+        if web and not d.get("web"):
+            d["gw"] = web
+        page = pages.get(bp.site_key(web))
+        if page and page[1]:
+            d["pg"], b["pg"] = [page[1], page[2]], 1
+        active = sum(is_active(c) for c in d.get("condos", ()))
+        if active:
+            b["ap"] = active
+
+
 def status_label(st):
     return {UMBRELLA: "Related-company group", TARION_CONVICTION: "Charged/convicted (unlicensed)"}.get(st, st)
 
@@ -840,6 +871,7 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
     yearly = load_json(os.path.join(root, YEARLY), {}) or {}
     older = load_json(os.path.join(root, OLDER), {}) or {}
     city_orders = load_json(os.path.join(root, TORONTO_ORDERS), {}) or {}
+    pages = load_json(os.path.join(root, BUILDER_PAGES), {}) or {}
     list_date = (manifest.get("_list") or LEGACY_FETCH_DATE)[:10]
     list_year = int(list_date[:4])
     log(f"{len(builders)} entities in builders.json")
@@ -1113,6 +1145,7 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
 
     # How each rating compares with similar builders (licensed builders, or other groups for a group).
     by_id = {b["id"]: b for b in index}
+    add_sale_links(index, lambda eid: shards[shard_of(eid)][eid], pages)
     for kind in ("b", "u"):
         rows = []
         for b in index:
