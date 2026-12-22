@@ -20,8 +20,10 @@ Before writing anything it compares the new figures with the last build and stop
 error if the data looks broken (see sanity_problems); pass --force to override.
 
 The rating is this project's own calculation, NOT an HCRA rating. It is a statistical model of the
-warranty record plus a small allowance for years in business (rating_model.py). Licence and money problems are shown next to it as a separate
-warning level (warnings_for), and Tarion's Homeowners' Choice Awards as a badge (awards.json, edited by hand).
+warranty record plus a small allowance for years in business (rating_model.py), and peer_ranks turns it into a
+second score against similar builders. Shown next to them, never in them: licence and money problems as a warning
+level (warnings_for), Tarion's Homeowners' Choice Awards as a badge (awards.json, edited by hand) and Toronto
+building orders on condo projects (toronto_orders.py).
 """
 
 import argparse
@@ -35,7 +37,9 @@ import sys
 import urllib.parse
 from datetime import date, datetime, timezone
 
+import builder_pages as bp
 import rating_model as rm
+import toronto_orders as to
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT_DIR = os.path.join(ROOT, "docs", "data")
@@ -55,7 +59,7 @@ OWED_BIG_PER_HOME = 50      # ... at least this per home on record is a serious 
 # HCRA labels its home counts "under warranty", but its yearly figures (api/builderProperties) show
 # they are the homes delivered in the current calendar year and the 10 before it, and that claims
 # and conciliations are counted over the same years. The oldest year drops out every January.
-HOMES_WINDOW_YEARS = rm.WINDOW_YEARS
+HOMES_WINDOW_YEARS = 10
 
 # "Similar builders" for the percentile shown beside a rating: same kind, home type and size band.
 PEER_BANDS = ((50, 200), (200, 1000), (1000, None))   # homes; smaller records say too little to rank
@@ -98,8 +102,11 @@ BARRED_STATUSES = ("Revoked", "Refused", "Suspended")
 # ---- history --------------------------------------------------------------------------------
 RATING_HISTORY = "rating_history.json"
 YEARLY = "yearly.json"
+OLDER = "older_years.json"             # 2014-2015 figures HCRA no longer shows (tools/recover_older_years.py)
+TORONTO_ORDERS = "toronto_orders.json"  # building orders at new buildings (toronto_orders.py)
+BUILDER_PAGES = "builder_pages.json"   # the page on each builder's site that lists its homes (builder_pages.py)
 RATING_METHOD_SINCE = "2026-12-21"   # ratings saved in the history before this used an older method
-RATING_METHOD = 4                    # raise when the score's meaning changes, so watchlists can say so
+RATING_METHOD = 5                    # raise when the score's meaning changes, so watchlists can say so
 CONDO_HISTORY = "condo_history.json"
 RATING_MOVE_MIN = 0.25      # a rating move this big is recorded even if the inputs didn't change
 CONDO_UNCHANGED_YEARS = 2   # pending/in-progress projects unchanged this long are pointed out
@@ -584,7 +591,7 @@ def yearly_rows(entry):
 
 def use_yearly(own, entry, fetched, list_year):
     """(stats, yearly rows) with the counts taken from the year-by-year record, for the calendar
-    year of the builder list and the 10 before it. Falls back to (own, None) when the yearly record
+    year of the builder list and the 10 before it. The rows also keep the years HCRA has dropped since. Falls back to (own, None) when the yearly record
     is older than the summary and no longer adds up to it."""
     if not own or not entry:
         return own, None
@@ -594,17 +601,19 @@ def use_yearly(own, entry, fetched, list_year):
         t = [sum(v[c] for y, v in rows.items() if y0 - HOMES_WINDOW_YEARS <= y <= y0) for c in range(5)]
         if [t[0] + t[1], t[2], t[3], t[4]] != [own["h"], own["cc"], own["mi"], own["ma"]]:
             return own, None
-    rows = {y: v for y, v in rows.items() if list_year - HOMES_WINDOW_YEARS <= y <= list_year}
-    fh, co, cc, mi, ma, mia, maa = (sum(v[c] for v in rows.values()) for c in range(7))
+    rows = {y: v for y, v in rows.items() if rm.OLDER_YEARS[-1] < y <= list_year}
+    shown = [v for y, v in rows.items() if y >= list_year - HOMES_WINDOW_YEARS]
+    fh, co, cc, mi, ma, mia, maa = (sum(v[c] for v in shown) for c in range(7))
     return dict(own, h=fh + co, fh=fh, co=co, cc=cc, mi=mi, ma=ma, mia=round(mia, 2), maa=round(maa, 2),
                 tca=round(mia + maa, 2)), rows
 
 
-def model_years(own, rows, list_year):
+def model_years(own, rows, list_year, older=None):
     """{year: [homes, conciliations, minor, major]} for the model. Without a year-by-year record the
-    totals are spread evenly over the window."""
+    totals are spread evenly over the window. older: the 2014-2015 total, for builders with homes since."""
     if rows is not None:
-        return {y: [v[0] + v[1], v[2], v[3], v[4]] for y, v in rows.items()}
+        years = {y: [v[0] + v[1], v[2], v[3], v[4]] for y, v in rows.items()}
+        return rm.add_older(years, older) if own["h"] else years
     if not own or not (own["h"] or own["cc"] or own["mi"] or own["ma"]):
         return {}
     n = HOMES_WINDOW_YEARS + 1
@@ -774,8 +783,9 @@ def peer_ranks(rows):
     """Where each rating sits among similar builders.
 
     rows: [(id, rating, homes, home type, counts as a peer, % of homes without a problem)]. Returns
-    {id: {"p": % of peers rated lower (ties count half), "n": peers, "t": home type or "" when compared across
-    types, "lo"/"hi": size band, "med": the peers' median rating, "ok": their average % of homes without a problem}}. Records under the smallest band get none."""
+    {id: {"s": score against them, 1 to 5, 3 = the middle one, "p": % of peers rated lower (ties count half),
+    "n": peers, "t": home type or "" when compared across types, "lo"/"hi": size band, "med": the peers' median
+    rating, "ok": their average % of homes without a problem}}. Records under the smallest band get none."""
     def band(h):
         return next((b for b in PEER_BANDS if h >= b[0] and (b[1] is None or h < b[1])), None)
     pools, clean = {}, {}
@@ -799,11 +809,56 @@ def peer_ranks(rows):
                 continue
             lower = bisect.bisect_left(pool, r)
             ties = bisect.bisect_right(pool, r) - lower - (1 if is_peer else 0)
-            out[eid] = {"p": round(100 * (lower + ties / 2) / n), "n": n, "t": key[1],
+            share = (lower + ties / 2) / n
+            out[eid] = {"s": round(1 + 4 * share, 1), "p": round(100 * share), "n": n, "t": key[1],
                         "lo": b[0], "hi": b[1], "med": round(statistics.median(pool), 1),
                         "ok": round(statistics.mean(clean[key]), 1)}
             break
     return out
+
+
+def toronto_site(condo, sites):
+    """City building orders at a condo project: [[issued, kind, closed], ...], or None if the city's data doesn't
+    have its building. Permits often stay open for years, so orders after HCRA listed it as completed are left out."""
+    site = sites.get(to.address_key(condo["addr"])) if to.in_toronto(condo["loc"]) else None
+    done = condo["d"] if condo["st"].startswith("Completed") else ""
+    if not site or (done and done < site[0]):      # a permit issued after it was finished is for something else
+        return None
+    return [o for o in site[2] if not done or o[0] <= done]
+
+
+def is_active(condo):
+    """A condo project HCRA lists as pending or in progress, with a name to look it up by."""
+    return condo["st"].startswith(("Pending", "In Progress")) and condo["n"] not in ("", "*")
+
+
+def add_sale_links(index, detail_of, pages):
+    """Where to see what a licensed builder or group is selling. Adds to its detail "gw" (its group's most used
+    website, when HCRA has none for it), "pg" ([link, name] of the page there that lists its homes) and "pl" ([name, link]
+    of the communities in its menu). Adds to its index entry "pg": 1 when there is a page for homes to buy or named
+    communities (a page just called "Projects" may be finished work) and "ap", its active condo projects at HCRA."""
+    current = [b for b in index if b["k"] == "u" or b["st"].startswith("Licensed")]
+    used = {}
+    for b in current:
+        web = detail_of(b["id"]).get("web")
+        if web and b.get("u"):
+            used.setdefault(b["u"], {}).setdefault(bp.site_key(web), []).append(web)
+    group_web = {g: min(max(sorted(sites.items()), key=lambda s: len(s[1]))[1], key=lambda u: (len(u), u)) for g, sites in used.items()}
+    for b in current:
+        d = detail_of(b["id"])
+        web = d.get("web") or group_web.get(b["id"] if b["k"] == "u" else b.get("u"))
+        if web and not d.get("web"):
+            d["gw"] = web
+        _, link, name, _, named = pages.get(bp.site_key(web)) or ("", "", "", 0, [])
+        if link:
+            d["pg"] = [link, name]
+        if named:
+            d["pl"] = named
+        if named or bp.BEST.search(name):
+            b["pg"] = 1
+        active = sum(is_active(c) for c in d.get("condos", ()))
+        if active:
+            b["ap"] = active
 
 
 def status_label(st):
@@ -819,6 +874,9 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
     builders = load_json(os.path.join(root, "builders.json"), [])
     manifest = load_json(os.path.join(root, "fetch_manifest.json"), {}) or {}
     yearly = load_json(os.path.join(root, YEARLY), {}) or {}
+    older = load_json(os.path.join(root, OLDER), {}) or {}
+    city_orders = load_json(os.path.join(root, TORONTO_ORDERS), {}) or {}
+    pages = load_json(os.path.join(root, BUILDER_PAGES), {}) or {}
     list_date = (manifest.get("_list") or LEGACY_FETCH_DATE)[:10]
     list_year = int(list_date[:4])
     log(f"{len(builders)} entities in builders.json")
@@ -883,12 +941,12 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
         e["uid"] = uid or (member_of.get(e["id"], "") if e["k"] != "u" else "")
 
     # The warranty model (rating_model.py), today and as of a past year for the "biggest moves" list.
-    by_group = {e["id"]: model_years(e["own"], e["yr"], list_year) for e in entities if e["k"] == "u"}
+    by_group = {e["id"]: model_years(e["own"], e["yr"], list_year, older.get(e["id"])) for e in entities if e["k"] == "u"}
     by_group = {g: y for g, y in by_group.items() if y}
     by_builder = {}
     for e in entities:
         if e["k"] == "b":
-            y = model_years(e["own"], e["yr"], list_year)
+            y = model_years(e["own"], e["yr"], list_year, older.get(e["id"]))
             if y or e["uid"] in by_group:
                 by_builder[e["id"]] = (e["uid"], y, e["st"].startswith("Licensed"))
     since = business_since([(e["id"], e["uid"], e["k"], iso_date(e["summ"].get("HCRA_INITIALLICENSEDATE"))) for e in entities])
@@ -946,6 +1004,9 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
             # HCRA gives no date for pending / in-progress projects: say how long we've seen the status.
             if h and h[-1][0] == c["st"] and not c["d"] and h[-1][1] < list_date:
                 c["sn"] = h[-1][1]
+            found = toronto_site(c, city_orders.get("sites") or {})
+            if found is not None:
+                c["to"] = found           # [] when the city has the building but no order against it
     rating_hist = load_json(os.path.join(root, RATING_HISTORY), {}) or {}
     snaps = {}
     awards, award_sources = load_awards(root, umbrella_members)
@@ -1046,6 +1107,8 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
             detail["own"] = own
         if e["yr"]:
             detail["yr"] = [[y] + v[:5] for y, v in sorted(e["yr"].items()) if any(v[:5])]
+            if own["h"] and older.get(e["id"]):
+                detail["old"] = older[e["id"]]     # 2014-2015: [homes, conciliations, minor, major]
         if breakdown:
             if e["id"] in since:
                 d, via = since[e["id"]]     # years in business, and 1 if counted from a related company's licence
@@ -1086,6 +1149,8 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
         shards[shard_of(e["id"])][e["id"]] = detail
 
     # How each rating compares with similar builders (licensed builders, or other groups for a group).
+    by_id = {b["id"]: b for b in index}
+    add_sale_links(index, lambda eid: shards[shard_of(eid)][eid], pages)
     for kind in ("b", "u"):
         rows = []
         for b in index:
@@ -1096,6 +1161,7 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
                 rows.append((b["id"], b["r"], sb["h"], sb["type"], sb["basis"] == "o", clean_share(sb)))
         for eid, rank in peer_ranks(rows).items():
             shards[shard_of(eid)][eid]["sb"]["peer"] = rank
+            by_id[eid]["v"] = rank["s"]       # score against similar builders
 
     # Ratings and warranty figures over time (written to disk only if the build passes its checks).
     rating_changes = update_rating_history(rating_hist, snaps, list_date)
@@ -1151,7 +1217,8 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
     # Condo projects ("who built my condo?"). Group-level lists repeat their members' projects,
     # so a project is kept once, under the most specific builder that lists it.
     # Row: [name, status, city, address, units, builder id, HCRA status date, terminations,
-    #       status unchanged since at least (this site's observation, when HCRA gives no date)]
+    #       status unchanged since at least (this site's observation, when HCRA gives no date),
+    #       Toronto building orders while it was being built (left out when the city's data doesn't have the building)]
     projects, seen_proj = [], set()
     for e in sorted(entities, key=lambda e: e["k"] == "u"):
         for c in e["condos"]:
@@ -1159,7 +1226,8 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
             if not c["n"] or key in seen_proj:
                 continue
             seen_proj.add(key)
-            projects.append([c["n"], c["st"], c["loc"], c["addr"], c["u"], e["id"], c["d"], c["term"], c.get("sn", "")])
+            projects.append([c["n"], c["st"], c["loc"], c["addr"], c["u"], e["id"], c["d"], c["term"], c.get("sn", "")]
+                            + ([c["to"]] if "to" in c else []))
     projects.sort(key=lambda p: p[0].lower())
 
     # Summary stats.
@@ -1186,6 +1254,7 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
         "methodSince": RATING_METHOD_SINCE,
         "method": RATING_METHOD,
         "awardSources": award_sources,
+        "torontoOrders": city_orders.get("fetched", ""),
         "params": {"minHistory": rm.MIN_HISTORY, "halfLife": rm.HALF_LIFE, "minOwnHomes": MIN_OWN_HOMES,
                    "recentYears": RECENT_YEARS, "owedBig": OWED_BIG, "owedBigPerHome": OWED_BIG_PER_HOME,
                    "homesSince": list_year - HOMES_WINDOW_YEARS,

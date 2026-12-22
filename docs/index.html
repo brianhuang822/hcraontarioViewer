@@ -102,6 +102,14 @@
             <option value="m">Freehold and condo</option>
           </select>
         </label>
+        <label>New homes
+          <select id="fNew">
+            <option value="">Any</option>
+            <option value="any">Has something to look at</option>
+            <option value="condo">Active condo project</option>
+            <option value="page">Communities listed on its site</option>
+          </select>
+        </label>
         <label>City
           <input id="fCity" list="cityList" autocomplete="off" placeholder="Any">
           <datalist id="cityList"></datalist>
@@ -130,6 +138,7 @@
         <span class="muted">Sort</span>
         <button type="button" class="chip" data-sort="rating-desc">Best rated</button>
         <button type="button" class="chip" data-sort="rating-asc">Worst rated</button>
+        <button type="button" class="chip" data-sort="similar-desc" title="Score against builders of the same home type and size">Best vs similar</button>
         <button type="button" class="chip" data-sort="homes-desc">Most homes</button>
         <button type="button" class="chip" data-sort="flags-desc">Most warnings</button>
         <button type="button" class="chip" data-sort="newest">Newest licence</button>
@@ -170,6 +179,7 @@
       </table>
     </div>
     <button type="button" id="condoMore" class="more" hidden>Show more</button>
+    <div id="condoNote"></div>
   </section>
 
   <!-- RECENT -->
@@ -310,21 +320,27 @@
       <li><strong>Minor claims paid</strong>: Tarion paid a warranty claim because the builder didn't.</li>
       <li><strong>Major structural claims paid</strong>: structural defects. These count double.</li>
     </ul>
+    <p>These can overlap. When a builder leaves what a conciliation found unrepaired, <a href="https://www.tarion.com/homeowners/conciliation" rel="noopener" target="_blank">Tarion can pay the owner</a>, and the same problem shows up twice. HCRA doesn't say which home each one belongs to, so a conciliation and a paid claim at the same builder in the same year count as one problem in the score. One home can still count more than once, because Tarion issues a chargeable conciliation for each warranty form.</p>
     <p>The builder's record then gets a score from 1 to 5 by how it ranks against <strong><span id="nEst">about 2,100</span> established licensed builders</strong> (<span data-param="minHistory">25</span>+ homes before this year, counting related companies): <strong>5 is the best, 3 is the middle builder and 1 is the worst</strong>. Raw rates aren't comparable as they stand, so a statistical model first makes the comparison fair:</p>
     <ul>
       <li><strong>Timing.</strong> Problems usually surface one or two years after a home is delivered. Each year's problems are compared with the homes likely to show problems that year, at that year's Ontario rate. The very worst records are left out of that rate, so one builder's collapse doesn't make everyone else look better.</li>
       <li><strong>Recent years count more.</strong> A year's weight halves every <span data-param="halfLife">3</span> years.</li>
       <li><strong>Related companies.</strong> A short record is filled in with the record of the builder's related-company group, because companies run by the same people tend to have similar results. A new company with no homes of its own gets its group's record.</li>
-      <li><strong>Size.</strong> What's still missing is filled in with the usual result for builders that size. Smaller builders have more problems per home on average, so a small builder with a clean record scores lower than a large one with a clean record. That's a statement about odds, not about that builder's work. The more homes a builder has, the more its own record decides.</li>
+      <li><strong>The rest is Ontario's average.</strong> What's still missing after that is filled in with the average rate for all of Ontario. The more homes a builder has, the more its own record decides, so a small builder with a clean record still lands closer to the middle than a large one with a clean record.</li>
+      <li><strong>Company size isn't used.</strong> Until December 2026 it was, and small builders with clean records scored lower for it. Small builders do have more recorded problems per home, but part of that may be how problems get recorded: a conciliation doesn't count once the owner <a href="https://www.tarion.com/node/767" rel="noopener" target="_blank">turns down a reasonable settlement</a>, and larger companies have staff to make those offers. Taking size out made the score slightly less accurate at predicting later conciliations (see below). That test can't settle it, because it uses the same records.</li>
       <li><strong>Builders change.</strong> A long record says a lot about the past and less about the next home. So each further home counts a little less, which keeps the gaps between builders from being exaggerated.</li>
     </ul>
-    <p><strong>Years in business.</strong> The record's score then gets <span data-param="agePoints">0.1</span> points for every 10 years since the first licence of the builder or its oldest related company, <span data-param="ageMax">0.5</span> at most, and everyone is ranked again so that 3 stays the middle. In the end that moves a score by about 0.3 at most: up for older builders, down for newer ones. <strong>This part is a judgement call, not a finding.</strong> In tests on past years, longevity didn't predict fewer warranty problems. The bonus is kept small enough that it made no clear difference to accuracy. One three times as big made the scores clearly worse. Longevity may say more about stability: of the builders licensed in January 2024, 0.8% of those with under 10 years had lost their licence or become insolvent by December 2026, against 0.3% of the older ones (40 cases in all). HCRA's dates start in 1976, so the oldest builders may be older than they look.</p>
-    <p>The <strong>likely range</strong> shows how sure the score is. It's meant to hold 80% of the time. In tests on past years it held for 77% of established builders, but only 63% of those with five or more past problems, so read it as a rough guide. With fewer than <span data-param="minHistory">25</span> homes delivered before this year (including related companies) and no problems, there is <strong>too little history to rate</strong> and no score is shown.</p>
+    <p><strong>Years in business.</strong> The record's score then gets <span data-param="agePoints">0.1</span> points for every 10 years since the first licence of the builder or its oldest related company, <span data-param="ageMax">0.5</span> at most, and everyone is ranked again so that 3 stays the middle. In the end that moves a score by about 0.3 at most: up for older builders, down for newer ones. <strong>This part is a judgement call, not a finding.</strong> In tests on past years, longevity didn't predict fewer warranty problems. The bonus made no clear difference to accuracy, so it's kept small. Longevity may say more about stability: of the builders licensed in January 2024, 0.8% of those with under 10 years had lost their licence or become insolvent by December 2026, against 0.3% of the older ones (40 cases in all). HCRA's dates start in 1976, so the oldest builders may be older than they look.</p>
+    <p>The <strong>likely range</strong> shows how sure the score is. It's meant to hold 80% of the time. In tests on past years it held for 76% of established builders, but only 71% of those with five or more past problems, so read it as a rough guide. With fewer than <span data-param="minHistory">25</span> homes delivered before this year (including related companies) and no problems, there is <strong>too little history to rate</strong> and no score is shown.</p>
     <p><strong>A low score can still mean a good home.</strong> Problems are rare, so scores separate builders on small differences. Profiles therefore also show the share of homes with no problem on record. It's a minimum, because one home can have several problems, and it doesn't adjust for how new the homes are.</p>
-    <p>Profiles also give the plain figures. For comparison, the Ontario average per 100 homes is <span data-pop="cc">–</span> conciliations, <span data-pop="mi">–</span> minor claims and <span data-pop="ma">–</span> major claims, leaving out the builders with the very worst records (0.1% of homes; one insolvent builder alone had 18% of all conciliations). Profiles with 50 or more homes also rank the rating against <em>similar builders</em>: licensed, the same type of home (90%+ freehold, 90%+ condo, or mixed) and the same size band (50–199, 200–999, 1,000+ homes).</p>
+    <p>Profiles also give the plain figures. For comparison, the Ontario average per 100 homes is <span data-pop="cc">–</span> conciliations, <span data-pop="mi">–</span> minor claims and <span data-pop="ma">–</span> major claims, leaving out the builders with the very worst records (0.1% of homes; one insolvent builder alone had 18% of all conciliations).</p>
+    <h4>The second score: against similar builders</h4>
+    <p>Builders with 50 or more homes also get a score against <em>similar builders</em> only: licensed, the same type of home (90%+ freehold, 90%+ condo, or mixed) and the same size band (50–199, 200–999, 1,000+ homes). It's their rank in that group on the same 1 to 5 scale, so <strong>3 is the middle builder of that kind and size</strong>. Use the main score to ask who has the fewest problems on record, and this one to compare builders you'd realistically choose between.</p>
+    <h4>Where older years come from</h4>
+    <p>HCRA shows 11 calendar years and drops the oldest each January. Nothing earlier is public, so homes a builder finished in, say, the 1990s can't be counted here. This site keeps what HCRA drops: years from 2016 on are saved as they roll off, and 2014–2015 were worked out from a copy of the directory saved in January 2024 (its totals minus the years HCRA still shows). Those two years also hold a few homes from January 2024. They were left out where the subtraction didn't add up or the builder was first licensed later. The score uses the saved years, while the counts on profiles stay HCRA's, so you can check them there. For the decades nobody publishes, the years-in-business bonus is the only allowance.</p>
     <h4>Does it work?</h4>
-    <p>In December 2026 the method was tested on past years: its settings were fitted on outcomes up to 2023, builders were scored on data up to the end of 2023 and 2024, and the scores were checked against the next two years. Among established builders, the best-scored fifth went on to have 0.1× the average rate of conciliations and the worst-scored fifth 6.4×. That was a clear improvement on this site's first method. A low score still isn't destiny: about half of the established builders with four or more past problems had no new one in the next two years.</p>
-    <p>The approach follows published work on rating providers fairly: <a href="https://arxiv.org/abs/1510.00842" rel="noopener" target="_blank">George, Ročková, Rosenbaum, Satopää and Silber</a> on hospital death rates (small hospitals should be compared using what's known about small hospitals, with uncertainty shown), Christiansen and Morris (1997) on modelling rates in groups, and <a href="https://ideas.repec.org/a/cup/astinb/v31y2001i02p337-348_00.html" rel="noopener" target="_blank">Pinquet, Guillén and Bolancé (2001)</a> on older claims, and long records, predicting less. The code and the tests are in the <a href="https://github.com/brianhuang822/hcraontarioViewer/blob/main/rating_model.py" rel="noopener" target="_blank">source</a>.</p>
+    <p>In December 2026 the method was tested on past years: its settings were fitted on outcomes up to 2023, builders were scored on data up to the end of 2023 and 2024, and the scores were checked against the next two years. Among established builders, the best-scored fifth went on to have 0.13× the average rate of conciliations and the worst-scored fifth 5.2×. That was a clear improvement on this site's first method. On a scale where 0 is useless and 1 is perfect, the score got 0.67. It would be 0.69 if company size still counted, a small but real loss (likely 0.01 to 0.04). A low score still isn't destiny: about half of the established builders with four or more past problems had no new one in the next two years.</p>
+    <p>The approach follows published work on rating providers fairly: <a href="https://arxiv.org/abs/1510.00842" rel="noopener" target="_blank">George, Ročková, Rosenbaum, Satopää and Silber</a> on hospital death rates (they argue for using size, which this site has chosen not to do for the reason above, and for showing uncertainty), Christiansen and Morris (1997) on modelling rates in groups, and <a href="https://ideas.repec.org/a/cup/astinb/v31y2001i02p337-348_00.html" rel="noopener" target="_blank">Pinquet, Guillén and Bolancé (2001)</a> on older claims, and long records, predicting less. The code and the tests are in the <a href="https://github.com/brianhuang822/hcraontarioViewer/blob/main/rating_model.py" rel="noopener" target="_blank">source</a>.</p>
     <h3>2. Whose figures are shown</h3>
     <p>Many large builders set up a separate numbered company for each project, so a brand-new project company often has no delivered homes yet. If the company has fewer than <span data-param="minOwnHomes">25</span> delivered homes and belongs to a larger <em>related-company group</em> (companies sharing directors or officers), the card says "group record" and the profile shows the group's figures. Companies with no homes at all are <strong>not rated</strong> instead of getting a free 5.0.</p>
     <h3>3. Licence and money warnings (next to the score, never in it)</h3>
@@ -347,7 +363,7 @@
     <h4>Why they aren't in the score</h4>
     <p>Until December 2026 these took points off the score. Then they were tested on the 6,640 builders licensed in January 2024, using only what HCRA showed that day:</p>
     <ul>
-      <li><strong>They say little more about warranty problems than the score already does.</strong> Adding them made its forecast of 2024–2026 problems no more accurate. Builders owing Tarion had about as many problems as their score predicted, because the claims behind the debt were already counted. The one possible exception is licence conditions: those builders had about 2× the problems predicted (likely 1.4× to 4.3×), but there were too few to build into the score. Take that warning seriously.</li>
+      <li><strong>They say little more about warranty problems than the score already does.</strong> Adding them made its forecast of 2024–2026 problems no more accurate. Builders owing Tarion had about as many problems as their score predicted, because the claims behind the debt were already counted. The one possible exception is licence conditions: those builders had about 2× the problems predicted (likely 1.1× to 5.5×), but there were too few to build into the score. Take that warning seriously.</li>
       <li><strong>Some do come before bigger trouble.</strong> By December 2026, 0.6% of these builders had lost their licence or become insolvent. Among those sharing people with a problem builder it was 3.4%, and among those owing Tarion $10,000 or more it was 3.5%. These are only 40 cases in all, so the site gives a level in words and not a precise number.</li>
     </ul>
 
@@ -356,17 +372,34 @@
     <p>A link isn't wrongdoing, and HCRA's records don't say why each licence was refused or revoked. HCRA itself must consider the past conduct of an applicant's officers, directors and interested persons before granting a licence (New Home Construction Licensing Act, 2017, s. 38). Use the links to ask better questions, and read the linked builder's official profile. Sales contacts aren't included, and phone numbers aren't published here.</p>
 
     <h3>5. Awards and reviews (not in the score)</h3>
-    <p><strong>Tarion's Homeowners' Choice Awards</strong> come from its survey of people who had just moved into a new home. The badge shows builders named as winners or finalists, matched to HCRA's list by hand on name and town. The lists found cover 2017–2020, plus winners only for 2016 and 2026, so having no badge means nothing. An award to a related-company group also shows on its member companies, marked "Group". It does carry information: 57 builders first named in 2017–2020 went on to have 0.13× Ontario's rate of warranty problems over five years, against 0.69× for builders of similar size with a similar earlier record. It's left out of the score because so few builders are ever named, and most of the lists are old.</p>
+    <p><strong>Tarion's Homeowners' Choice Awards</strong> come from its survey of people who had just moved into a new home. The badge shows builders named as winners or finalists, matched to HCRA's list by hand on name and town. The lists found cover 2017–2020, plus winners only for 2016 and 2026, so having no badge means nothing. An award to a related-company group also shows on its member companies, marked "Group". It does carry information: 57 builders first named in 2017–2020 went on to have 0.15× Ontario's rate of warranty problems over five years, against 0.72× for builders of similar size with a similar earlier record. It's left out of the score because so few builders are ever named, and most of the lists are old.</p>
     <p><strong>Online reviews</strong> are links only. The review sites' terms don't allow copying or collecting their ratings, and no study was found showing that reviews of home builders predict defects. They can still tell you about things HCRA doesn't track, like delays and how a builder treats buyers.</p>
 
-    <h3>6. Confidence</h3>
+    <h3>6. Toronto building orders on condo projects (not in the score)</h3>
+    <p>When a city inspector finds a problem at a building site, the city can issue an order. Unlike a warranty dispute, that doesn't depend on a buyer filing a claim. For condo projects in Toronto, this site matches the project's street address to the city's open data on <a href="https://open.toronto.ca/dataset/building-permits-cleared-permits/" rel="noopener" target="_blank">building permits</a> and <a href="https://open.toronto.ca/dataset/building-construction-demolition-violations/" rel="noopener" target="_blank">building violations</a>, and lists orders issued while the new building's permit was open and before HCRA listed the project as completed.</p>
+    <ul>
+      <li>An order can be about paperwork, safety on site or the work itself, and it doesn't say who was at fault.</li>
+      <li>Only permits still open, or closed since 2017, are in the city's data. Most condo projects have no match, and those show nothing. Orders for a single unit, signs or fires are left out.</li>
+      <li>It covers Toronto only, so it would be unfair to put it in the score.</li>
+    </ul>
+    <p>Contains information licensed under the <a href="https://open.toronto.ca/open-data-licence/" rel="noopener" target="_blank">Open Government Licence – Toronto</a>.</p>
+
+    <h3>7. Confidence</h3>
     <p>High when the likely range is at most 1.5 points wide, medium up to 2.5 points, low beyond that. Builders with under 100 homes (including related companies) never get high confidence, and builders under <span data-param="minHistory">25</span> are always low, because one problem can decide their score.</p>
+    <h3>8. New homes and active projects</h3>
+    <p>Ontario has no public list of new houses for sale. HCRA lists condo projects only, so profiles bring together what there is:</p>
+    <ul>
+      <li><strong>Active condo projects</strong>: the ones HCRA lists as pending or in progress. HCRA doesn't say whether units are still for sale, and a few entries haven't changed in years.</li>
+      <li><strong>The builder's own site</strong>: the address HCRA has on file, or the one most of its related companies use. About once a month this site reads that home page and looks for a link that seems to list the builder's homes, such as "Communities" or "Current projects", and for the communities named in the menu under it. Some of those may be sold out. Prices and availability aren't copied, and sites that refuse automated visits are left alone.</li>
+    </ul>
+    <p>A link isn't a recommendation, and it can be out of date. Check that the company named in your agreement is the licensed one you looked up here.</p>
+
     <h3>Limits you should know</h3>
     <ul>
-      <li>Warranty numbers cover the current calendar year and the 10 before it (now since <span data-param="homesSince">2016</span>). Older history isn't included. HCRA's own page calls these homes "under warranty", but its year-by-year figures show the count includes homes whose 7-year warranty has ended. The oldest year drops out each January, so counts fall then.</li>
+      <li>Warranty numbers cover the current calendar year and the 10 before it (now since <span data-param="homesSince">2016</span>). The score also uses the few older years this site has saved, but nothing before 2014. HCRA's own page calls these homes "under warranty", but its year-by-year figures show the count includes homes whose 7-year warranty has ended. The oldest year drops out each January, so counts fall then.</li>
       <li>Chargeable conciliations can include items the builder is still disputing.</li>
       <li>The score ranks builders against each other. It can move a little when other builders' records change, and it doesn't measure how serious a conciliation was.</li>
-      <li>Condo builders have fewer conciliations and claims per home than freehold builders of the same size, so large condo builders fill the top of the list. To compare like with like, use the <strong>Home type</strong> filter or the "similar builders" line on each profile. Building home type into the score was tested and didn't make it more accurate, because each builder's own record already reflects it.</li>
+      <li>Condo builders have fewer conciliations and claims per home than freehold builders of the same size, so large condo builders fill the top of the list. To compare like with like, use the <strong>Home type</strong> filter or the score against similar builders. Building home type into the score was tested and didn't make it more accurate, because each builder's own record already reflects it.</li>
       <li>Group records mix many companies. A good group record doesn't guarantee every project company.</li>
       <li>Most active builders are refreshed regularly. Some long-inactive builders' details were last fetched <span id="oldestFetch">earlier</span>, and each profile shows its own fetch date.</li>
       <li>Things HCRA doesn't publish aren't in the score: online reviews, lawsuits, delays, quality of finishes.</li>
@@ -381,7 +414,7 @@
     <p>The watchlist lives only in your browser (local storage), and nothing about you is sent anywhere. The <a href="feed.xml">Atom/RSS feed</a> lists HCRA's recent actions and licence changes of the kind shown under HCRA actions.</p>
 
     <h3>Source and terms</h3>
-    <p>All data comes from the <a href="https://obd.hcraontario.ca/" rel="noopener" target="_blank">HCRA Ontario Builder Directory</a> and is shown for personal, non-commercial use. This site isn't affiliated with or endorsed by HCRA or Tarion. Names, statuses and figures are shown as HCRA publishes them. Only the ratings and warning levels are worked out here. Award names come from the announcements linked on each profile. Spotted an error? Check the official profile. HCRA's data wins.</p>
+    <p>All data comes from the <a href="https://obd.hcraontario.ca/" rel="noopener" target="_blank">HCRA Ontario Builder Directory</a>, apart from the award lists and the City of Toronto's building orders, and is shown for personal, non-commercial use. This site isn't affiliated with or endorsed by HCRA or Tarion. Names, statuses and figures are shown as HCRA publishes them. Only the ratings and warning levels are worked out here. Award names come from the announcements linked on each profile. Spotted an error? Check the official profile. HCRA's data wins.</p>
     <p class="muted" id="genInfo"></p>
   </section>
 </main>

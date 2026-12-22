@@ -3,15 +3,20 @@
 
 A three-level Gamma-Poisson (empirical Bayes) model, standard library only:
 
-    Ontario  ->  builders of that size  ->  the rest of the builder's related companies  ->  the builder
+    Ontario  ->  the rest of the builder's related companies  ->  the builder
 
-1. Problems. Weighted count of chargeable conciliations (1), minor claims (1) and major structural claims (2).
+1. Problems. Chargeable conciliations and minor claims count 1, major structural claims 2. A conciliation and a
+   claim in the same year count once, because they are usually the same problem (see problems()).
 2. Fair comparison. Problems surface a year or two after a home is delivered, so each year's problems are
    compared with the homes "at risk" that year (LAG) at that year's Ontario rate. The builders with the worst
    rates holding TRIM of the homes are left out of that rate, so one collapse can't shift everybody.
 3. Recent years count more: weight halves every HALF_LIFE years.
-4. Borrowing strength. A short record is pulled toward its related companies' record, and that toward the usual
-   rate for builders of its size. A company with no homes of its own gets its related companies' result.
+4. Borrowing strength. A short record is pulled toward its related companies' record, and that toward Ontario's
+   average rate. A company with no homes of its own gets its related companies' result. Company size plays no
+   part: smaller builders do have more recorded problems per home on average, but part of that gap is how
+   problems get recorded (a conciliation doesn't count once the owner turns down a reasonable settlement, which
+   takes money and staff to offer), and a small builder with a clean record shouldn't be marked down for others'.
+   Leaving size out costs some accuracy (tools/backtest.py shows how much).
 5. The past only says so much. Builders change, so each further home says a little less (PARAMS["fade"]). Without
    this the gaps between builders come out too large and the ranges too narrow.
 6. Years in business. The record is ranked among established licensed builders (1 to 5), then AGE_POINTS are added
@@ -24,8 +29,9 @@ PARAMS were chosen for how well they predict the next two years, not for how wel
 (tools/fit_rating.py; rerun it about once a year and copy the result here).
 
 Why these choices (tools/backtest.py re-runs the checks on past years):
-  - shrinking toward similar-volume providers: George, Rockova, Rosenbaum, Satopaa & Silber, "Mortality rate
-    estimation and standardization for public reporting: Medicare's Hospital Compare", JASA 2017 (arXiv:1510.00842)
+  - whether to shrink toward providers of similar volume, and what it costs not to: George, Rockova, Rosenbaum,
+    Satopaa & Silber, "Mortality rate estimation and standardization for public reporting: Medicare's Hospital
+    Compare", JASA 2017 (arXiv:1510.00842)
   - Gamma-Poisson hierarchy for rates: Christiansen & Morris, "Hierarchical Poisson regression modeling", JASA 1997
   - older claims predict less: Pinquet, Guillen & Bolance, "Allowance for the age of claims in bonus-malus
     systems", ASTIN Bulletin 31(2), 2001
@@ -36,19 +42,19 @@ Why these choices (tools/backtest.py re-runs the checks on past years):
 import bisect
 import math
 
-WINDOW_YEARS = 10                          # the current calendar year and the 10 before it, as HCRA publishes
+FIRST_YEAR = 2014                          # HCRA shows 11 calendar years; earlier ones are this site's saved copies
+OLDER_YEARS = (2014, 2015)                 # known only as one total (older_years.json)
 LAG = (0.05, 0.32, 0.46, 0.13, 0.04)       # share of a home's problems surfacing 0, 1, 2, 3, 4 years after delivery
-WEIGHTS = {"cc": 1.0, "mi": 1.0, "ma": 2.0}
+MAJOR_WEIGHT = 2                           # a major structural claim counts as this many problems
 HALF_LIFE = 3.0
 TRIM = 0.01
-SIZE_REF = 200                             # homes; only centres the size curve
 MIN_HISTORY = 25                           # homes (with related companies) for an "established" builder
 RANGE = 0.8                                # coverage of the likely range
 # Fitted 2026-12-22 on data to the end of 2019 ... 2024, each against the next two years.
-PARAMS = {"curve": (1.6852, -0.5082, -0.0385),   # log problem rate by log(homes / SIZE_REF), Ontario = 0
-          "a": 0.3521,                           # how much the prior (size, related companies) counts
-          "fade": 0.7988,                        # expected problems at which a record counts for half of its face value
-          "spread": 0.1808}                      # how unevenly later problems fall (only used while fitting)
+PARAMS = {"a": 0.2167,                     # how much the prior (Ontario's average, related companies) counts
+          "fade": 0.7679,                  # expected problems at which a record counts for half of its face value
+          "spread": 0.2884,                # how unevenly later problems fall (only used while fitting)
+          "usual": 19.2}                   # a builder without a record, Ontario = 1 (only used while fitting)
 RANGE_STRENGTH = 0.35                      # share of the evidence used for the range; checked in tools/backtest.py
 AGE_POINTS, AGE_MAX = 0.1, 0.5             # score points per 10 years in business, and the most they can add
 
@@ -153,8 +159,11 @@ def trimmed_rate(pairs, share=TRIM):
 
 
 def problems(row):
-    """Weighted problems in a [homes, conciliations, minor, major] row."""
-    return WEIGHTS["cc"] * row[1] + WEIGHTS["mi"] * row[2] + WEIGHTS["ma"] * row[3]
+    """Weighted problems in a [homes, conciliations, minor, major] row for one year. When a builder leaves what a
+    conciliation found unrepaired, Tarion can pay the owner, and the same problem then shows up as a claim too. So a
+    conciliation and a claim in the same year count once: about 78% of claims have one that year."""
+    claims = row[2] + row[3]
+    return max(row[1], claims) + (MAJOR_WEIGHT - 1) * row[3]
 
 
 def at_risk(years, y):
@@ -162,13 +171,9 @@ def at_risk(years, y):
     return sum(w * years[y - k][0] for k, w in enumerate(LAG) if y - k in years)
 
 
-def size_rate(curve, homes):
-    """The usual problem rate of builders with this many homes (Ontario = 1)."""
-    b0, b1, b2 = curve
-    x = math.log(max(homes, 1) / SIZE_REF)
-    if b2 > 0:
-        x = min(x, -b1 / (2 * b2))            # the fitted curve must not turn back up for the largest builders
-    return math.exp(b0 + b1 * x + b2 * x * x)
+def add_older(years, total):
+    """years plus the 2014-2015 total, half in each. total: [homes, conciliations, minor, major] or None."""
+    return {**{y: [v / len(OLDER_YEARS) for v in total] for y in OLDER_YEARS}, **years} if total and any(total) else years
 
 
 def rank(ref, v):
@@ -181,7 +186,7 @@ def rank(ref, v):
 
 def window(now):
     last = math.ceil(now) - 1 if now > int(now) else int(now) - 1
-    return range(last - WINDOW_YEARS, last + 1)
+    return range(FIRST_YEAR, last + 1)
 
 
 class Model:
@@ -246,17 +251,13 @@ class Model:
         """The same, leaving out homes delivered this year."""
         return max(self.old.get(i, 0), self.gold.get(self.records[i][0], 0))
 
-    def _curve(self, homes):
-        return size_rate(self.params["curve"], homes)
-
     def prior(self, i):
         """Expected rate (Ontario = 1) before looking at the builder's own record."""
-        m = self._curve(self.size(i))
         g = self.records[i][0]
         if g not in self.goe:
-            return m
+            return 1.0
         (o, e), (go, ge) = self.oe[i], self.goe[g]
-        k, r = self._posterior(max(go - o, 0), max(ge - e, 0), m)
+        k, r = self._posterior(max(go - o, 0), max(ge - e, 0), 1.0)
         return k / r                          # so a company with no homes of its own gets its group's rate
 
     def _posterior(self, o, e, prior):
@@ -269,7 +270,7 @@ class Model:
 
     def group_posterior(self, g):
         """The same for a whole group, treated like one builder."""
-        return self._posterior(*self.goe[g], self._curve(self.ghomes[g]))
+        return self._posterior(*self.goe[g], 1.0)
 
     def rate(self, i):
         k, r = self.posterior(i)

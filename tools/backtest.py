@@ -26,6 +26,7 @@ TRAIN, TEST = (2019, 2020, 2021), (2023, 2024)       # outcomes up to 2023, then
 
 def load(root=ROOT):
     yearly = json.load(open(os.path.join(root, "yearly.json"), encoding="utf-8"))
+    older = json.load(open(os.path.join(root, "older_years.json"), encoding="utf-8"))
     rows = [b for f in ("index.json", "index-more.json")
             for b in json.load(open(os.path.join(root, "docs", "data", f), encoding="utf-8"))["b"]]
 
@@ -34,7 +35,7 @@ def load(root=ROOT):
         for y, v in yearly[eid][1].items():
             v = v + [0] * (7 - len(v))
             out[int(y)] = [v[0] + v[1], v[2], v[3], v[4]]
-        return out
+        return rm.add_older({y: v for y, v in out.items() if y >= 2016}, older.get(eid))
     records = {b["id"]: (b.get("u", ""), by_year(b["id"]), b["st"].startswith("Licensed"))
                for b in rows if b["k"] == "b" and b["id"] in yearly}
     return records, {b["id"]: by_year(b["id"]) for b in rows if b["k"] == "u" and b["id"] in yearly}
