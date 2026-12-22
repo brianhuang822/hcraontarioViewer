@@ -316,6 +316,29 @@ h1, h2, h3 { line-height: 1.2; }
 .tip { position: fixed; z-index: 60; pointer-events: none; background: var(--ink); color: var(--page); font-size: .78rem; padding: 4px 8px; border-radius: 6px; white-space: nowrap; }
 .tip[hidden] { display: none; }
 
+/* deposits */
+.dep-form { margin: 14px 0 6px; padding: 12px; background: var(--surface-2); border-radius: 8px; }
+.dep-form [hidden] { display: none; }
+.dep-result { border: 1px solid var(--hair); border-radius: var(--radius); padding: 14px 16px; margin: 12px 0; }
+.dep-head { margin: 0 0 10px; font-size: 1.3rem; font-weight: 700; line-height: 1.25; }
+.dep-head.bad { color: var(--critical-ink); }
+.dep-bar { display: flex; gap: 2px; height: 18px; }
+.dep-bar span { display: block; min-width: 3px; }
+.dep-bar span:first-child { border-radius: 4px 0 0 4px; }
+.dep-bar span:last-child { border-radius: 0 4px 4px 0; }
+.dep-bar span:only-child { border-radius: 4px; }
+.dep-bar .ok, .dep-key .ok { background: var(--series-1); }
+.dep-bar .no, .dep-key .no { background: var(--critical); }
+.dep-key { display: flex; flex-wrap: wrap; gap: 4px 18px; margin-top: 7px; font-size: .86rem; color: var(--ink-2); }
+.dep-key b { color: var(--ink); }
+.dep-key i { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 6px; }
+.dep-result ul { margin: 12px 0 0; padding-left: 1.2em; font-size: .92rem; }
+.dep-result li + li, #view-deposits li + li { margin-top: 5px; }
+.dep-table { max-width: 640px; }
+.dep-table tbody th { color: var(--ink); text-transform: none; letter-spacing: 0; font-size: .84rem; }
+.dep-table td { color: var(--ink-2); }
+.dep-table td.gap { color: var(--critical-ink); font-weight: 600; }
+
 /* small screens: detail becomes a full-screen sheet */
 @media (max-width: 920px) {
   .layout.with-detail { grid-template-columns: minmax(0, 1fr); }
@@ -358,9 +381,12 @@ h1, h2, h3 { line-height: 1.2; }
   .kv { grid-template-columns: 1fr; gap: 0 0; }
   .kv dt { margin-top: 6px; }
   .rr { grid-template-columns: 7.5em minmax(60px, 1fr) 3.8em; }
+  .dep-table .wide { display: none; }
+  .tbl.dep-table td, .tbl.dep-table th { padding-left: 3px; padding-right: 3px; }
 }
 @media (forced-colors: active) {
   .score { border-color: CanvasText; }
+  .dep-bar span, .dep-key i { forced-color-adjust: none; }
   .rr-bar.better, .rr-bar.worse, .vbar, .hbar { background: Highlight; }
 }
 

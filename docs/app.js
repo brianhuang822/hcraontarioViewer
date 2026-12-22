@@ -2,7 +2,8 @@
    No dependencies. Data: data/index.json (meta + licensed builders and groups, loaded first),
    data/index-more.json (every other builder, loaded in the background), data/d/NN.json (lazy detail shards),
    data/p/NN.json (lazy people shards), data/recent.json (HCRA actions + status changes),
-   data/projects.json (condo projects), data/insights.json (province-wide figures). */
+   data/projects.json (condo projects), data/insights.json (province-wide figures).
+   The deposit rules are in deposit.js, loaded first. */
 'use strict';
 
 const SHARDS = 64;
@@ -524,6 +525,7 @@ function detailHead(b) {
       <button type="button" class="btn" data-copy>Copy link</button>
       ${pinButton(b.id)}
       ${watchButton(b.id)}
+      ${b.k === 'u' ? '' : `<a class="btn" href="#/deposits/${encodeURIComponent(b.id)}">Check your deposit</a>`}
       <button type="button" class="btn" data-print>Print</button>
     </div>
     <button type="button" class="d-close" aria-label="Close details">✕</button>
@@ -1241,11 +1243,83 @@ function applyPreset(preset) {
   window.scrollTo(0, 0);
 }
 
+// ---------- deposits (the rules are in deposit.js) ----------
+const dollars = n => '$' + fmtN(Math.round(n));
+const readMoney = el => Number(el.value.replace(/[^\d.]/g, '')) || 0;
+function localToday() {
+  const d = new Date();
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+}
+function showDeposits(id) {
+  const b = state.byId.get(id);
+  if (!$('#depSigned').value) $('#depSigned').value = localToday();
+  if (b && state.depositFor !== id) $('#depType').value = b.t === 'c' ? 'c' : 'f';
+  state.depositFor = id;
+  $('#depBuilder').innerHTML = b ? `<p class="summary"><b>Builder:</b> <button type="button" class="linkish" data-open="${esc(b.id)}">${esc(b.n)}</button> ${badge(b.st)} ${b.w ? warnPill(b.w) : ''}
+    ${b.st.startsWith('Licensed') ? (b.w ? '<br>Read its warnings before you pay anything.' : '') : '<br><b>It isn\'t licensed now.</b> Don\'t pay a deposit unless HCRA confirms it can sell you a home.'}</p>` : '';
+  $('#depChecked').textContent = fmtDate(DEPOSIT_RULES.checked);
+  const sizes = [5, 10, 15, 20];
+  $('#depTable').innerHTML = `<thead><tr><th scope="col">Price</th>${sizes.map(p => `<th scope="col" class="num">${p}%<span class="wide"> deposit</span></th>`).join('')}</tr></thead><tbody>` +
+    [600000, 800000, 1000000, 1250000, 1500000, 2000000].map(price => `<tr><th scope="row">${dollars(price)}</th>${sizes.map(p => {
+      const { gap } = depositCoverage({ type: 'f', price, paid: price * p / 100, signed: '2026-01-01' });
+      return `<td class="num${gap ? ' gap' : ''}">${dollars(gap)}</td>`;
+    }).join('')}</tr>`).join('') + '</tbody>';
+  renderDeposit();
+}
+function renderDeposit() {
+  const type = $('#depType').value;
+  const signed = $('#depSigned').value || localToday();
+  const price = readMoney($('#depPrice'));
+  const paid = readMoney($('#depPaid'));
+  const today = localToday();
+  const r = depositCoverage({ type, price, paid, signed, registered: $('#depReg').checked, today });
+  $('#depPriceWrap').hidden = type !== 'f';
+  $('#depRegWrap').hidden = !r.register;
+  $('#depPaidLabel').textContent = type === 'l' ? 'Paid beyond the work done so far ($)' : 'Total paid before closing ($)';
+  const box = $('#depResult');
+  if (!paid || (type === 'f' && !price)) { box.innerHTML = '<p class="summary">Enter the price and what you\'ve paid or will pay.</p>'; return; }
+
+  const share = v => (v / paid * 100).toFixed(1);
+  const bar = (a, b, la, lb) => `<div class="dep-bar" role="img" aria-label="${esc(`${la} ${dollars(a)}${b ? `, ${lb} ${dollars(b)}` : ''}`)}">${a ? `<span class="ok" style="width:${share(a)}%"></span>` : ''}${b ? `<span class="no" style="width:${share(b)}%"></span>` : ''}</div>
+    <div class="dep-key"><span><i class="ok"></i>${la} <b>${dollars(a)}</b></span>${b ? `<span><i class="no"></i>${lb} <b>${dollars(b)}</b></span>` : ''}</div>`;
+  const notes = [];
+  let head;
+  let chart;
+  if (type === 'c') {
+    head = `All ${dollars(paid)} must be held in trust or insured`;
+    chart = bar(paid, 0, 'Must be in trust or insured', '');
+    notes.push(`<b>If the builder broke that rule,</b> Tarion pays up to ${dollars(r.limit)} plus some interest${r.gap ? `, which would leave ${dollars(r.gap)} for you to recover yourself` : ''}. So get written proof of trust after each payment.`);
+    notes.push('<b>The builder can spend the money</b> once an insurance policy or Tarion guarantee has replaced it. That\'s legal, and you can ask for a copy of the policy.');
+    notes.push('<b>10 days to cancel</b> for any reason, counted from the day you have the signed agreement, the disclosure statement and the condo guide, whichever comes last.');
+  } else {
+    head = r.gap ? `${dollars(r.gap)} of your ${dollars(paid)} isn't covered` : `All ${dollars(paid)} is within Tarion's limit`;
+    chart = bar(r.covered, r.gap, 'Covered by Tarion', 'Not covered');
+    if (type === 'f') {
+      notes.push(r.gap ? `<b>To be fully covered at this price,</b> keep everything you pay before closing to ${dollars(r.limit)} or less.` : `<b>Tarion's limit at this price is ${dollars(r.limit)}.</b> Upgrades you pay for before closing count toward it.`);
+      if (!r.gap && r.limit > paid) notes[0] += ` You have ${dollars(r.limit - paid)} of room left.`;
+    } else {
+      notes.push(`<b>Tarion's limit is ${dollars(r.limit)}</b> when a builder doesn't finish a home on your own land. It covers what you paid beyond the value of the work and materials supplied, so pay in stages, after the work is done.`);
+    }
+  }
+  if (r.register) {
+    const { by, state: st, cutsCoverage } = r.register;
+    const day = esc(fmtDate(by));
+    if (st === 'done') notes.push(`<b>Signed up on time.</b> You qualify for the full limit.`);
+    else if (st === 'open') notes.push(`<b>Sign up with Tarion by ${day}</b> (45 days after signing). ${cutsCoverage ? 'If you miss it, your claim could be paid only in part.' : 'Missing it doesn\'t cut the coverage on an agreement signed before 2027, but the rule still applies.'} <a href="https://www.tarion.com/registermyhome" target="_blank" rel="noopener">Sign up ↗</a>`);
+    else notes.push(cutsCoverage
+      ? `<b>The sign-up deadline was ${day}.</b> Your claim would come from a $15 million yearly fund, shared with everyone else who missed it. You'd get the full limit in a normal year and less in a bad one.`
+      : `<b>The sign-up deadline was ${day}.</b> That doesn't cut the coverage on an agreement signed before 2027. Sign up anyway, so Tarion can check the sale is legal. <a href="https://www.tarion.com/registermyhome" target="_blank" rel="noopener">Sign up ↗</a>`);
+  }
+  if (type === 'f' && signed >= today && signed < DEPOSIT_RULES.coolingOffFrom) notes.push('<b>No cooling-off period.</b> Have a lawyer read the agreement before you sign, or make it conditional on that.');
+  if (r.yearToClaim) notes.push('<b>If the deal falls through, claim within one year.</b> After that Tarion pays nothing.');
+  box.innerHTML = `<div class="dep-result"><p class="dep-head${type !== 'c' && r.gap ? ' bad' : ''}">${head}</p>${chart}<ul>${notes.map(n => `<li>${n}</li>`).join('')}</ul></div>`;
+}
+
 // ---------- routing ----------
-const VIEWS = ['search', 'condos', 'recent', 'watch', 'compare', 'insights', 'about'];
+const VIEWS = ['search', 'condos', 'recent', 'watch', 'compare', 'insights', 'deposits', 'about'];
 function currentView() {
   const h = location.hash || '#/';
-  const m = h.match(/^#\/(condos|recent|watch|compare|insights|about)\b/);
+  const m = h.match(/^#\/(condos|recent|watch|compare|insights|deposits|about)\b/);
   return m ? m[1] : 'search';
 }
 function route() {
@@ -1269,6 +1343,11 @@ function route() {
   if (view === 'condos') whenComplete(() => { if (!state.projects) $('#condoTbl tbody').innerHTML = '<tr><td colspan="4" class="skeleton">Loading condo projects…</td></tr>'; }, showCondos);
   if (view === 'watch') whenComplete(() => { $('#watchBody').innerHTML = '<p class="skeleton">Loading…</p>'; }, renderWatch);
   if (view === 'insights') showInsights();
+  if (view === 'deposits') {
+    const id = decodeURIComponent((h.match(/^#\/deposits\/(.+)$/) || [])[1] || '');
+    if (id && !state.byId.has(id)) whenComplete(() => {}, () => showDeposits(id));
+    else showDeposits(id);
+  }
   if (view === 'compare') {
     whenComplete(() => { $('#compareBody').innerHTML = '<p class="skeleton">Loading…</p>'; }, () => {
       const ids = (h.match(/^#\/compare\/(.+)$/) || [])[1];
@@ -1408,6 +1487,8 @@ function bind() {
     if (e.key === '/' && document.activeElement === document.body) { e.preventDefault(); $('#q').focus(); }
   });
   $('#recentQ').addEventListener('input', () => state.recent && renderRecent());
+  $('#depForm').addEventListener('input', renderDeposit);
+  for (const sel of ['#depPrice', '#depPaid']) $(sel).addEventListener('change', e => { const v = readMoney(e.target); e.target.value = v ? fmtN(Math.round(v)) : ''; });
   let ct;
   $('#condoQ').addEventListener('input', () => { clearTimeout(ct); ct = setTimeout(() => renderCondos(true), 160); });
   $('#condoStatus').addEventListener('change', () => renderCondos(true));

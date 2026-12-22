@@ -631,3 +631,53 @@ def test_ontario_average_ignores_one_collapse():
     normal = [stats(h=100, cc=1, mi=1) for _ in range(200)]
     pop = pdm.population_rates(normal + [stats(h=15, cc=900)])
     assert pop["cc"] == pytest.approx(0.01) and pop["homes"] == 20015
+
+
+# ---------- deposit rules (docs/deposit.js) ----------
+def _deposit(expr):
+    node = shutil.which("node")
+    if not node:
+        pytest.skip("node not installed")
+    path = os.path.join(os.path.dirname(pdm.__file__), "docs", "deposit.js")
+    js = f"const d = require({json.dumps(path)}); console.log(JSON.stringify({expr}))"
+    return json.loads(subprocess.check_output([node, "-e", js], text=True))
+
+
+@pytest.mark.parametrize("price,signed,limit", [
+    (550_000, "2026-05-01", 60_000),     # Tarion's example: 10% would be less, so the $60,000 floor applies
+    (600_000, "2026-05-01", 60_000),
+    (900_000, "2026-05-01", 90_000),
+    (1_000_000, "2026-05-01", 100_000),
+    (2_000_000, "2026-05-01", 100_000),
+    (900_000, "2018-01-01", 90_000),
+    (900_000, "2017-12-31", 40_000),
+    (900_000, "2003-01-31", 20_000),
+])
+def test_freehold_deposit_limit(price, signed, limit):
+    assert _deposit(f"d.freeholdLimit({price}, '{signed}')") == limit
+
+
+def test_condo_and_own_land_deposits():
+    condo = _deposit("d.depositCoverage({type: 'c', price: 700000, paid: 140000, signed: '2026-05-01'})")
+    assert (condo["trust"], condo["covered"], condo["gap"]) == (140_000, 20_000, 120_000)
+    assert condo["register"] is None and condo["yearToClaim"]
+    own = _deposit("d.depositCoverage({type: 'l', paid: 60000, signed: '2026-05-01'})")
+    assert (own["covered"], own["gap"], own["register"], own["yearToClaim"]) == (40_000, 20_000, None, False)
+
+
+@pytest.mark.parametrize("signed,today,registered,expected", [
+    ("2026-03-31", "2026-04-10", "false", None),                              # before the sign-up rule
+    ("2026-04-01", "2026-05-16", "false", ("2026-05-16", "open", False)),     # day 45 still counts
+    ("2026-04-01", "2026-05-17", "false", ("2026-05-16", "late", False)),     # late, but signed before 2027
+    ("2026-12-31", "2027-06-01", "false", ("2027-02-14", "late", False)),
+    ("2027-01-01", "2027-06-01", "false", ("2027-02-15", "late", True)),      # late now matters
+    ("2027-01-01", "2027-06-01", "true", ("2027-02-15", "done", True)),
+])
+def test_deposit_registration_deadline(signed, today, registered, expected):
+    r = _deposit(f"d.depositCoverage({{type: 'f', price: 900000, paid: 90000, signed: '{signed}', today: '{today}', registered: {registered}}}).register")
+    assert (r and (r["by"], r["state"], r["cutsCoverage"])) == expected
+
+
+def test_late_claims_share_the_fund():
+    assert _deposit("d.lateShare(100000, 16000000)") == 93_750   # Tarion's own worked example
+    assert _deposit("d.lateShare(100000, 15000000)") == 100_000

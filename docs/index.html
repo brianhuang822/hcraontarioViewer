@@ -25,6 +25,7 @@
       <a href="#/watch" data-view="watch">Watchlist</a>
       <a href="#/compare" data-view="compare">Compare</a>
       <a href="#/insights" data-view="insights">Insights</a>
+      <a href="#/deposits" data-view="deposits">Deposits</a>
       <a href="#/about" data-view="about">How it works</a>
     </nav>
   </div>
@@ -224,6 +225,79 @@
     <div id="compareBody"></div>
   </section>
 
+  <!-- DEPOSITS -->
+  <section id="view-deposits" class="view prose" hidden aria-labelledby="depositHeading">
+    <h2 id="depositHeading">Is your deposit protected?</h2>
+    <p><strong>Freehold:</strong> only up to a limit. Tarion covers 10% of the price, but never more than $100,000 (or less than $60,000). So a deposit of 10% or less is fully covered on a home up to $1 million, and anything past the limit is at risk, because the law doesn't make a freehold builder keep your money in trust.
+      <strong>Condo unit:</strong> the whole deposit must be held in trust or insured, and Tarion adds up to $20,000 if that fails.</p>
+    <div id="depBuilder"></div>
+
+    <form class="dep-form filters" id="depForm" onsubmit="return false" aria-label="Deposit calculator">
+      <label>What you're buying
+        <select id="depType">
+          <option value="f">Freehold home</option>
+          <option value="c">Condo unit</option>
+          <option value="l">Home built on land I own</option>
+        </select>
+      </label>
+      <label id="depPriceWrap">Price ($)
+        <input id="depPrice" inputmode="numeric" autocomplete="off" value="1,200,000">
+      </label>
+      <label><span id="depPaidLabel">Total paid before closing ($)</span>
+        <input id="depPaid" inputmode="numeric" autocomplete="off" value="150,000" aria-describedby="depPaidNote">
+      </label>
+      <label>Agreement signed
+        <input id="depSigned" type="date" min="1990-01-01">
+      </label>
+      <label class="check" id="depRegWrap"><input id="depReg" type="checkbox"> Signed up with Tarion within 45 days</label>
+    </form>
+    <p class="fetch-note" id="depPaidNote">Count every deposit instalment, plus upgrades and extras you've paid for. Nothing you type here leaves your browser.</p>
+    <div id="depResult" aria-live="polite"></div>
+
+    <h3>How much of a freehold deposit isn't covered</h3>
+    <p>The amount at risk by price and deposit size, for agreements signed since 2018. The average asking price of a new single-family home was <a href="https://www.bildgta.ca/wp-content/uploads/2026/09/BILD-New-Home-Sales-Media-Backgrounder-August-2026-Altus-Data-Solutions.pdf" rel="noopener" target="_blank">$1,248,866 in the GTA in August 2026</a>, so even a 10% deposit there goes over the limit.</p>
+    <div class="table-wrap"><table class="tbl compact dep-table" id="depTable"></table></div>
+
+    <h3>What isn't protected</h3>
+    <ul>
+      <li><strong>Anything over the limit.</strong> You'd have to recover the rest from the builder yourself. In several of the StateView receiverships, Tarion told buyers there was <a href="https://www.tarion.com/StateView-updates-deposit-information" rel="noopener" target="_blank">no prospect of recovering any of their deposits</a> from the receiver.</li>
+      <li><strong>Backing out.</strong> Tarion pays only if you use a legal right to cancel, or you don't get the home because the builder went bankrupt or fundamentally breached the agreement. Losing your deposit because you couldn't get a mortgage isn't covered.</li>
+      <li><strong>Money paid before the agreement,</strong> such as a fee to reserve a lot. Tarion doesn't cover it. For a condo it still has to go in trust.</li>
+      <li><strong>Money paid to someone else.</strong> Coverage is for what you paid the seller named in the agreement, credited toward the price.</li>
+      <li><strong>Price increases while you waited.</strong> You get back money you paid, not what the home is worth now.</li>
+    </ul>
+
+    <h3>Before you pay</h3>
+    <ol>
+      <li><strong>Look up the exact company on the agreement</strong> on this site and on HCRA's directory. Many projects are sold by a separate numbered company. It needs its own licence.</li>
+      <li><strong>Ask for the Tarion Home ID.</strong> It's on the Warranty Information Sheet attached to the agreement. Selling a new home without Tarion's approval is illegal, and almost 80% of the losses Tarion covered in 2024, its worst year for deposits, came from sales without it.</li>
+      <li><strong>Negotiate the deposit.</strong> On a freehold, ask to keep the total under Tarion's limit until closing, or have a lawyer hold the rest in trust.</li>
+      <li><strong>Sign up with Tarion within 45 days</strong> (freehold only, free): <a href="https://www.tarion.com/registermyhome" rel="noopener" target="_blank">tarion.com/registermyhome</a>. Your lawyer or agent can do it for you.</li>
+      <li><strong>Condo: get proof of trust.</strong> The builder must give you written proof within 10 days of each payment.</li>
+      <li><strong>Pay by cheque or draft and keep copies of both sides.</strong> Tarion asks for cashed cheques when you claim.</li>
+    </ol>
+
+    <h3>Dates that matter</h3>
+    <div class="table-wrap"><table class="tbl compact">
+      <thead><tr><th scope="col">Agreement signed</th><th scope="col">What applies</th></tr></thead>
+      <tbody>
+        <tr><td>Before 2018</td><td>Freehold limit is $40,000 (or $20,000 before February 2003).</td></tr>
+        <tr><td>Since January 1, 2018</td><td>Freehold limit is $60,000 or 10% of the price, whichever is more, up to $100,000.</td></tr>
+        <tr><td>Since April 1, 2026</td><td>Freehold buyers must sign up with Tarion within 45 days. Freehold and condo buyers must claim <strong>within one year</strong> of the agreement ending. A later claim gets nothing.</td></tr>
+        <tr><td>From January 1, 2027</td><td>Miss the 45 days and your claim comes from a $15 million yearly fund shared with everyone else who missed it. In a bad year, each person gets less. In Tarion's example, 160 claims of $100,000 would pay $93,750 each.</td></tr>
+        <tr><td>From January 1, 2028</td><td>Freehold buyers get 10 days to cancel for any reason. Until then there is <strong>no cooling-off period on a new freehold home</strong>. It won't apply to contracts to build on your own land, homes on a vacant-land condo lot, or homes tied to a shared condo road. Condo unit buyers already have 10 days.</td></tr>
+      </tbody>
+    </table></div>
+    <p>Many articles still give 2027 as the start of the freehold cooling-off period. The regulation was changed in late 2026 to <a href="https://www.ontario.ca/laws/regulation/260290" rel="noopener" target="_blank">January 1, 2028</a>.</p>
+
+    <h3>How often does this happen?</h3>
+    <p>Rarely, until recently. Tarion paid about <a href="https://www.tarion.com/sites/default/files/Tarion%20Consultation%20Discussion%20Guide%20-%20Protections%20For%20New%20Home%20Buyers%20-%20October%209,%202024.pdf" rel="noopener" target="_blank">$15 million in deposit claims from 2005 to 2021</a>, just under $1 million a year. Then builders started failing, and it put deposit losses for 2023 and 2024 at <a href="https://www.tarion.com/sites/default/files/2025%20Tarion%20Business%20Plan.pdf" rel="noopener" target="_blank">more than $100 million</a>.</p>
+
+    <h3>Sources</h3>
+    <p>Limits, sign-up and claim deadlines: <a href="https://www.ontario.ca/laws/regulation/900892" rel="noopener" target="_blank">Regulation 892</a>, sections 2.1, 4.7, 4.9, 6 and 6.1, and the <a href="https://www.ontario.ca/laws/statute/90o31" rel="noopener" target="_blank">Ontario New Home Warranties Plan Act</a>, section 14. Condo trust and 10-day right: <a href="https://www.ontario.ca/laws/statute/98c19" rel="noopener" target="_blank">Condominium Act, 1998</a>, sections 73 and 81. Also Tarion's <a href="https://www.tarion.com/homeowners/pre-possession-coverage" rel="noopener" target="_blank">coverage page</a> and <a href="https://www.tarion.com/node/66087" rel="noopener" target="_blank">deposit Q&amp;A</a>.</p>
+    <p class="muted">Rules checked <span id="depChecked"></span>. They aren't refreshed automatically like the builder data, so check Tarion's page for changes. This is general information, not legal advice: have a real estate lawyer read the agreement before you sign, or during the 10 days if it's a condo.</p>
+  </section>
+
   <!-- ABOUT -->
   <section id="view-about" class="view prose" hidden aria-labelledby="aboutHeading">
     <h2 id="aboutHeading">How ratings work</h2>
@@ -325,6 +399,7 @@
   </div>
 </footer>
 
+<script src="deposit.js" defer></script>
 <script src="app.js" defer></script>
 </body>
 </html>

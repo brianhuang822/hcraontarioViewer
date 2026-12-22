@@ -10,6 +10,8 @@ cancelled condo projects, plus a transparent rating calculated from the warranty
 - **Freehold/condo filter**, a badge for Tarion's **Homeowners' Choice Awards**, and **Check reviews** links
   that open a search on Google Maps, HomeStars and BBB (nothing is fetched or stored: their terms don't allow it).
 
+- **Deposit protection:** a calculator and guide to how much of a new-home deposit Tarion or the Condominium
+  Act protects, with sign-up and claim deadlines. Nothing typed into it leaves the browser.
 - **People links:** builders that share a principal, director or officer (matched on HCRA's own person
   ID) with a builder that was revoked, refused, suspended, convicted or insolvent, and principals,
   directors or officers with personal convictions.
@@ -56,6 +58,7 @@ cancelled condo projects, plus a transparent rating calculated from the warranty
 | `awards.json` | Tarion Homeowners' Choice Award winners and finalists, matched to HCRA ids by hand. **Edit it yourself when Tarion announces new ones** (each spring); nothing refreshes it. |
 | `tools/check_signals.py` | Tests the warnings and the award badge against what happened next, using the January 2024 snapshot in git history. |
 | `tools/backtest.py` | Scores builders on data up to past years and checks what happened next, against the previous method. |
+| `docs/deposit.js` | The deposit protection rules (limits, dates, sign-up deadline). **Recheck by hand when Regulation 892 or the Condominium Act changes**, along with the wording in the `view-deposits` section of `index.html`, then update `checked`. Next known date: January 1, 2028 (freehold cooling-off right). |
 | `docs/` | The site: `index.html`, `app.js`, `style.css`, `feed.xml`, `data/index.json` (meta + licensed builders and groups, ~0.25 MB gzipped), `data/index-more.json` (everyone else, loaded in the background), `data/d/NN.json` (64 lazily loaded detail shards), `data/p/NN.json` (people shards), `data/recent.json`, `data/projects.json`, `data/insights.json`. |
 | `tests/` | `pytest` suite for normalisation, rating rules, scraper planning, and the Python/JS shard-hash match. |
 | `.github/workflows/refresh-data.yml` | Weekly scheduled refresh → rebuild → test → commit → request a Pages build. |
