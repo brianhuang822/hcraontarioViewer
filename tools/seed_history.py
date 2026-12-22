@@ -2,8 +2,8 @@
 """Seed rating_history.json and condo_history.json from the January 2024 snapshot in git history.
 
 The repo's commit 16a3f6e ("all data") holds HCRA's directory as downloaded on 2024-01-28.
-This extracts that snapshot to a temporary folder, runs process_data.build() on it with
-today's rating method (and that time's Ontario averages), and writes the resulting history
+This extracts that snapshot to a temporary folder, runs process_data.build() on it (the saved
+2024 rows were made with the rating method used before process_data.RATING_METHOD_SINCE), and writes the resulting history
 files to the repo root. Run it once, before the first build that keeps history; running
 process_data.py afterwards adds the current rows.
 

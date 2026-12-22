@@ -69,7 +69,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A builders.json fetch_manifest.json recent_actions.json status_history.json rating_history.json condo_history.json Builder Umbrella PDO docs/data docs/feed.xml
+          git add -A builders.json fetch_manifest.json recent_actions.json status_history.json rating_history.json condo_history.json yearly.json Builder Umbrella PDO docs/data docs/feed.xml
           if git diff --cached --quiet; then
             echo "No data changes."
             echo "pushed=false" >> "$GITHUB_OUTPUT"
