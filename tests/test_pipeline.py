@@ -683,25 +683,38 @@ def test_remainder_of_the_2024_snapshot():
 
 
 # ---- builders' own sites -----------------------------------------------------------------------------
-def test_find_page_picks_the_link_that_lists_homes():
+def test_find_pages_picks_the_link_that_lists_homes():
     page = """<a href="/">Home</a><a href="/projects/">Projects</a><a href="/past-communities">Past Communities</a>
               <a class="x" href="/communities"><span>Our&nbsp;Communities</span></a><a href="https://other.ca/communities">Communities</a>
               <a href="/social">Communities</a><a href="/a.pdf">New Homes</a>"""
-    assert bp.find_page("https://www.x.ca/", page) == ("https://www.x.ca/communities", "Our Communities")
-    assert bp.find_page("https://x.ca", '<a href="projects">Projects</a>') == ("https://x.ca/projects", "Projects")
-    assert bp.find_page("https://x.ca", '<a href="/current">Current Developments</a>')[0] == "https://x.ca/current"
-    for nothing in ("", '<a href="javascript:go()">Communities</a>', '<a href="/">Communities</a>', '<a href="/news">Community News</a>',
-                    '<a href="/x">Sold Out Communities</a>', '<a href="http://[bad">Communities</a>', '<a>Communities</a>'):
-        assert bp.find_page("https://x.ca/", nothing) == ("", "")
+    assert bp.find_pages("https://www.x.ca/", page) == ("https://www.x.ca/communities", "Our Communities", [])
+    assert bp.find_pages("https://x.ca", '<a href="projects">Projects</a>') == ("https://x.ca/projects", "Projects", [])
+    assert bp.find_pages("https://x.ca", '<a href="/current">Current Developments</a>')[0] == "https://x.ca/current"
+    for nothing in ("", '<a href="javascript:go()">Communities</a>', '<a href="/">Communities</a>', '<a href="/news">Community News</a>', '<a href="#">Communities</a>',
+                    '<a href="/x">Sold Out Communities</a>', '<a href="http://[bad">Communities</a>', '<a>Communities</a>', '<a href="/c/${url}">Communities</a>',
+                    '<a href="/community-involvement">Community</a>', '<a href="/x">Pre-Construction Services</a>'):
+        assert bp.find_pages("https://x.ca/", nothing) == ("", "", []), nothing
+
+
+def test_find_pages_reads_the_communities_menu():
+    page = """<ul><li><a href="/about">About</a><ul><li><a href="/team">Eagle Team</a></ul>
+              <li><button>Communities</button><ul>
+                <li><a href="/elm"><b>Elm</b><b>Grove</b></a><li><a href="/oak">Oak Ridge</a></li><li><a href="/plans">Floor Plans</a>
+                <li><a href="#">Coming Soon</a><ul><li><a href="/pine#top">Pine Hill</a></li></ul></li>
+                <li><a href="/sold">Sold Out: Ash</a></li><li><a href="https://other.ca/x">Elsewhere</a></li></ul></li>
+              <li><a href="/faq">Questions</a></li></ul>"""
+    assert bp.find_pages("https://x.ca/", page) == ("", "", [["Elm Grove", "https://x.ca/elm"], ["Oak Ridge", "https://x.ca/oak"], ["Pine Hill", "https://x.ca/pine"]])
+    long = "<ul><li><a>Communities</a><ul>" + "".join(f'<li><a href="/{i}">Place {i}</a></li>' for i in range(40)) + "</ul></li></ul>"
+    assert bp.find_pages("https://x.ca/", long)[2] == []           # a site map, not a short list
 
 
 def test_builder_page_schedule_and_failures():
-    today = date(2026, 12, 22)
-    saved = {"new.ca": ["2026-12-20", "u", "n", 0], "old.ca": ["2026-11-20", "u", "n", 0], "failed.ca": ["2026-12-15", "u", "n", 1]}
+    today, elm = date(2026, 12, 22), [["Elm", "e"]]
+    saved = {"new.ca": ["2026-12-20", "u", "n", 0, []], "old.ca": ["2026-11-20", "u", "n", 0, []], "failed.ca": ["2026-12-15", "u", "n", 1, []]}
     assert bp.due([*saved, "never.ca"], saved, today) == ["never.ca", "old.ca", "failed.ca"]
-    assert bp.updated(None, ("u", "n"), "d") == ["d", "u", "n", 0]
-    assert bp.updated(["c", "u", "n", 1], None, "d") == ["d", "u", "n", 2]          # one bad day doesn't lose the link
-    assert bp.updated(["c", "u", "n", 2], None, "d") == ["d", "", "", 3]
+    assert bp.updated(None, ("u", "n", elm), "d") == ["d", "u", "n", 0, elm]
+    assert bp.updated(["c", "u", "n", 1, elm], None, "d") == ["d", "u", "n", 2, elm]          # one bad day doesn't lose the link
+    assert bp.updated(["c", "u", "n", 2, elm], None, "d") == ["d", "", "", 3, []]
     assert bp.site_key("https://WWW.X.ca/en") == "x.ca" and bp.site_key(None) == bp.site_key("") == ""
 
 
@@ -711,8 +724,9 @@ def test_sale_links_use_the_groups_site_when_a_company_has_none():
     condo = lambda n, st: {"n": n, "st": st}
     detail = {"G": {}, "A": {"web": "https://www.x.ca/en"}, "C": {"web": "https://c.ca"},
               "B": {"condos": [condo("Tower", "In Progress"), condo("*", "Pending"), condo("Done", "Completed")]}}
-    pdm.add_sale_links(index, detail.get, {"x.ca": ["2026-12-22", "https://x.ca/communities", "Communities", 0]})
+    pdm.add_sale_links(index, detail.get, {"x.ca": ["2026-12-22", "https://x.ca/communities", "Communities", 0, [["Elm", "https://x.ca/elm"]]]})
     assert detail["G"]["gw"] == detail["B"]["gw"] == "https://www.x.ca/en" and "gw" not in detail["A"]
+    assert detail["B"]["pl"] == [["Elm", "https://x.ca/elm"]]
     assert detail["B"]["pg"] == ["https://x.ca/communities", "Communities"] and index[2]["pg"] == index[2]["ap"] == 1
     assert "pg" not in index[3] and "gw" not in detail["C"]                      # not licensed: no sales links
 

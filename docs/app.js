@@ -610,10 +610,11 @@ function saleSection(b, d) {
   const first = shown.slice(0, 5), rest = shown.slice(5), group = b.k !== 'u' && b.u ? state.byId.get(b.u) : null;
   return `<section class="d-sec" aria-labelledby="hSale"><h3 id="hSale">New homes and active projects</h3>
     <div class="d-actions" style="margin-top:0">${links.join('')}</div>
+    ${d.pl ? `<p class="sale-head"><b>In its site's menu:</b> ${d.pl.filter(([, u]) => safeUrl(u)).map(([n, u]) => `<a href="${esc(safeUrl(u))}" target="_blank" rel="noopener noreferrer nofollow">${esc(n)} ↗</a>`).join(' · ')}</p>` : ''}
     ${list.length ? `<p class="sale-head"><b>${list.length === 1 ? '1 condo project' : `${list.length} condo projects`}</b> HCRA lists as pending or in progress:</p>
       <ul class="sale">${first.map(item).join('')}</ul>${rest.length ? `<details><summary>Show ${rest.length} more</summary><ul class="sale">${rest.map(item).join('')}</ul></details>` : ''}` : ''}
     ${group && (group.ap || 0) > list.length ? `<p class="sale-head">Its group lists ${fmtN(group.ap)}: <button type="button" class="linkish" data-open="${esc(group.id)}">${esc(group.n)}</button></p>` : ''}
-    <p class="fetch-note">${d.web || d.gw ? "The website is the one HCRA has on file. This site doesn't check what's on it. " : 'HCRA has no website on file. '}Ontario has no public list of new houses for sale, only condo projects, and HCRA doesn't say if units are still available. Before you pay anything, <a href="#/deposits${b.k === 'u' ? '' : `/${encodeURIComponent(b.id)}`}">check how your deposit is protected</a>.</p></section>`;
+    <p class="fetch-note">${d.web || d.gw ? "The website is the one HCRA has on file. Names and links come from its menu and can include sold-out communities. " : 'HCRA has no website on file. '}Ontario has no public list of new houses for sale, only condo projects, and HCRA doesn't say if units are still available. Before you pay anything, <a href="#/deposits${b.k === 'u' ? '' : `/${encodeURIComponent(b.id)}`}">check how your deposit is protected</a>.</p></section>`;
 }
 function reviewSection(b) {
   const { name, links } = reviewLinks(b);

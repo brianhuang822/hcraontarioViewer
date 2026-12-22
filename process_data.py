@@ -834,8 +834,9 @@ def is_active(condo):
 
 def add_sale_links(index, detail_of, pages):
     """Where to see what a licensed builder or group is selling. Adds to its detail "gw" (its group's most used
-    website, when HCRA has none for it) and "pg" ([link, name] of the page there that lists its homes), and to its
-    index entry "pg": 1 and "ap" (how many active condo projects HCRA lists for it)."""
+    website, when HCRA has none for it), "pg" ([link, name] of the page there that lists its homes) and "pl" ([name, link]
+    of the communities in its menu). Adds to its index entry "pg": 1 when there is a page for homes to buy or named
+    communities (a page just called "Projects" may be finished work) and "ap", its active condo projects at HCRA."""
     current = [b for b in index if b["k"] == "u" or b["st"].startswith("Licensed")]
     used = {}
     for b in current:
@@ -848,9 +849,13 @@ def add_sale_links(index, detail_of, pages):
         web = d.get("web") or group_web.get(b["id"] if b["k"] == "u" else b.get("u"))
         if web and not d.get("web"):
             d["gw"] = web
-        page = pages.get(bp.site_key(web))
-        if page and page[1]:
-            d["pg"], b["pg"] = [page[1], page[2]], 1
+        _, link, name, _, named = pages.get(bp.site_key(web)) or ("", "", "", 0, [])
+        if link:
+            d["pg"] = [link, name]
+        if named:
+            d["pl"] = named
+        if named or bp.BEST.search(name):
+            b["pg"] = 1
         active = sum(is_active(c) for c in d.get("condos", ()))
         if active:
             b["ap"] = active
