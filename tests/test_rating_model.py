@@ -79,6 +79,12 @@ def test_trimmed_rate_ignores_a_collapse():
     assert rm.trimmed_rate([]) == 0
 
 
+def test_a_conciliation_and_a_claim_in_the_same_year_count_once():
+    assert rm.problems([10, 2, 1, 0]) == 2 and rm.problems([10, 1, 2, 0]) == 2      # the claims the conciliations explain
+    assert rm.problems([10, 0, 3, 0]) == 3 and rm.problems([10, 0, 0, 0]) == 0
+    assert rm.problems([10, 1, 0, 1]) == 2 and rm.problems([10, 0, 1, 1]) == 3      # a major structural claim still counts double
+
+
 def test_company_size_does_not_change_the_starting_point():
     # A small and a large builder without related companies both start at Ontario's average.
     records = {"small": ("", {2024: [30, 0, 0, 0]}, True), "large": ("", {2024: [9000, 60, 0, 0]}, True)}
@@ -128,8 +134,8 @@ def test_fitting_trusts_long_records_when_builders_never_change(world):
     alone = {i: r for i, r in world[0].items() if not r[0]}      # related companies differ, so leave them out
     fitted, _, rows = fit_rating.fit(alone, {}, (2021, 2023))
     assert set(fitted) == set(rm.PARAMS) and rows == 2 * len(alone) == 1800
-    assert fitted["fade"] > 20                          # real builders do change: PARAMS has it well under 1
-    assert rm.PARAMS["fade"] < 2
+    assert fitted["fade"] > 20                          # real builders do change: PARAMS has it under 1
+    assert rm.PARAMS["fade"] < 1
 
 
 def test_scores_run_from_worst_to_best_with_three_in_the_middle(world):

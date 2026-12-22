@@ -90,14 +90,15 @@ Full write-up on the site under "How ratings work".
 1. **Warranty record** (`rating_model.py`). A builder's score is its rank among ~2,100 established
    licensed builders (25+ homes before this year, with related companies): 5 is the best, **3 is the middle builder**,
    1 is the worst. What gets ranked is an estimated rate of problems per home: chargeable
-   conciliations, minor claims and major structural claims (×2).
+   conciliations, minor claims and major structural claims (×2). A conciliation and a claim in the same year count once,
+   because Tarion often pays a claim for what a conciliation found.
    - Each year's problems are compared with the homes likely to show problems that year (they surface
      1–2 years after delivery) at that year's Ontario rate. The worst 1% is left out of that rate, so one
      collapse doesn't lift everyone else.
    - A year's weight halves every 3 years.
    - Short records borrow from the builder's related companies, then from Ontario's average
      (Gamma–Poisson empirical Bayes). Company size isn't used, on purpose: it made the score slightly more accurate
-     at predicting later conciliations (0.68 against 0.66), but it marked small builders with clean records down for others'
+     at predicting later conciliations (0.69 against 0.67), but it marked small builders with clean records down for others'
      problems, and part of the size gap may be how problems get recorded. Long records count less and less per home, because
      builders change. The settings are the ones that best predicted the next two years (`tools/fit_rating.py`).
    - Years in business add 0.1 points per 10 years (0.5 at most) before a final ranking, so 3 stays the middle.

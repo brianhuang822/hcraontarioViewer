@@ -5,7 +5,8 @@ A three-level Gamma-Poisson (empirical Bayes) model, standard library only:
 
     Ontario  ->  the rest of the builder's related companies  ->  the builder
 
-1. Problems. Weighted count of chargeable conciliations (1), minor claims (1) and major structural claims (2).
+1. Problems. Chargeable conciliations and minor claims count 1, major structural claims 2. A conciliation and a
+   claim in the same year count once, because they are usually the same problem (see problems()).
 2. Fair comparison. Problems surface a year or two after a home is delivered, so each year's problems are
    compared with the homes "at risk" that year (LAG) at that year's Ontario rate. The builders with the worst
    rates holding TRIM of the homes are left out of that rate, so one collapse can't shift everybody.
@@ -44,16 +45,16 @@ import math
 FIRST_YEAR = 2014                          # HCRA shows 11 calendar years; earlier ones are this site's saved copies
 OLDER_YEARS = (2014, 2015)                 # known only as one total (older_years.json)
 LAG = (0.05, 0.32, 0.46, 0.13, 0.04)       # share of a home's problems surfacing 0, 1, 2, 3, 4 years after delivery
-WEIGHTS = {"cc": 1.0, "mi": 1.0, "ma": 2.0}
+MAJOR_WEIGHT = 2                           # a major structural claim counts as this many problems
 HALF_LIFE = 3.0
 TRIM = 0.01
 MIN_HISTORY = 25                           # homes (with related companies) for an "established" builder
 RANGE = 0.8                                # coverage of the likely range
 # Fitted 2026-12-22 on data to the end of 2019 ... 2024, each against the next two years.
-PARAMS = {"a": 0.2868,                     # how much the prior (Ontario's average, related companies) counts
-          "fade": 1.0746,                  # expected problems at which a record counts for half of its face value
-          "spread": 0.1866,                # how unevenly later problems fall (only used while fitting)
-          "usual": 22.5}                   # a builder without a record, Ontario = 1 (only used while fitting)
+PARAMS = {"a": 0.2167,                     # how much the prior (Ontario's average, related companies) counts
+          "fade": 0.7679,                  # expected problems at which a record counts for half of its face value
+          "spread": 0.2884,                # how unevenly later problems fall (only used while fitting)
+          "usual": 19.2}                   # a builder without a record, Ontario = 1 (only used while fitting)
 RANGE_STRENGTH = 0.35                      # share of the evidence used for the range; checked in tools/backtest.py
 AGE_POINTS, AGE_MAX = 0.1, 0.5             # score points per 10 years in business, and the most they can add
 
@@ -158,8 +159,11 @@ def trimmed_rate(pairs, share=TRIM):
 
 
 def problems(row):
-    """Weighted problems in a [homes, conciliations, minor, major] row."""
-    return WEIGHTS["cc"] * row[1] + WEIGHTS["mi"] * row[2] + WEIGHTS["ma"] * row[3]
+    """Weighted problems in a [homes, conciliations, minor, major] row for one year. When a builder leaves what a
+    conciliation found unrepaired, Tarion can pay the owner, and the same problem then shows up as a claim too. So a
+    conciliation and a claim in the same year count once: about 78% of claims have one that year."""
+    claims = row[2] + row[3]
+    return max(row[1], claims) + (MAJOR_WEIGHT - 1) * row[3]
 
 
 def at_risk(years, y):
