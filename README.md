@@ -51,7 +51,9 @@ cancelled condo projects, plus a transparent rating calculated from the warranty
 | `rating_history.json` | Per builder: `[date, rating, homes, conciliations, minor, major, owed, flags]`, added when the figures or warnings change or the rating moves by 0.25+. Written by `process_data.py`; the 2024-01-28 rows were rebuilt from the `16a3f6e` snapshot. Rows before `RATING_METHOD_SINCE` used the previous rating method. |
 | `condo_history.json` | Per condo project (`name\|address`): `[status, first seen]`, added when the status changes. |
 | `tools/seed_history.py` | Rebuilds the January 2024 rows of both history files from the snapshot in git history (one-off; already run). |
-| `yearly.json` | Homes and claims by calendar year for every builder and group with a record: `[fetched, {year: [freehold, condo, conciliations, minor, major, minor $, major $]}]`. Refetched only when a record's totals stop matching it. |
+| `yearly.json` | Homes and claims by calendar year for every builder and group with a record: `[fetched, {year: [freehold, condo, conciliations, minor, major, minor $, major $]}]`. Refetched only when a record's totals stop matching it. **HCRA drops its oldest year each January; this file keeps it**, so don't rebuild it from scratch. |
+| `older_years.json` | `{id: [homes, conciliations, minor, major]}` for 2014–2015 together, which HCRA no longer shows. Made once by `tools/recover_older_years.py`: totals in the January 2024 snapshot minus the years in `yearly.json`. Used in the score. |
+| `toronto_orders.py` → `toronto_orders.json` | City of Toronto building orders at new buildings, from the city's open data (Open Government Licence – Toronto), refreshed weekly. Shown on condo projects, not in the score. |
 | `recent_actions.json` | HCRA's recent regulatory actions feed. |
 | `process_data.py` | Normalises the raw data (the API renamed many fields between 2024 and 2026), rates every entity, appends to the history files and writes `docs/data/`. Before writing, it compares the result with the last published build and stops (exit code 2, nothing written) if a key figure fell sharply. |
 | `rating_model.py` | The statistical part of the rating (standard library only). |
@@ -92,17 +94,22 @@ Full write-up on the site under "How ratings work".
      1–2 years after delivery) at that year's Ontario rate. The worst 1% is left out of that rate, so one
      collapse doesn't lift everyone else.
    - A year's weight halves every 3 years.
-   - Short records borrow from the builder's related companies, then from builders of its size
-     (three-level Gamma–Poisson empirical Bayes). Long records count less and less per home, because
+   - Short records borrow from the builder's related companies, then from Ontario's average
+     (Gamma–Poisson empirical Bayes). Company size isn't used, on purpose: it made the score slightly more accurate
+     at predicting later conciliations (0.68 against 0.66), but it marked small builders with clean records down for others'
+     problems, and part of the size gap may be how problems get recorded. Long records count less and less per home, because
      builders change. The settings are the ones that best predicted the next two years (`tools/fit_rating.py`).
    - Years in business add 0.1 points per 10 years (0.5 at most) before a final ranking, so 3 stays the middle.
      This is a judgement call: longevity didn't predict warranty problems, and at this size it doesn't hurt either.
+   - Homes and problems from 2014 on count, including years HCRA has dropped (`yearly.json`, `older_years.json`).
+     The counts shown on profiles stay HCRA's own 11 years.
    - Every score has a likely range (80%). Under 25 homes before this year with no problems is **too little history to
      rate**. No homes at all is **Not rated**.
    - Based on [George et al. on Medicare's Hospital Compare](https://arxiv.org/abs/1510.00842),
      Christiansen & Morris (1997) and
      [Pinquet et al. (2001)](https://ideas.repec.org/a/cup/astinb/v31y2001i02p337-348_00.html).
      `tools/backtest.py` re-runs the test on past years.
+   - A **second score** (`peer_ranks`) ranks builders with 50+ homes against others of the same home type and size only.
 2. **Whose figures are shown.** A company with under 25 delivered homes that belongs to a larger
    related-company group shows the group's figures (labelled "group record").
 3. **Warnings are separate.** Barred status, HCRA Notices of Proposal, insolvency, recent convictions and large

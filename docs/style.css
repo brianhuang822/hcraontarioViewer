@@ -132,6 +132,13 @@ h1, h2, h3 { line-height: 1.2; }
 .score.big { width: 84px; height: 84px; border-width: 5px; }
 .score.big b { font-size: 1.7rem; }
 .score.big small { font-size: .7rem; text-align: center; }
+.sim b { color: var(--ink); border-bottom: 2px solid var(--c); --c: var(--neutral); }
+.sim b.s-good { --c: var(--good); }
+.sim-row { display: flex; gap: 12px; align-items: center; margin-top: 14px; font-size: .86rem; }
+.older { font-size: .86rem; margin: 10px 0 0; }
+.orders { font-size: .8rem; margin-top: 4px; }
+.orders summary { cursor: pointer; font-weight: 600; }
+.orders ul { margin: 4px 0 0; padding-left: 18px; color: var(--ink-2); }
 .s-good { --c: var(--good); }
 .s-avg { --c: var(--neutral); }
 .s-warn { --c: var(--warning); }

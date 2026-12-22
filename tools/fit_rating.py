@@ -1,12 +1,16 @@
 #!/usr/bin/env python3
 """Choose PARAMS for rating_model.py: the values that best predict each builder's next two years.
 
-    python tools/fit_rating.py                    # data to the end of 2019 ... 2024 (about 2 minutes)
+    python tools/fit_rating.py                    # data to the end of 2019 ... 2024 (a few seconds)
     python tools/fit_rating.py 2019 2020 2021     # chosen cutoffs only
 
 For each cutoff the model sees only the years up to it, and is judged on the problems of the two years after
 (negative-binomial likelihood). One builder's collapse can't dominate: its later problems are capped at 10 or
 5x the expected number, whichever is more. Standard library only, no network.
+
+"usual" is what a builder without any record averages (Ontario = 1). It is far above 1, because a few small
+builders have very bad records. It is only used here: leave it out and the fit stops trusting records to make up
+for it. Scores start everyone at Ontario's average instead, so that a short clean record isn't marked down for them.
 """
 
 import math
@@ -40,7 +44,7 @@ def rows_for(records, groups, cutoffs):
         for i, (y, exp) in outcomes(records, m, cut).items():
             (o, e), g = m.oe[i], records[i][0]
             go, ge = m.goe.get(g, (o, e))
-            rows.append((o, e, max(go - o, 0), max(ge - e, 0), math.log(max(m.size(i), 1) / rm.SIZE_REF), y, exp))
+            rows.append((o, e, max(go - o, 0), max(ge - e, 0), y, exp))
     return rows
 
 
@@ -49,27 +53,24 @@ def fit(records, groups, cutoffs=CUTOFFS, start=rm.PARAMS):
     exp, log, log1p, lgamma = math.exp, math.log, math.log1p, math.lgamma
 
     def loss(p):
-        b0, b1, b2 = p[:3]
         if max(abs(v) for v in p) > 10:
             return 1e18
-        a, fade, s = (exp(v) for v in p[3:])
+        a, fade, s, usual = (exp(v) for v in p)
         total = 0.0
-        for o, e, go, ge, x, y, ex in rows:
-            m = exp(min(8.0, max(-8.0, b0 + x * (b1 + b2 * x))))
+        for o, e, go, ge, y, ex in rows:
             d = 1 / (1 + ge / fade)
-            prior = (a + d * go) / (a / m + d * ge)
+            prior = (a + d * go) / (a / usual + d * ge)
             d = 1 / (1 + e / fade)
             mu = ex * (a + d * o) / (a / prior + d * e)
             total += s * log1p(mu / s)
             if y:
                 total -= lgamma(y + s) - lgamma(s) + y * log(mu / (s + mu))
         return total
-    x0 = [*start["curve"], *(math.log(start[k]) for k in ("a", "fade", "spread"))]
-    p = x0
+    names = ("a", "fade", "spread", "usual")
+    p = [math.log(start[k]) for k in names]
     for step in (0.3, 0.15):                      # restarted once: the simplex can stall
         p = rm.nelder_mead(loss, p, step=step, tol=0.01, maxiter=350)
-    return {"curve": tuple(round(v, 4) for v in p[:3]),
-            **{k: round(math.exp(v), 4) for k, v in zip(("a", "fade", "spread"), p[3:])}}, loss(p), len(rows)
+    return {k: round(math.exp(v), 4) for k, v in zip(names, p)}, loss(p), len(rows)
 
 
 if __name__ == "__main__":

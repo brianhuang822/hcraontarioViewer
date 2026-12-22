@@ -24,6 +24,7 @@ Fetch dates live in fetch_manifest.json so the UI can show how fresh each record
 
 Year-by-year homes and claims (yearly.json, compact) are fetched for every builder and group
 with homes or claims, then again only when the record's totals no longer match them.
+HCRA drops its oldest year each January. yearly.json keeps it, because nothing else has it and the score uses it.
 """
 
 import argparse
@@ -507,6 +508,9 @@ def fetch_yearly(client, folder, bid, yearly):
     if not isinstance(rows, list) or (not rows and expected):
         raise RuntimeError(f"{YEARLY_ENDPOINTS[folder]} {bid}: nothing returned")
     new = compact_yearly(rows)     # may be empty: every home was delivered before the window
+    # HCRA drops its oldest year each January. Keep our copy: the score still uses it.
+    kept = {y: v for y, v in (yearly.get(bid) or ["", {}])[1].items() if y < first and y not in new}
+    new = dict(sorted({**kept, **new}.items()))
     changed = not yearly.get(bid) or yearly[bid][1] != new
     yearly[bid] = [now_iso()[:10], new]
     return changed

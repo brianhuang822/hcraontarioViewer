@@ -4,7 +4,7 @@ name: Refresh HCRA data
 # licensed builder / related-company group due for a refresh (each gets a stable age between 14 and
 # 27 days, so the load spreads across runs), plus licensed builders' principals/directors/officers
 # and, every ~90 days, their personal-conviction records, plus up to 2,500 inactive builders
-# (oldest first, each every ~3-6 months). Then rebuilds docs/data, which also appends to the
+# (oldest first, each every ~3-6 months). Then fetches the City of Toronto's building orders and rebuilds docs/data, which also appends to the
 # rating and condo history files, runs the tests and commits. Runs only on the default branch.
 #
 # Safeguards: the scraper won't save a builder list that shrank sharply, and process_data.py
@@ -58,6 +58,10 @@ jobs:
           --rps 5 --workers 6 --time-budget 300 --inactive-per-run 2500
           ${{ inputs.force && '--allow-shrink' || '' }}
 
+      # Keeps the last copy and only warns if the city's site is down.
+      - name: Fetch Toronto building orders
+        run: python toronto_orders.py
+
       - name: Build site data (refuses to publish data that looks broken)
         run: python process_data.py ${{ inputs.force && '--force' || '' }}
 
@@ -69,7 +73,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A builders.json fetch_manifest.json recent_actions.json status_history.json rating_history.json condo_history.json yearly.json Builder Umbrella PDO docs/data docs/feed.xml
+          git add -A builders.json fetch_manifest.json recent_actions.json status_history.json rating_history.json condo_history.json yearly.json toronto_orders.json Builder Umbrella PDO docs/data docs/feed.xml
           if git diff --cached --quiet; then
             echo "No data changes."
             echo "pushed=false" >> "$GITHUB_OUTPUT"

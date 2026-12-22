@@ -9,8 +9,10 @@ from datetime import date
 import pytest
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+sys.path.insert(1, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "tools"))
 import process_data as pdm  # noqa: E402
 import scrape  # noqa: E402
+import toronto_orders as to  # noqa: E402
 
 TODAY = date(2026, 12, 21)
 GOOD = {"s": 4.5, "rec": 4.4, "lo": 4.0, "hi": 4.8, "x": 0.3, "p": 88, "own": 0.9, "size": 3000}   # a good warranty record
@@ -266,13 +268,17 @@ def test_build_end_to_end(tmp_path):
     ])
     _write(root / "Builder" / "B6.json", {"builderSummary": [{"LICENCE_STATUS": "Licensed", "SUMM_TOTAL": 4}]})
     _write(root / "yearly.json", {"B2": ["2026-12-21", {"2016": [30], "2024": [10, 0, 6]}]})
+    _write(root / "older_years.json", {"B2": [12, 1, 0, 0]})
+    _write(root / "toronto_orders.json", {"fetched": "2026-12-20", "sites": {"5 KING ST W": ["2020-01-01", "", [["2021-02-03", "Stop Work", ""]]]}})
     pdo = lambda pid, name, role: {"TOUNIQUENUMBER": pid, "TO": name, "Relationship_Type": role,
                                    "STATUS": "Active", "PDO_CONTACT_INFO": "555-0100"}
     _write(root / "Builder" / "B5.json", {"builderSummary": [{"LICENCE_STATUS": "Revoked"}],
                                           "builderPDOs": [pdo("111", "Pat Doe", "Director")],
                                           "builderCondoProjects": [{"Condo_Project_Name": "Bust Towers",
                                                                     "Project_Status": "Cancelled", "Location": "OTTAWA",
-                                                                    "Address": "1 Main St", "#_of_Units": 90}]})
+                                                                    "Address": "1 Main St", "#_of_Units": 90},
+                                                                   {"Condo_Project_Name": "King Place", "Project_Status": "In Progress",
+                                                                    "Location": "TORONTO", "Address": "5 King Street West", "#_of_Units": 20}]})
     _write(root / "PDO" / "222.json", [{"CHARGE_ID": "C1", "CHARGE_TYPE": "ONHWPA - Sec 12", "CHARGE_DATE": "10/29/2012",
                                          "DISPOSITION_DATE": "4/2/2014", "DISPOSITION_TYPE": "Convicted Suspended Sentence"}])
     _write(root / "awards.json", {"years": {"2020": {"sources": ["https://x.ca/"], "rows": [
@@ -310,6 +316,7 @@ def test_build_end_to_end(tmp_path):
     assert shard["B2"]["web"] == "https://solo.ca"
     assert shard["B2"]["sb"]["final"] == index["B2"]["r"]
     assert shard["B2"]["sb"]["age"] == ["2026-12-20", 0]
+    assert shard["B2"]["old"] == [12, 1, 0, 0] and shard["B2"]["own"]["h"] == 40     # 2014-2015 shown apart, not in the totals
     assert shard["B2"]["yr"] == [[2016, 30, 0, 0, 0, 0], [2024, 10, 0, 6, 0, 0]]
 
     # People: B2 shares director/principal 111 with revoked B5 -> linked warning, but no score change.
@@ -336,7 +343,9 @@ def test_build_end_to_end(tmp_path):
     recent = json.load(open(out / "recent.json"))
     assert recent["changes"][0]["id"] == "B5" and recent["changes"][0]["since"] == "2024-01-28"
     projects = json.load(open(out / "projects.json"))
-    assert projects == [["Bust Towers", "Cancelled", "Ottawa", "1 Main St", 90, "B5", "", 0, ""]]
+    assert ["Bust Towers", "Cancelled", "Ottawa", "1 Main St", 90, "B5", "", 0, ""] in projects and len(projects) == 2
+    assert [p[9] for p in projects if p[0] == "King Place"] == [[["2021-02-03", "Stop Work", ""]]]
+    assert [c.get("to") for c in b5["condos"] if c["n"] == "Bust Towers"] == [None] and meta["torontoOrders"] == "2026-12-20"
     insights = json.load(open(out / "insights.json"))
     assert sum(insights["ratingBins"]) == insights["rated"] == meta["ratedLicensed"]
     feed = (tmp_path / "feed.xml").read_text()
@@ -350,7 +359,8 @@ def test_build_end_to_end(tmp_path):
     rh = json.load(open(root / "rating_history.json"))
     assert rh["B2"] == [["2026-12-21", index["B2"]["r"], 40, 6, 0, 0, 0, index["B2"]["f"]]]
     assert "B3" not in rh and "rh" not in shard["B2"]
-    assert json.load(open(root / "condo_history.json")) == {"bust towers|1 main st": [["Cancelled", "2026-12-21"]]}
+    assert json.load(open(root / "condo_history.json")) == {"bust towers|1 main st": [["Cancelled", "2026-12-21"]],
+                                                                 "king place|5 king street west": [["In Progress", "2026-12-21"]]}
 
     # Same day again: nothing new. A week later with more claims: a second copy, shown on the profile.
     pdm.build(root=str(root), out_dir=str(out), today=TODAY, verbose=False)
@@ -584,8 +594,9 @@ def test_peer_ranks_compare_like_with_like():
     rows += [(f"C{i}", 5.0, 300, "c", True, 100.0) for i in range(40)]
     rows += [("small", 1.0, 49, "f", True, 50.0), ("big", 1.0, 5000, "f", True, 50.0)]
     out = pdm.peer_ranks(rows)
-    assert out["F0"] == {"p": 0, "n": 39, "t": "f", "lo": 200, "hi": 1000, "med": 3.0, "ok": 98.5}
-    assert out["F39"]["p"] == 100
+    assert out["F0"] == {"s": 1.0, "p": 0, "n": 39, "t": "f", "lo": 200, "hi": 1000, "med": 3.0, "ok": 98.5}
+    assert out["F39"]["p"] == 100 and out["F39"]["s"] == 5.0
+    assert out["C5"]["s"] == 3.0
     assert out["C5"]["p"] == 50                     # all tied: the middle, not the bottom or the top
     assert "small" not in out                       # too few homes to rank
     assert "big" not in out                         # no peers its size
@@ -638,6 +649,69 @@ def test_fetch_yearly_keeps_old_data_when_nothing_comes_back():
     assert yearly["B1"][1] == {"2020": [7]}
     assert scrape.fetch_yearly(Client([]), "Builder", "B2", yearly) and yearly["B2"][1] == {}   # nothing in the window
     assert scrape.fetch_yearly(Client([_yr("2020", 8)]), "Builder", "B1", yearly) and yearly["B1"][1] == {"2020": [8]}
+
+
+def test_fetch_yearly_keeps_years_hcra_has_dropped(monkeypatch):
+    class Client:
+        def get(self, path, params): return [_yr(str(now), 5), _yr(str(now - 1), 3)]
+    now = scrape.datetime.now(scrape.timezone.utc).year
+    gone, still = str(now - 11), str(now - 10)
+    yearly = {"B1": ["2026-01-01", {gone: [7, 0, 1], still: [4], str(now): [2]}]}
+    assert scrape.fetch_yearly(Client(), "Builder", "B1", yearly)
+    # The dropped year stays. One HCRA still covers but no longer lists was corrected there, so it goes.
+    assert yearly["B1"][1] == {gone: [7, 0, 1], str(now - 1): [3], str(now): [5]}
+    assert not scrape.fetch_yearly(Client(), "Builder", "B1", yearly)       # nothing changed
+
+
+def test_dropped_and_recovered_years_count_in_the_model_but_not_in_the_totals():
+    own = stats(h=10)
+    entry = ["2027-01-10", {"2016": [30, 0, 1], "2020": [10]}]
+    out, rows = pdm.use_yearly(own, entry, "2027-01-09", 2027)
+    assert out["h"] == 10 and out["cc"] == 0 and list(rows) == [2016, 2020]
+    years = pdm.model_years(out, rows, 2027, [8, 0, 2, 0])
+    assert years == {2014: [4, 0, 1, 0], 2015: [4, 0, 1, 0], 2016: [30, 1, 0, 0], 2020: [10, 0, 0, 0]}
+    assert 2014 not in pdm.model_years(dict(out, h=0), rows, 2027, [8, 0, 2, 0])    # nothing delivered since: not revived
+
+
+def test_remainder_of_the_2024_snapshot():
+    import recover_older_years as roy
+    yearly = ["2026-12-20", {"2016": [10, 0, 1], "2023": [5], "2025": [50]}]
+    summary = {"SUMM_TOTAL": 40, "SUMM_CC": 3, "SUMM_MINOR": 0, "SUMM_MAJOR": 0}
+    assert list(roy.remainder(summary, yearly)) == [25, 2, 0, 0]
+    assert not roy.remainder(dict(summary, SUMM_CC=0), yearly)              # would be negative: not trusted
+
+
+# ---- Toronto building orders ------------------------------------------------------------------------
+def test_toronto_address_key():
+    k = to.address_key
+    assert k("10 Prince Arthur Avenue, Unit 5") == k("10 PRINCE ARTHUR AVE") == "10 PRINCE ARTHUR AVE"
+    assert k("500 Wellington St. W.") == k("500 WELLINGTON STREET WEST") and k("1710-1736 BAYVIEW AVE.") == "1710 BAYVIEW AVE"
+    assert k("Bayview Ave") == k("0 Bonis Ave") == k("") == k(None) == ""
+
+
+def test_toronto_join_and_project_match():
+    permit = {"STREET_NUM": "10", "STREET_NAME": "MAIN", "STREET_TYPE": "ST", "STREET_DIRECTION": "W", "ISSUED_DATE": "2017-03-01", "COMPLETED_DATE": "2021-05-01"}
+    order = lambda on, **kw: {"STREETNUM": "10", "STREET": "MAIN ST W", "INDATE": on, "FINALDATE": "", "FOLDERSECTION": "STR",
+                              "SUBTYPE": "Order to Comply", "WORK": "", "DESCRIPTION": "Pat Doe said the slab cracked", "UNIT": "", **kw}
+    sites = to.join([permit], [order("2019-01-02", FINALDATE="2019-02-01T00:00:00"), order("2020-06-01"), order("2016-01-01"), order("2022-01-01"),
+                               order("2019-01-03", UNIT="4"), order("2019-01-04", DESCRIPTION="Leak in suite 1203"), order("2019-01-05", FOLDERSECTION="SNP")])
+    assert sites == {"10 MAIN ST W": ["2017-03-01", "2021-05-01", [["2019-01-02", "Order to Comply", "2019-02-01"], ["2020-06-01", "Order to Comply", ""]]]}
+    condo = lambda **kw: {"loc": "North York", "addr": "10 Main Street West", "st": "Completed", "d": "2020-01-01", **kw}
+    assert pdm.toronto_site(condo(), sites) == [["2019-01-02", "Order to Comply", "2019-02-01"]]      # the other came after completion
+    assert len(pdm.toronto_site(condo(st="In Progress"), sites)) == 2
+    assert pdm.toronto_site(condo(loc="Ottawa"), sites) is None and pdm.toronto_site(condo(d="2010-01-01"), sites) is None
+    assert pdm.toronto_site(condo(addr="12 Main St W"), sites) is None
+
+
+def test_toronto_failure_keeps_the_last_copy(tmp_path, monkeypatch, capsys):
+    out = tmp_path / "toronto_orders.json"
+    out.write_text('{"fetched":"2026-12-01","sites":{"1 A ST":["2020-01-01","",[]]}}')
+    monkeypatch.setattr(to, "OUT", str(out))
+    def down(*a, **k): raise OSError("down")
+    monkeypatch.setattr(to, "rows", down)
+    assert to.main() == 0 and "2026-12-01" in out.read_text() and "::warning::" in capsys.readouterr().out
+    monkeypatch.setattr(to, "rows", lambda *a, **k: [])          # an empty answer is a failure too
+    assert to.main() == 0 and "2026-12-01" in out.read_text()
 
 
 def test_use_yearly_prefers_yearly_counts_unless_stale():

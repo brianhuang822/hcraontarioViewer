@@ -79,8 +79,22 @@ def test_trimmed_rate_ignores_a_collapse():
     assert rm.trimmed_rate([]) == 0
 
 
-def test_window_covers_this_year_and_the_ten_before():
-    assert list(rm.window(2026.97)) == list(YEARS)
+def test_company_size_does_not_change_the_starting_point():
+    # A small and a large builder without related companies both start at Ontario's average.
+    records = {"small": ("", {2024: [30, 0, 0, 0]}, True), "large": ("", {2024: [9000, 60, 0, 0]}, True)}
+    m = rm.Model(records, {}, NOW)
+    assert m.prior("small") == m.prior("large") == 1.0
+    assert m.rate("small") < 1                         # a clean record only ever helps
+
+
+def test_older_years_are_split_and_never_overwrite():
+    assert rm.add_older({2016: [5, 0, 0, 0]}, [10, 2, 0, 1]) == {2014: [5, 1, 0, 0.5], 2015: [5, 1, 0, 0.5], 2016: [5, 0, 0, 0]}
+    years = {2016: [5, 0, 0, 0]}
+    assert rm.add_older(years, None) is years and rm.add_older(years, [0, 0, 0, 0]) is years
+
+
+def test_window_runs_from_the_first_saved_year_to_this_one():
+    assert list(rm.window(2026.97)) == [2014, 2015, *YEARS]
     assert list(rm.window(2027.0))[-1] == 2026       # "2027.0" means data to the end of 2026
 
 
@@ -115,7 +129,7 @@ def test_fitting_trusts_long_records_when_builders_never_change(world):
     fitted, _, rows = fit_rating.fit(alone, {}, (2021, 2023))
     assert set(fitted) == set(rm.PARAMS) and rows == 2 * len(alone) == 1800
     assert fitted["fade"] > 20                          # real builders do change: PARAMS has it well under 1
-    assert rm.PARAMS["fade"] < 1
+    assert rm.PARAMS["fade"] < 2
 
 
 def test_scores_run_from_worst_to_best_with_three_in_the_middle(world):

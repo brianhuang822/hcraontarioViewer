@@ -165,7 +165,11 @@ function peerText(b, sb) {
   const size = p.hi ? `${fmtN(p.lo)}–${fmtN(p.hi - 1)} homes` : `${fmtN(p.lo)}+ homes`;
   const kind = [PEER_TYPES[p.t], size].filter(Boolean).join(', ');
   const place = p.p >= 99 ? 'almost all' : p.p <= 1 ? 'almost none' : `${p.p}%`;
-  return `Rated higher than ${place} of ${fmtN(p.n)} similar ${who} (${kind}), whose median is ${p.med.toFixed(1)}.`;
+  return `Rated higher than ${place} of ${fmtN(p.n)} similar ${who} (${kind}), whose main scores have a median of ${p.med.toFixed(1)}.`;
+}
+// b.v: the same record scored against similar builders only. 3 is the middle one.
+function simScore(b) {
+  return b.v == null ? '' : `<span class="sim" title="Score against builders of the same home type and size, where 3 is the middle one"><b class="${ratingClass(b.v)}">${b.v.toFixed(1)}</b> vs similar</span>`;
 }
 function scoreRing(b, big = false) {
   const cls = ratingClass(b.r);
@@ -397,6 +401,7 @@ function applyFilters() {
 }
 const byName = (a, b) => a.n.localeCompare(b.n, 'en-CA', { sensitivity: 'base' });
 function sortList(arr, sort) {
+  const similar = (a, b) => (a.v == null) - (b.v == null) || (b.v ?? 0) - (a.v ?? 0) || rated(a, b, -1);
   const rated = (a, b, dir) => {
     const ra = a.r ?? null, rb = b.r ?? null;
     if (ra == null && rb == null) return homesOf(b) - homesOf(a) || byName(a, b);
@@ -408,6 +413,7 @@ function sortList(arr, sort) {
   const cmp = {
     'rating-desc': (a, b) => rated(a, b, -1),
     'rating-asc': (a, b) => rated(a, b, 1),
+    'similar-desc': similar,
     'homes-desc': (a, b) => homesOf(b) - homesOf(a) || byName(a, b),
     'flags-desc': (a, b) => b._fc - a._fc || (a.r ?? 9) - (b.r ?? 9) || byName(a, b),
     'newest': (a, b) => (b.y || 0) - (a.y || 0) || byName(a, b),
@@ -430,7 +436,7 @@ function cardHtml(b) {
       <span class="meta">${badge(b.st)}${b.c ? `<span>${esc(b.c)}</span>` : ''}${b.un ? `<span title="Related-company group">◇ ${esc(b.un)}</span>` : ''}${b.t ? `<span>${HOME_TYPES[b.t]}</span>` : ''}</span>
       ${b.w || b.aw ? `<span class="chips">${warnPill(b.w)}${flagChips(b.f)}${awardChip(b)}</span>` : ''}
     </span>
-    <span class="side"><span>${homesTxt}</span>${b.r != null ? `<span>${b.g ? 'group record · ' : ''}${confDots(b.cf)}</span>` : ''}<span>${esc(b.id)}</span></span>
+    <span class="side"><span>${homesTxt}</span>${simScore(b)}${b.r != null ? `<span>${b.g ? 'group record · ' : ''}${confDots(b.cf)}</span>` : ''}<span>${esc(b.id)}</span></span>
   </button>`;
 }
 
@@ -596,7 +602,7 @@ function ratingSection(b, d) {
   } else if (b.g) {
     basis = `Mostly its related-company group's record: <button type="button" class="linkish" data-open="${esc(b.u)}">${esc(b.un || 'group')}</button>, ${fmtN(b.gh)} homes ${deliveredSince(state.byId.get(b.u))}. This company has ${fmtN(b.h)} of its own.`;
   } else {
-    basis = `${fmtN(b.h)} homes ${deliveredSince(b)}.${sb && sb.own != null && sb.own < 90 ? ` About ${sb.own}% of the score comes from its own record and the rest from ${b.u ? 'its related companies and ' : ''}builders its size.` : ''}`;
+    basis = `${fmtN(b.h)} homes ${deliveredSince(b)}.${sb && sb.own != null && sb.own < 90 ? ` About ${sb.own}% of the score comes from its own record and the rest from ${b.u ? 'its related companies and ' : ''}Ontario's average.` : ''}`;
   }
   const conf = b.r != null ? ` · ${['Low', 'Medium', 'High'][b.cf]} confidence` : '';
   let html = `<section class="d-sec" aria-labelledby="hRating"><h3 id="hRating">Rating (this site's calculation)</h3>
@@ -607,8 +613,9 @@ function ratingSection(b, d) {
     const [lo, hi] = sb.rng;
     html += `<div class="peer"><div class="peer-track" aria-hidden="true"><span class="peer-range" style="left:${at(lo)}%;width:${(at(hi) - at(lo)).toFixed(1)}%"></span><span class="peer-dot" style="left:${at(b.r)}%"></span></div>
       <div class="peer-axis" aria-hidden="true"><span>1</span><span class="mid" style="left:${at(3)}%">3 = middle builder</span><span>5</span></div>
-      <p>Likely range <b>${lo === hi ? lo.toFixed(1) : `${lo.toFixed(1)}–${hi.toFixed(1)}`}</b> (in tests on past years, about 3 in 4 builders stayed inside theirs). Its warranty record beats ${sb.p >= 99 ? 'almost all' : sb.p <= 1 ? 'almost none' : `${sb.p}%`} of established licensed builders. ${esc(peerText(b, sb))}</p></div>`;
+      <p>Likely range <b>${lo === hi ? lo.toFixed(1) : `${lo.toFixed(1)}–${hi.toFixed(1)}`}</b> (in tests on past years, about 3 in 4 builders stayed inside theirs). Its warranty record beats ${sb.p >= 99 ? 'almost all' : sb.p <= 1 ? 'almost none' : `${sb.p}%`} of established licensed builders.</p></div>`;
   }
+  if (b.v != null && sb && sb.peer) html += `<div class="sim-row"><span class="score ${ratingClass(b.v)}" aria-label="${b.v} out of 5 against similar builders"><b>${b.v.toFixed(1)}</b><small>/5</small></span><div><b>Against similar ${b.k === 'u' ? 'groups' : 'builders'}</b><div class="muted">Ranked only among them, so 3 is the middle one. ${esc(peerText(b, sb))}</div></div></div>`;
   if (sb && sb.rec != null) html += `<p class="made-of"><b>What's in the score:</b> warranty record ${sb.rec.toFixed(1)}, years in business ${ageMove(b, sb)}${sb.age ? ` (${yearsText(sb.age)})` : ' (first licence date unknown)'}.${state.meta.params.ageTypical ? ` The typical established builder has ${state.meta.params.ageTypical} years, so newer ones lose a little and older ones gain.` : ''}</p>`;
   if (d) html += `<p class="summary"><b>In short:</b> ${explain(b, d)}</p>`;
   if (sb) html += rrBars(sb);
@@ -657,7 +664,7 @@ function explain(b, d) {
     parts.push(`${b.r.toFixed(1)} out of 5 (${ratingLabel(b.r).toLowerCase()}).`);
     parts.push(sb.cc ? `Of ${fmtN(sb.h)} homes ${who} delivered, ${fmtN(sb.cc)} led to a chargeable conciliation: ${odds}, against ${oddsText(state.meta.pop.cc, 100)} across Ontario.`
       : `None of the ${fmtN(sb.h)} homes ${who} delivered led to a chargeable conciliation (Ontario average: ${oddsText(state.meta.pop.cc, 100)}).`);
-    if (sb.x >= 1.25 || sb.x <= 0.8) parts.push(`Allowing for home count, timing${b.k === 'u' ? '' : ', related companies'} and typical results for its size, its problem rate is ${timesText(sb.x)} the middle established builder's.`);
+    if (sb.x >= 1.25 || sb.x <= 0.8) parts.push(`Allowing for ${b.k === 'u' ? 'home count and timing' : 'home count, timing and related companies'}, its problem rate is ${timesText(sb.x)} the middle established builder's.`);
     if (b.cf === 0) parts.push('Low confidence: the likely range is wide, so treat the score as a rough guide.');
   }
   return parts.map(esc).join(' ');
@@ -687,9 +694,10 @@ function rrBars(sb) {
 const YEAR_SERIES = [['Conciliations', 3, 'y-cc'], ['Minor claims', 4, 'y-mi'], ['Major claims', 5, 'y-ma']];
 function yearlySection(b, d) {
   if (!d.yr || !d.yr.length) return '';
-  const now = Number(state.meta.listDate.slice(0, 4)), first = now - 10;
+  // HCRA shows this year and the 10 before it. Years it has dropped since stay on the chart from this site's copy.
+  const now = Number(state.meta.listDate.slice(0, 4)), shown = now - 10, first = Math.min(shown, d.yr[0][0]);
   const by = new Map(d.yr.map(r => [r[0], r]));
-  const rows = Array.from({ length: 11 }, (_, i) => by.get(first + i) || [first + i, 0, 0, 0, 0, 0]);
+  const rows = Array.from({ length: now - first + 1 }, (_, i) => by.get(first + i) || [first + i, 0, 0, 0, 0, 0]);
   const homes = r => r[1] + r[2], probs = r => r[3] + r[4] + r[5];
   const yl = y => (y === now ? `${y} so far` : String(y));
   const maxH = Math.max(1, ...rows.map(homes)), maxP = Math.max(1, ...rows.map(probs));
@@ -707,9 +715,14 @@ function yearlySection(b, d) {
       <div class="legend">${legend}</div>
       <div class="vbars" role="group" aria-label="Conciliations and claims by year">${rows.map(r => hit(pTip(r), `<span class="vstack" style="height:${(probs(r) / maxP * 100).toFixed(1)}%">${YEAR_SERIES.filter(([, c]) => r[c]).reverse().map(([, c, cls]) => `<span class="${cls}" style="flex:${r[c]}"></span>`).join('')}</span>`)).join('')}</div>${axis}</figure>`;
   } else html += '<p class="muted">No conciliations or claims in any of these years.</p>';
+  if (d.old) {
+    const [h, cc, mi, ma] = d.old;
+    const had = [[cc, 'conciliation'], [mi, 'minor claim'], [ma, 'major claim']].filter(([n]) => n).map(([n, l]) => `${fmtN(n)} ${l}${n === 1 ? '' : 's'}`).join(', ');
+    html += `<p class="older"><b>Before that:</b> ${fmtN(h)} home${h === 1 ? '' : 's'} and ${had || 'no problems'} in 2014–2015. HCRA no longer shows those years. They come from a copy of its directory saved in January 2024, and the score counts them.</p>`;
+  }
   html += `<details class="as-table"><summary>Show as table</summary><div class="table-wrap"><table class="tbl compact"><thead><tr><th scope="col">Year</th><th scope="col" class="num">Homes</th><th scope="col" class="num">Concil.</th><th scope="col" class="num">Minor</th><th scope="col" class="num">Major</th></tr></thead>
     <tbody>${rows.slice().reverse().map(r => `<tr><th scope="row">${yl(r[0])}</th><td class="num">${fmtN(homes(r))}</td><td class="num">${fmtN(r[3])}</td><td class="num">${fmtN(r[4])}</td><td class="num">${fmtN(r[5])}</td></tr>`).join('')}</tbody></table></div></details>
-    <p class="fetch-note">Problems usually surface one or two years after a home is delivered, so a year with few homes can still show problems from earlier ones. The score gives recent years more weight.</p></section>`;
+    <p class="fetch-note">Problems usually surface one or two years after a home is delivered, so a year with few homes can still show problems from earlier ones. The score gives recent years more weight.${first < shown ? ` HCRA no longer shows ${first === shown - 1 ? first : `${first}–${shown - 1}`}: those figures are this site's saved copy.` : ''}</p></section>`;
   return html;
 }
 
@@ -793,10 +806,10 @@ function detailBody(b, d) {
       d.condos.map(c => {
         const cancelled = /cancel/i.test(c.st);
         return `<tr${cancelled ? ' class="hl"' : ''}><td><b>${esc(c.n)}</b><div class="muted">${esc([c.addr, c.loc].filter(Boolean).join(', '))}</div>
-          ${c.why ? `<div class="muted">Reason: ${esc(c.why)}</div>` : ''}</td>
+          ${c.why ? `<div class="muted">Reason: ${esc(c.why)}</div>` : ''}${cityOrders(c.to)}</td>
           <td>${esc(c.st || '–')}${c.d ? `<div class="muted">${esc(fmtDate(c.d))}</div>` : c.sn ? `<div class="muted">unchanged since at least ${esc(fmtDate(c.sn))}</div>` : ''}</td>
           <td class="num">${c.u ? fmtN(c.u) : ''}</td><td class="num">${c.term ? fmtN(c.term) : ''}</td></tr>`;
-      }).join('') + `</tbody></table></div></section>`;
+      }).join('') + `</tbody></table></div>${d.condos.some(c => c.to) ? CITY_ORDERS_NOTE : ''}</section>`;
   }
 
   if (d.mem && d.mem.length) {
@@ -1013,6 +1026,15 @@ function markSeen(ids) {
 }
 
 // ---------- condo projects ----------
+// City of Toronto building orders at a project: [[issued, kind, closed or ""], ...]. undefined = not in the city's data.
+function cityOrders(list) {
+  if (!list) return '';
+  if (!list.length) return '<div class="muted">No Toronto building orders found</div>';
+  const open = list.filter(o => !o[2]).length;
+  return `<details class="orders"><summary>${list.length} Toronto building order${list.length === 1 ? '' : 's'}${open ? ` (${open === list.length ? '' : `${open} `}still open)` : ''}</summary>
+    <ul>${list.map(([on, kind, done]) => `<li>${esc(fmtDate(on))}: ${esc(kind)}${done ? `, closed ${esc(fmtDate(done))}` : ', still open'}</li>`).join('')}</ul></details>`;
+}
+const CITY_ORDERS_NOTE = `<p class="fetch-note">Toronto building orders are written by city inspectors while a building permit is open. They're matched by street address, and an order doesn't say who was at fault. Not part of the score. <a href="#/about">More about them</a>. Contains information licensed under the <a href="https://open.toronto.ca/open-data-licence/" target="_blank" rel="noopener">Open Government Licence – Toronto</a>.</p>`;
 const CONDO_PAGE = 100;
 let condoShown = 0, condoRows = [];
 async function showCondos() {
@@ -1035,13 +1057,16 @@ async function showCondos() {
     const still = state.projects.filter(condoUnchanged).length;
     $('#condoStatus').innerHTML = '<option value="">Any status</option>' +
       [...counts].sort((a, b) => b[1] - a[1]).map(([st, n]) => `<option value="${esc(st)}">${esc(st)} (${fmtN(n)})</option>`).join('') +
-      (still ? `<option value="__still">Pending or in progress, no change in ${CONDO_STILL_YEARS}+ years (${fmtN(still)})</option>` : '');
+      (still ? `<option value="__still">Pending or in progress, no change in ${CONDO_STILL_YEARS}+ years (${fmtN(still)})</option>` : '') +
+      `<option value="__orders">With a Toronto building order (${fmtN(state.projects.filter(hasOrders).length)})</option>`;
+    $('#condoNote').innerHTML = CITY_ORDERS_NOTE;
     $('#condoIntro').textContent = `${fmtN(state.projects.length)} condo projects HCRA lists against a builder or related-company group. Search a building name, street or city to see who built it.`;
   }
   renderCondos(true);
 }
 // HCRA gives no date for pending / in-progress projects; p[8] is when this site first saw the current status.
 const CONDO_STILL_YEARS = 2;
+const hasOrders = p => !!(p[9] && p[9].length);
 function condoUnchanged(p) {
   if (!p[8] || !/^(Pending|In Progress)/.test(p[1] || '')) return false;
   const [y, m, d] = state.meta.listDate.split('-');
@@ -1052,17 +1077,17 @@ function renderCondos(reset) {
   if (reset) {
     const toks = queryTokens($('#condoQ').value);
     const st = $('#condoStatus').value;
-    condoRows = state.projects.filter(p => (!st || (st === '__still' ? condoUnchanged(p) : (p[1] || 'Unknown') === st)) &&
+    condoRows = state.projects.filter(p => (!st || (st === '__orders' ? hasOrders(p) : st === '__still' ? condoUnchanged(p) : (p[1] || 'Unknown') === st)) &&
       toks.every(t => p._s.includes(' ' + t) || (t.length > 3 && p._s.includes(t))));
     condoShown = 0;
     $('#condoTbl tbody').innerHTML = '';
   }
   const slice = condoRows.slice(condoShown, condoShown + CONDO_PAGE);
   $('#condoTbl tbody').insertAdjacentHTML('beforeend', slice.map(p => {
-    const [name, st, city, addr, units, bid, d, term, since] = p;
+    const [name, st, city, addr, units, bid, d, term, since, orders] = p;
     const b = state.byId.get(bid);
     const cancelled = /cancel/i.test(st);
-    return `<tr${cancelled ? ' class="hl"' : ''}><td><b>${esc(name)}</b><div class="muted">${esc([addr, city].filter(Boolean).join(', '))}</div></td>
+    return `<tr${cancelled ? ' class="hl"' : ''}><td><b>${esc(name)}</b><div class="muted">${esc([addr, city].filter(Boolean).join(', '))}</div>${cityOrders(orders)}</td>
       <td>${esc(st || '–')}${d ? `<div class="muted">${esc(fmtDate(d))}</div>` : since ? `<div class="muted">unchanged since at least ${esc(fmtDate(since))}</div>` : ''}</td>
       <td class="num">${units ? fmtN(units) : ''}${term ? `<div class="muted">${fmtN(term)} terminated</div>` : ''}</td>
       <td>${b ? `<button type="button" class="linkish" data-open="${esc(bid)}">${esc(b.n)}</button><div class="meta">${badge(b.st)}<span>${b.r != null ? b.r.toFixed(1) + '/5' : b.few ? 'Too little history' : 'Not rated'}</span>${warnPill(b.w)}</div>` : esc(bid)}</td></tr>`;
@@ -1202,7 +1227,7 @@ async function compareTable(pins) {
     ['Rating', (b) => `${scoreRing(b)} <div>${b.few ? 'Too little history' : ratingLabel(b.r)}${b.r != null ? ` · ${['low', 'medium', 'high'][b.cf]} confidence` : ''}</div>`],
     ['Licence and money warnings', (b) => (b.w ? `<span class="chips">${warnPill(b.w)}${flagChips(b.f)}</span>` : 'None')],
     ['Likely range', (b, d) => (d.sb && d.sb.rng ? `${d.sb.rng[0].toFixed(1)}–${d.sb.rng[1].toFixed(1)}` : '–')],
-    ['Vs similar builders', (b, d) => (d.sb && d.sb.peer ? `Rated higher than ${d.sb.peer.p}% <span class="muted">(median ${d.sb.peer.med.toFixed(1)})</span>` : '–')],
+    ['Score vs similar builders', (b, d) => (b.v != null && d.sb && d.sb.peer ? `<b>${b.v.toFixed(1)}</b> · rated higher than ${d.sb.peer.p}% <span class="muted">(median ${d.sb.peer.med.toFixed(1)})</span>` : '–')],
     ['Record used', (b) => (b.r == null ? '–' : b.g ? `Group: ${esc(b.un || '')}` : 'Own')],
     ['Homes with no problem on record', (b, d) => { const s = d.sb && cleanShare(d.sb); return s ? `${s[0].toUpperCase() + s.slice(1)}${d.sb.peer && d.sb.peer.ok != null ? ` <span class="muted">(similar builders ${d.sb.peer.ok.toFixed(1)}%)</span>` : ''}` : '–'; }],
     ['Warranty record alone', (b, d) => (d.sb && d.sb.rec != null ? d.sb.rec.toFixed(1) : '–')],
@@ -1241,12 +1266,12 @@ function csvCell(v) {
   return /[",\n\r]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
 }
 function downloadCsv() {
-  const head = ['licence_or_id', 'name', 'operating_name', 'status', 'city', 'related_group', 'rating', 'rating_basis',
+  const head = ['licence_or_id', 'name', 'operating_name', 'status', 'city', 'related_group', 'rating', 'score_vs_similar', 'rating_basis',
     'confidence', 'homes_under_warranty_own', 'homes_under_warranty_basis', 'home_type', 'warning_level', 'warnings', 'tarion_award', 'first_licensed_year', 'hcra_profile'];
   const lines = [head.join(',')];
   for (const b of state.filtered) {
     const flags = FLAG_INFO.filter(([bit]) => (b.f || 0) & bit).map(([, l]) => l).join('; ');
-    lines.push([b.id, b.n, b.op || '', statusLabel(b.st), b.c || '', b.un || '', b.r ?? '', b.r == null ? '' : b.g ? 'group' : 'own',
+    lines.push([b.id, b.n, b.op || '', statusLabel(b.st), b.c || '', b.un || '', b.r ?? '', b.v ?? '', b.r == null ? '' : b.g ? 'group' : 'own',
       b.few ? 'too little history' : b.r == null ? '' : ['low', 'medium', 'high'][b.cf], b.h || 0, homesOf(b), PEER_TYPES[b.t] || '', ['none', 'warning', 'serious'][b.w || 0], flags,
       b.aw ? `${b.aw[0] ? 'winner' : 'finalist'} ${b.aw[1]}${b.aw[2] ? ' (group)' : ''}` : '', b.y || '', officialUrl(b)].map(csvCell).join(','));
   }
