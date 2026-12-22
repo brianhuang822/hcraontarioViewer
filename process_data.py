@@ -23,6 +23,7 @@ which is also rendered on the site.
 """
 
 import argparse
+import bisect
 import json
 import math
 import os
@@ -50,7 +51,17 @@ RECENT_YEARS = 10
 CONDO_BASE = 0.5            # any cancelled condo project ...
 CONDO_SHARE = 1.0           # ... plus this times the share of the builder's condo projects cancelled
 OWED_BIG = 25000            # owed to Tarion at/above this AND ...
-OWED_BIG_PER_HOME = 50      # ... at least this per home under warranty costs -1.0 instead of -0.5
+OWED_BIG_PER_HOME = 50      # ... at least this per home on record costs -1.0 instead of -0.5
+
+# HCRA labels its home counts "under warranty", but its yearly figures (api/builderProperties) show
+# they are the homes delivered in the current calendar year and the 10 before it, and that claims
+# and conciliations are counted over the same years. The oldest year drops out every January.
+HOMES_WINDOW_YEARS = 10
+
+# "Similar builders" for the percentile shown beside a rating: same kind, home type and size band.
+PEER_BANDS = ((50, 200), (200, 1000), (1000, None))   # homes; smaller records say too little to rank
+PEER_TYPE_SHARE = 0.9       # this share of one home type makes a builder "mostly" that type
+PEER_MIN = 30               # with fewer peers than this, compare across home types instead
 
 FLAG_CONVICTED = 1
 FLAG_CHARGED = 2
@@ -444,13 +455,12 @@ def update_rating_history(history, snaps, on):
             if on < last[0]:
                 continue
             if last[0] == on:
-                prev = hist[-2] if len(hist) > 1 else None
-                hist.pop()
-                if prev and not _rating_changed(prev[1:], snap):
-                    n += 1
+                if last[1:] == snap:
                     continue
-                hist.append([on] + snap)
                 n += 1
+                hist.pop()
+                if not hist or _rating_changed(hist[-1][1:], snap):
+                    hist.append([on] + snap)
                 continue
             if not _rating_changed(last[1:], snap):
                 continue
@@ -653,10 +663,55 @@ def rate_entity(status, own, group, charges, conditions, nops, insolvency, condo
         "cap": cap,
         "final": final,
     }
+    breakdown["type"] = peer_type(stats)
     if owed > 0:
         breakdown["owed"] = round(owed, 2)
         breakdown["owedBy"] = owed_by
     return final, basis, breakdown, flags
+
+
+def peer_type(stats):
+    """'f' mostly freehold, 'c' mostly condo, 'm' mixed."""
+    h = stats["fh"] + stats["co"]
+    if h and stats["fh"] / h >= PEER_TYPE_SHARE:
+        return "f"
+    if h and stats["co"] / h >= PEER_TYPE_SHARE:
+        return "c"
+    return "m"
+
+
+def peer_ranks(rows):
+    """Where each rating sits among similar builders.
+
+    rows: [(id, rating, homes, home type, counts as a peer)]. Returns {id: {"p": % of peers rated
+    lower (ties count half), "n": peers, "t": home type or "" when compared across types,
+    "lo"/"hi": size band, "med": the peers' median rating}}. Records under the smallest band get none."""
+    def band(h):
+        return next((b for b in PEER_BANDS if h >= b[0] and (b[1] is None or h < b[1])), None)
+    pools = {}
+    for eid, r, h, t, is_peer in rows:
+        b = band(h)
+        if b and is_peer:
+            pools.setdefault((b, t), []).append(r)
+            pools.setdefault((b, ""), []).append(r)
+    for v in pools.values():
+        v.sort()
+    out = {}
+    for eid, r, h, t, is_peer in rows:
+        b = band(h)
+        if not b:
+            continue
+        for key in ((b, t), (b, "")):
+            pool = pools.get(key, [])
+            n = len(pool) - (1 if is_peer else 0)     # everyone but this builder
+            if n < PEER_MIN:
+                continue
+            lower = bisect.bisect_left(pool, r)
+            ties = bisect.bisect_right(pool, r) - lower - (1 if is_peer else 0)
+            out[eid] = {"p": round(100 * (lower + ties / 2) / n), "n": n, "t": key[1],
+                        "lo": b[0], "hi": b[1], "med": round(statistics.median(pool), 1)}
+            break
+    return out
 
 
 def status_label(st):
@@ -883,6 +938,18 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
             detail["sh"] = hist
         shards[shard_of(e["id"])][e["id"]] = detail
 
+    # How each rating compares with similar builders (licensed builders, or other groups for a group).
+    for kind in ("b", "u"):
+        rows = []
+        for b in index:
+            sb = shards[shard_of(b["id"])][b["id"]].get("sb") if b["k"] == kind and "r" in b else None
+            if sb and "h" in sb and (kind == "u" or b["st"].startswith("Licensed")):
+                # A company rated on its group's record is ranked, but isn't counted as a peer:
+                # one group's record would otherwise be counted once per project company.
+                rows.append((b["id"], b["r"], sb["h"], sb["type"], sb["basis"] == "o"))
+        for eid, rank in peer_ranks(rows).items():
+            shards[shard_of(eid)][eid]["sb"]["peer"] = rank
+
     # Ratings and warranty figures over time (written to disk only if the build passes its checks).
     rating_changes = update_rating_history(rating_hist, snaps, list_date)
     for eid, hist in rating_hist.items():
@@ -971,6 +1038,7 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
                    "perDoubling": POINTS_PER_DOUBLING, "minOwnHomes": MIN_OWN_HOMES,
                    "recentYears": RECENT_YEARS, "owedBig": OWED_BIG, "owedBigPerHome": OWED_BIG_PER_HOME,
                    "condoBase": CONDO_BASE, "condoShare": CONDO_SHARE,
+                   "homesSince": int(list_date[:4]) - HOMES_WINDOW_YEARS,
                    "shards": SHARDS},
     }
 

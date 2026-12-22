@@ -83,7 +83,7 @@
             <option value="unrated">Not rated</option>
           </select>
         </label>
-        <label>Homes under warranty
+        <label>Homes delivered
           <select id="fHomes">
             <option value="0">Any</option>
             <option value="10">10+</option>
@@ -219,7 +219,7 @@
     <p><strong>This is not an HCRA or Tarion rating.</strong> It's a transparent, reproducible score built from the numbers HCRA publishes. Treat it as a starting point for your own checks, not a verdict.</p>
 
     <h3>1. Warranty record (sets the base score)</h3>
-    <p>HCRA publishes, for each builder, how many homes are still under Tarion warranty and how many of them had:</p>
+    <p>HCRA publishes, for each builder, how many homes it delivered in the current calendar year and the 10 before it (now since <span data-param="homesSince">2016</span>), and how many of these happened over the same years:</p>
     <ul>
       <li><strong>Chargeable conciliations</strong>: homes where Tarion found warranty items the builder should have fixed.</li>
       <li><strong>Minor claims paid</strong>: Tarion paid a warranty claim because the builder didn't.</li>
@@ -228,9 +228,10 @@
     <p>Each rate is compared with the Ontario average across currently licensed builders (per 100 homes: conciliations <span data-pop="cc">–</span>, minor claims <span data-pop="mi">–</span>, major claims <span data-pop="ma">–</span>).</p>
     <p>Small builders are pulled toward the average. A builder with 5 homes and no claims hasn't proven much, so every rate gets a prior worth <span data-param="priorEvents">1</span> "average" event per metric (empirical-Bayes, Gamma–Poisson shrinkage). The more homes a builder has, the more its own record counts.</p>
     <p>An exactly average record scores <strong><span data-param="base">3.5</span></strong>. Each halving of the combined issue rate adds <span data-param="perDoubling">1.5</span> points and each doubling subtracts the same, clamped to 0.5–5.</p>
+    <p><strong>3.5 is the average rate, not the middle builder.</strong> A minority of builders account for most of the problems, so most builders do better than the average rate and score above 3.5. To show where a rating really sits, each profile with 50 or more homes also ranks it against <em>similar builders</em>: licensed builders with mostly the same type of home (90%+ freehold, 90%+ condo, or mixed) in the same size band (50–199, 200–999 or 1,000+ homes).</p>
 
     <h3>2. Which record is used</h3>
-    <p>Many large builders set up a separate numbered company for each project, so a brand-new project company often has no homes under warranty yet. If the company has fewer than <span data-param="minOwnHomes">25</span> homes under warranty and belongs to a larger <em>related-company group</em> (companies sharing directors or officers), the group's record is used. The card then says "group record". Companies with no warranty data at all are shown as <strong>Not rated</strong>. They don't get a free 5.0.</p>
+    <p>Many large builders set up a separate numbered company for each project, so a brand-new project company often has no delivered homes yet. If the company has fewer than <span data-param="minOwnHomes">25</span> delivered homes and belongs to a larger <em>related-company group</em> (companies sharing directors or officers), the group's record is used. The card then says "group record". Companies with no warranty data at all are shown as <strong>Not rated</strong>. They don't get a free 5.0.</p>
 
     <h3>3. Regulatory adjustments (this company's own record)</h3>
     <table class="tbl compact">
@@ -241,7 +242,7 @@
         <tr><td>Charge not yet resolved</td><td>−0.25 each (max −0.5)</td></tr>
         <tr><td>Conditions on licence</td><td>−0.5</td></tr>
         <tr><td>HCRA Notice of Proposal to refuse, revoke or suspend (pending or under appeal)</td><td>−1.0</td></tr>
-        <tr><td>Owes Tarion for paid claims (more than 30 days); for a group-record rating, the group's amount</td><td>−0.5, or −1.0 at $25,000+ <em>and</em> $50+ per home under warranty</td></tr>
+        <tr><td>Owes Tarion for paid claims (more than 30 days); for a group-record rating, the group's amount</td><td>−0.5, or −1.0 at $25,000+ <em>and</em> $50+ per home on record</td></tr>
         <tr><td>Cancelled condo project(s)</td><td>−0.5, plus up to −1.0 scaled by the share of the builder's condo projects cancelled (partial cancellation counts half)</td></tr>
         <tr><td>Active insolvency proceeding</td><td>Capped at 1.5</td></tr>
         <tr><td>Licence revoked, refused or suspended, or charged/convicted while unlicensed</td><td>Capped at 1.0</td></tr>
@@ -253,11 +254,11 @@
     <p>These flags <strong>don't change the rating</strong>. A link isn't wrongdoing, and HCRA's records don't say why each licence was refused or revoked. HCRA itself must consider the past conduct of an applicant's officers, directors and interested persons before granting a licence (New Home Construction Licensing Act, 2017, s. 38). Use the links to ask better questions, and read the linked builder's official profile. Sales contacts aren't included, and phone numbers aren't published here.</p>
 
     <h3>5. Confidence</h3>
-    <p>Low under 50 homes under warranty, medium under 500, high at 500 and up. A low-confidence rating near 3.5 mostly means "not enough history to tell".</p>
+    <p>Low under 50 delivered homes, medium under 500, high at 500 and up. A low-confidence rating near 3.5 mostly means "not enough history to tell".</p>
 
     <h3>Limits you should know</h3>
     <ul>
-      <li>Warranty numbers only cover homes <em>still under warranty</em>, roughly the last 7 years. Older history isn't included.</li>
+      <li>Warranty numbers cover the current calendar year and the 10 before it (now since <span data-param="homesSince">2016</span>). Older history isn't included. HCRA's own page calls these homes "under warranty", but its year-by-year figures show the count includes homes whose 7-year warranty has ended. The oldest year drops out each January, so counts fall then. Some long-inactive builders' figures were saved earlier and cover the 11 years up to then.</li>
       <li>Chargeable conciliations can include items the builder is still disputing.</li>
       <li>Group records mix many companies. A good group record doesn't guarantee every project company.</li>
       <li>Most active builders are refreshed regularly. Some long-inactive builders' details were last fetched <span id="oldestFetch">earlier</span>, and each profile shows its own fetch date.</li>
