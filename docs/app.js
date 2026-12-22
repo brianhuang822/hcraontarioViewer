@@ -169,7 +169,7 @@ function peerText(b, sb) {
 }
 function scoreRing(b, big = false) {
   const cls = ratingClass(b.r);
-  if (b.few) return `<span class="score ${cls}${big ? ' big' : ''}" aria-label="Too little history to rate"><b>–</b><small>too few${big ? ' homes' : ''}</small></span>`;
+  if (b.few) return `<span class="score ${cls}${big ? ' big' : ''}" aria-label="Too little history to rate"><b>–</b><small>too ${b.few === 2 ? 'new' : `few${big ? ' homes' : ''}`}</small></span>`;
   if (b.r == null) return `<span class="score ${cls}${big ? ' big' : ''}" aria-label="Not rated"><b>NR</b>${big ? '<small>not rated</small>' : ''}</span>`;
   return `<span class="score ${cls}${big ? ' big' : ''}" aria-label="Rating ${b.r} out of 5, ${ratingLabel(b.r)}"><b>${b.r.toFixed(1)}</b><small>${big ? 'out of 5' : '/5'}</small></span>`;
 }
@@ -561,7 +561,7 @@ function warningSection(b, d) {
   return `<section class="d-sec" aria-labelledby="hWarn"><h3 id="hWarn">Licence and money warnings</h3>
     <div class="warn-box w${b.w}">${warnPill(b.w)}
       <ul>${items.map(([lv, t]) => `<li${lv === 2 ? ' class="serious"' : ''}>${esc(t)}${lv === 2 && b.w === 2 && items.some(x => x[0] === 1) ? ' <span class="muted">(serious)</span>' : ''}</li>`).join('')}</ul></div>
-    <p class="fetch-note"><b>Not part of the score below</b>, which only covers warranty problems.${extra} <a href="#/about">What these mean</a></p></section>`;
+    <p class="fetch-note"><b>Not part of the score below</b>, which covers warranty problems and years in business.${extra} <a href="#/about">What these mean</a></p></section>`;
 }
 function awardSection(b, d) {
   if (!d || !d.aw || !d.aw.length) return '';
@@ -588,6 +588,7 @@ function ratingSection(b, d) {
   if (b.few) {
     const g = b.u && b.k !== 'u' ? state.byId.get(b.u) : null;
     basis = `${fmtN(b.h)} home${b.h === 1 ? '' : 's'} ${deliveredSince(b)}${g && g.h > b.h ? ` (${fmtN(g.h)} with its related companies)` : ''} and no problems on record. That's a clean start, but under ${state.meta.params.minHistory} homes is too few to score fairly either way.`;
+    if (b.few === 2) basis = `${fmtN(b.h)} home${b.h === 1 ? '' : 's'} ${deliveredSince(b)} and no problems on record, but fewer than ${state.meta.params.minHistory} homes${b.u && b.k !== 'u' ? ', counting its related companies,' : ''} were delivered before this year. Problems usually surface a year or two later, so it's too soon to score.`;
   } else if (b.r == null) {
     basis = b.k === 'u'
       ? `No homes ${deliveredSince(b)} across this group, so there is no warranty record to rate.`
@@ -599,20 +600,41 @@ function ratingSection(b, d) {
   }
   const conf = b.r != null ? ` · ${['Low', 'Medium', 'High'][b.cf]} confidence` : '';
   let html = `<section class="d-sec" aria-labelledby="hRating"><h3 id="hRating">Rating (this site's calculation)</h3>
-    <div class="rating-row">${scoreRing(b, true)}<div><div class="label">${b.few ? 'Too little history to rate' : ratingLabel(b.r) + conf}</div><div class="basis">${basis}</div></div></div>`;
+    <div class="rating-row">${scoreRing(b, true)}<div><div class="label">${b.few ? 'Too little history to rate' : ratingLabel(b.r) + conf}</div><div class="basis">${basis}</div>${sb ? `<div class="clean">${cleanText(b, sb)}</div>` : ''}</div></div>`;
   if (sb && sb.rng) {
     // The scale runs 1 to 5; 3 is the middle established builder.
     const at = v => ((v - 1) / 4 * 100).toFixed(1);
     const [lo, hi] = sb.rng;
     html += `<div class="peer"><div class="peer-track" aria-hidden="true"><span class="peer-range" style="left:${at(lo)}%;width:${(at(hi) - at(lo)).toFixed(1)}%"></span><span class="peer-dot" style="left:${at(b.r)}%"></span></div>
       <div class="peer-axis" aria-hidden="true"><span>1</span><span class="mid" style="left:${at(3)}%">3 = middle builder</span><span>5</span></div>
-      <p>Likely range <b>${lo === hi ? lo.toFixed(1) : `${lo.toFixed(1)}–${hi.toFixed(1)}`}</b> (80% likely, from the size of the record). Its warranty record beats ${sb.p >= 99 ? 'almost all' : sb.p <= 1 ? 'almost none' : `${sb.p}%`} of established licensed builders. ${esc(peerText(b, sb))}</p></div>`;
+      <p>Likely range <b>${lo === hi ? lo.toFixed(1) : `${lo.toFixed(1)}–${hi.toFixed(1)}`}</b> (in tests on past years, about 3 in 4 builders stayed inside theirs). Its warranty record beats ${sb.p >= 99 ? 'almost all' : sb.p <= 1 ? 'almost none' : `${sb.p}%`} of established licensed builders. ${esc(peerText(b, sb))}</p></div>`;
   }
+  if (sb && sb.rec != null) html += `<p class="made-of"><b>What's in the score:</b> warranty record ${sb.rec.toFixed(1)}, years in business ${ageMove(b, sb)}${sb.age ? ` (${yearsText(sb.age)})` : ' (first licence date unknown)'}.${state.meta.params.ageTypical ? ` The typical established builder has ${state.meta.params.ageTypical} years, so newer ones lose a little and older ones gain.` : ''}</p>`;
   if (d) html += `<p class="summary"><b>In short:</b> ${explain(b, d)}</p>`;
   if (sb) html += rrBars(sb);
   return html + `</section>`;
 }
 
+// How many homes had nothing go wrong. One home can have several problems, so it's a minimum.
+function cleanShare(sb) {
+  const n = sb.cc + sb.mi + sb.ma;
+  if (!sb.h || n >= sb.h) return null;
+  const p = 100 * (1 - n / sb.h);
+  return n ? `at least ${p >= 99 ? (Math.floor(p * 10) / 10).toFixed(1) : Math.floor(p)}%` : '100%';
+}
+function cleanText(b, sb) {
+  const whose = sb.basis === 'g' ? "its group's" : 'its', share = cleanShare(sb), pop = state.meta.pop;
+  if (!share) return `More problems than homes on record.`;
+  const than = sb.peer && sb.peer.ok != null ? `Similar ${b.k === 'u' ? 'groups' : 'builders'} average ${sb.peer.ok.toFixed(1)}%.` : `The Ontario average is ${(100 - pop.cc - pop.mi - pop.ma).toFixed(1)}%.`;
+  return share === '100%' ? `<b>None</b> of ${whose} ${fmtN(sb.h)} homes has a problem on record.`
+    : `<b>${share[0].toUpperCase() + share.slice(1)}</b> of ${whose} ${fmtN(sb.h)} homes have no problem on record. ${than}`;
+}
+// What years in business did to the score, from the rounded figures shown so that they add up.
+function ageMove(b, sb) {
+  const v = Math.round((b.r - sb.rec) * 10) / 10;
+  return v > 0 ? `+${v.toFixed(1)}` : v < 0 ? `−${Math.abs(v).toFixed(1)}` : '±0.0';
+}
+const yearsText = ([d, n, via]) => `${n === 1 ? '1 year' : n < 1 ? 'under a year' : `${n} years`}, ${via ? 'counted from a related company first licensed' : 'first licensed'} ${d < '1977' ? '1976 or earlier' : d.slice(0, 4)}`;
 // "about 1 in 66 homes" (or "about 2.6 per home" for the rare builder with more problems than homes).
 function oddsText(n, homes) {
   if (!n || !homes) return 'none';
@@ -636,7 +658,7 @@ function explain(b, d) {
     parts.push(sb.cc ? `Of ${fmtN(sb.h)} homes ${who} delivered, ${fmtN(sb.cc)} led to a chargeable conciliation: ${odds}, against ${oddsText(state.meta.pop.cc, 100)} across Ontario.`
       : `None of the ${fmtN(sb.h)} homes ${who} delivered led to a chargeable conciliation (Ontario average: ${oddsText(state.meta.pop.cc, 100)}).`);
     if (sb.x >= 1.25 || sb.x <= 0.8) parts.push(`Allowing for home count, timing${b.k === 'u' ? '' : ', related companies'} and typical results for its size, its problem rate is ${timesText(sb.x)} the middle established builder's.`);
-    if (b.cf === 0) parts.push('Low confidence: few homes, so the likely range is wide or one problem decides it.');
+    if (b.cf === 0) parts.push('Low confidence: the likely range is wide, so treat the score as a rough guide.');
   }
   return parts.map(esc).join(' ');
 }
@@ -1096,7 +1118,7 @@ function moversHtml(mv) {
     (rows.map(([id, r0, r1, , h1]) => `<tr><td>${state.byId.has(id) ? `<button type="button" class="linkish" data-open="${esc(id)}">${esc(nameOf(id))}</button>` : esc(id)}</td>
       <td class="num">${r0.toFixed(1)}</td><td class="num"><b>${r1.toFixed(1)}</b></td><td class="num">${fmtN(h1)}</td></tr>`).join('') || '<tr><td colspan="4" class="muted">None</td></tr>') +
     `</tbody></table></div></figure>`;
-  return `<h3>Biggest changes in warranty record since ${esc(fmtDate(mv.since))}</h3>
+  return `<h3>Biggest score changes since ${esc(fmtDate(mv.since))}</h3>
     <p class="muted">Of ${fmtN(mv.n)} licensed builders with ${fmtN(mv.minHomes)}+ homes of their own both then and now, <b>${fmtN(mv.up)}</b> rose and <b>${fmtN(mv.down)}</b> fell by ${mv.minDelta.toFixed(1)} points or more.
       Both scores use today's method. Scores rank builders against each other, so one can move because others did.</p>
     <div class="chart-grid">${table('Improved most', mv.topUp)}${table('Worsened most', mv.topDown)}</div>`;
@@ -1182,6 +1204,9 @@ async function compareTable(pins) {
     ['Likely range', (b, d) => (d.sb && d.sb.rng ? `${d.sb.rng[0].toFixed(1)}–${d.sb.rng[1].toFixed(1)}` : '–')],
     ['Vs similar builders', (b, d) => (d.sb && d.sb.peer ? `Rated higher than ${d.sb.peer.p}% <span class="muted">(median ${d.sb.peer.med.toFixed(1)})</span>` : '–')],
     ['Record used', (b) => (b.r == null ? '–' : b.g ? `Group: ${esc(b.un || '')}` : 'Own')],
+    ['Homes with no problem on record', (b, d) => { const s = d.sb && cleanShare(d.sb); return s ? `${s[0].toUpperCase() + s.slice(1)}${d.sb.peer && d.sb.peer.ok != null ? ` <span class="muted">(similar builders ${d.sb.peer.ok.toFixed(1)}%)</span>` : ''}` : '–'; }],
+    ['Warranty record alone', (b, d) => (d.sb && d.sb.rec != null ? d.sb.rec.toFixed(1) : '–')],
+    ['Years in business', (b, d) => (d.sb && d.sb.rec != null ? `${d.sb.age ? yearsText(d.sb.age) : 'Unknown'} <span class="muted">(${ageMove(b, d.sb)} on the score)</span>` : '–')],
     ['Homes delivered', (b, d) => (d.sb && d.sb.h ? fmtN(d.sb.h) + (d.sb.basis === 'g' ? ' (group)' : '') : fmtN(b.h))],
     ['Home type', (b) => HOME_TYPES[b.t] || '–'],
     ['Conciliations / 100 homes', (b, d) => vsAvg(d.sb, 'cc')],

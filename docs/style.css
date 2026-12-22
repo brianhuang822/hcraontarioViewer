@@ -185,6 +185,8 @@ h1, h2, h3 { line-height: 1.2; }
 .status-note { font-size: .85rem; color: var(--ink-2); margin: 6px 0 0; }
 .rating-row { display: flex; gap: 16px; align-items: center; }
 .rating-row .label { font-size: 1.05rem; font-weight: 600; }
+.rating-row .clean { font-size: .9rem; margin-top: 6px; }
+.made-of { font-size: .84rem; color: var(--ink-2); margin: 10px 0 0; }
 .rating-row .basis { font-size: .84rem; color: var(--ink-2); margin-top: 2px; }
 .linkish { font: inherit; color: var(--link); background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; text-align: left; }
 .peer { margin-top: 14px; font-size: .86rem; }

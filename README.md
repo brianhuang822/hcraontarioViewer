@@ -4,7 +4,7 @@ Live site: **https://brianhuang822.github.io/hcraontarioViewer/** (the path is c
 
 A static, dependency-free site for looking up Ontario new-home builders. It covers licence status,
 Tarion warranty record, convictions, HCRA Notices of Proposal, licence conditions, insolvency and
-cancelled condo projects, plus a transparent rating calculated from the warranty record. It also offers:
+cancelled condo projects, plus a transparent rating calculated from the warranty record and years in business. It also offers:
 
 - **Licence and money warnings:** a separate level (none, warning, serious) next to the score, never in it.
 - **Freehold/condo filter**, a badge for Tarion's **Homeowners' Choice Awards**, and **Check reviews** links
@@ -57,7 +57,8 @@ cancelled condo projects, plus a transparent rating calculated from the warranty
 | `rating_model.py` | The statistical part of the rating (standard library only). |
 | `awards.json` | Tarion Homeowners' Choice Award winners and finalists, matched to HCRA ids by hand. **Edit it yourself when Tarion announces new ones** (each spring); nothing refreshes it. |
 | `tools/check_signals.py` | Tests the warnings and the award badge against what happened next, using the January 2024 snapshot in git history. |
-| `tools/backtest.py` | Scores builders on data up to past years and checks what happened next, against the previous method. |
+| `tools/fit_rating.py` | Works out the model's settings (`PARAMS`) from what happened after past years. Rerun about once a year. |
+| `tools/backtest.py` | Scores builders on data up to past years and checks what happened next, against the first method, with and without years in business. |
 | `docs/deposit.js` | The deposit protection rules (limits, dates, sign-up deadline). **Recheck by hand when Regulation 892 or the Condominium Act changes**, along with the wording in the `view-deposits` section of `index.html`, then update `checked`. Next known date: January 1, 2028 (freehold cooling-off right). |
 | `docs/` | The site: `index.html`, `app.js`, `style.css`, `feed.xml`, `data/index.json` (meta + licensed builders and groups, ~0.25 MB gzipped), `data/index-more.json` (everyone else, loaded in the background), `data/d/NN.json` (64 lazily loaded detail shards), `data/p/NN.json` (people shards), `data/recent.json`, `data/projects.json`, `data/insights.json`. |
 | `tests/` | `pytest` suite for normalisation, rating rules, scraper planning, and the Python/JS shard-hash match. |
@@ -84,7 +85,7 @@ No third-party packages are needed except `pytest` for the tests.
 Full write-up on the site under "How ratings work".
 
 1. **Warranty record** (`rating_model.py`). A builder's score is its rank among ~2,100 established
-   licensed builders (25+ homes with related companies): 5 is the best, **3 is the middle builder**,
+   licensed builders (25+ homes before this year, with related companies): 5 is the best, **3 is the middle builder**,
    1 is the worst. What gets ranked is an estimated rate of problems per home: chargeable
    conciliations, minor claims and major structural claims (×2).
    - Each year's problems are compared with the homes likely to show problems that year (they surface
@@ -92,8 +93,11 @@ Full write-up on the site under "How ratings work".
      collapse doesn't lift everyone else.
    - A year's weight halves every 3 years.
    - Short records borrow from the builder's related companies, then from builders of its size
-     (three-level Gamma–Poisson empirical Bayes, refitted on every build).
-   - Every score has a likely range (80%). Under 25 homes with no problems is **too little history to
+     (three-level Gamma–Poisson empirical Bayes). Long records count less and less per home, because
+     builders change. The settings are the ones that best predicted the next two years (`tools/fit_rating.py`).
+   - Years in business add 0.1 points per 10 years (0.5 at most) before a final ranking, so 3 stays the middle.
+     This is a judgement call: longevity didn't predict warranty problems, and at this size it doesn't hurt either.
+   - Every score has a likely range (80%). Under 25 homes before this year with no problems is **too little history to
      rate**. No homes at all is **Not rated**.
    - Based on [George et al. on Medicare's Hospital Compare](https://arxiv.org/abs/1510.00842),
      Christiansen & Morris (1997) and
