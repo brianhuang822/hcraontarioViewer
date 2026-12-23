@@ -871,6 +871,8 @@ def test_places_only_accept_the_right_street_and_town():
     assert pick("10 Main St.", at("10 Maine Street, City Of Toronto, Ontario")) is None and pick("10 Main St.", at("Toronto", "City")) is None
     assert pick("10 Main St.", at("10 Main Street, City Of Hamilton, Ontario", lat=43.4)) is None      # the same address in another town
     assert pick("Yonge and King", at("King Street & Yonge Street, City Of Toronto, Ontario", "Intersection"))[2] == "corner"
+    assert pick("15 Oak Lane", at("Oak Circle, City Of Toronto, Ontario")) is None                      # another kind of street
+    assert pick("15 Oak", at("15 Oak Circle, City Of Toronto, Ontario"))[2] == "address"
     assert places.queries("*") == places.queries("") == [] and places.queries("St. Clair Ave. W.")[0][0] == "ST CLAIR AVENUE WEST"
 
 

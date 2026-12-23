@@ -56,6 +56,9 @@ INSIDE = {"Toronto": "scarborough|etobicoke|north york|east york|york|weston|wil
 TOWN = {v: k for k, vs in INSIDE.items() for v in vs.split("|")}
 
 
+WAYS = {"NORTH", "SOUTH", "EAST", "WEST"}
+
+
 def place_key(addr, city):
     return f"{(addr or '').strip().lower()}|{(city or '').strip().lower()}"
 
@@ -103,8 +106,11 @@ def pick(results, number, streets, centre, town=""):
         got = set(words(street.replace("&", " ")))
         if not all(name_of(s) <= got for s in streets):
             continue
-        ways = [d for s in streets for d in s if d in ("NORTH", "SOUTH", "EAST", "WEST")]
-        if any(d in got for d in ("NORTH", "SOUTH", "EAST", "WEST")) and ways and not set(ways) & got:
+        kinds, kind_words = [set(s) & TYPES - WAYS - name_of(s) for s in streets], got & TYPES - WAYS
+        if kind_words and any(k and not k & kind_words for k in kinds):
+            continue                                    # Neighbourhood Circle isn't Neighbourhood Lane
+        ways = {d for s in streets for d in s} & WAYS
+        if got & WAYS and ways and not ways & got:
             continue                                    # the other end of the street
         kind = "corner" if len(streets) > 1 else "address" if number and number in got else "street"
         if len(streets) > 1 and r["category"] != "Intersection":
@@ -119,7 +125,7 @@ def town_of(city):
 
 def ask(q):
     url = API + "?" + urllib.parse.urlencode({"q": q, "lang": "en", "keys": "locate,geonames"})
-    for attempt in range(3):
+    for attempt in range(4):
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=30) as r:
                 found = json.load(r)
@@ -127,7 +133,7 @@ def ask(q):
                 return found
             time.sleep(1 + attempt)                     # it answers [] when it's busy too, so ask again before believing it
         except (OSError, ValueError):
-            if attempt == 2:
+            if attempt == 3:
                 raise
             time.sleep(2 * 2 ** attempt)
     return []
