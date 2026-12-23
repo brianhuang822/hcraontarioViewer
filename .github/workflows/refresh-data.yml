@@ -59,8 +59,14 @@ jobs:
           ${{ inputs.force && '--allow-shrink' || '' }}
 
       # Keeps the last copy and only warns if the city's site is down.
-      - name: Fetch Toronto building orders
+      - name: Fetch Toronto building orders and permits
         run: python toronto_orders.py
+
+      # Both keep the last copy and only warn if their source is down.
+      - name: Fetch reported trouble at projects, and locate new ones for the map
+        run: |
+          python project_reports.py
+          python project_places.py
 
       # Home pages of licensed builders, each about once a month. Sites that don't answer are skipped.
       - name: Look for communities pages on builder sites
@@ -77,7 +83,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A builders.json fetch_manifest.json recent_actions.json status_history.json rating_history.json condo_history.json yearly.json toronto_orders.json builder_pages.json Builder Umbrella PDO docs/data docs/feed.xml
+          git add -A builders.json fetch_manifest.json recent_actions.json status_history.json rating_history.json condo_history.json yearly.json toronto_orders.json builder_pages.json project_reports.json project_places.json Builder Umbrella PDO docs/data docs/feed.xml docs/sitemap.xml docs/project docs/builder
           if git diff --cached --quiet; then
             echo "No data changes."
             echo "pushed=false" >> "$GITHUB_OUTPUT"

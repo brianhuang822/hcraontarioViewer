@@ -1,6 +1,7 @@
 import json
 import math
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -13,6 +14,9 @@ sys.path.insert(1, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(
 import builder_pages as bp  # noqa: E402
 import process_data as pdm  # noqa: E402
 import scrape  # noqa: E402
+import project_pages as pages  # noqa: E402
+import project_places as places  # noqa: E402
+import project_reports as reports  # noqa: E402
 import toronto_orders as to  # noqa: E402
 
 TODAY = date(2026, 12, 21)
@@ -270,7 +274,13 @@ def test_build_end_to_end(tmp_path):
     _write(root / "Builder" / "B6.json", {"builderSummary": [{"LICENCE_STATUS": "Licensed", "SUMM_TOTAL": 4}]})
     _write(root / "yearly.json", {"B2": ["2026-12-21", {"2016": [30], "2024": [10, 0, 6]}]})
     _write(root / "older_years.json", {"B2": [12, 1, 0, 0]})
-    _write(root / "toronto_orders.json", {"fetched": "2026-12-20", "sites": {"5 KING ST W": ["2020-01-01", "", [["2021-02-03", "Stop Work", ""]]]}})
+    _write(root / "toronto_orders.json", {"fetched": "2026-12-20", "sites": {"5 KING ST W": ["2020-01-01", "", [["2021-02-03", "Stop Work", ""]]]},
+                                          "stages": {"5 KING ST W": ["issued", "2020-01-01", "Inspection"]}})
+    _write(root / "project_reports.json", {"fetched": "2026-12-20", "projects": [
+        {"n": "King Place", "city": "Toronto", "addr": "5 King St W", "by": "Project Co", "st": "receivership", "d": "2026-05", "u": 0,
+         "url": "https://gtapreconwatch.ca/project/king-place/", "src": "", "srcn": ""},
+        {"n": "<b>Lost</b> Towers", "city": "Ajax", "addr": "", "by": "Nobody (Pat Doe)", "st": "cancelled", "d": "2026", "u": 40,
+         "url": "https://gtapreconwatch.ca/project/lost/", "src": "", "srcn": ""}]})
     pdo = lambda pid, name, role: {"TOUNIQUENUMBER": pid, "TO": name, "Relationship_Type": role,
                                    "STATUS": "Active", "PDO_CONTACT_INFO": "555-0100"}
     _write(root / "Builder" / "B5.json", {"builderSummary": [{"LICENCE_STATUS": "Revoked"}],
@@ -344,8 +354,20 @@ def test_build_end_to_end(tmp_path):
     recent = json.load(open(out / "recent.json"))
     assert recent["changes"][0]["id"] == "B5" and recent["changes"][0]["since"] == "2024-01-28"
     projects = json.load(open(out / "projects.json"))
-    assert ["Bust Towers", "Cancelled", "Ottawa", "1 Main St", 90, "B5", "", 0, ""] in projects and len(projects) == 2
-    assert [p[9] for p in projects if p[0] == "King Place"] == [[["2021-02-03", "Stop Work", ""]]]
+    row = {p[0]: p for p in projects}
+    assert row["Bust Towers"][:9] == ["Bust Towers", "Cancelled", "Ottawa", "1 Main St", 90, "B5", "", 0, ""] and len(projects) == 3 and meta["projects"] == 2
+    king, lost = row["King Place"][9], row["<b>Lost</b> Towers"]
+    assert king["o"] == [["2021-02-03", "Stop Work", ""]] and king["r"][0][0] == "receivership" and king["r"][0][3] == 1
+    assert lost[1] == pages.NOT_LISTED and lost[9]["by"] == "Nobody" and lost[9]["v"] == 2
+    assert [c.get("h") for c in b5["condos"] if c["n"] == "Bust Towers"] == [row["Bust Towers"][9]["h"]]
+    made = {p.relative_to(tmp_path).as_posix(): p.read_text() for d in ("project", "builder") for p in (tmp_path / d).glob("*.html")}
+    sitemap = (tmp_path / "sitemap.xml").read_text()
+    index_pages = {f"{d}/index.html" for d in ("project", "builder")}
+    assert set(re.findall(r"(?:project|builder)/[^<]+", sitemap)) == set(made) - index_pages and "/project/</loc>" in sitemap
+    assert {f"{f.split('/')[0]}/{x}" for f in index_pages for x in re.findall(r'<li><a href="([^"]+)"', made[f])} == set(made) - index_pages     # every page is linked
+    assert "Reported in receivership" in made[pages.page_of(row["King Place"])] and "&lt;b&gt;Lost" in made[pages.page_of(lost)] and "<b>Lost" not in made[pages.page_of(lost)]
+    everything = "".join(made.values())
+    assert "Pat Doe" not in everything and "555-0100" not in everything and "2026-12-21" not in everything      # no people, phones or build dates
     assert [c.get("to") for c in b5["condos"] if c["n"] == "Bust Towers"] == [None] and meta["torontoOrders"] == "2026-12-20"
     insights = json.load(open(out / "insights.json"))
     assert sum(insights["ratingBins"]) == insights["rated"] == meta["ratedLicensed"]
@@ -751,6 +773,107 @@ def test_toronto_join_and_project_match():
     assert len(pdm.toronto_site(condo(st="In Progress"), sites)) == 2
     assert pdm.toronto_site(condo(loc="Ottawa"), sites) is None and pdm.toronto_site(condo(d="2010-01-01"), sites) is None
     assert pdm.toronto_site(condo(addr="12 Main St W"), sites) is None
+
+
+def test_toronto_addresses_and_stages():
+    assert to.address_keys("212-216 Dundas St.E.") == ["212 DUNDAS ST E", "214 DUNDAS ST E", "216 DUNDAS ST E"]
+    assert to.address_keys("46 & 54 Touraine") == ["46 TOURAINE", "54 TOURAINE"] and to.address_keys("1474 St. Clair Ave, W") == ["1474 ST CLAIR AVE W"]
+    assert to.address_keys("Yonge and Marlborough") == to.address_keys("*") == to.address_keys(None) == []
+    permit = lambda n, kind="New Building", applied="2024-01-02", issued="", status="Under Review ": {
+        "STREET_NUM": n, "STREET_NAME": "MAIN", "STREET_TYPE": "ST", "STREET_DIRECTION": "", "PERMIT_TYPE": kind, "APPLICATION_DATE": applied, "ISSUED_DATE": issued, "STATUS": status}
+    plan = {"STREET_NUM": "5", "STREET_NAME": "MAIN", "STREET_TYPE": "ST", "STREET_DIRECTION": "", "APPLICATION_TYPE": "OZ", "DATE_SUBMITTED": "2022-03-04T00:00:00", "STATUS": "Closed"}
+    got = to.stages([permit("1"), permit("1", "Partial Permit", issued="2024-05-01"), permit("2", issued="2025-01-01", status="Inspection"), permit("2"),
+                     permit("3", status="Abandoned"), permit("4", "Partial Permit"), permit("9")], [plan], {f"{n} MAIN ST" for n in range(1, 8)},
+                    {"6 MAIN ST": ["2018-01-01", "2020-01-01", []], "7 MAIN ST": ["2018-01-01", "", []]})
+    assert got == {"1 MAIN ST": ["partial", "2024-05-01", "Under Review"], "2 MAIN ST": ["issued", "2025-01-01", "Inspection"],
+                   "5 MAIN ST": ["planning", "2022-03-04", "rezoning, closed"], "6 MAIN ST": ["closed", "2020-01-01", ""]}
+
+
+# ---------- project checks (project_reports.py, project_places.py, project_pages.py) ----------
+def _report(**kw):
+    return {"n": "Oak Towers", "city": "Toronto", "addr": "10 Main St", "by": "Acme Homes", "st": "receivership", "d": "2026-01-02", "u": 0,
+            "url": "https://gtapreconwatch.ca/project/oak/", "src": "", "srcn": "", **kw}
+
+
+def _project(name, addr="10 Main Street", city="Toronto", st="In Progress", units=0, bid="B1"):
+    return [name, st, city, addr, units, bid, "", 0, "", None]
+
+
+def test_reports_are_parsed_strictly():
+    head = "name,city,address,builder,status,status_date,units,project_url,primary_source_url,primary_source_publisher\n"
+    row = lambda **kw: ",".join({**dict(zip(head.strip().split(","), ["Oak", "Toronto", "1 A St", "Acme", "stalled", "2026-01", "12", reports.SITE + "project/oak/", "https://x.ca/a", "X"])), **kw}.values()) + "\n"
+    got = reports.parse("\ufeff" + head + row() + row(status="thriving") + row(project_url="https://evil.example/") + row(status_date="soon", units="?", primary_source_url="javascript:alert(1)"))
+    assert [(r["n"], r["st"], r["d"], r["u"], r["src"]) for r in got] == [("Oak", "stalled", "2026-01", 12, "https://x.ca/a"), ("Oak", "stalled", "", 0, "")]
+
+
+def test_reports_failure_keeps_the_last_copy(tmp_path, monkeypatch, capsys):
+    out = tmp_path / "r.json"
+    out.write_text(json.dumps({"fetched": "2026-12-01", "projects": [_report()]}))
+    monkeypatch.setattr(reports, "OUT", str(out))
+    def down(*a, **k): raise OSError("down")
+    monkeypatch.setattr(reports.urllib.request, "urlopen", down)
+    assert reports.main() == 0 and "2026-12-01" in out.read_text() and "::warning::" in capsys.readouterr().out
+
+
+def test_report_matching_needs_two_signs():
+    same = lambda p, r, names=None: pages.match_reports([p], [r], names).get(0, [(None, None)])[0][1]
+    assert same(_project("Oak Towers"), _report()) is True
+    assert same(_project("Maple Court"), _report()) is False                                       # new name at the same address
+    assert same(_project("Maple Court", st="Completed"), _report()) is None
+    assert same(_project("Maple Court", units=100), _report(u=101)) is True                         # same address and size
+    assert same(_project("Oak Towers", city="Ottawa"), _report()) is None
+    assert same(_project("Bay St. Condo", addr="1001 Bay Street", st="Completed"), _report(n="1255 Bay St", addr="1255 Bay St")) is None
+    # Another company now has one of the two projects at this site: its report is about the old owner's.
+    two = [_project("Oak Towers", bid="B1"), _project("Oak Towers Toronto", bid="B2")]
+    got = pages.match_reports(two, [_report()], {"B1": "Acme (Oak) Ltd.", "B2": "Fresh Start Homes"})
+    assert got[0][0][1] is True and got[1][0][1] is False
+
+
+def test_project_verdicts():
+    good = {"id": "B1", "k": "b", "n": "Acme Homes", "st": "Licensed", "r": 3.5}
+    detail = {"sb": {"rng": [3, 4], "h": 500, "cc": 0, "mi": 1, "ma": 0}}
+    def judged(b=good, d=detail, x=None, **kw):
+        row = _project("Oak Towers", **kw)
+        row[9] = x or {}
+        return pages.verdict(row, pages.checks(row, b, d, "2026-12-21"))[0]
+    assert judged() == "ok" and judged(st="Completed") == "info" and judged(st="Cancelled") == "bad"
+    assert judged({**good, "st": "Expired"}) == "bad" and judged({**good, "st": "Expired"}, st="Completed") == "info"
+    assert judged({**good, "r": 1.5}) == "warn" and judged(d={**detail, "wn": [[2, "Insolvency proceeding under way"]]}) == "bad"
+    r = lambda kind, same: {"r": [[kind, "2026-01-02", "https://gtapreconwatch.ca/project/oak/", same, "Oak"]]}
+    assert judged(x=r("receivership", 1)) == "bad" and judged(x=r("receivership", 0)) == "warn" and judged(x=r("stalled", 1)) == "warn"
+    old = _project("Oak Towers", st="Pending")
+    old[8], old[9] = "2024-01-28", {}
+    assert pages.verdict(old, pages.checks(old, good, detail, "2026-12-21"))[0] == "warn"
+    old[1] = "In Progress"                                                                          # large buildings take years
+    assert pages.verdict(old, pages.checks(old, good, detail, "2026-12-21"))[0] == "ok"
+
+
+def test_project_page_names_match_the_app():
+    node = shutil.which("node")
+    if not node:
+        pytest.skip("node not installed")
+    src = open(os.path.join(os.path.dirname(pdm.__file__), "docs", "app.js"), encoding="utf-8").read()
+    body = src[src.index("function projectPage("):]
+    body = body[:body.index("\n}\n") + 3]
+    names = ["L’Éclat & Co.", "  The One (Phase 2) ", "東京", "-", "A" * 80, "x" * 49 + " y", "Ångström–Straße ½"]
+    js = f"{body} console.log(JSON.stringify({json.dumps(names)}.map(n => projectPage(n, {{ h: 'abc123' }}))))"
+    assert json.loads(subprocess.check_output([node, "-e", js], text=True)) == [f"project/{pages.slug(n)}-abc123.html" for n in names]
+
+
+def test_places_only_accept_the_right_street_and_town():
+    at = lambda name, category="Street", lat=43.7, lng=-79.4: {"name": name, "category": category, "lat": lat, "lng": lng}
+    def pick(addr, *found, town="Toronto"):
+        text, number, streets = places.queries(addr)[0]
+        return places.pick(found, number, streets, (43.7, -79.4), town)
+    assert pick("10-14 Main St. W.", at("10 Main Street West, City Of Toronto, Ontario")) == [43.7, -79.4, "address"]
+    assert pick("10 Main St. W.", at("Main Street West, City Of Toronto, Ontario")) == [43.7, -79.4, "street"]
+    assert pick("10 Main St. W.", at("10 Main Street East, City Of Toronto, Ontario")) is None
+    assert pick("10 Main St.", at("10 Maine Street, City Of Toronto, Ontario")) is None and pick("10 Main St.", at("Toronto", "City")) is None
+    assert pick("10 Main St.", at("10 Main Street, City Of Hamilton, Ontario", lat=43.4)) is None      # the same address in another town
+    assert pick("Yonge and King", at("King Street & Yonge Street, City Of Toronto, Ontario", "Intersection"))[2] == "corner"
+    assert pick("15 Oak Lane", at("Oak Circle, City Of Toronto, Ontario")) is None                      # another kind of street
+    assert pick("15 Oak", at("15 Oak Circle, City Of Toronto, Ontario"))[2] == "address"
+    assert places.queries("*") == places.queries("") == [] and places.queries("St. Clair Ave. W.")[0][0] == "ST CLAIR AVENUE WEST"
 
 
 def test_toronto_failure_keeps_the_last_copy(tmp_path, monkeypatch, capsys):

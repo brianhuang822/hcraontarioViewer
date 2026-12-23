@@ -23,7 +23,8 @@ The rating is this project's own calculation, NOT an HCRA rating. It is a statis
 warranty record plus a small allowance for years in business (rating_model.py), and peer_ranks turns it into a
 second score against similar builders. Shown next to them, never in them: licence and money problems as a warning
 level (warnings_for), Tarion's Homeowners' Choice Awards as a badge (awards.json, edited by hand) and Toronto
-building orders on condo projects (toronto_orders.py).
+building orders and permits on condo projects (toronto_orders.py), reported trouble at projects (project_reports.py) and
+project locations (project_places.py). project_pages.py turns the result into the plain pages under docs/project and docs/builder.
 """
 
 import argparse
@@ -39,6 +40,7 @@ from datetime import date, datetime, timezone
 
 import builder_pages as bp
 import rating_model as rm
+import project_pages
 import toronto_orders as to
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -103,7 +105,9 @@ BARRED_STATUSES = ("Revoked", "Refused", "Suspended")
 RATING_HISTORY = "rating_history.json"
 YEARLY = "yearly.json"
 OLDER = "older_years.json"             # 2014-2015 figures HCRA no longer shows (tools/recover_older_years.py)
-TORONTO_ORDERS = "toronto_orders.json"  # building orders at new buildings (toronto_orders.py)
+TORONTO_ORDERS = "toronto_orders.json"  # building orders and permits at new buildings (toronto_orders.py)
+REPORTS = "project_reports.json"        # reported trouble at pre-construction projects (project_reports.py)
+PLACES = "project_places.json"          # where active projects are (project_places.py)
 BUILDER_PAGES = "builder_pages.json"   # the page on each builder's site that lists its homes (builder_pages.py)
 RATING_METHOD_SINCE = "2026-12-21"   # ratings saved in the history before this used an older method
 RATING_METHOD = 5                    # raise when the score's meaning changes, so watchlists can say so
@@ -829,7 +833,7 @@ def toronto_site(condo, sites):
 
 def is_active(condo):
     """A condo project HCRA lists as pending or in progress, with a name to look it up by."""
-    return condo["st"].startswith(("Pending", "In Progress")) and condo["n"] not in ("", "*")
+    return project_pages.is_active(condo["st"], condo["n"])
 
 
 def add_sale_links(index, detail_of, pages):
@@ -859,6 +863,21 @@ def add_sale_links(index, detail_of, pages):
         active = sum(is_active(c) for c in d.get("condos", ()))
         if active:
             b["ap"] = active
+
+
+def communities(index, detail_of):
+    """[(name, link, builder id, ids of its related companies)] of the communities in builders' menus, each link once.
+    A group comes before its companies, and a licensed company before an unlicensed one."""
+    family = {}
+    for b in index:
+        family.setdefault(b.get("u") or b["id"], []).append(b["id"])
+    out, seen = [], set()
+    for b in sorted(index, key=lambda b: (b["k"] != "u", b["id"])):
+        for name, link in detail_of(b["id"]).get("pl", ()):
+            if link not in seen:
+                seen.add(link)
+                out.append((name, link, b["id"], sorted({b["id"], b.get("u") or b["id"], *family.get(b.get("u") or b["id"], ())})))
+    return out
 
 
 def status_label(st):
@@ -1218,17 +1237,28 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
     # so a project is kept once, under the most specific builder that lists it.
     # Row: [name, status, city, address, units, builder id, HCRA status date, terminations,
     #       status unchanged since at least (this site's observation, when HCRA gives no date),
-    #       Toronto building orders while it was being built (left out when the city's data doesn't have the building)]
-    projects, seen_proj = [], set()
+    #       everything else as a dict: see project_pages.add_facts]
+    projects, keys, seen_proj = [], [], set()
     for e in sorted(entities, key=lambda e: e["k"] == "u"):
         for c in e["condos"]:
             key = condo_key(c["n"], c["addr"])
             if not c["n"] or key in seen_proj:
                 continue
             seen_proj.add(key)
-            projects.append([c["n"], c["st"], c["loc"], c["addr"], c["u"], e["id"], c["d"], c["term"], c.get("sn", "")]
-                            + ([c["to"]] if "to" in c else []))
-    projects.sort(key=lambda p: p[0].lower())
+            keys.append(key)
+            projects.append([c["n"], c["st"], c["loc"], c["addr"], c["u"], e["id"], c["d"], c["term"], c.get("sn", ""), c.get("to")])
+    detail_of = lambda eid: shards[shard_of(eid)][eid]
+    listed = len(projects)
+    reports = load_json(os.path.join(root, REPORTS), {}) or {}
+    project_pages.add_facts(projects, keys, reports.get("projects") or [], city_orders.get("stages") or {},
+                            load_json(os.path.join(root, PLACES), {}) or {}, communities(index, detail_of), today.isoformat(),
+                            {b["id"]: " ".join(b.get(k) or "" for k in ("n", "op", "un")) for b in index})
+    project_pages.judge(projects, {b["id"]: b for b in index}, detail_of, today.isoformat())
+    page_hash = {condo_key(p[0], p[3]): p[9]["h"] for p in projects if "h" in p[9]}
+    for e in entities:
+        for c in detail_of(e["id"]).get("condos", ()):
+            if condo_key(c["n"], c["addr"]) in page_hash:
+                c["h"] = page_hash[condo_key(c["n"], c["addr"])]      # its page: see projectPage() in app.js
 
     # Summary stats.
     licensed = [b for b in index if b["k"] == "b" and b["st"].startswith("Licensed")]
@@ -1255,6 +1285,7 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
         "method": RATING_METHOD,
         "awardSources": award_sources,
         "torontoOrders": city_orders.get("fetched", ""),
+        "reports": reports.get("fetched", ""),
         "params": {"minHistory": rm.MIN_HISTORY, "halfLife": rm.HALF_LIFE, "minOwnHomes": MIN_OWN_HOMES,
                    "recentYears": RECENT_YEARS, "owedBig": OWED_BIG, "owedBigPerHome": OWED_BIG_PER_HOME,
                    "homesSince": list_year - HOMES_WINDOW_YEARS,
@@ -1265,7 +1296,7 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
     meta["people"] = {"persons": len(builders_of), "shared": sum(1 for v in builders_of.values() if len(v) > 1),
                       "linkOwedMin": LINK_OWED_MIN,
                       "oldestFetch": min((e["pfx"] for e in entities if e.get("pfx")), default="")}
-    meta["projects"] = len(projects)
+    meta["projects"] = listed
     meta["historySince"] = min((h[0][1] for h in history.values() if h), default="")
     meta["ratingHistorySince"] = min((h[0][0] for h in rating_hist.values() if h), default="")
     meta["condoHistorySince"] = min((h[0][1] for h in condo_hist.values() if h), default="")
@@ -1299,8 +1330,13 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
           "historySince": meta["historySince"]}, os.path.join(out_dir, "recent.json"))
     dump(projects, os.path.join(out_dir, "projects.json"))
     dump(insights, os.path.join(out_dir, "insights.json"))
+    dump({"date": list_date}, os.path.join(out_dir, "asof.json"))
     with open(os.path.join(os.path.dirname(out_dir.rstrip("/")), "feed.xml"), "w", encoding="utf-8") as f:
         f.write(atom_feed(recent, changes, meta["generated"], names_by_id, today))
+
+    docs = os.path.dirname(out_dir.rstrip("/"))
+    made = project_pages.write_pages(projects, index, detail_of, docs, list_year - HOMES_WINDOW_YEARS, today.isoformat())
+    log(f"Pages: {made['pages']:,} ({made['changed']:,} changed)")
 
     size = os.path.getsize(os.path.join(out_dir, "index.json")) / 1e6
     size2 = os.path.getsize(os.path.join(out_dir, "index-more.json")) / 1e6
@@ -1312,7 +1348,7 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
     lic_flags = {name: sum(1 for b in licensed if b.get("f", 0) & bit)
                  for name, bit in (("linked", FLAG_LINKED), ("personConvicted", FLAG_PERSON_CONVICTED),
                                    ("phoenix", FLAG_PHOENIX))}
-    log(f"Licensed builders with people flags: {lic_flags}; {len(projects):,} condo projects; "
+    log(f"Licensed builders with people flags: {lic_flags}; {listed:,} condo projects; "
         f"{len(changes):,} serious status changes observed")
     return meta
 
