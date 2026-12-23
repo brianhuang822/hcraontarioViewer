@@ -4,8 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ontario Builder Lookup (unofficial) – warranty &amp; regulatory records</title>
-<meta name="description" content="Unofficial lookup of Ontario new-home builders: licence status, Tarion warranty record, convictions, HCRA notices, links between builders through shared directors, and who built which condo, from public HCRA Ontario Builder Directory data.">
+<meta name="description" content="Unofficial lookup of Ontario new-home builders: licence status, Tarion warranty record, convictions, HCRA notices, links between builders through shared directors, who built which condo, and which pre-construction projects have warnings, from public HCRA Ontario Builder Directory data.">
 <meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://brianhuang822.github.io/hcraontarioViewer/">
+<meta property="og:title" content="Ontario Builder Lookup (unofficial)">
+<meta property="og:description" content="Check a new-home builder or pre-construction project in Ontario: licence, warranty record, warnings and reported trouble.">
 <link rel="stylesheet" href="style.css">
 <link rel="preload" href="data/index.json" as="fetch" crossorigin>
 <link rel="alternate" type="application/atom+xml" title="HCRA actions and licence changes (unofficial)" href="feed.xml">
@@ -20,7 +23,7 @@
     </div>
     <nav class="tabs" aria-label="Views">
       <a href="#/" data-view="search">Search</a>
-      <a href="#/condos" data-view="condos">Condo projects</a>
+      <a href="#/condos" data-view="condos">Projects</a>
       <a href="#/recent" data-view="recent">HCRA actions</a>
       <a href="#/watch" data-view="watch">Watchlist</a>
       <a href="#/compare" data-view="compare">Compare</a>
@@ -149,6 +152,7 @@
 
     <div class="layout" id="layout">
       <div class="results">
+        <div id="projectStrip" class="project-strip" role="region" aria-label="Matching projects" hidden></div>
         <div class="results-head">
           <p class="count" id="count" aria-live="polite">Loading builders…</p>
           <button type="button" class="btn small" id="csvBtn" title="Download the current results as a spreadsheet">Download CSV</button>
@@ -164,13 +168,19 @@
   <!-- CONDOS -->
   <section id="view-condos" class="view panel" hidden aria-labelledby="condoHeading">
     <div class="prose">
-      <h2 id="condoHeading">Who built this condo?</h2>
-      <p class="muted" id="condoIntro">Search HCRA's condo project list by building name, street or city.</p>
+      <h2 id="condoHeading">Check a project</h2>
+      <p class="muted" id="condoIntro">Search projects by name, street, city or builder.</p>
     </div>
     <div class="condo-controls" role="search">
-      <label class="inline-filter">Search <input id="condoQ" type="search" autocomplete="off" placeholder="Building, street, city or builder…"></label>
-      <label class="inline-filter">Status <select id="condoStatus"><option value="">Any status</option></select></label>
+      <label class="inline-filter">Search <input id="condoQ" type="search" autocomplete="off" placeholder="Project, street, city or builder…"></label>
+      <label class="inline-filter">Show <select id="condoStatus"><option value="">All projects</option></select></label>
+      <span class="seg" id="projectViews"><a href="#/condos" data-pv="list">List</a><a href="#/map" data-pv="map">Map</a></span>
       <span class="muted" id="condoCount" aria-live="polite"></span>
+    </div>
+    <div id="mapBox" hidden>
+      <div id="map" role="region" aria-label="Map of projects. The table below lists the same projects."></div>
+      <p class="map-key"><span><i class="k0"></i>No warning found</span><span><i class="k1"></i>Check first</span><span><i class="k2"></i>Stop and check</span></p>
+      <p class="muted" id="mapNote" aria-live="polite"></p>
     </div>
     <div class="table-wrap">
       <table class="tbl" id="condoTbl">
@@ -407,6 +417,17 @@
       <li>If the weekly refresh from HCRA stops, a notice at the top of the page says how old the data is. A refresh whose numbers drop sharply (a sign of a failed download) is not published.</li>
     </ul>
 
+    <h3>7. Project checks</h3>
+    <p>Each active, cancelled or recently finished condo project has its own page. It puts these records together:</p>
+    <ul>
+      <li><strong>HCRA's condo list:</strong> the builder, its licence and warnings, and the project's status. HCRA gives no date for pending or in-progress projects, and some stay listed as in progress after they're finished.</li>
+      <li><strong>Reported trouble:</strong> <a href="https://gtapreconwatch.ca/" target="_blank" rel="noopener">GTA Pre-Con Watch</a> lists Toronto-area projects reported cancelled, turned into rentals, insolvent, on hold or late, with a source for each (<a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noopener">CC BY-NC 4.0</a>). A report counts for a project only when at least two things match, such as the name and the street. When only the site matches, the page says the report may be about an earlier plan or owner.</li>
+      <li><strong>Toronto building permits:</strong> matched by street address, so a permit filed under another address is missed. Other cities' permits aren't covered.</li>
+      <li><strong>Communities on builders' websites:</strong> the only source here for new houses, because Ontario has no public list of them. They come from the menus of licensed builders' sites, and some are sold out.</li>
+    </ul>
+    <p><strong>Stop and check</strong> means a serious problem is on record: the builder isn't licensed now or has a serious warning, or the project is reported insolvent, cancelled or turned into rentals. <strong>Check first</strong> means a smaller one, such as a score below 2 or a project pending for over two years. <strong>No warning found</strong> isn't proof that a project is fine.</p>
+    <p>The map shows pending, in-progress and reported projects whose address could be found. The locations come from Natural Resources Canada and can be off, mostly on new streets. The map pictures come from <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>, so opening the map sends your IP address and the area you're viewing to its servers. Nothing else on this site does that.</p>
+
     <h3>History</h3>
     <p>Each weekly refresh keeps a copy of every builder's rating, warranty figures and warnings whenever they change, and of every condo project's status. Profiles show a <strong>Record over time</strong> table once there's more than one copy. The earliest copy is from a January 2024 download of HCRA's directory. Ratings marked * in that table used the method this site had before December 2026 and can't be compared with later ones. The <strong>Year by year</strong> charts come from HCRA's own figures for each calendar year. HCRA gives no date for pending or in-progress condo projects, so those show how long this site has seen the same status.</p>
 
@@ -414,7 +435,7 @@
     <p>The watchlist lives only in your browser (local storage), and nothing about you is sent anywhere. The <a href="feed.xml">Atom/RSS feed</a> lists HCRA's recent actions and licence changes of the kind shown under HCRA actions.</p>
 
     <h3>Source and terms</h3>
-    <p>All data comes from the <a href="https://obd.hcraontario.ca/" rel="noopener" target="_blank">HCRA Ontario Builder Directory</a>, apart from the award lists and the City of Toronto's building orders, and is shown for personal, non-commercial use. This site isn't affiliated with or endorsed by HCRA or Tarion. Names, statuses and figures are shown as HCRA publishes them. Only the ratings and warning levels are worked out here. Award names come from the announcements linked on each profile. Spotted an error? Check the official profile. HCRA's data wins.</p>
+    <p>All data comes from the <a href="https://obd.hcraontario.ca/" rel="noopener" target="_blank">HCRA Ontario Builder Directory</a>, apart from the award lists, the City of Toronto's building orders and permits, reported project troubles (GTA Pre-Con Watch, CC BY-NC 4.0), communities on builders' websites and map locations. It is shown for personal, non-commercial use. Contains information licensed under the <a href="https://open.canada.ca/en/open-government-licence-canada" target="_blank" rel="noopener">Open Government Licence – Canada</a> and the <a href="https://open.toronto.ca/open-data-licence/" target="_blank" rel="noopener">Open Government Licence – Toronto</a>. This site isn't affiliated with or endorsed by HCRA or Tarion. Names, statuses and figures are shown as HCRA publishes them. Only the ratings and warning levels are worked out here. Award names come from the announcements linked on each profile. Spotted an error? Check the official profile. HCRA's data wins.</p>
     <p class="muted" id="genInfo"></p>
   </section>
 </main>

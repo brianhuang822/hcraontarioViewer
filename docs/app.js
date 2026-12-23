@@ -400,6 +400,7 @@ function applyFilters() {
   state.shown = 0;
   state.partial = needsMore(f);
   renderList(true);
+  projectStrip(f.q);
 }
 const byName = (a, b) => a.n.localeCompare(b.n, 'en-CA', { sensitivity: 'base' });
 function sortList(arr, sort) {
@@ -449,7 +450,7 @@ function renderList(reset) {
   if (!total) {
     list.innerHTML = state.partial ? '<p class="skeleton">Loading the rest of the builder list…</p>'
       : `<p class="skeleton">No builders match. Try a different spelling, set Status to "All", or clear the filters.
-      Looking for a condo building? Try <a href="#/condos">Condo projects</a>.</p>`;
+      Looking for a building or new development? Try <a href="#/condos">Projects</a>.</p>`;
     $('#count').textContent = state.partial ? 'Loading…' : '0 builders';
     $('#more').hidden = true;
     return;
@@ -606,7 +607,7 @@ function saleSection(b, d) {
   // c.sn is how long the status is known not to have changed: the most recently added first.
   const shown = [...sites.values()].sort((x, y) => (y.sn || '9').localeCompare(x.sn || '9') || x.n.localeCompare(y.n));
   if (!links.length) links.push(`<a class="btn" href="https://www.google.com/search?q=${encodeURIComponent(`"${name}" new homes ${b.c || ''} Ontario`)}" target="_blank" rel="noopener noreferrer nofollow">Search for its new homes ↗</a>`);
-  const item = c => `<li><b>${esc(c.n)}</b> ${projectSearch(c.n, c.addr, c.loc, b)}<div class="muted">${[esc([c.addr, c.loc].filter(x => x && x !== '*').join(', ')), c.k > 1 && `${c.k} entries`, c.u && `${fmtN(c.u)} units`, esc(c.st), c.sn && `unchanged since at least ${esc(fmtDate(c.sn))}`].filter(Boolean).join(' · ')}</div></li>`;
+  const item = c => `<li>${projectName(c.n, c)} ${projectSearch(c.n, c.addr, c.loc, b)}<div class="muted">${[esc([c.addr, c.loc].filter(x => x && x !== '*').join(', ')), c.k > 1 && `${c.k} entries`, c.u && `${fmtN(c.u)} units`, esc(c.st), c.sn && `unchanged since at least ${esc(fmtDate(c.sn))}`].filter(Boolean).join(' · ')}</div></li>`;
   const first = shown.slice(0, 5), rest = shown.slice(5), group = b.k !== 'u' && b.u ? state.byId.get(b.u) : null;
   return `<section class="d-sec" aria-labelledby="hSale"><h3 id="hSale">New homes and active projects</h3>
     <div class="d-actions" style="margin-top:0">${links.join('')}</div>
@@ -840,7 +841,7 @@ function detailBody(b, d) {
       <thead><tr><th scope="col">Project</th><th scope="col">Status</th><th scope="col" class="num">Units</th><th scope="col" class="num">Terminated</th></tr></thead><tbody>` +
       d.condos.map(c => {
         const cancelled = /cancel/i.test(c.st);
-        return `<tr${cancelled ? ' class="hl"' : ''}><td><b>${esc(c.n)}</b><div class="muted">${esc([c.addr, c.loc].filter(Boolean).join(', '))}</div>
+        return `<tr${cancelled ? ' class="hl"' : ''}><td>${projectName(c.n, c)}<div class="muted">${esc([c.addr, c.loc].filter(Boolean).join(', '))}</div>
           ${c.why ? `<div class="muted">Reason: ${esc(c.why)}</div>` : ''}${cityOrders(c.to)}</td>
           <td>${esc(c.st || '–')}${c.d ? `<div class="muted">${esc(fmtDate(c.d))}</div>` : c.sn ? `<div class="muted">unchanged since at least ${esc(fmtDate(c.sn))}</div>` : ''}</td>
           <td class="num">${c.u ? fmtN(c.u) : ''}</td><td class="num">${c.term ? fmtN(c.term) : ''}</td></tr>`;
@@ -1070,68 +1071,170 @@ function cityOrders(list) {
     <ul>${list.map(([on, kind, done]) => `<li>${esc(fmtDate(on))}: ${esc(kind)}${done ? `, closed ${esc(fmtDate(done))}` : ', still open'}</li>`).join('')}</ul></details>`;
 }
 const CITY_ORDERS_NOTE = `<p class="fetch-note">Toronto building orders are written by city inspectors while a building permit is open. They're matched by street address, and an order doesn't say who was at fault. Not part of the score. <a href="#/about">More about them</a>. Contains information licensed under the <a href="https://open.toronto.ca/open-data-licence/" target="_blank" rel="noopener">Open Government Licence – Toronto</a>.</p>`;
+// A project's own page. slug() in project_pages.py must give the same name.
+function projectPage(name, x) {
+  if (!x || !x.h) return '';
+  const s = (name || '').normalize('NFKD').replace(/[^\x00-\x7f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 50).replace(/^-+|-+$/g, '');
+  return `project/${s || 'project'}-${x.h}.html`;
+}
+const projectName = (name, x) => { const url = projectPage(name, x); return url ? `<a class="proj" href="${esc(url)}">${esc(name)}</a>` : `<b>${esc(name)}</b>`; };
+// How trouble is worded here and on the project pages: STATUSES in project_reports.py.
+const REPORTED = { cancelled: 'Reported cancelled', converted_to_rental: 'Reported turned into rentals', receivership: 'Reported in receivership', ccaa: 'Reported in court protection (CCAA)', stalled: 'Reported on hold', delayed_occupancy: 'Reported late' };
+const STAGE = { planning: 'planning application only', applied: 'building permit applied for', partial: 'partial permit issued', issued: 'building permit issued', closed: 'building permit closed' };
+const reportOf = p => (p[9].r || []).find(r => r[3]);
+const isGone = p => ['cancelled', 'converted_to_rental'].includes((reportOf(p) || [])[0]);
+const NOT_LISTED = "Not in HCRA's list", ON_SITE = "On a builder's website";
+const licensedNow = b => !!b && (b.k === 'u' || /^Licensed/.test(b.st));
+const PROJECT_FILTERS = {
+  __live: ['Pending or in progress, builder licensed', p => isActiveCondo(p[1], p[0]) && licensedNow(state.byId.get(p[5])) && !isGone(p)],
+  __clear: ['…and nothing to check first', p => isActiveCondo(p[1], p[0]) && licensedNow(state.byId.get(p[5])) && !p[9].v],
+  __site: ["Communities on builders' websites", p => !!p[9].u],
+  __permit: ['Active, Toronto building permit issued', p => isActiveCondo(p[1], p[0]) && (p[9].s || [])[0] === 'issued'],
+  __trouble: ['Trouble reported in the news or courts', p => !!reportOf(p)],
+  __nolicence: ["Pending or in progress, builder not licensed now", p => isActiveCondo(p[1], p[0]) && !licensedNow(state.byId.get(p[5]))],
+  __still: ['Pending or in progress, no change in 2+ years', p => condoUnchanged(p)],
+  __orders: ['With a Toronto building order', p => hasOrders(p)],
+};
 const CONDO_PAGE = 100;
-let condoShown = 0, condoRows = [];
+let condoShown = 0, condoRows = [], projectsLoading = null;
+// Every project: HCRA's condo list, reported ones it doesn't have, and communities named on builders' websites.
+function loadProjects() {
+  return projectsLoading ||= Promise.all([fetch('data/projects.json').then(r => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json(); }), state.moreReady]).then(([rows]) => {
+    for (const p of rows) {
+      const b = state.byId.get(p[5]);
+      p._s = ' ' + normText([p[0], p[2], p[3], p[9].by, b && b.n, b && b.op, b && b.un].filter(Boolean).join(' | ')) + ' ';
+      p._n = ' ' + normText(p[0]) + ' ';
+    }
+    state.projects = rows;
+  }).catch(e => { projectsLoading = null; throw e; });
+}
+const hasWords = (text, toks) => toks.every(t => text.includes(' ' + t) || (t.length > 3 && text.includes(t)));
 async function showCondos() {
   if (!state.projects) {
-    $('#condoTbl tbody').innerHTML = '<tr><td colspan="4" class="skeleton">Loading condo projects…</td></tr>';
+    $('#condoTbl tbody').innerHTML = '<tr><td colspan="4" class="skeleton">Loading projects…</td></tr>';
     try {
-      const r = await fetch('data/projects.json');
-      if (!r.ok) throw new Error(`HTTP ${r.status}`);
-      state.projects = await r.json();
+      await loadProjects();
     } catch (e) {
-      $('#condoTbl tbody').innerHTML = `<tr><td colspan="4" class="error">Couldn't load condo projects (${esc(e.message)}).</td></tr>`;
+      $('#condoTbl tbody').innerHTML = `<tr><td colspan="4" class="error">Couldn't load projects (${esc(e.message)}).</td></tr>`;
       return;
     }
-    for (const p of state.projects) {
-      const b = state.byId.get(p[5]);
-      p._s = ' ' + normText([p[0], p[2], p[3], b && b.n, b && b.op, b && b.un].filter(Boolean).join(' | ')) + ' ';
-    }
-    const counts = new Map();
-    for (const p of state.projects) counts.set(p[1] || 'Unknown', (counts.get(p[1] || 'Unknown') || 0) + 1);
-    const still = state.projects.filter(condoUnchanged).length;
-    $('#condoStatus').innerHTML = '<option value="">Any status</option>' +
-      [...counts].sort((a, b) => b[1] - a[1]).map(([st, n]) => `<option value="${esc(st)}">${esc(st)} (${fmtN(n)})</option>`).join('') +
-      (still ? `<option value="__still">Pending or in progress, no change in ${CONDO_STILL_YEARS}+ years (${fmtN(still)})</option>` : '') +
-      `<option value="__active">Pending or in progress (${fmtN(state.projects.filter(p => isActiveCondo(p[1], p[0])).length)})</option>` +
-      `<option value="__orders">With a Toronto building order (${fmtN(state.projects.filter(hasOrders).length)})</option>`;
-    $('#condoNote').innerHTML = CITY_ORDERS_NOTE;
-    $('#condoIntro').textContent = `${fmtN(state.projects.length)} condo projects HCRA lists against a builder or related-company group. Search a building name, street or city to see who built it.`;
   }
+  if (!$('#condoNote').innerHTML) {
+    const counts = new Map(), n = f => fmtN(state.projects.filter(f).length);
+    for (const p of state.projects) if (p[1]) counts.set(p[1], (counts.get(p[1]) || 0) + 1);
+    $('#condoStatus').innerHTML = '<option value="">All projects</option>' +
+      `<optgroup label="Looking to buy">${['__live', '__clear', '__site', '__permit'].map(k => `<option value="${k}">${esc(PROJECT_FILTERS[k][0])} (${n(PROJECT_FILTERS[k][1])})</option>`).join('')}</optgroup>` +
+      `<optgroup label="Something to check">${['__trouble', '__nolicence', '__still', '__orders'].map(k => `<option value="${k}">${esc(PROJECT_FILTERS[k][0])} (${n(PROJECT_FILTERS[k][1])})</option>`).join('')}</optgroup>` +
+      `<optgroup label="Status">${[...counts].sort((a, b) => b[1] - a[1]).map(([st, k]) => `<option value="${esc(st)}">${esc(st)} (${fmtN(k)})</option>`).join('')}</optgroup>`;
+    $('#condoNote').innerHTML = CITY_ORDERS_NOTE + `<p class="fetch-note">Reported trouble comes from <a href="https://gtapreconwatch.ca/" target="_blank" rel="noopener">GTA Pre-Con Watch</a> (<a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noopener">CC BY-NC 4.0</a>), which covers the Toronto area and links to its sources. Communities come from the menus of builders' own websites and can be sold out. Ontario has no public list of new houses for sale.</p>`;
+    $('#condoIntro').textContent = `${fmtN(state.meta.projects)} condo projects from HCRA's list, plus communities on builders' websites and projects with reported trouble. Search a name, street, city or builder.`;
+  }
+  const m = location.hash.match(/^#\/condos\/(.+)$/);
+  if (m) $('#condoQ').value = decodeURIComponent(m[1]);
   renderCondos(true);
 }
 // HCRA gives no date for pending / in-progress projects; p[8] is when this site first saw the current status.
 const CONDO_STILL_YEARS = 2;
-const hasOrders = p => !!(p[9] && p[9].length);
+const hasOrders = p => !!(p[9].o && p[9].o.length);
 function condoUnchanged(p) {
   if (!p[8] || !/^(Pending|In Progress)/.test(p[1] || '')) return false;
   const [y, m, d] = state.meta.listDate.split('-');
   return p[8] <= `${+y - CONDO_STILL_YEARS}-${m}-${d}`;
 }
+function projectWarn(p) {
+  const v = p[9].v;
+  return v ? `<span class="warn-pill w${v}"><i aria-hidden="true">${v === 2 ? '✕' : '!'}</i> ${v === 2 ? 'Stop and check' : 'Check first'}</span>` : '';
+}
+function projectRow(p) {
+  const [name, st, city, addr, units, bid, d, term, since, x] = p;
+  const b = state.byId.get(bid), report = reportOf(p), url = safeUrl(x.u);
+  const facts = [report && `<a href="${esc(safeUrl(report[2]))}" target="_blank" rel="noopener">${esc(REPORTED[report[0]] || 'Reported')}${report[1] ? `, ${esc(fmtDate(report[1]))}` : ''} ↗</a>`,
+    x.s && `Toronto: ${STAGE[x.s[0]]} ${esc(fmtDate(x.s[1]))}`].filter(Boolean);
+  const links = [url && `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer nofollow">Builder's page ↗</a>`, isActiveCondo(st, name) && projectSearch(name, addr, city, b)].filter(Boolean);
+  return `<tr${/cancel/i.test(st) || isGone(p) ? ' class="hl"' : ''}><td>${projectName(name, x)} ${projectWarn(p)}<div class="muted">${[esc([addr, city].filter(v => v && v !== '*').join(', ')), ...links].filter(Boolean).join(' · ')}</div>${facts.length ? `<div>${facts.join(' · ')}</div>` : ''}${cityOrders(x.o)}</td>
+    <td>${esc(st || (url ? ON_SITE : '–'))}${d ? `<div class="muted">${esc(fmtDate(d))}</div>` : since ? `<div class="muted">unchanged since at least ${esc(fmtDate(since))}</div>` : ''}</td>
+    <td class="num">${units ? fmtN(units) : ''}${term ? `<div class="muted">${fmtN(term)} terminated</div>` : ''}</td>
+    <td>${b ? `<button type="button" class="linkish" data-open="${esc(bid)}">${esc(b.n)}</button><div class="meta">${badge(b.st)}<span>${b.r != null ? b.r.toFixed(1) + '/5' : b.few ? 'Too little history' : 'Not rated'}</span>${warnPill(b.w)}</div>` : x.by ? `<span class="muted">Reported as</span> ${esc(x.by)}` : esc(bid)}</td></tr>`;
+}
 function renderCondos(reset) {
   if (!state.projects) return;
   if (reset) {
-    const toks = queryTokens($('#condoQ').value);
-    const st = $('#condoStatus').value;
-    condoRows = state.projects.filter(p => (!st || (st === '__orders' ? hasOrders(p) : st === '__active' ? isActiveCondo(p[1], p[0]) : st === '__still' ? condoUnchanged(p) : (p[1] || 'Unknown') === st)) &&
-      toks.every(t => p._s.includes(' ' + t) || (t.length > 3 && p._s.includes(t))));
+    const toks = queryTokens($('#condoQ').value), st = $('#condoStatus').value, test = PROJECT_FILTERS[st];
+    condoRows = state.projects.filter(p => (!st || (test ? test[1](p) : p[1] === st)) && hasWords(p._s, toks));
     condoShown = 0;
     $('#condoTbl tbody').innerHTML = '';
+    if (projectView() === 'map') drawMap();
   }
   const slice = condoRows.slice(condoShown, condoShown + CONDO_PAGE);
-  $('#condoTbl tbody').insertAdjacentHTML('beforeend', slice.map(p => {
-    const [name, st, city, addr, units, bid, d, term, since, orders] = p;
-    const b = state.byId.get(bid);
-    const cancelled = /cancel/i.test(st);
-    return `<tr${cancelled ? ' class="hl"' : ''}><td><b>${esc(name)}</b><div class="muted">${esc([addr, city].filter(Boolean).join(', '))}${isActiveCondo(st, name) ? ` · ${projectSearch(name, addr, city, b)}` : ''}</div>${cityOrders(orders)}</td>
-      <td>${esc(st || '–')}${d ? `<div class="muted">${esc(fmtDate(d))}</div>` : since ? `<div class="muted">unchanged since at least ${esc(fmtDate(since))}</div>` : ''}</td>
-      <td class="num">${units ? fmtN(units) : ''}${term ? `<div class="muted">${fmtN(term)} terminated</div>` : ''}</td>
-      <td>${b ? `<button type="button" class="linkish" data-open="${esc(bid)}">${esc(b.n)}</button><div class="meta">${badge(b.st)}<span>${b.r != null ? b.r.toFixed(1) + '/5' : b.few ? 'Too little history' : 'Not rated'}</span>${warnPill(b.w)}</div>` : esc(bid)}</td></tr>`;
-  }).join(''));
+  $('#condoTbl tbody').insertAdjacentHTML('beforeend', slice.map(projectRow).join(''));
   condoShown += slice.length;
-  if (!condoRows.length) $('#condoTbl tbody').innerHTML = '<tr><td colspan="4" class="skeleton">No matching condo projects.</td></tr>';
+  if (!condoRows.length) $('#condoTbl tbody').innerHTML = '<tr><td colspan="4" class="skeleton">No matching projects. Presale names often differ from the name at HCRA, so try the street or the builder.</td></tr>';
   $('#condoCount').textContent = `${fmtN(condoRows.length)} project${condoRows.length === 1 ? '' : 's'}` + (condoShown < condoRows.length ? ` · showing ${fmtN(condoShown)}` : '');
   $('#condoMore').hidden = condoShown >= condoRows.length;
+}
+
+// ---------- project map ----------
+// The library and the map pictures load only when the map is opened.
+const MAP_TILES = 'https://tile.openstreetmap.org/{z}/{x}/{y}.png';
+const MAP_CREDIT = '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors';
+const PIN = [['--series-1', 6, 'No warning found'], ['--warning', 7, 'Check first'], ['--critical', 8, 'Stop and check']];
+const projectView = () => (/^#\/map\b/.test(location.hash) ? 'map' : 'list');
+let map = null, mapPins = null, mapLoading = null, mapFor = '';
+function loadLeaflet() {
+  return mapLoading ||= new Promise((done, fail) => {
+    document.head.insertAdjacentHTML('beforeend', '<link rel="stylesheet" href="vendor/leaflet.css">');
+    const el = document.createElement('script');
+    el.src = 'vendor/leaflet.js'; el.onload = done; el.onerror = () => { mapLoading = null; fail(new Error('the map failed to load')); };
+    document.head.append(el);
+  });
+}
+function mapPopup(p) {
+  const [name, st, city, addr, units, bid, , , , x] = p, b = state.byId.get(bid), report = reportOf(p);
+  return `<div class="map-pop">${projectName(name, x)} ${projectWarn(p)}<div>${esc([addr, city].filter(Boolean).join(', '))}${x.at[2] === 'street' ? ' (street only, so the dot is approximate)' : ''}</div>
+    <div>${esc([st, units && `${fmtN(units)} units`].filter(Boolean).join(' · '))}</div>${report ? `<div>${esc(REPORTED[report[0]])}</div>` : ''}
+    <div>${b ? `By <a href="#/b/${encodeURIComponent(bid)}">${esc(b.op || b.n)}</a>${b.r != null ? `, ${b.r.toFixed(1)}/5` : ''}` : x.by ? `Reported as ${esc(x.by)}` : ''}</div></div>`;
+}
+async function drawMap() {
+  const rows = condoRows.filter(p => p[9].at);
+  $('#mapNote').textContent = rows.length ? `${fmtN(rows.length)} of ${fmtN(condoRows.length)} matching projects are on the map: only pending, in-progress and reported projects with an address the map service knows. The table below has them all.`
+    : 'None of the matching projects are on the map. Only pending, in-progress and reported projects with a known address are.';
+  try { await loadLeaflet(); } catch (e) { $('#mapNote').textContent = `Couldn't show the map: ${e.message}. The table below still works.`; return; }
+  if (projectView() !== 'map') return;
+  if (!map) {
+    map = L.map('map', { preferCanvas: true, minZoom: 5, maxBounds: [[40, -97], [58, -72]] });
+    L.tileLayer(MAP_TILES, { maxZoom: 19, attribution: MAP_CREDIT }).addTo(map);
+    mapPins = L.layerGroup().addTo(map);
+    map.setView([43.75, -79.4], 9);
+  }
+  map.invalidateSize();
+  mapPins.clearLayers();
+  const css = getComputedStyle(document.documentElement);
+  for (const p of [...rows].sort((a, b) => (a[9].v || 0) - (b[9].v || 0))) {
+    const [color, radius] = PIN[p[9].v || 0];
+    L.circleMarker(p[9].at.slice(0, 2), { radius, color: '#fff', weight: 1.5, fillColor: css.getPropertyValue(color).trim(), fillOpacity: p[9].at[2] === 'street' ? .65 : .95 })
+      .bindPopup(() => mapPopup(p), { maxWidth: 280 }).addTo(mapPins);
+  }
+  const asked = $('#condoQ').value.trim() + $('#condoStatus').value;     // move only when the search changed
+  if (rows.length && asked && asked !== mapFor) map.fitBounds(L.latLngBounds(rows.map(p => p[9].at.slice(0, 2))).pad(.15), { maxZoom: 14 });
+  mapFor = asked;
+}
+
+// Projects whose name or address matches the builder search, shown above its results.
+let stripFor = '';
+function projectStrip(q) {
+  const el = $('#projectStrip'), toks = queryTokens(q), key = toks.join(' ');
+  stripFor = key;
+  if (key.replace(/ /g, '').length < 3) { el.hidden = true; return; }
+  loadProjects().then(() => {
+    if (stripFor !== key) return;
+    const found = state.projects.filter(p => hasWords(p._s, toks)), rank = p => (hasWords(p._n, toks) ? 0 : 2) + (isActiveCondo(p[1], p[0]) || p[9].u || reportOf(p) ? 0 : 1);
+    const named = found.filter(p => rank(p) < 2).sort((a, b) => rank(a) - rank(b)), top = named.slice(0, 4);
+    el.hidden = !found.length;
+    if (!found.length) return;
+    const item = p => { const b = state.byId.get(p[5]), url = projectPage(p[0], p[9]) || safeUrl(p[9].u);
+      return `<li>${url ? `<a class="proj" href="${esc(url)}"${projectPage(p[0], p[9]) ? '' : ' target="_blank" rel="noopener noreferrer nofollow"'}>${esc(p[0])}</a>` : `<b>${esc(p[0])}</b>`} ${projectWarn(p)} <span class="muted">${esc([p[2], p[1] || (p[9].u ? ON_SITE.toLowerCase() : ''), b ? b.op || b.n : p[9].by].filter(Boolean).join(' · '))}</span></li>`; };
+    el.innerHTML = `${top.length ? `<b>Projects with this name</b><ul>${top.map(item).join('')}</ul>` : ''}<a href="#/condos/${encodeURIComponent(q.trim())}">${found.length === 1 ? 'See the matching project' : `See all ${fmtN(found.length)} matching projects`}</a>`;
+  }).catch(() => { el.hidden = true; });
 }
 
 // ---------- insights ----------
@@ -1407,6 +1510,7 @@ function renderDeposit() {
 const VIEWS = ['search', 'condos', 'recent', 'watch', 'compare', 'insights', 'deposits', 'about'];
 function currentView() {
   const h = location.hash || '#/';
+  if (/^#\/map\b/.test(h)) return 'condos';
   const m = h.match(/^#\/(condos|recent|watch|compare|insights|deposits|about)\b/);
   return m ? m[1] : 'search';
 }
@@ -1421,6 +1525,11 @@ function route() {
       if (tabs.scrollWidth > tabs.clientWidth) tabs.scrollLeft = Math.max(0, a.offsetLeft - tabs.offsetLeft - 16);
     } else a.removeAttribute('aria-current');
   }
+  if (view === 'condos') {
+    const onMap = projectView() === 'map';
+    $('#mapBox').hidden = !onMap;
+    for (const a of $$('#projectViews a')) a.setAttribute('aria-current', a.dataset.pv === (onMap ? 'map' : 'list'));
+  }
   // These views name builders of any status, so they wait for the full list.
   const whenComplete = (placeholder, fn) => {
     if (state.moreLoaded) return fn();
@@ -1428,7 +1537,7 @@ function route() {
     state.moreReady.then(() => { if (currentView() === view) fn(); });
   };
   if (view === 'recent') whenComplete(() => { if (!state.recent) $('#recentTbl tbody').innerHTML = '<tr><td colspan="5" class="skeleton">Loading…</td></tr>'; }, showRecent);
-  if (view === 'condos') whenComplete(() => { if (!state.projects) $('#condoTbl tbody').innerHTML = '<tr><td colspan="4" class="skeleton">Loading condo projects…</td></tr>'; }, showCondos);
+  if (view === 'condos') whenComplete(() => { if (!state.projects) $('#condoTbl tbody').innerHTML = '<tr><td colspan="4" class="skeleton">Loading projects…</td></tr>'; }, showCondos);
   if (view === 'watch') whenComplete(() => { $('#watchBody').innerHTML = '<p class="skeleton">Loading…</p>'; }, renderWatch);
   if (view === 'insights') showInsights();
   if (view === 'deposits') {
