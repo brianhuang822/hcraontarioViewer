@@ -8,6 +8,7 @@ which search engines ignore, so these pages hold the same facts as ordinary HTML
                                     a Toronto building order. Older finished ones are only in the app's search.
   docs/builder/<id>.html            licensed builders and groups with a score, a warning or an active project, except those
                                     whose name is only a person's own name
+  docs/project/, docs/builder/      an index of each, by city, so that crawlers can follow links to every page
   docs/sitemap.xml                  all of them
 
 Pages change only when their facts do, so nothing here depends on today's date except whether a status is old.
@@ -424,6 +425,16 @@ def builder_html(b, d, rows):
 {part("Condo projects pending or in progress", now[:40])}{part("Finished condo projects", then[:20])}""" + FOOT.format(more="")
 
 
+def index_html(folder, title, about, intro, rows):
+    """A list of links by city. rows: [(city, file name, text, note)]."""
+    cities = {}
+    for city, name, text, note in rows:
+        cities.setdefault(city or "City not given", []).append((text.lower(), name, text, note))
+    parts = "".join(f"<h2>{e(c)}</h2>\n<ul class=\"also\">" + "".join(f'<li><a href="{e(name)}">{e(text)}</a>{f" <span class={chr(34)}muted{chr(34)}>{e(note)}</span>" if note else ""}</li>' for _, name, text, note in sorted(cities[c]))
+                    + "</ul>\n" for c in sorted(cities, key=lambda c: (c == "City not given", c.lower())))
+    return head(title, about, folder + "/") + f"<h1>{e(title)}</h1>\n<p class=\"muted\">{intro}</p>\n{parts}" + FOOT.format(more=WATCH_NOTE if folder == "project" else "")
+
+
 def write_pages(projects, index, detail_of, docs, since, today=None):
     """Write every page that changed, delete pages no longer needed, and write the sitemap. Returns counts for the log."""
     today = today or date.today().isoformat()
@@ -448,6 +459,14 @@ def write_pages(projects, index, detail_of, docs, since, today=None):
     for b in with_page:
         own = of_group.get(b["id"], []) if b["k"] == "u" else of_builder.get(b["id"], [])
         pages[page_for[b["id"]]] = builder_html({**b, "_since": since}, detail_of(b["id"]), own)
+    pages["project/index.html"] = index_html(
+        "project", "Ontario condo projects by city", "Condo projects in Ontario by city: active, cancelled and recently finished ones, each with its builder's record and warnings.",
+        'Active, cancelled and recently finished projects. <a href="../#/condos">Search them, or see them on a map</a>.',
+        [(p[2], page_of(p)[8:], p[0], p[1]) for p in rows])
+    pages["builder/index.html"] = index_html(
+        "builder", "Ontario home builders by city", "Licensed home builders in Ontario by city, each with its licence, warranty record and score.",
+        'Licensed builders and groups with a score, a warning or an active condo project. <a href="../">Search all of them</a>.',
+        [(b.get("c"), page_for[b["id"]][8:], b.get("op") or b["n"], f"{b['r']:.1f}/5" if "r" in b else "") for b in with_page])
     changed = 0
     for folder in ("project", "builder"):
         os.makedirs(os.path.join(docs, folder), exist_ok=True)
@@ -467,5 +486,5 @@ def write_pages(projects, index, detail_of, docs, since, today=None):
         changed += 1
     with open(os.path.join(docs, "sitemap.xml"), "w", encoding="utf-8") as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-                + "".join(f"<url><loc>{e(SITE + p)}</loc></url>\n" for p in [""] + sorted(pages)) + "</urlset>\n")
+                + "".join(f"<url><loc>{e(SITE + p)}</loc></url>\n" for p in [""] + sorted(p.removesuffix("index.html") for p in pages)) + "</urlset>\n")
     return {"pages": len(pages), "changed": changed}

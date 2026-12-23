@@ -362,7 +362,9 @@ def test_build_end_to_end(tmp_path):
     assert [c.get("h") for c in b5["condos"] if c["n"] == "Bust Towers"] == [row["Bust Towers"][9]["h"]]
     made = {p.relative_to(tmp_path).as_posix(): p.read_text() for d in ("project", "builder") for p in (tmp_path / d).glob("*.html")}
     sitemap = (tmp_path / "sitemap.xml").read_text()
-    assert set(re.findall(r"(?:project|builder)/[^<]+", sitemap)) == set(made)
+    index_pages = {f"{d}/index.html" for d in ("project", "builder")}
+    assert set(re.findall(r"(?:project|builder)/[^<]+", sitemap)) == set(made) - index_pages and "/project/</loc>" in sitemap
+    assert {f"{f.split('/')[0]}/{x}" for f in index_pages for x in re.findall(r'<li><a href="([^"]+)"', made[f])} == set(made) - index_pages     # every page is linked
     assert "Reported in receivership" in made[pages.page_of(row["King Place"])] and "&lt;b&gt;Lost" in made[pages.page_of(lost)] and "<b>Lost" not in made[pages.page_of(lost)]
     everything = "".join(made.values())
     assert "Pat Doe" not in everything and "555-0100" not in everything and "2026-12-21" not in everything      # no people, phones or build dates
