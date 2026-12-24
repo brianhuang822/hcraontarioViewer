@@ -1086,6 +1086,7 @@ const isGone = p => ['cancelled', 'converted_to_rental'].includes((reportOf(p) |
 const NOT_LISTED = "Not in HCRA's list", ON_SITE = "On a builder's website";
 const licensedNow = b => !!b && (b.k === 'u' || /^Licensed/.test(b.st));
 const PROJECT_FILTERS = {
+  __open: ["Active projects and builders' communities, builder licensed", p => (isActiveCondo(p[1], p[0]) || (!p[1] && !!p[9].u)) && licensedNow(state.byId.get(p[5])) && !isGone(p)],
   __live: ['Pending or in progress, builder licensed', p => isActiveCondo(p[1], p[0]) && licensedNow(state.byId.get(p[5])) && !isGone(p)],
   __clear: ['…and nothing to check first', p => isActiveCondo(p[1], p[0]) && licensedNow(state.byId.get(p[5])) && !p[9].v],
   __site: ["Communities on builders' websites", p => !!p[9].u],
@@ -1095,6 +1096,14 @@ const PROJECT_FILTERS = {
   __still: ['Pending or in progress, no change in 2+ years', p => condoUnchanged(p)],
   __orders: ['With a Toronto building order', p => hasOrders(p)],
 };
+// Types of home: project_types.py. x.t is [types, how it's known], "s" meaning only from its size.
+const PROJECT_TYPES = { a: 'Condo apartment', t: 'Townhouse', s: 'Semi-detached', h: 'Detached' };
+function typeLabel(x) {
+  if (!x || !x.t) return '';
+  const text = [...x.t[0]].map((k, i) => (i ? PROJECT_TYPES[k].toLowerCase() : PROJECT_TYPES[k])).join(', ');
+  return x.t[1] === 's' ? `Probably ${text.toLowerCase()}` : text;
+}
+const hasType = (p, type) => !type || (type === 'none' ? !p[9].t : !!p[9].t && p[9].t[0].includes(type));
 const CONDO_PAGE = 100;
 let condoShown = 0, condoRows = [], projectsLoading = null;
 // Every project: HCRA's condo list, reported ones it doesn't have, and communities named on builders' websites.
@@ -1123,7 +1132,7 @@ async function showCondos() {
     const counts = new Map(), n = f => fmtN(state.projects.filter(f).length);
     for (const p of state.projects) if (p[1]) counts.set(p[1], (counts.get(p[1]) || 0) + 1);
     $('#condoStatus').innerHTML = '<option value="">All projects</option>' +
-      `<optgroup label="Looking to buy">${['__live', '__clear', '__site', '__permit'].map(k => `<option value="${k}">${esc(PROJECT_FILTERS[k][0])} (${n(PROJECT_FILTERS[k][1])})</option>`).join('')}</optgroup>` +
+      `<optgroup label="Looking to buy">${['__open', '__live', '__clear', '__site', '__permit'].map(k => `<option value="${k}">${esc(PROJECT_FILTERS[k][0])} (${n(PROJECT_FILTERS[k][1])})</option>`).join('')}</optgroup>` +
       `<optgroup label="Something to check">${['__trouble', '__nolicence', '__still', '__orders'].map(k => `<option value="${k}">${esc(PROJECT_FILTERS[k][0])} (${n(PROJECT_FILTERS[k][1])})</option>`).join('')}</optgroup>` +
       `<optgroup label="Status">${[...counts].sort((a, b) => b[1] - a[1]).map(([st, k]) => `<option value="${esc(st)}">${esc(st)} (${fmtN(k)})</option>`).join('')}</optgroup>`;
     $('#condoNote').innerHTML = CITY_ORDERS_NOTE + `<p class="fetch-note">Reported trouble comes from <a href="https://gtapreconwatch.ca/" target="_blank" rel="noopener">GTA Pre-Con Watch</a> (<a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noopener">CC BY-NC 4.0</a>), which covers the Toronto area and links to its sources. Communities come from the menus of builders' own websites and can be sold out. Ontario has no public list of new houses for sale.</p>`;
@@ -1151,7 +1160,7 @@ function projectRow(p) {
   const facts = [report && `<a href="${esc(safeUrl(report[2]))}" target="_blank" rel="noopener">${esc(REPORTED[report[0]] || 'Reported')}${report[1] ? `, ${esc(fmtDate(report[1]))}` : ''} ↗</a>`,
     x.s && `Toronto: ${STAGE[x.s[0]]} ${esc(fmtDate(x.s[1]))}`].filter(Boolean);
   const links = [url && `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer nofollow">Builder's page ↗</a>`, isActiveCondo(st, name) && projectSearch(name, addr, city, b)].filter(Boolean);
-  return `<tr${/cancel/i.test(st) || isGone(p) ? ' class="hl"' : ''}><td>${projectName(name, x)} ${projectWarn(p)}<div class="muted">${[esc([addr, city].filter(v => v && v !== '*').join(', ')), ...links].filter(Boolean).join(' · ')}</div>${facts.length ? `<div>${facts.join(' · ')}</div>` : ''}${cityOrders(x.o)}</td>
+  return `<tr${/cancel/i.test(st) || isGone(p) ? ' class="hl"' : ''}><td>${projectName(name, x)} ${projectWarn(p)}<div class="muted">${[x.t && `<span class="home-type">${typeLabel(x)}</span>`, esc([addr, city].filter(v => v && v !== '*').join(', ')), ...links].filter(Boolean).join(' · ')}</div>${facts.length ? `<div>${facts.join(' · ')}</div>` : ''}${cityOrders(x.o)}</td>
     <td>${esc(st || (url ? ON_SITE : '–'))}${d ? `<div class="muted">${esc(fmtDate(d))}</div>` : since ? `<div class="muted">unchanged since at least ${esc(fmtDate(since))}</div>` : ''}</td>
     <td class="num">${units ? fmtN(units) : ''}${term ? `<div class="muted">${fmtN(term)} terminated</div>` : ''}</td>
     <td>${b ? `<button type="button" class="linkish" data-open="${esc(bid)}">${esc(b.n)}</button><div class="meta">${badge(b.st)}<span>${b.r != null ? b.r.toFixed(1) + '/5' : b.few ? 'Too little history' : 'Not rated'}</span>${warnPill(b.w)}</div>` : x.by ? `<span class="muted">Reported as</span> ${esc(x.by)}` : esc(bid)}</td></tr>`;
@@ -1160,7 +1169,13 @@ function renderCondos(reset) {
   if (!state.projects) return;
   if (reset) {
     const toks = queryTokens($('#condoQ').value), st = $('#condoStatus').value, test = PROJECT_FILTERS[st];
-    condoRows = state.projects.filter(p => (!st || (test ? test[1](p) : p[1] === st)) && hasWords(p._s, toks));
+    const type = $('#condoType').value, found = state.projects.filter(p => (!st || (test ? test[1](p) : p[1] === st)) && hasWords(p._s, toks));
+    const count = k => fmtN(found.filter(p => hasType(p, k)).length), unknown = found.filter(p => !p[9].t).length;
+    $('#condoType').innerHTML = `<option value="">Any type</option>${Object.entries(PROJECT_TYPES).map(([k, text]) => `<option value="${k}">${text} (${count(k)})</option>`).join('')}<option value="none">Type not known (${count('none')})</option>`;
+    $('#condoType').value = type;
+    condoRows = found.filter(p => hasType(p, type));
+    $('#condoTypeNote').hidden = !type || type === 'none' || !unknown;
+    $('#condoTypeNote').innerHTML = `The type isn't known for ${unknown === 1 ? '1 other project' : `${fmtN(unknown)} other projects`} matching your search. <button type="button" class="linkish" data-type="none">Show ${unknown === 1 ? 'it' : 'them'}</button>`;
     condoShown = 0;
     $('#condoTbl tbody').innerHTML = '';
     if (projectView() === 'map') drawMap();
@@ -1191,7 +1206,7 @@ function loadLeaflet() {
 function mapPopup(p) {
   const [name, st, city, addr, units, bid, , , , x] = p, b = state.byId.get(bid), report = reportOf(p);
   return `<div class="map-pop">${projectName(name, x)} ${projectWarn(p)}<div>${esc([addr, city].filter(Boolean).join(', '))}${x.at[2] === 'street' ? ' (street only, so the dot is approximate)' : ''}</div>
-    <div>${esc([st, units && `${fmtN(units)} units`].filter(Boolean).join(' · '))}</div>${report ? `<div>${esc(REPORTED[report[0]])}</div>` : ''}
+    <div>${esc([st, units && `${fmtN(units)} units`, typeLabel(x)].filter(Boolean).join(' · '))}</div>${report ? `<div>${esc(REPORTED[report[0]])}</div>` : ''}
     <div>${b ? `By <a href="#/b/${encodeURIComponent(bid)}">${esc(b.op || b.n)}</a>${b.r != null ? `, ${b.r.toFixed(1)}/5` : ''}` : x.by ? `Reported as ${esc(x.by)}` : ''}</div></div>`;
 }
 async function drawMap() {
@@ -1214,7 +1229,7 @@ async function drawMap() {
     L.circleMarker(p[9].at.slice(0, 2), { radius, color: '#fff', weight: 1.5, fillColor: css.getPropertyValue(color).trim(), fillOpacity: p[9].at[2] === 'street' ? .65 : .95 })
       .bindPopup(() => mapPopup(p), { maxWidth: 280 }).addTo(mapPins);
   }
-  const asked = $('#condoQ').value.trim() + $('#condoStatus').value;     // move only when the search changed
+  const asked = $('#condoQ').value.trim() + $('#condoStatus').value + $('#condoType').value;     // move only when the search changed
   if (rows.length && asked && asked !== mapFor) map.fitBounds(L.latLngBounds(rows.map(p => p[9].at.slice(0, 2))).pad(.15), { maxZoom: 14 });
   mapFor = asked;
 }
@@ -1232,7 +1247,7 @@ function projectStrip(q) {
     el.hidden = !found.length;
     if (!found.length) return;
     const item = p => { const b = state.byId.get(p[5]), url = projectPage(p[0], p[9]) || safeUrl(p[9].u);
-      return `<li>${url ? `<a class="proj" href="${esc(url)}"${projectPage(p[0], p[9]) ? '' : ' target="_blank" rel="noopener noreferrer nofollow"'}>${esc(p[0])}</a>` : `<b>${esc(p[0])}</b>`} ${projectWarn(p)} <span class="muted">${esc([p[2], p[1] || (p[9].u ? ON_SITE.toLowerCase() : ''), b ? b.op || b.n : p[9].by].filter(Boolean).join(' · '))}</span></li>`; };
+      return `<li>${url ? `<a class="proj" href="${esc(url)}"${projectPage(p[0], p[9]) ? '' : ' target="_blank" rel="noopener noreferrer nofollow"'}>${esc(p[0])}</a>` : `<b>${esc(p[0])}</b>`} ${projectWarn(p)} <span class="muted">${esc([p[2], typeLabel(p[9]), p[1] || (p[9].u ? ON_SITE.toLowerCase() : ''), b ? b.op || b.n : p[9].by].filter(Boolean).join(' · '))}</span></li>`; };
     el.innerHTML = `${top.length ? `<b>Projects with this name</b><ul>${top.map(item).join('')}</ul>` : ''}<a href="#/condos/${encodeURIComponent(q.trim())}">${found.length === 1 ? 'See the matching project' : `See all ${fmtN(found.length)} matching projects`}</a>`;
   }).catch(() => { el.hidden = true; });
 }
@@ -1689,7 +1704,10 @@ function bind() {
   for (const sel of ['#depPrice', '#depPaid']) $(sel).addEventListener('change', e => { const v = readMoney(e.target); e.target.value = v ? fmtN(Math.round(v)) : ''; });
   let ct;
   $('#condoQ').addEventListener('input', () => { clearTimeout(ct); ct = setTimeout(() => renderCondos(true), 160); });
-  $('#condoStatus').addEventListener('change', () => renderCondos(true));
+  for (const id of ['#condoStatus', '#condoType']) $(id).addEventListener('change', () => renderCondos(true));
+  $('#condoTypeNote').addEventListener('click', e => {
+    if (e.target.closest('[data-type]')) { $('#condoType').value = 'none'; renderCondos(true); $('#condoType').focus(); }
+  });
   for (const ev of ['mousemove', 'focusin']) document.addEventListener(ev, e => { if (e.target.closest && e.target.closest('.chart')) chartTip(e); else if (!$('#tip').hidden) $('#tip').hidden = true; });
   document.addEventListener('keydown', e => {
     const bar = e.target.closest && e.target.closest('[data-chart-click]');

@@ -25,6 +25,7 @@ from datetime import date
 
 import project_places as pp
 import project_reports as pr
+import project_types as pt
 import toronto_orders as to
 
 SITE = "https://brianhuang822.github.io/hcraontarioViewer/"
@@ -135,10 +136,10 @@ def stage_of(addr, city, stages):
     return max(found, key=lambda v: (to.STAGES.index(v[0]), v[1])) if found else None
 
 
-def add_facts(projects, keys, reports, stages, places, communities, today, builders=None):
+def add_facts(projects, keys, reports, stages, places, communities, today, builders=None, types=None):
     """Give every project row its last item, a dict: "h" page hash (if it has a page), "o" Toronto building orders, "s" permit stage,
-    "r" [[status, date, link, 1 if it's this project, its name there], ...], "at" [latitude, longitude, kind] and "u" its page
-    on the builder's site. Then add rows for reported projects HCRA doesn't list, and for communities named on builders'
+    "r" [[status, date, link, 1 if it's this project, its name there], ...], "at" [latitude, longitude, kind], "u" its page
+    on the builder's site and "t" [types of home, how that's known] (project_types.of). Then add rows for reported projects HCRA doesn't list, and for communities named on builders'
     sites. projects: rows of 9 with the orders (or None) as the tenth. communities: [(name, link, builder id, ids of the
     builder's group)]."""
     matched = match_reports(projects, reports, builders)
@@ -178,6 +179,10 @@ def add_facts(projects, keys, reports, stages, places, communities, today, build
             p[9].setdefault("u", link)
         if not rows:
             projects.append([name, "", "", "", 0, bid, "", 0, "", {"u": link}])
+    for p in projects:
+        kind = pt.of(p[0], p[2], p[3], p[4], p[9].get("u"), types or {})
+        if kind:
+            p[9]["t"] = kind
     projects.sort(key=lambda p: p[0].lower())
 
 
@@ -348,6 +353,11 @@ FOOT = """<p class="fetch-note">From HCRA's public <a href="https://obd.hcraonta
 </html>
 """
 TORONTO_NOTE = ' Contains information licensed under the <a href="https://open.toronto.ca/open-data-licence/" rel="noopener">Open Government Licence – Toronto</a>.'
+PERMIT_NOTES = {
+    "hamilton": ' Type of home: contains public sector Data made available under the <a href="https://www.hamilton.ca/city-council/data-maps/open-data/open-data-licence-terms-and-conditions" rel="noopener">City of Hamilton’s Open Data Licence</a>.',
+    "cambridge": ' Type of home: contains information licensed under the <a href="https://www.cambridge.ca/mayor-city-council-government/open-data/" rel="noopener">Open Government License – City of Cambridge</a>.',
+    "kitchener": ' Type of home: contains information licensed under the <a href="https://www.kitchener.ca/council-and-city-administration/data-and-maps/open-data-licence/" rel="noopener">Open Government Licence – The Corporation of the City of Kitchener</a>.'}
+KNOWN_BY = {"p": "from building permits", "n": "from its name", "w": "from the builder's site", "s": "judging by its size"}
 WATCH_NOTE = ' Reported trouble: <a href="https://gtapreconwatch.ca/" rel="noopener">GTA Pre-Con Watch</a>, <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="noopener">CC BY-NC 4.0</a>.'
 
 
@@ -366,6 +376,7 @@ def project_html(row, b, d, others, today, builder_page=""):
     level, headline, sentence = verdict(row, found)
     where = ", ".join(v for v in (addr if addr != "*" else "", city) if v)
     who = (b.get("op") or b["n"]) if b else x.get("by", "")
+    kind = pt.label(x.get("t"))
     title = f"{name}{f', {where}' if where else ''}: builder and warnings"      # the address tells phases apart
     about = f"{name}{f' at {where}' if where else ''}" + (f", by {who}" if who else "") + f". {headline}. Builder's licence and warranty record, status at HCRA" + (", Toronto building permit" if to.in_toronto(city) else "") + " and reported problems."
     rows = "".join(f'<li class="chk {lv}"><span class="chk-i" aria-hidden="true">{ICON[lv][0]}</span><div><b>{e(h)}</b> <span class="sr-only">({ICON[lv][1]})</span><p>{t}</p></div></li>' for lv, h, t in found)
@@ -385,11 +396,12 @@ def project_html(row, b, d, others, today, builder_page=""):
     return head(title, about, page_of(row)) + f"""<p class="crumb"><a href="../#/condos">Condo projects</a></p>
 <h1>{e(name)}</h1>
 <p class="muted">{e(where)}{f" · {units:,} units" if units else ""}{f" · by {by}" if who else ""}</p>
+{f'<p class="muted">Type of home: {e(kind.lower())} ({KNOWN_BY[x["t"][1]]})</p>' if kind else ""}
 <div class="verdict {level}"><b>{e(headline)}</b><p>{e(sentence)}</p></div>
 <h2>What the records say</h2>
 <ul class="checks">{rows}</ul>
 <div class="d-actions">{"".join(go)}</div>
-{ask}{more}""" + FOOT.format(more=(TORONTO_NOTE if to.in_toronto(city) else "") + (WATCH_NOTE if "r" in x else ""))
+{ask}{more}""" + FOOT.format(more=(TORONTO_NOTE if to.in_toronto(city) else PERMIT_NOTES.get(pt.city_of(city), "") if x.get("t", "  ")[1] == "p" else "") + (WATCH_NOTE if "r" in x else ""))
 
 
 def builder_html(b, d, rows):
@@ -462,7 +474,7 @@ def write_pages(projects, index, detail_of, docs, since, today=None):
     pages["project/index.html"] = index_html(
         "project", "Ontario condo projects by city", "Condo projects in Ontario by city: active, cancelled and recently finished ones, each with its builder's record and warnings.",
         'Active, cancelled and recently finished projects. <a href="../#/condos">Search them, or see them on a map</a>.',
-        [(p[2], page_of(p)[8:], p[0], p[1]) for p in rows])
+        [(p[2], page_of(p)[8:], p[0], ", ".join(v for v in (p[1], pt.label(p[9].get("t")).lower()) if v)) for p in rows])
     pages["builder/index.html"] = index_html(
         "builder", "Ontario home builders by city", "Licensed home builders in Ontario by city, each with its licence, warranty record and score.",
         'Licensed builders and groups with a score, a warning or an active condo project. <a href="../">Search all of them</a>.',

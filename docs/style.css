@@ -289,6 +289,7 @@ h1, h2, h3 { line-height: 1.2; }
 .watch-actions { display: inline-flex; gap: 6px; }
 
 /* condo search */
+.home-type { color: var(--ink); font-weight: 600; }
 .condo-controls { display: flex; flex-wrap: wrap; gap: 4px 16px; align-items: center; }
 .inline-filter select { font: inherit; padding: 6px 9px; border: 1px solid var(--hair); border-radius: 8px; background: var(--surface); color: var(--ink); }
 #condoQ { min-width: min(320px, 70vw); }

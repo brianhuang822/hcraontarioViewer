@@ -108,6 +108,7 @@ OLDER = "older_years.json"             # 2014-2015 figures HCRA no longer shows 
 TORONTO_ORDERS = "toronto_orders.json"  # building orders and permits at new buildings (toronto_orders.py)
 REPORTS = "project_reports.json"        # reported trouble at pre-construction projects (project_reports.py)
 PLACES = "project_places.json"          # where active projects are (project_places.py)
+HOME_TYPES = "project_types.json"       # what the homes are: apartments, townhouses, ... (project_types.py)
 BUILDER_PAGES = "builder_pages.json"   # the page on each builder's site that lists its homes (builder_pages.py)
 RATING_METHOD_SINCE = "2026-12-21"   # ratings saved in the history before this used an older method
 RATING_METHOD = 5                    # raise when the score's meaning changes, so watchlists can say so
@@ -1252,7 +1253,8 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
     reports = load_json(os.path.join(root, REPORTS), {}) or {}
     project_pages.add_facts(projects, keys, reports.get("projects") or [], city_orders.get("stages") or {},
                             load_json(os.path.join(root, PLACES), {}) or {}, communities(index, detail_of), today.isoformat(),
-                            {b["id"]: " ".join(b.get(k) or "" for k in ("n", "op", "un")) for b in index})
+                            {b["id"]: " ".join(b.get(k) or "" for k in ("n", "op", "un")) for b in index},
+                            load_json(os.path.join(root, HOME_TYPES), {}) or {})
     project_pages.judge(projects, {b["id"]: b for b in index}, detail_of, today.isoformat())
     page_hash = {condo_key(p[0], p[3]): p[9]["h"] for p in projects if "h" in p[9]}
     for e in entities:

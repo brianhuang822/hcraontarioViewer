@@ -17,6 +17,7 @@ import scrape  # noqa: E402
 import project_pages as pages  # noqa: E402
 import project_places as places  # noqa: E402
 import project_reports as reports  # noqa: E402
+import project_types as kinds  # noqa: E402
 import toronto_orders as to  # noqa: E402
 
 TODAY = date(2026, 12, 21)
@@ -281,6 +282,7 @@ def test_build_end_to_end(tmp_path):
          "url": "https://gtapreconwatch.ca/project/king-place/", "src": "", "srcn": ""},
         {"n": "<b>Lost</b> Towers", "city": "Ajax", "addr": "", "by": "Nobody (Pat Doe)", "st": "cancelled", "d": "2026", "u": 40,
          "url": "https://gtapreconwatch.ca/project/lost/", "src": "", "srcn": ""}]})
+    _write(root / "project_types.json", {"permits": {"5 KING ST W|toronto": {"t": 3}}, "pages": {}})
     pdo = lambda pid, name, role: {"TOUNIQUENUMBER": pid, "TO": name, "Relationship_Type": role,
                                    "STATUS": "Active", "PDO_CONTACT_INFO": "555-0100"}
     _write(root / "Builder" / "B5.json", {"builderSummary": [{"LICENCE_STATUS": "Revoked"}],
@@ -358,6 +360,7 @@ def test_build_end_to_end(tmp_path):
     assert row["Bust Towers"][:9] == ["Bust Towers", "Cancelled", "Ottawa", "1 Main St", 90, "B5", "", 0, ""] and len(projects) == 3 and meta["projects"] == 2
     king, lost = row["King Place"][9], row["<b>Lost</b> Towers"]
     assert king["o"] == [["2021-02-03", "Stop Work", ""]] and king["r"][0][0] == "receivership" and king["r"][0][3] == 1
+    assert king["t"] == ["t", "p"] and lost[9]["t"] == ["a", "n"] and "Type of home: townhouse (from building permits)" in (tmp_path / pages.page_of(row["King Place"])).read_text()
     assert lost[1] == pages.NOT_LISTED and lost[9]["by"] == "Nobody" and lost[9]["v"] == 2
     assert [c.get("h") for c in b5["condos"] if c["n"] == "Bust Towers"] == [row["Bust Towers"][9]["h"]]
     made = {p.relative_to(tmp_path).as_posix(): p.read_text() for d in ("project", "builder") for p in (tmp_path / d).glob("*.html")}
@@ -874,6 +877,79 @@ def test_places_only_accept_the_right_street_and_town():
     assert pick("15 Oak Lane", at("Oak Circle, City Of Toronto, Ontario")) is None                      # another kind of street
     assert pick("15 Oak", at("15 Oak Circle, City Of Toronto, Ontario"))[2] == "address"
     assert places.queries("*") == places.queries("") == [] and places.queries("St. Clair Ave. W.")[0][0] == "ST CLAIR AVENUE WEST"
+
+
+# ---- home types ----------------------------------------------------------------------------
+@pytest.mark.parametrize("name, city, units, types", [
+    ("Link Condos + Towns", "Burlington", 143, "at"), ("ZEN TOWNS", "Cambridge", 49, "t"), ("The Townmanors of Brownsville", "Schomberg", 24, "t"),
+    ("Clairmont Condominium Townhomes", "Guelph", 80, "t"), ("Diamondview Singles", "Carp", 107, "h"), ("Oak Semi-Detached", "Ajax", 8, "s"),
+    ("Biblio Lofts", "Ajax", 12, "a"), ("Wilson West Condos", "Toronto", 12, "a"), ("Rocky Heights Condos", "Kenora", 6, ""),      # a small "condo" can be anything
+    ("Silver Creek Meadows Vacant Land Condo", "Erin", 90, ""), ("Tower Hill Estates", "Ajax", 30, ""), ("Georgetown Heights", "Georgetown", 60, "")])
+def test_home_type_from_name(name, city, units, types):
+    assert kinds.from_name(name, city, units) == types
+
+
+def test_home_type_from_permits():
+    got = {t: kinds.permit_kind(t) for t in (
+        "SFD - Townhouse", "Residential Townhouse Building Permit / Rowhouse, Condo", "Apartment Building", "Mixed Use/Res w Non Res", "3+ Unit - Detached",
+        "Semi-Detached Dwelling", "SFD - Semi-Detached", "Single Detached Dwelling - Condo", "SFD - Detached", "Single Family Dwelling",
+        "Residential Accessory Structure Permit / Detached Garage", "Garden Suite", "Office")}
+    assert list(got.values()) == ["t", "t", "a", "a", "a", "s", "s", "h", "h", "h", None, None, None]
+    assert kinds.from_permits({"t": 1}, 40) == "t" and kinds.from_permits({"h": 20, "s": 8, "t": 3}, 32) == "tsh"
+    assert kinds.from_permits({"h": 1}, 33) == "" and kinds.from_permits({"h": 1}, 4) == "h"        # one house at the site of a larger project
+    assert kinds.from_permits({"h": 1, "a": 1}, 6) == "a"
+    row = lambda address, kind: {"ORIGINALADDRESS1": address, "PERMITCLASS": kind}
+    rows = [row("53 BLENHEIM", "Townhouses"), row("53 BLENHEIM - Block D", "Townhouses"), row("9 KING E", "Apartments"), row("9 KING W", "Offices")]
+    wanted = {"53 BLENHEIM RD|hamilton", "9 KING ST E|hamilton", "9 KING ST W|hamilton", "53 BLENHEIM RD|toronto"}
+    assert kinds.count_permits(rows, ("ORIGINALADDRESS1",), ("PERMITCLASS",), "hamilton", wanted) == {"53 BLENHEIM RD|hamilton": {"t": 2}, "9 KING ST E|hamilton": {"a": 1}}
+
+
+@pytest.mark.parametrize("text, types", [
+    ("Freehold Towns, Semi-Detached & Detached", "tsh"), ("New Townhomes in Guelph", "t"), ("near the surrounding towns", ""), ("Bungalows on 50’ lots", "h"),
+    ("a 33-storey condominium residence", "a"), ("One and two floor condos", ""), ("Condos with a rooftop lobby and studios", "a"),
+    ("two-storey semi-detached homes", "s"), ("a detached garage and a basement apartment", ""), ("bungalow townhomes", "t"),
+    ("29 luxurious condominium bungalow towns", "t"), ("live-work condos, with lavish primary suites, from our design studio", ""), ("detached homes with optional accessory apartments", "h"),
+    ("Finished lower level apartment suite", ""), ("8-storey commercial building", ""), ("4-storey apartment in Simcoe", "a"),
+    ("a new condominium with 1 & 2 bedroom suites", "a")])
+def test_home_type_from_page(text, types):
+    page = f"<title>Oak</title><nav>Townhomes Detached</nav><h1>Oak</h1><p>{text}</p><script>condo suites</script><footer>Semis</footer>"
+    assert kinds.from_page(kinds.Text(page).parts) == types
+
+
+def test_home_type_evidence_order():
+    data = {"permits": {"5 KING ST|toronto": {"a": 2}, "7 KING ST|toronto": {"t": 9}}, "pages": {"https://x.ca/oak": ["2026-12-01", "th"]}}
+    of = lambda name="Oak", addr="", units=30, link=None: kinds.of(name, "Toronto", addr, units, link, data)
+    assert of(addr="7 King Street") == ["t", "p"] and of("Oak Lofts", "7 King St") == ["t", "p"]
+    assert of("Oak Towns", "5 King St") == ["t", "n"]                      # Toronto files stacked townhouses as apartments
+    assert of("Oak Condos + Towns", "5 King St") == ["at", "p"]
+    assert of("Oak Towns", link="https://x.ca/oak") == ["t", "n"] and of(link="https://x.ca/oak") == ["th", "w"]
+    assert of(units=151) == ["a", "s"] and of(units=150) is None and of(link="https://x.ca/oak", units=300) == ["th", "w"]
+    assert kinds.label(["th", "n"]) == "Townhouse, detached" and kinds.label(["a", "s"]) == "Probably condo apartment" and kinds.label(None) == ""
+
+
+def test_home_type_failures_keep_the_last_copy(monkeypatch, capsys):
+    def down(*a, **k): raise OSError("down")
+    monkeypatch.setattr(kinds, "arcgis", down)
+    monkeypatch.setattr(kinds.to, "rows", lambda *a, **k: [])           # an empty answer is a failure too
+    old = {"5 KING ST|toronto": {"a": 2}, "9 KING ST E|hamilton": {"t": 1}}
+    assert kinds.permits(old, set(old)) == old and capsys.readouterr().out.count("::warning::") == 4
+    a, b, c = "https://x.ca/a", "https://x.ca/b", "https://y.ca/c"
+    monkeypatch.setattr(kinds, "read_site", lambda links, stop: {a: None, b: "t"} if a in links else {})
+    had = {a: ["2026-11-01", "h"], c: ["2026-11-01", "s"], "https://gone.ca/": ["2026-11-01", "h"]}
+    got, sites = kinds.pages(had, {a, b, c}, TODAY)
+    assert got == {a: ["2026-11-01", "h"], b: ["2026-12-21", "t"], c: ["2026-11-01", "s"]} and sites == 2      # a couldn't be read, no time left for c
+    assert kinds.pages(got, {a, b}, TODAY)[1] == 1 and kinds.pages({b: got[b]}, {b}, TODAY)[1] == 0            # a is tried again next week
+
+
+def test_home_type_labels_match_the_app():
+    node = shutil.which("node")
+    if not node:
+        pytest.skip("node not installed")
+    src = open(os.path.join(os.path.dirname(pdm.__file__), "docs", "app.js"), encoding="utf-8").read()
+    body = src[src.index("const PROJECT_TYPES = "):src.index("const hasType = ")]
+    found = [["a", "p"], ["tsh", "w"], ["a", "s"], None]
+    js = f"{body} console.log(JSON.stringify([PROJECT_TYPES, ...{json.dumps(found)}.map(t => typeLabel({{ t }}))]))"
+    assert json.loads(subprocess.check_output([node, "-e", js], text=True)) == [kinds.TYPES] + [kinds.label(t) for t in found]
 
 
 def test_toronto_failure_keeps_the_last_copy(tmp_path, monkeypatch, capsys):
