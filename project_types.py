@@ -221,11 +221,13 @@ PAGE_A = re.compile(r"(?<!basement )(?<!accessory )(?<!legal )\bapartments\b(?! 
                     r"|\b(?:[4-9]|[1-9]\d)[- ]stor(?:ey|eys|y|ies)\b(?! (?:commercial|office|hotel|parking))", re.I)
 PAGE_CONDO = re.compile(rf"\bcondo(?:s|miniums?)\b(?![ -]+(?:{TOWN}|bungal|fees?|corp))", re.I)
 FLATS = re.compile(r"(?<!primary )(?<!master )(?<!principal )(?<!law )(?<!ensuite )(?<!owner’s )(?<!owner's )(?<!private )\bsuites\b|(?<!design )(?<!decor )(?<!décor )\bstudios?\b(?! (?:tour|visit))|\blobby\b|\bconcierge\b|\belevators?\b|\b(?:one|1)[- ]bed", re.I)
-BLOCKED = re.compile(r"^(?:one moment, please|just a moment|attention required|access denied|checking your browser)", re.I)
+# A paragraph about a company and its other work, not this community.
+COMPANY = re.compile(r"\b(?:past|previous|other) projects\b|\b(?:the|our) firm\b|\breputation for\b|\bsales team\b|\bmarketing complete\b", re.I)
 
 
 def from_page(parts):
     """The types a community's page names."""
+    parts = [p for p in parts if not COMPANY.search(p)]
     text = "\n".join(parts)
     flats = PAGE_A.search(text) or (PAGE_CONDO.search(text) and FLATS.search(text))
     hits = (flats, any(PAGE_T.search(p) for p in parts), PAGE_S.search(text), PAGE_H.search(text))
@@ -251,11 +253,11 @@ def read_site(links, stop):
             try:
                 parts = Text(bp.get(link, 3_000_000)[1]).parts
                 break
-            except urllib.error.HTTPError:      # an answer, just not the page
+            except (urllib.error.HTTPError, bp.Blocked):      # an answer, just not the page
                 break
             except Exception:
                 time.sleep(wait)
-        if parts and not any(BLOCKED.search(p) for p in parts[:3]):
+        if parts and not any(bp.WAITING.search(p) for p in parts[:3]):
             pages[link] = parts
         time.sleep(0.5)
     seen = {}
@@ -318,7 +320,7 @@ def main():
         with open(OUT, encoding="utf-8") as f:
             old = json.load(f)
     with open(bp.OUT, encoding="utf-8") as f:
-        links = {link for row in json.load(f).values() for _, link in row[4]}
+        links = {link for row in json.load(f).values() for link in [*(u for _, u in row[4]), *(row[5].values() if len(row) > 5 else ())]}
     today, wanted = date.today(), project_addresses()
     with cf.ThreadPoolExecutor(2) as pool:
         a, b = pool.submit(permits, old.get("permits", {}), wanted), pool.submit(pages, old.get("pages", {}), links, today)

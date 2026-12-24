@@ -1,3 +1,4 @@
+import io
 import json
 import math
 import os
@@ -740,7 +741,71 @@ def test_builder_page_schedule_and_failures():
     assert bp.updated(None, ("u", "n", elm), "d") == ["d", "u", "n", 0, elm]
     assert bp.updated(["c", "u", "n", 1, elm], None, "d") == ["d", "u", "n", 2, elm]          # one bad day doesn't lose the link
     assert bp.updated(["c", "u", "n", 2, elm], None, "d") == ["d", "", "", 3, []]
+    assert bp.updated(["c", "u", "n", 2, elm, {"Elm": "e"}], None, "d") == ["d", "", "", 3, [], {}]
+    row = ["c", "u", "n", 0, elm, {"Elm": "e"}]
+    for _ in range(9):
+        row = bp.updated(row, "blocked", "d")
+    assert row == ["d", "u", "n", 2, elm, {"Elm": "e"}]                                        # the site is up: links stay
+    assert bp.due(["new.ca"], {"new.ca": saved["new.ca"]}, today, {"new.ca": ["Elm"]}) == ["new.ca"]           # its projects were never looked for
+    assert bp.due(["new.ca"], {"new.ca": saved["new.ca"] + [{}]}, today, {"new.ca": ["Elm"]}) == []
     assert bp.site_key("https://WWW.X.ca/en") == "x.ca" and bp.site_key(None) == bp.site_key("") == ""
+
+
+def test_find_projects_matches_names_not_lookalikes():
+    page = """<a href="/c/fox-grove">Learn more</a><a href="/c/tyler">Tyler Towns</a><a href="/c/sky-terraces-phase-1">Sky Terraces</a>
+              <a href="/c/niagara-phase-3">The Niagara Phase 3</a><a href="/2024/06/harbour-cove">Harbour Cove</a><a href="/up/braestone.svg">Braestone</a>
+              <a href="/in-a-tough-market-one-ten-avenue-road-is-the-exception">Read</a><a href="/c/luna">Luna</a><a href="/c/lunar-new-year-sale-event">x</a>
+              <a href="/c/hedge">Jacksons Point: Hedge Road Landing</a><a href="/c/markham-gold-phase-ii">Markham Gold</a>"""
+    names = ["Fox Grove Phase 2", "Tyler Towns", "Sky Terraces - Phase 2", "The Niagara Phase 3", "The Niagara Phase 4", "Harbour Cove", "Braestone", "One Ten",
+             "Luna Condos", "Lunar", "Hedge Road Landing", "Markham Gold", "Townhomes", "Elm"]
+    assert bp.find_projects(names, "https://x.ca/", page) == {
+        "Fox Grove Phase 2": "https://x.ca/c/fox-grove", "Tyler Towns": "https://x.ca/c/tyler", "The Niagara Phase 3": "https://x.ca/c/niagara-phase-3",
+        "Luna Condos": "https://x.ca/c/luna", "Hedge Road Landing": "https://x.ca/c/hedge", "Markham Gold": "https://x.ca/c/markham-gold-phase-ii"}
+    assert bp.find_projects(["60 on Broadway", "Inverlynn Estate"], "https://60onbroadway.com/", "") == {"60 on Broadway": "https://60onbroadway.com/"}
+    assert bp.phases("Phase II") == bp.phases("sky-phase-2") == {2} and bp.phases("Phase One") == bp.phases(None) == set()
+
+
+def test_builder_site_check_reads_the_list_page_and_spots_bot_checks(monkeypatch):
+    site = {"https://x.ca/robots.txt": "", "https://x.ca/": '<a href="/communities">Communities</a><a href="/elm">Elm Grove</a>',
+            "https://x.ca/communities": '<a href="/oak">Oak Ridge</a>'}
+
+    def get(url, limit):
+        page = site.get(url)
+        if isinstance(page, Exception) or page is None:
+            raise page or OSError(url)
+        return url, page
+    monkeypatch.setattr(bp, "get", get)
+    found = ("https://x.ca/communities", "Communities", [])
+    assert bp.check("https://x.ca/", ["Elm Grove", "Oak Ridge", "Pine"]) == (*found, {"Elm Grove": "https://x.ca/elm", "Oak Ridge": "https://x.ca/oak"})
+    site["https://x.ca/communities"] = bp.Blocked()                  # keeps what it knew, but only for projects still looked for
+    known = {"Oak Ridge": "https://x.ca/oak", "Finished": "https://x.ca/f"}
+    assert bp.check("https://x.ca/", ["Elm Grove", "Oak Ridge"], known)[3] == {"Elm Grove": "https://x.ca/elm", "Oak Ridge": "https://x.ca/oak"}
+    site["https://x.ca/"] = bp.Blocked()
+    assert bp.check("https://x.ca/") == "blocked"
+    site["https://x.ca/"] = None
+    assert bp.check("https://x.ca/") is None
+
+
+def test_a_bot_check_is_not_a_page(monkeypatch):
+    class Reply(io.BytesIO):
+        def geturl(self):
+            return "https://x.ca/"
+    for title, blocked in (("One moment, please...", True), ("Just a moment...", True), ("X Homes", False)):
+        monkeypatch.setattr(bp.urllib.request, "urlopen", lambda *a, **k: Reply(f"<html><title>{title}</title><a href='/a'>A</a>".encode()))
+        if blocked:
+            with pytest.raises(bp.Blocked):
+                bp.get("https://x.ca/", 1000)
+        else:
+            assert "X Homes" in bp.get("https://x.ca/", 1000)[1]
+
+
+def test_project_links_are_for_active_projects():
+    detail = {"A": {"web": "https://x.ca"}, "B": {"gw": "https://www.x.ca/en"}, "C": {}}
+    row = lambda name, status, bid: [name, status, "", "", 0, bid, "", 0, ""]
+    projects = [row("Elm", "In Progress", "A"), row("Elm", "Completed", "A"), row("Oak", "Pending", "B"), row("Elm", "Pending", "C"), row("Ash", "Pending", "A")]
+    pages = {"x.ca": ["2026-12-24", "", "", 0, [], {"Elm": "https://x.ca/elm", "Oak": "https://x.ca/oak"}]}
+    assert pdm.project_links(projects, lambda i: detail[i], pages) == {("Elm", "A"): "https://x.ca/elm", ("Oak", "B"): "https://x.ca/oak"}
+    assert pdm.project_links(projects, lambda i: detail[i], {"x.ca": ["2026-12-24", "", "", 0, []]}) == {}
 
 
 def test_sale_links_use_the_groups_site_when_a_company_has_none():
@@ -910,6 +975,7 @@ def test_home_type_from_permits():
     ("two-storey semi-detached homes", "s"), ("a detached garage and a basement apartment", ""), ("bungalow townhomes", "t"),
     ("29 luxurious condominium bungalow towns", "t"), ("live-work condos, with lavish primary suites, from our design studio", ""), ("detached homes with optional accessory apartments", "h"),
     ("Finished lower level apartment suite", ""), ("8-storey commercial building", ""), ("4-storey apartment in Simcoe", "a"),
+    ("Past projects include prestige condominiums. Single family developments and towns and suites", ""),
     ("a new condominium with 1 & 2 bedroom suites", "a")])
 def test_home_type_from_page(text, types):
     page = f"<title>Oak</title><nav>Townhomes Detached</nav><h1>Oak</h1><p>{text}</p><script>condo suites</script><footer>Semis</footer>"
