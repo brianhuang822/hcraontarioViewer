@@ -854,7 +854,7 @@ def add_sale_links(index, detail_of, pages):
         web = d.get("web") or group_web.get(b["id"] if b["k"] == "u" else b.get("u"))
         if web and not d.get("web"):
             d["gw"] = web
-        _, link, name, _, named = pages.get(bp.site_key(web)) or ("", "", "", 0, [])
+        _, link, name, _, named = (pages.get(bp.site_key(web)) or ("", "", "", 0, []))[:5]
         if link:
             d["pg"] = [link, name]
         if named:
@@ -864,6 +864,17 @@ def add_sale_links(index, detail_of, pages):
         active = sum(is_active(c) for c in d.get("condos", ()))
         if active:
             b["ap"] = active
+
+
+def project_links(projects, detail_of, pages):
+    """{(project, builder id): link} of the active condo projects found by name on their builder's site."""
+    out = {}
+    for p in projects:
+        d = detail_of(p[5])
+        found = (pages.get(bp.site_key(d.get("web") or d.get("gw"))) or [])[5:]
+        if project_pages.is_active(p[1], p[0]) and found and p[0] in found[0]:
+            out[p[0], p[5]] = found[0][p[0]]
+    return out
 
 
 def communities(index, detail_of):
@@ -1254,7 +1265,7 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
     project_pages.add_facts(projects, keys, reports.get("projects") or [], city_orders.get("stages") or {},
                             load_json(os.path.join(root, PLACES), {}) or {}, communities(index, detail_of), today.isoformat(),
                             {b["id"]: " ".join(b.get(k) or "" for k in ("n", "op", "un")) for b in index},
-                            load_json(os.path.join(root, HOME_TYPES), {}) or {})
+                            load_json(os.path.join(root, HOME_TYPES), {}) or {}, project_links(projects, detail_of, pages))
     project_pages.judge(projects, {b["id"]: b for b in index}, detail_of, today.isoformat())
     page_hash = {condo_key(p[0], p[3]): p[9]["h"] for p in projects if "h" in p[9]}
     for e in entities:

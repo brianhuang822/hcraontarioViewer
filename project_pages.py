@@ -136,12 +136,12 @@ def stage_of(addr, city, stages):
     return max(found, key=lambda v: (to.STAGES.index(v[0]), v[1])) if found else None
 
 
-def add_facts(projects, keys, reports, stages, places, communities, today, builders=None, types=None):
+def add_facts(projects, keys, reports, stages, places, communities, today, builders=None, types=None, links=None):
     """Give every project row its last item, a dict: "h" page hash (if it has a page), "o" Toronto building orders, "s" permit stage,
     "r" [[status, date, link, 1 if it's this project, its name there], ...], "at" [latitude, longitude, kind], "u" its page
-    on the builder's site and "t" [types of home, how that's known] (project_types.of). Then add rows for reported projects HCRA doesn't list, and for communities named on builders'
-    sites. projects: rows of 9 with the orders (or None) as the tenth. communities: [(name, link, builder id, ids of the
-    builder's group)]."""
+    on the builder's site and "t" [types of home, how that's known] (project_types.of). Then add rows for reported projects
+    HCRA doesn't list, and for communities named on builders' sites. projects: rows of 9 with the orders (or None) as the tenth. communities: [(name, link, builder id, ids of the
+    builder's group)]. links: {(project, builder id): its page on the builder's site}."""
     matched = match_reports(projects, reports, builders)
     told = {id(r) for rows in matched.values() for r, same in rows if same}
     row_of = {}
@@ -173,13 +173,16 @@ def add_facts(projects, keys, reports, stages, places, communities, today, build
         if at and len(at) > 1:
             x["at"] = at[1:]
         projects.append([re.sub(r"\s*\([^)]*\)$", "", r["n"]), NOT_LISTED, r["city"], r["addr"], r["u"], "", "", 0, "", x])
+    linked = set((links or {}).values())
     for name, link, bid, ids in communities:
         rows = [p for i in ids for p in row_of.get((plain(name), i), []) if plain(name)]
         for p in rows:
             p[9].setdefault("u", link)
-        if not rows:
+        if not rows and link not in linked:     # a project with this page is listed already
             projects.append([name, "", "", "", 0, bid, "", 0, "", {"u": link}])
     for p in projects:
+        if (p[0], p[5]) in (links or {}) and p[1]:
+            p[9].setdefault("u", links[p[0], p[5]])
         kind = pt.of(p[0], p[2], p[3], p[4], p[9].get("u"), types or {})
         if kind:
             p[9]["t"] = kind
