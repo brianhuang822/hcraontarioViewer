@@ -72,6 +72,10 @@ jobs:
       - name: Look for communities pages on builder sites
         run: python builder_pages.py
 
+      # New-home permits of four cities, and community pages on builders' sites about once a month. Keeps the last copy of what's down.
+      - name: Work out what type of homes each project has
+        run: python project_types.py
+
       - name: Build site data (refuses to publish data that looks broken)
         run: python process_data.py ${{ inputs.force && '--force' || '' }}
 
@@ -83,7 +87,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A builders.json fetch_manifest.json recent_actions.json status_history.json rating_history.json condo_history.json yearly.json toronto_orders.json builder_pages.json project_reports.json project_places.json Builder Umbrella PDO docs/data docs/feed.xml docs/sitemap.xml docs/project docs/builder
+          git add -A builders.json fetch_manifest.json recent_actions.json status_history.json rating_history.json condo_history.json yearly.json toronto_orders.json builder_pages.json project_reports.json project_places.json project_types.json Builder Umbrella PDO docs/data docs/feed.xml docs/sitemap.xml docs/project docs/builder
           if git diff --cached --quiet; then
             echo "No data changes."
             echo "pushed=false" >> "$GITHUB_OUTPUT"
