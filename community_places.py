@@ -33,6 +33,7 @@ PINS = (
     (re.compile(r"!3d([45]\d\.\d{3,})!4d(-[78]\d\.\d{3,})"), False),                                    # a link to a place on Google Maps
     (re.compile(r"\blat(?:itude)?[\"']?\s*[:=]\s*[\"']?([45]\d\.\d{3,})[\"']?[\s,;&}]{1,12}[\w\"'-]{0,14}?\b(?:lng|lon|long|longitude)[\"']?\s*[:=]\s*[\"']?(-[78]\d\.\d{3,})", re.I), False),
     (re.compile(r"data-lat(?:itude)?=[\"']([45]\d\.\d{3,})[\"'][^>]{0,80}?data-(?:lng|lon|long|longitude)=[\"'](-[78]\d\.\d{3,})", re.I), False))
+WIDE = 6000                 # metres: an embedded map that shows more than this is of the whole town, and its middle isn't the site
 # Names that are more often something else on these pages, so they only count in the page's title, address or community name.
 LOOSE = {"toronto", "simcoe", "durham", "york", "wellington", "brant", "lincoln", "king", "essex", "kent", "maple", "concord", "sharon", "clarence", "delhi", "carp",
          "weston", "sutton", "vineland", "belmont", "ontario", "halton", "oxford", "hastings", "perth", "hanover", "dundas", "norfolk", "orleans", "rockwood", "arthur", "paris", "angus", "wyoming", "baltimore", "newcastle", "hamilton township"}
@@ -81,6 +82,9 @@ def pins(page):
     out = {}
     for rx, flipped in PINS:
         for m in rx.finditer(text):
+            scale = re.search(r"!1d(\d+)[\d.]*$", text[max(0, m.start() - 30):m.start()])
+            if scale and int(scale[1]) > WIDE or re.search(r"upper_lat|listing_type|property_type", text[max(0, m.start() - 120):m.end() + 40]):
+                continue                        # a map of the town, or a link to a search of homes for sale
             before = re.sub(r"<[^>]*>|\s+", " ", text[max(0, m.start() - 700):m.end() + 60])
             at = (float(m[2]), float(m[1])) if flipped else (float(m[1]), float(m[2]))
             at = (round(at[0], 5), round(at[1], 5))

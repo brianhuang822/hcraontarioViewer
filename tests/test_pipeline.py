@@ -1137,6 +1137,9 @@ def test_place_of_a_community():
     assert of(parts=["204 Flavelle Way, Whitby"]) == ["whitby", "204 Flavelle Way"]                          # an address says its own town
     assert cp.place(TOWNS, "Oak", "https://x.ca/oak", "", page, []) is None
     assert cp.pins('<iframe src="https://www.google.com/maps/embed?pb=!1m18!2d-79.0212345!3d43.8512345!2m3"></iframe>') == {(43.85123, -79.02123)}
+    embed = '<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d%s!2d-79.7949205!3d43.7000247!2m3"></iframe>'
+    assert cp.pins(embed % "2916.4") and not cp.pins(embed % "65268.92")            # zoomed out to the whole town
+    assert not cp.pins('<a href="/search?property_type=7&listing_type=&lat=42.9501751&lng=-81.1703658&upper_lat=43">Homes for sale</a>')
 
 
 def test_a_pin_must_be_near_its_town_and_not_at_the_office(monkeypatch):
