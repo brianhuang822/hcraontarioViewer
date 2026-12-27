@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B38839",
+            "Account_Number": "B38839",
             "Umbrella": "Moldenhauer Developments",
-            "Umbrella ID": "11918483",
-            "VB_NAME": "Memoirs Estates Inc.",
+            "Umbrella_ID": "11918483",
+            "VB_Name": "Memoirs Estates Inc.",
             "OPERATINGNAME": "Memoirs Estates",
             "CITY": "MISSISSAUGA",
-            "HCRA_INITIALLICENSEDATE": "2008-05-15",
+            "HCRA_INITIALLICENSEDATE": "2008-05-15 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2009-05-16 15:01:08.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2009-05-16T15:01:08.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1101 Clarkson Rd. North, 2nd Floor",
             "TELEPHONE": "416-410-5051",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.moldenhauer.ca",
             "EMAIL": "mm@moldenhauer.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -156,15 +156,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Memoirs Estates",
-            "Project Status": null,
+            "Condo_Project_Name": "Memoirs Estates",
+            "Project_Status": "Pending",
             "Location": "OAKVILLE",
             "Address": "409 &  417 Lakeshore Rd. West",
-            "# of Units": 13,
-            "# of Terminations": null,
+            "#_of_Units": 13,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

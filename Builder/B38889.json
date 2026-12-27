@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B38889",
-            "Umbrella": "Solmar Homes",
-            "Umbrella ID": "3302",
-            "VB_NAME": "Solmar Homes Inc.",
+            "Account_Number": "B38889",
+            "Umbrella": "Solmar Holdings",
+            "Umbrella_ID": "3302",
+            "VB_Name": "Solmar Homes Inc.",
             "OPERATINGNAME": null,
             "CITY": "CONCORD",
-            "HCRA_INITIALLICENSEDATE": "2008-07-14",
+            "HCRA_INITIALLICENSEDATE": "2008-07-14 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2020-10-27 13:24:56.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2020-10-27T13:24:56.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "122 Romina Dr.",
             "TELEPHONE": "905-660-9222",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.solmar.ca",
             "EMAIL": null,
             "ACCOUNTNUMBER": "B38889",
-            "Total Outstanding Amount": 8195,
-            "TAB": 8195,
+            "Total_Outstanding_Amount": 0,
+            "TAB": 0,
             "BREACH": 0,
-            "SUMM_FREEHOLD": 255,
+            "SUMM_FREEHOLD": 132,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 255,
+            "SUMM_TOTAL": 132,
             "SUMM_CC": 1,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 107233.93,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 107233.93
         }
     ],
     "builderPDOs": [
@@ -306,5 +306,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }
