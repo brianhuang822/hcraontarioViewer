@@ -1124,7 +1124,7 @@ const REPORTED = { cancelled: 'Reported cancelled', converted_to_rental: 'Report
 const STAGE = { planning: 'planning application only', applied: 'building permit applied for', partial: 'partial permit issued', issued: 'building permit issued', closed: 'building permit closed' };
 const reportOf = p => (p[9].r || []).find(r => r[3]);
 const isGone = p => ['cancelled', 'converted_to_rental'].includes((reportOf(p) || [])[0]);
-const NOT_LISTED = "Not in HCRA's list", ON_SITE = "On a builder's website";
+const ON_SITE = "On a builder's website";
 const licensedNow = b => !!b && (b.k === 'u' || /^Licensed/.test(b.st));
 const PROJECT_FILTERS = {
   __open: ["Active projects and builders' communities, builder licensed", p => (isActiveCondo(p[1], p[0]) || (!p[1] && !!p[9].u)) && licensedNow(state.byId.get(p[5])) && !isGone(p)],
