@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B38488",
-            "Umbrella": "Averton Residential",
-            "Umbrella ID": "11698397",
-            "VB_NAME": "Deluxe Living (Dundas) Limited",
+            "Account_Number": "B38488",
+            "Umbrella": null,
+            "Umbrella_ID": null,
+            "VB_Name": "Deluxe Living (Dundas) Limited",
             "OPERATINGNAME": "Evolution",
             "CITY": "VAUGHAN",
-            "HCRA_INITIALLICENSEDATE": "2008-05-08",
+            "HCRA_INITIALLICENSEDATE": "2008-05-08 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2017-11-17 13:01:03.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2017-11-17T13:01:03.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "161 Pennsylvania Ave., Ste. 5",
             "TELEPHONE": "416-740-5544",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.averton.ca",
             "EMAIL": "pdambrosio@averton.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 49,
-            "SUMM_TOTAL": 49,
+            "SUMM_CONDO": 2,
+            "SUMM_TOTAL": 2,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -361,15 +361,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Evolution",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Evolution",
+            "Project_Status": "Completed",
             "Location": "ETOBICOKE",
             "Address": "5101 Dundas Street West",
-            "# of Units": 145,
-            "# of Terminations": null,
+            "#_of_Units": 145,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2014-01-09"
+            "Last_Status_Update": "2014-01-09 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

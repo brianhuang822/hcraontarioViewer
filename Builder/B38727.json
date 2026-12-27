@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B38727",
+            "Account_Number": "B38727",
             "Umbrella": "Pristine Homes",
-            "Umbrella ID": "12130247",
-            "VB_NAME": "Pristine Homes (Innisfil) Inc.",
+            "Umbrella_ID": "12130247",
+            "VB_Name": "Pristine Homes (Innisfil) Inc.",
             "OPERATINGNAME": null,
             "CITY": "CONCORD",
-            "HCRA_INITIALLICENSEDATE": "2008-06-23",
+            "HCRA_INITIALLICENSEDATE": "2008-06-23 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2016-06-24 13:00:50.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2016-06-24T13:00:50.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "242 Applewood Cres., Unit 2",
             "TELEPHONE": "905/738-4994",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.pristinehomes.ca",
             "EMAIL": "info@pristinehomes.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 4,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 4,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -234,5 +234,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

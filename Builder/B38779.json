@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B38779",
+            "Account_Number": "B38779",
             "Umbrella": "Cresford Developments",
-            "Umbrella ID": "12218393",
-            "VB_NAME": "25 Merton Street Inc.",
+            "Umbrella_ID": "12218393",
+            "VB_Name": "25 Merton Street Inc.",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2009-01-28",
+            "HCRA_INITIALLICENSEDATE": "2009-01-28 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2020-01-29 14:00:55.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2020-01-29T14:00:55.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "59 Hayden St., Ste. 200",
             "TELEPHONE": "416/971-7557",
             "FAX": "416-971-7227",
             "WEBSITEURL": " ",
             "EMAIL": "dmann@cresford.com",
-            "ACCOUNTNUMBER": "B38779",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 231,
-            "SUMM_TOTAL": 231,
+            "SUMM_CONDO": 4,
+            "SUMM_TOTAL": 4,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -305,15 +305,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Merton Yonge Condominiums",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Merton Yonge Condominiums",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "1815 Yonge St.",
-            "# of Units": 233,
-            "# of Terminations": null,
+            "#_of_Units": 233,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2014-10-07"
+            "Last_Status_Update": "2014-10-07 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

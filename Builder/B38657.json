@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B38657",
+            "Account_Number": "B38657",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "One Sherway T3 Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "One Sherway T3 Inc.",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2008-04-22",
+            "HCRA_INITIALLICENSEDATE": "2008-04-22 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2015-04-23 12:00:35.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2015-04-23T12:00:35.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "4711 Yonge St., Ste. 1400",
             "TELEPHONE": "416-491-2222",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.greatgulfhomes.com",
             "EMAIL": "mkaram@menkes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 221,
-            "SUMM_TOTAL": 221,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -107,15 +107,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "One Sherway Tower Three",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "One Sherway Tower Three",
+            "Project_Status": "Completed",
             "Location": "ETOBICOKE",
             "Address": "215 Sherway Gardens Drive",
-            "# of Units": 323,
-            "# of Terminations": null,
+            "#_of_Units": 323,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2014-02-18"
+            "Last_Status_Update": "2014-02-18 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

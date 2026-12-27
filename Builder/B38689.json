@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B38689",
+            "Account_Number": "B38689",
             "Umbrella": "Starward Homes",
-            "Umbrella ID": "11343",
-            "VB_NAME": "Stonehenge Development Limited",
+            "Umbrella_ID": "11343",
+            "VB_Name": "Stonehenge Development Limited",
             "OPERATINGNAME": null,
             "CITY": "HAMILTON",
-            "HCRA_INITIALLICENSEDATE": "2008-08-27",
+            "HCRA_INITIALLICENSEDATE": "2008-08-27 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2014-08-28 13:00:27.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2014-08-28T13:00:27.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "2000 Garth St., Ste. 201",
             "TELEPHONE": "905-667-8800",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.starwardhomes,com",
             "EMAIL": "sandy@starwardhomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 2,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 2,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -311,55 +311,56 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Kitty Murray Woods",
-            "Project Status": null,
-            "Location": "ANCASTER",
-            "Address": "149 Stonehenge Dr.",
-            "# of Units": 36,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Bungalows of Ancaster South",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Bungalows of Ancaster South",
+            "Project_Status": "Completed",
             "Location": "ANCASTER",
             "Address": " Toulon Ave. / Burgundy Grove",
-            "# of Units": 36,
-            "# of Terminations": null,
+            "#_of_Units": 36,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2013-03-22"
+            "Last_Status_Update": "2013-03-22 00:00:00"
         },
         {
-            "Condo Project Name": "Bungalows of Ancaster South",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Bungalows of Ancaster South",
+            "Project_Status": "Completed",
             "Location": "ANCASTER",
             "Address": " Toulon Ave./Menton Dr.",
-            "# of Units": 22,
-            "# of Terminations": null,
+            "#_of_Units": 22,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2012-10-09"
+            "Last_Status_Update": "2012-10-09 00:00:00"
         },
         {
-            "Condo Project Name": "Bungalows of Ancaster South",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Bungalows of Ancaster South",
+            "Project_Status": "Completed",
             "Location": "ANCASTER",
             "Address": " Montpellier Trail, Toulin Ave. and Mento",
-            "# of Units": 21,
-            "# of Terminations": null,
+            "#_of_Units": 21,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2012-06-13"
+            "Last_Status_Update": "2012-06-13 00:00:00"
         },
         {
-            "Condo Project Name": "Bungalows of Ancaster South",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Bungalows of Ancaster South",
+            "Project_Status": "Completed",
             "Location": "ANCASTER",
             "Address": " Monton Dr./Belfort Terr./Montpellier Tra",
-            "# of Units": 21,
-            "# of Terminations": null,
+            "#_of_Units": 21,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2012-02-22"
+            "Last_Status_Update": "2012-02-22 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Kitty Murray Woods",
+            "Project_Status": "Pending",
+            "Location": "ANCASTER",
+            "Address": "149 Stonehenge Dr.",
+            "#_of_Units": 36,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

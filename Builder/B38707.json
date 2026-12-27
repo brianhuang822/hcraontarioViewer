@@ -1,26 +1,26 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B38707",
+            "Account_Number": "B38707",
             "Umbrella": "Bremont Homes",
-            "Umbrella ID": "12170878",
-            "VB_NAME": "2015429 Ontario Inc.",
+            "Umbrella_ID": "12170878",
+            "VB_Name": "2015429 Ontario Inc.",
             "OPERATINGNAME": null,
             "CITY": "WOODBRIDGE",
-            "HCRA_INITIALLICENSEDATE": "2008-05-12",
+            "HCRA_INITIALLICENSEDATE": "2008-05-12 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2019-05-13 13:00:24.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2019-05-13T13:00:24.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "4908 Highway 7",
             "TELEPHONE": "905-266-1851",
             "FAX": "905-266-1843",
             "WEBSITEURL": "www.mybremont.ca",
             "EMAIL": "prenzone@mybremont.ca",
-            "ACCOUNTNUMBER": "B38707",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 5,
             "SUMM_CONDO": 0,
             "SUMM_TOTAL": 5,
@@ -204,25 +204,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Beach20",
-            "Project Status": null,
+            "Condo_Project_Name": "Beach20",
+            "Project_Status": "Pending",
             "Location": "WASAGA BEACH",
             "Address": "878 Mosley St.",
-            "# of Units": 15,
-            "# of Terminations": null,
+            "#_of_Units": 15,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "Beach20",
-            "Project Status": null,
+            "Condo_Project_Name": "Beach20",
+            "Project_Status": "Pending",
             "Location": "WASAGA BEACH",
             "Address": "878 Mosley St.",
-            "# of Units": 15,
-            "# of Terminations": null,
+            "#_of_Units": 15,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

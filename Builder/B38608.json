@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B38608",
+            "Account_Number": "B38608",
             "Umbrella": "Sundial Homes",
-            "Umbrella ID": "2493",
-            "VB_NAME": "Sundial Homes (Ajax Audley I) Limited",
+            "Umbrella_ID": "2493",
+            "VB_Name": "Sundial Homes (Ajax Audley I) Limited",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2008-04-04",
+            "HCRA_INITIALLICENSEDATE": "2008-04-04 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2022-04-05 04:15:04.000 +0000",
-            "Expiry Date": "2022-04-05",
+            "HCRA_LICENSERENEWEDON": "2022-04-05T04:15:04.000Z",
+            "Expiry_Date": "2022-04-05 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "4576 Yonge Street",
             "TELEPHONE": "416-224-1200",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.sundialhomes.com",
             "EMAIL": "gfarber@sundialhomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 731,
+            "SUMM_FREEHOLD": 432,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 731,
+            "SUMM_TOTAL": 432,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -565,5 +565,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B38474",
+            "Account_Number": "B38474",
             "Umbrella": "Lamb Development",
-            "Umbrella ID": "12397209",
-            "VB_NAME": "330 King East Inc.",
+            "Umbrella_ID": "12397209",
+            "VB_Name": "330 King East Inc.",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2008-02-15",
+            "HCRA_INITIALLICENSEDATE": "2008-02-15 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2016-02-16 14:01:18.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2016-02-16T14:01:18.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "778 King St. W.",
             "TELEPHONE": "416-368-5262",
             "FAX": "416-368-5114",
             "WEBSITEURL": "www.thekingeast.com",
             "EMAIL": "debbie@lambdevcorp.com",
-            "ACCOUNTNUMBER": "B38474",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 30,
-            "SUMM_TOTAL": 30,
+            "SUMM_CONDO": 1,
+            "SUMM_TOTAL": 1,
             "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -281,15 +281,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The King East",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The King East",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "318 King Street East",
-            "# of Units": 215,
-            "# of Terminations": null,
+            "#_of_Units": 215,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2013-03-26"
+            "Last_Status_Update": "2013-03-26 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }
