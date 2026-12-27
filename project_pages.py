@@ -67,12 +67,28 @@ def page_of(row):
 
 OLD = "Old record, never closed"
 OLD_YEARS = 10                          # since the builder's licence ended
+DELIVERED = 0.8                         # of all the homes in the builder's projects. In December 2026 that was true of 54% of the
+#                                         active projects whose builder has no licence, and of none of its cancelled ones
 
 
-def never_closed(status, ended, today):
-    """Is a "pending" or "in progress" project a leftover? Its builder can't have been building it for ten years. ended: when the
-    builder's licence ended, or was last renewed."""
-    return status.startswith(("Pending", "In Progress")) and "Legal" not in status and bool(ended) and ended < f"{int(today[:4]) - OLD_YEARS}{today[4:]}"
+def planned(condos):
+    return sum(c["u"] for c in condos if "cancel" not in c["st"].lower())
+
+
+def never_closed(status, ended, today, homes=0, units=0):
+    """Is a "pending" or "in progress" project a leftover? Its builder can't have been building it for ten years, or for one year
+    if it already delivered its homes. ended: when the builder's licence ended, or was last renewed. homes: how many it
+    delivered. units: how many are planned in all its projects."""
+    years = 1 if units and homes >= DELIVERED * units else OLD_YEARS
+    return status.startswith(("Pending", "In Progress")) and "Legal" not in status and bool(ended) and ended < f"{int(today[:4]) - years}{today[4:]}"
+
+
+def last_homes(b, d, today):
+    """The last year a builder delivered homes, if that was two years ago or more and it had delivered about as many as it
+    planned. Its projects may be finished then. With far more homes than planned units, most were outside its condo projects,
+    so they say nothing about them. 0 otherwise."""
+    units, last = planned(d.get("condos", ())), max((y[0] for y in d.get("yr", ()) if y[1] + y[2]), default=0)
+    return last if units and DELIVERED * units <= b.get("h", 0) <= 1.5 * units and last <= int(today[:4]) - 2 else 0
 
 
 def is_active(status, name):
@@ -438,7 +454,10 @@ def checks(row, b, d, today):
         out.append(("info", "Status at HCRA", "Not in HCRA's list of condo projects. That can mean it was never offered as a condo, or is listed under another name."))
     elif active:
         text = f"Listed as {st.replace('In Progress', 'in progress').replace('Pending', 'pending')}." + (f" No change since at least {when(since)}." if since else "")
-        old, waiting = old_status(since, today), st.startswith("Pending")
+        old, waiting, last = old_status(since, today), st.startswith("Pending"), last_homes(b, d, today) if b else 0
+        if last:
+            old = False
+            text += f" Its builder has delivered {_n(b['h'], 'home')}, about as many as it planned in all its condo projects, and none after {last}. This one may be finished already, so ask what's left."
         if old:
             text += " That's a long wait, so ask what's holding it up." if waiting else \
                 " Large buildings can take that long, but HCRA's list can also be out of date, so ask when it will be finished."

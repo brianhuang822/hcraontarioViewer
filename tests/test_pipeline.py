@@ -1102,6 +1102,18 @@ def test_every_link_on_the_site_is_checked():
     assert {"site", "page", "news", "text"} == set(want.values()) and want["https://obd.hcraontario.ca/"] == "text" and not any("{" in u or " " in u for u in want)
 
 
+@pytest.mark.parametrize("group, companies, owed", [
+    ((7_467_794_572, 80_000_000), [(47_000_000, 41_000_000), (777_331, 860_814)], 47_777_331),      # claims from an unlisted company, but absurd
+    ((335_000, 335_000), [(43_267, 313_833)], 335_000),                                               # claims from an unlisted company
+    ((4_100_000, 2_350_000), [(1_000_000, 2_000_000), (8_128, 350_000)], 1_008_128),                  # the same claims, counted over and over
+    ((1_834, 26_327), [(1_834, 26_327)], 1_834), ((1_419_001, 1_257_258), [(0, 19_392)], 1_419_001), ((0, 0), [(3_438, 0)], 0)])
+def test_a_group_total_that_cannot_be_right_is_added_up_from_its_companies(group, companies, owed):
+    row = lambda v: {"owed": float(v[0]), "tca": float(v[1]), "tab": 0.0, "breach": float(v[0])}
+    own = row(group)
+    pdm.mend_debt(own, [row(c) for c in companies])
+    assert own["owed"] == own["breach"] == owed and own.get("hcra", owed) == group[0]
+
+
 # ---- old records -------------------------------------------------------------------------------
 @pytest.mark.parametrize("status, ended, old", [
     ("In Progress", "1996-05-01", True), ("Pending", "2016-12-20", True), ("In Progress", "2016-12-22", False), ("In Progress", "2026-01-01", False),
@@ -1109,6 +1121,21 @@ def test_every_link_on_the_site_is_checked():
 def test_projects_nobody_closed(status, ended, old):
     assert pages.never_closed(status, ended, "2026-12-21") is old
     assert not pages.is_active(pages.OLD, "Oak") and not pages.worth_a_page([*_project("Oak", st=pages.OLD)[:9], {}], "2026-12-21")
+
+
+@pytest.mark.parametrize("ended, homes, units, old", [
+    ("2022-05-01", 80, 100, True), ("2022-05-01", 79, 100, False), ("2022-05-01", 0, 0, False), ("2026-06-01", 100, 100, False), ("", 100, 100, False)])
+def test_projects_whose_homes_were_delivered(ended, homes, units, old):
+    assert pages.never_closed("Pending", ended, "2026-12-21", homes, units) is old
+    assert pages.planned([{"u": 80, "st": "Pending"}, {"u": 20, "st": "Completed"}, {"u": 50, "st": "Cancelled"}]) == 100
+
+
+@pytest.mark.parametrize("homes, last, said", [(100, 2022, True), (100, 2025, False), (70, 2022, False), (400, 2022, False)])
+def test_a_project_that_may_be_finished_says_so(homes, last, said):
+    row = [*_project("Oak", st="Pending")[:8], "2024-01-28", {}]
+    detail = {"condos": [{"u": 100, "st": "Pending"}], "yr": [[last, homes, 0, 0, 0, 0], [2026, 0, 0, 0, 0, 0]]}
+    level, _, text = next(c for c in pages.checks(row, {"id": "B1", "k": "b", "n": "Oak Inc.", "st": "Licensed", "h": homes}, detail, "2026-12-21") if c[1] == "Status at HCRA")
+    assert ("may be finished already" in text and f"none after {last}" in text) is said and (level == "info") is said
 
 
 # ---- home types ----------------------------------------------------------------------------

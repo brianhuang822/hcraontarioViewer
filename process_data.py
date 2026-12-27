@@ -292,6 +292,20 @@ def summary_stats(s):
     }
 
 
+def mend_debt(group, companies):
+    """HCRA's total for what a group of companies owes Tarion can be far too high: $7.5 billion for one that had $80 million in
+    claims (December 2026). Two in three totals are exactly the sum of the companies' own debts, so where one is higher it's
+    replaced by that sum. The exception is a group with claims that its listed companies don't have, as long as the total is in
+    line with them. HCRA's figure is kept in "hcra"."""
+    total = lambda k: round(sum(c[k] for c in companies), 2)
+    if not group or not 0 < total("owed") < group["owed"] - 1:
+        return
+    if group["tca"] > total("tca") + 1 and group["owed"] <= 1.5 * group["tca"]:
+        return
+    group["hcra"] = group["owed"]
+    group.update({k: total(k) for k in ("owed", "tab", "breach")})
+
+
 def is_convicted(disposition):
     d = (disposition or "").lower()
     return "convict" in d or "suspended sentence" in d or d.startswith("fine")
@@ -990,6 +1004,15 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
             uid = ""
         e["uid"] = uid or (member_of.get(e["id"], "") if e["k"] != "u" else "")
 
+    companies = {}
+    for e in entities:
+        if e["uid"] and e["own"]:
+            companies.setdefault(e["uid"], []).append(e["own"])
+    for uid, own in umbrella_stats.items():
+        mend_debt(own, companies.get(uid, []))
+    mended = [own["owed"] for own in umbrella_stats.values() if own and own.get("hcra")]
+    log(f"Groups: HCRA's total owed to Tarion doesn't fit their companies' records for {len(mended)}, so the companies are added up")
+
     # The warranty model (rating_model.py), today and as of a past year for the "biggest moves" list.
     by_group = {e["id"]: model_years(e["own"], e["yr"], list_year, older.get(e["id"])) for e in entities if e["k"] == "u"}
     by_group = {g: y for g, y in by_group.items() if y}
@@ -1048,15 +1071,21 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
             if c["n"]:
                 condo_status.setdefault(condo_key(c["n"], c["addr"]), c["st"])
     condo_changes = update_condo_history(condo_hist, condo_status, list_date)
-    left_over = set()
-    for e in entities:
-        if e["k"] == "b" and not e["st"].startswith("Licensed"):
-            ended = max(iso_date(e["summ"].get("EXPIRY_DATE")), iso_date(e["summ"].get("HCRA_LICENSERENEWEDON")))
-            for c in e["condos"]:
-                if project_pages.never_closed(c["st"], ended, today.isoformat()):
-                    c["st"] = project_pages.OLD
-                    left_over.add((c["n"], c["addr"], c["loc"]))
-    log(f"Projects: {len(left_over):,} pending or in progress at HCRA are shown as old records, because their builder's licence ended over {project_pages.OLD_YEARS} years ago")
+    left_over, current = set(), set()
+    for e in sorted(entities, key=lambda e: e["k"] == "u"):       # builders first: a group's list repeats its companies' projects
+        ended = max(iso_date(e["summ"].get("EXPIRY_DATE")), iso_date(e["summ"].get("HCRA_LICENSERENEWEDON")))
+        licensed, units = e["st"].startswith("Licensed"), project_pages.planned(e["condos"])
+        for c in e["condos"]:
+            key = (c["n"], c["addr"], c["loc"])
+            if e["k"] == "u":
+                old = key in left_over and key not in current
+            else:
+                old = not licensed and project_pages.never_closed(c["st"], ended, today.isoformat(), (e["own"] or {}).get("h", 0), units)
+                (left_over if old else current).add(key)
+            if old:
+                c["st"] = project_pages.OLD
+    log(f"Projects: {len(left_over):,} pending or in progress at HCRA are shown as old records, because their builder's licence ended"
+        f" over {project_pages.OLD_YEARS} years ago, or over a year ago after it delivered its homes")
     for e in entities:
         for c in e["condos"]:
             h = condo_hist.get(condo_key(c["n"], c["addr"])) if c["n"] else None
@@ -1230,6 +1259,10 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
             by_id[eid]["v"] = rank["s"]       # score against similar builders
 
     # Ratings and warranty figures over time (written to disk only if the build passes its checks).
+    for uid, own in umbrella_stats.items():
+        for row in rating_hist.get(uid, ()) if own and own.get("hcra") else ():
+            if row[6] == int(round(own["hcra"])):          # saved before mend_debt() was added
+                row[6] = int(round(own["owed"]))
     rating_changes = update_rating_history(rating_hist, snaps, list_date)
     for eid, hist in rating_hist.items():
         if len(hist) > 1 and eid in snaps:

@@ -813,7 +813,7 @@ function warrantyTable(b, d) {
     ['Minor claims paid', o => o ? `${fmtN(o.mi)}${o.mia ? ` <span class="muted">(${money.format(o.mia)})</span>` : ''}` : '–'],
     ['Major structural claims paid', o => o ? `${fmtN(o.ma)}${o.maa ? ` <span class="muted">(${money.format(o.maa)})</span>` : ''}` : '–'],
     ['Total paid in claims', o => o ? money.format(o.tca || 0) : '–'],
-    ['Owed to Tarion (>30 days)', o => o ? (o.owed ? `<b>${money.format(o.owed)}</b>${o.breach || o.tab ? ` <span class="muted">(breach ${money.format(o.breach)}, TAB ${money.format(o.tab)})</span>` : ''}` : money.format(0)) : '–'],
+    ['Owed to Tarion (>30 days)', o => o ? (o.owed ? `<b>${money.format(o.owed)}</b>${o.breach || o.tab ? ` <span class="muted">(breach ${money.format(o.breach)}, TAB ${money.format(o.tab)})</span>` : ''}${o.hcra ? ` <span class="muted">Added up from its companies. HCRA's total for the group, ${money.format(o.hcra)}, doesn't fit their records.</span>` : ''}` : money.format(0)) : '–'],
   ];
   let html = `<dl class="kv">`;
   for (const [label, fn] of rows) html += `<dt>${label}</dt><dd>${fn(own)}</dd>`;
