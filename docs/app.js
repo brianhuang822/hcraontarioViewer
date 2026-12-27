@@ -146,7 +146,7 @@ function ratingClass(r) {
 }
 // b.wd: the likely range runs from "worse than most" to "better than most", so the score can't say which it is.
 const scoreClass = b => (b.wd ? 's-wide' : ratingClass(b.r));
-const scoreLabel = b => (b.few ? 'Too little history to rate' : b.wd ? 'Too uncertain to call' : ratingLabel(b.r));
+const scoreLabel = b => (b.few ? 'Too little history to rate' : b.wd ? (b.r < 2 ? 'Leans low, but uncertain' : 'Too uncertain to call') : ratingLabel(b.r));
 const scoreText = b => (b.few ? 'Too little history' : b.r == null ? 'Not rated' : b.wd ? `about ${b.r.toFixed(1)}/5, uncertain` : `${b.r.toFixed(1)}/5`);
 function ratingLabel(r) {
   if (r == null) return 'Not rated';
@@ -589,7 +589,7 @@ function verdict(b) {
   if (b.w === 2) return ['bad', 'Stop and check first', `At least one serious problem is on record. Don't pay a deposit until a lawyer has looked at it.${status}`];
   if (b.w) return ['warn', 'Check before you pay', `Something on record needs an answer from ${it} or your lawyer.${status}`];
   if (b.r != null && b.r < 2 && !b.wd) return ['warn', 'Check before you pay', `No licence or money warnings, but the warranty record is worse than most. Ask how it handles repairs, and talk to recent buyers.`];
-  const record = b.few || b.r == null ? "it hasn't delivered enough homes to judge its warranty record" : b.wd ? 'its warranty record is too uncertain to call'
+  const record = b.few || b.r == null ? "it hasn't delivered enough homes to judge its warranty record" : b.wd ? (b.r < 2 ? "its warranty record leans worse than most, but there's too little of it to be sure" : 'its warranty record is too uncertain to call')
     : `its warranty record is ${ratingLabel(b.r).toLowerCase()}`;
   return ['ok', 'No warning found', `${group ? 'No' : 'Licensed, with no'} licence or money warnings, and ${record}. That isn't proof of good work, so read reviews and talk to recent buyers.`];
 }
@@ -735,7 +735,7 @@ function explain(b, d) {
   } else {
     const who = sb.basis === 'g' ? 'its related group' : b.k === 'u' ? 'this group' : 'this builder';
     const odds = oddsText(sb.cc, sb.h);
-    parts.push(b.wd ? `About ${b.r.toFixed(1)} out of 5, but too uncertain to call.` : `${b.r.toFixed(1)} out of 5 (${ratingLabel(b.r).toLowerCase()}).`);
+    parts.push(b.wd ? `About ${b.r.toFixed(1)} out of 5, but uncertain.` : `${b.r.toFixed(1)} out of 5 (${ratingLabel(b.r).toLowerCase()}).`);
     parts.push(sb.cc ? `Of ${fmtN(sb.h)} homes ${who} delivered, ${fmtN(sb.cc)} led to a chargeable conciliation: ${odds}, against ${oddsText(state.meta.pop.cc, 100)} across Ontario.`
       : `None of the ${fmtN(sb.h)} homes ${who} delivered led to a chargeable conciliation (Ontario average: ${oddsText(state.meta.pop.cc, 100)}).`);
     if (sb.x >= 1.25 || sb.x <= 0.8) parts.push(`Allowing for ${b.k === 'u' ? 'home count and timing' : 'home count, timing and related companies'}, its problem rate is ${timesText(sb.x)} the middle established builder's.`);
@@ -1356,7 +1356,7 @@ function insightsHtml(i) {
       <div class="kpi"><span class="kpi-label">Licensed builders</span><span class="kpi-value">${fmtN(m.licensed)}</span></div>
       <div class="kpi"><span class="kpi-label">With a score</span><span class="kpi-value">${fmtN(m.ratedLicensed)} <small class="muted">(${Math.round((m.ratedLicensed / m.licensed) * 100)}%)</small></span></div>
       <div class="kpi"><span class="kpi-label">Too little history for one</span><span class="kpi-value">${fmtN(m.fewLicensed)}</span></div>
-      <div class="kpi"><span class="kpi-label">Score too uncertain to call</span><span class="kpi-value">${fmtN(i.unsure)} <small class="muted">(${Math.round((i.unsure / i.rated) * 100)}% of scores)</small></span></div>
+      <div class="kpi"><span class="kpi-label">Uncertain score (grey)</span><span class="kpi-value">${fmtN(i.unsure)} <small class="muted">(${Math.round((i.unsure / i.rated) * 100)}% of scores)</small></span></div>
       <div class="kpi"><span class="kpi-label">With any warning</span><span class="kpi-value">${fmtN(i.flagged)} <small class="muted">(${Math.round((i.flagged / (i.rated + i.few + i.unrated)) * 100)}%)</small></span></div>
       <div class="kpi"><span class="kpi-label">With a serious warning</span><span class="kpi-value">${fmtN(i.serious)} <small class="muted">(${Math.round((i.serious / (i.rated + i.few + i.unrated)) * 100)}%)</small></span></div>
       <div class="kpi"><span class="kpi-label">Rated mostly on a group record</span><span class="kpi-value">${fmtN(i.groupBasis)}</span></div>

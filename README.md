@@ -8,7 +8,8 @@ cancelled condo projects, plus a transparent rating calculated from the warranty
 
 - **One search** for builders and projects. Builders that aren't licensed now are listed too, below the licensed ones.
 - **A verdict first:** each profile opens with what to do (stop, check, or no warning found), and the details stay folded.
-- **Grey scores:** a score whose likely range runs from "worse than most" to "better than most" is marked as too uncertain to call.
+- **Grey scores:** a score whose likely range runs from "worse than most" to "better than most" is marked as uncertain.
+  `tools/backtest.py` shows what grey scores meant in past years.
 - **Licence and money warnings:** a separate level (none, warning, serious) next to the score, never in it.
 - **Freehold/condo filter**, a badge for Tarion's **Homeowners' Choice Awards**, and **Check reviews** links
   that open a search on Google Maps, HomeStars and BBB (nothing is fetched or stored: their terms don't allow it).

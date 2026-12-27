@@ -288,8 +288,8 @@ def orders_text(orders):
 def score_text(b, sb):
     if "r" in b:
         lo, hi = sb["rng"]
-        if b.get("wd"):      # too uncertain to count for or against it
-            level, said = "info", f"Too uncertain to call: about {b['r']:.1f} out of 5, but its likely range runs from {lo:.1f} to {hi:.1f}, so it could be among the worst or the best. "
+        if b.get("wd"):      # too uncertain to be a warning by itself
+            level, said = "info", f"{'Leans low, but uncertain' if b['r'] < 2 else 'Too uncertain to call'}: about {b['r']:.1f} out of 5, with a likely range from {lo:.1f} to {hi:.1f}, so it could be among the worst or the best. "
         else:
             level = "warn" if b["r"] < 2 else "ok" if b["r"] >= 3 else "info"
             said = f"{b['r']:.1f} out of 5, where 3 is the middle builder (likely range {lo:.1f} to {hi:.1f}). "
@@ -598,7 +598,7 @@ def builder_html(b, d, rows):
     name, op, group = b["n"], b.get("op", ""), b["k"] == "u"
     shown = f"{op} ({name})" if op and op.lower() not in name.lower() else name
     sb, own = d.get("sb") or {}, d.get("own") or {}
-    score = "Too little history to score" if "r" not in b else f"Score too uncertain to call (about {b['r']:.1f} out of 5)" if b.get("wd") else f"Scores {b['r']:.1f} out of 5"
+    score = "Too little history to score" if "r" not in b else f"Uncertain score, about {b['r']:.1f} out of 5" if b.get("wd") else f"Scores {b['r']:.1f} out of 5"
     title = f"{op or name}: warranty record, licence and score"
     about = f"{shown}{', ' + b['c'] if b.get('c') else ''}. {score}. {'Related companies' if group else 'Licence'}, warranty claims, warnings and active condo projects, from public HCRA data."
     out = []
