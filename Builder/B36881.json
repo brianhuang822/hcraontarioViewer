@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B36881",
+            "Account_Number": "B36881",
             "Umbrella": "Greenpark Homes",
-            "Umbrella ID": "1489",
-            "VB_NAME": "Leopard Lane Development Inc.",
+            "Umbrella_ID": "1489",
+            "VB_Name": "Leopard Lane Development Inc.",
             "OPERATINGNAME": null,
             "CITY": "CONCORD",
-            "HCRA_INITIALLICENSEDATE": "2006-08-02",
+            "HCRA_INITIALLICENSEDATE": "2006-08-02 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2011-05-26 15:01:15.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2011-05-26T15:01:15.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "8700 Dufferin St.",
             "TELEPHONE": "416-736-9978",
@@ -18,18 +18,18 @@
             "WEBSITEURL": null,
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -3781,15 +3781,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Leopard Lane- Capri",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Leopard Lane- Capri",
+            "Project_Status": "Completed",
             "Location": "VAUGHAN",
             "Address": "9973 Keele St.",
-            "# of Units": 30,
-            "# of Terminations": null,
+            "#_of_Units": 30,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2010-03-03"
+            "Last_Status_Update": "2010-03-03 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

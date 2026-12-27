@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B31380",
+            "Account_Number": "B31380",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "1443808 Ontario Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "1443808 Ontario Inc.",
             "OPERATINGNAME": null,
             "CITY": "CARP",
-            "HCRA_INITIALLICENSEDATE": "2001-04-20",
+            "HCRA_INITIALLICENSEDATE": "2001-04-20 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2020-10-27 13:13:26.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2020-10-27T13:13:26.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "P.O. Box 90, 2550 Diamondview Rd.",
             "TELEPHONE": "613-229-9540",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "doug.kazda@richmondbmr.ca",
             "ACCOUNTNUMBER": "B31380",
-            "Total Outstanding Amount": 0,
+            "Total_Outstanding_Amount": 0,
             "TAB": 0,
             "BREACH": 0,
-            "SUMM_FREEHOLD": 17,
+            "SUMM_FREEHOLD": 11,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 17,
+            "SUMM_TOTAL": 11,
             "SUMM_CC": 2,
             "SUMM_MINOR": 1,
             "SUMM_MINOR_AMT": 3599.71,
@@ -72,15 +72,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Condos At Blacksmith Gate",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Condos At Blacksmith Gate",
+            "Project_Status": "Completed",
             "Location": "ARNPRIOR",
             "Address": " 16 Sheffield Rd. ",
-            "# of Units": 30,
-            "# of Terminations": null,
+            "#_of_Units": 30,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2006-10-05"
+            "Last_Status_Update": "2006-10-05 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

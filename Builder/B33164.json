@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B33164",
+            "Account_Number": "B33164",
             "Umbrella": "Tribute Communities",
-            "Umbrella ID": "10301",
-            "VB_NAME": "Bartbourne Developments Inc.",
+            "Umbrella_ID": "10301",
+            "VB_Name": "Bartbourne Developments Inc.",
             "OPERATINGNAME": null,
             "CITY": "PICKERING",
-            "HCRA_INITIALLICENSEDATE": "2003-02-28",
+            "HCRA_INITIALLICENSEDATE": "2003-02-28 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2005-03-01 13:31:56.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2005-03-01T13:31:56.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1815 Ironstone Manor, Unit 1",
             "TELEPHONE": "905-839-3500",
@@ -18,18 +18,18 @@
             "WEBSITEURL": null,
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -1377,25 +1377,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "BARTBOURNE DEVELOPMENTS INC.",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "BARTBOURNE DEVELOPMENTS INC.",
+            "Project_Status": "Completed",
             "Location": "MISSISSAUGA",
             "Address": " 4950 Albina Way ",
-            "# of Units": 68,
-            "# of Terminations": null,
+            "#_of_Units": 68,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2004-11-30"
+            "Last_Status_Update": "2004-11-30 00:00:00"
         },
         {
-            "Condo Project Name": "BARTBOURNE DEVELOPMENTS INC.",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "BARTBOURNE DEVELOPMENTS INC.",
+            "Project_Status": "Completed",
             "Location": "MISSISSAUGA",
             "Address": " 4950 Albina Way/Trudeau Ave. ",
-            "# of Units": 76,
-            "# of Terminations": null,
+            "#_of_Units": 76,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2003-11-27"
+            "Last_Status_Update": "2003-11-27 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

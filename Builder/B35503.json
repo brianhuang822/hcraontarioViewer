@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B35503",
+            "Account_Number": "B35503",
             "Umbrella": "The Downing Street Group",
-            "Umbrella ID": "12315928",
-            "VB_NAME": "Golfvest Communities (Sawmill Creek) Inc.",
+            "Umbrella_ID": "12315928",
+            "VB_Name": "Golfvest Communities (Sawmill Creek) Inc.",
             "OPERATINGNAME": "The Residences of Sawmill Creek",
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2005-06-23",
+            "HCRA_INITIALLICENSEDATE": "2005-06-23 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2023-07-19 14:55:12.000 +0000",
-            "Expiry Date": "2021-09-05",
+            "HCRA_LICENSERENEWEDON": "2023-07-19T14:55:12.000Z",
+            "Expiry_Date": "2021-09-05 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "37 Advance Rd., Ste. 100",
             "TELEPHONE": "416-248-6206",
             "FAX": "416-248-6209",
             "WEBSITEURL": "www.sawmill-creek.com",
             "EMAIL": "dano@downingstreet.com",
-            "ACCOUNTNUMBER": "B35503",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 4,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": 2,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 4,
+            "SUMM_TOTAL": 2,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -106,45 +106,46 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Residences of Sawmill Creek",
-            "Project Status": null,
-            "Location": "CAMLACHIE",
-            "Address": "3790 Lakeshore Road",
-            "# of Units": 7,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "The Residences of Sawmill Creek",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Residences of Sawmill Creek",
+            "Project_Status": "Completed",
             "Location": "CAMLACHIE",
             "Address": "3790 Lakeshore Rd.",
-            "# of Units": 3,
-            "# of Terminations": null,
+            "#_of_Units": 3,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2009-03-06"
+            "Last_Status_Update": "2009-03-06 00:00:00"
         },
         {
-            "Condo Project Name": "The Residences of Sawmill Creek",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Residences of Sawmill Creek",
+            "Project_Status": "Completed",
             "Location": "CAMLACHIE",
             "Address": "3790 Lakeshore Rd Rr 2",
-            "# of Units": 12,
-            "# of Terminations": null,
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2008-06-23"
+            "Last_Status_Update": "2008-06-23 00:00:00"
         },
         {
-            "Condo Project Name": "The Residences of Sawmill Creek",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Residences of Sawmill Creek",
+            "Project_Status": "Completed",
             "Location": "CAMLACHIE",
             "Address": "3790 Lakeshore Rd Rr 2",
-            "# of Units": 32,
-            "# of Terminations": null,
+            "#_of_Units": 32,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2006-06-23"
+            "Last_Status_Update": "2006-06-23 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Residences of Sawmill Creek",
+            "Project_Status": "Pending",
+            "Location": "CAMLACHIE",
+            "Address": "3790 Lakeshore Road",
+            "#_of_Units": 7,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

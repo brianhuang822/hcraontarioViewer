@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B35103",
+            "Account_Number": "B35103",
             "Umbrella": "Camrost-Felcorp",
-            "Umbrella ID": "1462",
-            "VB_NAME": "Dallimore Building Group Inc.",
+            "Umbrella_ID": "1462",
+            "VB_Name": "Dallimore Building Group Inc.",
             "OPERATINGNAME": "R Condos",
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2004-11-09",
+            "HCRA_INITIALLICENSEDATE": "2004-11-09 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2014-11-10 14:00:21.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2014-11-10T14:00:21.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "95 St. Clair Ave. W., Ste. 1600",
             "TELEPHONE": "416-486-1961",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.camrost-felcorp.com",
             "EMAIL": "astroud@camrost.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -485,25 +485,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Red Hot Condos Phase II",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Red Hot Condos Phase II",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "120 Dallimore Cir.",
-            "# of Units": 110,
-            "# of Terminations": null,
+            "#_of_Units": 110,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2012-02-24"
+            "Last_Status_Update": "2012-02-24 00:00:00"
         },
         {
-            "Condo Project Name": "R-Condo Project",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "R-Condo Project",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "120 Dallimore Cir.",
-            "# of Units": 114,
-            "# of Terminations": null,
+            "#_of_Units": 114,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2010-04-01"
+            "Last_Status_Update": "2010-04-01 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

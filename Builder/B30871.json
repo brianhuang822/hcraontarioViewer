@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B30871",
+            "Account_Number": "B30871",
             "Umbrella": "Laurier Homes",
-            "Umbrella ID": "1495",
-            "VB_NAME": "Laurier Homes (Windsong) Limited",
+            "Umbrella_ID": "1495",
+            "VB_Name": "Laurier Homes (Windsong) Limited",
             "OPERATINGNAME": null,
             "CITY": "CONCORD",
-            "HCRA_INITIALLICENSEDATE": "2000-08-03",
+            "HCRA_INITIALLICENSEDATE": "2000-08-03 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2015-08-04 12:00:14.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2015-08-04T12:00:14.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "150 Connie Cres., Unit 4",
             "TELEPHONE": "905-738-2009",
             "FAX": "905-738-0411",
             "WEBSITEURL": "www.laurierhomes.com",
             "EMAIL": "charlesvallance@laurierhomes.com",
-            "ACCOUNTNUMBER": "B30871",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 69,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 69,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -294,15 +294,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Windsong",
-            "Project Status": null,
+            "Condo_Project_Name": "Windsong",
+            "Project_Status": "Pending",
             "Location": "MARKHAM",
             "Address": "McCowan & 16th Avenue",
-            "# of Units": 47,
-            "# of Terminations": null,
+            "#_of_Units": 47,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

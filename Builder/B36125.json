@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B36125",
+            "Account_Number": "B36125",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Habitat for Humanity Brant",
+            "Umbrella_ID": null,
+            "VB_Name": "Habitat for Humanity Brant",
             "OPERATINGNAME": null,
             "CITY": "Brantford",
-            "HCRA_INITIALLICENSEDATE": "2005-10-03",
+            "HCRA_INITIALLICENSEDATE": "2005-10-03 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2022-10-04 04:15:07.000 +0000",
-            "Expiry Date": "2022-10-04",
+            "HCRA_LICENSERENEWEDON": "2022-10-04T04:15:07.000Z",
+            "Expiry_Date": "2022-10-04 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "80 Morton Avenue East",
             "TELEPHONE": "519-759-8600",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "http://www.habitatbn.org",
             "EMAIL": "info@habitatbrant.org",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 5,
+            "SUMM_FREEHOLD": 2,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 5,
+            "SUMM_TOTAL": 2,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -169,5 +169,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

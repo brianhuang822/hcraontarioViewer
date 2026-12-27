@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B36271",
+            "Account_Number": "B36271",
             "Umbrella": "Degagne Construction",
-            "Umbrella ID": "12541119",
-            "VB_NAME": "736916 Ontario Ltd.",
+            "Umbrella_ID": "12541119",
+            "VB_Name": "736916 Ontario Ltd.",
             "OPERATINGNAME": "DeGagne Construction",
             "CITY": "FORT FRANCES",
-            "HCRA_INITIALLICENSEDATE": "2006-04-07",
+            "HCRA_INITIALLICENSEDATE": "2006-04-07 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2009-04-08 15:00:58.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2009-04-08T15:00:58.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "P.O.Box  507",
             "TELEPHONE": "807-274-1070",
@@ -18,13 +18,13 @@
             "WEBSITEURL": "www.degagneconstruction.ca",
             "EMAIL": "jb@degagneconstruction.ca",
             "ACCOUNTNUMBER": "B36271",
-            "Total Outstanding Amount": 94115.76,
+            "Total_Outstanding_Amount": 0,
             "TAB": 0,
-            "BREACH": 94115.76,
-            "SUMM_FREEHOLD": 0,
+            "BREACH": 0,
+            "SUMM_FREEHOLD": 1,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
+            "SUMM_TOTAL": 1,
+            "SUMM_CC": 2,
             "SUMM_MINOR": 1,
             "SUMM_MINOR_AMT": 71522.34,
             "SUMM_MAJOR": 1,
@@ -104,5 +104,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

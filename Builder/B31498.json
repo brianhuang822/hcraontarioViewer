@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B31498",
+            "Account_Number": "B31498",
             "Umbrella": "Amacon",
-            "Umbrella ID": "12300231",
-            "VB_NAME": "Amacon Development (Parkway) Corp.",
+            "Umbrella_ID": "12300231",
+            "VB_Name": "Amacon Development (Parkway) Corp.",
             "OPERATINGNAME": null,
             "CITY": "VANCOUVER",
-            "HCRA_INITIALLICENSEDATE": "2001-06-04",
+            "HCRA_INITIALLICENSEDATE": "2001-06-04 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2005-06-05 12:31:02.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2005-06-05T12:31:02.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "911 Homer St., Ste. 300",
             "TELEPHONE": "416-369-9069",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.amacon.com",
             "EMAIL": "info@amacon.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 1,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -108,25 +108,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "THE CAPRI",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "THE CAPRI",
+            "Project_Status": "Completed",
             "Location": "MISSISSAUGA",
             "Address": " 1359 Rathburn Rd E ",
-            "# of Units": 229,
-            "# of Terminations": null,
+            "#_of_Units": 229,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2004-06-22"
+            "Last_Status_Update": "2004-06-22 00:00:00"
         },
         {
-            "Condo Project Name": "THE CAPRI",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "THE CAPRI",
+            "Project_Status": "Completed",
             "Location": "MISSISSAUGA",
             "Address": " 1341-1355 Rathburn Road East ",
-            "# of Units": 31,
-            "# of Terminations": null,
+            "#_of_Units": 31,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2004-05-03"
+            "Last_Status_Update": "2004-05-03 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

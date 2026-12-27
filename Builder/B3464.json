@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B3464",
+            "Account_Number": "B3464",
             "Umbrella": "Robert and Christopher Nash",
-            "Umbrella ID": "12547195",
-            "VB_NAME": "Chris Nash Building Inc.",
+            "Umbrella_ID": "12547195",
+            "VB_Name": "Chris Nash Building Inc.",
             "OPERATINGNAME": null,
             "CITY": "LANSDOWNE",
-            "HCRA_INITIALLICENSEDATE": "1986-05-05",
+            "HCRA_INITIALLICENSEDATE": "1986-05-05 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2018-06-06 12:01:03.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2018-06-06T12:01:03.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "33 Railway St., P.O. Box 126",
             "TELEPHONE": "613-659-2383",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.chrisnashbldg.com",
             "EMAIL": "nashbldg@1000island.net",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 5,
+            "SUMM_FREEHOLD": 2,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 5,
+            "SUMM_TOTAL": 2,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -97,5 +97,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

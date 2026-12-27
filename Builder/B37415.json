@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B37415",
+            "Account_Number": "B37415",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Silver Beach Developments Ltd.",
+            "Umbrella_ID": null,
+            "VB_Name": "Silver Beach Developments Ltd.",
             "OPERATINGNAME": null,
             "CITY": "Minden",
-            "HCRA_INITIALLICENSEDATE": "2007-06-12",
+            "HCRA_INITIALLICENSEDATE": "2007-06-12 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2022-06-13 04:15:29.000 +0000",
-            "Expiry Date": "2022-06-13",
+            "HCRA_LICENSERENEWEDON": "2022-06-13T04:15:29.000Z",
+            "Expiry_Date": "2022-06-13 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1007 Rays Lane",
             "TELEPHONE": "705-457-1429",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "gerry@silverbeachlife.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 26,
-            "SUMM_CONDO": 7,
-            "SUMM_TOTAL": 33,
+            "SUMM_FREEHOLD": 21,
+            "SUMM_CONDO": 6,
+            "SUMM_TOTAL": 27,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -86,45 +86,46 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Silver Beach",
-            "Project Status": null,
-            "Location": "HALIBURTON",
-            "Address": "1827 Wigamog Rd.",
-            "# of Units": 36,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Silver Beach",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Silver Beach",
+            "Project_Status": "Completed",
             "Location": "HALIBURTON",
             "Address": "54,56,58, 60, 62, 64 Webb Circle",
-            "# of Units": 6,
-            "# of Terminations": null,
+            "#_of_Units": 6,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-04-29"
+            "Last_Status_Update": "2019-04-29 00:00:00"
         },
         {
-            "Condo Project Name": "Silver Beach",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Silver Beach",
+            "Project_Status": "Completed",
             "Location": "HALIBURTON",
             "Address": "1827 Wigamog Rd.",
-            "# of Units": 6,
-            "# of Terminations": null,
+            "#_of_Units": 6,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2013-09-24"
+            "Last_Status_Update": "2013-09-24 00:00:00"
         },
         {
-            "Condo Project Name": "Silver Beach",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Silver Beach",
+            "Project_Status": "Completed",
             "Location": "HALIBURTON",
             "Address": "1827 Wigamog Rd.",
-            "# of Units": 11,
-            "# of Terminations": null,
+            "#_of_Units": 11,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2010-09-14"
+            "Last_Status_Update": "2010-09-14 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Silver Beach",
+            "Project_Status": "Pending",
+            "Location": "HALIBURTON",
+            "Address": "1827 Wigamog Rd.",
+            "#_of_Units": 36,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

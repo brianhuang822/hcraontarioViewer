@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B35625",
+            "Account_Number": "B35625",
             "Umbrella": "Quick Construction",
-            "Umbrella ID": "12546681",
-            "VB_NAME": "Paul Quick Construction Limited",
+            "Umbrella_ID": "12546681",
+            "VB_Name": "Paul Quick Construction Limited",
             "OPERATINGNAME": null,
             "CITY": "BRIGHTON",
-            "HCRA_INITIALLICENSEDATE": "2005-05-10",
+            "HCRA_INITIALLICENSEDATE": "2005-05-10 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2014-05-11 12:00:15.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2014-05-11T12:00:15.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1141 Stoney Point Rd.",
             "TELEPHONE": "613-848-0305",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.quickconstruction.ca",
             "EMAIL": "info@quickconstruction.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 2,
+            "SUMM_FREEHOLD": 1,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 2,
+            "SUMM_TOTAL": 1,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -104,5 +104,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

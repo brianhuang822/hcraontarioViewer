@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B37027",
+            "Account_Number": "B37027",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Homes By Desantis (Village) Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Homes By Desantis (Village) Inc.",
             "OPERATINGNAME": null,
             "CITY": "Grimsby",
-            "HCRA_INITIALLICENSEDATE": "2006-10-06",
+            "HCRA_INITIALLICENSEDATE": "2006-10-06 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2009-10-07 15:02:11.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2009-10-07T15:02:11.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "13 Windward Dr. Suite 501",
             "TELEPHONE": "905-664-7288",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.homesbydesantis.com",
             "EMAIL": "cdellaluna@homesbydesantis.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [],
@@ -50,15 +50,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "East Village of Stoney Creek",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "East Village of Stoney Creek",
+            "Project_Status": "Completed",
             "Location": "STONEY CREEK",
             "Address": " 170 Dewitt Rd. ",
-            "# of Units": 56,
-            "# of Terminations": null,
+            "#_of_Units": 56,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2007-06-12"
+            "Last_Status_Update": "2007-06-12 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

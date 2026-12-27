@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B35733",
+            "Account_Number": "B35733",
             "Umbrella": "Winzen",
-            "Umbrella ID": "11738955",
-            "VB_NAME": "Winzen Ancaster Homes Limited",
+            "Umbrella_ID": "11738955",
+            "VB_Name": "Winzen Ancaster Homes Limited",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2005-07-07",
+            "HCRA_INITIALLICENSEDATE": "2005-07-07 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2017-07-08 12:01:17.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2017-07-08T12:01:17.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "30 Algie Ave.",
             "TELEPHONE": "416-253-5900",
             "FAX": "416-253-1102",
             "WEBSITEURL": "www.winzen.ca",
             "EMAIL": "info@winzen.ca",
-            "ACCOUNTNUMBER": "B35733",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 42,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": 35,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 42,
+            "SUMM_TOTAL": 35,
             "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -249,15 +249,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Garden Park Towns at Tiffany",
-            "Project Status": null,
+            "Condo_Project_Name": "Garden Park Towns at Tiffany",
+            "Project_Status": "Pending",
             "Location": "ANCASTER",
             "Address": "90 Raymond Rd.",
-            "# of Units": 35,
-            "# of Terminations": null,
+            "#_of_Units": 35,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

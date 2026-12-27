@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B37504",
+            "Account_Number": "B37504",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Linx Contracting Limited",
+            "Umbrella_ID": null,
+            "VB_Name": "Linx Contracting Limited",
             "OPERATINGNAME": null,
             "CITY": "BARRIE",
-            "HCRA_INITIALLICENSEDATE": "2007-05-17",
+            "HCRA_INITIALLICENSEDATE": "2007-05-17 00:00:00",
             "LICENCE_STATUS": "Refused",
-            "HCRA_LICENSERENEWEDON": "2020-12-09 22:39:49.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2020-12-09T22:39:49.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "51 Churchill Dr., Ste. 1",
             "TELEPHONE": "705-721-0854",
@@ -18,13 +18,13 @@
             "WEBSITEURL": "www.linxcontracting.com",
             "EMAIL": "info@linxcontracting.com",
             "ACCOUNTNUMBER": "B37504",
-            "Total Outstanding Amount": 141661.74,
+            "Total_Outstanding_Amount": 0,
             "TAB": 0,
-            "BREACH": 141661.74,
-            "SUMM_FREEHOLD": 5,
+            "BREACH": 0,
+            "SUMM_FREEHOLD": 4,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 5,
-            "SUMM_CC": 2,
+            "SUMM_TOTAL": 4,
+            "SUMM_CC": 1,
             "SUMM_MINOR": 1,
             "SUMM_MINOR_AMT": 133177,
             "SUMM_MAJOR": 0,
@@ -85,5 +85,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

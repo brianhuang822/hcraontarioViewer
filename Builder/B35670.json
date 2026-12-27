@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B35670",
+            "Account_Number": "B35670",
             "Umbrella": "Cameron Properties",
-            "Umbrella ID": "12379300",
-            "VB_NAME": "Jackbuilt Inc.",
+            "Umbrella_ID": "12379300",
+            "VB_Name": "Jackbuilt Inc.",
             "OPERATINGNAME": null,
             "CITY": "LONDON",
-            "HCRA_INITIALLICENSEDATE": "2005-09-22",
+            "HCRA_INITIALLICENSEDATE": "2005-09-22 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2011-03-14 19:19:20.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2011-03-14T19:19:20.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "520 Jarvis St.",
             "TELEPHONE": "519-438-1091",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "Jackbuilt.ca",
             "EMAIL": "Bencameron@rogers.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 2,
-            "SUMM_MINOR_AMT": 34180,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 34180
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -77,25 +77,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "HYDE PARK ESTATES",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "HYDE PARK ESTATES",
+            "Project_Status": "Completed",
             "Location": "LONDON",
             "Address": "  Bayswater Cres ",
-            "# of Units": 8,
-            "# of Terminations": null,
+            "#_of_Units": 8,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2008-05-22"
+            "Last_Status_Update": "2008-05-22 00:00:00"
         },
         {
-            "Condo Project Name": "HYDE PARK ESTATES",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "HYDE PARK ESTATES",
+            "Project_Status": "Completed",
             "Location": "LONDON",
             "Address": " 1630 Bayswater Cres. ",
-            "# of Units": 15,
-            "# of Terminations": null,
+            "#_of_Units": 15,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2006-11-07"
+            "Last_Status_Update": "2006-11-07 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

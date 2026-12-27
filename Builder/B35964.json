@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B35964",
+            "Account_Number": "B35964",
             "Umbrella": "Liberty Development",
-            "Umbrella ID": "11687838",
-            "VB_NAME": "1666633 Ontario Inc.",
+            "Umbrella_ID": "11687838",
+            "VB_Name": "1666633 Ontario Inc.",
             "OPERATINGNAME": "Vista At Thornhill City Centre",
             "CITY": "MARKHAM",
-            "HCRA_INITIALLICENSEDATE": "2005-09-21",
+            "HCRA_INITIALLICENSEDATE": "2005-09-21 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2009-09-22 15:01:15.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2009-09-22T15:01:15.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1 Steelcase Road W., Ste. 8",
             "TELEPHONE": "905-731-8687",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.libertydevelopment.ca",
             "EMAIL": "info@libertydevelopment.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -552,15 +552,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Vista At Thornhill City Centre",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Vista At Thornhill City Centre",
+            "Project_Status": "Completed",
             "Location": "THORNHILL",
             "Address": " 7 North Park Rd. ",
-            "# of Units": 231,
-            "# of Terminations": null,
+            "#_of_Units": 231,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2008-03-07"
+            "Last_Status_Update": "2008-03-07 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B37622",
-            "Umbrella": "Empire Communities",
-            "Umbrella ID": "3313",
-            "VB_NAME": "Empire (Beyond the Sea) Ltd.",
+            "Account_Number": "B37622",
+            "Umbrella": "Empire Homes",
+            "Umbrella_ID": "3313",
+            "VB_Name": "Empire (Beyond the Sea) Ltd.",
             "OPERATINGNAME": null,
             "CITY": "VAUGHAN",
-            "HCRA_INITIALLICENSEDATE": "2007-06-08",
+            "HCRA_INITIALLICENSEDATE": "2007-06-08 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2016-09-12 12:01:35.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2016-09-12T12:01:35.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "125 Villarboit Cres.",
             "TELEPHONE": "905-307-8102",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.empirecommunities.com",
             "EMAIL": "dgguizzetti@empirecommunities.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 3,
-            "SUMM_TOTAL": 3,
+            "SUMM_CONDO": 4,
+            "SUMM_TOTAL": 4,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -266,8 +266,8 @@
             "OPERATINGNAME": null,
             "LICENCE_STATUS": "Expired",
             "MEMBERVBNUM": "B61458",
-            "MEMBERNAME": "ECRM Lundy\u2019s Townhomes Ltd. In it\u2019s capacity as General Partner for ECRM Lundy\u2019s Townhomes LP",
-            "MEMBEROPERATINGNAME": "ECRM Lundy\u2019s Townhomes Ltd. In it\u2019s capacity as General Partner for ECRM Lundy\u2019s Townhomes LP",
+            "MEMBERNAME": "ECRM Lundy’s Townhomes Ltd. In it’s capacity as General Partner for ECRM Lundy’s Townhomes LP",
+            "MEMBEROPERATINGNAME": "ECRM Lundy’s Townhomes Ltd. In it’s capacity as General Partner for ECRM Lundy’s Townhomes LP",
             "MEMBERLICENCESTATUS": "Licensed"
         },
         {
@@ -597,35 +597,36 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Beyond the Sea, Phase III",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Beyond the Sea, Phase III",
+            "Project_Status": "Completed",
             "Location": "ETOBICOKE",
             "Address": "2230 Lake Shore Blvd. West",
-            "# of Units": 342,
-            "# of Terminations": null,
+            "#_of_Units": 342,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2012-11-19"
+            "Last_Status_Update": "2012-11-19 00:00:00"
         },
         {
-            "Condo Project Name": "Beyond the Sea, Phase II",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Beyond the Sea, Phase II",
+            "Project_Status": "Completed",
             "Location": "ETOBICOKE",
             "Address": "2240 Lake Shore Blvd. West",
-            "# of Units": 281,
-            "# of Terminations": null,
+            "#_of_Units": 281,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2011-12-13"
+            "Last_Status_Update": "2011-12-13 00:00:00"
         },
         {
-            "Condo Project Name": "Beyond the Sea, Phase I",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Beyond the Sea, Phase I",
+            "Project_Status": "Completed",
             "Location": "ETOBICOKE",
             "Address": "15 Legion Rd.",
-            "# of Units": 208,
-            "# of Terminations": null,
+            "#_of_Units": 208,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2011-11-04"
+            "Last_Status_Update": "2011-11-04 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

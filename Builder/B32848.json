@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B32848",
+            "Account_Number": "B32848",
             "Umbrella": "Cresford Developments",
-            "Umbrella ID": "12218393",
-            "VB_NAME": "Windermere By The Lake Inc.",
+            "Umbrella_ID": "12218393",
+            "VB_Name": "Windermere By The Lake Inc.",
             "OPERATINGNAME": "Windermere By The Lake",
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2002-10-25",
+            "HCRA_INITIALLICENSEDATE": "2002-10-25 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2011-10-26 15:01:16.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2011-10-26T15:01:16.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "59 Hayden St., Ste. 200",
             "TELEPHONE": "416-971-7557",
@@ -18,18 +18,18 @@
             "WEBSITEURL": null,
             "EMAIL": "dmann@cresford.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -305,25 +305,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "WINDERMERE BY THE LAKE",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "WINDERMERE BY THE LAKE",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "15 Windermere Ave.",
-            "# of Units": 306,
-            "# of Terminations": null,
+            "#_of_Units": 306,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2007-04-11"
+            "Last_Status_Update": "2007-04-11 00:00:00"
         },
         {
-            "Condo Project Name": "WINDERMERE BY THE LAKE",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "WINDERMERE BY THE LAKE",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "The Queensway",
-            "# of Units": 104,
-            "# of Terminations": null,
+            "#_of_Units": 104,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2006-03-02"
+            "Last_Status_Update": "2006-03-02 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

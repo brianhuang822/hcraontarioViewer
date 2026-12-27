@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B33240",
+            "Account_Number": "B33240",
             "Umbrella": "Davies Smith Developments",
-            "Umbrella ID": "11762897",
-            "VB_NAME": "Citygate Two Ltd.",
+            "Umbrella_ID": "11762897",
+            "VB_Name": "Citygate Two Ltd.",
             "OPERATINGNAME": "Citygate",
             "CITY": "Mississauga",
-            "HCRA_INITIALLICENSEDATE": "2003-03-20",
+            "HCRA_INITIALLICENSEDATE": "2003-03-20 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2007-03-21 13:33:04.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2007-03-21T13:33:04.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "P.O. Box 53003 Erin Mills",
             "TELEPHONE": "416-363-1030 ext. 225",
@@ -18,18 +18,18 @@
             "WEBSITEURL": null,
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -213,15 +213,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "CITYGATE TWO",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "CITYGATE TWO",
+            "Project_Status": "Completed",
             "Location": "MISSISSAUGA",
             "Address": " 220 Burnhamthorpe Rd. W. ",
-            "# of Units": 343,
-            "# of Terminations": null,
+            "#_of_Units": 343,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2006-02-22"
+            "Last_Status_Update": "2006-02-22 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

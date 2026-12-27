@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B28696",
+            "Account_Number": "B28696",
             "Umbrella": "Tridel",
-            "Umbrella ID": "796",
-            "VB_NAME": "The Residences At The Icon Inc.",
+            "Umbrella_ID": "796",
+            "VB_Name": "The Residences At The Icon Inc.",
             "OPERATINGNAME": "The Icon",
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "1999-11-11",
+            "HCRA_INITIALLICENSEDATE": "1999-11-11 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2006-11-12 14:31:41.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2006-11-12T14:31:41.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "4800 Dufferin St., Ste. 200",
             "TELEPHONE": "(416)661-9290",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.tridel.com",
             "EMAIL": "sshapiro@deltera.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -1271,25 +1271,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "ICON 2",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "ICON 2",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": " 250 Wellington St W ",
-            "# of Units": 312,
-            "# of Terminations": null,
+            "#_of_Units": 312,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2003-10-08"
+            "Last_Status_Update": "2003-10-08 00:00:00"
         },
         {
-            "Condo Project Name": "THE ICON, PHASE I",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "THE ICON, PHASE I",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "270 Wellington St. W.",
-            "# of Units": 257,
-            "# of Terminations": null,
+            "#_of_Units": 257,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2002-06-21"
+            "Last_Status_Update": "2002-06-21 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B37682",
+            "Account_Number": "B37682",
             "Umbrella": "Baywood Homes",
-            "Umbrella ID": "3437",
-            "VB_NAME": "Baywood Homes (New England PH1) Inc.",
+            "Umbrella_ID": "3437",
+            "VB_Name": "Baywood Homes (New England PH1) Inc.",
             "OPERATINGNAME": "Baywood Homes",
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2007-06-13",
+            "HCRA_INITIALLICENSEDATE": "2007-06-13 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2016-02-02 14:00:43.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2016-02-02T14:00:43.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "247 Ellerslie Ave.",
             "TELEPHONE": "416/633-7333",
             "FAX": "416-633-7491",
             "WEBSITEURL": "www.baywoodhomes.com",
             "EMAIL": "fcanon@baywoodhomes.com",
-            "ACCOUNTNUMBER": "B37682",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 77,
-            "SUMM_TOTAL": 77,
-            "SUMM_CC": 5,
-            "SUMM_MINOR": 5,
-            "SUMM_MINOR_AMT": 60994.23,
+            "SUMM_CONDO": 8,
+            "SUMM_TOTAL": 8,
+            "SUMM_CC": 1,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 2286.13,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 60994.23
+            "SUMM_TOTAL_CLAIMS": 2286.13
         }
     ],
     "builderPDOs": [
@@ -348,25 +348,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "New England Village",
-            "Project Status": "Completed",
-            "Location": "WASAGA BEACH",
-            "Address": "  River Rd. W. ",
-            "# of Units": 39,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2014-09-18"
-        },
-        {
-            "Condo Project Name": "New England Village",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "New England Village",
+            "Project_Status": "Completed",
             "Location": "WASAGA BEACH",
             "Address": "River Rd. W.",
-            "# of Units": 57,
-            "# of Terminations": null,
+            "#_of_Units": 39,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2014-02-14"
+            "Last_Status_Update": "2014-09-18 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "New England Village",
+            "Project_Status": "Completed",
+            "Location": "WASAGA BEACH",
+            "Address": "River Rd. W.",
+            "#_of_Units": 57,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2014-02-14 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

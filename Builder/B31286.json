@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B31286",
+            "Account_Number": "B31286",
             "Umbrella": "Namara & Garden Park Homes",
-            "Umbrella ID": "11882379",
-            "VB_NAME": "1448343 Ontario Inc.",
+            "Umbrella_ID": "11882379",
+            "VB_Name": "1448343 Ontario Inc.",
             "OPERATINGNAME": "Bloor West Lofts",
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2001-01-31",
+            "HCRA_INITIALLICENSEDATE": "2001-01-31 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2003-02-01 13:30:37.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2003-02-01T13:30:37.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "c/o Namara Developments Ltd.",
             "TELEPHONE": "416-362-2922",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.gph.ca",
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -177,15 +177,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "BLOOR WEST LOFTS",
-            "Project Status": null,
+            "Condo_Project_Name": "BLOOR WEST LOFTS",
+            "Project_Status": "Pending",
             "Location": "TORONTO",
-            "Address": "1400 Bloor St. W.",
-            "# of Units": 24,
-            "# of Terminations": null,
+            "Address": " 1400 Bloor St. W. ",
+            "#_of_Units": 24,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

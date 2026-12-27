@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B34723",
+            "Account_Number": "B34723",
             "Umbrella": "Urban Renaissance",
-            "Umbrella ID": "10305",
-            "VB_NAME": "Urban Capital Corporation",
+            "Umbrella_ID": "10305",
+            "VB_Name": "Urban Capital Corporation",
             "OPERATINGNAME": "Urban Renaissance Homes",
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2004-07-15",
+            "HCRA_INITIALLICENSEDATE": "2004-07-15 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2006-07-16 12:32:22.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2006-07-16T12:32:22.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "3710 Chesswood Dr., Ste. 201",
             "TELEPHONE": "416-398-7226",
@@ -18,18 +18,18 @@
             "WEBSITEURL": null,
             "EMAIL": "toni@varonegroup.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -156,15 +156,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "URBAN RENNAISSANCE",
-            "Project Status": null,
+            "Condo_Project_Name": "URBAN RENNAISSANCE",
+            "Project_Status": "Pending",
             "Location": "TORONTO",
             "Address": "2 Sibelius Ln.",
-            "# of Units": 6,
-            "# of Terminations": null,
+            "#_of_Units": 6,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

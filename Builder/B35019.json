@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B35019",
+            "Account_Number": "B35019",
             "Umbrella": "Moldenhauer Developments",
-            "Umbrella ID": "11918483",
-            "VB_NAME": "Northmount Village Inc.",
+            "Umbrella_ID": "11918483",
+            "VB_Name": "Northmount Village Inc.",
             "OPERATINGNAME": "Northmount Village",
             "CITY": "MISSISSAUGA",
-            "HCRA_INITIALLICENSEDATE": "2004-11-25",
+            "HCRA_INITIALLICENSEDATE": "2004-11-25 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2010-11-09 19:27:58.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2010-11-09T19:27:58.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1101 Clarkson Road North, 2nd floor",
             "TELEPHONE": "416-410-5051",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.moldenhauer.ca",
             "EMAIL": "jserpa@moldenhauer.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -156,15 +156,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "NORTHMOUNT VILLAGE",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "NORTHMOUNT VILLAGE",
+            "Project_Status": "Completed",
             "Location": "MISSISSAUGA",
             "Address": " 1633 Northmount Ave ",
-            "# of Units": 30,
-            "# of Terminations": null,
+            "#_of_Units": 30,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2007-03-21"
+            "Last_Status_Update": "2007-03-21 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

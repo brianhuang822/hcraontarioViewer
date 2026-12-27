@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B37439",
+            "Account_Number": "B37439",
             "Umbrella": "The Victorian",
-            "Umbrella ID": "12541128",
-            "VB_NAME": "Aurora Heights Development Inc.",
+            "Umbrella_ID": "12541128",
+            "VB_Name": "Aurora Heights Development Inc.",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2007-07-20",
+            "HCRA_INITIALLICENSEDATE": "2007-07-20 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2011-08-03 19:49:05.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2011-08-03T19:49:05.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "6 Sherman Crt.",
             "TELEPHONE": "905-761-6000",
             "FAX": "905-761-6001",
             "WEBSITEURL": null,
             "EMAIL": null,
-            "ACCOUNTNUMBER": "B37439",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 4,
-            "SUMM_MINOR_AMT": 103613.16,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 103613.16
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -140,15 +140,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Victorian",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Victorian",
+            "Project_Status": "Completed",
             "Location": "AURORA",
             "Address": "15450 Yonge St.",
-            "# of Units": 64,
-            "# of Terminations": null,
+            "#_of_Units": 64,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2010-09-02"
+            "Last_Status_Update": "2010-09-02 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

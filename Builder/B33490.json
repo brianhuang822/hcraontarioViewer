@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B33490",
+            "Account_Number": "B33490",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Heritage Crossing Development Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Heritage Crossing Development Inc.",
             "OPERATINGNAME": null,
             "CITY": "Mississauga",
-            "HCRA_INITIALLICENSEDATE": "2003-07-10",
+            "HCRA_INITIALLICENSEDATE": "2003-07-10 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2005-07-11 12:31:47.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2005-07-11T12:31:47.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "6625 Kitimat Road",
             "TELEPHONE": "905-821-3666",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.coscorp.ca",
             "EMAIL": "cwilson@coscorp.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [],
@@ -50,15 +50,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "HERITAGE CROSSING DEVELOPMENT INC.",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "HERITAGE CROSSING DEVELOPMENT INC.",
+            "Project_Status": "Completed",
             "Location": "OAKVILLE",
             "Address": " 1551 Reeves Gate ",
-            "# of Units": 35,
-            "# of Terminations": null,
+            "#_of_Units": 35,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2004-10-22"
+            "Last_Status_Update": "2004-10-22 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

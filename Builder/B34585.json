@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B34585",
+            "Account_Number": "B34585",
             "Umbrella": "Tribute Communities",
-            "Umbrella ID": "10301",
-            "VB_NAME": "The Village of Brooklin West Inc.",
+            "Umbrella_ID": "10301",
+            "VB_Name": "The Village of Brooklin West Inc.",
             "OPERATINGNAME": "Village of Brooklin West",
             "CITY": "PICKERING",
-            "HCRA_INITIALLICENSEDATE": "2004-06-02",
+            "HCRA_INITIALLICENSEDATE": "2004-06-02 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2016-08-02 12:00:49.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2016-08-02T12:00:49.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1815 Ironstone Manor, Unit 1",
             "TELEPHONE": "905-839-3500",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.tributecommunities.com",
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 26,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 26,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -1377,15 +1377,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Village of Brooklin West Townhomes",
-            "Project Status": null,
+            "Condo_Project_Name": "The Village of Brooklin West Townhomes",
+            "Project_Status": "Pending",
             "Location": "BROOKLIN",
             "Address": "6610 Baldwin St.",
-            "# of Units": 26,
-            "# of Terminations": null,
+            "#_of_Units": 26,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

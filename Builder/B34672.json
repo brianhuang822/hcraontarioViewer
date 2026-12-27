@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B34672",
+            "Account_Number": "B34672",
             "Umbrella": "Falconcrest Homes",
-            "Umbrella ID": "4014",
-            "VB_NAME": "Davlan Construction Corporation",
+            "Umbrella_ID": "4014",
+            "VB_Name": "Davlan Construction Corporation",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2004-07-08",
+            "HCRA_INITIALLICENSEDATE": "2004-07-08 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2007-07-09 13:31:13.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2007-07-09T13:31:13.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "955 Wilson Ave., Unit 1",
             "TELEPHONE": "416-638-5980",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.falconcresthomes.com",
             "EMAIL": "pdiluca@dilucagroup.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -474,25 +474,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "DAVENPORT VILLAGE, Phase II",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "DAVENPORT VILLAGE, Phase II",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "21 Foundry Ave.",
-            "# of Units": 80,
-            "# of Terminations": null,
+            "#_of_Units": 80,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2007-12-04"
+            "Last_Status_Update": "2007-12-04 00:00:00"
         },
         {
-            "Condo Project Name": "DAVENPORT VILLAGE",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "DAVENPORT VILLAGE",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "10-75 Turntable Cres",
-            "# of Units": 132,
-            "# of Terminations": null,
+            "#_of_Units": 132,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2006-12-27"
+            "Last_Status_Update": "2006-12-27 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

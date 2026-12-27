@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B38085",
-            "Umbrella": "Tridel",
-            "Umbrella ID": "796",
-            "VB_NAME": "Residences Of Avonshire Inc.",
+            "Account_Number": "B38085",
+            "Umbrella": null,
+            "Umbrella_ID": null,
+            "VB_Name": "Residences Of Avonshire Inc.",
             "OPERATINGNAME": null,
-            "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2007-09-07",
+            "CITY": "Toronto",
+            "HCRA_INITIALLICENSEDATE": "2007-09-07 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2018-09-08 12:01:01.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2026-10-26T17:01:41.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
-            "ADDRESS": "4800 Dufferin St. Suite 200",
+            "ADDRESS": "4800 Dufferin Street, Suite 200",
             "TELEPHONE": "416-661-9290",
             "FAX": "416-661-8923",
             "WEBSITEURL": "www.tridel.com",
             "EMAIL": "sshapiro@deltera.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 472,
-            "SUMM_TOTAL": 472,
+            "SUMM_CONDO": 3,
+            "SUMM_TOTAL": 3,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -1271,35 +1271,36 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Aristo At Avonshire Condominium",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Aristo At Avonshire Condominium",
+            "Project_Status": "Completed",
             "Location": "NORTH YORK",
             "Address": "120 Harrison Garden Blvd.",
-            "# of Units": 472,
-            "# of Terminations": null,
+            "#_of_Units": 472,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2014-08-08"
+            "Last_Status_Update": "2014-08-08 00:00:00"
         },
         {
-            "Condo Project Name": "Avonshire Parkside Townhomes",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Avonshire Parkside Townhomes",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "115 Harrison Garden Blvd./5/7/9 Oakburn Cres",
-            "# of Units": 51,
-            "# of Terminations": null,
+            "#_of_Units": 51,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2011-11-30"
+            "Last_Status_Update": "2011-11-30 00:00:00"
         },
         {
-            "Condo Project Name": "Residences of Avonshire",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Residences of Avonshire",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "100 Harrison Garden Blvd.",
-            "# of Units": 456,
-            "# of Terminations": null,
+            "#_of_Units": 456,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2011-05-31"
+            "Last_Status_Update": "2011-05-31 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

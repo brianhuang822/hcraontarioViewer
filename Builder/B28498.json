@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B28498",
+            "Account_Number": "B28498",
             "Umbrella": "Z Group",
-            "Umbrella ID": "3328",
-            "VB_NAME": "Coventry Walk Inc.",
+            "Umbrella_ID": "3328",
+            "VB_Name": "Coventry Walk Inc.",
             "OPERATINGNAME": "Coventry Walk",
             "CITY": "LONDON",
-            "HCRA_INITIALLICENSEDATE": "2000-02-18",
+            "HCRA_INITIALLICENSEDATE": "2000-02-18 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2008-04-02 13:31:06.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2008-04-02T13:31:06.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1135 Adelaide St. N., 3rd Flr.",
             "TELEPHONE": "(519)673-1730",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.zgroup.ca",
             "EMAIL": "zgroup@zgroup.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -605,55 +605,56 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Coventry Walks",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Coventry Walks",
+            "Project_Status": "Completed",
             "Location": "LONDON",
             "Address": " 2025 Meadowgate Blvd ",
-            "# of Units": 11,
-            "# of Terminations": null,
+            "#_of_Units": 11,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2006-01-23"
+            "Last_Status_Update": "2006-01-23 00:00:00"
         },
         {
-            "Condo Project Name": "COVENTRY WALK",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "COVENTRY WALK",
+            "Project_Status": "Completed",
             "Location": "LONDON",
             "Address": " 2025 Meadowgate Blvd ",
-            "# of Units": 19,
-            "# of Terminations": null,
+            "#_of_Units": 19,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2005-02-14"
+            "Last_Status_Update": "2005-02-14 00:00:00"
         },
         {
-            "Condo Project Name": "COVENTRY WALK",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "COVENTRY WALK",
+            "Project_Status": "Completed",
             "Location": "LONDON",
             "Address": " 2025 Meadowgate Blvd ",
-            "# of Units": 19,
-            "# of Terminations": null,
+            "#_of_Units": 19,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2004-02-09"
+            "Last_Status_Update": "2004-02-09 00:00:00"
         },
         {
-            "Condo Project Name": "COVENTRY WALK",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "COVENTRY WALK",
+            "Project_Status": "Completed",
             "Location": "LONDON",
             "Address": "2025 Meadowgate Blvd",
-            "# of Units": 28,
-            "# of Terminations": null,
+            "#_of_Units": 28,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2003-04-14"
+            "Last_Status_Update": "2003-04-14 00:00:00"
         },
         {
-            "Condo Project Name": "COVENTRY WALK",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "COVENTRY WALK",
+            "Project_Status": "Completed",
             "Location": "LONDON",
             "Address": "2025 Meadowgate Rd.",
-            "# of Units": 36,
-            "# of Terminations": null,
+            "#_of_Units": 36,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2000-10-20"
+            "Last_Status_Update": "2000-10-20 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

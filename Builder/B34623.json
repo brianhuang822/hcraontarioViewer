@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B34623",
+            "Account_Number": "B34623",
             "Umbrella": "FRAM Building Group",
-            "Umbrella ID": "1480",
-            "VB_NAME": "F.S. Collingwood Construction Inc.",
+            "Umbrella_ID": "1480",
+            "VB_Name": "F.S. Collingwood Construction Inc.",
             "OPERATINGNAME": "The Shipyards",
             "CITY": "MISSISSAUGA",
-            "HCRA_INITIALLICENSEDATE": "2004-07-30",
+            "HCRA_INITIALLICENSEDATE": "2004-07-30 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2014-07-31 13:00:16.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2014-07-31T13:00:16.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "141 Lakeshore Rd. E., Top Floor",
             "TELEPHONE": "416-747-9661",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.framhomes.com",
             "EMAIL": "slorimer@framgroup.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -559,25 +559,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Mackinaw-A",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Mackinaw-A",
+            "Project_Status": "Completed",
             "Location": "COLLINGWOOD",
             "Address": "North Maple St./West Mount Mews",
-            "# of Units": 48,
-            "# of Terminations": null,
+            "#_of_Units": 48,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2011-03-28"
+            "Last_Status_Update": "2011-03-28 00:00:00"
         },
         {
-            "Condo Project Name": "Mackinaw-C",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Mackinaw-C",
+            "Project_Status": "Completed",
             "Location": "COLLINGWOOD",
             "Address": "North Maple St., & Montclair Mews",
-            "# of Units": 24,
-            "# of Terminations": null,
+            "#_of_Units": 24,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2009-11-27"
+            "Last_Status_Update": "2009-11-27 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

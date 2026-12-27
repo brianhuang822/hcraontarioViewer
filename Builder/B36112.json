@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B36112",
+            "Account_Number": "B36112",
             "Umbrella": "Pinewood Group",
-            "Umbrella ID": "12539719",
-            "VB_NAME": "Wedgewood Builders of Niagara Limited",
+            "Umbrella_ID": "12539719",
+            "VB_Name": "Wedgewood Builders of Niagara Limited",
             "OPERATINGNAME": null,
             "CITY": "Niagara Falls",
-            "HCRA_INITIALLICENSEDATE": "2006-02-02",
+            "HCRA_INITIALLICENSEDATE": "2006-02-02 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2024-01-16 16:45:21.000 +0000",
-            "Expiry Date": "2021-07-03",
+            "HCRA_LICENSERENEWEDON": "2024-12-31T13:21:00.000Z",
+            "Expiry_Date": "2021-07-03 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "2125 Fruitbelt Parkway",
             "TELEPHONE": "905-262-2222",
@@ -18,18 +18,18 @@
             "WEBSITEURL": " ",
             "EMAIL": "imemme@pinewoodniagarabuilders.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -115,55 +115,56 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "West Meadow Phase II",
-            "Project Status": null,
-            "Location": "NIAGARA FALLS",
-            "Address": "Montrose Road",
-            "# of Units": 22,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "TBD",
-            "Project Status": null,
-            "Location": "FORT ERIE",
-            "Address": "672 Edgemere Rd.",
-            "# of Units": 21,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Delpina Gardens",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Delpina Gardens",
+            "Project_Status": "Completed",
             "Location": "NIAGARA FALLS",
             "Address": "6753 O' Neil St",
-            "# of Units": 10,
-            "# of Terminations": null,
+            "#_of_Units": 10,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2008-06-03"
+            "Last_Status_Update": "2008-06-03 00:00:00"
         },
         {
-            "Condo Project Name": "West Meadow",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "West Meadow",
+            "Project_Status": "Completed",
             "Location": "NIAGARA FALLS",
             "Address": "4291 Montrose Rd",
-            "# of Units": 14,
-            "# of Terminations": null,
+            "#_of_Units": 14,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2005-11-15"
+            "Last_Status_Update": "2005-11-15 00:00:00"
         },
         {
-            "Condo Project Name": "Jones Creek",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Jones Creek",
+            "Project_Status": "Completed",
             "Location": "NIAGARA FALLS",
             "Address": "4336 Kalar Rd",
-            "# of Units": 13,
-            "# of Terminations": null,
+            "#_of_Units": 13,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2005-03-11"
+            "Last_Status_Update": "2005-03-11 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "TBD",
+            "Project_Status": "Pending",
+            "Location": "FORT ERIE",
+            "Address": "672 Edgemere Rd.",
+            "#_of_Units": 21,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "West Meadow Phase II",
+            "Project_Status": "Pending",
+            "Location": "NIAGARA FALLS",
+            "Address": "Montrose Road",
+            "#_of_Units": 22,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

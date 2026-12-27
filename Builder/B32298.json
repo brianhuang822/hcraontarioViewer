@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B32298",
+            "Account_Number": "B32298",
             "Umbrella": "Barry Wade Homes",
-            "Umbrella ID": "12539883",
-            "VB_NAME": "776497 Ontario Limited",
+            "Umbrella_ID": "12539883",
+            "VB_Name": "776497 Ontario Limited",
             "OPERATINGNAME": null,
             "CITY": "Port Burwell",
-            "HCRA_INITIALLICENSEDATE": "2002-08-07",
+            "HCRA_INITIALLICENSEDATE": "2002-08-07 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2019-08-08 13:00:03.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2019-08-08T13:00:03.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "PO Box 355",
             "TELEPHONE": "519-268-2995",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.barrywade.ca",
             "EMAIL": "barry@barrywade.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 24,
+            "SUMM_FREEHOLD": 16,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 24,
+            "SUMM_TOTAL": 16,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -84,15 +84,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Village on the Thames",
-            "Project Status": null,
+            "Condo_Project_Name": "Village on the Thames",
+            "Project_Status": "Pending",
             "Location": "DORCHESTER",
             "Address": "4700 Hamilton Rd.",
-            "# of Units": 55,
-            "# of Terminations": null,
+            "#_of_Units": 55,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

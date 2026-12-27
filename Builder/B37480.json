@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B37480",
+            "Account_Number": "B37480",
             "Umbrella": "Chestnut Hill Developments",
-            "Umbrella ID": "9627",
-            "VB_NAME": "SR & R Bay Ridges (Two) Ltd.",
+            "Umbrella_ID": "9627",
+            "VB_Name": "SR & R Bay Ridges (Two) Ltd.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2007-04-30",
+            "HCRA_INITIALLICENSEDATE": "2007-04-30 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2023-05-01 05:00:10.000 +0000",
-            "Expiry Date": "2023-05-01",
+            "HCRA_LICENSERENEWEDON": "2023-05-01T05:00:10.000Z",
+            "Expiry_Date": "2023-05-01 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "150 Ferrand Drive",
             "TELEPHONE": "416-499-9995",
             "FAX": "416-499-1844",
             "WEBSITEURL": null,
             "EMAIL": "mark.gossin@chestnuthillhomes.ca",
-            "ACCOUNTNUMBER": "B37480",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 2,
-            "SUMM_CONDO": 434,
-            "SUMM_TOTAL": 436,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": 0,
+            "SUMM_CONDO": 432,
+            "SUMM_TOTAL": 432,
             "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -468,45 +468,46 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "San Francisco by the Bay",
-            "Project Status": null,
+            "Condo_Project_Name": "San Francisco 3",
+            "Project_Status": "Completed",
             "Location": "PICKERING",
-            "Address": "   ",
-            "# of Units": 10,
-            "# of Terminations": null,
+            "Address": "1255 Bayly St.",
+            "#_of_Units": 263,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": "2020-02-19 00:00:00"
         },
         {
-            "Condo Project Name": "San Francisco 3",
-            "Project Status": "Completed",
-            "Location": "PICKERING",
-            "Address": " 1255 Bayly St. ",
-            "# of Units": 263,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-02-19"
-        },
-        {
-            "Condo Project Name": "San Francisco 2",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "San Francisco 2",
+            "Project_Status": "Completed",
             "Location": "PICKERING",
             "Address": "1215 Bayly St.",
-            "# of Units": 169,
-            "# of Terminations": null,
+            "#_of_Units": 169,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-05-11"
+            "Last_Status_Update": "2017-05-11 00:00:00"
         },
         {
-            "Condo Project Name": "San Francisco by the Bay",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "San Francisco by the Bay",
+            "Project_Status": "Completed",
             "Location": "PICKERING",
             "Address": "1235 Bayly St.",
-            "# of Units": 235,
-            "# of Terminations": null,
+            "#_of_Units": 235,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2012-06-05"
+            "Last_Status_Update": "2012-06-05 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "San Francisco by the Bay",
+            "Project_Status": "Pending",
+            "Location": "PICKERING",
+            "Address": "   ",
+            "#_of_Units": 10,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

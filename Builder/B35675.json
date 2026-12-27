@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B35675",
+            "Account_Number": "B35675",
             "Umbrella": "Vandyk Properties",
-            "Umbrella ID": "3326",
-            "VB_NAME": "Vandyk - West Park Village Limited",
+            "Umbrella_ID": "3326",
+            "VB_Name": "Vandyk - West Park Village Limited",
             "OPERATINGNAME": null,
             "CITY": "MISSISSAUGA",
-            "HCRA_INITIALLICENSEDATE": "2005-05-19",
+            "HCRA_INITIALLICENSEDATE": "2005-05-19 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2019-05-20 13:00:09.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2019-05-20T13:00:09.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1944 Fowler Dr.",
             "TELEPHONE": "(905)823-4606",
             "FAX": "(905)823-4014",
             "WEBSITEURL": "www.vandyk.com",
             "EMAIL": "rma@vandyk.com",
-            "ACCOUNTNUMBER": "B35675",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 137,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": 24,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 137,
+            "SUMM_TOTAL": 24,
             "SUMM_CC": 2,
-            "SUMM_MINOR": 1,
-            "SUMM_MINOR_AMT": 823.62,
+            "SUMM_MINOR": 0,
+            "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 823.62
+            "SUMM_TOTAL_CLAIMS": 0
         }
     ],
     "builderPDOs": [
@@ -468,35 +468,36 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "West Park Village",
-            "Project Status": null,
-            "Location": "COBOURG",
-            "Address": "Leslie St./Charles Wilson Pkwy.",
-            "# of Units": 32,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "West Park Village",
-            "Project Status": null,
-            "Location": "COBOURG",
-            "Address": "Wilkin's Gate",
-            "# of Units": 23,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Vandyk West Park Village Block 65",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Vandyk West Park Village Block 65",
+            "Project_Status": "Completed",
             "Location": "COBOURG",
             "Address": "740 Carlisle St.",
-            "# of Units": 25,
-            "# of Terminations": null,
+            "#_of_Units": 25,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2010-11-25"
+            "Last_Status_Update": "2010-11-25 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "West Park Village",
+            "Project_Status": "Pending",
+            "Location": "COBOURG",
+            "Address": "Leslie St./Charles Wilson Pkwy.",
+            "#_of_Units": 32,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "West Park Village",
+            "Project_Status": "Pending",
+            "Location": "COBOURG",
+            "Address": "Wilkin's Gate",
+            "#_of_Units": 23,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

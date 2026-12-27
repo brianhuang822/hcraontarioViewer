@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B36758",
+            "Account_Number": "B36758",
             "Umbrella": "Baywood Homes",
-            "Umbrella ID": "3437",
-            "VB_NAME": "Beach House Builders Limited",
+            "Umbrella_ID": "3437",
+            "VB_Name": "Beach House Builders Limited",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2007-11-02",
+            "HCRA_INITIALLICENSEDATE": "2007-11-02 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2013-07-21 12:00:30.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2013-07-21T12:00:30.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1140 Sheppard Ave. W., Unit 13",
             "TELEPHONE": "416-633-7333",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.baywoodhomes.com",
             "EMAIL": "fcanon@baywoodhomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -348,15 +348,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Beach House Resort",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Beach House Resort",
+            "Project_Status": "Completed",
             "Location": "WASAGA BEACH",
-            "Address": "15 30th STREET NORTH",
-            "# of Units": 8,
-            "# of Terminations": null,
+            "Address": " 15 30th STREET NORTH ",
+            "#_of_Units": 8,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2012-01-11"
+            "Last_Status_Update": "2012-01-11 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }
