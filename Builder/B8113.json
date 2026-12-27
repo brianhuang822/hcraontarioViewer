@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B8113",
+            "Account_Number": "B8113",
             "Umbrella": "Kaneff Homes",
-            "Umbrella ID": "3462",
-            "VB_NAME": "Kaneff Homes Inc.",
+            "Umbrella_ID": "3462",
+            "VB_Name": "Kaneff Homes Inc.",
             "OPERATINGNAME": null,
             "CITY": "BRAMPTON",
-            "HCRA_INITIALLICENSEDATE": "1985-06-13",
+            "HCRA_INITIALLICENSEDATE": "1985-06-13 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2003-07-14 12:30:48.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2003-07-14T12:30:48.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "8501 Mississauga Rd., Ste. 200",
             "TELEPHONE": "(905)454-0221",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.kaneff.com",
             "EMAIL": "info@kaneff.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -136,45 +136,46 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": null,
-            "Project Status": "Completed",
+            "Condo_Project_Name": null,
+            "Project_Status": "Completed",
             "Location": "BRAMPTON",
             "Address": "320 Mill St.S.",
-            "# of Units": 140,
-            "# of Terminations": null,
+            "#_of_Units": 140,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1988-05-24"
+            "Last_Status_Update": "1988-05-24 00:00:00"
         },
         {
-            "Condo Project Name": null,
-            "Project Status": "Completed",
+            "Condo_Project_Name": null,
+            "Project_Status": "Completed",
             "Location": "BRAMPTON",
             "Address": "310 Mill St. S.",
-            "# of Units": 138,
-            "# of Terminations": null,
+            "#_of_Units": 138,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1988-02-15"
+            "Last_Status_Update": "1988-02-15 00:00:00"
         },
         {
-            "Condo Project Name": null,
-            "Project Status": "Completed",
+            "Condo_Project_Name": null,
+            "Project_Status": "Completed",
             "Location": "BRAMPTON",
             "Address": "55 Stornwood Crt.",
-            "# of Units": 107,
-            "# of Terminations": null,
+            "#_of_Units": 107,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1987-03-31"
+            "Last_Status_Update": "1987-03-31 00:00:00"
         },
         {
-            "Condo Project Name": null,
-            "Project Status": "In Progress",
+            "Condo_Project_Name": null,
+            "Project_Status": "In Progress",
             "Location": "BRAMPTON",
             "Address": "330 Elgin St.",
-            "# of Units": 141,
-            "# of Terminations": null,
+            "#_of_Units": 141,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

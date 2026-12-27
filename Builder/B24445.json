@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B24445",
+            "Account_Number": "B24445",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "1057817 Ontario Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "1057817 Ontario Inc.",
             "OPERATINGNAME": "C.B.I.M. Developments",
             "CITY": "ANCASTER",
-            "HCRA_INITIALLICENSEDATE": "1994-11-28",
+            "HCRA_INITIALLICENSEDATE": "1994-11-28 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2004-11-29 13:31:00.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2004-11-29T13:31:00.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "Fiddlers Green, P.O. Box 81010",
             "TELEPHONE": "(905)648-9052",
@@ -18,18 +18,18 @@
             "WEBSITEURL": null,
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -93,15 +93,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "ANCASTER GARDENS",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "ANCASTER GARDENS",
+            "Project_Status": "Completed",
             "Location": "ANCASTER",
             "Address": "970 Golf Links Road",
-            "# of Units": 30,
-            "# of Terminations": null,
+            "#_of_Units": 30,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1996-02-15"
+            "Last_Status_Update": "1996-02-15 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

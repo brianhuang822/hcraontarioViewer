@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B20986",
+            "Account_Number": "B20986",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Fred Berkhuizen",
+            "Umbrella_ID": null,
+            "VB_Name": "Fred Berkhuizen",
             "OPERATINGNAME": "Berkhuizen",
             "CITY": "Corbyville",
-            "HCRA_INITIALLICENSEDATE": "1991-06-11",
+            "HCRA_INITIALLICENSEDATE": "1991-06-11 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2022-06-12 04:15:04.000 +0000",
-            "Expiry Date": "2022-06-12",
+            "HCRA_LICENSERENEWEDON": "2022-06-12T04:15:04.000Z",
+            "Expiry_Date": "2022-06-12 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "2663 Harmony Road",
             "TELEPHONE": "613-961-9066",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "berkhuizenconst@hotmail.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 4,
+            "SUMM_FREEHOLD": 2,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 4,
+            "SUMM_TOTAL": 2,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -57,5 +57,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

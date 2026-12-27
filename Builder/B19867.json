@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B19867",
+            "Account_Number": "B19867",
             "Umbrella": "Camrost-Felcorp",
-            "Umbrella ID": "1462",
-            "VB_NAME": "Cam-Valley Homes Limited",
+            "Umbrella_ID": "1462",
+            "VB_Name": "Cam-Valley Homes Limited",
             "OPERATINGNAME": "Camrost 2000/felcorp",
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "1980-12-01",
+            "HCRA_INITIALLICENSEDATE": "1980-12-01 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "1997-04-04 10:59:58.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "1997-04-04T10:59:58.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "250 Davisville Ave., Suite 401",
             "TELEPHONE": "(416)486-1961",
@@ -18,18 +18,18 @@
             "WEBSITEURL": null,
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -499,15 +499,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "THE TOWNMANORS OF SAWMILL VALL",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "THE TOWNMANORS OF SAWMILL VALL",
+            "Project_Status": "Completed",
             "Location": "MISSISSAUGA",
             "Address": "1735 The College Way",
-            "# of Units": 24,
-            "# of Terminations": null,
+            "#_of_Units": 24,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1994-05-31"
+            "Last_Status_Update": "1994-05-31 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

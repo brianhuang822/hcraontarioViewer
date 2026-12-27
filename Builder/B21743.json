@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B21743",
+            "Account_Number": "B21743",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "703351 Ontario Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "703351 Ontario Inc.",
             "OPERATINGNAME": "S.M. Dawson Construction",
             "CITY": "Simcoe",
-            "HCRA_INITIALLICENSEDATE": "1991-12-17",
+            "HCRA_INITIALLICENSEDATE": "1991-12-17 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2009-12-18 16:00:59.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2009-12-18T16:00:59.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "108 Talbot St. N.",
             "TELEPHONE": "(519)426-9130",
@@ -18,18 +18,18 @@
             "WEBSITEURL": null,
             "EMAIL": "dawson@nornet.on.ca",
             "ACCOUNTNUMBER": "B21743",
-            "Total Outstanding Amount": 3789.66,
+            "Total_Outstanding_Amount": 3789.66,
             "TAB": 0,
             "BREACH": 3789.66,
-            "SUMM_FREEHOLD": 0,
+            "SUMM_FREEHOLD": 1,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
+            "SUMM_TOTAL": 1,
+            "SUMM_CC": 1,
             "SUMM_MINOR": 1,
-            "SUMM_MINOR_AMT": 848.42,
+            "SUMM_MINOR_AMT": 3240.42,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 848.42
+            "SUMM_TOTAL_CLAIMS": 3240.42
         }
     ],
     "builderPDOs": [
@@ -64,5 +64,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

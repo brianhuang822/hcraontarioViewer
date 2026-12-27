@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B23862",
+            "Account_Number": "B23862",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Pelican Management Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Pelican Management Inc.",
             "OPERATINGNAME": null,
             "CITY": "MARKHAM",
-            "HCRA_INITIALLICENSEDATE": "1994-05-12",
+            "HCRA_INITIALLICENSEDATE": "1994-05-12 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "1999-05-14 09:59:58.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "1999-05-14T09:59:58.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "90c Centurian Dr., Ste. 212",
             "TELEPHONE": "(905)477-4507",
@@ -18,18 +18,18 @@
             "WEBSITEURL": null,
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -72,35 +72,36 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "GRAND HARBOUR 3",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "GRAND HARBOUR 3",
+            "Project_Status": "Completed",
             "Location": "ETOBICOKE",
             "Address": " 2289 Lakeshore Blvd. W. ",
-            "# of Units": 31,
-            "# of Terminations": null,
+            "#_of_Units": 31,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1993-07-05"
+            "Last_Status_Update": "1993-07-05 00:00:00"
         },
         {
-            "Condo Project Name": "GRAND HARBOUR",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "GRAND HARBOUR",
+            "Project_Status": "Completed",
             "Location": "ETOBICOKE",
             "Address": "2287 Lakeshore Bv w",
-            "# of Units": 119,
-            "# of Terminations": null,
+            "#_of_Units": 119,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1992-07-02"
+            "Last_Status_Update": "1992-07-02 00:00:00"
         },
         {
-            "Condo Project Name": "GRAND HARBOUR",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "GRAND HARBOUR",
+            "Project_Status": "Completed",
             "Location": "ETOBICOKE",
             "Address": "2285 Lakeshore Blvd. W.",
-            "# of Units": 279,
-            "# of Terminations": null,
+            "#_of_Units": 279,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1991-05-07"
+            "Last_Status_Update": "1991-05-07 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

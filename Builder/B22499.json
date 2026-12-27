@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B22499",
+            "Account_Number": "B22499",
             "Umbrella": "Great Gulf Homes",
-            "Umbrella ID": "1487",
-            "VB_NAME": "Keystone Development Corp.",
+            "Umbrella_ID": "1487",
+            "VB_Name": "Keystone Development Corp.",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "1992-09-28",
+            "HCRA_INITIALLICENSEDATE": "1992-09-28 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "1995-09-30 09:59:58.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "1995-09-30T09:59:58.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "3751 Victoria Park Ave.",
             "TELEPHONE": "(416)449-1340",
@@ -18,18 +18,18 @@
             "WEBSITEURL": null,
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -1208,25 +1208,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "THOMAS STREET",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "THOMAS STREET",
+            "Project_Status": "Completed",
             "Location": "MISSISSAUGA",
             "Address": "2555 Thomas Street",
-            "# of Units": 65,
-            "# of Terminations": null,
+            "#_of_Units": 65,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1994-12-28"
+            "Last_Status_Update": "1994-12-28 00:00:00"
         },
         {
-            "Condo Project Name": "THOMAS GROVE",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "THOMAS GROVE",
+            "Project_Status": "Completed",
             "Location": "MISSISSAUGA",
             "Address": "2555 Thomas St.",
-            "# of Units": 52,
-            "# of Terminations": null,
+            "#_of_Units": 52,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1994-02-23"
+            "Last_Status_Update": "1994-02-23 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

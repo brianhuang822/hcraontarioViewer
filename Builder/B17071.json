@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B17071",
+            "Account_Number": "B17071",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Glen D. McAulay",
+            "Umbrella_ID": null,
+            "VB_Name": "Glen D. McAulay",
             "OPERATINGNAME": null,
             "CITY": "Gravenhurst",
-            "HCRA_INITIALLICENSEDATE": "1989-02-10",
+            "HCRA_INITIALLICENSEDATE": "1989-02-10 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2023-02-12 04:15:06.000 +0000",
-            "Expiry Date": "2023-02-11",
+            "HCRA_LICENSERENEWEDON": "2023-02-12T04:15:06.000Z",
+            "Expiry_Date": "2023-02-11 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "P.O Box 718",
             "TELEPHONE": "705-646-3280",
@@ -18,18 +18,18 @@
             "WEBSITEURL": null,
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 1,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 1,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -57,5 +57,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

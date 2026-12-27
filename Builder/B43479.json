@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B43479",
-            "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Dalron CRM Inc.",
+            "Account_Number": "B43479",
+            "Umbrella": "Dalron Construction",
+            "Umbrella_ID": "12021285",
+            "VB_Name": "Dalron CRM Inc.",
             "OPERATINGNAME": null,
             "CITY": "Sudbury",
-            "HCRA_INITIALLICENSEDATE": "2014-07-16",
+            "HCRA_INITIALLICENSEDATE": "2014-07-16 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2023-04-19 16:53:32.000 +0000",
-            "Expiry Date": "2022-07-17",
+            "HCRA_LICENSERENEWEDON": "2023-04-19T16:53:32.000Z",
+            "Expiry_Date": "2022-07-17 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "130 Elm Street",
             "TELEPHONE": "705-560-9770",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.dalron.com",
             "EMAIL": "motto@dalron.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -93,25 +93,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Mallards Green",
-            "Project Status": "Completed",
-            "Location": "SUDBURY",
-            "Address": " 2279 Mallard Landing ",
-            "# of Units": 18,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-08-14"
-        },
-        {
-            "Condo Project Name": "Mallards Green",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Mallards Green",
+            "Project_Status": "Completed",
             "Location": "SUDBURY",
             "Address": "  Mallard Landing ",
-            "# of Units": 2,
-            "# of Terminations": null,
+            "#_of_Units": 2,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
+            "Last_Status_Update": "2022-07-26 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Mallards Green",
+            "Project_Status": "Completed",
+            "Location": "SUDBURY",
+            "Address": " 2279 Mallard Landing ",
+            "#_of_Units": 18,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "2017-08-14 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B45725",
+            "Account_Number": "B45725",
             "Umbrella": "Stateview Homes",
-            "Umbrella ID": "12545762",
-            "VB_NAME": "Stateview Homes (Kings Landing) Inc.",
+            "Umbrella_ID": "12545762",
+            "VB_Name": "Stateview Homes (Kings Landing) Inc.",
             "OPERATINGNAME": null,
             "CITY": "Woodbridge",
-            "HCRA_INITIALLICENSEDATE": "2018-10-29",
+            "HCRA_INITIALLICENSEDATE": "2018-10-29 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2022-10-30 04:15:13.000 +0000",
-            "Expiry Date": "2022-10-30",
+            "HCRA_LICENSERENEWEDON": "2022-10-30T04:15:13.000Z",
+            "Expiry_Date": "2022-10-30 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "410 Chrislea Road",
             "TELEPHONE": "905-851-1849",
             "FAX": null,
             "WEBSITEURL": " ",
             "EMAIL": null,
-            "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
-            "TAB": null,
-            "BREACH": null,
+            "ACCOUNTNUMBER": "B45725",
+            "Total_Outstanding_Amount": 31640,
+            "TAB": 0,
+            "BREACH": 31640,
             "SUMM_FREEHOLD": 43,
             "SUMM_CONDO": 0,
             "SUMM_TOTAL": 43,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_CC": 4,
+            "SUMM_MINOR": 4,
+            "SUMM_MINOR_AMT": 160000,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 160000
         }
     ],
     "builderPDOs": [
@@ -300,15 +300,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Kings Landing",
-            "Project Status": "In Progress",
+            "Condo_Project_Name": "Kings Landing",
+            "Project_Status": "Pending",
             "Location": "RICHMOND HILL",
             "Address": "  King & Parker Ave Richmond Hill (8parker) ",
-            "# of Units": 43,
-            "# of Terminations": null,
+            "#_of_Units": 43,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

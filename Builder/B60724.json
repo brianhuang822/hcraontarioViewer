@@ -8,9 +8,9 @@
             "OPERATINGNAME": null,
             "CITY": "Arthur",
             "HCRA_INITIALLICENSEDATE": "2021-11-26 00:00:00",
-            "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2026-11-27T06:00:14.000Z",
-            "Expiry_Date": "2026-11-27 00:00:00",
+            "LICENCE_STATUS": "Licensed",
+            "HCRA_LICENSERENEWEDON": "2026-12-22T22:10:05.000Z",
+            "Expiry_Date": "2027-11-27 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "8627 Concession Road 6 South",
             "TELEPHONE": "519-321-9822",
@@ -34,51 +34,65 @@
     ],
     "builderPDOs": [
         {
-            "TOUNIQUENUMBER": "600009055",
-            "TO": "Alexander Riehl",
-            "Relationship Type": "Officer",
+            "TOUNIQUENUMBER": "600009056",
+            "TO": "Myles Holliday",
+            "Relationship_Type": "Principal",
             "STATUS": "Active",
-            "PDO_CONTACT_INFO": "alex@riehlhollidayhomes.ca"
+            "PDO_CONTACT_INFO": "myles@riehlhollidayhomes.ca"
         },
         {
-            "TOUNIQUENUMBER": "600009055",
-            "TO": "Alexander Riehl",
-            "Relationship Type": "Principal",
+            "TOUNIQUENUMBER": "600009056",
+            "TO": "Myles Holliday",
+            "Relationship_Type": "Officer",
             "STATUS": "Active",
-            "PDO_CONTACT_INFO": "alex@riehlhollidayhomes.ca"
+            "PDO_CONTACT_INFO": "myles@riehlhollidayhomes.ca"
+        },
+        {
+            "TOUNIQUENUMBER": "600009056",
+            "TO": "Myles Holliday",
+            "Relationship_Type": "Director",
+            "STATUS": "Active",
+            "PDO_CONTACT_INFO": "myles@riehlhollidayhomes.ca"
         },
         {
             "TOUNIQUENUMBER": "600009054",
             "TO": "Maverick Holliday",
-            "Relationship Type": "Principal",
+            "Relationship_Type": "Director",
             "STATUS": "Active",
             "PDO_CONTACT_INFO": "maverick@riehlhollidayhomes.ca"
         },
         {
             "TOUNIQUENUMBER": "600009054",
             "TO": "Maverick Holliday",
-            "Relationship Type": "Officer",
+            "Relationship_Type": "Principal",
+            "STATUS": "Active",
+            "PDO_CONTACT_INFO": "maverick@riehlhollidayhomes.ca"
+        },
+        {
+            "TOUNIQUENUMBER": "600009054",
+            "TO": "Maverick Holliday",
+            "Relationship_Type": "Officer",
             "STATUS": "Active",
             "PDO_CONTACT_INFO": "maverick@riehlhollidayhomes.ca"
         },
         {
             "TOUNIQUENUMBER": "106235413",
             "TO": "Morgan Holliday",
-            "Relationship Type": "Director",
+            "Relationship_Type": "Principal",
             "STATUS": "Active",
             "PDO_CONTACT_INFO": "519-321-9822"
         },
         {
             "TOUNIQUENUMBER": "106235413",
             "TO": "Morgan Holliday",
-            "Relationship Type": "Officer",
+            "Relationship_Type": "Director",
             "STATUS": "Active",
             "PDO_CONTACT_INFO": "519-321-9822"
         },
         {
             "TOUNIQUENUMBER": "106235413",
             "TO": "Morgan Holliday",
-            "Relationship Type": "Principal",
+            "Relationship_Type": "Officer",
             "STATUS": "Active",
             "PDO_CONTACT_INFO": "519-321-9822"
         }

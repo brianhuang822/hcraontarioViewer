@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B24281",
+            "Account_Number": "B24281",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "A.K. Contracting (Kenora) Ltd.",
+            "Umbrella_ID": null,
+            "VB_Name": "A.K. Contracting (Kenora) Ltd.",
             "OPERATINGNAME": null,
             "CITY": "KENORA",
-            "HCRA_INITIALLICENSEDATE": "1994-07-28",
+            "HCRA_INITIALLICENSEDATE": "1994-07-28 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2000-07-30 12:56:59.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2000-07-30T12:56:59.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "Hwy.17 W., P.O. Box 1830",
             "TELEPHONE": "(807)543-2493",
@@ -18,18 +18,18 @@
             "WEBSITEURL": null,
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -86,25 +86,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "PANORAMA RIDGE CONDO PHASE 2",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "PANORAMA RIDGE CONDO PHASE 2",
+            "Project_Status": "Completed",
             "Location": "KEEWATIN",
             "Address": "1350 Huron Street",
-            "# of Units": 13,
-            "# of Terminations": null,
+            "#_of_Units": 13,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1996-12-16"
+            "Last_Status_Update": "1996-12-16 00:00:00"
         },
         {
-            "Condo Project Name": "PANORAMA RIDGE CONDOMINIUMS",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "PANORAMA RIDGE CONDOMINIUMS",
+            "Project_Status": "Completed",
             "Location": "KEEWATIN",
             "Address": "Huron Street & Sixth Street",
-            "# of Units": 12,
-            "# of Terminations": null,
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1995-07-20"
+            "Last_Status_Update": "1995-07-20 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

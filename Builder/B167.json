@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B167",
+            "Account_Number": "B167",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "William G. Verheyen & Sons Limited",
+            "Umbrella_ID": null,
+            "VB_Name": "William G. Verheyen & Sons Limited",
             "OPERATINGNAME": null,
             "CITY": "EGANVILLE",
-            "HCRA_INITIALLICENSEDATE": "1977-05-19",
+            "HCRA_INITIALLICENSEDATE": "1977-05-19 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2016-05-30 13:00:54.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2016-05-30T13:00:54.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "18 Foymount Rd., #911",
             "TELEPHONE": "613-628-2212",
@@ -18,18 +18,18 @@
             "WEBSITEURL": " ",
             "EMAIL": "verheyen@nrtco.net",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 1,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 1,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -101,8 +101,8 @@
         {
             "CHARGE_ID": "CHA108241",
             "CHARGE_AGAINST": "William G. Verheyen & Sons Ltd.",
-            "CHARGE_DATE": "2014-06-19",
-            "DISPOSITION_DATE": "2014-08-25",
+            "CHARGE_DATE": "6/19/2014",
+            "DISPOSITION_DATE": "8/25/2014",
             "THE_FINE_": "1500",
             "CHARGE_TYPE": "ONHWPA - Sec 12 - Failed to Enrol a New Home",
             "VICTIM_SURCHARGE_AMOUNT_": "375",
@@ -110,7 +110,7 @@
             "DISPOSITION_TYPE": "Convicted Fine",
             "INVESTIGATION_": "9326179",
             "ORGANIZATION_NAME": "William G. Verheyen & Sons Ltd.",
-            "PERSON_NAME": " ",
+            "PERSON_NAME": null,
             "CITY_OFFENCE": "Golden Lake, ON",
             "CITY_DEFENCE": "Eganville, ON",
             "VB_NUMBER": "B167",
@@ -125,8 +125,8 @@
             "DEFENDANT_FIRST_NAME": "NULL",
             "DEFENDANT_LAST_NAME": "NULL",
             "CONVICTION_DESCRIPTION": "ONHWPA - Sec 12 - Failed to Enrol a New Home",
-            "FROM_OFFENCE_DATE": "2010-07-01",
-            "TO_OFFENCE_DATE": "2014-06-16",
+            "FROM_OFFENCE_DATE": "7/1/2010",
+            "TO_OFFENCE_DATE": "6/16/2014",
             "RESULT_FROM_TRIAL": "No",
             "TOTAL_FINE_AMOUNT": "1875",
             "FINE_AMOUNT_ON_APPEAL": "NULL",
@@ -153,5 +153,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

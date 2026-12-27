@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B15228",
+            "Account_Number": "B15228",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Bryan R.Snyder & Associates Ltd.,",
+            "Umbrella_ID": null,
+            "VB_Name": "Bryan R.Snyder & Associates Ltd.,",
             "OPERATINGNAME": null,
             "CITY": "LONDON",
-            "HCRA_INITIALLICENSEDATE": "1976-01-02",
+            "HCRA_INITIALLICENSEDATE": "1976-01-02 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "1991-08-10 09:59:58.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "1991-08-10T09:59:58.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "319 Brock St.",
             "TELEPHONE": "519/472-8291",
@@ -18,7 +18,7 @@
             "WEBSITEURL": null,
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -72,15 +72,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "SPRINGBANK AVENUE CONDO",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "SPRINGBANK AVENUE CONDO",
+            "Project_Status": "Completed",
             "Location": "LONDON",
             "Address": "1311 Springbank Ave",
-            "# of Units": 9,
-            "# of Terminations": null,
+            "#_of_Units": 9,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1989-11-01"
+            "Last_Status_Update": "1989-11-01 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

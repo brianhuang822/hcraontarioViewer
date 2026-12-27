@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B22471",
+            "Account_Number": "B22471",
             "Umbrella": "Z Group",
-            "Umbrella ID": "3328",
-            "VB_NAME": "Highland Greens (1992) Inc.",
+            "Umbrella_ID": "3328",
+            "VB_Name": "Highland Greens (1992) Inc.",
             "OPERATINGNAME": null,
             "CITY": "LONDON",
-            "HCRA_INITIALLICENSEDATE": "1992-10-29",
+            "HCRA_INITIALLICENSEDATE": "1992-10-29 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "1995-10-31 10:59:58.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "1995-10-31T10:59:58.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1135 Adelaide St. North, 3rd Floor",
             "TELEPHONE": "(519)673-1730",
@@ -18,18 +18,18 @@
             "WEBSITEURL": null,
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -605,25 +605,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "HIGHLAND GREENS PHASE II",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "HIGHLAND GREENS PHASE II",
+            "Project_Status": "Completed",
             "Location": "LONDON",
             "Address": "10 Rossmore Court",
-            "# of Units": 35,
-            "# of Terminations": null,
+            "#_of_Units": 35,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1994-02-04"
+            "Last_Status_Update": "1994-02-04 00:00:00"
         },
         {
-            "Condo Project Name": "HIGHLAND GREENS",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "HIGHLAND GREENS",
+            "Project_Status": "Completed",
             "Location": "LONDON",
             "Address": "10 Rossmore Court",
-            "# of Units": 36,
-            "# of Terminations": null,
+            "#_of_Units": 36,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1993-06-23"
+            "Last_Status_Update": "1993-06-23 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }
