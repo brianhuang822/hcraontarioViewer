@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B25744",
+            "Account_Number": "B25744",
             "Umbrella": "Palumbo Homes",
-            "Umbrella ID": "3371",
-            "VB_NAME": "Hunt Club Gate Limited",
+            "Umbrella_ID": "3371",
+            "VB_Name": "Hunt Club Gate Limited",
             "OPERATINGNAME": null,
             "CITY": "LONDON",
-            "HCRA_INITIALLICENSEDATE": "1996-08-21",
+            "HCRA_INITIALLICENSEDATE": "1996-08-21 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2000-08-22 19:12:00.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2000-08-22T19:12:00.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "457 King St., Ste. 1",
             "TELEPHONE": "(519)439-4142",
@@ -18,18 +18,18 @@
             "WEBSITEURL": null,
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -196,45 +196,46 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "HUNT CLUB GATE LTD.",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "HUNT CLUB GATE LTD.",
+            "Project_Status": "Completed",
             "Location": "LONDON",
             "Address": "50 Northumberland Rd.",
-            "# of Units": 14,
-            "# of Terminations": null,
+            "#_of_Units": 14,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1999-08-05"
+            "Last_Status_Update": "1999-08-05 00:00:00"
         },
         {
-            "Condo Project Name": "HUNT CLUB GATE LTD.",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "HUNT CLUB GATE LTD.",
+            "Project_Status": "Completed",
             "Location": "LONDON",
             "Address": "50 Northumberland Rd.",
-            "# of Units": 27,
-            "# of Terminations": null,
+            "#_of_Units": 27,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1998-11-24"
+            "Last_Status_Update": "1998-11-24 00:00:00"
         },
         {
-            "Condo Project Name": "HUNT CLUB GATE",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "HUNT CLUB GATE",
+            "Project_Status": "Completed",
             "Location": "LONDON",
             "Address": "50 Northumberland Rd.",
-            "# of Units": 18,
-            "# of Terminations": null,
+            "#_of_Units": 18,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1997-12-24"
+            "Last_Status_Update": "1997-12-24 00:00:00"
         },
         {
-            "Condo Project Name": "HUNT CLUB GATE",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "HUNT CLUB GATE",
+            "Project_Status": "Completed",
             "Location": "LONDON",
             "Address": "50 Northumberland Rd.",
-            "# of Units": 17,
-            "# of Terminations": null,
+            "#_of_Units": 17,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1997-06-03"
+            "Last_Status_Update": "1997-06-03 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

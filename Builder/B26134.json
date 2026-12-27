@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B26134",
+            "Account_Number": "B26134",
             "Umbrella": "Sundial Homes",
-            "Umbrella ID": "2493",
-            "VB_NAME": "Sundial Homes (Mosaics) Limited",
+            "Umbrella_ID": "2493",
+            "VB_Name": "Sundial Homes (Mosaics) Limited",
             "OPERATINGNAME": null,
             "CITY": "NORTH YORK",
-            "HCRA_INITIALLICENSEDATE": "1997-07-10",
+            "HCRA_INITIALLICENSEDATE": "1997-07-10 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2000-07-11 12:34:48.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2000-07-11T12:34:48.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "4576 Yonge St., Ste. 500",
             "TELEPHONE": "(416)224-1200",
@@ -18,18 +18,18 @@
             "WEBSITEURL": null,
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -559,15 +559,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "THE MOSAICS",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "THE MOSAICS",
+            "Project_Status": "Completed",
             "Location": "AURORA",
             "Address": "Mosaics Ave.",
-            "# of Units": 86,
-            "# of Terminations": null,
+            "#_of_Units": 86,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1999-09-24"
+            "Last_Status_Update": "1999-09-24 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

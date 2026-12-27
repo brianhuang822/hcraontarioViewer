@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B26171",
+            "Account_Number": "B26171",
             "Umbrella": "Grand Metropolitan Homes",
-            "Umbrella ID": "3343",
-            "VB_NAME": "22 Balmoral Inc.",
+            "Umbrella_ID": "3343",
+            "VB_Name": "22 Balmoral Inc.",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "1997-04-16",
+            "HCRA_INITIALLICENSEDATE": "1997-04-16 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "1998-11-14 10:59:58.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "1998-11-14T10:59:58.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "287 Stathallan Wood",
             "TELEPHONE": "(416)783-5678",
@@ -18,18 +18,18 @@
             "WEBSITEURL": null,
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -165,15 +165,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "GRAND METROPOLITAN HOMES",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "GRAND METROPOLITAN HOMES",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "22 Balmoral Ave.",
-            "# of Units": 6,
-            "# of Terminations": null,
+            "#_of_Units": 6,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1998-08-15"
+            "Last_Status_Update": "1998-08-15 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

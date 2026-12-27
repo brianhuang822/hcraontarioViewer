@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B26287",
+            "Account_Number": "B26287",
             "Umbrella": "Yorkwood Homes",
-            "Umbrella ID": "9958",
-            "VB_NAME": "The Glen Erin (1996) Corporation",
+            "Umbrella_ID": "9958",
+            "VB_Name": "The Glen Erin (1996) Corporation",
             "OPERATINGNAME": null,
             "CITY": "DON MILLS",
-            "HCRA_INITIALLICENSEDATE": "1997-04-04",
+            "HCRA_INITIALLICENSEDATE": "1997-04-04 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2000-04-06 12:32:50.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2000-04-06T12:32:50.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "95 Barber Greene Rd., Ste. 302",
             "TELEPHONE": "(416)449-6350",
@@ -18,18 +18,18 @@
             "WEBSITEURL": null,
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -251,15 +251,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "GLEN ERIN",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "GLEN ERIN",
+            "Project_Status": "Completed",
             "Location": "MISSISSAUGA",
             "Address": "6860/6880 Meadowvale Town Centre Cir.",
-            "# of Units": 64,
-            "# of Terminations": null,
+            "#_of_Units": 64,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1998-09-25"
+            "Last_Status_Update": "1998-09-25 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B28007",
+            "Account_Number": "B28007",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Alan Timlock Construction Limited",
+            "Umbrella_ID": null,
+            "VB_Name": "Alan Timlock Construction Limited",
             "OPERATINGNAME": null,
             "CITY": "WASAGA BEACH",
-            "HCRA_INITIALLICENSEDATE": "1999-03-05",
+            "HCRA_INITIALLICENSEDATE": "1999-03-05 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2017-03-06 13:00:16.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2017-03-06T13:00:16.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "P.O. Box 186, 1561 Shorelane",
             "TELEPHONE": "705-429-6870",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "timlock@rogers.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 3,
+            "SUMM_FREEHOLD": 1,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 3,
+            "SUMM_TOTAL": 1,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -71,5 +71,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B27326",
+            "Account_Number": "B27326",
             "Umbrella": "New Horizon Homes",
-            "Umbrella ID": "12260953",
-            "VB_NAME": "New Horizon Home Building Corporation Inc.",
+            "Umbrella_ID": "12260953",
+            "VB_Name": "New Horizon Home Building Corporation Inc.",
             "OPERATINGNAME": null,
             "CITY": "BURLINGTON",
-            "HCRA_INITIALLICENSEDATE": "1998-06-03",
+            "HCRA_INITIALLICENSEDATE": "1998-06-03 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2017-09-16 12:01:28.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2017-09-16T12:01:28.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "3170 Harvester Rd., Ste. 200",
             "TELEPHONE": "905/777-0000",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.newhorizonhomes.ca",
             "EMAIL": "daisy@nhdg.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 1,
@@ -401,35 +401,36 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "SHADELAND",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "SHADELAND",
+            "Project_Status": "Completed",
             "Location": "BURLINGTON",
             "Address": " 218 Plains Rd E ",
-            "# of Units": 13,
-            "# of Terminations": null,
+            "#_of_Units": 13,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2006-11-27"
+            "Last_Status_Update": "2006-11-27 00:00:00"
         },
         {
-            "Condo Project Name": "GRANDVILLE",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "GRANDVILLE",
+            "Project_Status": "Completed",
             "Location": "PARIS",
             "Address": " 10 Cobblestone Dr. ",
-            "# of Units": 31,
-            "# of Terminations": null,
+            "#_of_Units": 31,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2005-10-05"
+            "Last_Status_Update": "2005-10-05 00:00:00"
         },
         {
-            "Condo Project Name": "GRANDVILLE",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "GRANDVILLE",
+            "Project_Status": "Completed",
             "Location": "PARIS",
             "Address": " 10 Cobblestone Dr ",
-            "# of Units": 30,
-            "# of Terminations": null,
+            "#_of_Units": 30,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2004-08-27"
+            "Last_Status_Update": "2004-08-27 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }
