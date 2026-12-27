@@ -1,24 +1,24 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B41602",
+            "Account_Number": "B41602",
             "Umbrella": "Phoenix Homes",
-            "Umbrella ID": "12083224",
-            "VB_NAME": "Hillside Vista Inc.",
+            "Umbrella_ID": "12083224",
+            "VB_Name": "Hillside Vista Inc.",
             "OPERATINGNAME": null,
-            "CITY": "OTTAWA",
-            "HCRA_INITIALLICENSEDATE": "2011-11-18",
+            "CITY": "Ottawa",
+            "HCRA_INITIALLICENSEDATE": "2011-11-18 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2023-02-02 20:11:57.000 +0000",
-            "Expiry Date": "2021-04-18",
+            "HCRA_LICENSERENEWEDON": "2025-10-24T20:37:42.000Z",
+            "Expiry_Date": "2021-04-18 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
-            "ADDRESS": "18 Bentley Ave.",
-            "TELEPHONE": "613/723-9227",
-            "FAX": "613/723-2235",
+            "ADDRESS": "18 Bentley Avenue",
+            "TELEPHONE": "613-723-9227",
+            "FAX": "613-723-2235",
             "WEBSITEURL": " ",
             "EMAIL": "ahalpren@phoenixhomes.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 44,
@@ -336,15 +336,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Hillside Vista",
-            "Project Status": null,
+            "Condo_Project_Name": "Hillside Vista",
+            "Project_Status": "Pending",
             "Location": "ORLEANS",
             "Address": "263 Voie Eric Czapnik Way",
-            "# of Units": 26,
-            "# of Terminations": null,
+            "#_of_Units": 26,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

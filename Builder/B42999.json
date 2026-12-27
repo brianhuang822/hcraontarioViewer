@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B42999",
+            "Account_Number": "B42999",
             "Umbrella": "Broccolini Group",
-            "Umbrella ID": "12538610",
-            "VB_NAME": "Park Towns Developments (Sheppard) Inc.",
+            "Umbrella_ID": "12538610",
+            "VB_Name": "Park Towns Developments (Sheppard) Inc.",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2013-06-26",
+            "HCRA_INITIALLICENSEDATE": "2013-06-26 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2018-06-27 12:01:47.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2018-06-27T12:01:47.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "66 Wellington St.",
             "TELEPHONE": "514/737-0076",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.broccolini.com",
             "EMAIL": "phil.brennen@broccolini.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -155,15 +155,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Park Towns",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Park Towns",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": "780 Sheppard Ave., East",
-            "# of Units": 50,
-            "# of Terminations": null,
+            "Address": " 780 Sheppard Ave., East ",
+            "#_of_Units": 50,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-10-16"
+            "Last_Status_Update": "2017-10-16 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

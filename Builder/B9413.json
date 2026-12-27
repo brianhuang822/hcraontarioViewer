@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B9413",
+            "Account_Number": "B9413",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Landmark Of Thornhill Ltd.",
+            "Umbrella_ID": null,
+            "VB_Name": "Landmark Of Thornhill Ltd.",
             "OPERATINGNAME": null,
             "CITY": "NORTH YORK",
-            "HCRA_INITIALLICENSEDATE": "1988-04-11",
+            "HCRA_INITIALLICENSEDATE": "1988-04-11 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "1999-04-13 09:59:58.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "1999-04-13T09:59:58.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "Brookfield Homes, Ontario Business Group",
             "TELEPHONE": "(416)490-2824",
@@ -18,18 +18,18 @@
             "WEBSITEURL": null,
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -135,35 +135,36 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "LANDMARK OF THORNHILL",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "LANDMARK OF THORNHILL",
+            "Project_Status": "Completed",
             "Location": "THORNHILL",
             "Address": "7825 Bayview Ave.",
-            "# of Units": 340,
-            "# of Terminations": null,
+            "#_of_Units": 340,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1991-05-09"
+            "Last_Status_Update": "1991-05-09 00:00:00"
         },
         {
-            "Condo Project Name": "LANDMARK OF THORNHILL",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "LANDMARK OF THORNHILL",
+            "Project_Status": "Completed",
             "Location": "MARKHAM",
             "Address": "7905 Bayview Ave.",
-            "# of Units": 268,
-            "# of Terminations": null,
+            "#_of_Units": 268,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1991-05-09"
+            "Last_Status_Update": "1991-05-09 00:00:00"
         },
         {
-            "Condo Project Name": "LANDMARK OF THORNHILL",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "LANDMARK OF THORNHILL",
+            "Project_Status": "Completed",
             "Location": "MARKHAM",
             "Address": "7805 Bayview Ave.",
-            "# of Units": 341,
-            "# of Terminations": null,
+            "#_of_Units": 341,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1991-01-18"
+            "Last_Status_Update": "1991-01-18 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

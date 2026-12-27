@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B32991",
+            "Account_Number": "B32991",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Featherstone Homes Limited",
+            "Umbrella_ID": null,
+            "VB_Name": "Featherstone Homes Limited",
             "OPERATINGNAME": null,
             "CITY": "MARKHAM",
-            "HCRA_INITIALLICENSEDATE": "2003-04-01",
+            "HCRA_INITIALLICENSEDATE": "2003-04-01 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2008-04-29 23:42:05.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2008-04-29T23:42:05.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "7725 Birchmount Rd., Unit 40",
             "TELEPHONE": "905-940-9555 ext. 222",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.featherstonehomes.ca",
             "EMAIL": "info@featherstonehomes.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -121,25 +121,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "FEATHERSTONE HOMES LTD.",
-            "Project Status": null,
-            "Location": "MARKHAM",
-            "Address": "2810 Dennison St.",
-            "# of Units": 39,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "TULIP GARDEN LUXURY CONDOS",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "TULIP GARDEN LUXURY CONDOS",
+            "Project_Status": "Completed",
             "Location": "MARKHAM",
             "Address": "2860 Denison St./2352 Middlefield Rd.",
-            "# of Units": 10,
-            "# of Terminations": null,
+            "#_of_Units": 10,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2006-02-17"
+            "Last_Status_Update": "2006-02-17 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "FEATHERSTONE HOMES LTD.",
+            "Project_Status": "Pending",
+            "Location": "MARKHAM",
+            "Address": "2810 Dennison St.",
+            "#_of_Units": 39,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

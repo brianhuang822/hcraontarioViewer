@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B38750",
+            "Account_Number": "B38750",
             "Umbrella": "L.A. Group",
-            "Umbrella ID": "12299256",
-            "VB_NAME": "2156116 Ontario Inc.",
+            "Umbrella_ID": "12299256",
+            "VB_Name": "2156116 Ontario Inc.",
             "OPERATINGNAME": "Upper East Side",
             "CITY": "KEMPTVILLE",
-            "HCRA_INITIALLICENSEDATE": "2008-06-18",
+            "HCRA_INITIALLICENSEDATE": "2008-06-18 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2017-06-19 12:00:35.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2017-06-19T12:00:35.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "PO Box 278, 139 Prescott St.",
             "TELEPHONE": "613-271-9644",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.lagroup.ca",
             "EMAIL": "lagroup@lagroup.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 5,
-            "SUMM_TOTAL": 5,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -89,55 +89,56 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Upper East Side",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Upper East Side",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": "Claremont Dr.",
-            "# of Units": 24,
-            "# of Terminations": null,
+            "#_of_Units": 24,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2012-09-12"
+            "Last_Status_Update": "2012-09-12 00:00:00"
         },
         {
-            "Condo Project Name": "Upper East Side",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Upper East Side",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": " Jardin Pvt.",
-            "# of Units": 12,
-            "# of Terminations": null,
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2011-11-24"
+            "Last_Status_Update": "2011-11-24 00:00:00"
         },
         {
-            "Condo Project Name": "Upper East Side",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Upper East Side",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": " Georgeton Pvt.",
-            "# of Units": 12,
-            "# of Terminations": null,
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2011-05-30"
+            "Last_Status_Update": "2011-05-30 00:00:00"
         },
         {
-            "Condo Project Name": "Upper East Side",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Upper East Side",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": "29 Jardin Private & London Terrace",
-            "# of Units": 20,
-            "# of Terminations": null,
+            "#_of_Units": 20,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2011-02-04"
+            "Last_Status_Update": "2011-02-04 00:00:00"
         },
         {
-            "Condo Project Name": "Upper East Side",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Upper East Side",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": " London Terrace",
-            "# of Units": 8,
-            "# of Terminations": null,
+            "#_of_Units": 8,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2010-08-27"
+            "Last_Status_Update": "2010-08-27 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

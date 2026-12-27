@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B45891",
+            "Account_Number": "B45891",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "2356915 Ontario Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "2356915 Ontario Inc.",
             "OPERATINGNAME": null,
             "CITY": "Ottawa",
-            "HCRA_INITIALLICENSEDATE": "2017-02-24",
+            "HCRA_INITIALLICENSEDATE": "2017-02-24 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2022-02-26 04:15:05.000 +0000",
-            "Expiry Date": "2022-02-25",
+            "HCRA_LICENSERENEWEDON": "2022-02-26T04:15:05.000Z",
+            "Expiry_Date": "2022-02-25 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "2831 Haughton Avenue",
             "TELEPHONE": "613-228-9410",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.rideauwalk.ca",
             "EMAIL": "marian@fischergroup.ca",
             "ACCOUNTNUMBER": "B45891",
-            "Total Outstanding Amount": 0,
+            "Total_Outstanding_Amount": 127979.58,
             "TAB": 0,
-            "BREACH": 0,
+            "BREACH": 127979.58,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 8,
             "SUMM_TOTAL": 8,
             "SUMM_CC": 3,
-            "SUMM_MINOR": 1,
-            "SUMM_MINOR_AMT": 905,
+            "SUMM_MINOR": 2,
+            "SUMM_MINOR_AMT": 135988,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 905
+            "SUMM_TOTAL_CLAIMS": 135988
         }
     ],
     "builderPDOs": [
@@ -107,15 +107,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Rideau Walk",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Rideau Walk",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
-            "Address": " 140 Springhurst Ave. ",
-            "# of Units": 8,
-            "# of Terminations": null,
+            "Address": "140 Springhurst Ave.",
+            "#_of_Units": 8,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-02-24"
+            "Last_Status_Update": "2020-02-24 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,26 +1,26 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B43403",
+            "Account_Number": "B43403",
             "Umbrella": "Averton Residential",
-            "Umbrella ID": "11698397",
-            "VB_NAME": "Averton Square (NOTL) Inc.",
+            "Umbrella_ID": "11698397",
+            "VB_Name": "Averton Square (NOTL) Inc.",
             "OPERATINGNAME": null,
             "CITY": "VAUGHAN",
-            "HCRA_INITIALLICENSEDATE": "2014-04-10",
+            "HCRA_INITIALLICENSEDATE": "2014-04-10 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2019-04-11 13:00:13.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2019-04-11T13:00:13.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "161 Pennsylvania Ave., Ste. 5",
             "TELEPHONE": "416/740-5544",
             "FAX": "416/740-5220",
             "WEBSITEURL": "www.averton.ca",
             "EMAIL": "m@averton.ca",
-            "ACCOUNTNUMBER": "B43403",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 29,
             "SUMM_CONDO": 16,
             "SUMM_TOTAL": 45,
@@ -333,15 +333,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Niagara On The Lake",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Niagara On The Lake",
+            "Project_Status": "Completed",
             "Location": "NIAGARA ON THE LAKE",
             "Address": "120 John St.",
-            "# of Units": 16,
-            "# of Terminations": null,
+            "#_of_Units": 16,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-07-12"
+            "Last_Status_Update": "2018-07-12 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

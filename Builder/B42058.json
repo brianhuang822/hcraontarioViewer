@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B42058",
+            "Account_Number": "B42058",
             "Umbrella": "Castel Homes",
-            "Umbrella ID": "12398881",
-            "VB_NAME": "Allure At The Gates of Aurora Inc.",
+            "Umbrella_ID": "12398881",
+            "VB_Name": "Allure At The Gates of Aurora Inc.",
             "OPERATINGNAME": null,
             "CITY": "CONCORD",
-            "HCRA_INITIALLICENSEDATE": "2012-11-23",
+            "HCRA_INITIALLICENSEDATE": "2012-11-23 00:00:00",
             "LICENCE_STATUS": "Refused",
-            "HCRA_LICENSERENEWEDON": "2021-01-19 03:22:43.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2021-01-19T03:22:43.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "3000 Langstaff Rd. Ste. 18",
             "TELEPHONE": "905/738-9779",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "castelhomes.ca",
             "EMAIL": null,
             "ACCOUNTNUMBER": "B42058",
-            "Total Outstanding Amount": 116218.38,
+            "Total_Outstanding_Amount": 0,
             "TAB": 0,
-            "BREACH": 116218.38,
-            "SUMM_FREEHOLD": 10,
+            "BREACH": 0,
+            "SUMM_FREEHOLD": 7,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 10,
+            "SUMM_TOTAL": 7,
             "SUMM_CC": 6,
             "SUMM_MINOR": 4,
             "SUMM_MINOR_AMT": 198224.4,
@@ -146,15 +146,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "TBD",
-            "Project Status": null,
+            "Condo_Project_Name": "TBD",
+            "Project_Status": "Pending",
             "Location": "AURORA",
             "Address": "13777 Yonge St.",
-            "# of Units": 15,
-            "# of Terminations": null,
+            "#_of_Units": 15,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

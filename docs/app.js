@@ -64,7 +64,7 @@ const STATUS_GROUPS = {
   groups: s => s === 'NULL/UMBRELLA',
 };
 
-const DEFAULTS = { q: '', st: 'licensed', r: '', h: '0', t: '', np: '', city: '', fl: '', sort: 'rating-desc' };
+const DEFAULTS = { q: '', st: 'licensed', r: '', h: '0', t: '', np: '', city: '', fl: '', sort: '' };
 
 const state = {
   all: [], byId: new Map(), filtered: [], shown: 0, meta: null, fuzzy: false,
@@ -144,6 +144,10 @@ function ratingClass(r) {
   if (r >= 2) return 's-warn';
   return 's-bad';
 }
+// b.wd: the likely range runs from "worse than most" to "better than most", so the score can't say which it is.
+const scoreClass = b => (b.wd ? 's-wide' : ratingClass(b.r));
+const scoreLabel = b => (b.few ? 'Too little history to rate' : b.wd ? (b.r < 2 ? 'Leans low, but uncertain' : 'Too uncertain to call') : ratingLabel(b.r));
+const scoreText = b => (b.few ? 'Too little history' : b.r == null ? 'Not rated' : b.wd ? `about ${b.r.toFixed(1)}/5, uncertain` : `${b.r.toFixed(1)}/5`);
 function ratingLabel(r) {
   if (r == null) return 'Not rated';
   if (r >= 4) return 'Better than most';
@@ -172,16 +176,10 @@ function simScore(b) {
   return b.v == null ? '' : `<span class="sim" title="Score against builders of the same home type and size, where 3 is the middle one"><b class="${ratingClass(b.v)}">${b.v.toFixed(1)}</b> vs similar</span>`;
 }
 function scoreRing(b, big = false) {
-  const cls = ratingClass(b.r);
-  if (b.few) return `<span class="score ${cls}${big ? ' big' : ''}" aria-label="Too little history to rate"><b>–</b><small>too ${b.few === 2 ? 'new' : `few${big ? ' homes' : ''}`}</small></span>`;
-  if (b.r == null) return `<span class="score ${cls}${big ? ' big' : ''}" aria-label="Not rated"><b>NR</b>${big ? '<small>not rated</small>' : ''}</span>`;
-  return `<span class="score ${cls}${big ? ' big' : ''}" aria-label="Rating ${b.r} out of 5, ${ratingLabel(b.r)}"><b>${b.r.toFixed(1)}</b><small>${big ? 'out of 5' : '/5'}</small></span>`;
-}
-function confDots(cf) {
-  const label = ['Low', 'Medium', 'High'][cf] || '';
-  let dots = '';
-  for (let i = 0; i < 3; i++) dots += `<span class="${i <= cf ? 'on' : 'off'}">●</span>`;
-  return `<span class="conf" title="${label} confidence">${dots}<span class="sr-only">${label} confidence</span></span>`;
+  const ring = (label, inner) => `<span class="score ${scoreClass(b)}${big ? ' big' : ''}" aria-label="${label}">${inner}</span>`;
+  if (b.few) return ring('Too little history to rate', `<b>–</b><small>too ${b.few === 2 ? 'new' : `few${big ? ' homes' : ''}`}</small>`);
+  if (b.r == null) return ring('Not rated', `<b>NR</b>${big ? '<small>not rated</small>' : ''}`);
+  return ring(`Rating ${b.wd ? 'about ' : ''}${b.r} out of 5, ${scoreLabel(b).toLowerCase()}`, `<b>${b.r.toFixed(1)}</b><small>${b.wd ? 'unsure' : big ? 'out of 5' : '/5'}</small>`);
 }
 function flagChips(f) {
   if (!f) return '';
@@ -292,13 +290,9 @@ async function loadMore() {
   }
   state.moreLoaded = true;
 }
-// Would the current filters show builders that haven't loaded yet?
-function needsMore(f) {
-  if (state.moreLoaded) return false;
-  if (!['licensed', 'watch', 'groups'].includes(f.st)) return true;
-  const qid = f.q.trim().toUpperCase();
-  return /^[A-Z]?\d{3,}$/.test(qid) && !state.byId.has(qid);
-}
+// Would the current filters show builders that haven't loaded yet? A search by name also lists the unlicensed.
+const wantsMore = f => !['licensed', 'watch', 'groups'].includes(f.st) || (f.st === DEFAULTS.st && !!f.q.trim());
+const needsMore = f => !state.moreLoaded && wantsMore(f);
 function loadShard(n) {
   if (!state.shards.has(n)) {
     const p = fetch(`data/d/${String(n).padStart(2, '0')}.json`)
@@ -343,7 +337,22 @@ function syncControls() {
   $('#fNew').value = state.f.np;
   $('#fCity').value = state.f.city;
   $('#fFlags').value = state.f.fl === '1' ? 'any' : state.f.fl;
-  for (const c of $$('.chip[data-sort]')) c.setAttribute('aria-pressed', String(c.dataset.sort === state.f.sort));
+  syncSort();
+}
+// The default order is the closest name when there's a search, and the best score when there isn't.
+const SORTS = { 'rating-desc': 'Best rated', 'rating-asc': 'Worst rated', 'similar-desc': 'Best vs similar builders', 'homes-desc': 'Most homes',
+  'flags-desc': 'Most warnings', newest: 'Newest licence', name: 'Name A–Z' };
+function syncSort() {
+  const el = $('#fSort'), searching = !!state.f.q.trim(), order = state.f.sort;
+  el.innerHTML = Object.entries(searching ? { '': 'Best match', ...SORTS } : SORTS).map(([k, l]) => `<option value="${k}">${l}</option>`).join('');
+  el.value = order || (searching ? '' : 'rating-desc');
+}
+const FILTERS = ['st', 'r', 'h', 't', 'np', 'city', 'fl'];
+function syncFilterCount() {
+  const n = FILTERS.filter(k => state.f[k] !== DEFAULTS[k]).length, el = $('#filterCount');
+  el.hidden = !n;
+  el.textContent = n;
+  el.setAttribute('aria-label', `${n} on`);
 }
 
 function flagTest(fl) {
@@ -365,8 +374,9 @@ function applyFilters() {
   const flFn = flagTest(f.fl);
   // A licence-number search ignores the status filter so "B12345" always finds the builder.
   const exact = state.byId.get(qid);
+  const anyStatus = f.st === DEFAULTS.st && tokens.length && !exact;     // the licensed come first, then the rest
   const passes = b => {
-    if (!exact && !stFn(b.st)) return false;
+    if (!exact && !anyStatus && !stFn(b.st)) return false;
     if (exact && b !== exact) return false;
     if (city && (b.c || '').toLowerCase() !== city) return false;
     if (minH && homesOf(b) < minH) return false;
@@ -395,7 +405,17 @@ function applyFilters() {
     out = state.all.filter(b => passes(b) && fuzzyMatch(b, tokens));
     state.fuzzy = out.length > 0;
   }
-  sortList(out, f.sort);
+  const current = b => stFn(b.st) || b.k === 'u';
+  if (anyStatus) {
+    const now = out.filter(current), rest = out.filter(b => !current(b));
+    for (const list of [now, rest]) sortList(list, f.sort, tokens);
+    out = now.concat(rest);
+    state.licensed = now.length;
+  } else {
+    sortList(out, f.sort, tokens);
+    state.licensed = null;
+  }
+  syncFilterCount();
   state.filtered = out;
   state.shown = 0;
   state.partial = needsMore(f);
@@ -403,7 +423,17 @@ function applyFilters() {
   projectStrip(f.q);
 }
 const byName = (a, b) => a.n.localeCompare(b.n, 'en-CA', { sensitivity: 'base' });
-function sortList(arr, sort) {
+// How well a builder's own names answer the search: 0 starts with it, 1 has all of it, 2 matched on city, group or licence number.
+function nameMatch(b, tokens) {
+  const names = [b.n, b.op, b.aka].filter(Boolean).map(v => ' ' + normText(v));
+  if (names.some(n => n.startsWith(' ' + tokens.join(' ')))) return 0;
+  return tokens.every(t => names.some(n => n.includes(' ' + t))) ? 1 : 2;
+}
+function sortList(arr, sort, tokens = []) {
+  if (!sort && tokens.length) {
+    const rank = new Map(arr.map(b => [b, nameMatch(b, tokens)]));
+    return arr.sort((a, b) => rank.get(a) - rank.get(b) || (b.h || 0) - (a.h || 0) || homesOf(b) - homesOf(a) || byName(a, b));
+  }
   const similar = (a, b) => (a.v == null) - (b.v == null) || (b.v ?? 0) - (a.v ?? 0) || rated(a, b, -1);
   const rated = (a, b, dir) => {
     const ra = a.r ?? null, rb = b.r ?? null;
@@ -439,7 +469,7 @@ function cardHtml(b) {
       <span class="meta">${badge(b.st)}${b.c ? `<span>${esc(b.c)}</span>` : ''}${b.un ? `<span title="Related-company group">◇ ${esc(b.un)}</span>` : ''}${b.t ? `<span>${HOME_TYPES[b.t]}</span>` : ''}</span>
       ${b.w || b.aw ? `<span class="chips">${warnPill(b.w)}${flagChips(b.f)}${awardChip(b)}</span>` : ''}
     </span>
-    <span class="side"><span>${homesTxt}</span>${simScore(b)}${b.r != null ? `<span>${b.g ? 'group record · ' : ''}${confDots(b.cf)}</span>` : ''}<span>${esc(b.id)}</span></span>
+    <span class="side"><span>${homesTxt}</span>${state.f.sort === 'similar-desc' ? simScore(b) : ''}<span>${esc(b.id)}</span></span>
   </button>`;
 }
 
@@ -449,19 +479,19 @@ function renderList(reset) {
   if (reset) list.innerHTML = '';
   if (!total) {
     list.innerHTML = state.partial ? '<p class="skeleton">Loading the rest of the builder list…</p>'
-      : `<p class="skeleton">No builders match. Try a different spelling, set Status to "All", or clear the filters.
-      Looking for a building or new development? Try <a href="#/condos">Projects</a>.</p>`;
+      : `<p class="skeleton">No builder matches. Try part of the name or a different spelling${$('#filterCount').hidden ? '' : ', or clear the filters'}.</p>`;
     $('#count').textContent = state.partial ? 'Loading…' : '0 builders';
     $('#more').hidden = true;
     return;
   }
-  const slice = state.filtered.slice(state.shown, state.shown + PAGE);
-  list.insertAdjacentHTML('beforeend', slice.map(cardHtml).join(''));
+  const slice = state.filtered.slice(state.shown, state.shown + PAGE), at = state.licensed;
+  const others = i => (at != null && state.shown + i === at ? `<h3 class="divider">${at ? 'Not licensed now' : 'None with a licence now'} (${fmtN(total - at)})</h3>` : '');
+  list.insertAdjacentHTML('beforeend', slice.map((b, i) => others(i) + cardHtml(b)).join(''));
   state.shown += slice.length;
   $('#count').textContent = (state.fuzzy ? 'No exact matches. Close spellings: ' : '') +
-    `${fmtN(total)} builder${total === 1 ? '' : 's'}` + (state.shown < total ? ` · showing ${fmtN(state.shown)}` : '') +
+    `${fmtN(total)} builder${total === 1 ? '' : 's'}` +
     (state.partial ? ' · loading inactive builders…' : '') +
-    (state.moreError && !['licensed', 'watch', 'groups'].includes(state.f.st) ? ` · couldn't load inactive builders (${state.moreError})` : '');
+    (state.moreError && wantsMore(state.f) ? ` · couldn't load inactive builders (${state.moreError})` : '');
   $('#more').hidden = state.shown >= total;
 }
 
@@ -497,7 +527,7 @@ function openDetail(id, { focus = true } = {}) {
     panel.removeAttribute('role');
     panel.removeAttribute('aria-modal');
   }
-  panel.innerHTML = detailHead(b) + `<div class="d-body" id="dBody">${warningSection(b, null)}${ratingSection(b, null)}<p class="skeleton">Loading details…</p></div>`;
+  panel.innerHTML = detailHead(b) + `<div class="d-body" id="dBody">${verdictSection(b, null)}${ratingSection(b, null)}<p class="skeleton">Loading details…</p></div>`;
   panel.scrollTop = 0;
   if (focus) $('#dTitle').focus({ preventScroll: true });
   document.title = `${b.n} – Ontario Builder Lookup (unofficial)`;
@@ -507,7 +537,7 @@ function openDetail(id, { focus = true } = {}) {
     $('#dBody').innerHTML = detailBody(b, d);
   }).catch(err => {
     if (state.selected !== id) return;
-    $('#dBody').innerHTML = warningSection(b, null) + ratingSection(b, null) + `<p class="error">Couldn't load details (${esc(err.message)}). <button type="button" class="linkish" data-retry="${esc(id)}">Try again</button></p>`;
+    $('#dBody').innerHTML = verdictSection(b, null) + ratingSection(b, null) + `<p class="error">Couldn't load details (${esc(err.message)}). <button type="button" class="linkish" data-retry="${esc(id)}">Try again</button></p>`;
   });
 }
 
@@ -524,21 +554,19 @@ function closeDetail() {
 
 function detailHead(b) {
   const sub = [b.op && `Operating as ${b.op}`, b.aka && `Also listed as ${b.aka}`].filter(Boolean).map(esc).join('<br>');
-  return `<div class="d-head">
-    <h2 id="dTitle" tabindex="-1">${esc(b.n)}</h2>
-    ${sub ? `<div class="op">${sub}</div>` : ''}
-    <div class="meta" style="margin-top:6px">${badge(b.st)}<span>${esc(b.id)}</span>${b.c ? `<span>${esc(b.c)}</span>` : ''}</div>
-    <p class="status-note">${esc(STATUS_TEXT[b.st] || '')}</p>
-    <div class="d-actions">
-      <a class="btn primary" href="${officialUrl(b)}" target="_blank" rel="noopener">Official HCRA profile ↗</a>
-      <button type="button" class="btn" data-copy>Copy link</button>
-      ${pinButton(b.id)}
-      ${watchButton(b.id)}
-      ${b.k === 'u' ? '' : `<a class="btn" href="#/deposits/${encodeURIComponent(b.id)}">Check your deposit</a>`}
-      <button type="button" class="btn" data-print>Print</button>
-    </div>
-    <button type="button" class="d-close" aria-label="Close details">✕</button>
-  </div>`;
+  return `<div class="d-head"><h2 id="dTitle" tabindex="-1">${esc(b.n)}</h2>
+      <button type="button" class="d-close" aria-label="Close details">✕</button></div>
+    <div class="d-id">
+      ${sub ? `<div class="op">${sub}</div>` : ''}
+      <div class="meta">${badge(b.st)}<span>${esc(b.id)}</span>${b.c ? `<span>${esc(b.c)}</span>` : ''}</div>
+      ${b.k === 'u' ? `<p class="fetch-note">${STATUS_TEXT[b.st]}</p>` : ''}
+      <div class="d-actions">
+        <a class="btn primary" href="${officialUrl(b)}" target="_blank" rel="noopener">Official HCRA profile ↗</a>
+        ${watchButton(b.id)}
+        ${pinButton(b.id)}
+        <button type="button" class="btn" data-copy>Copy link</button>
+      </div>
+    </div>`;
 }
 
 function watchButton(id) {
@@ -550,27 +578,36 @@ function pinButton(id) {
   return `<button type="button" class="btn" data-pin="${esc(id)}" aria-pressed="${on}">${on ? '✓ In compare' : '+ Compare'}</button>`;
 }
 
-// Licence and money problems, shown above the score because they don't change it.
-function warningSection(b, d) {
+// A section of a profile that stays closed until it's tapped, so the page opens short.
+const fold = (title, body, n) => `<details class="d-sec"><summary><h3>${title}${n ? ` <span class="n">${fmtN(n)}</span>` : ''}</h3></summary><div class="d-in">${body}</div></details>`;
+
+// The answer first, in the words the project pages use: [level, headline, sentence].
+function verdict(b) {
+  const group = b.k === 'u', it = group ? 'this group' : 'this builder';
+  if (!group && !b.st.startsWith('Licensed')) return ['bad', 'Not licensed now', STATUS_TEXT[b.st] || 'HCRA lists no current licence.'];
+  const status = !group && b.st !== 'Licensed' && STATUS_TEXT[b.st] ? ` ${STATUS_TEXT[b.st]}` : '';      // conditions, or an HCRA proposal
+  if (b.w === 2) return ['bad', 'Stop and check first', `At least one serious problem is on record. Don't pay a deposit until a lawyer has looked at it.${status}`];
+  if (b.w) return ['warn', 'Check before you pay', `Something on record needs an answer from ${it} or your lawyer.${status}`];
+  if (b.r != null && b.r < 2 && !b.wd) return ['warn', 'Check before you pay', `No licence or money warnings, but the warranty record is worse than most. Ask how it handles repairs, and talk to recent buyers.`];
+  const record = b.few || b.r == null ? "it hasn't delivered enough homes to judge its warranty record" : b.wd ? (b.r < 2 ? "its warranty record leans worse than most, but there's too little of it to be sure" : 'its warranty record is too uncertain to call')
+    : `its warranty record is ${ratingLabel(b.r).toLowerCase()}`;
+  return ['ok', 'No warning found', `${group ? 'No' : 'Licensed, with no'} licence or money warnings, and ${record}. That isn't proof of good work, so read reviews and talk to recent buyers.`];
+}
+// Licence and money problems are part of the verdict, but never of the score.
+function verdictSection(b, d) {
+  const [level, headline, sentence] = verdict(b);
   // Until the details load, the list's own flags stand in for the full wording.
   const items = d && d.wn ? d.wn : FLAG_INFO.filter(([bit]) => (b.f || 0) & bit).map(([, , , , , desc]) => [0, desc]);
-  if (!items.length && (b.f || 0) & F.BARRED) items.push([2, statusLabel(b.st)]);
-  if (!b.w) {
-    const ok = b.st.startsWith('Licensed') || b.k === 'u';
-    return `<section class="d-sec" aria-labelledby="hWarn"><h3 id="hWarn">Licence and money warnings</h3>
-      <p class="warn-none">${ok ? '<b>None on record.</b>' : "<b>None on record, but it isn't licensed now.</b>"} The site checks HCRA's record for licence action, convictions, insolvency, money owed to Tarion, cancelled condo projects and links to problem builders.</p></section>`;
-  }
   let extra = '';
   if (d && (b.f || 0) & F.PHOENIX) {
     const hits = (d.lk || []).filter(r => r[6]);
     const first = (d.lic || {}).first;
     const earliest = hits.map(r => r[4]).sort()[0];
-    if (first && earliest) extra = ` First licensed ${esc(fmtDate(first))}; the ${hits.length === 1 ? '' : 'first '}linked record was on file by ${esc(fmtDate(earliest))}.`;
+    if (first && earliest) extra = `First licensed ${esc(fmtDate(first))}; the ${hits.length === 1 ? '' : 'first '}linked record was on file by ${esc(fmtDate(earliest))}. `;
   }
-  return `<section class="d-sec" aria-labelledby="hWarn"><h3 id="hWarn">Licence and money warnings</h3>
-    <div class="warn-box w${b.w}">${warnPill(b.w)}
-      <ul>${items.map(([lv, t]) => `<li${lv === 2 ? ' class="serious"' : ''}>${esc(t)}${lv === 2 && b.w === 2 && items.some(x => x[0] === 1) ? ' <span class="muted">(serious)</span>' : ''}</li>`).join('')}</ul></div>
-    <p class="fetch-note"><b>Not part of the score below</b>, which covers warranty problems and years in business.${extra} <a href="#/about">What these mean</a></p></section>`;
+  const list = items.map(([lv, t]) => `<li${lv === 2 ? ' class="serious"' : ''}>${esc(t)}${lv === 2 && b.w === 2 && items.some(x => x[0] === 1) ? ' <span class="muted">(serious)</span>' : ''}</li>`).join('');
+  return `<section class="verdict ${level}" aria-label="In short"><b>${headline}</b><p>${esc(sentence)}</p>
+    ${list ? `<ul>${list}</ul><p class="fetch-note">${extra}These don't change the score below. <a href="#/about">What they mean</a></p>` : ''}</section>`;
 }
 function awardSection(b, d) {
   if (!d || !d.aw || !d.aw.length) return '';
@@ -580,9 +617,8 @@ function awardSection(b, d) {
     const url = safeUrl((src[y] || [])[won ? 1 : 0]);
     return `<li><b>${y}</b> ${won ? 'Winner' : 'Finalist'}, ${esc(cat)} <span class="muted">as ${esc(name)}</span>${url ? ` <a href="${esc(url)}" target="_blank" rel="noopener">Source ↗</a>` : ''}</li>`;
   }).join('');
-  return `<section class="d-sec" aria-labelledby="hAward"><h3 id="hAward">Tarion Homeowners' Choice Awards</h3>
-    <ul class="awards">${rows}</ul>
-    <p class="fetch-note">Based on Tarion's survey of people who had just moved into a new home. ${via ? `Given to its related-company group, <button type="button" class="linkish" data-open="${esc(via[4])}">${esc(nameOf(via[4]))}</button>, not to this company alone. ` : ''}Not part of the score. This site has lists for 2016–2020 and 2026 only.</p></section>`;
+  return fold("Tarion Homeowners' Choice Awards", `<ul class="awards">${rows}</ul>
+    <p class="fetch-note">Based on Tarion's survey of people who had just moved into a new home. ${via ? `Given to its related-company group, <button type="button" class="linkish" data-open="${esc(via[4])}">${esc(nameOf(via[4]))}</button>, not to this company alone. ` : ''}Not part of the score. This site has lists for 2016–2020 and 2026 only.</p>`, d.aw.length);
 }
 // What it's selling or building now. HCRA lists condo projects only: for houses, the builder's own site is the source.
 const isActiveCondo = (st, name) => /^(Pending|In Progress)/.test(st || '') && !/^\*?$/.test(name || '');
@@ -591,6 +627,8 @@ function projectSearch(name, addr, city, b) {
   return `<a href="https://www.google.com/search?q=${encodeURIComponent([name, addr && addr !== '*' ? addr : '', city, 'condo', who].filter(Boolean).join(' '))}" target="_blank" rel="noopener noreferrer nofollow" aria-label="Search the web for ${esc(name)}">Search ↗</a>`;
 }
 const siteName = u => u.replace(/^https?:\/\/(www\.)?/i, '').replace(/\/.*$/, '').toLowerCase();
+// d.wx: [why, address] of a website HCRA has on file that doesn't work (link_check.py).
+const deadWhy = d => (d.wx[0] === 'sold' ? 'no longer leads to this builder' : "didn't open when last checked");
 function saleLinks(b, d, cls = 'btn') {
   const web = safeUrl(d.web || d.gw), page = d.pg && safeUrl(d.pg[0]), a = (u, t, c) => `<a class="${c}" href="${esc(u)}" target="_blank" rel="noopener noreferrer nofollow">${t} ↗</a>`;
   return [page && a(page, `“${esc(d.pg[1])}” page`, cls === 'btn' ? 'btn primary' : cls), web && a(web, `${d.web ? '' : "Group's site: "}${esc(siteName(web))}`, cls)].filter(Boolean);
@@ -609,19 +647,17 @@ function saleSection(b, d) {
   if (!links.length) links.push(`<a class="btn" href="https://www.google.com/search?q=${encodeURIComponent(`"${name}" new homes ${b.c || ''} Ontario`)}" target="_blank" rel="noopener noreferrer nofollow">Search for its new homes ↗</a>`);
   const item = c => `<li>${projectName(c.n, c)} ${projectSearch(c.n, c.addr, c.loc, b)}<div class="muted">${[esc([c.addr, c.loc].filter(x => x && x !== '*').join(', ')), c.k > 1 && `${c.k} entries`, c.u && `${fmtN(c.u)} units`, esc(c.st), c.sn && `unchanged since at least ${esc(fmtDate(c.sn))}`].filter(Boolean).join(' · ')}</div></li>`;
   const first = shown.slice(0, 5), rest = shown.slice(5), group = b.k !== 'u' && b.u ? state.byId.get(b.u) : null;
-  return `<section class="d-sec" aria-labelledby="hSale"><h3 id="hSale">New homes and active projects</h3>
-    <div class="d-actions" style="margin-top:0">${links.join('')}</div>
+  return fold('New homes and active projects', `<div class="d-actions" style="margin-top:0">${links.join('')}</div>
     ${d.pl ? `<p class="sale-head"><b>In its site's menu:</b> ${d.pl.filter(([, u]) => safeUrl(u)).map(([n, u]) => `<a href="${esc(safeUrl(u))}" target="_blank" rel="noopener noreferrer nofollow">${esc(n)} ↗</a>`).join(' · ')}</p>` : ''}
     ${list.length ? `<p class="sale-head"><b>${list.length === 1 ? '1 condo project' : `${list.length} condo projects`}</b> HCRA lists as pending or in progress:</p>
       <ul class="sale">${first.map(item).join('')}</ul>${rest.length ? `<details><summary>Show ${rest.length} more</summary><ul class="sale">${rest.map(item).join('')}</ul></details>` : ''}` : ''}
     ${group && (group.ap || 0) > list.length ? `<p class="sale-head">Its group lists ${fmtN(group.ap)}: <button type="button" class="linkish" data-open="${esc(group.id)}">${esc(group.n)}</button></p>` : ''}
-    <p class="fetch-note">${d.web || d.gw ? "The website is the one HCRA has on file. Names and links come from its menu and can include sold-out communities. " : 'HCRA has no website on file. '}Ontario has no public list of new houses for sale, only condo projects, and HCRA doesn't say if units are still available. Before you pay anything, <a href="#/deposits${b.k === 'u' ? '' : `/${encodeURIComponent(b.id)}`}">check how your deposit is protected</a>.</p></section>`;
+    <p class="fetch-note">${d.wx ? `${esc(siteName(d.wx[1]))}, the website HCRA has on file, ${deadWhy(d)}, so it isn't linked. ` : ''}${d.web || d.gw ? `The website ${d.web ? 'is the one HCRA has on file' : "linked is its group's"}. Names and links come from its menu and can include sold-out communities. ` : d.wx ? '' : 'HCRA has no website on file. '}Ontario has no public list of new houses for sale, only condo projects, and HCRA doesn't say if units are still available. Before you pay anything, <a href="#/deposits${b.k === 'u' ? '' : `/${encodeURIComponent(b.id)}`}">check how your deposit is protected</a>.</p>`, list.length + (d.pl || []).length);
 }
 function reviewSection(b) {
   const { name, links } = reviewLinks(b);
-  return `<section class="d-sec" aria-labelledby="hReviews"><h3 id="hReviews">Check reviews</h3>
-    <div class="d-actions" style="margin-top:0">${links.map(([l, u]) => `<a class="btn" href="${esc(u)}" target="_blank" rel="noopener noreferrer nofollow">${l} ↗</a>`).join('')}</div>
-    <p class="fetch-note">Searches for “${esc(name)}” on other sites, so check that a result is really this builder. This site doesn't copy, check or score reviews. They can be old, one-sided or fake, so look for the same complaint from many people.</p></section>`;
+  return fold('Check reviews', `<div class="d-actions" style="margin-top:0">${links.map(([l, u]) => `<a class="btn" href="${esc(u)}" target="_blank" rel="noopener noreferrer nofollow">${l} ↗</a>`).join('')}</div>
+    <p class="fetch-note">Searches for “${esc(name)}” on other sites, so check that a result is really this builder. This site doesn't copy, check or score reviews. They can be old, one-sided or fake, so look for the same complaint from many people.</p>`);
 }
 
 function ratingSection(b, d) {
@@ -640,22 +676,24 @@ function ratingSection(b, d) {
   } else {
     basis = `${fmtN(b.h)} homes ${deliveredSince(b)}.${sb && sb.own != null && sb.own < 90 ? ` About ${sb.own}% of the score comes from its own record and the rest from ${b.u ? 'its related companies and ' : ''}Ontario's average.` : ''}`;
   }
-  const conf = b.r != null ? ` · ${['Low', 'Medium', 'High'][b.cf]} confidence` : '';
-  let html = `<section class="d-sec" aria-labelledby="hRating"><h3 id="hRating">Rating (this site's calculation)</h3>
-    <div class="rating-row">${scoreRing(b, true)}<div><div class="label">${b.few ? 'Too little history to rate' : ratingLabel(b.r) + conf}</div><div class="basis">${basis}</div>${sb ? `<div class="clean">${cleanText(b, sb)}</div>` : ''}</div></div>`;
-  if (sb && sb.rng) {
+  const rng = sb && sb.rng, [lo, hi] = rng || [];
+  let html = `<section class="d-sec first" aria-labelledby="hRating"><h3 id="hRating">Warranty record</h3>
+    <div class="rating-row">${scoreRing(b, true)}<div><div class="label">${scoreLabel(b)}</div>
+      ${rng ? `<div class="basis">Likely range ${lo === hi ? lo.toFixed(1) : `${lo.toFixed(1)} to ${hi.toFixed(1)}`}${b.wd ? ', so it could be among the worst or the best' : `, ${['low', 'medium', 'high'][b.cf]} confidence`}.</div>` : ''}
+      ${sb ? `<div class="clean">${cleanText(b, sb)}</div>` : ''}</div></div><p class="basis">${basis}</p>`;
+  if (!sb || !d) return html + `</section>`;
+  let why = `<p class="summary">${explain(b, d)}</p>`;
+  if (rng) {
     // The scale runs 1 to 5; 3 is the middle established builder.
     const at = v => ((v - 1) / 4 * 100).toFixed(1);
-    const [lo, hi] = sb.rng;
-    html += `<div class="peer"><div class="peer-track" aria-hidden="true"><span class="peer-range" style="left:${at(lo)}%;width:${(at(hi) - at(lo)).toFixed(1)}%"></span><span class="peer-dot" style="left:${at(b.r)}%"></span></div>
+    why += `<div class="peer"><div class="peer-track" aria-hidden="true"><span class="peer-range" style="left:${at(lo)}%;width:${(at(hi) - at(lo)).toFixed(1)}%"></span><span class="peer-dot" style="left:${at(b.r)}%"></span></div>
       <div class="peer-axis" aria-hidden="true"><span>1</span><span class="mid" style="left:${at(3)}%">3 = middle builder</span><span>5</span></div>
-      <p>Likely range <b>${lo === hi ? lo.toFixed(1) : `${lo.toFixed(1)}–${hi.toFixed(1)}`}</b> (in tests on past years, about 3 in 4 builders stayed inside theirs). Its warranty record beats ${sb.p >= 99 ? 'almost all' : sb.p <= 1 ? 'almost none' : `${sb.p}%`} of established licensed builders.</p></div>`;
+      <p>The bar is the likely range. In tests on past years, about 3 in 4 builders stayed inside theirs. This warranty record beats ${sb.p >= 99 ? 'almost all' : sb.p <= 1 ? 'almost none' : `${sb.p}%`} of established licensed builders.</p></div>`;
   }
-  if (b.v != null && sb && sb.peer) html += `<div class="sim-row"><span class="score ${ratingClass(b.v)}" aria-label="${b.v} out of 5 against similar builders"><b>${b.v.toFixed(1)}</b><small>/5</small></span><div><b>Against similar ${b.k === 'u' ? 'groups' : 'builders'}</b><div class="muted">Ranked only among them, so 3 is the middle one. ${esc(peerText(b, sb))}</div></div></div>`;
-  if (sb && sb.rec != null) html += `<p class="made-of"><b>What's in the score:</b> warranty record ${sb.rec.toFixed(1)}, years in business ${ageMove(b, sb)}${sb.age ? ` (${yearsText(sb.age)})` : ' (first licence date unknown)'}.${state.meta.params.ageTypical ? ` The typical established builder has ${state.meta.params.ageTypical} years, so newer ones lose a little and older ones gain.` : ''}</p>`;
-  if (d) html += `<p class="summary"><b>In short:</b> ${explain(b, d)}</p>`;
-  if (sb) html += rrBars(sb);
-  return html + `</section>`;
+  if (b.v != null && sb.peer) why += `<div class="sim-row"><span class="score ${b.wd ? 's-wide' : ratingClass(b.v)}" aria-label="${b.v} out of 5 against similar builders"><b>${b.v.toFixed(1)}</b><small>/5</small></span><div><b>Against similar ${b.k === 'u' ? 'groups' : 'builders'}</b><div class="muted">Ranked only among them, so 3 is the middle one. ${esc(peerText(b, sb))}</div></div></div>`;
+  if (sb.rec != null) why += `<p class="made-of"><b>What's in the score:</b> warranty record ${sb.rec.toFixed(1)}, years in business ${ageMove(b, sb)}${sb.age ? ` (${yearsText(sb.age)})` : ' (first licence date unknown)'}.${state.meta.params.ageTypical ? ` The typical established builder has ${state.meta.params.ageTypical} years, so newer ones lose a little and older ones gain.` : ''}</p>`;
+  why += rrBars(sb) + '<p class="made-of"><a href="#/about">How scores work</a></p>';
+  return html + `<details class="why"><summary>Why this score</summary>${why}</details></section>`;
 }
 
 // How many homes had nothing go wrong. One home can have several problems, so it's a minimum.
@@ -697,11 +735,11 @@ function explain(b, d) {
   } else {
     const who = sb.basis === 'g' ? 'its related group' : b.k === 'u' ? 'this group' : 'this builder';
     const odds = oddsText(sb.cc, sb.h);
-    parts.push(`${b.r.toFixed(1)} out of 5 (${ratingLabel(b.r).toLowerCase()}).`);
+    parts.push(b.wd ? `About ${b.r.toFixed(1)} out of 5, but uncertain.` : `${b.r.toFixed(1)} out of 5 (${ratingLabel(b.r).toLowerCase()}).`);
     parts.push(sb.cc ? `Of ${fmtN(sb.h)} homes ${who} delivered, ${fmtN(sb.cc)} led to a chargeable conciliation: ${odds}, against ${oddsText(state.meta.pop.cc, 100)} across Ontario.`
       : `None of the ${fmtN(sb.h)} homes ${who} delivered led to a chargeable conciliation (Ontario average: ${oddsText(state.meta.pop.cc, 100)}).`);
     if (sb.x >= 1.25 || sb.x <= 0.8) parts.push(`Allowing for ${b.k === 'u' ? 'home count and timing' : 'home count, timing and related companies'}, its problem rate is ${timesText(sb.x)} the middle established builder's.`);
-    if (b.cf === 0) parts.push('Low confidence: the likely range is wide, so treat the score as a rough guide.');
+    if (b.cf === 0 && !b.wd) parts.push('Low confidence: the likely range is wide, so treat the score as a rough guide.');
   }
   return parts.map(esc).join(' ');
 }
@@ -742,7 +780,7 @@ function yearlySection(b, d) {
   const hit = (tip, inner) => `<span class="bar-hit" tabindex="0" role="img" data-tip="${esc(tip)}" aria-label="${esc(tip)}">${inner}</span>`;
   const axis = `<div class="vaxis" aria-hidden="true">${rows.map(r => `<span>’${String(r[0]).slice(2)}</span>`).join('')}</div>`;
   const any = rows.some(probs);
-  let html = `<section class="d-sec" aria-labelledby="hYears"><h3 id="hYears">Year by year</h3>
+  let html = `<h4>Year by year</h4>
     <figure class="chart yr"><figcaption><b>Homes delivered</b> <span class="muted">most in a year: ${fmtN(maxH)}</span></figcaption>
       <div class="vbars" role="group" aria-label="Homes delivered by year">${rows.map(r => hit(hTip(r), `<span class="vbar" style="--h:${homes(r) ? Math.max(2, homes(r) / maxH * 100).toFixed(1) : 0}%"></span>`)).join('')}</div>${axis}</figure>`;
   if (any) {
@@ -758,7 +796,7 @@ function yearlySection(b, d) {
   }
   html += `<details class="as-table"><summary>Show as table</summary><div class="table-wrap"><table class="tbl compact"><thead><tr><th scope="col">Year</th><th scope="col" class="num">Homes</th><th scope="col" class="num">Concil.</th><th scope="col" class="num">Minor</th><th scope="col" class="num">Major</th></tr></thead>
     <tbody>${rows.slice().reverse().map(r => `<tr><th scope="row">${yl(r[0])}</th><td class="num">${fmtN(homes(r))}</td><td class="num">${fmtN(r[3])}</td><td class="num">${fmtN(r[4])}</td><td class="num">${fmtN(r[5])}</td></tr>`).join('')}</tbody></table></div></details>
-    <p class="fetch-note">Problems usually surface one or two years after a home is delivered, so a year with few homes can still show problems from earlier ones. The score gives recent years more weight.${first < shown ? ` HCRA no longer shows ${first === shown - 1 ? first : `${first}–${shown - 1}`}: those figures are this site's saved copy.` : ''}</p></section>`;
+    <p class="fetch-note">Problems usually surface one or two years after a home is delivered, so a year with few homes can still show problems from earlier ones. The score gives recent years more weight.${first < shown ? ` HCRA no longer shows ${first === shown - 1 ? first : `${first}–${shown - 1}`}: those figures are this site's saved copy.` : ''}</p>`;
   return html;
 }
 
@@ -775,11 +813,11 @@ function warrantyTable(b, d) {
     ['Minor claims paid', o => o ? `${fmtN(o.mi)}${o.mia ? ` <span class="muted">(${money.format(o.mia)})</span>` : ''}` : '–'],
     ['Major structural claims paid', o => o ? `${fmtN(o.ma)}${o.maa ? ` <span class="muted">(${money.format(o.maa)})</span>` : ''}` : '–'],
     ['Total paid in claims', o => o ? money.format(o.tca || 0) : '–'],
-    ['Owed to Tarion (>30 days)', o => o ? (o.owed ? `<b>${money.format(o.owed)}</b>${o.breach || o.tab ? ` <span class="muted">(breach ${money.format(o.breach)}, TAB ${money.format(o.tab)})</span>` : ''}` : money.format(0)) : '–'],
+    ['Owed to Tarion (>30 days)', o => o ? (o.owed ? `<b>${money.format(o.owed)}</b>${o.breach || o.tab ? ` <span class="muted">(breach ${money.format(o.breach)}, TAB ${money.format(o.tab)})</span>` : ''}${o.hcra ? ` <span class="muted">Added up from its companies. HCRA's total for the group, ${money.format(o.hcra)}, doesn't fit their records.</span>` : ''}` : money.format(0)) : '–'],
   ];
-  let html = `<section class="d-sec"><h3>Warranty record (Tarion${homesSince(b) ? `, since ${homesSince(b)}` : ''})</h3><dl class="kv">`;
+  let html = `<dl class="kv">`;
   for (const [label, fn] of rows) html += `<dt>${label}</dt><dd>${fn(own)}</dd>`;
-  return html + `</dl>${groupNote}</section>`;
+  return html + `</dl>${groupNote}`;
 }
 
 // Snapshots saved by the weekly refresh whenever the record changed (rating_history.json).
@@ -796,20 +834,23 @@ function historySection(b, d) {
       <td class="num">${fmtN(cc)}</td><td class="num">${fmtN(mi)}</td><td class="num">${fmtN(ma)}</td><td class="num">${owed ? money.format(owed) : '–'}</td>
       <td>${fl.length ? `<span class="muted">${esc(fl.join(', '))}</span>` : '–'}</td></tr>`;
   }).join('');
-  return `<section class="d-sec" aria-labelledby="hHist"><h3 id="hHist">Record over time</h3><div class="table-wrap" tabindex="0" role="region" aria-label="Record over time, table (scrolls sideways)"><table class="tbl compact hist">
+  return `<h4>Record over time</h4><div class="table-wrap" tabindex="0" role="region" aria-label="Record over time, table (scrolls sideways)"><table class="tbl compact hist">
     <thead><tr><th scope="col">As of</th><th scope="col" class="num">Rating</th><th scope="col" class="num">Homes</th><th scope="col" class="num">Concil.</th>
       <th scope="col" class="num">Minor</th><th scope="col" class="num">Major</th><th scope="col" class="num">Owed Tarion</th><th scope="col">Warnings</th></tr></thead>
     <tbody>${rows}</tbody></table></div>
-    <p class="fetch-note">Copies this site saved when the record changed (company's own figures; the rating may use its group's). ${d.rh[0][0] < state.meta.methodSince ? `* Rated with the method this site used before ${esc(fmtDate(state.meta.methodSince))}, so not comparable with later ratings. ` : ''}HCRA counts homes and claims over the current year and the 10 before it, so the home count drops each January when the oldest year falls out.</p></section>`;
+    <p class="fetch-note">Copies this site saved when the record changed (company's own figures; the rating may use its group's). ${d.rh[0][0] < state.meta.methodSince ? `* Rated with the method this site used before ${esc(fmtDate(state.meta.methodSince))}, so not comparable with later ratings. ` : ''}HCRA counts homes and claims over the current year and the 10 before it, so the home count drops each January when the oldest year falls out.</p>`;
 }
 
 function listSection(title, items, fn, extra = '') {
   if (!items || !items.length) return '';
-  return `<section class="d-sec"><h3>${title} (${items.length})</h3>${extra}${items.map(fn).join('')}</section>`;
+  return fold(title, extra + items.map(fn).join(''), items.length);
 }
 
 function detailBody(b, d) {
-  let html = warningSection(b, d) + ratingSection(b, d) + saleSection(b, d) + awardSection(b, d) + reviewSection(b);
+  const web = safeUrl(d.web), licensed = b.st.startsWith('Licensed');
+  const next = [web && `<a class="btn" href="${esc(web)}" target="_blank" rel="noopener noreferrer nofollow">Builder's website ↗</a>`,
+    licensed && `<a class="btn" href="#/deposits/${encodeURIComponent(b.id)}">Is my deposit protected?</a>`].filter(Boolean).join('');
+  let html = verdictSection(b, d) + ratingSection(b, d) + (next ? `<div class="d-actions d-next">${next}</div>` : '');
 
   // The records behind the warnings come first: they matter most to a buyer.
   html += listSection('HCRA Notices of Proposal & orders', d.nops, n => `<div class="item">
@@ -825,19 +866,19 @@ function detailBody(b, d) {
   html += listSection('Licence conditions', d.conditions, c => `<div class="item">
       ${c.d ? `<div class="when">Effective ${esc(fmtDate(c.d))}</div>` : ''}<div class="pre">${esc(c.t)}</div></div>`);
   if (d.charges && d.charges.length) {
-    html += `<section class="d-sec"><h3>Charges & convictions (${d.charges.length})</h3><div class="table-wrap"><table class="tbl compact">
+    html += fold('Charges and convictions', `<div class="table-wrap"><table class="tbl compact">
       <thead><tr><th scope="col">Charged</th><th scope="col">Offence</th><th scope="col">Outcome</th><th scope="col" class="num">Fine</th></tr></thead><tbody>` +
       d.charges.map(c => `<tr${c.s === 'convicted' ? ' class="hl"' : ''}><td>${esc(fmtDate(c.cd))}</td><td>${esc(c.t)}</td>
         <td>${esc(c.dt || (c.s === 'charged' ? 'Not yet resolved' : ''))}${c.dd ? `<div class="muted">${esc(fmtDate(c.dd))}</div>` : ''}</td>
-        <td class="num">${c.fine ? money.format(c.fine) : ''}</td></tr>`).join('') + `</tbody></table></div></section>`;
+        <td class="num">${c.fine ? money.format(c.fine) : ''}</td></tr>`).join('') + `</tbody></table></div>`, d.charges.length);
   }
 
-  html += warrantyTable(b, d);
-  html += yearlySection(b, d);
-  html += historySection(b, d);
+  html += saleSection(b, d) + awardSection(b, d) + reviewSection(b);
+  const numbers = warrantyTable(b, d) + yearlySection(b, d) + historySection(b, d);
+  if (numbers) html += fold(`Warranty numbers${homesSince(b) ? ` since ${homesSince(b)}` : ''}, year by year`, numbers);
 
   if (d.condos && d.condos.length) {
-    html += `<section class="d-sec"><h3>Condo projects (${d.condos.length})</h3><div class="table-wrap"><table class="tbl compact">
+    html += fold('All condo projects', `<div class="table-wrap"><table class="tbl compact">
       <thead><tr><th scope="col">Project</th><th scope="col">Status</th><th scope="col" class="num">Units</th><th scope="col" class="num">Terminated</th></tr></thead><tbody>` +
       d.condos.map(c => {
         const cancelled = /cancel/i.test(c.st);
@@ -845,17 +886,17 @@ function detailBody(b, d) {
           ${c.why ? `<div class="muted">Reason: ${esc(c.why)}</div>` : ''}${cityOrders(c.to)}</td>
           <td>${esc(c.st || '–')}${c.d ? `<div class="muted">${esc(fmtDate(c.d))}</div>` : c.sn ? `<div class="muted">unchanged since at least ${esc(fmtDate(c.sn))}</div>` : ''}</td>
           <td class="num">${c.u ? fmtN(c.u) : ''}</td><td class="num">${c.term ? fmtN(c.term) : ''}</td></tr>`;
-      }).join('') + `</tbody></table></div>${d.condos.some(c => c.to) ? CITY_ORDERS_NOTE : ''}</section>`;
+      }).join('') + `</tbody></table></div>${d.condos.some(c => c.to) ? CITY_ORDERS_NOTE : ''}`, d.condos.length);
   }
 
   if (d.mem && d.mem.length) {
-    html += `<section class="d-sec"><h3>Member companies (${d.mem.length})</h3><ul class="members">` +
+    html += fold('Member companies', `<ul class="members">` +
       d.mem.map(m => {
         const known = state.byId.has(m.id);
         const name = esc(m.n || m.id);
         return `<li>${known ? `<button type="button" class="linkish" data-open="${esc(m.id)}">${name}</button>` : `<span>${name}</span>`}
           ${m.st ? badge(m.st) : ''}</li>`;
-      }).join('') + `</ul></section>`;
+      }).join('') + `</ul>`, d.mem.length);
   }
 
   html += peopleSection(b, d);
@@ -868,14 +909,16 @@ function detailBody(b, d) {
   if (d.ph) kv.push(['Phone', `<a href="tel:${esc(d.ph.replace(/[^\d+]/g, ''))}">${esc(d.ph)}</a>`]);
   if (d.em) kv.push(['Email', `<a href="mailto:${esc(d.em)}">${esc(d.em)}</a>`]);
   if (safeUrl(d.web)) kv.push(['Website', `<a href="${esc(safeUrl(d.web))}" target="_blank" rel="noopener nofollow">${esc(d.web.replace(/^https?:\/\//, ''))}</a>`]);
+  else if (d.wx) kv.push(['Website', `<span class="muted">${esc(siteName(d.wx[1]))} ${deadWhy(d)}</span>`]);
   if (b.un && b.k !== 'u') kv.push(['Related group', `<button type="button" class="linkish" data-open="${esc(b.u)}">${esc(b.un)}</button>`]);
   if (d.sh && d.sh.length > 1) {
     kv.push(['Status history', d.sh.map(([st, seen], i) => `${badge(st)} <span class="muted">${i ? 'first seen' : 'seen'} ${esc(fmtDate(seen))}</span>`).join('<br>') +
       `<div class="muted">As observed in HCRA's builder list by this site. A change happened some time after the previous date.</div>`]);
   }
-  if (kv.length) html += `<section class="d-sec"><h3>Licence & contact</h3><dl class="kv">${kv.map(([k, v]) => `<dt>${k}</dt><dd>${k.startsWith('First') || k.startsWith('Licence') ? esc(v) : v}</dd>`).join('')}</dl></section>`;
+  if (kv.length) html += fold('Licence and contact', `<dl class="kv">${kv.map(([k, v]) => `<dt>${k}</dt><dd>${k.startsWith('First') || k.startsWith('Licence') ? esc(v) : v}</dd>`).join('')}</dl>`);
 
-  html += `<p class="fetch-note">Details fetched from HCRA on ${esc(fmtDate(d.fx) || 'an unknown date')}. HCRA's official profile is always the authority.</p>`;
+  html += `<p class="d-foot"><button type="button" class="btn small" data-unfold>Open every section</button> <button type="button" class="btn small" data-print>Print</button></p>
+    <p class="fetch-note">Details fetched from HCRA on ${esc(fmtDate(d.fx) || 'an unknown date')}. HCRA's official profile is always the authority.</p>`;
   return html;
 }
 
@@ -893,9 +936,8 @@ function linkedSection(b, d) {
       <div class="muted">${codes.split(',').map(c => esc(LINK_REASONS[c] || c)).join(' · ')}${pd ? ` · ${esc(PROBLEM_KIND[pk] || 'dated')} ${esc(fmtDate(pd))}` : ''}</div>
       <div class="muted">Shared: ${via.map(esc).join(', ')}</div></div>`).join('');
   const more = d.lkn > d.lk.length ? `<p class="fetch-note">Showing the ${d.lk.length} most serious of ${fmtN(d.lkn)}.</p>` : '';
-  return `<section class="d-sec" aria-labelledby="hLinked"><h3 id="hLinked">People links: builders with a serious record (${fmtN(d.lkn)})</h3>
-    <p class="fetch-note" style="margin-top:0">These companies share a principal, director or officer with this builder, matched on HCRA's own person ID. A link isn't wrongdoing, and records like refusals can have many causes. It's a prompt to ask questions. HCRA also weighs officers' and directors' past conduct when it grants a licence.</p>
-    ${rows}${more}</section>`;
+  return fold('People links to builders with a serious record', `<p class="fetch-note" style="margin-top:0">These companies share a principal, director or officer with this builder, matched on HCRA's own person ID. A link isn't wrongdoing, and records like refusals can have many causes. It's a prompt to ask questions. HCRA also weighs officers' and directors' past conduct when it grants a licence.</p>
+    ${rows}${more}`, d.lkn);
 }
 function peopleSection(b, d) {
   if (!d.pp || !d.pp.length) return '';
@@ -909,9 +951,8 @@ function peopleSection(b, d) {
       ${more ? `<button type="button" class="btn small" data-person="${esc(pid)}" aria-expanded="false" aria-controls="pp-${esc(pid)}">Show</button>` : ''}</span></div>
       <div class="p-more" id="pp-${esc(pid)}" hidden></div></li>`;
   }).join('');
-  return `<section class="d-sec" aria-labelledby="hPeople"><h3 id="hPeople">Principals, directors & officers (${d.pp.length})</h3>
-    <ul class="people">${rows}</ul>
-    <p class="fetch-note">Names and roles as published by HCRA${d.pfx ? `, fetched ${esc(fmtDate(d.pfx))}` : ''}. Contact details are left out. "Other builders" counts every company HCRA lists the same person ID under, active or not.</p></section>`;
+  return fold('Principals, directors and officers', `<ul class="people">${rows}</ul>
+    <p class="fetch-note">Names and roles as published by HCRA${d.pfx ? `, fetched ${esc(fmtDate(d.pfx))}` : ''}. Contact details are left out. "Other builders" counts every company HCRA lists the same person ID under, active or not.</p>`, d.pp.length);
 }
 async function togglePerson(btn) {
   const pid = btn.dataset.person;
@@ -1028,7 +1069,7 @@ function changedWatchIds() {
 function renderWatchBadge() {
   const n = changedWatchIds().length;
   const tab = $('.tabs a[data-view="watch"]');
-  if (tab) tab.innerHTML = 'Watchlist' + (n ? ` <span class="pill" aria-label="${n} changed">${n}</span>` : '');
+  tab.innerHTML = 'Watchlist' + (n ? ` <span class="pill" aria-label="${n} changed">${n}</span>` : '');
   const note = $('#watchNotice');
   if (note) {
     note.hidden = !n;
@@ -1083,7 +1124,7 @@ const REPORTED = { cancelled: 'Reported cancelled', converted_to_rental: 'Report
 const STAGE = { planning: 'planning application only', applied: 'building permit applied for', partial: 'partial permit issued', issued: 'building permit issued', closed: 'building permit closed' };
 const reportOf = p => (p[9].r || []).find(r => r[3]);
 const isGone = p => ['cancelled', 'converted_to_rental'].includes((reportOf(p) || [])[0]);
-const NOT_LISTED = "Not in HCRA's list", ON_SITE = "On a builder's website";
+const ON_SITE = "On a builder's website";
 const licensedNow = b => !!b && (b.k === 'u' || /^Licensed/.test(b.st));
 const PROJECT_FILTERS = {
   __open: ["Active projects and builders' communities, builder licensed", p => (isActiveCondo(p[1], p[0]) || (!p[1] && !!p[9].u)) && licensedNow(state.byId.get(p[5])) && !isGone(p)],
@@ -1111,7 +1152,7 @@ function loadProjects() {
   return projectsLoading ||= Promise.all([fetch('data/projects.json').then(r => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json(); }), state.moreReady]).then(([rows]) => {
     for (const p of rows) {
       const b = state.byId.get(p[5]);
-      p._s = ' ' + normText([p[0], p[2], p[3], p[9].by, b && b.n, b && b.op, b && b.un].filter(Boolean).join(' | ')) + ' ';
+      p._s = ' ' + normText([p[0], p[2], p[9].in, p[3], p[9].by, b && b.n, b && b.op, b && b.un].filter(Boolean).join(' | ')) + ' ';
       p._n = ' ' + normText(p[0]) + ' ';
     }
     state.projects = rows;
@@ -1136,7 +1177,7 @@ async function showCondos() {
       `<optgroup label="Something to check">${['__trouble', '__nolicence', '__still', '__orders'].map(k => `<option value="${k}">${esc(PROJECT_FILTERS[k][0])} (${n(PROJECT_FILTERS[k][1])})</option>`).join('')}</optgroup>` +
       `<optgroup label="Status">${[...counts].sort((a, b) => b[1] - a[1]).map(([st, k]) => `<option value="${esc(st)}">${esc(st)} (${fmtN(k)})</option>`).join('')}</optgroup>`;
     $('#condoNote').innerHTML = CITY_ORDERS_NOTE + `<p class="fetch-note">Reported trouble comes from <a href="https://gtapreconwatch.ca/" target="_blank" rel="noopener">GTA Pre-Con Watch</a> (<a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noopener">CC BY-NC 4.0</a>), which covers the Toronto area and links to its sources. Communities come from the menus of builders' own websites and can be sold out. Ontario has no public list of new houses for sale.</p>`;
-    $('#condoIntro').textContent = `${fmtN(state.meta.projects)} condo projects from HCRA's list, plus communities on builders' websites and projects with reported trouble. Search a name, street, city or builder.`;
+    $('#condoIntro').textContent = `${fmtN(state.meta.projects)} condo projects from HCRA's list, plus communities on builders' websites. Active ones come first.`;
   }
   const m = location.hash.match(/^#\/condos\/(.+)$/);
   if (m) $('#condoQ').value = decodeURIComponent(m[1]);
@@ -1163,7 +1204,7 @@ function projectRow(p) {
   return `<tr${/cancel/i.test(st) || isGone(p) ? ' class="hl"' : ''}><td>${projectName(name, x)} ${projectWarn(p)}<div class="muted">${[x.t && `<span class="home-type">${typeLabel(x)}</span>`, esc([addr, city].filter(v => v && v !== '*').join(', ')), ...links].filter(Boolean).join(' · ')}</div>${facts.length ? `<div>${facts.join(' · ')}</div>` : ''}${cityOrders(x.o)}</td>
     <td>${esc(st || (url ? ON_SITE : '–'))}${d ? `<div class="muted">${esc(fmtDate(d))}</div>` : since ? `<div class="muted">unchanged since at least ${esc(fmtDate(since))}</div>` : ''}</td>
     <td class="num">${units ? fmtN(units) : ''}${term ? `<div class="muted">${fmtN(term)} terminated</div>` : ''}</td>
-    <td>${b ? `<button type="button" class="linkish" data-open="${esc(bid)}">${esc(b.n)}</button><div class="meta">${badge(b.st)}<span>${b.r != null ? b.r.toFixed(1) + '/5' : b.few ? 'Too little history' : 'Not rated'}</span>${warnPill(b.w)}</div>` : x.by ? `<span class="muted">Reported as</span> ${esc(x.by)}` : esc(bid)}</td></tr>`;
+    <td>${b ? `<button type="button" class="linkish" data-open="${esc(bid)}">${esc(b.n)}</button><div class="meta">${badge(b.st)}<span>${scoreText(b)}</span>${warnPill(b.w)}</div>` : x.by ? `<span class="muted">Reported as</span> ${esc(x.by)}` : esc(bid)}</td></tr>`;
 }
 function renderCondos(reset) {
   if (!state.projects) return;
@@ -1173,7 +1214,8 @@ function renderCondos(reset) {
     const count = k => fmtN(found.filter(p => hasType(p, k)).length), unknown = found.filter(p => !p[9].t).length;
     $('#condoType').innerHTML = `<option value="">Any type</option>${Object.entries(PROJECT_TYPES).map(([k, text]) => `<option value="${k}">${text} (${count(k)})</option>`).join('')}<option value="none">Type not known (${count('none')})</option>`;
     $('#condoType').value = type;
-    condoRows = found.filter(p => hasType(p, type));
+    const old = p => (isActiveCondo(p[1], p[0]) || (!p[1] && p[9].u) || reportOf(p) ? 0 : 1);
+    condoRows = found.filter(p => hasType(p, type)).sort((a, b) => old(a) - old(b) || a._n.localeCompare(b._n));
     $('#condoTypeNote').hidden = !type || type === 'none' || !unknown;
     $('#condoTypeNote').innerHTML = `The type isn't known for ${unknown === 1 ? '1 other project' : `${fmtN(unknown)} other projects`} matching your search. <button type="button" class="linkish" data-type="none">Show ${unknown === 1 ? 'it' : 'them'}</button>`;
     condoShown = 0;
@@ -1184,7 +1226,7 @@ function renderCondos(reset) {
   $('#condoTbl tbody').insertAdjacentHTML('beforeend', slice.map(projectRow).join(''));
   condoShown += slice.length;
   if (!condoRows.length) $('#condoTbl tbody').innerHTML = '<tr><td colspan="4" class="skeleton">No matching projects. Presale names often differ from the name at HCRA, so try the street or the builder.</td></tr>';
-  $('#condoCount').textContent = `${fmtN(condoRows.length)} project${condoRows.length === 1 ? '' : 's'}` + (condoShown < condoRows.length ? ` · showing ${fmtN(condoShown)}` : '');
+  $('#condoCount').textContent = `${fmtN(condoRows.length)} project${condoRows.length === 1 ? '' : 's'}`;
   $('#condoMore').hidden = condoShown >= condoRows.length;
 }
 
@@ -1207,7 +1249,7 @@ function mapPopup(p) {
   const [name, st, city, addr, units, bid, , , , x] = p, b = state.byId.get(bid), report = reportOf(p);
   return `<div class="map-pop">${projectName(name, x)} ${projectWarn(p)}<div>${esc([addr, city].filter(Boolean).join(', '))}${x.at[2] === 'street' ? ' (street only, so the dot is approximate)' : ''}</div>
     <div>${esc([st, units && `${fmtN(units)} units`, typeLabel(x)].filter(Boolean).join(' · '))}</div>${report ? `<div>${esc(REPORTED[report[0]])}</div>` : ''}
-    <div>${b ? `By <a href="#/b/${encodeURIComponent(bid)}">${esc(b.op || b.n)}</a>${b.r != null ? `, ${b.r.toFixed(1)}/5` : ''}` : x.by ? `Reported as ${esc(x.by)}` : ''}</div></div>`;
+    <div>${b ? `By <a href="#/b/${encodeURIComponent(bid)}">${esc(b.op || b.n)}</a>${b.r != null ? `, ${scoreText(b)}` : ''}` : x.by ? `Reported as ${esc(x.by)}` : ''}</div></div>`;
 }
 async function drawMap() {
   const rows = condoRows.filter(p => p[9].at);
@@ -1243,12 +1285,16 @@ function projectStrip(q) {
   loadProjects().then(() => {
     if (stripFor !== key) return;
     const found = state.projects.filter(p => hasWords(p._s, toks)), rank = p => (hasWords(p._n, toks) ? 0 : 2) + (isActiveCondo(p[1], p[0]) || p[9].u || reportOf(p) ? 0 : 1);
-    const named = found.filter(p => rank(p) < 2).sort((a, b) => rank(a) - rank(b)), top = named.slice(0, 4);
+    const named = found.filter(p => rank(p) < 2).sort((a, b) => rank(a) - rank(b)), top = named.slice(0, state.filtered.length && nameMatch(state.filtered[0], toks) === 0 ? 2 : 4);
     el.hidden = !found.length;
     if (!found.length) return;
-    const item = p => { const b = state.byId.get(p[5]), url = projectPage(p[0], p[9]) || safeUrl(p[9].u);
-      return `<li>${url ? `<a class="proj" href="${esc(url)}"${projectPage(p[0], p[9]) ? '' : ' target="_blank" rel="noopener noreferrer nofollow"'}>${esc(p[0])}</a>` : `<b>${esc(p[0])}</b>`} ${projectWarn(p)} <span class="muted">${esc([p[2], typeLabel(p[9]), p[1] || (p[9].u ? ON_SITE.toLowerCase() : ''), b ? b.op || b.n : p[9].by].filter(Boolean).join(' · '))}</span></li>`; };
-    el.innerHTML = `${top.length ? `<b>Projects with this name</b><ul>${top.map(item).join('')}</ul>` : ''}<a href="#/condos/${encodeURIComponent(q.trim())}">${found.length === 1 ? 'See the matching project' : `See all ${fmtN(found.length)} matching projects`}</a>`;
+    const item = p => {
+      const b = state.byId.get(p[5]), page = projectPage(p[0], p[9]), url = page || safeUrl(p[9].u), name = esc(p[0]);
+      const facts = [p[2], typeLabel(p[9]), p[1] || (p[9].u ? ON_SITE.toLowerCase() : ''), b ? b.op || b.n : p[9].by].filter(Boolean).join(' · ');
+      const inner = `<span><b>${name}</b> ${projectWarn(p)}</span><span class="muted">${esc(facts)}</span>`;
+      return `<li>${url ? `<a href="${esc(url)}"${page ? '' : ' target="_blank" rel="noopener noreferrer nofollow"'}>${inner}</a>` : `<span class="no-page">${inner}</span>`}</li>`;
+    };
+    el.innerHTML = `${top.length ? `<h3>Projects</h3><ul>${top.map(item).join('')}</ul>` : ''}<a class="all" href="#/condos/${encodeURIComponent(q.trim())}">${found.length === 1 ? 'See the matching project' : `See all ${fmtN(found.length)} matching projects`} →</a>`;
   }).catch(() => { el.hidden = true; });
 }
 
@@ -1307,6 +1353,10 @@ function insightsHtml(i) {
   const years = i.firstLicensed.filter(([y]) => y >= 2000);
   const m = state.meta;
   let html = `<div class="kpis mini">
+      <div class="kpi"><span class="kpi-label">Licensed builders</span><span class="kpi-value">${fmtN(m.licensed)}</span></div>
+      <div class="kpi"><span class="kpi-label">With a score</span><span class="kpi-value">${fmtN(m.ratedLicensed)} <small class="muted">(${Math.round((m.ratedLicensed / m.licensed) * 100)}%)</small></span></div>
+      <div class="kpi"><span class="kpi-label">Too little history for one</span><span class="kpi-value">${fmtN(m.fewLicensed)}</span></div>
+      <div class="kpi"><span class="kpi-label">Uncertain score (grey)</span><span class="kpi-value">${fmtN(i.unsure)} <small class="muted">(${Math.round((i.unsure / i.rated) * 100)}% of scores)</small></span></div>
       <div class="kpi"><span class="kpi-label">With any warning</span><span class="kpi-value">${fmtN(i.flagged)} <small class="muted">(${Math.round((i.flagged / (i.rated + i.few + i.unrated)) * 100)}%)</small></span></div>
       <div class="kpi"><span class="kpi-label">With a serious warning</span><span class="kpi-value">${fmtN(i.serious)} <small class="muted">(${Math.round((i.serious / (i.rated + i.few + i.unrated)) * 100)}%)</small></span></div>
       <div class="kpi"><span class="kpi-label">Rated mostly on a group record</span><span class="kpi-value">${fmtN(i.groupBasis)}</span></div>
@@ -1378,7 +1428,7 @@ async function compareTable(pins) {
   const rows = await Promise.all(pins.map(async id => [state.byId.get(id), await loadDetail(id).catch(() => ({}))]));
   const defs = [
     ['Licence status', (b) => badge(b.st)],
-    ['Rating', (b) => `${scoreRing(b)} <div>${b.few ? 'Too little history' : ratingLabel(b.r)}${b.r != null ? ` · ${['low', 'medium', 'high'][b.cf]} confidence` : ''}</div>`],
+    ['Rating', (b) => `${scoreRing(b)} <div>${scoreLabel(b)}${b.r != null && !b.wd ? ` · ${['low', 'medium', 'high'][b.cf]} confidence` : ''}</div>`],
     ['Licence and money warnings', (b) => (b.w ? `<span class="chips">${warnPill(b.w)}${flagChips(b.f)}</span>` : 'None')],
     ['Likely range', (b, d) => (d.sb && d.sb.rng ? `${d.sb.rng[0].toFixed(1)}–${d.sb.rng[1].toFixed(1)}` : '–')],
     ['Score vs similar builders', (b, d) => (b.v != null && d.sb && d.sb.peer ? `<b>${b.v.toFixed(1)}</b> · rated higher than ${d.sb.peer.p}% <span class="muted">(median ${d.sb.peer.med.toFixed(1)})</span>` : '–')],
@@ -1534,12 +1584,10 @@ function route() {
   const view = currentView();
   for (const v of VIEWS) $(`#view-${v}`).hidden = v !== view;
   for (const a of $$('.tabs a')) {
-    if (a.dataset.view === view) {
-      a.setAttribute('aria-current', 'page');
-      const tabs = a.parentElement;   // keep the active tab visible when the tab row scrolls (phones)
-      if (tabs.scrollWidth > tabs.clientWidth) tabs.scrollLeft = Math.max(0, a.offsetLeft - tabs.offsetLeft - 16);
-    } else a.removeAttribute('aria-current');
+    if (a.dataset.view === view) a.setAttribute('aria-current', 'page');
+    else a.removeAttribute('aria-current');
   }
+  $('#moreTabs').classList.toggle('here', !!$('#moreTabs a[aria-current]'));
   if (view === 'condos') {
     const onMap = projectView() === 'map';
     $('#mapBox').hidden = !onMap;
@@ -1587,11 +1635,9 @@ function go(hash) {
 // ---------- init ----------
 function fillMeta() {
   const m = state.meta;
-  $('#kLicensed').textContent = fmtN(m.licensed);
-  $('#kRated').textContent = `${fmtN(m.ratedLicensed)} (${Math.round((m.ratedLicensed / m.licensed) * 100)}%)`;
-  $('#kFew').textContent = fmtN(m.fewLicensed);
   $('#nEst').textContent = fmtN(m.established);
-  $('#kDate').textContent = fmtDate(m.listDate);
+  $('#asOf').textContent = ` as of ${fmtDate(m.listDate)}`;
+  if (m.unsure) $('#unsureShare').textContent = `${Math.round(m.unsure / m.ratedLicensed * 100)}%`;
   for (const el of $$('[data-pop]')) {
     const k = el.dataset.pop;
     el.textContent = m.pop[k].toFixed(k === 'ma' ? 3 : 2);
@@ -1624,7 +1670,7 @@ function bind() {
   let t;
   $('#q').addEventListener('input', e => {
     clearTimeout(t);
-    t = setTimeout(() => { state.f.q = e.target.value; writeUrl(); applyFilters(); }, 160);
+    t = setTimeout(() => { state.f.q = e.target.value; writeUrl(); syncSort(); applyFilters(); }, 160);
   });
   const onChange = (sel, key, val = el => el.value) => $(sel).addEventListener('change', e => {
     state.f[key] = val(e.target); writeUrl(); applyFilters();
@@ -1636,12 +1682,9 @@ function bind() {
   onChange('#fNew', 'np');
   onChange('#fFlags', 'fl');
   $('#fCity').addEventListener('change', e => { state.f.city = e.target.value; writeUrl(); applyFilters(); });
-  $('.sortbar').addEventListener('click', e => {
-    const c = e.target.closest('.chip[data-sort]');
-    if (!c) return;
-    state.f.sort = c.dataset.sort; syncControls(); writeUrl(); applyFilters();
-  });
-  $('#resetBtn').addEventListener('click', () => { state.f = { ...DEFAULTS }; syncControls(); writeUrl(); applyFilters(); $('#q').focus(); });
+  $('#fSort').addEventListener('change', e => { state.f.sort = e.target.value; writeUrl(); applyFilters(); });
+  $('#resetBtn').addEventListener('click', () => { state.f = { ...DEFAULTS, q: state.f.q, sort: state.f.sort }; syncControls(); writeUrl(); applyFilters(); });
+  $('#controls').addEventListener('submit', () => $('#q').blur());      // on phones, close the keyboard to show the results
   $('#more').addEventListener('click', () => renderList(false));
   if ('IntersectionObserver' in window) {
     new IntersectionObserver(es => {
@@ -1683,6 +1726,13 @@ function bind() {
     if (seen) return markSeen([seen.dataset.seen]);
     if (e.target.closest('#seenAll')) return markSeen(Object.keys(state.watch));
     if (e.target.closest('[data-print]')) return window.print();
+    const unfold = e.target.closest('[data-unfold]');
+    if (unfold) {
+      const all = $$('#dBody details'), open = all.some(x => !x.open);
+      for (const x of all) x.open = open;
+      unfold.textContent = open ? 'Close every section' : 'Open every section';
+      return;
+    }
     if (e.target.closest('#condoMore')) return renderCondos(false);
     const bar = e.target.closest('[data-chart-click="flag"]');
     if (bar) return applyPreset({ fl: FLAG_FILTER[bar.dataset.key] || 'any' });
@@ -1695,7 +1745,13 @@ function bind() {
         .then(() => { copy.textContent = 'Link copied'; }, () => { window.prompt('Copy this link:', url); });
     }
   });
+  const tabs = $('#moreTabs');           // the More menu closes when something else is tapped, or with Esc
+  document.addEventListener('click', e => { if (tabs.open && (!tabs.contains(e.target) || e.target.closest('a'))) tabs.open = false; });
+  let shut = [];                          // print a profile with every section open
+  window.addEventListener('beforeprint', () => { shut = $$('#dBody details:not([open])'); for (const x of shut) x.open = true; });
+  window.addEventListener('afterprint', () => { for (const x of shut) x.open = false; });
   document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && tabs.open) { tabs.open = false; $('summary', tabs).focus(); return; }
     if (e.key === 'Escape' && state.selected) { go('#/'); if (state.lastFocus) state.lastFocus.focus(); }
     if (e.key === '/' && document.activeElement === document.body) { e.preventDefault(); $('#q').focus(); }
   });
@@ -1720,6 +1776,7 @@ function bind() {
 async function init() {
   readUrl();
   syncControls();
+  $('#filterBox').open = matchMedia('(min-width: 921px)').matches;       // folded away on phones and tablets
   bind();
   try {
     await loadIndex();

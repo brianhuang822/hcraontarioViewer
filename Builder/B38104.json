@@ -1,26 +1,26 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B38104",
+            "Account_Number": "B38104",
             "Umbrella": "Urbancorp",
-            "Umbrella ID": "2402",
-            "VB_NAME": "Bridge On King Inc.",
+            "Umbrella_ID": "2402",
+            "VB_Name": "Bridge On King Inc.",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2007-09-28",
+            "HCRA_INITIALLICENSEDATE": "2007-09-28 00:00:00",
             "LICENCE_STATUS": "Refused",
-            "HCRA_LICENSERENEWEDON": "2016-10-15 02:56:18.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2016-10-15T02:56:18.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "120 Lynn Williams St., Ste. 2A",
             "TELEPHONE": "416-928-5001",
             "FAX": "416-928-9501",
             "WEBSITEURL": " ",
             "EMAIL": null,
-            "ACCOUNTNUMBER": "B38104",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 0,
             "SUMM_TOTAL": 0,
@@ -540,15 +540,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Bridge",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Bridge",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "38 Joe Shuster Way",
-            "# of Units": 534,
-            "# of Terminations": null,
+            "#_of_Units": 534,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2013-04-05"
+            "Last_Status_Update": "2013-04-05 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

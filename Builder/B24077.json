@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B24077",
+            "Account_Number": "B24077",
             "Umbrella": "Tridel",
-            "Umbrella ID": "796",
-            "VB_NAME": "Ullscrest Construction Limited",
+            "Umbrella_ID": "796",
+            "VB_Name": "Ullscrest Construction Limited",
             "OPERATINGNAME": "Royal Arms",
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "1994-06-01",
+            "HCRA_INITIALLICENSEDATE": "1994-06-01 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2000-06-02 12:34:04.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2000-06-02T12:34:04.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "4800 Dufferin St., Ste. 200",
             "TELEPHONE": "(416)661-9290Ext.279",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.tridel.com",
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -1236,15 +1236,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "ROYAL ARMS",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "ROYAL ARMS",
+            "Project_Status": "Completed",
             "Location": "NORTH YORK",
             "Address": "5418 Yonge Street",
-            "# of Units": 254,
-            "# of Terminations": null,
+            "#_of_Units": 254,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1998-04-30"
+            "Last_Status_Update": "1998-04-30 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

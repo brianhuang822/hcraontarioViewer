@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B43712",
+            "Account_Number": "B43712",
             "Umbrella": "Pristine Homes",
-            "Umbrella ID": "12130247",
-            "VB_NAME": "Pristine Homes (Greensborough) Inc.",
+            "Umbrella_ID": "12130247",
+            "VB_Name": "Pristine Homes (Greensborough) Inc.",
             "OPERATINGNAME": null,
             "CITY": "CONCORD",
-            "HCRA_INITIALLICENSEDATE": "2014-05-13",
+            "HCRA_INITIALLICENSEDATE": "2014-05-13 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2017-05-14 12:01:28.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2017-05-14T12:01:28.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "242 Applewood Cres., Unit 2",
             "TELEPHONE": "905/738-4994",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.pristinehomes.ca",
             "EMAIL": "info@pristinehomes.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 97,
+            "SUMM_FREEHOLD": 59,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 97,
+            "SUMM_TOTAL": 59,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -248,5 +248,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

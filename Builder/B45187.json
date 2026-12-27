@@ -1,26 +1,26 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B45187",
+            "Account_Number": "B45187",
             "Umbrella": "Harhay Construction Management",
-            "Umbrella ID": "11913566",
-            "VB_NAME": "875 Queen Lofts Inc.",
+            "Umbrella_ID": "11913566",
+            "VB_Name": "875 Queen Lofts Inc.",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2016-03-18",
+            "HCRA_INITIALLICENSEDATE": "2016-03-18 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2021-08-16 04:15:11.000 +0000",
-            "Expiry Date": "2021-08-16",
+            "HCRA_LICENSERENEWEDON": "2021-08-16T04:15:11.000Z",
+            "Expiry_Date": "2021-08-16 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "540 Richmond St., W.",
             "TELEPHONE": "416/626-7141",
             "FAX": "416/620-7392",
             "WEBSITEURL": "www.harhay.ca",
             "EMAIL": "charhay@harhay.ca",
-            "ACCOUNTNUMBER": "B45187",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 122,
             "SUMM_TOTAL": 122,
@@ -197,15 +197,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "875 Queen East",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "875 Queen East",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": " 246 Logan Ave. ",
-            "# of Units": 122,
-            "# of Terminations": null,
+            "#_of_Units": 122,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-10-11"
+            "Last_Status_Update": "2019-10-11 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44997",
+            "Account_Number": "B44997",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Castlepoint Greybrook Sterling Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Castlepoint Greybrook Sterling Inc.",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2015-12-22",
+            "HCRA_INITIALLICENSEDATE": "2015-12-22 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2020-12-23 14:00:03.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2020-12-23T14:00:03.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "180 Bloor Street, Unit 701",
             "TELEPHONE": "647/837-3338",
@@ -18,7 +18,7 @@
             "WEBSITEURL": " ",
             "EMAIL": "alfredo@castlepointnuma.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 32,
@@ -86,15 +86,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "West Towns",
-            "Project Status": null,
+            "Condo_Project_Name": "West Towns",
+            "Project_Status": "Pending",
             "Location": "TORONTO",
             "Address": "Perth Ave.",
-            "# of Units": 32,
-            "# of Terminations": null,
+            "#_of_Units": 32,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

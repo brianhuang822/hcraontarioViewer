@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47449",
+            "Account_Number": "B47449",
             "Umbrella": "Capital Developments",
-            "Umbrella ID": "500001923",
-            "VB_NAME": "15-21 Holmes Development Inc.",
+            "Umbrella_ID": "500001923",
+            "VB_Name": "15-21 Holmes Development Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2019-04-02",
+            "HCRA_INITIALLICENSEDATE": "2019-04-02 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2023-04-03 05:00:22.000 +0000",
-            "Expiry Date": "2023-04-03",
+            "HCRA_LICENSERENEWEDON": "2023-04-03T05:00:22.000Z",
+            "Expiry_Date": "2023-04-03 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "45 St. Clair Avenue West",
             "TELEPHONE": "416-632-9300",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.capitaldevelopments.com",
             "EMAIL": "info@capitaldevelopments.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -117,15 +117,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Azura Condominiums",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Azura Condominiums",
+            "Project_Status": "Completed",
             "Location": "NORTH YORK",
-            "Address": " 15 Holmes Ave. ",
-            "# of Units": 358,
-            "# of Terminations": null,
+            "Address": "15 Holmes Ave.",
+            "#_of_Units": 358,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-08-09"
+            "Last_Status_Update": "2022-08-09 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

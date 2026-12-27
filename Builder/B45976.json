@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B45976",
+            "Account_Number": "B45976",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Queenscorp (Reserve) Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Queenscorp (Reserve) Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2017-04-17",
+            "HCRA_INITIALLICENSEDATE": "2017-04-17 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2023-04-17 15:38:18.000 +0000",
-            "Expiry Date": "2023-04-18",
+            "HCRA_LICENSERENEWEDON": "2023-04-17T15:38:18.000Z",
+            "Expiry_Date": "2023-04-18 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "170 Evans Avenue, Suite 300",
             "TELEPHONE": "416-253-6909",
@@ -18,13 +18,13 @@
             "WEBSITEURL": "www.queenscorp.com",
             "EMAIL": "mbozzo@queenscorp.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 148,
             "SUMM_TOTAL": 148,
-            "SUMM_CC": 1,
+            "SUMM_CC": 2,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -50,15 +50,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Reserve",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Reserve",
+            "Project_Status": "Completed",
             "Location": "MISSISSAUGA",
-            "Address": " 1174-1206 Cawthra Rd. ",
-            "# of Units": 148,
-            "# of Terminations": null,
+            "Address": "1174-1206 Cawthra Rd.",
+            "#_of_Units": 148,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-02-23"
+            "Last_Status_Update": "2021-02-23 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

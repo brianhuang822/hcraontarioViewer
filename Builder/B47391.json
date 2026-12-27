@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47391",
+            "Account_Number": "B47391",
             "Umbrella": "Rock Cliff Homes",
-            "Umbrella ID": "12543860",
-            "VB_NAME": "2524151 Ontario Inc",
+            "Umbrella_ID": "12543860",
+            "VB_Name": "2524151 Ontario Inc",
             "OPERATINGNAME": null,
             "CITY": "OAKVILLE",
-            "HCRA_INITIALLICENSEDATE": "2019-01-02",
+            "HCRA_INITIALLICENSEDATE": "2019-01-02 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2022-06-02 04:15:26.000 +0000",
-            "Expiry Date": "2022-06-02",
+            "HCRA_LICENSERENEWEDON": "2022-06-02T04:15:26.000Z",
+            "Expiry_Date": "2022-06-02 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "110 Dunn St",
             "TELEPHONE": "905-618-0007",
@@ -18,7 +18,7 @@
             "WEBSITEURL": " ",
             "EMAIL": "ali@rockcliffhomes.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -124,15 +124,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Cabot Oakville",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Cabot Oakville",
+            "Project_Status": "Completed",
             "Location": "OAKVILLE",
-            "Address": " 336 Robinson Ave ",
-            "# of Units": 4,
-            "# of Terminations": null,
+            "Address": "336 Robinson Ave",
+            "#_of_Units": 4,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-06-03"
+            "Last_Status_Update": "2020-06-03 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B33872",
+            "Account_Number": "B33872",
             "Umbrella": "Urban Capital Property Group",
-            "Umbrella ID": "11742466",
-            "VB_NAME": "St. Andrew On The Green Inc.",
+            "Umbrella_ID": "11742466",
+            "VB_Name": "St. Andrew On The Green Inc.",
             "OPERATINGNAME": "St. Andrew On The Green",
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2003-12-12",
+            "HCRA_INITIALLICENSEDATE": "2003-12-12 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2007-12-13 14:31:03.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2007-12-13T14:31:03.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "17 Nelson St",
             "TELEPHONE": "416-304-0434",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.urbancapital.ca",
             "EMAIL": "reeve@urbancapital.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -383,15 +383,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "ST. ANDREW ON THE GREEN",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "ST. ANDREW ON THE GREEN",
+            "Project_Status": "Completed",
             "Location": "ETOBICOKE",
-            "Address": "9-13 Burhamthorpe Cres.",
-            "# of Units": 106,
-            "# of Terminations": null,
+            "Address": " 9-13 Burhamthorpe Cres. ",
+            "#_of_Units": 106,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2007-03-01"
+            "Last_Status_Update": "2007-03-01 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

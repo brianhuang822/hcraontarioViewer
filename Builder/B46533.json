@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46533",
+            "Account_Number": "B46533",
             "Umbrella": "The Edilcan Group",
-            "Umbrella ID": "11690661",
-            "VB_NAME": "VTS Phase 1 Inc.",
+            "Umbrella_ID": "11690661",
+            "VB_Name": "VTS Phase 1 Inc.",
             "OPERATINGNAME": null,
             "CITY": "CONCORD",
-            "HCRA_INITIALLICENSEDATE": "2017-10-03",
+            "HCRA_INITIALLICENSEDATE": "2017-10-03 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2023-10-04 05:00:05.000 +0000",
-            "Expiry Date": "2023-10-04",
+            "HCRA_LICENSERENEWEDON": "2023-10-04T05:00:05.000Z",
+            "Expiry_Date": "2023-10-04 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "199 Adesso Dr.",
             "TELEPHONE": "416-663-8434",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "info@edilcan.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 661,
-            "SUMM_TOTAL": 661,
+            "SUMM_CONDO": 662,
+            "SUMM_TOTAL": 662,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -211,15 +211,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Valhalla Town Square",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Valhalla Town Square",
+            "Project_Status": "Completed",
             "Location": "ETOBICOKE",
-            "Address": " 10, 26 &30 Gibbs Road ",
-            "# of Units": 664,
-            "# of Terminations": null,
+            "Address": "10, 26 &30 Gibbs Road",
+            "#_of_Units": 664,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-10-18"
+            "Last_Status_Update": "2022-10-18 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

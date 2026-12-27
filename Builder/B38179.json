@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B38179",
+            "Account_Number": "B38179",
             "Umbrella": "Starward Homes",
-            "Umbrella ID": "11343",
-            "VB_NAME": "Fort Max Limited Partnership",
+            "Umbrella_ID": "11343",
+            "VB_Name": "Fort Max Limited Partnership",
             "OPERATINGNAME": "Harbourtown at Erie Beach",
             "CITY": "HAMILTON",
-            "HCRA_INITIALLICENSEDATE": "2007-10-09",
+            "HCRA_INITIALLICENSEDATE": "2007-10-09 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2016-10-10 12:01:32.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2016-10-10T12:01:32.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "2000 Garth St., Ste. 201",
             "TELEPHONE": "905-667-8800",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.starwardhomes.com",
             "EMAIL": "brandon@starwardhomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 10,
+            "SUMM_FREEHOLD": 3,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 10,
+            "SUMM_TOTAL": 3,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -268,5 +268,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

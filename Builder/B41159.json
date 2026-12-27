@@ -1,26 +1,26 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B41159",
+            "Account_Number": "B41159",
             "Umbrella": "Bazis",
-            "Umbrella ID": "12300311",
-            "VB_NAME": "Exhibit Private Residences Inc.",
+            "Umbrella_ID": "12300311",
+            "VB_Name": "Exhibit Private Residences Inc.",
             "OPERATINGNAME": null,
             "CITY": "CONCORD",
-            "HCRA_INITIALLICENSEDATE": "2011-03-29",
+            "HCRA_INITIALLICENSEDATE": "2011-03-29 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2018-03-30 12:01:19.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2018-03-30T12:01:19.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1700 Langstaff Rd., Ste. 1003",
             "TELEPHONE": "905-532-0435",
             "FAX": "905-532-0438",
             "WEBSITEURL": " ",
             "EMAIL": "info@bazis.ca",
-            "ACCOUNTNUMBER": "B41159",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 204,
             "SUMM_TOTAL": 204,
@@ -172,15 +172,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Exhibit",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Exhibit",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 200 Bloor St., W. ",
-            "# of Units": 204,
-            "# of Terminations": null,
+            "Address": "200 Bloor St., W.",
+            "#_of_Units": 204,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-06-27"
+            "Last_Status_Update": "2017-06-27 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

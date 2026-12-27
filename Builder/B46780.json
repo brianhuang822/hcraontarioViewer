@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46780",
+            "Account_Number": "B46780",
             "Umbrella": "New Horizon Homes",
-            "Umbrella ID": "12260953",
-            "VB_NAME": "NHDG (Focus) Inc.",
+            "Umbrella_ID": "12260953",
+            "VB_Name": "NHDG (Focus) Inc.",
             "OPERATINGNAME": null,
             "CITY": "Burlington",
-            "HCRA_INITIALLICENSEDATE": "2018-03-12",
+            "HCRA_INITIALLICENSEDATE": "2018-03-12 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2021-08-10 04:15:03.000 +0000",
-            "Expiry Date": "2021-08-10",
+            "HCRA_LICENSERENEWEDON": "2021-08-10T04:15:03.000Z",
+            "Expiry_Date": "2021-08-10 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "3170 Harvester Road, Suite 200",
             "TELEPHONE": "905-777-0000",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "newhorizonhomes.ca",
             "EMAIL": "daisy@nhdg.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 176,
@@ -415,15 +415,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "TBD",
-            "Project Status": null,
+            "Condo_Project_Name": "TBD",
+            "Project_Status": "Pending",
             "Location": "BRANTFORD",
             "Address": "77 Diana Ave.",
-            "# of Units": 0,
-            "# of Terminations": null,
+            "#_of_Units": 0,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

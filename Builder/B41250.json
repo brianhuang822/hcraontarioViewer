@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B41250",
+            "Account_Number": "B41250",
             "Umbrella": "Plazacorp Investments",
-            "Umbrella ID": "10076",
-            "VB_NAME": "West Harbour City (III) Residences Corp.",
+            "Umbrella_ID": "10076",
+            "VB_Name": "West Harbour City (III) Residences Corp.",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2011-06-24",
+            "HCRA_INITIALLICENSEDATE": "2011-06-24 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2017-06-25 12:00:50.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2017-06-25T12:00:50.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "10 Wanless Ave., Ste. 201",
             "TELEPHONE": "416-481-2222",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " www.pureplaza.ca",
             "EMAIL": "flarocque@plazacorp.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 501,
-            "SUMM_TOTAL": 501,
+            "SUMM_CONDO": 5,
+            "SUMM_TOTAL": 5,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -451,15 +451,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "York Harbour Club",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "York Harbour Club",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "35 Bastion St.",
-            "# of Units": 505,
-            "# of Terminations": null,
+            "#_of_Units": 505,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2015-03-06"
+            "Last_Status_Update": "2015-03-06 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

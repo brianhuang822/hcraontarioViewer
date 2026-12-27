@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B42155",
+            "Account_Number": "B42155",
             "Umbrella": "National Homes",
-            "Umbrella ID": "2488",
-            "VB_NAME": "National Homes (St. Clair) Inc.",
+            "Umbrella_ID": "2488",
+            "VB_Name": "National Homes (St. Clair) Inc.",
             "OPERATINGNAME": null,
             "CITY": "CONCORD",
-            "HCRA_INITIALLICENSEDATE": "2012-07-09",
+            "HCRA_INITIALLICENSEDATE": "2012-07-09 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2017-10-01 12:01:49.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2017-10-01T12:01:49.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "291 Edgeley Blvd., Ste. 1",
             "TELEPHONE": "905/669-9199",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.nationalhomes.com",
             "EMAIL": "vm@nationalhomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 12,
-            "SUMM_TOTAL": 12,
+            "SUMM_CONDO": 6,
+            "SUMM_TOTAL": 6,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -857,15 +857,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Churchill Collection",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Churchill Collection",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "288 & 290 St. Clair Ave. W.",
-            "# of Units": 12,
-            "# of Terminations": null,
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-06-09"
+            "Last_Status_Update": "2016-06-09 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

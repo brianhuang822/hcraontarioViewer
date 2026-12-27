@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B37698",
+            "Account_Number": "B37698",
             "Umbrella": "Cityscape",
-            "Umbrella ID": "11785445",
-            "VB_NAME": "Distillery SE Development Corp.",
+            "Umbrella_ID": "11785445",
+            "VB_Name": "Distillery SE Development Corp.",
             "OPERATINGNAME": "Clear Spirit",
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2007-05-25",
+            "HCRA_INITIALLICENSEDATE": "2007-05-25 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2016-05-26 13:01:07.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2016-05-26T13:01:07.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "30 Adelaide St., E., Ste. 1600",
             "TELEPHONE": "416/364-1177",
             "FAX": "416-364-4793",
             "WEBSITEURL": "www.liveatthedistillery.com",
             "EMAIL": "ls@thedistillerydistrict.com",
-            "ACCOUNTNUMBER": "B37698",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 324,
-            "SUMM_TOTAL": 324,
+            "SUMM_CONDO": 1,
+            "SUMM_TOTAL": 1,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -143,25 +143,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Gooderham Condominiums at The Distillery",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Gooderham Condominiums at The Distillery",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "390 Cherry St.",
-            "# of Units": 325,
-            "# of Terminations": null,
+            "#_of_Units": 325,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2014-07-22"
+            "Last_Status_Update": "2014-07-22 00:00:00"
         },
         {
-            "Condo Project Name": "Clear Spirit Condominiums",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Clear Spirit Condominiums",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "70 Distillery Lane",
-            "# of Units": 344,
-            "# of Terminations": null,
+            "#_of_Units": 344,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2013-03-14"
+            "Last_Status_Update": "2013-03-14 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

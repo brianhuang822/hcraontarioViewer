@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B34937",
+            "Account_Number": "B34937",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "James M. Raven",
+            "Umbrella_ID": null,
+            "VB_Name": "James M. Raven",
             "OPERATINGNAME": null,
             "CITY": "GANANOQUE",
-            "HCRA_INITIALLICENSEDATE": "2004-10-26",
+            "HCRA_INITIALLICENSEDATE": "2004-10-26 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2017-10-27 12:00:56.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2017-10-27T12:00:56.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "67 Princess St.",
             "TELEPHONE": "613-540-3692",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "jimraven1@gmail.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 2,
+            "SUMM_FREEHOLD": 1,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 2,
+            "SUMM_TOTAL": 1,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -57,5 +57,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B43913",
+            "Account_Number": "B43913",
             "Umbrella": "Menkes Developments",
-            "Umbrella ID": "3322",
-            "VB_NAME": "Residences At The Eglinton Ltd.",
+            "Umbrella_ID": "3322",
+            "VB_Name": "Residences At The Eglinton Ltd.",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2014-09-03",
+            "HCRA_INITIALLICENSEDATE": "2014-09-03 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2020-10-27 13:04:35.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2020-10-27T13:04:35.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "4711 Yonge St. Ste. 1400",
             "TELEPHONE": "416/491-2222",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.menkes.com",
             "EMAIL": "mark.karam@menkes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -988,15 +988,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Residences at The Eglington",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Residences at The Eglington",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "125 Redpath Avenue",
-            "# of Units": 439,
-            "# of Terminations": null,
+            "#_of_Units": 439,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-05-15"
+            "Last_Status_Update": "2019-05-15 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

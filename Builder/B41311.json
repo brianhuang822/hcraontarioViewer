@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B41311",
+            "Account_Number": "B41311",
             "Umbrella": "Perspective Condominiums",
-            "Umbrella ID": "12486748",
-            "VB_NAME": "Perspective Developments Limited",
+            "Umbrella_ID": "12486748",
+            "VB_Name": "Perspective Developments Limited",
             "OPERATINGNAME": null,
             "CITY": "ETOBICOKE",
-            "HCRA_INITIALLICENSEDATE": "2011-06-23",
+            "HCRA_INITIALLICENSEDATE": "2011-06-23 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2018-06-24 12:01:10.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2018-06-24T12:01:10.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "3250 Bloor St. W., Ste. 410,  East Tower",
             "TELEPHONE": "416-231-1297",
             "FAX": "416-231-1322",
             "WEBSITEURL": "www.perspectivecondos.com",
             "EMAIL": "ian@pianosi.com",
-            "ACCOUNTNUMBER": "B41311",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 251,
-            "SUMM_TOTAL": 251,
+            "SUMM_CONDO": 120,
+            "SUMM_TOTAL": 120,
             "SUMM_CC": 3,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -105,15 +105,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Perspective Condominiums",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Perspective Condominiums",
+            "Project_Status": "Completed",
             "Location": "ETOBICOKE",
             "Address": "25 Fontenay Crt.",
-            "# of Units": 289,
-            "# of Terminations": null,
+            "#_of_Units": 289,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-09-30"
+            "Last_Status_Update": "2016-09-30 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

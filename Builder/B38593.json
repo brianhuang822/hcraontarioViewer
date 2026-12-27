@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B38593",
+            "Account_Number": "B38593",
             "Umbrella": "Cityview Homes",
-            "Umbrella ID": "12314178",
-            "VB_NAME": "Cityview Homes (Grangehill) Inc.",
+            "Umbrella_ID": "12314178",
+            "VB_Name": "Cityview Homes (Grangehill) Inc.",
             "OPERATINGNAME": null,
             "CITY": "CONCORD",
-            "HCRA_INITIALLICENSEDATE": "2008-08-29",
+            "HCRA_INITIALLICENSEDATE": "2008-08-29 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2019-08-30 13:00:06.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2019-08-30T13:00:06.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "6 Bradwick Dr., Unit B, 2nd Flr.",
             "TELEPHONE": "416-863-1811",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.cityviewhomes.ca",
             "EMAIL": "evan@cityviewhomes.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 2,
+            "SUMM_FREEHOLD": 1,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 2,
+            "SUMM_TOTAL": 1,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -150,5 +150,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

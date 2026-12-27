@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B28523",
+            "Account_Number": "B28523",
             "Umbrella": "Ballantry Homes",
-            "Umbrella ID": "1455",
-            "VB_NAME": "Ballantry Homes (Warden Woods) Inc.",
+            "Umbrella_ID": "1455",
+            "VB_Name": "Ballantry Homes (Warden Woods) Inc.",
             "OPERATINGNAME": null,
             "CITY": "MARKHAM",
-            "HCRA_INITIALLICENSEDATE": "2000-03-08",
+            "HCRA_INITIALLICENSEDATE": "2000-03-08 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2002-03-09 13:36:41.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2002-03-09T13:36:41.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "20 Cachet Woods Ct., Ste. 6",
             "TELEPHONE": "(905)707-1020",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.ballantryhomes.com",
             "EMAIL": "info@ballantryhomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -642,15 +642,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "BALLANTRY HOMES",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "BALLANTRY HOMES",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "686, 716 Warden Ave.",
-            "# of Units": 52,
-            "# of Terminations": null,
+            "#_of_Units": 52,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2001-10-31"
+            "Last_Status_Update": "2001-10-31 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

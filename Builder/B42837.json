@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B42837",
+            "Account_Number": "B42837",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Empire Pace (1088 Progress) Ltd.",
+            "Umbrella_ID": null,
+            "VB_Name": "Empire Pace (1088 Progress) Ltd.",
             "OPERATINGNAME": null,
             "CITY": "Richmond Hill",
-            "HCRA_INITIALLICENSEDATE": "2013-07-12",
+            "HCRA_INITIALLICENSEDATE": "2013-07-12 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2023-09-18 15:42:54.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2023-09-18T15:42:54.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "30 Wertheim Court",
             "TELEPHONE": "905-731-5069",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.empirepace.com",
             "EMAIL": "yvonne@pacedev.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -50,15 +50,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "TEN88",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "TEN88",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "1088 Progress Ave.",
-            "# of Units": 105,
-            "# of Terminations": null,
+            "#_of_Units": 105,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-12-27"
+            "Last_Status_Update": "2017-12-27 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

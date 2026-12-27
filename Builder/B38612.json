@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B38612",
+            "Account_Number": "B38612",
             "Umbrella": "Retirement Life Communities Group",
-            "Umbrella ID": "12265672",
-            "VB_NAME": "RLC Glenerin LP",
+            "Umbrella_ID": "12265672",
+            "VB_Name": "RLC Glenerin LP",
             "OPERATINGNAME": "Palisades On The Glen",
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2008-03-28",
+            "HCRA_INITIALLICENSEDATE": "2008-03-28 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2016-03-29 13:01:15.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2016-03-29T13:01:15.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1670 Bayview Ave., Ste. 403",
             "TELEPHONE": "416/486-6711",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "retirementlifecommunities.com",
             "EMAIL": "asinn@retirementlifecommunities.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -132,15 +132,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Palisades on the Glen",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Palisades on the Glen",
+            "Project_Status": "Completed",
             "Location": "MISSISSAUGA",
             "Address": "1665 The Collegeway",
-            "# of Units": 70,
-            "# of Terminations": null,
+            "#_of_Units": 70,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2011-04-13"
+            "Last_Status_Update": "2011-04-13 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

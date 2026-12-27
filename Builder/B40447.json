@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B40447",
+            "Account_Number": "B40447",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Silverstone Homes Ltd.",
+            "Umbrella_ID": null,
+            "VB_Name": "Silverstone Homes Ltd.",
             "OPERATINGNAME": null,
             "CITY": "CAMBRIDGE",
-            "HCRA_INITIALLICENSEDATE": "2010-05-25",
+            "HCRA_INITIALLICENSEDATE": "2010-05-25 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2019-06-03 20:26:43.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2019-06-03T20:26:43.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "285 Riverbank Dr.",
             "TELEPHONE": "519/778-7272",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "llazarmele@hotmail.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 2,
-            "SUMM_CONDO": 19,
-            "SUMM_TOTAL": 21,
+            "SUMM_CONDO": 12,
+            "SUMM_TOTAL": 14,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -72,25 +72,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Joseph's Lane",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Joseph's Lane",
+            "Project_Status": "Completed",
             "Location": "AYR",
             "Address": "1126 Swan St.",
-            "# of Units": 8,
-            "# of Terminations": null,
+            "#_of_Units": 8,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-02-10"
+            "Last_Status_Update": "2017-02-10 00:00:00"
         },
         {
-            "Condo Project Name": "Joseph's Lane",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Joseph's Lane",
+            "Project_Status": "Completed",
             "Location": "AYR",
             "Address": "1126 Swan St.",
-            "# of Units": 11,
-            "# of Terminations": null,
+            "#_of_Units": 11,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-02-05"
+            "Last_Status_Update": "2016-02-05 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47946",
+            "Account_Number": "B47946",
             "Umbrella": "Graystone Homes",
-            "Umbrella ID": "12545425",
-            "VB_NAME": "180 Villagewalk Inc.",
+            "Umbrella_ID": "12545425",
+            "VB_Name": "180 Villagewalk Inc.",
             "OPERATINGNAME": null,
             "CITY": "London",
-            "HCRA_INITIALLICENSEDATE": "2020-01-08",
+            "HCRA_INITIALLICENSEDATE": "2020-01-08 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2023-10-18 14:59:53.000 +0000",
-            "Expiry Date": "2022-01-09",
+            "HCRA_LICENSERENEWEDON": "2026-01-19T21:38:54.000Z",
+            "Expiry_Date": "2022-01-09 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1615 North Routledge Park",
             "TELEPHONE": "519-601-6900",
@@ -18,7 +18,7 @@
             "WEBSITEURL": " ",
             "EMAIL": "tmclenghan@graystonehomes.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 12,
@@ -129,15 +129,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "180 Villagewalk",
-            "Project Status": null,
+            "Condo_Project_Name": "180 Villagewalk",
+            "Project_Status": "Pending",
             "Location": "LONDON",
             "Address": " 231 Callaway Rd. ",
-            "# of Units": 12,
-            "# of Terminations": null,
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -8,10 +8,10 @@
             "OPERATINGNAME": null,
             "CITY": "Richmond Hill",
             "HCRA_INITIALLICENSEDATE": "2020-07-17 00:00:00",
-            "LICENCE_STATUS": "Licensed",
-            "HCRA_LICENSERENEWEDON": "2025-06-18T14:06:49.000Z",
-            "Expiry_Date": "2026-07-18 00:00:00",
-            "RENL_IN_PROCESS_FLAG": "Y",
+            "LICENCE_STATUS": "Licensed with Conditions",
+            "HCRA_LICENSERENEWEDON": "2026-12-22T14:36:14.000Z",
+            "Expiry_Date": "2027-07-18 00:00:00",
+            "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "45 West Wilmot Street",
             "TELEPHONE": null,
             "FAX": null,
@@ -46,13 +46,6 @@
             "Relationship_Type": "Director",
             "STATUS": "Active",
             "PDO_CONTACT_INFO": "647-989-1327"
-        },
-        {
-            "TOUNIQUENUMBER": "100631697",
-            "TO": "Peijie Chen",
-            "Relationship_Type": "Officer",
-            "STATUS": "Active",
-            "PDO_CONTACT_INFO": "647-835-8684"
         }
     ],
     "builderConvictions": [],
@@ -82,6 +75,11 @@
             "Last_Status_Update": ""
         }
     ],
-    "builderConditions": [],
+    "builderConditions": [
+        {
+            "HCRA_DESCRIPTION": "Sunrise Group Canada Inc. must provide proof, to the satisfaction of the Registrar, that it has obtained the following competencies by January 25, 2027: \n\n1. Ontario Building Codes \n2. Construction Technology \n\nUntil Sunrise Group Canada Inc. has met this condition, they shall not act as a builder or vendor, as defined by the Ontario New Home Warranties Plan Act and the New Home Construction Licensing Act, 2017. Except in relation to the following condominium units:  \n\n1. 19 Carl Hill Lane, Richmond Hill, ON L4C 5W8 (Unit 201, 243 16th Ave) \n2. 21 Carl Hill Lane, Richmond Hill, ON L4C 5W8 (Unit 202, 243 16th Ave) \n3. 23 Carl Hill Lane, Richmond Hill, ON L4C 5W8 (Unit 203, 243 16th Ave)",
+            "HCRA_EFFECTIVEDATE": "2026-12-14T00:00:00.000Z"
+        }
+    ],
     "builderNOPs": []
 }

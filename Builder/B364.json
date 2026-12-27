@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B364",
+            "Account_Number": "B364",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Jaric Developments Ltd.",
+            "Umbrella_ID": null,
+            "VB_Name": "Jaric Developments Ltd.",
             "OPERATINGNAME": null,
             "CITY": "STITTSVILLE",
-            "HCRA_INITIALLICENSEDATE": "1976-01-02",
+            "HCRA_INITIALLICENSEDATE": "1976-01-02 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "1983-09-13 09:59:58.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "1983-09-13T09:59:58.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "52 Springbrook Dr.,",
             "TELEPHONE": "(613)836-4733",
@@ -18,18 +18,18 @@
             "WEBSITEURL": null,
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -79,65 +79,66 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": null,
-            "Project Status": "Completed",
+            "Condo_Project_Name": null,
+            "Project_Status": "Completed",
             "Location": "STITTSVILLE",
             "Address": "Amberwood Villg.",
-            "# of Units": 16,
-            "# of Terminations": null,
+            "#_of_Units": 16,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1982-04-19"
+            "Last_Status_Update": "1982-04-19 00:00:00"
         },
         {
-            "Condo Project Name": null,
-            "Project Status": "Completed",
+            "Condo_Project_Name": null,
+            "Project_Status": "Completed",
             "Location": "STITTSVILLE",
             "Address": "Amberwood Villg.",
-            "# of Units": 18,
-            "# of Terminations": null,
+            "#_of_Units": 18,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1982-01-12"
+            "Last_Status_Update": "1982-01-12 00:00:00"
         },
         {
-            "Condo Project Name": null,
-            "Project Status": "Completed",
+            "Condo_Project_Name": null,
+            "Project_Status": "Completed",
             "Location": "STITTSVILLE",
             "Address": "Amberwood Village",
-            "# of Units": 8,
-            "# of Terminations": null,
+            "#_of_Units": 8,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1981-02-26"
+            "Last_Status_Update": "1981-02-26 00:00:00"
         },
         {
-            "Condo Project Name": null,
-            "Project Status": "Completed",
+            "Condo_Project_Name": null,
+            "Project_Status": "Completed",
             "Location": "STITTSVILLE",
             "Address": "Amberwood Villg.",
-            "# of Units": 32,
-            "# of Terminations": null,
+            "#_of_Units": 32,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1980-08-07"
+            "Last_Status_Update": "1980-08-07 00:00:00"
         },
         {
-            "Condo Project Name": null,
-            "Project Status": "Completed",
-            "Location": "STITTSVILLE",
-            "Address": "Amberwood Villg.",
-            "# of Units": 21,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1979-08-07"
-        },
-        {
-            "Condo Project Name": null,
-            "Project Status": "Completed",
+            "Condo_Project_Name": null,
+            "Project_Status": "Completed",
             "Location": "STITTSVILLE",
             "Address": "Amberwood Village",
-            "# of Units": 41,
-            "# of Terminations": null,
+            "#_of_Units": 41,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1979-08-07"
+            "Last_Status_Update": "1979-08-07 00:00:00"
+        },
+        {
+            "Condo_Project_Name": null,
+            "Project_Status": "Completed",
+            "Location": "STITTSVILLE",
+            "Address": "Amberwood Villg.",
+            "#_of_Units": 21,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": "1979-08-07 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

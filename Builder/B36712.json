@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B36712",
+            "Account_Number": "B36712",
             "Umbrella": "Tartan Homes",
-            "Umbrella ID": "12009096",
-            "VB_NAME": "Tartan FCJ Homes Inc.",
+            "Umbrella_ID": "12009096",
+            "VB_Name": "Tartan FCJ Homes Inc.",
             "OPERATINGNAME": "Java at Findlay Creek",
             "CITY": "Ottawa",
-            "HCRA_INITIALLICENSEDATE": "2006-07-06",
+            "HCRA_INITIALLICENSEDATE": "2006-07-06 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2023-10-06 14:14:12.000 +0000",
-            "Expiry Date": "2021-07-07",
+            "HCRA_LICENSERENEWEDON": "2024-10-11T16:14:50.000Z",
+            "Expiry_Date": "2021-07-07 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "38 Colonnade Road North",
             "TELEPHONE": null,
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.tartanhomes.com",
             "EMAIL": "info@tartanhomes.com",
             "ACCOUNTNUMBER": "B36712",
-            "Total Outstanding Amount": 544876.41,
-            "TAB": 542760.26,
-            "BREACH": 2116.15,
+            "Total_Outstanding_Amount": 0,
+            "TAB": 0,
+            "BREACH": 0,
             "SUMM_FREEHOLD": 50,
-            "SUMM_CONDO": 48,
-            "SUMM_TOTAL": 98,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 1,
-            "SUMM_MINOR_AMT": 11299.45,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 11299.45
+            "SUMM_CONDO": 21,
+            "SUMM_TOTAL": 71,
+            "SUMM_CC": 5,
+            "SUMM_MINOR": 2,
+            "SUMM_MINOR_AMT": 34195.2,
+            "SUMM_MAJOR": 16,
+            "SUMM_MAJOR_AMT": 684847.24,
+            "SUMM_TOTAL_CLAIMS": 719042.44
         }
     ],
     "builderPDOs": [
@@ -146,35 +146,36 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "FCJ 3",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "FCJ 3",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": "Wood Acres Grove",
-            "# of Units": 24,
-            "# of Terminations": null,
+            "#_of_Units": 24,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-01-26"
+            "Last_Status_Update": "2016-01-26 00:00:00"
         },
         {
-            "Condo Project Name": "FCJ 3",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "FCJ 3",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": "Wood Acres Grove",
-            "# of Units": 24,
-            "# of Terminations": null,
+            "#_of_Units": 24,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2015-05-26"
+            "Last_Status_Update": "2015-05-26 00:00:00"
         },
         {
-            "Condo Project Name": "Java at Findlay Creek",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Java at Findlay Creek",
+            "Project_Status": "Completed",
             "Location": "GLOUCESTER",
             "Address": " 759-A Cedar Creek Dr., ",
-            "# of Units": 36,
-            "# of Terminations": null,
+            "#_of_Units": 36,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2009-12-10"
+            "Last_Status_Update": "2009-12-10 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

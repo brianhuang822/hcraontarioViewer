@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44152",
+            "Account_Number": "B44152",
             "Umbrella": "HIP Developments",
-            "Umbrella ID": "12538605",
-            "VB_NAME": "2418958 Ontario Inc.",
+            "Umbrella_ID": "12538605",
+            "VB_Name": "2418958 Ontario Inc.",
             "OPERATINGNAME": null,
             "CITY": "WATERLOO",
-            "HCRA_INITIALLICENSEDATE": "2015-01-05",
+            "HCRA_INITIALLICENSEDATE": "2015-01-05 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2018-01-06 13:00:59.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2018-01-06T13:00:59.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "700 Rupert St., Unit A",
             "TELEPHONE": "519/886-8850",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.solsticecondos.ca",
             "EMAIL": "scott@hipdevelopments.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -239,15 +239,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Solstice 2 Condominiums",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Solstice 2 Condominiums",
+            "Project_Status": "Completed",
             "Location": "GUELPH",
             "Address": "1219 Gordon St.",
-            "# of Units": 77,
-            "# of Terminations": null,
+            "#_of_Units": 77,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-11-25"
+            "Last_Status_Update": "2016-11-25 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

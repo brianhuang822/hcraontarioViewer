@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44288",
+            "Account_Number": "B44288",
             "Umbrella": "Brownstones On Wallace",
-            "Umbrella ID": "12226409",
-            "VB_NAME": "Edgewood Holdings Limited",
+            "Umbrella_ID": "12226409",
+            "VB_Name": "Edgewood Holdings Limited",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2015-03-13",
+            "HCRA_INITIALLICENSEDATE": "2015-03-13 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2019-03-14 13:00:08.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2019-03-14T13:00:08.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "30 Powerhouse St., Ste. 101",
             "TELEPHONE": "416/483-1066",
@@ -18,7 +18,7 @@
             "WEBSITEURL": " ",
             "EMAIL": "service@brownstonesservice.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 56,
@@ -156,15 +156,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Heritage Towns",
-            "Project Status": null,
+            "Condo_Project_Name": "Heritage Towns",
+            "Project_Status": "Pending",
             "Location": "TORONTO",
             "Address": "920 Lansdowne Ave.",
-            "# of Units": 56,
-            "# of Terminations": null,
+            "#_of_Units": 56,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

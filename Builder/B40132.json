@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B40132",
+            "Account_Number": "B40132",
             "Umbrella": "Claridge Homes",
-            "Umbrella ID": "9732",
-            "VB_NAME": "Claridge Homes (Plaza 3) Inc.",
+            "Umbrella_ID": "9732",
+            "VB_Name": "Claridge Homes (Plaza 3) Inc.",
             "OPERATINGNAME": null,
             "CITY": "Ottawa",
-            "HCRA_INITIALLICENSEDATE": "2009-12-30",
+            "HCRA_INITIALLICENSEDATE": "2009-12-30 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2018-12-31 14:00:02.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2018-12-31T14:00:02.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "505 Preston Street, 2nd Floor",
             "TELEPHONE": "613-233-6030",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.claridgehomes.com",
             "EMAIL": "kyle.kehoe@claridgehomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 228,
-            "SUMM_TOTAL": 228,
+            "SUMM_CONDO": 23,
+            "SUMM_TOTAL": 23,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -816,15 +816,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Claridge Plaza Phase 3",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Claridge Plaza Phase 3",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": "242/244 Rideau St.",
-            "# of Units": 230,
-            "# of Terminations": null,
+            "#_of_Units": 230,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2014-12-24"
+            "Last_Status_Update": "2014-12-24 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

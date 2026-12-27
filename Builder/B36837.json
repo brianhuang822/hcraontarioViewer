@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B36837",
+            "Account_Number": "B36837",
             "Umbrella": "Remington Homes",
-            "Umbrella ID": "3317",
-            "VB_NAME": "Thornhill Woods Townhomes Inc.",
+            "Umbrella_ID": "3317",
+            "VB_Name": "Thornhill Woods Townhomes Inc.",
             "OPERATINGNAME": null,
             "CITY": "VAUGHAN",
-            "HCRA_INITIALLICENSEDATE": "2006-06-23",
+            "HCRA_INITIALLICENSEDATE": "2006-06-23 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2015-06-24 12:00:14.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2015-06-24T12:00:14.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "7501 Keele St., Unit 100",
             "TELEPHONE": "905-761-8200",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.remingtonhomes.com",
             "EMAIL": "josie.g@reningtonhomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -679,15 +679,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Thornhill Woods Townhomes",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Thornhill Woods Townhomes",
+            "Project_Status": "Completed",
             "Location": "VAUGHAN",
             "Address": "8900 Bathurst St.",
-            "# of Units": 47,
-            "# of Terminations": null,
+            "#_of_Units": 47,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2008-07-28"
+            "Last_Status_Update": "2008-07-28 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B40268",
+            "Account_Number": "B40268",
             "Umbrella": "Claridge Homes",
-            "Umbrella ID": "9732",
-            "VB_NAME": "Claridge Homes (Metcalfe Tower 1) Inc.",
+            "Umbrella_ID": "9732",
+            "VB_Name": "Claridge Homes (Metcalfe Tower 1) Inc.",
             "OPERATINGNAME": null,
             "CITY": "OTTAWA",
-            "HCRA_INITIALLICENSEDATE": "2010-03-09",
+            "HCRA_INITIALLICENSEDATE": "2010-03-09 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2018-03-10 13:00:58.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2018-03-10T13:00:58.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "210 Gladstone Ave., Ste. 2001",
             "TELEPHONE": "613-233-6030",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.claridgehomes.com",
             "EMAIL": "kyle.kehoe@claridgehomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 243,
-            "SUMM_TOTAL": 243,
+            "SUMM_CONDO": 19,
+            "SUMM_TOTAL": 19,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -851,15 +851,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Tribeca",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Tribeca",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": "179 Metcalfe St.",
-            "# of Units": 244,
-            "# of Terminations": null,
+            "#_of_Units": 244,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2014-12-19"
+            "Last_Status_Update": "2014-12-19 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

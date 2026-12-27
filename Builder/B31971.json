@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B31971",
+            "Account_Number": "B31971",
             "Umbrella": "Times Group",
-            "Umbrella ID": "11737292",
-            "VB_NAME": "1497131 Ontario Inc.",
+            "Umbrella_ID": "11737292",
+            "VB_Name": "1497131 Ontario Inc.",
             "OPERATINGNAME": "Thornhill Tower",
             "CITY": "MARKHAM",
-            "HCRA_INITIALLICENSEDATE": "2002-01-03",
+            "HCRA_INITIALLICENSEDATE": "2002-01-03 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2007-07-11 13:32:47.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2007-07-11T13:32:47.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "3985 Hwy. 7 East, Ste. 202",
             "TELEPHONE": "905/940-6286",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.timesgroupcorp.com",
             "EMAIL": "saeid@timesgroupcorp.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -405,25 +405,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "THORNHILL TOWER",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "THORNHILL TOWER",
+            "Project_Status": "Completed",
             "Location": "THORNHILL",
             "Address": " 48 Suncrest Blvd ",
-            "# of Units": 205,
-            "# of Terminations": null,
+            "#_of_Units": 205,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2004-03-05"
+            "Last_Status_Update": "2004-03-05 00:00:00"
         },
         {
-            "Condo Project Name": "THORNHILL TOWER",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "THORNHILL TOWER",
+            "Project_Status": "Completed",
             "Location": "THORNHILL",
             "Address": " 62-84 Suncrest Blvd. ",
-            "# of Units": 223,
-            "# of Terminations": null,
+            "#_of_Units": 223,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2003-12-30"
+            "Last_Status_Update": "2003-12-30 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B38594",
+            "Account_Number": "B38594",
             "Umbrella": "Sorbara Group of Companies",
-            "Umbrella ID": "11906283",
-            "VB_NAME": "400 Wellington West Limited Partnership",
+            "Umbrella_ID": "11906283",
+            "VB_Name": "400 Wellington West Limited Partnership",
             "OPERATINGNAME": null,
             "CITY": "VAUGHAN",
-            "HCRA_INITIALLICENSEDATE": "2008-04-04",
+            "HCRA_INITIALLICENSEDATE": "2008-04-04 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2015-04-05 12:00:30.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2015-04-05T12:00:30.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "3700 Steeles Ave. W., Unit 800",
             "TELEPHONE": "905-850-6154",
@@ -18,18 +18,18 @@
             "WEBSITEURL": " ",
             "EMAIL": "gtanzola@sorbaragroup.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -437,15 +437,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "400 Wellington",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "400 Wellington",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "400 Wellington St. West",
-            "# of Units": 102,
-            "# of Terminations": null,
+            "#_of_Units": 102,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2012-04-13"
+            "Last_Status_Update": "2012-04-13 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

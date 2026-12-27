@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46666",
+            "Account_Number": "B46666",
             "Umbrella": "Forever Homes",
-            "Umbrella ID": "12484618",
-            "VB_NAME": "Pulse Communities Inc.",
+            "Umbrella_ID": "12484618",
+            "VB_Name": "Pulse Communities Inc.",
             "OPERATINGNAME": null,
             "CITY": "London",
-            "HCRA_INITIALLICENSEDATE": "2017-11-30",
+            "HCRA_INITIALLICENSEDATE": "2017-11-30 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2023-10-17 20:05:57.000 +0000",
-            "Expiry Date": "2022-12-01",
+            "HCRA_LICENSERENEWEDON": "2025-10-21T12:51:50.000Z",
+            "Expiry_Date": "2022-12-01 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1956 Mallard Road",
             "TELEPHONE": "519-686-3075",
@@ -18,7 +18,7 @@
             "WEBSITEURL": " ",
             "EMAIL": "jeff.fung@foreverhomes.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 94,
@@ -225,15 +225,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Tempo Townhouse",
-            "Project Status": null,
+            "Condo_Project_Name": "Tempo Townhouse",
+            "Project_Status": "Pending",
             "Location": "LONDON",
             "Address": "3260 Singleton Ave.",
-            "# of Units": 94,
-            "# of Terminations": null,
+            "#_of_Units": 94,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

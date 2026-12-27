@@ -1,26 +1,26 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44425",
+            "Account_Number": "B44425",
             "Umbrella": "Surface Developments",
-            "Umbrella ID": "12541059",
-            "VB_NAME": "Edge Lebreton Flats Inc.",
+            "Umbrella_ID": "12541059",
+            "VB_Name": "Edge Lebreton Flats Inc.",
             "OPERATINGNAME": null,
             "CITY": "OTTAWA",
-            "HCRA_INITIALLICENSEDATE": "2015-07-21",
+            "HCRA_INITIALLICENSEDATE": "2015-07-21 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2017-07-22 12:01:07.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2017-07-22T12:01:07.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "88 Spadina Ave.",
             "TELEPHONE": "613/233-4210",
             "FAX": "613/230-5282",
             "WEBSITEURL": "surfacedevelopments.com",
             "EMAIL": "jakub@surfacedevelopments.com",
-            "ACCOUNTNUMBER": "B44425",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 18,
             "SUMM_TOTAL": 18,
@@ -132,15 +132,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Edge Lebreton Flats",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Edge Lebreton Flats",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": "22 Perkins St.",
-            "# of Units": 18,
-            "# of Terminations": null,
+            "#_of_Units": 18,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-04-25"
+            "Last_Status_Update": "2017-04-25 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

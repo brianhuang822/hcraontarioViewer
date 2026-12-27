@@ -1,26 +1,26 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B41818",
+            "Account_Number": "B41818",
             "Umbrella": "Minto",
-            "Umbrella ID": "10382",
-            "VB_NAME": "30 Roehampton Limited Partnership",
+            "Umbrella_ID": "10382",
+            "VB_Name": "30 Roehampton Limited Partnership",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2012-02-16",
+            "HCRA_INITIALLICENSEDATE": "2012-02-16 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2018-05-26 12:01:16.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2018-05-26T12:01:16.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "4101 Yonge St., Ste. 600",
             "TELEPHONE": "416/913-2061",
             "FAX": "416/596-3428",
             "WEBSITEURL": "www.minto.com",
             "EMAIL": "sales@minto.com",
-            "ACCOUNTNUMBER": "B41818",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 395,
             "SUMM_TOTAL": 395,
@@ -556,15 +556,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Minto 30 Roe",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Minto 30 Roe",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": " 30 Roehampton Ave. ",
-            "# of Units": 395,
-            "# of Terminations": null,
+            "#_of_Units": 395,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-12-02"
+            "Last_Status_Update": "2016-12-02 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

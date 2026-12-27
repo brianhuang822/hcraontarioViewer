@@ -292,13 +292,24 @@ def update_status_history(history, rows, seen_on):
 
 
 def cached_info(entity_path):
-    """(cached licence status, set of endpoint keys that held data, set of keys present) for a cache file."""
+    """(cached licence status, set of endpoint keys that held data, set of keys present, shown_for()) for a cache file."""
     data = read_json(entity_path, {}) or {}
     if not isinstance(data, dict):
-        return None, set(), set()
+        return None, set(), set(), 0
     summ = data.get("builderSummary") or []
     status = summ[0].get("LICENCE_STATUS") if summ and isinstance(summ[0], dict) else None
-    return status, {k for k, v in data.items() if v}, set(data)
+    return status, {k for k, v in data.items() if v}, set(data), shown_for(data)
+
+
+def shown_for(data):
+    """How much a cached record matters to buyers: 2 if it has a condo project that isn't finished, 1 if it has homes, claims or
+    projects, 0 if there's nothing to show."""
+    def rows(key):
+        return [{k.replace(" ", "_").upper(): v for k, v in r.items()} for r in data.get(key) or [] if isinstance(r, dict)]
+    projects = rows("builderCondoProjects")
+    if any(str(p.get("PROJECT_STATUS") or "").startswith(("Pending", "In Progress")) for p in projects):
+        return 2
+    return int(bool(projects) or any(to_number(s.get(k)) for s in rows("builderSummary")[:1] for k in ("SUMM_TOTAL", "SUMM_CC", "SUMM_MINOR", "SUMM_MAJOR")))
 
 
 def plan_entities(builders, manifest, scope, max_age_days, now=None, inactive_max_age_days=None, inactive_cap=0):
@@ -309,7 +320,8 @@ def plan_entities(builders, manifest, scope, max_age_days, now=None, inactive_ma
     which is tracked separately so people can be refreshed without refetching everything.
 
     With scope "priority", inactive builders already cached (priority 4) are refreshed once
-    older than inactive_max_age_days, at most inactive_cap per run, oldest first.
+    older than inactive_max_age_days, at most inactive_cap per run: those with something to show
+    first, then the oldest. One with an unfinished condo project is refreshed as often as a licensed one.
     """
     jobs, backlog = [], []
     for b in builders:
@@ -324,12 +336,12 @@ def plan_entities(builders, manifest, scope, max_age_days, now=None, inactive_ma
         exists = os.path.exists(path)
         last = manifest.get(key) or (LEGACY_FETCH_DATE if exists else None)
 
-        changed, had_data, present = False, set(), set()
+        changed, had_data, present, shown = False, set(), set(), 0
         if kind == "builder" and exists:
-            prev, had_data, present = cached_info(path)
+            prev, had_data, present, shown = cached_info(path)
             changed = prev is not None and prev != status and status != TARION_CONVICTION
         inactive = (kind == "builder" and exists and not changed and not is_licensed(status)
-                    and status != TARION_CONVICTION)
+                    and status != TARION_CONVICTION and shown < 2)
         age = inactive_max_age_days if (inactive and scope == "priority" and inactive_max_age_days) else max_age_days
         main_due = changed or is_stale(last, key, age, now)
 
@@ -358,7 +370,7 @@ def plan_entities(builders, manifest, scope, max_age_days, now=None, inactive_ma
             if "Condition" in status or "NOP" in status:
                 endpoints.append("builderConditions")
         else:
-            prio = 2 if (last is None or changed) else 4
+            prio = 2 if (last is None or changed or shown == 2) else 4
             endpoints = ["builderSummary", "builderConvictions", "builderNOPs"]
         if kind == "builder":
             # Re-check anything that previously held data so stale records don't linger.
@@ -380,11 +392,11 @@ def plan_entities(builders, manifest, scope, max_age_days, now=None, inactive_ma
         job = (prio, kind, bid, folder, endpoints, stamps)
         if scope == "priority" and prio == 4 and not pdo_due:
             # Unchanged, inactive, already cached: lower value for buyers, so a few per run.
-            backlog.append((last or "", job))
+            backlog.append((not shown, last or "", job))
             continue
         jobs.append(job)
-    backlog.sort(key=lambda x: (x[0], x[1][2]))
-    jobs += [job for _, job in backlog[:max(0, inactive_cap)]]
+    backlog.sort(key=lambda x: (x[0], x[1], x[2][2]))
+    jobs += [job for *_, job in backlog[:max(0, inactive_cap)]]
     jobs.sort(key=lambda j: (j[0], j[2]))
     return jobs
 
@@ -584,7 +596,7 @@ def main(argv=None):
                     help="recheck year-by-year figures older than this even if the totals still match (default 365)")
     ap.add_argument("--no-people", action="store_true", help="skip the personal-conviction pass")
     ap.add_argument("--inactive-per-run", type=int, default=2500,
-                    help="with --scope priority, refresh at most this many inactive builders per run, oldest first (default 2500)")
+                    help="with --scope priority, refresh at most this many inactive builders per run, those with something to show first, then the oldest (default 2500)")
     ap.add_argument("--inactive-max-age-days", type=float, default=180,
                     help="inactive builders are due once older than this (staggered like --max-age-days; default 180)")
     ap.add_argument("--allow-shrink", action="store_true",

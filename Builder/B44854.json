@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44854",
+            "Account_Number": "B44854",
             "Umbrella": "Granite Homes East",
-            "Umbrella ID": "11787328",
-            "VB_NAME": "Seaton Homes Inc.",
+            "Umbrella_ID": "11787328",
+            "VB_Name": "Seaton Homes Inc.",
             "OPERATINGNAME": null,
             "CITY": "GUELPH",
-            "HCRA_INITIALLICENSEDATE": "2016-01-20",
+            "HCRA_INITIALLICENSEDATE": "2016-01-20 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2019-01-21 14:00:06.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2019-01-21T14:00:06.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "7 Edinburgh  Rd., S.",
             "TELEPHONE": "519/822-3988",
@@ -18,7 +18,7 @@
             "WEBSITEURL": " ",
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -208,15 +208,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Rockwood Mews",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Rockwood Mews",
+            "Project_Status": "Completed",
             "Location": "GUELPH",
             "Address": "Guthrie Lane",
-            "# of Units": 21,
-            "# of Terminations": null,
+            "#_of_Units": 21,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-09-28"
+            "Last_Status_Update": "2017-09-28 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

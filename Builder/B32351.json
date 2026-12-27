@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B32351",
+            "Account_Number": "B32351",
             "Umbrella": "Capaldi Homes",
-            "Umbrella ID": "10940",
-            "VB_NAME": "Wildwood Park Condominiums Inc.",
+            "Umbrella_ID": "10940",
+            "VB_Name": "Wildwood Park Condominiums Inc.",
             "OPERATINGNAME": "Wildwood Park Condominiums",
             "CITY": "AMHURSTBURG",
-            "HCRA_INITIALLICENSEDATE": "2002-05-24",
+            "HCRA_INITIALLICENSEDATE": "2002-05-24 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2006-05-25 12:31:12.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2006-05-25T12:31:12.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "697 Front Road N.",
             "TELEPHONE": "(519)977-2622",
@@ -18,18 +18,18 @@
             "WEBSITEURL": null,
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -253,15 +253,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "WILDWOOD PARK CONDOMINIUMS",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "WILDWOOD PARK CONDOMINIUMS",
+            "Project_Status": "Completed",
             "Location": "WINDSOR",
             "Address": " 3160 Wildwood Dr ",
-            "# of Units": 76,
-            "# of Terminations": null,
+            "#_of_Units": 76,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2003-11-04"
+            "Last_Status_Update": "2003-11-04 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

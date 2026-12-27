@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B43037",
+            "Account_Number": "B43037",
             "Umbrella": "Oxnard Homes",
-            "Umbrella ID": "12173055",
-            "VB_NAME": "2330157 Ontario Limited",
+            "Umbrella_ID": "12173055",
+            "VB_Name": "2330157 Ontario Limited",
             "OPERATINGNAME": null,
             "CITY": "RICHMOND HILL",
-            "HCRA_INITIALLICENSEDATE": "2013-07-19",
+            "HCRA_INITIALLICENSEDATE": "2013-07-19 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2018-07-20 12:01:36.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2018-07-20T12:01:36.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "9140 Leslie St., Unit 210",
             "TELEPHONE": "905/762-9200",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.oxnarddevelopments.com",
             "EMAIL": "customercare@oxnarddevelopments.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 84,
+            "SUMM_FREEHOLD": 21,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 84,
+            "SUMM_TOTAL": 21,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -168,15 +168,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Harwood Meadows",
-            "Project Status": null,
+            "Condo_Project_Name": "Harwood Meadows",
+            "Project_Status": "Pending",
             "Location": "AJAX",
             "Address": "AJAX/ HARWOOD",
-            "# of Units": 84,
-            "# of Terminations": null,
+            "#_of_Units": 84,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B37556",
+            "Account_Number": "B37556",
             "Umbrella": "Mattamy Homes",
-            "Umbrella ID": "3337",
-            "VB_NAME": "Mattamy (Fairwinds North) Limited",
+            "Umbrella_ID": "3337",
+            "VB_Name": "Mattamy (Fairwinds North) Limited",
             "OPERATINGNAME": "Fairwinds North",
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2007-03-27",
+            "HCRA_INITIALLICENSEDATE": "2007-03-27 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2023-03-28 05:00:11.000 +0000",
-            "Expiry Date": "2023-03-28",
+            "HCRA_LICENSERENEWEDON": "2023-03-28T05:00:11.000Z",
+            "Expiry_Date": "2023-03-28 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "66 Wellington Street West",
             "TELEPHONE": "416-637-1225",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.mattamyhomes.com",
             "EMAIL": "renee.medeiros@mattamycorp.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 250,
+            "SUMM_FREEHOLD": 10,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 250,
+            "SUMM_TOTAL": 10,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -2007,5 +2007,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

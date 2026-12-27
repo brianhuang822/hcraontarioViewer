@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46751",
+            "Account_Number": "B46751",
             "Umbrella": "Menkes Developments",
-            "Umbrella ID": "3322",
-            "VB_NAME": "In.DE Residences Inc.",
+            "Umbrella_ID": "3322",
+            "VB_Name": "In.DE Residences Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2018-03-06",
+            "HCRA_INITIALLICENSEDATE": "2018-03-06 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2023-03-07 06:00:08.000 +0000",
-            "Expiry Date": "2023-03-07",
+            "HCRA_LICENSERENEWEDON": "2023-03-07T06:00:08.000Z",
+            "Expiry_Date": "2023-03-07 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "4711 Yonge Street",
             "TELEPHONE": "416-491-2222",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.menkes.com",
             "EMAIL": "customercare@menkes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -981,15 +981,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "in.DE",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "in.DE",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": " 219 & 231 Dundas Street East ",
-            "# of Units": 222,
-            "# of Terminations": null,
+            "#_of_Units": 222,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-09-14"
+            "Last_Status_Update": "2021-09-14 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

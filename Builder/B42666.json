@@ -1,26 +1,26 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B42666",
+            "Account_Number": "B42666",
             "Umbrella": "Freed Developments",
-            "Umbrella ID": "11769855",
-            "VB_NAME": "Red Roe Developments Limited",
+            "Umbrella_ID": "11769855",
+            "VB_Name": "Red Roe Developments Limited",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2013-03-21",
+            "HCRA_INITIALLICENSEDATE": "2013-03-21 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2019-03-22 13:00:02.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2019-03-22T13:00:02.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "552 Wellington St. W., Ste. 1500",
             "TELEPHONE": "416/781-5699",
             "FAX": "416/781-5567",
             "WEBSITEURL": "www.freeddevelopments.com",
             "EMAIL": "akil@freeddevelopments.com",
-            "ACCOUNTNUMBER": "B42666",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 452,
             "SUMM_TOTAL": 452,
@@ -419,15 +419,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "155 Redpath",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "155 Redpath",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": " 185 Roehampton Ave. ",
-            "# of Units": 452,
-            "# of Terminations": null,
+            "#_of_Units": 452,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-03-05"
+            "Last_Status_Update": "2018-03-05 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

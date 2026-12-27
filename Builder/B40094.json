@@ -1,30 +1,30 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B40094",
+            "Account_Number": "B40094",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Ashcroft Homes - 111 Richmond Road Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Ashcroft Homes - 111 Richmond Road Inc.",
             "OPERATINGNAME": null,
             "CITY": "Ottawa",
-            "HCRA_INITIALLICENSEDATE": "2009-12-04",
+            "HCRA_INITIALLICENSEDATE": "2009-12-04 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2023-05-09 18:13:37.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2023-05-09T18:13:37.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "18 Antares Dr.",
             "TELEPHONE": "613-720-6744",
             "FAX": "613-226-7161",
             "WEBSITEURL": "www.ashcroft-homes.com",
             "EMAIL": "mchaing@ashcrofthomes.ca",
-            "ACCOUNTNUMBER": "B40094",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 55,
-            "SUMM_TOTAL": 55,
-            "SUMM_CC": 1,
+            "SUMM_CONDO": 26,
+            "SUMM_TOTAL": 26,
+            "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -50,15 +50,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "111 Richmond Rd.",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "111 Richmond Rd.",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": "360 Patricia Ave.",
-            "# of Units": 162,
-            "# of Terminations": null,
+            "#_of_Units": 162,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2014-01-10"
+            "Last_Status_Update": "2014-01-10 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

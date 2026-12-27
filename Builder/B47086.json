@@ -1,26 +1,26 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47086",
+            "Account_Number": "B47086",
             "Umbrella": "Muskoka Comfortable Living",
-            "Umbrella ID": "12545597",
-            "VB_NAME": "2325501 Ontario Limited",
+            "Umbrella_ID": "12545597",
+            "VB_Name": "2325501 Ontario Limited",
             "OPERATINGNAME": null,
             "CITY": "UTTERSON",
-            "HCRA_INITIALLICENSEDATE": "2019-09-09",
+            "HCRA_INITIALLICENSEDATE": "2019-09-09 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2021-09-10 04:15:04.000 +0000",
-            "Expiry Date": "2021-09-10",
+            "HCRA_LICENSERENEWEDON": "2021-09-10T04:15:04.000Z",
+            "Expiry_Date": "2021-09-10 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "536 Gryffin Lodge Rd., R.R.3",
             "TELEPHONE": "705/571-2248",
             "FAX": null,
             "WEBSITEURL": " ",
             "EMAIL": "billkaptein@gmail.com",
-            "ACCOUNTNUMBER": "B47086",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 4,
             "SUMM_TOTAL": 4,
@@ -96,15 +96,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Muskoka Terrace",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Muskoka Terrace",
+            "Project_Status": "Completed",
             "Location": "HUNTSVILLE",
             "Address": "2-8 Herman Ave.",
-            "# of Units": 4,
-            "# of Terminations": null,
+            "#_of_Units": 4,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-05-25"
+            "Last_Status_Update": "2020-05-25 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

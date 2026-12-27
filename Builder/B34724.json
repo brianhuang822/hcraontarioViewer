@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B34724",
+            "Account_Number": "B34724",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "The Rosseau Resort Developments Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "The Rosseau Resort Developments Inc.",
             "OPERATINGNAME": "Red Leaves",
             "CITY": "ST. CATHERINES",
-            "HCRA_INITIALLICENSEDATE": "2004-10-29",
+            "HCRA_INITIALLICENSEDATE": "2004-10-29 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2009-10-30 15:01:33.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2009-10-30T15:01:33.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "110 Hanover Dr. Suite 203B",
             "TELEPHONE": "705-765-8733",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.redleavesmuskoka.com",
             "EMAIL": "Rupert.McNay@redleavesmuskoka.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -79,15 +79,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "THE ROSSEAU",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "THE ROSSEAU",
+            "Project_Status": "Completed",
             "Location": "MINETT",
             "Address": " 1050 Paignton House Rd. ",
-            "# of Units": 155,
-            "# of Terminations": null,
+            "#_of_Units": 155,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2009-03-09"
+            "Last_Status_Update": "2009-03-09 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

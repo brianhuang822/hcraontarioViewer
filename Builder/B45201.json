@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B45201",
+            "Account_Number": "B45201",
             "Umbrella": "Liberty Development",
-            "Umbrella ID": "11687838",
-            "VB_NAME": "1945086 Ontario Inc.",
+            "Umbrella_ID": "11687838",
+            "VB_Name": "1945086 Ontario Inc.",
             "OPERATINGNAME": null,
             "CITY": "MARKHAM",
-            "HCRA_INITIALLICENSEDATE": "2016-04-14",
+            "HCRA_INITIALLICENSEDATE": "2016-04-14 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2019-04-15 13:00:11.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2019-04-15T13:00:11.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1 Steelcase Rd. W., Unit 8",
             "TELEPHONE": "905/731-8687",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "libertydevelopment.ca",
             "EMAIL": "info@libertydevelopment.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -517,25 +517,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Cosmos Condominiums - Tower A",
-            "Project Status": "Cancelled",
+            "Condo_Project_Name": "Cosmos Condominiums - Tower B",
+            "Project_Status": "Cancelled",
             "Location": "VAUGHAN",
             "Address": "  Maplecrete Rd. & Hwy. 7 W. ",
-            "# of Units": 398,
-            "# of Terminations": 397,
+            "#_of_Units": 400,
+            "#_of_Terminations": 391,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-04-04"
+            "Last_Status_Update": "2018-04-04 00:00:00"
         },
         {
-            "Condo Project Name": "Cosmos Condominiums - Tower B",
-            "Project Status": "Cancelled",
+            "Condo_Project_Name": "Cosmos Condominiums - Tower A",
+            "Project_Status": "Cancelled",
             "Location": "VAUGHAN",
             "Address": "  Maplecrete Rd. & Hwy. 7 W. ",
-            "# of Units": 400,
-            "# of Terminations": 391,
+            "#_of_Units": 398,
+            "#_of_Terminations": 397,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-04-04"
+            "Last_Status_Update": "2018-04-04 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B37706",
+            "Account_Number": "B37706",
             "Umbrella": "Tricar",
-            "Umbrella ID": "12267660",
-            "VB_NAME": "Carvest Properties Limited",
+            "Umbrella_ID": "12267660",
+            "VB_Name": "Carvest Properties Limited",
             "OPERATINGNAME": null,
             "CITY": "London",
-            "HCRA_INITIALLICENSEDATE": "2007-05-25",
+            "HCRA_INITIALLICENSEDATE": "2007-05-25 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2023-12-04 14:21:57.000 +0000",
-            "Expiry Date": "2021-05-26",
+            "HCRA_LICENSERENEWEDON": "2024-12-13T18:55:43.000Z",
+            "Expiry_Date": "2021-05-26 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "3800 Colonel Talbot Road",
             "TELEPHONE": "519-652-8900",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.tricar.com",
             "EMAIL": "acarapella@tricar.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 35,
-            "SUMM_TOTAL": 35,
+            "SUMM_CONDO": 1,
+            "SUMM_TOTAL": 1,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -168,45 +168,46 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Renaissance II - Private Condominium Residences",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Renaissance II - Private Condominium Residences",
+            "Project_Status": "Completed",
             "Location": "LONDON",
             "Address": "330 Ridout Street N.",
-            "# of Units": 199,
-            "# of Terminations": null,
+            "#_of_Units": 199,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2013-08-02"
+            "Last_Status_Update": "2013-08-02 00:00:00"
         },
         {
-            "Condo Project Name": "Belmont Village Condominiums",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Belmont Village Condominiums",
+            "Project_Status": "Completed",
             "Location": "KITCHENER",
             "Address": "539 Belmont  Ave. W.",
-            "# of Units": 114,
-            "# of Terminations": null,
+            "#_of_Units": 114,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2012-06-05"
+            "Last_Status_Update": "2012-06-05 00:00:00"
         },
         {
-            "Condo Project Name": "Residences Of Hyde Park",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Residences Of Hyde Park",
+            "Project_Status": "Completed",
             "Location": "LONDON",
             "Address": "1030 Coronation Dr.",
-            "# of Units": 182,
-            "# of Terminations": null,
+            "#_of_Units": 182,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2011-03-01"
+            "Last_Status_Update": "2011-03-01 00:00:00"
         },
         {
-            "Condo Project Name": "THE WESTCLIFFE",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "THE WESTCLIFFE",
+            "Project_Status": "Completed",
             "Location": "LONDON",
             "Address": " 353 Commissioners Rd W ",
-            "# of Units": 194,
-            "# of Terminations": null,
+            "#_of_Units": 194,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2008-05-08"
+            "Last_Status_Update": "2008-05-08 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

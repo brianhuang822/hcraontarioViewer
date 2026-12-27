@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B37101",
+            "Account_Number": "B37101",
             "Umbrella": "Siljon",
-            "Umbrella ID": "12406129",
-            "VB_NAME": "Siljon Far Hills Ltd.",
+            "Umbrella_ID": "12406129",
+            "VB_Name": "Siljon Far Hills Ltd.",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2006-12-07",
+            "HCRA_INITIALLICENSEDATE": "2006-12-07 00:00:00",
             "LICENCE_STATUS": "Refused",
-            "HCRA_LICENSERENEWEDON": "2011-11-22 03:22:53.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2011-11-22T03:22:53.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "c/o The Fuller Landau Group Inc.",
             "TELEPHONE": "416/369-3063",
             "FAX": "416/865-0904",
             "WEBSITEURL": "www.farhillsofthornbury.com",
             "EMAIL": null,
-            "ACCOUNTNUMBER": "B37101",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 0,
             "SUMM_TOTAL": 0,
-            "SUMM_CC": 2,
-            "SUMM_MINOR": 4,
-            "SUMM_MINOR_AMT": 115919.16,
+            "SUMM_CC": 1,
+            "SUMM_MINOR": 3,
+            "SUMM_MINOR_AMT": 113069.58,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 115919.16
+            "SUMM_TOTAL_CLAIMS": 113069.58
         }
     ],
     "builderPDOs": [
@@ -96,45 +96,46 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Far Hills Club",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Far Hills Club",
+            "Project_Status": "Completed",
             "Location": "THORNBURY",
-            "Address": "25 Beaver St. S., RR 1",
-            "# of Units": 24,
-            "# of Terminations": null,
+            "Address": " 25 Beaver St. S., RR 1 ",
+            "#_of_Units": 24,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2013-01-11"
+            "Last_Status_Update": "2013-01-11 00:00:00"
         },
         {
-            "Condo Project Name": "Far Hills Townhomes",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Far Hills Townhomes",
+            "Project_Status": "Completed",
             "Location": "THORNBURY",
-            "Address": "30 Beaver St.",
-            "# of Units": 17,
-            "# of Terminations": null,
+            "Address": " 30 Beaver St. ",
+            "#_of_Units": 17,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2011-11-07"
+            "Last_Status_Update": "2011-11-07 00:00:00"
         },
         {
-            "Condo Project Name": "Far Hills Club",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Far Hills Club",
+            "Project_Status": "Completed",
             "Location": "THORNBURY",
-            "Address": "30 Beaver St. Meadow Brook Ln.",
-            "# of Units": 22,
-            "# of Terminations": null,
+            "Address": " 30 Beaver St. Meadow Brook Ln. ",
+            "#_of_Units": 22,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2009-03-12"
+            "Last_Status_Update": "2009-03-12 00:00:00"
         },
         {
-            "Condo Project Name": "Far Hills Club",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Far Hills Club",
+            "Project_Status": "Completed",
             "Location": "THORNBURY",
-            "Address": "27 Beaver St. S., RR 1",
-            "# of Units": 24,
-            "# of Terminations": null,
+            "Address": " 27 Beaver St. S., RR 1 ",
+            "#_of_Units": 24,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2009-03-12"
+            "Last_Status_Update": "2009-03-12 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

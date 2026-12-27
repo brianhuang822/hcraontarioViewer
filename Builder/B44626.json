@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44626",
+            "Account_Number": "B44626",
             "Umbrella": "Ashcroft Homes",
-            "Umbrella ID": "3301",
-            "VB_NAME": "Ashcroft Homes - Capital Hall Inc.",
+            "Umbrella_ID": "3301",
+            "VB_Name": "Ashcroft Homes - Capital Hall Inc.",
             "OPERATINGNAME": null,
             "CITY": "Ottawa",
-            "HCRA_INITIALLICENSEDATE": "2015-07-17",
+            "HCRA_INITIALLICENSEDATE": "2015-07-17 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2023-07-18 05:00:15.000 +0000",
-            "Expiry Date": "2023-07-18",
+            "HCRA_LICENSERENEWEDON": "2023-07-18T05:00:15.000Z",
+            "Expiry_Date": "2023-07-18 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "18 Antares Drive",
             "TELEPHONE": "613-226-7266",
             "FAX": null,
             "WEBSITEURL": "www.ashcroft-homes.com",
             "EMAIL": "mchaing@ashcrofthomes.ca",
-            "ACCOUNTNUMBER": "B44626",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 247,
-            "SUMM_TOTAL": 247,
+            "SUMM_CONDO": 242,
+            "SUMM_TOTAL": 242,
             "SUMM_CC": 24,
             "SUMM_MINOR": 24,
             "SUMM_MINOR_AMT": 180000,
@@ -264,15 +264,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Capital Hall",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Capital Hall",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
-            "Address": " 105 Champagne ",
-            "# of Units": 353,
-            "# of Terminations": null,
+            "Address": "105 Champagne",
+            "#_of_Units": 353,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-10-05"
+            "Last_Status_Update": "2021-10-05 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

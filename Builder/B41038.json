@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B41038",
+            "Account_Number": "B41038",
             "Umbrella": "Solotex",
-            "Umbrella ID": "12461578",
-            "VB_NAME": "2320 Gerrard Street East Inc.",
+            "Umbrella_ID": "12461578",
+            "VB_Name": "2320 Gerrard Street East Inc.",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2011-04-14",
+            "HCRA_INITIALLICENSEDATE": "2011-04-14 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2018-04-15 12:01:14.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2018-04-15T12:01:14.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "3830 Bathurst St., Ste. 115",
             "TELEPHONE": "416-398-1171",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "pgoldfischer@solotexcorporation.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 25,
-            "SUMM_TOTAL": 25,
+            "SUMM_CONDO": 4,
+            "SUMM_TOTAL": 4,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -110,15 +110,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Upper Beach Towns",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Upper Beach Towns",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "2316-2320 Gerrard St. E.",
-            "# of Units": 32,
-            "# of Terminations": null,
+            "#_of_Units": 32,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2014-07-16"
+            "Last_Status_Update": "2014-07-16 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B33832",
+            "Account_Number": "B33832",
             "Umbrella": "Glendon Residential",
-            "Umbrella ID": "12539836",
-            "VB_NAME": "Glendon Residential Inc.",
+            "Umbrella_ID": "12539836",
+            "VB_Name": "Glendon Residential Inc.",
             "OPERATINGNAME": null,
             "CITY": "Lucan",
-            "HCRA_INITIALLICENSEDATE": "2003-09-24",
+            "HCRA_INITIALLICENSEDATE": "2003-09-24 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2022-09-25 04:15:07.000 +0000",
-            "Expiry Date": "2022-09-25",
+            "HCRA_LICENSERENEWEDON": "2022-09-25T04:15:07.000Z",
+            "Expiry_Date": "2022-09-25 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "6184 William Street",
             "TELEPHONE": "519-494-8200",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "glendonresidential.com",
             "EMAIL": "glenn@glendonresidential.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 8,
+            "SUMM_FREEHOLD": 2,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 8,
+            "SUMM_TOTAL": 2,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -104,5 +104,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

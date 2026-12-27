@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B45794",
+            "Account_Number": "B45794",
             "Umbrella": "Glen Orchard Homes",
-            "Umbrella ID": "3454",
-            "VB_NAME": "Kingston Beach Inc.",
+            "Umbrella_ID": "3454",
+            "VB_Name": "Kingston Beach Inc.",
             "OPERATINGNAME": null,
             "CITY": "BRAMPTON",
-            "HCRA_INITIALLICENSEDATE": "2016-12-21",
+            "HCRA_INITIALLICENSEDATE": "2016-12-21 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2019-12-22 14:00:20.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2019-12-22T14:00:20.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "25 Adastra Pl.",
             "TELEPHONE": "416/660-9283",
@@ -18,7 +18,7 @@
             "WEBSITEURL": " ",
             "EMAIL": "info@fp14.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -127,15 +127,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Winthorpe Modern",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Winthorpe Modern",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "715 Kingston Rd.",
-            "# of Units": 8,
-            "# of Terminations": null,
+            "#_of_Units": 8,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-04-21"
+            "Last_Status_Update": "2017-04-21 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

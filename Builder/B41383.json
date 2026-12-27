@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B41383",
+            "Account_Number": "B41383",
             "Umbrella": "Starlane Homes",
-            "Umbrella ID": "3489",
-            "VB_NAME": "Penngrove Point Homes Ltd.",
+            "Umbrella_ID": "3489",
+            "VB_Name": "Penngrove Point Homes Ltd.",
             "OPERATINGNAME": null,
             "CITY": "VAUGHAN",
-            "HCRA_INITIALLICENSEDATE": "2011-08-18",
+            "HCRA_INITIALLICENSEDATE": "2011-08-18 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2015-05-02 12:00:27.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2015-05-02T12:00:27.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "8600 Dufferin St.",
             "TELEPHONE": "416-736-8854",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.starlanehomes.com",
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 91,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 91,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -1138,5 +1138,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

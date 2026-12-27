@@ -1,26 +1,26 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B42005",
+            "Account_Number": "B42005",
             "Umbrella": "Worsley Urban Partners",
-            "Umbrella ID": "12535642",
-            "VB_NAME": "Worsley Rusholme Limited",
+            "Umbrella_ID": "12535642",
+            "VB_Name": "Worsley Rusholme Limited",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2012-05-11",
+            "HCRA_INITIALLICENSEDATE": "2012-05-11 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2018-05-12 12:00:44.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2018-05-12T12:00:44.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "3657 Lake Shore Blvd. West",
             "TELEPHONE": null,
             "FAX": "416/242-6468",
             "WEBSITEURL": " ",
             "EMAIL": "dlongo@longocorp.com",
-            "ACCOUNTNUMBER": "B42005",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 47,
             "SUMM_TOTAL": 47,
@@ -153,15 +153,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "IT Lofts",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "IT Lofts",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": "130 Rusholme Rd.",
-            "# of Units": 47,
-            "# of Terminations": null,
+            "Address": " 130 Rusholme Rd. ",
+            "#_of_Units": 47,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-07-27"
+            "Last_Status_Update": "2017-07-27 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

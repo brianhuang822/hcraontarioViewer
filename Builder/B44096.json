@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44096",
+            "Account_Number": "B44096",
             "Umbrella": "Silverbrook Homes",
-            "Umbrella ID": "12305926",
-            "VB_NAME": "First Street Residences Inc.",
+            "Umbrella_ID": "12305926",
+            "VB_Name": "First Street Residences Inc.",
             "OPERATINGNAME": null,
             "CITY": "CONCORD",
-            "HCRA_INITIALLICENSEDATE": "2015-04-10",
+            "HCRA_INITIALLICENSEDATE": "2015-04-10 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2020-10-27 13:01:24.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2020-10-27T13:01:24.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "384 Connie Cres., Unit 2",
             "TELEPHONE": "905/761-9161",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.silverbrookhomes.ca",
             "EMAIL": "danny@silverbrookhomes.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 41,
@@ -115,15 +115,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Enclave On First",
-            "Project Status": null,
+            "Condo_Project_Name": "Enclave On First",
+            "Project_Status": "Pending",
             "Location": "ORANGEVILLE",
             "Address": "60 First St.",
-            "# of Units": 41,
-            "# of Terminations": null,
+            "#_of_Units": 41,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

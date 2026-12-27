@@ -1,26 +1,26 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44136",
+            "Account_Number": "B44136",
             "Umbrella": "Kantium Development & Construction",
-            "Umbrella ID": "12300819",
-            "VB_NAME": "1010 Dundas East Developments Inc.",
+            "Umbrella_ID": "12300819",
+            "VB_Name": "1010 Dundas East Developments Inc.",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2015-05-20",
+            "HCRA_INITIALLICENSEDATE": "2015-05-20 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2021-05-21 04:15:23.000 +0000",
-            "Expiry Date": "2021-05-21",
+            "HCRA_LICENSERENEWEDON": "2021-05-21T04:15:23.000Z",
+            "Expiry_Date": "2021-05-21 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "279 Sheppard Ave. W.",
             "TELEPHONE": "416/915-0592",
             "FAX": "416/915-0593",
             "WEBSITEURL": " ",
             "EMAIL": "samhaji@kantium.ca",
-            "ACCOUNTNUMBER": "B44136",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 160,
             "SUMM_CONDO": 0,
             "SUMM_TOTAL": 160,
@@ -141,20 +141,21 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Trafalgar Green",
-            "Project Status": null,
+            "Condo_Project_Name": "Trafalgar Green",
+            "Project_Status": "Pending",
             "Location": "WHITBY",
             "Address": "1010 Dundas St. E.",
-            "# of Units": 160,
-            "# of Terminations": null,
+            "#_of_Units": 160,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
     "builderConditions": [
         {
-            "HCRA_DESCRIPTION": "You are required to complete the course of \u201cCustomer Service / Tarion Requirements\u201d. You must show proof of successful completion of the course to Bob Thoburn within 90 days from the issuance of this letter. The core competencies must be held by the Directors or Officers (DO) of the Registrant. Failure to provide proof of successful completion within the required timeline may result in the Registrar increasing security requirements, reducing enrolment limits and/or issuing a Notice of Proposal to revoke your registration. ",
+            "HCRA_DESCRIPTION": "You are required to complete the course of “Customer Service / Tarion Requirements”. You must show proof of successful completion of the course to Bob Thoburn within 90 days from the issuance of this letter. The core competencies must be held by the Directors or Officers (DO) of the Registrant. Failure to provide proof of successful completion within the required timeline may result in the Registrar increasing security requirements, reducing enrolment limits and/or issuing a Notice of Proposal to revoke your registration. ",
             "HCRA_EFFECTIVEDATE": null
         }
-    ]
+    ],
+    "builderNOPs": []
 }

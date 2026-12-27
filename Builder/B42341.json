@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B42341",
+            "Account_Number": "B42341",
             "Umbrella": "Greenpark Homes",
-            "Umbrella ID": "1489",
-            "VB_NAME": "Foligno Building Group Inc.",
+            "Umbrella_ID": "1489",
+            "VB_Name": "Foligno Building Group Inc.",
             "OPERATINGNAME": null,
             "CITY": "CONCORD",
-            "HCRA_INITIALLICENSEDATE": "2012-10-01",
+            "HCRA_INITIALLICENSEDATE": "2012-10-01 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2020-10-27 13:07:04.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2020-10-27T13:07:04.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "8700 Dufferin St.",
             "TELEPHONE": "416/661-5989",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.greenparkhomes.com",
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -3795,15 +3795,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Axiom",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Axiom",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": " 460 Adelaide St., E. ",
-            "# of Units": 527,
-            "# of Terminations": null,
+            "#_of_Units": 527,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-07-19"
+            "Last_Status_Update": "2019-07-19 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

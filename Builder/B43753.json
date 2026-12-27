@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B43753",
+            "Account_Number": "B43753",
             "Umbrella": "Siteline Communities",
-            "Umbrella ID": "12541836",
-            "VB_NAME": "Siteline (9211 Bayview Ave) Inc.",
+            "Umbrella_ID": "12541836",
+            "VB_Name": "Siteline (9211 Bayview Ave) Inc.",
             "OPERATINGNAME": null,
             "CITY": "MARKHAM",
-            "HCRA_INITIALLICENSEDATE": "2014-08-12",
+            "HCRA_INITIALLICENSEDATE": "2014-08-12 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2018-08-13 12:01:26.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2018-08-13T12:01:26.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "20 Cachet Woods Crt., Unit 1",
             "TELEPHONE": "905/927-9100",
@@ -18,7 +18,7 @@
             "WEBSITEURL": " ",
             "EMAIL": "jsilber@sitelinegroup.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 38,
@@ -91,15 +91,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Esta Gardens",
-            "Project Status": null,
+            "Condo_Project_Name": "Esta Gardens",
+            "Project_Status": "Pending",
             "Location": "RICHMOND HILL",
             "Address": "9211 Bayview Ave.",
-            "# of Units": 38,
-            "# of Terminations": null,
+            "#_of_Units": 38,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

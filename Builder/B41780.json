@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B41780",
+            "Account_Number": "B41780",
             "Umbrella": "Menkes Developments",
-            "Umbrella ID": "3322",
-            "VB_NAME": "Fabrik Residences Inc.",
+            "Umbrella_ID": "3322",
+            "VB_Name": "Fabrik Residences Inc.",
             "OPERATINGNAME": "Fabrik Residences Inc.",
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2012-02-01",
+            "HCRA_INITIALLICENSEDATE": "2012-02-01 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2023-05-02 05:00:06.000 +0000",
-            "Expiry Date": "2023-05-02",
+            "HCRA_LICENSERENEWEDON": "2023-05-02T05:00:06.000Z",
+            "Expiry_Date": "2023-05-02 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "4711 Yonge Street",
             "TELEPHONE": "416-491-2222",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.menkes.com",
             "EMAIL": "mark.karam@menkes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -981,15 +981,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Fabrik",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Fabrik",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": " 431 Richmond St., W. ",
-            "# of Units": 171,
-            "# of Terminations": null,
+            "#_of_Units": 171,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-08-08"
+            "Last_Status_Update": "2016-08-08 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

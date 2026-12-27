@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B43234",
+            "Account_Number": "B43234",
             "Umbrella": "Tricar",
-            "Umbrella ID": "12267660",
-            "VB_NAME": "Village North Limited",
+            "Umbrella_ID": "12267660",
+            "VB_Name": "Village North Limited",
             "OPERATINGNAME": null,
             "CITY": "LONDON",
-            "HCRA_INITIALLICENSEDATE": "2013-09-26",
+            "HCRA_INITIALLICENSEDATE": "2013-09-26 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2023-12-04 14:21:45.000 +0000",
-            "Expiry Date": "2021-09-27",
+            "HCRA_LICENSERENEWEDON": "2024-12-13T18:55:40.000Z",
+            "Expiry_Date": "2021-09-27 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "3800 Colonel Talbot Rd.",
             "TELEPHONE": "519/652-8900",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.tricar.com",
             "EMAIL": "acarapella@tricar.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 307,
-            "SUMM_TOTAL": 307,
+            "SUMM_CONDO": 189,
+            "SUMM_TOTAL": 189,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -168,25 +168,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Village North Condominiums II",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Village North Condominiums II",
+            "Project_Status": "Completed",
             "Location": "LONDON",
             "Address": "260 Villagewalk Blvd.",
-            "# of Units": 154,
-            "# of Terminations": null,
+            "#_of_Units": 154,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-10-09"
+            "Last_Status_Update": "2018-10-09 00:00:00"
         },
         {
-            "Condo Project Name": "Village North Condominiums",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Village North Condominiums",
+            "Project_Status": "Completed",
             "Location": "LONDON",
             "Address": "240 Villagewalk Blvd.",
-            "# of Units": 154,
-            "# of Terminations": null,
+            "#_of_Units": 154,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2015-12-30"
+            "Last_Status_Update": "2015-12-30 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

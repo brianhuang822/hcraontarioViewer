@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B40705",
+            "Account_Number": "B40705",
             "Umbrella": "Streetwise Developments",
-            "Umbrella ID": "12541040",
-            "VB_NAME": "Streetwise Development Corporation",
+            "Umbrella_ID": "12541040",
+            "VB_Name": "Streetwise Development Corporation",
             "OPERATINGNAME": null,
             "CITY": "LITTLE CURRENT",
-            "HCRA_INITIALLICENSEDATE": "2010-08-31",
+            "HCRA_INITIALLICENSEDATE": "2010-08-31 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2012-09-01 15:03:47.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2012-09-01T15:03:47.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "9050 Hwy. 6",
             "TELEPHONE": "705-368-0404",
@@ -18,18 +18,18 @@
             "WEBSITEURL": null,
             "EMAIL": "jamesmcbane@hotmail.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 2,
-            "SUMM_TOTAL": 2,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -108,15 +108,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Mariner Village",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Mariner Village",
+            "Project_Status": "Completed",
             "Location": "BAY ESTATES",
             "Address": "1   -   8 McBane Lane",
-            "# of Units": 8,
-            "# of Terminations": null,
+            "#_of_Units": 8,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2011-06-07"
+            "Last_Status_Update": "2011-06-07 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

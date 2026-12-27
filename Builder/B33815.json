@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B33815",
-            "Umbrella": "Empire Communities",
-            "Umbrella ID": "3313",
-            "VB_NAME": "York (Harris) Properties Inc.",
+            "Account_Number": "B33815",
+            "Umbrella": "Empire Homes",
+            "Umbrella_ID": "3313",
+            "VB_Name": "York (Harris) Properties Inc.",
             "OPERATINGNAME": "The Vineyards",
             "CITY": "VAUGHAN",
-            "HCRA_INITIALLICENSEDATE": "2003-10-24",
+            "HCRA_INITIALLICENSEDATE": "2003-10-24 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2010-10-25 15:00:25.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2010-10-25T15:00:25.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "125 Villarboit Cres.",
             "TELEPHONE": "905-307-8102",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.empirecommunities.com",
             "EMAIL": "dgguizzetti@empirecommunities.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -576,42 +576,43 @@
             "OPERATINGNAME": "The Vineyards",
             "LICENCE_STATUS": "Expired",
             "MEMBERVBNUM": "B61458",
-            "MEMBERNAME": "ECRM Lundy\u2019s Townhomes Ltd. In it\u2019s capacity as General Partner for ECRM Lundy\u2019s Townhomes LP",
-            "MEMBEROPERATINGNAME": "ECRM Lundy\u2019s Townhomes Ltd. In it\u2019s capacity as General Partner for ECRM Lundy\u2019s Townhomes LP",
+            "MEMBERNAME": "ECRM Lundy’s Townhomes Ltd. In it’s capacity as General Partner for ECRM Lundy’s Townhomes LP",
+            "MEMBEROPERATINGNAME": "ECRM Lundy’s Townhomes Ltd. In it’s capacity as General Partner for ECRM Lundy’s Townhomes LP",
             "MEMBERLICENCESTATUS": "Licensed"
         }
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "THE VINEYARDS",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "THE VINEYARDS",
+            "Project_Status": "Completed",
             "Location": "RICHMOND HILL",
             "Address": "310 Red Maple Rd",
-            "# of Units": 221,
-            "# of Terminations": null,
+            "#_of_Units": 221,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2009-02-05"
+            "Last_Status_Update": "2009-02-05 00:00:00"
         },
         {
-            "Condo Project Name": "THE VINEYARDS",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "THE VINEYARDS",
+            "Project_Status": "Completed",
             "Location": "RICHMOND HILL",
             "Address": " 350 Red Maple Rd ",
-            "# of Units": 221,
-            "# of Terminations": null,
+            "#_of_Units": 221,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2007-08-21"
+            "Last_Status_Update": "2007-08-21 00:00:00"
         },
         {
-            "Condo Project Name": "THE VINEYARDS",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "THE VINEYARDS",
+            "Project_Status": "Completed",
             "Location": "RICHMOND HILL",
             "Address": " 330 Red Maple Rd. ",
-            "# of Units": 187,
-            "# of Terminations": null,
+            "#_of_Units": 187,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2007-02-22"
+            "Last_Status_Update": "2007-02-22 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

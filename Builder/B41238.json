@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B41238",
+            "Account_Number": "B41238",
             "Umbrella": "Mastercraft Starwood",
-            "Umbrella ID": "12410786",
-            "VB_NAME": "Soho Champagne Condominiums Inc.",
+            "Umbrella_ID": "12410786",
+            "VB_Name": "Soho Champagne Condominiums Inc.",
             "OPERATINGNAME": null,
             "CITY": "Ottawa",
-            "HCRA_INITIALLICENSEDATE": "2011-06-02",
+            "HCRA_INITIALLICENSEDATE": "2011-06-02 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2022-06-03 04:15:04.000 +0000",
-            "Expiry Date": "2022-06-03",
+            "HCRA_LICENSERENEWEDON": "2022-06-03T04:15:04.000Z",
+            "Expiry_Date": "2022-06-03 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "115 Champagne Ave. S.",
             "TELEPHONE": "613-247-7616",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.sohochampagne.com",
             "EMAIL": "slpettit@mdcottawa.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 180,
-            "SUMM_TOTAL": 180,
+            "SUMM_CONDO": 18,
+            "SUMM_TOTAL": 18,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -149,15 +149,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Soho Champagne",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Soho Champagne",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": "111 Champagne Ave. S.",
-            "# of Units": 184,
-            "# of Terminations": null,
+            "#_of_Units": 184,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2015-10-19"
+            "Last_Status_Update": "2015-10-19 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

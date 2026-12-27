@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B37522",
+            "Account_Number": "B37522",
             "Umbrella": "180 University",
-            "Umbrella ID": "12537838",
-            "VB_NAME": "180 University Residential Limited Partnership",
+            "Umbrella_ID": "12537838",
+            "VB_Name": "180 University Residential Limited Partnership",
             "OPERATINGNAME": "Living Shangri-La Toronto",
             "CITY": "VANCOUVER",
-            "HCRA_INITIALLICENSEDATE": "2007-04-18",
+            "HCRA_INITIALLICENSEDATE": "2007-04-18 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2019-04-19 13:00:20.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2019-04-19T13:00:20.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1067 West Cordova St., 6th Floor",
             "TELEPHONE": "604-685-8986",
             "FAX": "604-893-1708",
             "WEBSITEURL": "www.living180university.com",
             "EMAIL": "lucia@westbankcorp.com",
-            "ACCOUNTNUMBER": "B37522",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 12,
-            "SUMM_TOTAL": 12,
+            "SUMM_CONDO": 7,
+            "SUMM_TOTAL": 7,
             "SUMM_CC": 0,
-            "SUMM_MINOR": 2,
-            "SUMM_MINOR_AMT": 32755.65,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 32233.2,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 32755.65
+            "SUMM_TOTAL_CLAIMS": 32233.2
         }
     ],
     "builderPDOs": [
@@ -91,15 +91,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Living Shangri-La, Toronto",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Living Shangri-La, Toronto",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "180 University Ave.",
-            "# of Units": 392,
-            "# of Terminations": null,
+            "#_of_Units": 392,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2012-08-20"
+            "Last_Status_Update": "2012-08-20 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

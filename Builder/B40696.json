@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B40696",
+            "Account_Number": "B40696",
             "Umbrella": "Greenpark Homes",
-            "Umbrella ID": "1489",
-            "VB_NAME": "Ripi Homes Inc.",
+            "Umbrella_ID": "1489",
+            "VB_Name": "Ripi Homes Inc.",
             "OPERATINGNAME": null,
             "CITY": "CONCORD",
-            "HCRA_INITIALLICENSEDATE": "2010-07-20",
+            "HCRA_INITIALLICENSEDATE": "2010-07-20 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2014-05-26 12:00:34.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2014-05-26T12:00:34.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "8700 Dufferin St.",
             "TELEPHONE": "416-661-5989",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.greenparkhomes.com",
             "EMAIL": "service@greenparkhomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 63,
+            "SUMM_FREEHOLD": 2,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 63,
+            "SUMM_TOTAL": 2,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -3780,5 +3780,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

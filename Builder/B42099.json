@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B42099",
+            "Account_Number": "B42099",
             "Umbrella": "Times Group",
-            "Umbrella ID": "11737292",
-            "VB_NAME": "1826918 Ontario Inc.",
+            "Umbrella_ID": "11737292",
+            "VB_Name": "1826918 Ontario Inc.",
             "OPERATINGNAME": null,
             "CITY": "MARKHAM",
-            "HCRA_INITIALLICENSEDATE": "2012-06-11",
+            "HCRA_INITIALLICENSEDATE": "2012-06-11 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2018-07-11 12:01:19.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2018-07-11T12:01:19.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "3985 Hwy. 7 East, Ste. 202",
             "TELEPHONE": "905/940-6286",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.timesgroupcorp.com",
             "EMAIL": "saeid@timesgroupcorp.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 505,
-            "SUMM_TOTAL": 505,
+            "SUMM_CONDO": 101,
+            "SUMM_TOTAL": 101,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -405,15 +405,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Uptown Markham - Block 5",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Uptown Markham - Block 5",
+            "Project_Status": "Completed",
             "Location": "MARKHAM",
             "Address": "Hwy 7. E., & Uptown Dr.",
-            "# of Units": 506,
-            "# of Terminations": null,
+            "#_of_Units": 506,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2015-12-17"
+            "Last_Status_Update": "2015-12-17 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

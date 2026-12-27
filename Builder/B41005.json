@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B41005",
+            "Account_Number": "B41005",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Oxygen On George Street Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Oxygen On George Street Inc.",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2011-05-10",
+            "HCRA_INITIALLICENSEDATE": "2011-05-10 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2019-05-11 13:00:01.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2019-05-11T13:00:01.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "345 Horner Ave., Ste. 100",
             "TELEPHONE": "416/252-6767",
             "FAX": "416-252-2620",
             "WEBSITEURL": "www.iddev.ca",
             "EMAIL": "domenic@iddev.ca",
-            "ACCOUNTNUMBER": "B41005",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 47,
-            "SUMM_TOTAL": 47,
+            "SUMM_CONDO": 34,
+            "SUMM_TOTAL": 34,
             "SUMM_CC": 3,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -65,15 +65,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Oxygen on George Street",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Oxygen on George Street",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 220 George Street ",
-            "# of Units": 50,
-            "# of Terminations": null,
+            "Address": "220 George Street",
+            "#_of_Units": 50,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-09-18"
+            "Last_Status_Update": "2017-09-18 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

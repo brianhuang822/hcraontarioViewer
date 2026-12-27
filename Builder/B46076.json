@@ -1,26 +1,26 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46076",
+            "Account_Number": "B46076",
             "Umbrella": "Streetcar Developments",
-            "Umbrella ID": "12386791",
-            "VB_NAME": "2100 Bridletowne Inc.",
+            "Umbrella_ID": "12386791",
+            "VB_Name": "2100 Bridletowne Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2017-05-05",
+            "HCRA_INITIALLICENSEDATE": "2017-05-05 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2022-05-06 04:15:03.000 +0000",
-            "Expiry Date": "2022-05-06",
+            "HCRA_LICENSERENEWEDON": "2022-05-06T04:15:03.000Z",
+            "Expiry_Date": "2022-05-06 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1230 Dundas Street East",
             "TELEPHONE": "416/686-9199",
             "FAX": "416/686-2245",
             "WEBSITEURL": "www.streetcar.ca",
             "EMAIL": "nancy@streetcar.ca",
-            "ACCOUNTNUMBER": "B46076",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 60,
             "SUMM_TOTAL": 60,
@@ -259,15 +259,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "BT Towns",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "BT Towns",
+            "Project_Status": "Completed",
             "Location": "SCARBOROUGH",
             "Address": " 2100-2120 Bridletowne Cir. ",
-            "# of Units": 60,
-            "# of Terminations": null,
+            "#_of_Units": 60,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-09-10"
+            "Last_Status_Update": "2020-09-10 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

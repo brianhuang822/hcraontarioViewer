@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46202",
+            "Account_Number": "B46202",
             "Umbrella": "Plazacorp Investments",
-            "Umbrella ID": "10076",
-            "VB_NAME": "Nahani Residences Corp.",
+            "Umbrella_ID": "10076",
+            "VB_Name": "Nahani Residences Corp.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2017-05-26",
+            "HCRA_INITIALLICENSEDATE": "2017-05-26 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2023-05-27 05:00:06.000 +0000",
-            "Expiry Date": "2023-05-27",
+            "HCRA_LICENSERENEWEDON": "2023-05-27T05:00:06.000Z",
+            "Expiry_Date": "2023-05-27 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "10 Wanless Avenue",
             "TELEPHONE": "416-481-2222",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.pureplaza.com",
             "EMAIL": "phoebe@plazacorp.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -493,15 +493,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Mississauga Square",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Mississauga Square",
+            "Project_Status": "Completed",
             "Location": "MISSISSAUGA",
             "Address": " 8 Nahani Way ",
-            "# of Units": 404,
-            "# of Terminations": null,
+            "#_of_Units": 404,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-09-28"
+            "Last_Status_Update": "2021-09-28 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

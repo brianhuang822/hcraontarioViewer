@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B43263",
+            "Account_Number": "B43263",
             "Umbrella": "Worsley Urban Partners",
-            "Umbrella ID": "12535642",
-            "VB_NAME": "Worsley Dundonald Limited",
+            "Umbrella_ID": "12535642",
+            "VB_Name": "Worsley Dundonald Limited",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2014-02-14",
+            "HCRA_INITIALLICENSEDATE": "2014-02-14 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2020-02-15 14:00:50.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2020-02-15T14:00:50.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "3657 Lake Shore Blvd. W.",
             "TELEPHONE": null,
@@ -18,7 +18,7 @@
             "WEBSITEURL": " ",
             "EMAIL": "dlongo@longocorp.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -132,15 +132,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Totem",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Totem",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": " 17 Dundonald St. ",
-            "# of Units": 147,
-            "# of Terminations": null,
+            "#_of_Units": 147,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-10-01"
+            "Last_Status_Update": "2019-10-01 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

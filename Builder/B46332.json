@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46332",
+            "Account_Number": "B46332",
             "Umbrella": "Prica",
-            "Umbrella ID": "12547286",
-            "VB_NAME": "Condos2Own Inc.",
+            "Umbrella_ID": "12547286",
+            "VB_Name": "Condos2Own Inc.",
             "OPERATINGNAME": null,
             "CITY": "Waterloo",
-            "HCRA_INITIALLICENSEDATE": "2017-11-10",
+            "HCRA_INITIALLICENSEDATE": "2017-11-10 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2022-11-12 04:15:18.000 +0000",
-            "Expiry Date": "2022-11-11",
+            "HCRA_LICENSERENEWEDON": "2022-11-12T04:15:18.000Z",
+            "Expiry_Date": "2022-11-11 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "156 Columbia Street West",
             "TELEPHONE": "519-340-0171",
             "FAX": "519/886-1184",
             "WEBSITEURL": null,
             "EMAIL": "Bmota@pricaglobal.com",
-            "ACCOUNTNUMBER": "B46332",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 427,
-            "SUMM_TOTAL": 427,
+            "SUMM_CONDO": 428,
+            "SUMM_TOTAL": 428,
             "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -84,25 +84,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "77 Leland",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "77 Leland",
+            "Project_Status": "Completed",
             "Location": "HAMILTON",
             "Address": " 71-77 Leland St. ",
-            "# of Units": 124,
-            "# of Terminations": null,
+            "#_of_Units": 124,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-09-25"
+            "Last_Status_Update": "2020-09-25 00:00:00"
         },
         {
-            "Condo Project Name": "258 Sunview",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "258 Sunview",
+            "Project_Status": "Completed",
             "Location": "WATERLOO",
             "Address": " 258 Sunview ",
-            "# of Units": 304,
-            "# of Terminations": null,
+            "#_of_Units": 304,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-12-20"
+            "Last_Status_Update": "2018-12-20 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

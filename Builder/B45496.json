@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B45496",
+            "Account_Number": "B45496",
             "Umbrella": "Lamb Development",
-            "Umbrella ID": "12397209",
-            "VB_NAME": "Wellington House Inc.",
+            "Umbrella_ID": "12397209",
+            "VB_Name": "Wellington House Inc.",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2016-08-09",
+            "HCRA_INITIALLICENSEDATE": "2016-08-09 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2020-06-19 00:55:56.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2020-06-19T00:55:56.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "778 King St. W.",
             "TELEPHONE": "416/368-5262",
@@ -18,18 +18,18 @@
             "WEBSITEURL": " ",
             "EMAIL": "warranty@lambdevcorp.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -281,15 +281,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Wellington House",
-            "Project Status": "Cancelled",
+            "Condo_Project_Name": "Wellington House",
+            "Project_Status": "Cancelled",
             "Location": "TORONTO",
-            "Address": "422-424 Wellington St. W.",
-            "# of Units": 115,
-            "# of Terminations": 3,
+            "Address": " 422-424 Wellington St. W. ",
+            "#_of_Units": 115,
+            "#_of_Terminations": 3,
             "HCRA_CANCELLATIONREASON": "Zoning/Site Plan approvals not obtained",
-            "Last Status Update": "2019-06-28"
+            "Last_Status_Update": "2019-06-28 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

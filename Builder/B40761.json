@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B40761",
+            "Account_Number": "B40761",
             "Umbrella": "Brandy Lane Homes",
-            "Umbrella ID": "1459",
-            "VB_NAME": "Village Mews Development Corporation",
+            "Umbrella_ID": "1459",
+            "VB_Name": "Village Mews Development Corporation",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2011-03-15",
+            "HCRA_INITIALLICENSEDATE": "2011-03-15 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2016-03-16 13:01:07.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2016-03-16T13:01:07.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "4580 Dufferin St., Ste. 307",
             "TELEPHONE": "416-636-4111",
             "FAX": "416-636-8222",
             "WEBSITEURL": "www.villagemews.ca",
             "EMAIL": "davidhirsh@brandylanehomes.com",
-            "ACCOUNTNUMBER": "B40761",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 13,
-            "SUMM_TOTAL": 13,
+            "SUMM_CONDO": 0,
+            "SUMM_TOTAL": 0,
             "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -285,15 +285,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Village Mews",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Village Mews",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "475 Rogers Rd.",
-            "# of Units": 13,
-            "# of Terminations": null,
+            "#_of_Units": 13,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-01-05"
+            "Last_Status_Update": "2016-01-05 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B31701",
+            "Account_Number": "B31701",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Habitat For Humanity Halton/Mississauga",
+            "Umbrella_ID": null,
+            "VB_Name": "Habitat For Humanity Halton/Mississauga",
             "OPERATINGNAME": null,
             "CITY": "BURLINGTON",
-            "HCRA_INITIALLICENSEDATE": "2001-07-03",
+            "HCRA_INITIALLICENSEDATE": "2001-07-03 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2018-07-04 12:01:05.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2018-07-04T12:01:05.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1800 Appleby Line, Unit 10",
             "TELEPHONE": "905/637-4446",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.habitathm.ca",
             "EMAIL": "rbroad@habitathm.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 2,
@@ -86,15 +86,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "TBD",
-            "Project Status": null,
+            "Condo_Project_Name": "TBD",
+            "Project_Status": "Pending",
             "Location": "BURLINGTON",
             "Address": "1329 Plains Road",
-            "# of Units": 13,
-            "# of Terminations": null,
+            "#_of_Units": 13,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

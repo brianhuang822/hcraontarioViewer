@@ -1,26 +1,26 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B43103",
+            "Account_Number": "B43103",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "2375901 Ontario Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "2375901 Ontario Inc.",
             "OPERATINGNAME": null,
             "CITY": "MISSISSAUGA",
-            "HCRA_INITIALLICENSEDATE": "2013-10-24",
+            "HCRA_INITIALLICENSEDATE": "2013-10-24 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2018-10-24 13:00:05.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2018-10-24T13:00:05.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "5508 Freshwater Dr.",
             "TELEPHONE": "289/997-7381",
             "FAX": null,
             "WEBSITEURL": "www.seasonscondos.ca",
             "EMAIL": "frankb.ninco@gmail.com",
-            "ACCOUNTNUMBER": "B43103",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 41,
             "SUMM_TOTAL": 41,
@@ -93,15 +93,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Seasons Condominiums",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Seasons Condominiums",
+            "Project_Status": "Completed",
             "Location": "BURLINGTON",
             "Address": "34 Plains Rd. E.",
-            "# of Units": 41,
-            "# of Terminations": null,
+            "#_of_Units": 41,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-06-01"
+            "Last_Status_Update": "2017-06-01 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,26 +1,26 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44496",
+            "Account_Number": "B44496",
             "Umbrella": "Decade Homes",
-            "Umbrella ID": "12539609",
-            "VB_NAME": "690 King Street Corporation",
+            "Umbrella_ID": "12539609",
+            "VB_Name": "690 King Street Corporation",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2015-09-03",
+            "HCRA_INITIALLICENSEDATE": "2015-09-03 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2020-04-19 12:45:58.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2020-04-19T12:45:58.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1806 Avenue Rd., Ste. 2",
             "TELEPHONE": "416/781-0623",
             "FAX": "416/352-7484",
             "WEBSITEURL": "www. decadegroup.ca",
             "EMAIL": "kate@decadehomes.ca",
-            "ACCOUNTNUMBER": "B44496",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 138,
             "SUMM_TOTAL": 138,
@@ -131,15 +131,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Midtown Lofts",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Midtown Lofts",
+            "Project_Status": "Completed",
             "Location": "KITCHENER",
             "Address": " 672-690 King St. W., And 8,12 And 18 Louisa St. ",
-            "# of Units": 138,
-            "# of Terminations": null,
+            "#_of_Units": 138,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-05-16"
+            "Last_Status_Update": "2018-05-16 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

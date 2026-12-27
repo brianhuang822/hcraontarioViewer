@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B40643",
+            "Account_Number": "B40643",
             "Umbrella": "Lifetime Developments/BLVD Developments",
-            "Umbrella ID": "11690534",
-            "VB_NAME": "Lifetime Yorkville Residences Inc.",
+            "Umbrella_ID": "11690534",
+            "VB_Name": "Lifetime Yorkville Residences Inc.",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2010-08-18",
+            "HCRA_INITIALLICENSEDATE": "2010-08-18 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2016-08-19 12:01:03.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2016-08-19T12:01:03.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "49 Jackes Ave., Ste. 200",
             "TELEPHONE": "416/987-3344",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "bcarson@lifetimedevelopments.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 233,
-            "SUMM_TOTAL": 233,
+            "SUMM_CONDO": 2,
+            "SUMM_TOTAL": 2,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -369,15 +369,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Yorkville Condominiums",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Yorkville Condominiums",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "32 Davenport Rd.",
-            "# of Units": 233,
-            "# of Terminations": null,
+            "#_of_Units": 233,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2015-05-14"
+            "Last_Status_Update": "2015-05-14 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

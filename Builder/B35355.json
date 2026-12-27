@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B35355",
+            "Account_Number": "B35355",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Bruce May Enterprise Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Bruce May Enterprise Inc.",
             "OPERATINGNAME": null,
             "CITY": "Uxbridge",
-            "HCRA_INITIALLICENSEDATE": "2005-05-10",
+            "HCRA_INITIALLICENSEDATE": "2005-05-10 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2023-05-11 05:00:07.000 +0000",
-            "Expiry Date": "2023-05-11",
+            "HCRA_LICENSERENEWEDON": "2023-05-11T05:00:07.000Z",
+            "Expiry_Date": "2023-05-11 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "381 Reach Street",
             "TELEPHONE": "416-884-2799",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "brucemayent@gmail.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 2,
+            "SUMM_FREEHOLD": 1,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 2,
+            "SUMM_TOTAL": 1,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -92,5 +92,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

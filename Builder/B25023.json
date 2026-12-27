@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B25023",
+            "Account_Number": "B25023",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Newport Properties Limited",
+            "Umbrella_ID": null,
+            "VB_Name": "Newport Properties Limited",
             "OPERATINGNAME": null,
             "CITY": "LONDON",
-            "HCRA_INITIALLICENSEDATE": "1995-08-21",
+            "HCRA_INITIALLICENSEDATE": "1995-08-21 00:00:00",
             "LICENCE_STATUS": "Refused",
-            "HCRA_LICENSERENEWEDON": "2001-12-13 04:09:39.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2001-12-13T04:09:39.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "46 Hummingbird Cres.",
             "TELEPHONE": "(519)668-0881",
@@ -18,18 +18,18 @@
             "WEBSITEURL": null,
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -65,35 +65,36 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "WOODGREEN GATE - PHASE III",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "WOODGREEN GATE - PHASE III",
+            "Project_Status": "Completed",
             "Location": "LONDON",
             "Address": "750 Osgoode Dr.",
-            "# of Units": 12,
-            "# of Terminations": null,
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1999-02-17"
+            "Last_Status_Update": "1999-02-17 00:00:00"
         },
         {
-            "Condo Project Name": "WOODGREEN GATE - PHASE II",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "WOODGREEN GATE - PHASE II",
+            "Project_Status": "Completed",
             "Location": "LONDON",
             "Address": "750 Osgoode Dr.",
-            "# of Units": 14,
-            "# of Terminations": null,
+            "#_of_Units": 14,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1997-12-24"
+            "Last_Status_Update": "1997-12-24 00:00:00"
         },
         {
-            "Condo Project Name": "WOODGREEN GATE",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "WOODGREEN GATE",
+            "Project_Status": "Completed",
             "Location": "LONDON",
             "Address": "750 Osgoode Drive",
-            "# of Units": 6,
-            "# of Terminations": null,
+            "#_of_Units": 6,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1997-03-21"
+            "Last_Status_Update": "1997-03-21 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

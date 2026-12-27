@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B43512",
+            "Account_Number": "B43512",
             "Umbrella": "Carringwood Homes",
-            "Umbrella ID": "12549123",
-            "VB_NAME": "Woodbridge Crossing Ltd.",
+            "Umbrella_ID": "12549123",
+            "VB_Name": "Woodbridge Crossing Ltd.",
             "OPERATINGNAME": null,
             "CITY": "RICHMOND HILL",
-            "HCRA_INITIALLICENSEDATE": "2014-02-26",
+            "HCRA_INITIALLICENSEDATE": "2014-02-26 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2019-02-27 14:00:02.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2019-02-27T14:00:02.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "101 Regent St.",
             "TELEPHONE": "905/787-0031",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.woodbridgecrossing.ca",
             "EMAIL": "fernski1@gmail.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 53,
+            "SUMM_FREEHOLD": 30,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 53,
+            "SUMM_TOTAL": 30,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -84,25 +84,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "TBD",
-            "Project Status": null,
-            "Location": "WOODBRIDGE",
-            "Address": "10 Porter Ave. West",
-            "# of Units": 53,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Woodbridge Crossing",
-            "Project Status": null,
+            "Condo_Project_Name": "Woodbridge Crossing",
+            "Project_Status": "Pending",
             "Location": "VAUGHAN",
             "Address": "8100 Kipling Ave.",
-            "# of Units": 10,
-            "# of Terminations": null,
+            "#_of_Units": 10,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "TBD",
+            "Project_Status": "Pending",
+            "Location": "WOODBRIDGE",
+            "Address": "10 Porter Ave. West",
+            "#_of_Units": 53,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

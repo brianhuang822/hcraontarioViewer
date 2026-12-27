@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B41248",
+            "Account_Number": "B41248",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Copper Park Investments Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Copper Park Investments Inc.",
             "OPERATINGNAME": null,
             "CITY": "Sudbury",
-            "HCRA_INITIALLICENSEDATE": "2011-08-05",
+            "HCRA_INITIALLICENSEDATE": "2011-08-05 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2023-11-10 21:08:37.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2023-11-10T21:08:37.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1360 Kelly Lake Road",
             "TELEPHONE": "705-522-9096",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.jcorsi.com",
             "EMAIL": "rcorsi@jcorsi.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 4,
-            "SUMM_TOTAL": 4,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [],
@@ -50,15 +50,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Copper Park Villa",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Copper Park Villa",
+            "Project_Status": "Completed",
             "Location": "SUDBURY",
             "Address": "244 Copper St.",
-            "# of Units": 31,
-            "# of Terminations": null,
+            "#_of_Units": 31,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2013-10-31"
+            "Last_Status_Update": "2013-10-31 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

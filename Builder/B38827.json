@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B38827",
+            "Account_Number": "B38827",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "2156016 Ontario Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "2156016 Ontario Inc.",
             "OPERATINGNAME": "Upton Developments",
             "CITY": "Nobel",
-            "HCRA_INITIALLICENSEDATE": "2008-07-24",
+            "HCRA_INITIALLICENSEDATE": "2008-07-24 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2023-07-25 05:00:03.000 +0000",
-            "Expiry Date": "2023-07-25",
+            "HCRA_LICENSERENEWEDON": "2023-07-25T05:00:03.000Z",
+            "Expiry_Date": "2023-07-25 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "106 Hammel Avenue",
             "TELEPHONE": "705-746-0007",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "mark@uptonquality.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 2,
+            "SUMM_FREEHOLD": 1,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 2,
+            "SUMM_TOTAL": 1,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -92,5 +92,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

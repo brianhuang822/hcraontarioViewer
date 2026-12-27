@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B43516",
+            "Account_Number": "B43516",
             "Umbrella": "Domus Developments",
-            "Umbrella ID": "11742461",
-            "VB_NAME": "Sunningdale Meadows (Domus) Inc.",
+            "Umbrella_ID": "11742461",
+            "VB_Name": "Sunningdale Meadows (Domus) Inc.",
             "OPERATINGNAME": null,
             "CITY": "LONDON",
-            "HCRA_INITIALLICENSEDATE": "2014-05-02",
+            "HCRA_INITIALLICENSEDATE": "2014-05-02 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2019-05-03 13:00:05.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2019-05-03T13:00:05.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "200 Village Walk Blvd., Ste. 401",
             "TELEPHONE": "519/439-3881",
             "FAX": "519/439-3882",
             "WEBSITEURL": "www.domusdev.com",
             "EMAIL": "khenshaw@domusdev.com",
-            "ACCOUNTNUMBER": "B43516",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 52,
-            "SUMM_TOTAL": 52,
+            "SUMM_CONDO": 41,
+            "SUMM_TOTAL": 41,
             "SUMM_CC": 3,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -168,35 +168,36 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "SUNNINGDALE MEADOWS",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "SUNNINGDALE MEADOWS",
+            "Project_Status": "Completed",
             "Location": "LONDON",
             "Address": "2215 Callighham Dr.",
-            "# of Units": 15,
-            "# of Terminations": null,
+            "#_of_Units": 15,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-05-09"
+            "Last_Status_Update": "2018-05-09 00:00:00"
         },
         {
-            "Condo Project Name": "SUNNINGDALE MEADOWS",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "SUNNINGDALE MEADOWS",
+            "Project_Status": "Completed",
             "Location": "LONDON",
             "Address": "2215 Callingham Dr.",
-            "# of Units": 18,
-            "# of Terminations": null,
+            "#_of_Units": 18,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-07-21"
+            "Last_Status_Update": "2017-07-21 00:00:00"
         },
         {
-            "Condo Project Name": "SUNNINGDALE MEADOWS",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "SUNNINGDALE MEADOWS",
+            "Project_Status": "Completed",
             "Location": "LONDON",
             "Address": "2215 Callingham Dr.",
-            "# of Units": 22,
-            "# of Terminations": null,
+            "#_of_Units": 22,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-04-25"
+            "Last_Status_Update": "2016-04-25 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B38984",
-            "Umbrella": "Empire Communities",
-            "Umbrella ID": "3313",
-            "VB_NAME": "Empire Communities (Front Street) Ltd.",
+            "Account_Number": "B38984",
+            "Umbrella": "Empire Homes",
+            "Umbrella_ID": "3313",
+            "VB_Name": "Empire Communities (Front Street) Ltd.",
             "OPERATINGNAME": null,
             "CITY": "VAUGHAN",
-            "HCRA_INITIALLICENSEDATE": "2008-09-11",
+            "HCRA_INITIALLICENSEDATE": "2008-09-11 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2015-09-12 12:00:18.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2015-09-12T12:00:18.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "125 Villarboit Cres.",
             "TELEPHONE": "905-307-8102",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.empirecommunities.com",
             "EMAIL": "dgguizzetti@empirecommunities.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 2,
-            "SUMM_TOTAL": 2,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -86,8 +86,8 @@
             "OPERATINGNAME": null,
             "LICENCE_STATUS": "Expired",
             "MEMBERVBNUM": "B61458",
-            "MEMBERNAME": "ECRM Lundy\u2019s Townhomes Ltd. In it\u2019s capacity as General Partner for ECRM Lundy\u2019s Townhomes LP",
-            "MEMBEROPERATINGNAME": "ECRM Lundy\u2019s Townhomes Ltd. In it\u2019s capacity as General Partner for ECRM Lundy\u2019s Townhomes LP",
+            "MEMBERNAME": "ECRM Lundy’s Townhomes Ltd. In it’s capacity as General Partner for ECRM Lundy’s Townhomes LP",
+            "MEMBEROPERATINGNAME": "ECRM Lundy’s Townhomes Ltd. In it’s capacity as General Partner for ECRM Lundy’s Townhomes LP",
             "MEMBERLICENCESTATUS": "Licensed"
         },
         {
@@ -597,15 +597,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Fly Condos",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Fly Condos",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "352 Front Street West",
-            "# of Units": 465,
-            "# of Terminations": null,
+            "#_of_Units": 465,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2013-11-26"
+            "Last_Status_Update": "2013-11-26 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

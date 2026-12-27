@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B16328",
+            "Account_Number": "B16328",
             "Umbrella": "Hunt Homes",
-            "Umbrella ID": "12497132",
-            "VB_NAME": "751486 Ontario Inc.",
+            "Umbrella_ID": "12497132",
+            "VB_Name": "751486 Ontario Inc.",
             "OPERATINGNAME": "Hunt Homes",
             "CITY": "WOODSTOCK",
-            "HCRA_INITIALLICENSEDATE": "1989-03-31",
+            "HCRA_INITIALLICENSEDATE": "1989-03-31 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2019-04-01 13:00:02.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2019-04-01T13:00:02.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "P.O. Box 20145, 313 Tecumseh St.",
             "TELEPHONE": "519-539-2262",
             "FAX": "519-539-0792",
             "WEBSITEURL": "www.hunthomes.ca",
             "EMAIL": "steve@hunthomes.ca",
-            "ACCOUNTNUMBER": "B16328",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 54,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": 21,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 54,
+            "SUMM_TOTAL": 21,
             "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -154,25 +154,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Rockwood",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Rockwood",
+            "Project_Status": "Completed",
             "Location": "WOODSTOCK",
             "Address": " 635-669 Southwood Way ",
-            "# of Units": 6,
-            "# of Terminations": null,
+            "#_of_Units": 6,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2006-12-05"
+            "Last_Status_Update": "2006-12-05 00:00:00"
         },
         {
-            "Condo Project Name": "ROCKWOOD",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "ROCKWOOD",
+            "Project_Status": "Completed",
             "Location": "WOODSTOCK",
             "Address": " 635-669 Southwood Way ",
-            "# of Units": 12,
-            "# of Terminations": null,
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2005-12-02"
+            "Last_Status_Update": "2005-12-02 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

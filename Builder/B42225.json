@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B42225",
+            "Account_Number": "B42225",
             "Umbrella": "Liberty Development",
-            "Umbrella ID": "11687838",
-            "VB_NAME": "1857305 Ontario Inc.",
+            "Umbrella_ID": "11687838",
+            "VB_Name": "1857305 Ontario Inc.",
             "OPERATINGNAME": null,
             "CITY": "Markham",
-            "HCRA_INITIALLICENSEDATE": "2012-08-15",
+            "HCRA_INITIALLICENSEDATE": "2012-08-15 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2019-08-16 13:00:10.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2019-08-16T13:00:10.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "3601 Highway 7 East",
             "TELEPHONE": "905/731-8687",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.libertydevelopment.ca",
             "EMAIL": "info@libertydevelopment.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -524,15 +524,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Centro Square",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Centro Square",
+            "Project_Status": "Completed",
             "Location": "VAUGHAN",
             "Address": "3600 Highway 7",
-            "# of Units": 783,
-            "# of Terminations": null,
+            "#_of_Units": 783,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-08-03"
+            "Last_Status_Update": "2018-08-03 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

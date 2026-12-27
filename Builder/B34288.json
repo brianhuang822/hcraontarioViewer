@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B34288",
+            "Account_Number": "B34288",
             "Umbrella": "Cresford Developments",
-            "Umbrella ID": "12218393",
-            "VB_NAME": "Windermere By The Lake Townhouses Inc.",
+            "Umbrella_ID": "12218393",
+            "VB_Name": "Windermere By The Lake Townhouses Inc.",
             "OPERATINGNAME": "Windermere By The Lake West Town",
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2004-05-31",
+            "HCRA_INITIALLICENSEDATE": "2004-05-31 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2010-06-01 15:01:43.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2010-06-01T15:01:43.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "59 Hayden St., Ste. 200",
             "TELEPHONE": "416-971-7557 ext. 259",
@@ -18,18 +18,18 @@
             "WEBSITEURL": null,
             "EMAIL": "bjohnson@cresford.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -305,15 +305,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "WINDERMERE BY THE LAKE WEST TOWNHOMES",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "WINDERMERE BY THE LAKE WEST TOWNHOMES",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "  Windermere Ave./The Queensway ",
-            "# of Units": 120,
-            "# of Terminations": null,
+            "#_of_Units": 120,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2007-10-17"
+            "Last_Status_Update": "2007-10-17 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B42003",
+            "Account_Number": "B42003",
             "Umbrella": "Marz Homes",
-            "Umbrella ID": "12040714",
-            "VB_NAME": "Marz Homes (Niagara) Inc.",
+            "Umbrella_ID": "12040714",
+            "VB_Name": "Marz Homes (Niagara) Inc.",
             "OPERATINGNAME": null,
             "CITY": "STONEY CREEK",
-            "HCRA_INITIALLICENSEDATE": "2012-04-11",
+            "HCRA_INITIALLICENSEDATE": "2012-04-11 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2017-04-12 12:00:54.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2017-04-12T12:00:54.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "825 North Service Rd., Suite 200",
             "TELEPHONE": "905/662-3039",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.marzhomes.com",
             "EMAIL": "camb@marzhomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 110,
+            "SUMM_FREEHOLD": 4,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 110,
+            "SUMM_TOTAL": 4,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -314,15 +314,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Azure",
-            "Project Status": null,
+            "Condo_Project_Name": "Azure",
+            "Project_Status": "Pending",
             "Location": "GRIMSBY",
             "Address": "1 Winston Rd.",
-            "# of Units": 110,
-            "# of Terminations": null,
+            "#_of_Units": 110,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

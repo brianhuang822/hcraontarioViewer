@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B40805",
+            "Account_Number": "B40805",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Ashcroft Homes - 108 Richmond Road Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Ashcroft Homes - 108 Richmond Road Inc.",
             "OPERATINGNAME": null,
             "CITY": "Ottawa",
-            "HCRA_INITIALLICENSEDATE": "2010-10-13",
+            "HCRA_INITIALLICENSEDATE": "2010-10-13 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2023-05-09 18:13:49.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2023-05-09T18:13:49.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "18 Antares Dr.",
             "TELEPHONE": "613-720-6744",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.ashcroft-homes.com",
             "EMAIL": "mchaing@ashcrofthomes.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 284,
-            "SUMM_TOTAL": 284,
+            "SUMM_CONDO": 77,
+            "SUMM_TOTAL": 77,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -50,15 +50,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "108 Richmond",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "108 Richmond",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": "108 Richmond Rd.",
-            "# of Units": 294,
-            "# of Terminations": null,
+            "#_of_Units": 294,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2015-01-20"
+            "Last_Status_Update": "2015-01-20 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

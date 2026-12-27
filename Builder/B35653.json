@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B35653",
+            "Account_Number": "B35653",
             "Umbrella": "Mattamy Homes",
-            "Umbrella ID": "3337",
-            "VB_NAME": "Mattamy (Richardson) Limited",
+            "Umbrella_ID": "3337",
+            "VB_Name": "Mattamy (Richardson) Limited",
             "OPERATINGNAME": "Cornstone in Alton Village",
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2005-05-26",
+            "HCRA_INITIALLICENSEDATE": "2005-05-26 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2023-05-03 17:23:37.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2023-05-03T17:23:37.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "66 Wellington St. W., Ste 5500, TD Bank Tower",
             "TELEPHONE": "416/637-1225",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.mattamyhomes.com",
             "EMAIL": "renee.medeiros@mattamycorp.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -2001,35 +2001,36 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Richardson Phase 3, Phase 1 East Building",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Richardson Phase 3, Phase 1 East Building",
+            "Project_Status": "Completed",
             "Location": "BURLINGTON",
             "Address": "3060 Rotary Way",
-            "# of Units": 224,
-            "# of Terminations": null,
+            "#_of_Units": 224,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2010-02-18"
+            "Last_Status_Update": "2010-02-18 00:00:00"
         },
         {
-            "Condo Project Name": "Alton Village Phase 3",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Alton Village Phase 3",
+            "Project_Status": "Completed",
             "Location": "BURLINGTON",
             "Address": "3050 Rotary Way",
-            "# of Units": 32,
-            "# of Terminations": null,
+            "#_of_Units": 32,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2009-04-21"
+            "Last_Status_Update": "2009-04-21 00:00:00"
         },
         {
-            "Condo Project Name": "Alton Village Phase 3",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Alton Village Phase 3",
+            "Project_Status": "Completed",
             "Location": "BURLINGTON",
             "Address": "3050 Rotary Way",
-            "# of Units": 32,
-            "# of Terminations": null,
+            "#_of_Units": 32,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2008-09-19"
+            "Last_Status_Update": "2008-09-19 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

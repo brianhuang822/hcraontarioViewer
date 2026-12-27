@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B41498",
+            "Account_Number": "B41498",
             "Umbrella": "Lindvest",
-            "Umbrella ID": "12540791",
-            "VB_NAME": "Lindvest Properties (Bathurst Bloor) Limited",
+            "Umbrella_ID": "12540791",
+            "VB_Name": "Lindvest Properties (Bathurst Bloor) Limited",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2011-08-30",
+            "HCRA_INITIALLICENSEDATE": "2011-08-30 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2015-12-16 13:01:00.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2015-12-16T13:01:00.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "3625 Dufferin St., Ste. 200",
             "TELEPHONE": "416/635-7575",
             "FAX": "416/630-3095",
             "WEBSITEURL": "www.lindvest.com",
             "EMAIL": null,
-            "ACCOUNTNUMBER": "B41498",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 195,
-            "SUMM_TOTAL": 195,
+            "SUMM_CONDO": 0,
+            "SUMM_TOTAL": 0,
             "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -439,15 +439,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "B.streets",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "B.streets",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "783 Bathurst St.",
-            "# of Units": 195,
-            "# of Terminations": null,
+            "#_of_Units": 195,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2014-09-18"
+            "Last_Status_Update": "2014-09-18 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

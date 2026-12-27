@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B37577",
+            "Account_Number": "B37577",
             "Umbrella": "Freed Developments",
-            "Umbrella ID": "11769855",
-            "VB_NAME": "650 King Developments Ltd.",
+            "Umbrella_ID": "11769855",
+            "VB_Name": "650 King Developments Ltd.",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2007-06-14",
+            "HCRA_INITIALLICENSEDATE": "2007-06-14 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2014-06-15 12:00:15.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2014-06-15T12:00:15.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "552 Wellington St. W., Ste. 1500",
             "TELEPHONE": "416-781-5699",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.six50king.com",
             "EMAIL": "rae@freeddevelopments.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -391,15 +391,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Six50 King West Condominiums",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Six50 King West Condominiums",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "650 King St. W. & 95 Bathurst St.",
-            "# of Units": 236,
-            "# of Terminations": null,
+            "#_of_Units": 236,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2012-10-22"
+            "Last_Status_Update": "2012-10-22 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B42681",
+            "Account_Number": "B42681",
             "Umbrella": "Waco Drywall",
-            "Umbrella ID": "12539751",
-            "VB_NAME": "1749739 Ontario Inc.",
+            "Umbrella_ID": "12539751",
+            "VB_Name": "1749739 Ontario Inc.",
             "OPERATINGNAME": null,
             "CITY": "BURLINGTON",
-            "HCRA_INITIALLICENSEDATE": "2013-05-27",
+            "HCRA_INITIALLICENSEDATE": "2013-05-27 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2018-05-28 12:00:48.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2018-05-28T12:00:48.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1098 Heritage Rd.",
             "TELEPHONE": "905/335-3355",
@@ -18,7 +18,7 @@
             "WEBSITEURL": " ",
             "EMAIL": "wacodrywallservices@bellnet.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -98,15 +98,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Waterdown Courtyard Condominium",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Waterdown Courtyard Condominium",
+            "Project_Status": "Completed",
             "Location": "WATERDOWN",
             "Address": "25 & 31 Main St. S.",
-            "# of Units": 3,
-            "# of Terminations": null,
+            "#_of_Units": 3,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2014-01-03"
+            "Last_Status_Update": "2014-01-03 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,26 +1,26 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44526",
+            "Account_Number": "B44526",
             "Umbrella": "Domicile",
-            "Umbrella ID": "9730",
-            "VB_NAME": "Corners on Main Inc.",
+            "Umbrella_ID": "9730",
+            "VB_Name": "Corners on Main Inc.",
             "OPERATINGNAME": null,
             "CITY": "OTTAWA",
-            "HCRA_INITIALLICENSEDATE": "2015-07-09",
+            "HCRA_INITIALLICENSEDATE": "2015-07-09 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2020-10-27 13:15:58.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2020-10-27T13:15:58.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1-371A Richmond Road",
             "TELEPHONE": "613/728-0388",
             "FAX": null,
             "WEBSITEURL": "www.domicile.ca",
             "EMAIL": "rick@domicile.ca",
-            "ACCOUNTNUMBER": "B44526",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 136,
             "SUMM_TOTAL": 136,
@@ -544,25 +544,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Corners on Main (Phase 2)",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Corners on Main (Phase 2)",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
-            "Address": " 60 Springhurst Ave. ",
-            "# of Units": 63,
-            "# of Terminations": null,
+            "Address": "60 Springhurst Ave.",
+            "#_of_Units": 63,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-08-06"
+            "Last_Status_Update": "2019-08-06 00:00:00"
         },
         {
-            "Condo Project Name": "Corners on Main",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Corners on Main",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
-            "Address": " 11 Oblats Ave. ",
-            "# of Units": 73,
-            "# of Terminations": null,
+            "Address": "11 Oblats Ave.",
+            "#_of_Units": 73,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-01-16"
+            "Last_Status_Update": "2018-01-16 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

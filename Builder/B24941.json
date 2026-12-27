@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B24941",
+            "Account_Number": "B24941",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Oak Country Homes Limited",
+            "Umbrella_ID": null,
+            "VB_Name": "Oak Country Homes Limited",
             "OPERATINGNAME": null,
             "CITY": "Blenheim",
-            "HCRA_INITIALLICENSEDATE": "1995-07-13",
+            "HCRA_INITIALLICENSEDATE": "1995-07-13 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2022-09-01 04:15:18.000 +0000",
-            "Expiry Date": "2022-09-01",
+            "HCRA_LICENSERENEWEDON": "2022-09-01T04:15:18.000Z",
+            "Expiry_Date": "2022-09-01 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "7100 16th Line",
             "TELEPHONE": "519-425-9190",
             "FAX": "519-475-9083",
             "WEBSITEURL": "www.oakcountryhomes.com",
             "EMAIL": "jerry@oakcountryhomes.ca",
-            "ACCOUNTNUMBER": "B24941",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 155,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": 131,
             "SUMM_CONDO": 10,
-            "SUMM_TOTAL": 165,
+            "SUMM_TOTAL": 141,
             "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -93,25 +93,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Westfield Heights Phase 2",
-            "Project Status": null,
-            "Location": "INGERSOLL",
-            "Address": " 28 Minler St ",
-            "# of Units": 10,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "LION'S GATE",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "LION'S GATE",
+            "Project_Status": "Completed",
             "Location": "INGERSOLL",
             "Address": "275 Wonham St. S.",
-            "# of Units": 9,
-            "# of Terminations": null,
+            "#_of_Units": 9,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1999-03-08"
+            "Last_Status_Update": "1999-03-08 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Westfield Heights Phase 2",
+            "Project_Status": "Pending",
+            "Location": "INGERSOLL",
+            "Address": " 28 Minler St ",
+            "#_of_Units": 10,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

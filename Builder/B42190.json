@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B42190",
+            "Account_Number": "B42190",
             "Umbrella": "Rosehaven Homes",
-            "Umbrella ID": "12538680",
-            "VB_NAME": "Randall Rose Homes Corp.",
+            "Umbrella_ID": "12538680",
+            "VB_Name": "Randall Rose Homes Corp.",
             "OPERATINGNAME": null,
             "CITY": "OAKVILLE",
-            "HCRA_INITIALLICENSEDATE": "2012-10-23",
+            "HCRA_INITIALLICENSEDATE": "2012-10-23 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2023-10-24 05:00:04.000 +0000",
-            "Expiry Date": "2023-10-24",
+            "HCRA_LICENSERENEWEDON": "2023-10-24T05:00:04.000Z",
+            "Expiry_Date": "2023-10-24 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "145 Reynolds St., Ste. 400",
             "TELEPHONE": "905-849-1360",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.rosehavenhomes.com",
             "EMAIL": "gpolenz@melroseinvestments.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -227,15 +227,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Randall",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Randall",
+            "Project_Status": "Completed",
             "Location": "OAKVILLE",
             "Address": " 300 Randall St. ",
-            "# of Units": 36,
-            "# of Terminations": null,
+            "#_of_Units": 36,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-06-03"
+            "Last_Status_Update": "2020-06-03 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

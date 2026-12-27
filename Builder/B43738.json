@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B43738",
+            "Account_Number": "B43738",
             "Umbrella": "Retirement Life Communities Group",
-            "Umbrella ID": "12265672",
-            "VB_NAME": "2021980 Ontario Limited",
+            "Umbrella_ID": "12265672",
+            "VB_Name": "2021980 Ontario Limited",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2015-01-12",
+            "HCRA_INITIALLICENSEDATE": "2015-01-12 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2018-01-13 13:01:33.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2018-01-13T13:01:33.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1670 Bayview Ave., Ste. 403",
             "TELEPHONE": "416/486-6711",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.retirementlifecommunities.com",
             "EMAIL": "jger@retirementlifecommunities.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -139,15 +139,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "James Club",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "James Club",
+            "Project_Status": "Completed",
             "Location": "COBOURG",
             "Address": "239 James Street East",
-            "# of Units": 23,
-            "# of Terminations": null,
+            "#_of_Units": 23,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-03-08"
+            "Last_Status_Update": "2017-03-08 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

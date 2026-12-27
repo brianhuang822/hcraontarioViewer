@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B43768",
+            "Account_Number": "B43768",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "OHM Frederick Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "OHM Frederick Inc.",
             "OPERATINGNAME": null,
             "CITY": "GUELPH",
-            "HCRA_INITIALLICENSEDATE": "2014-07-29",
+            "HCRA_INITIALLICENSEDATE": "2014-07-29 00:00:00",
             "LICENCE_STATUS": "Refused",
-            "HCRA_LICENSERENEWEDON": "2021-09-30 16:47:46.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2021-09-30T16:47:46.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "64 Frederick Drive",
             "TELEPHONE": "519/829-2555",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.ohmcanada.com",
             "EMAIL": "puni@ohmdevelopment.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -50,15 +50,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Waterford Square",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Waterford Square",
+            "Project_Status": "Completed",
             "Location": "GUELPH",
             "Address": " 64 Frederick Dr. ",
-            "# of Units": 12,
-            "# of Terminations": null,
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-03-06"
+            "Last_Status_Update": "2017-03-06 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

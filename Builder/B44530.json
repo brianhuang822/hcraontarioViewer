@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44530",
+            "Account_Number": "B44530",
             "Umbrella": "Textbook Student Suites",
-            "Umbrella ID": "12543125",
-            "VB_NAME": "Textbook Ross Park Inc.",
+            "Umbrella_ID": "12543125",
+            "VB_Name": "Textbook Ross Park Inc.",
             "OPERATINGNAME": null,
             "CITY": "CONCORD",
-            "HCRA_INITIALLICENSEDATE": "2015-06-29",
+            "HCRA_INITIALLICENSEDATE": "2015-06-29 00:00:00",
             "LICENCE_STATUS": "Revoked",
-            "HCRA_LICENSERENEWEDON": "2017-06-13 20:20:14.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2017-06-13T20:20:14.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "51 Caldari Rd., Ste. A1M",
             "TELEPHONE": "416/477-7744",
@@ -18,18 +18,18 @@
             "WEBSITEURL": " ",
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -141,15 +141,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Ross Park",
-            "Project Status": "Cancelled",
+            "Condo_Project_Name": "Ross Park",
+            "Project_Status": "Cancelled",
             "Location": "LONDON",
             "Address": "1234 -1246 Richmond St.",
-            "# of Units": 219,
-            "# of Terminations": null,
+            "#_of_Units": 219,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": null
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

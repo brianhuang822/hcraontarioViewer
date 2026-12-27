@@ -1,26 +1,26 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B43584",
+            "Account_Number": "B43584",
             "Umbrella": "Urban Capital Property Group",
-            "Umbrella ID": "11742466",
-            "VB_NAME": "Urban Capital (River City 3) Inc.",
+            "Umbrella_ID": "11742466",
+            "VB_Name": "Urban Capital (River City 3) Inc.",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2014-05-08",
+            "HCRA_INITIALLICENSEDATE": "2014-05-08 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2021-05-11 16:08:12.000 +0000",
-            "Expiry Date": "2021-05-09",
+            "HCRA_LICENSERENEWEDON": "2021-05-11T16:08:12.000Z",
+            "Expiry_Date": "2021-05-09 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "17 Nelson St.",
             "TELEPHONE": "416/304-0431",
             "FAX": "416/304-0736",
             "WEBSITEURL": "www.urbancapital.ca",
             "EMAIL": "info@urbancapital.ca",
-            "ACCOUNTNUMBER": "B43584",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 332,
             "SUMM_TOTAL": 332,
@@ -390,15 +390,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "River City Phase 3",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "River City Phase 3",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 170 Bayview Ave. ",
-            "# of Units": 332,
-            "# of Terminations": null,
+            "Address": "170 Bayview Ave.",
+            "#_of_Units": 332,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-09-25"
+            "Last_Status_Update": "2018-09-25 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

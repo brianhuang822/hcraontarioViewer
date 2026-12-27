@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B31121",
+            "Account_Number": "B31121",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Brownco Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Brownco Inc.",
             "OPERATINGNAME": "Grandview Homes",
             "CITY": "Kitchener",
-            "HCRA_INITIALLICENSEDATE": "2000-12-05",
+            "HCRA_INITIALLICENSEDATE": "2000-12-05 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2022-12-07 04:15:24.000 +0000",
-            "Expiry Date": "2022-12-06",
+            "HCRA_LICENSERENEWEDON": "2022-12-07T04:15:24.000Z",
+            "Expiry_Date": "2022-12-06 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "24 Executive Place",
             "TELEPHONE": "519-748-2800",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.grandview-homes.com",
             "EMAIL": "garo@bostgroup.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 476,
+            "SUMM_FREEHOLD": 315,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 476,
+            "SUMM_TOTAL": 315,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -71,5 +71,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

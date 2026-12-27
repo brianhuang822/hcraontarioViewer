@@ -1,26 +1,26 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B43754",
+            "Account_Number": "B43754",
             "Umbrella": "Tas Design Build",
-            "Umbrella ID": "12289075",
-            "VB_NAME": "1092KR Urban Properties Inc.",
+            "Umbrella_ID": "12289075",
+            "VB_Name": "1092KR Urban Properties Inc.",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2014-06-16",
+            "HCRA_INITIALLICENSEDATE": "2014-06-16 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2019-06-17 13:00:08.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2019-06-17T13:00:08.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "491 Eglnton Ave., W., Ste. 503",
             "TELEPHONE": "416/510-8181",
             "FAX": "416/510-1516",
             "WEBSITEURL": "www.tasdesignbuild.com",
             "EMAIL": "tim@tasdesignbuild.com",
-            "ACCOUNTNUMBER": "B43754",
-            "Total Outstanding Amount": 0.01,
-            "TAB": 0,
-            "BREACH": 0.01,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 143,
             "SUMM_TOTAL": 143,
@@ -256,15 +256,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Kingston & Co.",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Kingston & Co.",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": " 1100 Kingston Road ",
-            "# of Units": 144,
-            "# of Terminations": null,
+            "#_of_Units": 144,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-11-01"
+            "Last_Status_Update": "2018-11-01 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

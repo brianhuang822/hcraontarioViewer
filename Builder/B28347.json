@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B28347",
+            "Account_Number": "B28347",
             "Umbrella": "Options For Homes",
-            "Umbrella ID": "11958",
-            "VB_NAME": "Shermount Co-Operative Housing Development Corp.",
+            "Umbrella_ID": "11958",
+            "VB_Name": "Shermount Co-Operative Housing Development Corp.",
             "OPERATINGNAME": "Shermount Co-Operative",
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "1999-08-06",
+            "HCRA_INITIALLICENSEDATE": "1999-08-06 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2003-08-07 12:30:43.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2003-08-07T12:30:43.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "468 Queen St. E.,  P.O. Box 28, Ste. 310",
             "TELEPHONE": "(416)867-1501",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.options.icomm.ca",
             "EMAIL": "clientsupport@optionsforhomes.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -404,15 +404,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "SHERMOUNT CO-OPERATIVE",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "SHERMOUNT CO-OPERATIVE",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "650 Lawrence Ave. W.",
-            "# of Units": 431,
-            "# of Terminations": null,
+            "#_of_Units": 431,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2003-04-07"
+            "Last_Status_Update": "2003-04-07 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

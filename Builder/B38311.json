@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B38311",
+            "Account_Number": "B38311",
             "Umbrella": "Mattamy Homes",
-            "Umbrella ID": "3337",
-            "VB_NAME": "Mattamy (Hespeler) Limited",
+            "Umbrella_ID": "3337",
+            "VB_Name": "Mattamy (Hespeler) Limited",
             "OPERATINGNAME": "Mill Pond",
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2007-11-27",
+            "HCRA_INITIALLICENSEDATE": "2007-11-27 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2021-04-27 04:00:39.000 +0000",
-            "Expiry Date": "2021-04-27",
+            "HCRA_LICENSERENEWEDON": "2021-04-27T04:00:39.000Z",
+            "Expiry_Date": "2021-04-27 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "66 Wellington Street",
             "TELEPHONE": "416/637-0900",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.mattamyhomes.com",
             "EMAIL": "renee.medeiros@mattamycorp.com ",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 22,
-            "SUMM_CONDO": 13,
-            "SUMM_TOTAL": 35,
+            "SUMM_CONDO": 0,
+            "SUMM_TOTAL": 22,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -1980,25 +1980,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Mill Pond Church Block",
-            "Project Status": null,
-            "Location": "CAMBRIDGE",
-            "Address": "  Guelph Ave. ",
-            "# of Units": 22,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "TBD",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "TBD",
+            "Project_Status": "Completed",
             "Location": "CAMBRIDGE",
             "Address": "125 Black Bridge Rd.",
-            "# of Units": 13,
-            "# of Terminations": null,
+            "#_of_Units": 13,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2014-02-20"
+            "Last_Status_Update": "2014-02-20 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Mill Pond Church Block",
+            "Project_Status": "Pending",
+            "Location": "CAMBRIDGE",
+            "Address": "  Guelph Ave. ",
+            "#_of_Units": 22,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

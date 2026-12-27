@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B43656",
+            "Account_Number": "B43656",
             "Umbrella": "Mattamy Homes",
-            "Umbrella ID": "3337",
-            "VB_NAME": "Mattamy (Kitchener) Limited",
+            "Umbrella_ID": "3337",
+            "VB_Name": "Mattamy (Kitchener) Limited",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2014-04-15",
+            "HCRA_INITIALLICENSEDATE": "2014-04-15 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2023-05-03 17:24:06.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2023-05-03T17:24:06.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "66 Wellington St. W., Ste. 5500",
             "TELEPHONE": "416/637-0900",
             "FAX": null,
             "WEBSITEURL": "www.mattamyhomes.com",
             "EMAIL": "renee.medeiros@mattamycorp.com",
-            "ACCOUNTNUMBER": "B43656",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 391,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": 338,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 391,
+            "SUMM_TOTAL": 338,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -2008,15 +2008,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Wildflowers Phase 6",
-            "Project Status": null,
+            "Condo_Project_Name": "Wildflowers Phase 6",
+            "Project_Status": "Pending",
             "Location": "KITCHENER",
             "Address": "900 Orr Crt.",
-            "# of Units": 34,
-            "# of Terminations": null,
+            "#_of_Units": 34,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

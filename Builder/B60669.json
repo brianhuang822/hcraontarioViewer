@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60669",
+            "Account_Number": "B60669",
             "Umbrella": "North Star Homes",
-            "Umbrella ID": "3475",
-            "VB_NAME": "Bluegrove Investments Inc.",
+            "Umbrella_ID": "3475",
+            "VB_Name": "Bluegrove Investments Inc.",
             "OPERATINGNAME": "Bluegrove Investments Inc.",
             "CITY": "Concord",
-            "HCRA_INITIALLICENSEDATE": "2021-11-08",
+            "HCRA_INITIALLICENSEDATE": "2021-11-08 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2023-11-09 06:00:06.000 +0000",
-            "Expiry Date": "2023-11-09",
+            "HCRA_LICENSERENEWEDON": "2023-11-09T06:00:06.000Z",
+            "Expiry_Date": "2023-11-09 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "361 Four Valley Drive",
             "TELEPHONE": "905-761-1320",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "http://northstarhomesinc.com",
             "EMAIL": "frankd@northstarhomesinc.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -511,15 +511,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Park Lane Place",
-            "Project Status": null,
+            "Condo_Project_Name": "Park Lane Place",
+            "Project_Status": "Pending",
             "Location": "RICHMOND HILL",
             "Address": " 1080 Elgin Mills Road East ",
-            "# of Units": 80,
-            "# of Terminations": null,
+            "#_of_Units": 80,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

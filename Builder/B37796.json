@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B37796",
+            "Account_Number": "B37796",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Ferncastle (Front Street) Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Ferncastle (Front Street) Inc.",
             "OPERATINGNAME": null,
             "CITY": "CONCORD",
-            "HCRA_INITIALLICENSEDATE": "2007-06-15",
+            "HCRA_INITIALLICENSEDATE": "2007-06-15 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2018-08-09 22:43:12.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2018-08-09T22:43:12.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "2220 Hwy. 7 W. Unit 5",
             "TELEPHONE": "416-667-0447",
@@ -18,18 +18,18 @@
             "WEBSITEURL": " ",
             "EMAIL": null,
             "ACCOUNTNUMBER": "B37796",
-            "Total Outstanding Amount": 0,
+            "Total_Outstanding_Amount": 0,
             "TAB": 0,
             "BREACH": 0,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 21,
-            "SUMM_TOTAL": 21,
+            "SUMM_CONDO": 5,
+            "SUMM_TOTAL": 5,
             "SUMM_CC": 1,
             "SUMM_MINOR": 1,
-            "SUMM_MINOR_AMT": 18163.75,
+            "SUMM_MINOR_AMT": 662163.75,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 18163.75
+            "SUMM_TOTAL_CLAIMS": 662163.75
         }
     ],
     "builderPDOs": [
@@ -93,15 +93,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The L Tower",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The L Tower",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 1 Front St. E ",
-            "# of Units": 593,
-            "# of Terminations": null,
+            "Address": "1 Front St. E",
+            "#_of_Units": 593,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2015-04-30"
+            "Last_Status_Update": "2015-04-30 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

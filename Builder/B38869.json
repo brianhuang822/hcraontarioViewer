@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B38869",
+            "Account_Number": "B38869",
             "Umbrella": "Camrost-Felcorp",
-            "Umbrella ID": "1462",
-            "VB_NAME": "California Building Group Inc.",
+            "Umbrella_ID": "1462",
+            "VB_Name": "California Building Group Inc.",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2008-06-19",
+            "HCRA_INITIALLICENSEDATE": "2008-06-19 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2016-06-20 13:01:00.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2016-06-20T13:01:00.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "95 St. Clair Ave. W., Ste. 1600",
             "TELEPHONE": "416-486-1961",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.camrost.com",
             "EMAIL": "alee@camrost.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 12,
-            "SUMM_TOTAL": 12,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -492,15 +492,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "California Condos",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "California Condos",
+            "Project_Status": "Completed",
             "Location": "ETOBICOKE",
             "Address": "165 Legion Rd. North",
-            "# of Units": 372,
-            "# of Terminations": null,
+            "#_of_Units": 372,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2013-01-18"
+            "Last_Status_Update": "2013-01-18 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

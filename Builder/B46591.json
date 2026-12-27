@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46591",
+            "Account_Number": "B46591",
             "Umbrella": "Royal Premier Developments",
-            "Umbrella ID": "500001233",
-            "VB_NAME": "2425293 Ontario Inc.",
+            "Umbrella_ID": "500001233",
+            "VB_Name": "2425293 Ontario Inc.",
             "OPERATINGNAME": null,
             "CITY": "London",
-            "HCRA_INITIALLICENSEDATE": "2017-11-21",
+            "HCRA_INITIALLICENSEDATE": "2017-11-21 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2022-11-23 04:15:04.000 +0000",
-            "Expiry Date": "2022-11-22",
+            "HCRA_LICENSERENEWEDON": "2022-11-23T04:15:04.000Z",
+            "Expiry_Date": "2022-11-22 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "509 Commissioner Road West",
             "TELEPHONE": "519-694-6520",
@@ -18,7 +18,7 @@
             "WEBSITEURL": " ",
             "EMAIL": "asifmsh@gmail.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 57,
@@ -115,15 +115,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Western Prestige Village",
-            "Project Status": null,
+            "Condo_Project_Name": "Western Prestige Village",
+            "Project_Status": "Pending",
             "Location": "LONDON",
             "Address": "811 Sarnia Rd.",
-            "# of Units": 57,
-            "# of Terminations": null,
+            "#_of_Units": 57,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

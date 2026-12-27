@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B23711",
+            "Account_Number": "B23711",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Renwick & Associates Real Estate Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Renwick & Associates Real Estate Inc.",
             "OPERATINGNAME": null,
             "CITY": "CARLETON PLACE",
-            "HCRA_INITIALLICENSEDATE": "1994-05-10",
+            "HCRA_INITIALLICENSEDATE": "1994-05-10 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2021-08-02 04:15:33.000 +0000",
-            "Expiry Date": "2021-08-02",
+            "HCRA_LICENSERENEWEDON": "2021-08-02T04:15:33.000Z",
+            "Expiry_Date": "2021-08-02 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "57 Bridge St.",
             "TELEPHONE": "613/286-4441",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "wrenwick@hotmail.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 5,
+            "SUMM_FREEHOLD": 1,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 5,
+            "SUMM_TOTAL": 1,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -71,5 +71,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B40679",
+            "Account_Number": "B40679",
             "Umbrella": "Royal Vintage Homes",
-            "Umbrella ID": "12541921",
-            "VB_NAME": "Guildwood Greens Developments Inc.",
+            "Umbrella_ID": "12541921",
+            "VB_Name": "Guildwood Greens Developments Inc.",
             "OPERATINGNAME": null,
             "CITY": "WOODBRIDGE",
-            "HCRA_INITIALLICENSEDATE": "2010-07-09",
+            "HCRA_INITIALLICENSEDATE": "2010-07-09 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2016-07-10 12:00:57.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2016-07-10T12:00:57.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "253 Jevlan Dr., Unit 15",
             "TELEPHONE": "289/371-3019",
@@ -18,18 +18,18 @@
             "WEBSITEURL": " ",
             "EMAIL": "ivano@royalvintagehomes.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 15,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 15,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -146,15 +146,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Guildwood on the Greens",
-            "Project Status": null,
+            "Condo_Project_Name": "Guildwood on the Greens",
+            "Project_Status": "Pending",
             "Location": "TORONTO",
             "Address": "280 - 282 Scarborough Golf Club Rd.",
-            "# of Units": 15,
-            "# of Terminations": null,
+            "#_of_Units": 15,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

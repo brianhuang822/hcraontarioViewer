@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B42126",
+            "Account_Number": "B42126",
             "Umbrella": "Sedona Lifestyles",
-            "Umbrella ID": "12422230",
-            "VB_NAME": "Sedona Lifestyles (Rometown) Inc.",
+            "Umbrella_ID": "12422230",
+            "VB_Name": "Sedona Lifestyles (Rometown) Inc.",
             "OPERATINGNAME": null,
             "CITY": "MISSISSAUGA",
-            "HCRA_INITIALLICENSEDATE": "2012-06-08",
+            "HCRA_INITIALLICENSEDATE": "2012-06-08 00:00:00",
             "LICENCE_STATUS": "Refused",
-            "HCRA_LICENSERENEWEDON": "2018-03-28 00:40:44.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2018-03-28T00:40:44.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "7631 Priory Cres.",
             "TELEPHONE": "905/677-5567",
@@ -18,14 +18,14 @@
             "WEBSITEURL": "www.sedonalifestyles.ca",
             "EMAIL": "claudio@sedonalifestyles.ca",
             "ACCOUNTNUMBER": "B42126",
-            "Total Outstanding Amount": 315087.3,
+            "Total_Outstanding_Amount": 315087.3,
             "TAB": 0,
             "BREACH": 315087.3,
             "SUMM_FREEHOLD": 11,
             "SUMM_CONDO": 0,
             "SUMM_TOTAL": 11,
-            "SUMM_CC": 29,
-            "SUMM_MINOR": 13,
+            "SUMM_CC": 31,
+            "SUMM_MINOR": 22,
             "SUMM_MINOR_AMT": 390900.18,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
@@ -179,5 +179,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

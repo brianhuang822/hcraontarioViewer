@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48049",
+            "Account_Number": "B48049",
             "Umbrella": "Paradise Homes",
-            "Umbrella ID": "3478",
-            "VB_NAME": "Paradise Developments Nashville (Homes) Inc.",
+            "Umbrella_ID": "3478",
+            "VB_Name": "Paradise Developments Nashville (Homes) Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2020-05-29",
+            "HCRA_INITIALLICENSEDATE": "2020-05-29 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2023-05-30 05:00:09.000 +0000",
-            "Expiry Date": "2023-05-30",
+            "HCRA_LICENSERENEWEDON": "2023-05-30T05:00:09.000Z",
+            "Expiry_Date": "2023-05-30 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1 Herons Hill Way",
             "TELEPHONE": "416-756-1972",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.paradisedevelopments.com",
             "EMAIL": "info@paradisedevelopments.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -644,15 +644,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "New Kleinburg",
-            "Project Status": null,
+            "Condo_Project_Name": "New Kleinburg",
+            "Project_Status": "Pending",
             "Location": "KLEINBURG",
             "Address": "  Killington Avenue And Moody Drive ",
-            "# of Units": 72,
-            "# of Terminations": null,
+            "#_of_Units": 72,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

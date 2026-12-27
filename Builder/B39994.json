@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B39994",
+            "Account_Number": "B39994",
             "Umbrella": "Real Estate Developer",
-            "Umbrella ID": "12380588",
-            "VB_NAME": "Beeman Real Estate Developer Inc.",
+            "Umbrella_ID": "12380588",
+            "VB_Name": "Beeman Real Estate Developer Inc.",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2009-10-09",
+            "HCRA_INITIALLICENSEDATE": "2009-10-09 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2018-10-09 13:00:09.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2018-10-09T13:00:09.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1315 Lawrence Ave. E., Unit 209",
             "TELEPHONE": "416/444-1324",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "beemanbuilds.com",
             "EMAIL": "Beemanrealestate@rogers.com",
             "ACCOUNTNUMBER": "B39994",
-            "Total Outstanding Amount": 337759.79,
+            "Total_Outstanding_Amount": 337759.79,
             "TAB": 0,
             "BREACH": 337759.79,
-            "SUMM_FREEHOLD": 1,
+            "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 1,
+            "SUMM_TOTAL": 0,
             "SUMM_CC": 1,
-            "SUMM_MINOR": 2,
-            "SUMM_MINOR_AMT": 295080,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 299025,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 295080
+            "SUMM_TOTAL_CLAIMS": 299025
         }
     ],
     "builderPDOs": [
@@ -107,5 +107,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

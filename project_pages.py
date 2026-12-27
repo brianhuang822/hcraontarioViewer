@@ -65,6 +65,32 @@ def page_of(row):
     return f"project/{slug(row[0])}-{row[9]['h']}.html"
 
 
+OLD = "Old record, never closed"
+OLD_YEARS = 10                          # since the builder's licence ended
+DELIVERED = 0.8                         # of all the homes in the builder's projects. In December 2026 that was true of 54% of the
+#                                         active projects whose builder has no licence, and of none of its cancelled ones
+
+
+def planned(condos):
+    return sum(c["u"] for c in condos if "cancel" not in c["st"].lower())
+
+
+def never_closed(status, ended, today, homes=0, units=0):
+    """Is a "pending" or "in progress" project a leftover? Its builder can't have been building it for ten years, or for one year
+    if it already delivered its homes. ended: when the builder's licence ended, or was last renewed. homes: how many it
+    delivered. units: how many are planned in all its projects."""
+    years = 1 if units and homes >= DELIVERED * units else OLD_YEARS
+    return status.startswith(("Pending", "In Progress")) and "Legal" not in status and bool(ended) and ended < f"{int(today[:4]) - years}{today[4:]}"
+
+
+def last_homes(b, d, today):
+    """The last year a builder delivered homes, if that was two years ago or more and it had delivered about as many as it
+    planned. Its projects may be finished then. With far more homes than planned units, most were outside its condo projects,
+    so they say nothing about them. 0 otherwise."""
+    units, last = planned(d.get("condos", ())), max((y[0] for y in d.get("yr", ()) if y[1] + y[2]), default=0)
+    return last if units and DELIVERED * units <= b.get("h", 0) <= 1.5 * units and last <= int(today[:4]) - 2 else 0
+
+
 def is_active(status, name):
     return status.startswith(("Pending", "In Progress")) and name not in ("", "*")
 
@@ -139,9 +165,21 @@ def stage_of(addr, city, stages):
     return max(found, key=lambda v: (to.STAGES.index(v[0]), v[1])) if found else None
 
 
+def located(x, addr, city, places, on_map=True):
+    """Add "at", if it goes on the map, and "in" to a row's facts."""
+    key = pp.place_key(addr, city)
+    at = places.get(key, [])
+    if len(at) > 1 and on_map:
+        x["at"] = at[1:4]
+    town = at[4] if len(at) > 4 else pp.BY_HAND.get(key)
+    if town:
+        x["in"] = town
+
+
 def add_facts(projects, keys, reports, stages, places, communities, today, builders=None, types=None, links=None):
     """Give every project row its last item, a dict: "h" page hash (if it has a page), "o" Toronto building orders, "s" permit stage,
-    "r" [[status, date, link, 1 if it's this project, its name there], ...], "at" [latitude, longitude, kind], "u" its page
+    "r" [[status, date, link, 1 if it's this project, its name there], ...], "at" [latitude, longitude, kind], "in" its
+    municipality if the city is in two (project_places.SPLIT), "u" its page
     on the builder's site and "t" [types of home, how that's known] (project_types.of). Then add rows for reported projects
     HCRA doesn't list, and for communities named on builders' sites. projects: rows of 9 with the orders (or None) as the tenth. communities: [(name, link, builder id, ids of the
     builder's group)]. links: {(project, builder id): its page on the builder's site}."""
@@ -161,9 +199,7 @@ def add_facts(projects, keys, reports, stages, places, communities, today, build
             x["s"] = stage
         if i in matched:
             x["r"] = [[r["st"], r["d"], r["url"], int(same), r["n"]] for r, same in matched[i]]
-        at = places.get(pp.place_key(p[3], p[2]))
-        if at and len(at) > 1 and (is_active(p[1], p[0]) or "r" in x):
-            x["at"] = at[1:]
+        located(x, p[3], p[2], places, is_active(p[1], p[0]) or "r" in x)
         if worth_a_page(p, today):
             x["h"] = page_hash(keys[i])
     for r in reports:
@@ -171,11 +207,10 @@ def add_facts(projects, keys, reports, stages, places, communities, today, build
             continue
         x = {"h": page_hash(r["url"]), "r": [[r["st"], r["d"], r["url"], 1, r["n"]]],
              "by": re.sub(r"\s*\(([^)]*)\)", lambda m: m[0] if BUSINESS.search(m[1]) else "", r["by"])}      # no names of people
-        stage, at = stage_of(r["addr"], r["city"], stages), places.get(pp.place_key(r["addr"], r["city"]))
+        stage = stage_of(r["addr"], r["city"], stages)
         if stage:
             x["s"] = stage
-        if at and len(at) > 1:
-            x["at"] = at[1:]
+        located(x, r["addr"], r["city"], places)
         projects.append([re.sub(r"\s*\([^)]*\)$", "", r["n"]), NOT_LISTED, r["city"], r["addr"], r["u"], "", "", 0, "", x])
     linked, pages = set((links or {}).values()), (types or {}).get("pages", {})
     for name, link, bid, ids in communities:
@@ -205,7 +240,8 @@ def community(name, link, bid, page, places):
     town, spot = (page + [""] * 4)[2:4]
     at, x = places.get(pp.place_key(spot, town), []) if spot else [], {"u": link}
     if len(at) > 1:
-        x.update(at=at[1:], h=page_hash(link))
+        x["h"] = page_hash(link)
+        located(x, spot, town, places)
     pin = pp.PIN.fullmatch(spot)
     if pin and len(at) == 1:                    # the pin and the town don't agree, so either could be wrong
         town = ""
@@ -268,8 +304,12 @@ def orders_text(orders):
 def score_text(b, sb):
     if "r" in b:
         lo, hi = sb["rng"]
-        return ("warn" if b["r"] < 2 else "ok" if b["r"] >= 3 else "info",
-                f"{b['r']:.1f} out of 5, where 3 is the middle builder (likely range {lo:.1f} to {hi:.1f}). "
+        if b.get("wd"):      # too uncertain to be a warning by itself
+            level, said = "info", f"{'Leans low, but uncertain' if b['r'] < 2 else 'Too uncertain to call'}: about {b['r']:.1f} out of 5, with a likely range from {lo:.1f} to {hi:.1f}, so it could be among the worst or the best. "
+        else:
+            level = "warn" if b["r"] < 2 else "ok" if b["r"] >= 3 else "info"
+            said = f"{b['r']:.1f} out of 5, where 3 is the middle builder (likely range {lo:.1f} to {hi:.1f}). "
+        return (level, said +
                 f"Based on {sb['h']:,} homes: {_n(sb['cc'], 'conciliation')} against it, {_n(sb['mi'] + sb['ma'], 'paid claim')}.")
     return "info", "Too little warranty history to score." if b.get("few") else "Not scored."
 
@@ -351,7 +391,7 @@ def up(pct):
 
 def about_town(row, towns):
     """([(heading, html)], the town's code) for the "About the town" section, or ([], ""). towns: town_facts.json, plus "by": tf.codes()."""
-    code = tf.code_of(row[2], towns["by"]) if towns else ""
+    code = tf.code_of((row[9] or {}).get("in") or row[2], towns["by"]) if towns else ""
     if not code:
         return [], ""
     t, middle, ontario, out = towns["towns"][code], towns["middle"], towns["ontario"], []
@@ -414,7 +454,10 @@ def checks(row, b, d, today):
         out.append(("info", "Status at HCRA", "Not in HCRA's list of condo projects. That can mean it was never offered as a condo, or is listed under another name."))
     elif active:
         text = f"Listed as {st.replace('In Progress', 'in progress').replace('Pending', 'pending')}." + (f" No change since at least {when(since)}." if since else "")
-        old, waiting = old_status(since, today), st.startswith("Pending")
+        old, waiting, last = old_status(since, today), st.startswith("Pending"), last_homes(b, d, today) if b else 0
+        if last:
+            old = False
+            text += f" Its builder has delivered {_n(b['h'], 'home')}, about as many as it planned in all its condo projects, and none after {last}. This one may be finished already, so ask what's left."
         if old:
             text += " That's a long wait, so ask what's holding it up." if waiting else \
                 " Large buildings can take that long, but HCRA's list can also be out of date, so ask when it will be finished."
@@ -437,8 +480,12 @@ def checks(row, b, d, today):
     return out
 
 
+STOP = ("bad", "Stop and check first", "At least one serious problem is on record. Don't pay a deposit until a lawyer has looked at it.")
+CHECK = ("warn", "Check before you pay", "Something here needs an answer from the builder or your lawyer.")
+
+
 def verdict(row, found):
-    """(level, headline, sentence)."""
+    """(level, headline, sentence) for a project."""
     st, x = row[1], row[9]
     levels = [level for level, _, _ in found]
     if st.startswith("Cancelled") or any(same and pr.STATUSES[k][1] for k, _, _, same, _ in x.get("r", ())):
@@ -448,9 +495,9 @@ def verdict(row, found):
             return "warn", "Finished, with trouble reported", "Ask your lawyer what the insolvency means for the building and any unsold units."
         return "info", "Finished", "HCRA lists this project as completed. Its builder's record is below."
     if "bad" in levels:
-        return "bad", "Stop and check first", "At least one serious problem is on record. Don't pay a deposit until a lawyer has looked at it."
+        return STOP
     if "warn" in levels:
-        return "warn", "Check before you pay", "Something here needs an answer from the builder or your lawyer."
+        return CHECK
     if not st and x.get("u"):
         return "info", "No warning about the builder", "Nothing on record about its builder is a red flag. There are no public records about this community itself."
     if not is_active(st, row[0]):
@@ -486,7 +533,7 @@ HEAD = """<!DOCTYPE html>
 </head>
 <body class="plain">
 <header class="top"><div class="wrap top-inner"><div><p class="brand"><a href="../" class="home">Ontario Builder Lookup</a> <span class="tag">Unofficial</span></p></div>
-<nav class="tabs" aria-label="Site"><a href="../">Builders</a><a href="../#/condos">Projects</a><a href="../#/map">Map</a><a href="../towns/">Towns</a><a href="../#/deposits">Deposits</a><a href="../#/about">How it works</a></nav></div></header>
+<nav class="tabs" aria-label="Site"><a href="../">Search</a><a href="../#/condos">Projects</a><a href="../towns/">Towns</a><a href="../#/deposits">Deposits</a><details class="more-tabs"><summary>More</summary><div><a href="../#/watch">Watchlist</a><a href="../#/compare">Compare</a><a href="../#/recent">HCRA actions</a><a href="../#/insights">Insights</a><a href="../#/about">How it works</a></div></details></nav></div></header>
 <main class="wrap page">
 """
 FOOT = """<p class="fetch-note">From HCRA's public <a href="https://obd.hcraontario.ca/" rel="noopener">Ontario Builder Directory</a>, refreshed weekly<span id="asof"></span>. Not affiliated with or endorsed by HCRA or Tarion. The score is this site's own calculation. Always check the official profile before you sign anything.{more}</p>
@@ -538,7 +585,7 @@ def project_html(row, b, d, others, today, builder_page="", near=None, towns=Non
     around, sources = nearby(row, near or {})
     facts, code = about_town(row, towns)
     town = f"""<h2>About {e(towns["towns"][code]["n"])}</h2>
-<ul class="checks">{"".join(item("info", h, t) for h, t in facts)}</ul>
+{f'<p class="muted">{e(row[2])} is in two cities, {" and ".join(pp.SPLIT[row[2].strip().lower()])}. This address is in {e(x["in"])}.</p>{chr(10)}' if "in" in x else ""}<ul class="checks">{"".join(item("info", h, t) for h, t in facts)}</ul>
 <p class="muted"><a href="../towns/#t{code}">Compare it with other towns</a>.</p>
 """ if facts else ""
     q = urllib.parse.quote_plus(" ".join(v for v in (name, addr if addr != "*" else "", city, "" if own_site else "condo", who) if v))
@@ -570,7 +617,7 @@ def builder_html(b, d, rows):
     name, op, group = b["n"], b.get("op", ""), b["k"] == "u"
     shown = f"{op} ({name})" if op and op.lower() not in name.lower() else name
     sb, own = d.get("sb") or {}, d.get("own") or {}
-    score = f"Scores {b['r']:.1f} out of 5" if "r" in b else "Too little history to score"
+    score = "Too little history to score" if "r" not in b else f"Uncertain score, about {b['r']:.1f} out of 5" if b.get("wd") else f"Scores {b['r']:.1f} out of 5"
     title = f"{op or name}: warranty record, licence and score"
     about = f"{shown}{', ' + b['c'] if b.get('c') else ''}. {score}. {'Related companies' if group else 'Licence'}, warranty claims, warnings and active condo projects, from public HCRA data."
     out = []
@@ -586,13 +633,17 @@ def builder_html(b, d, rows):
     if b.get("y") and not group:
         out.append(("info", f"First licensed in {b['y']}.", "Years in business"))
     items = "".join(item(lv, h, e(t)) for lv, t, h in out)
+    levels = {lv for lv, _, _ in out}
+    level, headline, sentence = STOP if "bad" in levels else CHECK if "warn" in levels else (
+        "ok", "No warning found", "Nothing here is a red flag. That isn't proof of good work, so read reviews and talk to recent buyers.")
     now = [p for p in rows if is_active(p[1], p[0]) and "h" in p[9]]
     then = sorted((p for p in rows if "h" in p[9] and p[1].startswith("Completed")), key=lambda p: p[6], reverse=True)
     part = lambda head_, ps: f'<h2>{head_}</h2>\n<ul class="also">{"".join(f"<li>{link("../" + page_of(p), e(p[0]))} <span class={chr(34)}muted{chr(34)}>{e(", ".join(v for v in (p[2], f"{p[4]:,} units" if p[4] else "", when(p[6])) if v))}</span></li>" for p in ps)}</ul>\n' if ps else ""
-    homes = f"{own['h']:,} homes delivered since {b['_since']}" if own.get("h") else ""
+    homes = f"{own['h']:,} home{'' if own['h'] == 1 else 's'} delivered since {b['_since']}" if own.get("h") else ""
     return head(title, about, f"builder/{b['id']}.html") + f"""<p class="crumb"><a href="../">{"Groups of related companies" if group else "Licensed builders"}</a></p>
 <h1>{e(op or name)}</h1>
 <p class="muted">{e(" · ".join(v for v in (name if op else "", b["id"], b.get("c", ""), homes) if v))}</p>
+<div class="verdict {level}"><b>{e(headline)}</b><p>{e(sentence)}</p></div>
 <ul class="checks">{items}</ul>
 <div class="d-actions">{link(f"../#/b/{urllib.parse.quote(b['id'])}", "See the full record", "btn primary")}{link(OBD + urllib.parse.quote(b["id"]), "Official HCRA profile ↗", "btn")}</div>
 {part("Condo projects pending or in progress", now[:40])}{part("Finished condo projects", then[:20])}""" + FOOT.format(more="")
@@ -677,9 +728,10 @@ def write_pages(projects, index, detail_of, docs, since, today=None, near=None, 
     if towns:
         listed = {}
         for p in projects:
-            code = tf.code_of(p[2], towns["by"])
+            city = p[9].get("in", p[2])
+            code = tf.code_of(city, towns["by"])
             if code:
-                listed.setdefault(code, []).extend([p[2]] if is_active(p[1], p[0]) or not p[1] and "u" in p[9] else [])
+                listed.setdefault(code, []).extend([city] if is_active(p[1], p[0]) or not p[1] and "u" in p[9] else [])
         pages["towns/index.html"] = towns_html(towns, listed)
     pages["project/index.html"] = index_html(
         "project", "Ontario condo projects and new communities by city", "Condo projects in Ontario by city (active, cancelled and recently finished ones) and new communities on builders' websites, each with its builder's record and warnings.",
@@ -688,7 +740,7 @@ def write_pages(projects, index, detail_of, docs, since, today=None, near=None, 
     pages["builder/index.html"] = index_html(
         "builder", "Ontario home builders by city", "Licensed home builders in Ontario by city, each with its licence, warranty record and score.",
         'Licensed builders and groups with a score, a warning or an active condo project. <a href="../">Search all of them</a>.',
-        [(b.get("c"), page_for[b["id"]][8:], b.get("op") or b["n"], f"{b['r']:.1f}/5" if "r" in b else "") for b in with_page])
+        [(b.get("c"), page_for[b["id"]][8:], b.get("op") or b["n"], f"{'~' if b.get('wd') else ''}{b['r']:.1f}/5" if "r" in b else "") for b in with_page])
     changed = 0
     for folder in ("project", "builder"):
         os.makedirs(os.path.join(docs, folder), exist_ok=True)

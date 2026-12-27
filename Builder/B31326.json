@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B31326",
+            "Account_Number": "B31326",
             "Umbrella": "Ballantry Homes",
-            "Umbrella ID": "1455",
-            "VB_NAME": "Willowbay Investments Inc.",
+            "Umbrella_ID": "1455",
+            "VB_Name": "Willowbay Investments Inc.",
             "OPERATINGNAME": "Ballantry Homes",
             "CITY": "Markham",
-            "HCRA_INITIALLICENSEDATE": "2001-02-10",
+            "HCRA_INITIALLICENSEDATE": "2001-02-10 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2022-06-02 04:15:06.000 +0000",
-            "Expiry Date": "2022-06-02",
+            "HCRA_LICENSERENEWEDON": "2022-06-02T04:15:06.000Z",
+            "Expiry_Date": "2022-06-02 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "20 Cachet Woods Court",
             "TELEPHONE": "905-887-7100",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.ballantryhomes.com",
             "EMAIL": "info@ballantryhomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -628,15 +628,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Upper Glen Abbey West",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Upper Glen Abbey West",
+            "Project_Status": "Completed",
             "Location": "OAKVILLE",
             "Address": "2390 Khalsa Gt.",
-            "# of Units": 122,
-            "# of Terminations": null,
+            "#_of_Units": 122,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-06-18"
+            "Last_Status_Update": "2019-06-18 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

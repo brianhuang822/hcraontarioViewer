@@ -110,6 +110,7 @@ TORONTO_ORDERS = "toronto_orders.json"  # building orders and permits at new bui
 REPORTS = "project_reports.json"        # reported trouble at pre-construction projects (project_reports.py)
 PLACES = "project_places.json"          # where active projects are (project_places.py)
 NEARBY = "project_nearby.json"          # tracks and other developments near active projects (project_nearby.py)
+LINKS = "link_check.json"              # links that don't work (link_check.py)
 TOWNS = "town_facts.json"               # property tax, growth and other facts about towns (town_facts.py)
 STATIONS = "transit_stations.json"      # stations, open or not yet, kept by hand (tools/transit_stations.py)
 HOME_TYPES = "project_types.json"       # what the homes are: apartments, townhouses, ... (project_types.py)
@@ -225,7 +226,13 @@ def clean_url(v):
         return ""
     if not re.match(r"^https?://", s, re.I):
         s = "https://" + s
-    return s if re.match(r"^https?://[^\s<>\"']+$", s, re.I) else ""
+    return s if re.match(r"^https?://[^\s<>\"'@/]+(/[^\s<>\"']*)?$", s, re.I) else ""        # no e-mail addresses
+
+
+def mend(url, checked):
+    """(address to link to, "") for a link, or ("", "down" or "sold") if it doesn't work. checked: link_check.json."""
+    _, state, _, better = checked.get(url) or ("", "", 0, "")
+    return ("", state) if state else (better or url, "")
 
 
 def shard_of(key):
@@ -283,6 +290,20 @@ def summary_stats(s):
         "tab": round(tab, 2),
         "breach": round(breach, 2),
     }
+
+
+def mend_debt(group, companies):
+    """HCRA's total for what a group of companies owes Tarion can be far too high: $7.5 billion for one that had $80 million in
+    claims (December 2026). Two in three totals are exactly the sum of the companies' own debts, so where one is higher it's
+    replaced by that sum. The exception is a group with claims that its listed companies don't have, as long as the total is in
+    line with them. HCRA's figure is kept in "hcra"."""
+    total = lambda k: round(sum(c[k] for c in companies), 2)
+    if not group or not 0 < total("owed") < group["owed"] - 1:
+        return
+    if group["tca"] > total("tca") + 1 and group["owed"] <= 1.5 * group["tca"]:
+        return
+    group["hcra"] = group["owed"]
+    group.update({k: total(k) for k in ("owed", "tab", "breach")})
 
 
 def is_convicted(disposition):
@@ -677,6 +698,12 @@ def confidence(wr):
     return min(level, 0 if wr["size"] < rm.MIN_HISTORY else 1 if wr["size"] < CONFIDENCE_HOMES else 2)
 
 
+def unsure(rng):
+    """The likely range runs from "worse than most" (under 2) to "better than most" (4 or more), so the score
+    can't say on which side of the middle this builder belongs."""
+    return rng[0] < 2 and rng[1] >= 4
+
+
 def rate_entity(own, group, wr):
     """Returns (rating or None, basis 'o'/'g'/None, breakdown dict or None, stats shown or None).
 
@@ -841,7 +868,7 @@ def is_active(condo):
     return project_pages.is_active(condo["st"], condo["n"])
 
 
-def add_sale_links(index, detail_of, pages):
+def add_sale_links(index, detail_of, pages, checked=None):
     """Where to see what a licensed builder or group is selling. Adds to its detail "gw" (its group's most used
     website, when HCRA has none for it), "pg" ([link, name] of the page there that lists its homes) and "pl" ([name, link]
     of the communities in its menu). Adds to its index entry "pg": 1 when there is a page for homes to buy or named
@@ -859,6 +886,7 @@ def add_sale_links(index, detail_of, pages):
         if web and not d.get("web"):
             d["gw"] = web
         _, link, name, _, named = (pages.get(bp.site_key(web)) or ("", "", "", 0, []))[:5]
+        link, named = link and mend(link, checked or {})[0], [c for c in named if mend(c[1], checked or {})[0]]
         if link:
             d["pg"] = [link, name]
         named = [c for c in named if not bp.GENERIC.search(c[0])]
@@ -871,13 +899,13 @@ def add_sale_links(index, detail_of, pages):
             b["ap"] = active
 
 
-def project_links(projects, detail_of, pages):
+def project_links(projects, detail_of, pages, checked=None):
     """{(project, builder id): link} of the active condo projects found by name on their builder's site."""
     out = {}
     for p in projects:
         d = detail_of(p[5])
         found = (pages.get(bp.site_key(d.get("web") or d.get("gw"))) or [])[5:]
-        if project_pages.is_active(p[1], p[0]) and found and p[0] in found[0]:
+        if project_pages.is_active(p[1], p[0]) and found and p[0] in found[0] and mend(found[0][p[0]], checked or {})[0]:
             out[p[0], p[5]] = found[0][p[0]]
     return out
 
@@ -976,6 +1004,15 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
             uid = ""
         e["uid"] = uid or (member_of.get(e["id"], "") if e["k"] != "u" else "")
 
+    companies = {}
+    for e in entities:
+        if e["uid"] and e["own"]:
+            companies.setdefault(e["uid"], []).append(e["own"])
+    for uid, own in umbrella_stats.items():
+        mend_debt(own, companies.get(uid, []))
+    mended = [own["owed"] for own in umbrella_stats.values() if own and own.get("hcra")]
+    log(f"Groups: HCRA's total owed to Tarion doesn't fit their companies' records for {len(mended)}, so the companies are added up")
+
     # The warranty model (rating_model.py), today and as of a past year for the "biggest moves" list.
     by_group = {e["id"]: model_years(e["own"], e["yr"], list_year, older.get(e["id"])) for e in entities if e["k"] == "u"}
     by_group = {g: y for g, y in by_group.items() if y}
@@ -1034,6 +1071,21 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
             if c["n"]:
                 condo_status.setdefault(condo_key(c["n"], c["addr"]), c["st"])
     condo_changes = update_condo_history(condo_hist, condo_status, list_date)
+    left_over, current = set(), set()
+    for e in sorted(entities, key=lambda e: e["k"] == "u"):       # builders first: a group's list repeats its companies' projects
+        ended = max(iso_date(e["summ"].get("EXPIRY_DATE")), iso_date(e["summ"].get("HCRA_LICENSERENEWEDON")))
+        licensed, units = e["st"].startswith("Licensed"), project_pages.planned(e["condos"])
+        for c in e["condos"]:
+            key = (c["n"], c["addr"], c["loc"])
+            if e["k"] == "u":
+                old = key in left_over and key not in current
+            else:
+                old = not licensed and project_pages.never_closed(c["st"], ended, today.isoformat(), (e["own"] or {}).get("h", 0), units)
+                (left_over if old else current).add(key)
+            if old:
+                c["st"] = project_pages.OLD
+    log(f"Projects: {len(left_over):,} pending or in progress at HCRA are shown as old records, because their builder's licence ended"
+        f" over {project_pages.OLD_YEARS} years ago, or over a year ago after it delivered its homes")
     for e in entities:
         for c in e["condos"]:
             h = condo_hist.get(condo_key(c["n"], c["addr"])) if c["n"] else None
@@ -1050,6 +1102,7 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
     if gone:
         log(f"Awards: {len(gone)} ids in {AWARDS} are no longer in HCRA's list: {', '.join(gone[:10])}")
 
+    checked_links = load_json(os.path.join(root, LINKS), {}) or {}
     # Pass 2: rate, build outputs.
     index, shards = [], [dict() for _ in range(SHARDS)]
     for e in entities:
@@ -1092,6 +1145,8 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
         if rating is not None:
             entry["r"] = rating
             entry["cf"] = confidence(wr)
+            if unsure(breakdown["rng"]):
+                entry["wd"] = 1      # the site greys the score out
             if basis == "g":
                 entry["g"] = 1
         elif wr in ("few", "new"):
@@ -1134,7 +1189,11 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
                 detail[k_dst] = v
         web = clean_url(s.get("WEBSITEURL"))
         if web:
-            detail["web"] = web
+            works, why = mend(web, checked_links)
+            if works:
+                detail["web"] = works
+            else:
+                detail["wx"] = [why, web]
         lic = {"first": first, "exp": iso_date(s.get("EXPIRY_DATE")),
                "renew": text(s.get("RENL_IN_PROCESS_FLAG")) == "Y"}
         if any(lic.values()):
@@ -1186,7 +1245,7 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
 
     # How each rating compares with similar builders (licensed builders, or other groups for a group).
     by_id = {b["id"]: b for b in index}
-    add_sale_links(index, lambda eid: shards[shard_of(eid)][eid], pages)
+    add_sale_links(index, lambda eid: shards[shard_of(eid)][eid], pages, checked_links)
     for kind in ("b", "u"):
         rows = []
         for b in index:
@@ -1200,6 +1259,10 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
             by_id[eid]["v"] = rank["s"]       # score against similar builders
 
     # Ratings and warranty figures over time (written to disk only if the build passes its checks).
+    for uid, own in umbrella_stats.items():
+        for row in rating_hist.get(uid, ()) if own and own.get("hcra") else ():
+            if row[6] == int(round(own["hcra"])):          # saved before mend_debt() was added
+                row[6] = int(round(own["owed"]))
     rating_changes = update_rating_history(rating_hist, snaps, list_date)
     for eid, hist in rating_hist.items():
         if len(hist) > 1 and eid in snaps:
@@ -1270,7 +1333,7 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
     project_pages.add_facts(projects, keys, reports.get("projects") or [], city_orders.get("stages") or {},
                             load_json(os.path.join(root, PLACES), {}) or {}, communities(index, detail_of), today.isoformat(),
                             {b["id"]: " ".join(b.get(k) or "" for k in ("n", "op", "un")) for b in index},
-                            load_json(os.path.join(root, HOME_TYPES), {}) or {}, project_links(projects, detail_of, pages))
+                            load_json(os.path.join(root, HOME_TYPES), {}) or {}, project_links(projects, detail_of, pages, checked_links))
     project_pages.judge(projects, {b["id"]: b for b in index}, detail_of, today.isoformat())
     page_hash = {condo_key(p[0], p[3]): p[9]["h"] for p in projects if "h" in p[9] and p[1]}
     for e in entities:
@@ -1294,6 +1357,7 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
         "licensed": len(licensed),
         "ratedLicensed": len(rated_licensed),
         "fewLicensed": sum(1 for b in licensed if b.get("few")),
+        "unsure": sum(1 for b in licensed if b.get("wd")),     # scores shown in grey
         "established": len(model.ref),
         "medianLicensed": round(statistics.median(rated_licensed), 2) if rated_licensed else None,
         "statusCounts": dict(sorted(status_counts.items(), key=lambda kv: -kv[1])),
@@ -1407,7 +1471,7 @@ def build_insights(index, licensed, movers=None):
     return {"ratingBins": bins, "rated": len(rated), "few": few, "unrated": len(licensed) - len(rated) - few, "flagged": flagged,
             "serious": sum(1 for b in licensed if b.get("w") == WARN_SERIOUS),
             "flags": flags, "cities": cities[:40], "firstLicensed": sorted(years.items()),
-            "confidence": conf, "groupBasis": sum(1 for b in rated if b.get("g")),
+            "confidence": conf, "unsure": sum(1 for b in rated if b.get("wd")), "groupBasis": sum(1 for b in rated if b.get("g")),
             "movers": movers}
 
 

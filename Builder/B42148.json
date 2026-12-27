@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B42148",
+            "Account_Number": "B42148",
             "Umbrella": "VanMar Homes",
-            "Umbrella ID": "12482815",
-            "VB_NAME": "VanMar Developments Ontario Inc.",
+            "Umbrella_ID": "12482815",
+            "VB_Name": "VanMar Developments Ontario Inc.",
             "OPERATINGNAME": null,
             "CITY": "Cambridge",
-            "HCRA_INITIALLICENSEDATE": "2012-08-07",
+            "HCRA_INITIALLICENSEDATE": "2012-08-07 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2023-08-08 05:00:05.000 +0000",
-            "Expiry Date": "2023-08-08",
+            "HCRA_LICENSERENEWEDON": "2025-09-05T21:06:27.000Z",
+            "Expiry_Date": "2023-08-08 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "145 Goddard Crescent",
             "TELEPHONE": "519-740-6800",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.vanmarconstructors.com",
             "EMAIL": "art.vanmaren@vanmaron.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 5,
-            "SUMM_CONDO": 72,
-            "SUMM_TOTAL": 77,
+            "SUMM_FREEHOLD": 3,
+            "SUMM_CONDO": 2,
+            "SUMM_TOTAL": 5,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -449,15 +449,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "V2 Condos",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "V2 Condos",
+            "Project_Status": "Completed",
             "Location": "GUELPH",
             "Address": "106 Bard Blvd.",
-            "# of Units": 72,
-            "# of Terminations": null,
+            "#_of_Units": 72,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-03-18"
+            "Last_Status_Update": "2016-03-18 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

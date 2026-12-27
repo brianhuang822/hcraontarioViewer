@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B26169",
+            "Account_Number": "B26169",
             "Umbrella": "Rembrandt Homes",
-            "Umbrella ID": "8875",
-            "VB_NAME": "PW Rembrandt Inc.",
+            "Umbrella_ID": "8875",
+            "VB_Name": "PW Rembrandt Inc.",
             "OPERATINGNAME": null,
             "CITY": "LONDON",
-            "HCRA_INITIALLICENSEDATE": "1997-06-20",
+            "HCRA_INITIALLICENSEDATE": "1997-06-20 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2010-06-21 15:00:20.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2010-06-21T15:00:20.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1560 North Routledge Pk.",
             "TELEPHONE": "(519)657-1200",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.rembrandthomes.ca",
             "EMAIL": "rembrandt@rembrandthomes.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -249,65 +249,66 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Rembrandt Pittock Ridge II",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Rembrandt Pittock Ridge II",
+            "Project_Status": "Completed",
             "Location": "WOODSTOCK",
             "Address": " 500 Lakeview Dr ",
-            "# of Units": 32,
-            "# of Terminations": null,
+            "#_of_Units": 32,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2006-07-20"
+            "Last_Status_Update": "2006-07-20 00:00:00"
         },
         {
-            "Condo Project Name": "REMBRANDT CASTLE KILBRIDE VIEW",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "REMBRANDT CASTLE KILBRIDE VIEW",
+            "Project_Status": "Completed",
             "Location": "BADEN",
             "Address": " 26 Livingston Blvd. ",
-            "# of Units": 32,
-            "# of Terminations": null,
+            "#_of_Units": 32,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2006-04-24"
+            "Last_Status_Update": "2006-04-24 00:00:00"
         },
         {
-            "Condo Project Name": "REMBRANDT FANSHAWE LANE",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "REMBRANDT FANSHAWE LANE",
+            "Project_Status": "Completed",
             "Location": "LONDON",
             "Address": " 1535 Trossacks Ave ",
-            "# of Units": 70,
-            "# of Terminations": null,
+            "#_of_Units": 70,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2005-12-08"
+            "Last_Status_Update": "2005-12-08 00:00:00"
         },
         {
-            "Condo Project Name": "REMBRANDT PITTOCK RIDGE",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "REMBRANDT PITTOCK RIDGE",
+            "Project_Status": "Completed",
             "Location": "WOODSTOCK",
             "Address": " 450 Lakeview Dr. ",
-            "# of Units": 32,
-            "# of Terminations": null,
+            "#_of_Units": 32,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2004-06-09"
+            "Last_Status_Update": "2004-06-09 00:00:00"
         },
         {
-            "Condo Project Name": "REMBRANDT ESTATES",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "REMBRANDT ESTATES",
+            "Project_Status": "Completed",
             "Location": "CAMBRIDGE",
             "Address": "235 Saginaw Pkwy.",
-            "# of Units": 39,
-            "# of Terminations": null,
+            "#_of_Units": 39,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1998-07-02"
+            "Last_Status_Update": "1998-07-02 00:00:00"
         },
         {
-            "Condo Project Name": "REMBRANDT ESTATES",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "REMBRANDT ESTATES",
+            "Project_Status": "Completed",
             "Location": "CAMBRIDGE",
             "Address": "235 Saginaw Pkway.",
-            "# of Units": 42,
-            "# of Terminations": null,
+            "#_of_Units": 42,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1997-11-06"
+            "Last_Status_Update": "1997-11-06 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

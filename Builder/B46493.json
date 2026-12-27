@@ -1,30 +1,30 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46493",
+            "Account_Number": "B46493",
             "Umbrella": "Cachet Estate Homes",
-            "Umbrella ID": "9947",
-            "VB_NAME": "Cachet Estate Homes (Grand Valley) Inc.",
+            "Umbrella_ID": "9947",
+            "VB_Name": "Cachet Estate Homes (Grand Valley) Inc.",
             "OPERATINGNAME": null,
             "CITY": "CONCORD",
-            "HCRA_INITIALLICENSEDATE": "2018-07-09",
+            "HCRA_INITIALLICENSEDATE": "2018-07-09 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2021-07-10 04:15:53.000 +0000",
-            "Expiry Date": "2021-07-10",
+            "HCRA_LICENSERENEWEDON": "2021-07-10T04:15:53.000Z",
+            "Expiry_Date": "2021-07-10 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "361 Connie Cres., Ste. 200",
             "TELEPHONE": "905/764-1983",
             "FAX": "905/764-3872",
             "WEBSITEURL": "www.cachethomes.com",
             "EMAIL": "marilyn@cachethomes.com",
-            "ACCOUNTNUMBER": "B46493",
-            "Total Outstanding Amount": 2222.05,
-            "TAB": 2222.05,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 83,
             "SUMM_CONDO": 0,
             "SUMM_TOTAL": 83,
-            "SUMM_CC": 1,
+            "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -451,15 +451,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Cachet Grand Valley",
-            "Project Status": null,
+            "Condo_Project_Name": "Cachet Grand Valley",
+            "Project_Status": "Pending",
             "Location": "GRAND VALLEY",
             "Address": "Leeson St., Landsborough St.",
-            "# of Units": 24,
-            "# of Terminations": null,
+            "#_of_Units": 24,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

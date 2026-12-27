@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B34913",
+            "Account_Number": "B34913",
             "Umbrella": "Z Group",
-            "Umbrella ID": "3328",
-            "VB_NAME": "Marsh Trail Inc.",
+            "Umbrella_ID": "3328",
+            "VB_Name": "Marsh Trail Inc.",
             "OPERATINGNAME": null,
             "CITY": "LONDON",
-            "HCRA_INITIALLICENSEDATE": "2004-10-18",
+            "HCRA_INITIALLICENSEDATE": "2004-10-18 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2011-04-02 15:00:44.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2011-04-02T15:00:44.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1135  Adelaide St. N., 3rd. Flr.",
             "TELEPHONE": "519-673-1730",
             "FAX": "519-438-7564",
             "WEBSITEURL": "www.zgroup.ca",
             "EMAIL": "zgroup@zgroup.ca",
-            "ACCOUNTNUMBER": "B34913",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -605,25 +605,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Marsh Trail",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Marsh Trail",
+            "Project_Status": "Completed",
             "Location": "LONDON",
             "Address": " 600 Hyde Park Rd ",
-            "# of Units": 15,
-            "# of Terminations": null,
+            "#_of_Units": 15,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2008-01-08"
+            "Last_Status_Update": "2008-01-08 00:00:00"
         },
         {
-            "Condo Project Name": "Marsh Trail",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Marsh Trail",
+            "Project_Status": "Completed",
             "Location": "LONDON",
             "Address": " 600 Hyde Park Rd ",
-            "# of Units": 26,
-            "# of Terminations": null,
+            "#_of_Units": 26,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2007-08-21"
+            "Last_Status_Update": "2007-08-21 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

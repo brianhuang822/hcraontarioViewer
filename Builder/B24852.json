@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B24852",
+            "Account_Number": "B24852",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "The Gates Of Pickering Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "The Gates Of Pickering Inc.",
             "OPERATINGNAME": "The Gates Of Pickering",
             "CITY": "WHITBY",
-            "HCRA_INITIALLICENSEDATE": "1995-06-08",
+            "HCRA_INITIALLICENSEDATE": "1995-06-08 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "1999-06-10 09:59:58.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "1999-06-10T09:59:58.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "209 Dundas St.E., Unit 5,lower Level",
             "TELEPHONE": "(905)666-3665",
@@ -18,18 +18,18 @@
             "WEBSITEURL": null,
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -114,25 +114,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "THE GATES OF PICKERING",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "THE GATES OF PICKERING",
+            "Project_Status": "Completed",
             "Location": "PICKERING",
             "Address": "1345 Altona Rd.",
-            "# of Units": 20,
-            "# of Terminations": null,
+            "#_of_Units": 20,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1998-01-27"
+            "Last_Status_Update": "1998-01-27 00:00:00"
         },
         {
-            "Condo Project Name": "THE GATES OF PICKERING",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "THE GATES OF PICKERING",
+            "Project_Status": "Completed",
             "Location": "PICKERING",
             "Address": "1345 Altona Rd.",
-            "# of Units": 29,
-            "# of Terminations": null,
+            "#_of_Units": 29,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1997-01-22"
+            "Last_Status_Update": "1997-01-22 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

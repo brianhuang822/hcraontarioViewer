@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B42860",
+            "Account_Number": "B42860",
             "Umbrella": "Minto",
-            "Umbrella ID": "10382",
-            "VB_NAME": "Lansdowne Residential Limited Partnership",
+            "Umbrella_ID": "10382",
+            "VB_Name": "Lansdowne Residential Limited Partnership",
             "OPERATINGNAME": null,
             "CITY": "OTTAWA",
-            "HCRA_INITIALLICENSEDATE": "2013-10-21",
+            "HCRA_INITIALLICENSEDATE": "2013-10-21 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2018-05-26 12:01:43.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2018-05-26T12:01:43.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "180 Kent St., Ste. 200",
             "TELEPHONE": "613/230-7051",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.minto.com",
             "EMAIL": "sdesjardins@minto.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 278,
-            "SUMM_TOTAL": 278,
+            "SUMM_CONDO": 10,
+            "SUMM_TOTAL": 10,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -703,35 +703,36 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Minto@Lansdowne The Towns",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Minto@Lansdowne The Towns",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": "98-116 Holmwood Ave.",
-            "# of Units": 47,
-            "# of Terminations": null,
+            "#_of_Units": 47,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-01-31"
+            "Last_Status_Update": "2017-01-31 00:00:00"
         },
         {
-            "Condo Project Name": "The Rideau",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Rideau",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": "1035 Bank St.",
-            "# of Units": 155,
-            "# of Terminations": null,
+            "#_of_Units": 155,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-09-23"
+            "Last_Status_Update": "2016-09-23 00:00:00"
         },
         {
-            "Condo Project Name": "Vibe",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Vibe",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": "118 Holmwood Ave.",
-            "# of Units": 79,
-            "# of Terminations": null,
+            "#_of_Units": 79,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2015-04-28"
+            "Last_Status_Update": "2015-04-28 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B18813",
+            "Account_Number": "B18813",
             "Umbrella": "Tridel",
-            "Umbrella ID": "796",
-            "VB_NAME": "Plaza Del Sol Developments Inc.",
+            "Umbrella_ID": "796",
+            "VB_Name": "Plaza Del Sol Developments Inc.",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "1989-09-20",
+            "HCRA_INITIALLICENSEDATE": "1989-09-20 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "1996-09-24 09:59:58.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "1996-09-24T09:59:58.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "4800 Dufferin St., Ste. 200",
             "TELEPHONE": "(416)661-9290",
@@ -18,18 +18,18 @@
             "WEBSITEURL": null,
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -1236,25 +1236,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "PLAZA DEL SOL",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "PLAZA DEL SOL",
+            "Project_Status": "Completed",
             "Location": "THORNHILL",
             "Address": "850 Steeles Ave. W.",
-            "# of Units": 133,
-            "# of Terminations": null,
+            "#_of_Units": 133,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1995-03-14"
+            "Last_Status_Update": "1995-03-14 00:00:00"
         },
         {
-            "Condo Project Name": "THE CASITAS AT PLAZA DEL SOL",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "THE CASITAS AT PLAZA DEL SOL",
+            "Project_Status": "Completed",
             "Location": "THORNHILL",
             "Address": "900 Steeles Ave. West",
-            "# of Units": 124,
-            "# of Terminations": null,
+            "#_of_Units": 124,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1993-10-22"
+            "Last_Status_Update": "1993-10-22 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

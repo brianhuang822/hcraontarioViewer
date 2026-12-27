@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B41012",
+            "Account_Number": "B41012",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Grandeur Housing Ltd.",
+            "Umbrella_ID": null,
+            "VB_Name": "Grandeur Housing Ltd.",
             "OPERATINGNAME": null,
             "CITY": "WINKLER",
-            "HCRA_INITIALLICENSEDATE": "2011-01-24",
+            "HCRA_INITIALLICENSEDATE": "2011-01-24 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2020-01-25 14:00:19.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2020-01-25T14:00:19.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "P.O. Box 2260",
             "TELEPHONE": "204-325-9558",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.grandeurhousing.com",
             "EMAIL": "denisl@grandeurhousing.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 5,
+            "SUMM_FREEHOLD": 3,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 5,
+            "SUMM_TOTAL": 3,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -162,5 +162,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

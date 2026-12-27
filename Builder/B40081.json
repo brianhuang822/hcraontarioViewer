@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B40081",
+            "Account_Number": "B40081",
             "Umbrella": "Urban Capital Property Group",
-            "Umbrella ID": "11742466",
-            "VB_NAME": "Urban Capital (River City 1) Inc.",
+            "Umbrella_ID": "11742466",
+            "VB_Name": "Urban Capital (River City 1) Inc.",
             "OPERATINGNAME": "River City",
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2009-11-23",
+            "HCRA_INITIALLICENSEDATE": "2009-11-23 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2015-11-24 13:00:30.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2015-11-24T13:00:30.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "17 Nelson St.",
             "TELEPHONE": "416-304-1755",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.urbancapital.ca",
             "EMAIL": "cook@urbancapital.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 5,
-            "SUMM_TOTAL": 5,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -369,15 +369,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "River City",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "River City",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "47 Lower River Street",
-            "# of Units": 349,
-            "# of Terminations": null,
+            "#_of_Units": 349,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2013-11-19"
+            "Last_Status_Update": "2013-11-19 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

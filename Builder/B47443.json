@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47443",
+            "Account_Number": "B47443",
             "Umbrella": "Dreamland Homes",
-            "Umbrella ID": "12539711",
-            "VB_NAME": "2252641 Ontario Ltd.",
+            "Umbrella_ID": "12539711",
+            "VB_Name": "2252641 Ontario Ltd.",
             "OPERATINGNAME": null,
             "CITY": "Newmarket",
-            "HCRA_INITIALLICENSEDATE": "2019-02-25",
+            "HCRA_INITIALLICENSEDATE": "2019-02-25 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2022-02-27 04:15:05.000 +0000",
-            "Expiry Date": "2022-02-26",
+            "HCRA_LICENSERENEWEDON": "2022-02-27T04:15:05.000Z",
+            "Expiry_Date": "2022-02-26 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1310 Kerrisdale Boulevard",
             "TELEPHONE": "905-657-4663",
@@ -18,7 +18,7 @@
             "WEBSITEURL": " ",
             "EMAIL": "dpelosi@dreamlandhomes.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 29,
@@ -131,15 +131,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "King's Landing",
-            "Project Status": null,
+            "Condo_Project_Name": "King's Landing",
+            "Project_Status": "Pending",
             "Location": "MOUNT ALBERT",
             "Address": " 19368 Centre St. ",
-            "# of Units": 29,
-            "# of Terminations": null,
+            "#_of_Units": 29,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

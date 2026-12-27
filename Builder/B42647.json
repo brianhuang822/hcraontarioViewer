@@ -1,30 +1,30 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B42647",
+            "Account_Number": "B42647",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "1260119 Ontario Limited",
+            "Umbrella_ID": null,
+            "VB_Name": "1260119 Ontario Limited",
             "OPERATINGNAME": null,
             "CITY": "AURORA",
-            "HCRA_INITIALLICENSEDATE": "2013-04-16",
+            "HCRA_INITIALLICENSEDATE": "2013-04-16 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2022-04-13 01:45:44.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2022-04-13T01:45:44.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "15064 Yonge St, 3rd Floor",
             "TELEPHONE": "905/727-4004",
             "FAX": null,
             "WEBSITEURL": "www.kettlebeck.com",
             "EMAIL": "info@kettlebeck.com",
-            "ACCOUNTNUMBER": "B42647",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 23,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": 13,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 23,
-            "SUMM_CC": 2,
+            "SUMM_TOTAL": 13,
+            "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -50,15 +50,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Preston Park Development",
-            "Project Status": null,
+            "Condo_Project_Name": "Preston Park Development",
+            "Project_Status": "Pending",
             "Location": "ARTHUR",
             "Address": "Smith St.",
-            "# of Units": 45,
-            "# of Terminations": null,
+            "#_of_Units": 45,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

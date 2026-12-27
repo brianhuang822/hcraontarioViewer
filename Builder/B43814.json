@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B43814",
+            "Account_Number": "B43814",
             "Umbrella": "Resolve Group",
-            "Umbrella ID": "12541672",
-            "VB_NAME": "Allure Condominiums LP by its General Partner",
+            "Umbrella_ID": "12541672",
+            "VB_Name": "Allure Condominiums LP by its General Partner",
             "OPERATINGNAME": null,
             "CITY": "WINNIPEG",
-            "HCRA_INITIALLICENSEDATE": "2014-07-07",
+            "HCRA_INITIALLICENSEDATE": "2014-07-07 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2018-02-23 02:28:10.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2018-02-23T02:28:10.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "897 Corydon Ave., Ste. 200",
             "TELEPHONE": "204/594-1430",
@@ -18,13 +18,13 @@
             "WEBSITEURL": " ",
             "EMAIL": "gisele.macdonald@resolvegroup.ca",
             "ACCOUNTNUMBER": "B43814",
-            "Total Outstanding Amount": 2734399.23,
+            "Total_Outstanding_Amount": 2734399.23,
             "TAB": 0,
             "BREACH": 2734399.23,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 49,
-            "SUMM_TOTAL": 49,
-            "SUMM_CC": 10,
+            "SUMM_CONDO": 0,
+            "SUMM_TOTAL": 0,
+            "SUMM_CC": 8,
             "SUMM_MINOR": 5,
             "SUMM_MINOR_AMT": 3232276.15,
             "SUMM_MAJOR": 0,
@@ -89,15 +89,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Vue On The Water - Allure",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Vue On The Water - Allure",
+            "Project_Status": "Completed",
             "Location": "THUNDER BAY",
-            "Address": "2280 Sleeping Giant Pkwy",
-            "# of Units": 51,
-            "# of Terminations": null,
+            "Address": " 2280 Sleeping Giant Pkwy ",
+            "#_of_Units": 51,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2015-07-27"
+            "Last_Status_Update": "2015-07-27 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

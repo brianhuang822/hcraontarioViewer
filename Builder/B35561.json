@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B35561",
+            "Account_Number": "B35561",
             "Umbrella": "Tega Homes",
-            "Umbrella ID": "12218425",
-            "VB_NAME": "4042841 Canada Inc.",
+            "Umbrella_ID": "12218425",
+            "VB_Name": "4042841 Canada Inc.",
             "OPERATINGNAME": "Tega Homes",
             "CITY": "KANATA",
-            "HCRA_INITIALLICENSEDATE": "2005-06-01",
+            "HCRA_INITIALLICENSEDATE": "2005-06-01 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2013-06-02 12:00:08.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2013-06-02T12:00:08.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "800 Petra Private",
             "TELEPHONE": "613/851-0352",
@@ -18,18 +18,18 @@
             "WEBSITEURL": null,
             "EMAIL": "spyrotega@gmail.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 1,
-            "SUMM_MINOR_AMT": 6500,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 6500
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -103,25 +103,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "TAVANI WESTBORO",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "TAVANI WESTBORO",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": "680-690 Churchill Ave.",
-            "# of Units": 33,
-            "# of Terminations": null,
+            "#_of_Units": 33,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2010-10-12"
+            "Last_Status_Update": "2010-10-12 00:00:00"
         },
         {
-            "Condo Project Name": "TEGA HOMES",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "TEGA HOMES",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": " 711 Churchill Ave N ",
-            "# of Units": 9,
-            "# of Terminations": null,
+            "#_of_Units": 9,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2005-11-02"
+            "Last_Status_Update": "2005-11-02 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

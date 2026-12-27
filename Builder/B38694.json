@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B38694",
+            "Account_Number": "B38694",
             "Umbrella": "Azul",
-            "Umbrella ID": "12540392",
-            "VB_NAME": "2122157 Ontario Ltd.",
+            "Umbrella_ID": "12540392",
+            "VB_Name": "2122157 Ontario Ltd.",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2008-05-22",
+            "HCRA_INITIALLICENSEDATE": "2008-05-22 00:00:00",
             "LICENCE_STATUS": "Refused",
-            "HCRA_LICENSERENEWEDON": "2012-01-09 18:38:27.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2012-01-09T18:38:27.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1 Balmoral Ave., Ste. 502",
             "TELEPHONE": "416-822-3593",
@@ -18,18 +18,18 @@
             "WEBSITEURL": null,
             "EMAIL": null,
             "ACCOUNTNUMBER": "B38694",
-            "Total Outstanding Amount": 4140796.73,
-            "TAB": 48612.73,
-            "BREACH": 4092184,
+            "Total_Outstanding_Amount": 3298014.38,
+            "TAB": 27093.92,
+            "BREACH": 3270920.46,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 0,
             "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 21,
-            "SUMM_MINOR_AMT": 4419197.75,
-            "SUMM_MAJOR": 1,
-            "SUMM_MAJOR_AMT": 74925.46,
-            "SUMM_TOTAL_CLAIMS": 4494123.21
+            "SUMM_CC": 2,
+            "SUMM_MINOR": 7,
+            "SUMM_MINOR_AMT": 346334.56,
+            "SUMM_MAJOR": 0,
+            "SUMM_MAJOR_AMT": 0,
+            "SUMM_TOTAL_CLAIMS": 346334.56
         }
     ],
     "builderPDOs": [
@@ -84,15 +84,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Azul",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Azul",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": " 1636 Dundas St. W. ",
-            "# of Units": 28,
-            "# of Terminations": null,
+            "#_of_Units": 28,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2012-07-25"
+            "Last_Status_Update": "2012-07-25 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

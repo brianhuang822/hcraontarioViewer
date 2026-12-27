@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B41302",
+            "Account_Number": "B41302",
             "Umbrella": "Urbancorp",
-            "Umbrella ID": "2402",
-            "VB_NAME": "Urbancorp (Riverdale) Developments Inc.",
+            "Umbrella_ID": "2402",
+            "VB_Name": "Urbancorp (Riverdale) Developments Inc.",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2011-06-07",
+            "HCRA_INITIALLICENSEDATE": "2011-06-07 00:00:00",
             "LICENCE_STATUS": "Refused",
-            "HCRA_LICENSERENEWEDON": "2016-10-15 03:19:54.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2016-10-15T03:19:54.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "120 Lynn Williams St., Ste. 2A",
             "TELEPHONE": "416-928-5001",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.urbancorp.com",
             "EMAIL": null,
             "ACCOUNTNUMBER": "B41302",
-            "Total Outstanding Amount": 352570.93,
+            "Total_Outstanding_Amount": 352570.93,
             "TAB": 3466.34,
             "BREACH": 349104.59,
-            "SUMM_FREEHOLD": 21,
+            "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 21,
-            "SUMM_CC": 23,
+            "SUMM_TOTAL": 0,
+            "SUMM_CC": 19,
             "SUMM_MINOR": 15,
-            "SUMM_MINOR_AMT": 187208.39,
-            "SUMM_MAJOR": 3,
+            "SUMM_MINOR_AMT": 181833.39,
+            "SUMM_MAJOR": 4,
             "SUMM_MAJOR_AMT": 133199.38,
-            "SUMM_TOTAL_CLAIMS": 320407.77
+            "SUMM_TOTAL_CLAIMS": 315032.77
         }
     ],
     "builderPDOs": [
@@ -539,5 +539,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

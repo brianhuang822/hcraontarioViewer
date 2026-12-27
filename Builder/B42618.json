@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B42618",
+            "Account_Number": "B42618",
             "Umbrella": "Caliber Homes",
-            "Umbrella ID": "12025704",
-            "VB_NAME": "Cal-Wilsen Developments Inc.",
+            "Umbrella_ID": "12025704",
+            "VB_Name": "Cal-Wilsen Developments Inc.",
             "OPERATINGNAME": null,
             "CITY": "WOODBRIDGE",
-            "HCRA_INITIALLICENSEDATE": "2013-05-31",
+            "HCRA_INITIALLICENSEDATE": "2013-05-31 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2017-04-02 12:01:08.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2017-04-02T12:01:08.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "51 Roysun Rd., Unit 8",
             "TELEPHONE": "905/264-0100",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.caliberhomes.ca",
             "EMAIL": "colette@caliberhomes.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 34,
+            "SUMM_FREEHOLD": 16,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 34,
+            "SUMM_TOTAL": 16,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -300,15 +300,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Pringle Square (Nobelton)",
-            "Project Status": null,
+            "Condo_Project_Name": "Pringle Square (Nobelton)",
+            "Project_Status": "Pending",
             "Location": "NOBLETON",
             "Address": "25 Wilsen Rd.",
-            "# of Units": 34,
-            "# of Terminations": null,
+            "#_of_Units": 34,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

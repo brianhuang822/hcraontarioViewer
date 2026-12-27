@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B43186",
+            "Account_Number": "B43186",
             "Umbrella": "Royal Pine Homes",
-            "Umbrella ID": "3335",
-            "VB_NAME": "1668872 Ontario Inc.",
+            "Umbrella_ID": "3335",
+            "VB_Name": "1668872 Ontario Inc.",
             "OPERATINGNAME": null,
             "CITY": "WOODBRIDGE",
-            "HCRA_INITIALLICENSEDATE": "2013-10-08",
+            "HCRA_INITIALLICENSEDATE": "2013-10-08 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2018-10-08 13:00:20.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2018-10-08T13:00:20.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "3550 Langstaff Rd., Ste. 200",
             "TELEPHONE": "416/213-7181",
@@ -18,13 +18,13 @@
             "WEBSITEURL": "www.royalpinecondos.com",
             "EMAIL": "nick@royalpinehomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 95,
             "SUMM_TOTAL": 95,
-            "SUMM_CC": 0,
+            "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -549,15 +549,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Capo Di Monte",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Capo Di Monte",
+            "Project_Status": "Completed",
             "Location": "WOODBRIDGE",
-            "Address": " 9909 Pine Valley Dr. ",
-            "# of Units": 98,
-            "# of Terminations": null,
+            "Address": "9909 Pine Valley Dr.",
+            "#_of_Units": 98,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-04-25"
+            "Last_Status_Update": "2018-04-25 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

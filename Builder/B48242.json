@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48242",
+            "Account_Number": "B48242",
             "Umbrella": "Starward Homes",
-            "Umbrella ID": "11343",
-            "VB_NAME": "River Mill Communities 3 Inc.",
+            "Umbrella_ID": "11343",
+            "VB_Name": "River Mill Communities 3 Inc.",
             "OPERATINGNAME": null,
             "CITY": "Hamilton",
-            "HCRA_INITIALLICENSEDATE": "2020-04-01",
+            "HCRA_INITIALLICENSEDATE": "2020-04-01 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2023-04-02 05:00:24.000 +0000",
-            "Expiry Date": "2023-04-02",
+            "HCRA_LICENSERENEWEDON": "2023-04-02T05:00:24.000Z",
+            "Expiry_Date": "2023-04-02 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "2000 Garth Street",
             "TELEPHONE": "905-667-8800",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.starwardhomes.com",
             "EMAIL": "heather@starwardhomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 50,
@@ -290,15 +290,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Brooklyn Heights",
-            "Project Status": null,
+            "Condo_Project_Name": "Brooklyn Heights",
+            "Project_Status": "Pending",
             "Location": "CAMBRIDGE",
             "Address": "  Equestrian Way ",
-            "# of Units": 0,
-            "# of Terminations": null,
+            "#_of_Units": 0,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

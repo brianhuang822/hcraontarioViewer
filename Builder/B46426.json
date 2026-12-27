@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46426",
+            "Account_Number": "B46426",
             "Umbrella": "Minto",
-            "Umbrella ID": "10382",
-            "VB_NAME": "Minto (Rossland) Inc.",
+            "Umbrella_ID": "10382",
+            "VB_Name": "Minto (Rossland) Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2017-08-18",
+            "HCRA_INITIALLICENSEDATE": "2017-08-18 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2023-05-26 05:00:14.000 +0000",
-            "Expiry Date": "2023-05-26",
+            "HCRA_LICENSERENEWEDON": "2023-05-26T05:00:14.000Z",
+            "Expiry_Date": "2023-05-26 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "4101 Yonge Street",
             "TELEPHONE": "416-977-0777",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.minto.com",
             "EMAIL": "sales@minto.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 354,
@@ -654,25 +654,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Ivy Ridge - Phase 3",
-            "Project Status": null,
-            "Location": "WHITBY",
-            "Address": " 1542 Rossland Rd. E. ",
-            "# of Units": 17,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Ivy Ridge Phase 2",
-            "Project Status": null,
+            "Condo_Project_Name": "Ivy Ridge Phase 2",
+            "Project_Status": "Pending",
             "Location": "WHITBY",
             "Address": " 1542 Rossland Rd. East ",
-            "# of Units": 154,
-            "# of Terminations": null,
+            "#_of_Units": 154,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Ivy Ridge - Phase 3",
+            "Project_Status": "Pending",
+            "Location": "WHITBY",
+            "Address": " 1542 Rossland Rd. E. ",
+            "#_of_Units": 17,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

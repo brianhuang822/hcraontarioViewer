@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47419",
+            "Account_Number": "B47419",
             "Umbrella": "Brookfield Residential",
-            "Umbrella ID": "11670469",
-            "VB_NAME": "Brookfield Residential (Ontario) Bolton Limited",
+            "Umbrella_ID": "11670469",
+            "VB_Name": "Brookfield Residential (Ontario) Bolton Limited",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2019-04-18",
+            "HCRA_INITIALLICENSEDATE": "2019-04-18 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2023-04-19 05:00:06.000 +0000",
-            "Expiry Date": "2023-04-19",
+            "HCRA_LICENSERENEWEDON": "2023-04-19T05:00:06.000Z",
+            "Expiry_Date": "2023-04-19 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "3381 Steeles Avenue East",
             "TELEPHONE": "905-477-5111",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "https://www.brookfieldresidential.com",
             "EMAIL": "amanda.abbott@brookfieldpropertiesdevelopment.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 71,
-            "SUMM_TOTAL": 71,
+            "SUMM_CONDO": 73,
+            "SUMM_TOTAL": 73,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -182,15 +182,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "50 Ann",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "50 Ann",
+            "Project_Status": "Completed",
             "Location": "BOLTON",
             "Address": " 50 Ann St. ",
-            "# of Units": 73,
-            "# of Terminations": null,
+            "#_of_Units": 73,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-10-22"
+            "Last_Status_Update": "2021-10-22 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

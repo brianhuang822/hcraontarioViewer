@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B41167",
+            "Account_Number": "B41167",
             "Umbrella": "Pegah",
-            "Umbrella ID": "12456315",
-            "VB_NAME": "Plus Development Group Corp.",
+            "Umbrella_ID": "12456315",
+            "VB_Name": "Plus Development Group Corp.",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2011-04-15",
+            "HCRA_INITIALLICENSEDATE": "2011-04-15 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2019-04-16 13:00:03.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2019-04-16T13:00:03.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "251 King St., E",
             "TELEPHONE": "416/739-9300",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "amohtashami@pegah.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 131,
-            "SUMM_TOTAL": 131,
+            "SUMM_CONDO": 25,
+            "SUMM_TOTAL": 25,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -165,15 +165,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "King + Condos",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "King + Condos",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": " 39 Sherbourne St. ",
-            "# of Units": 131,
-            "# of Terminations": null,
+            "#_of_Units": 131,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-05-06"
+            "Last_Status_Update": "2016-05-06 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B37615",
+            "Account_Number": "B37615",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "2123620 Ontario Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "2123620 Ontario Inc.",
             "OPERATINGNAME": null,
             "CITY": "HAMILTON",
-            "HCRA_INITIALLICENSEDATE": "2007-05-23",
+            "HCRA_INITIALLICENSEDATE": "2007-05-23 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2014-05-24 12:00:19.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2014-05-24T12:00:19.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "69 Bigwin Rd., Unit 3",
             "TELEPHONE": "905-971-9826",
             "FAX": "905-318-2059",
             "WEBSITEURL": " ",
             "EMAIL": "mikedicenzo@hotmail.com",
-            "ACCOUNTNUMBER": "B37615",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 1,
-            "SUMM_MINOR_AMT": 6330.01,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 6330.01
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -72,15 +72,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Green Gables",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Green Gables",
+            "Project_Status": "Completed",
             "Location": "STONEY CREEK",
             "Address": "307 Hwy. 8",
-            "# of Units": 7,
-            "# of Terminations": null,
+            "#_of_Units": 7,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2013-09-27"
+            "Last_Status_Update": "2013-09-27 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

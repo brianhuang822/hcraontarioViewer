@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B9461",
+            "Account_Number": "B9461",
             "Umbrella": "Morguard Residential",
-            "Umbrella ID": "9741",
-            "VB_NAME": "Korank Properties Limited",
+            "Umbrella_ID": "9741",
+            "VB_Name": "Korank Properties Limited",
             "OPERATINGNAME": "Mayfair On The Green",
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "1988-05-26",
+            "HCRA_INITIALLICENSEDATE": "1988-05-26 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "1997-05-28 09:59:58.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "1997-05-28T09:59:58.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "65 Overlea Blvd., Suite 300",
             "TELEPHONE": "(416)421-3020",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.morguard.com",
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -244,45 +244,46 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "MAYFAIR ON THE GREEN PHASE 1V",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "MAYFAIR ON THE GREEN PHASE 1V",
+            "Project_Status": "Completed",
             "Location": "SCARBOROUGH",
             "Address": "480 McLevin Avenue",
-            "# of Units": 139,
-            "# of Terminations": null,
+            "#_of_Units": 139,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1994-07-27"
+            "Last_Status_Update": "1994-07-27 00:00:00"
         },
         {
-            "Condo Project Name": "MAYFAIR ON THE GREEN_III",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "MAYFAIR ON THE GREEN_III",
+            "Project_Status": "Completed",
             "Location": "SCARBOROUGH",
             "Address": "430 McLevin Ave.",
-            "# of Units": 282,
-            "# of Terminations": null,
+            "#_of_Units": 282,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1991-11-14"
+            "Last_Status_Update": "1991-11-14 00:00:00"
         },
         {
-            "Condo Project Name": "410 MCLEVIN AVE.",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "410 MCLEVIN AVE.",
+            "Project_Status": "Completed",
             "Location": "SCARBOROUGH",
             "Address": "410 McLevin Ave.",
-            "# of Units": 222,
-            "# of Terminations": null,
+            "#_of_Units": 222,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1991-10-24"
+            "Last_Status_Update": "1991-10-24 00:00:00"
         },
         {
-            "Condo Project Name": "MAYFAIR ON THE GREEN I",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "MAYFAIR ON THE GREEN I",
+            "Project_Status": "Completed",
             "Location": "SCARBOROUGH",
             "Address": "400 McLevin Road",
-            "# of Units": 222,
-            "# of Terminations": null,
+            "#_of_Units": 222,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1991-07-03"
+            "Last_Status_Update": "1991-07-03 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

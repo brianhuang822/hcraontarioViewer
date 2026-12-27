@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46789",
+            "Account_Number": "B46789",
             "Umbrella": "Tuscany Hill Homes (Springbrook)",
-            "Umbrella ID": "12547747",
-            "VB_NAME": "2615027 Ontario Inc.",
+            "Umbrella_ID": "12547747",
+            "VB_Name": "2615027 Ontario Inc.",
             "OPERATINGNAME": "Tuscany Hill Homes (Springbrook)",
             "CITY": "STONEY CREEK",
-            "HCRA_INITIALLICENSEDATE": "2018-02-23",
+            "HCRA_INITIALLICENSEDATE": "2018-02-23 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2022-07-24 04:15:23.000 +0000",
-            "Expiry Date": "2022-07-24",
+            "HCRA_LICENSERENEWEDON": "2022-07-24T04:15:23.000Z",
+            "Expiry_Date": "2022-07-24 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "2247 Rymal Rd. E., Unit 250",
             "TELEPHONE": "905/318-5231",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "tuscanyhillhomes.ca",
             "EMAIL": "sam_ventresca@hotmail.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 11,
@@ -119,15 +119,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Singles At Stonehenge",
-            "Project Status": null,
+            "Condo_Project_Name": "The Singles At Stonehenge",
+            "Project_Status": "Pending",
             "Location": "ANCASTER",
             "Address": "215 Stonehenge Dr.",
-            "# of Units": 8,
-            "# of Terminations": null,
+            "#_of_Units": 8,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

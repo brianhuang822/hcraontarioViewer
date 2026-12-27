@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B43663",
+            "Account_Number": "B43663",
             "Umbrella": "AHK Group",
-            "Umbrella ID": "12541336",
-            "VB_NAME": "980544 Ontario Limited",
+            "Umbrella_ID": "12541336",
+            "VB_Name": "980544 Ontario Limited",
             "OPERATINGNAME": null,
             "CITY": "MISSISSAUGA",
-            "HCRA_INITIALLICENSEDATE": "2014-05-13",
+            "HCRA_INITIALLICENSEDATE": "2014-05-13 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2019-05-14 13:00:02.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2019-05-14T13:00:02.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "2985 Drew Rd., Ste. 106",
             "TELEPHONE": "905/672-8555",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.ahkrenovation.com",
             "EMAIL": "pal@ahkgroup.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 3,
+            "SUMM_FREEHOLD": 2,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 3,
+            "SUMM_TOTAL": 2,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -119,5 +119,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

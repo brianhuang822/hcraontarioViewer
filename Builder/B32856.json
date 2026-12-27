@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B32856",
+            "Account_Number": "B32856",
             "Umbrella": "Dunpar Homes",
-            "Umbrella ID": "11631315",
-            "VB_NAME": "1463291 Ontario Inc.",
+            "Umbrella_ID": "11631315",
+            "VB_Name": "1463291 Ontario Inc.",
             "OPERATINGNAME": "Kingsway Park Townhomes",
             "CITY": "ETOBICOKE",
-            "HCRA_INITIALLICENSEDATE": "2003-01-07",
+            "HCRA_INITIALLICENSEDATE": "2003-01-07 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2022-11-24 21:01:04.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2022-11-24T21:01:04.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "105 Six Point Rd.",
             "TELEPHONE": "416-236-9800",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.dunparhomes.com",
             "EMAIL": "service@dunpar.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -197,15 +197,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "KINGSWAY PARK TOWNHOMES",
-            "Project Status": null,
+            "Condo_Project_Name": "KINGSWAY PARK TOWNHOMES",
+            "Project_Status": "Pending",
             "Location": "TORONTO",
             "Address": "Prince Edward Drive",
-            "# of Units": 16,
-            "# of Terminations": null,
+            "#_of_Units": 16,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

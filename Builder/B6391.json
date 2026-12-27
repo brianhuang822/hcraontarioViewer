@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B6391",
+            "Account_Number": "B6391",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Priene Ltd&377806 Ont.Ltd.",
+            "Umbrella_ID": null,
+            "VB_Name": "Priene Ltd&377806 Ont.Ltd.",
             "OPERATINGNAME": null,
             "CITY": "OSHAWA",
-            "HCRA_INITIALLICENSEDATE": "1978-09-19",
+            "HCRA_INITIALLICENSEDATE": "1978-09-19 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "1983-11-17 10:59:58.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "1983-11-17T10:59:58.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "110 Bloor St. W. Dev Corp",
             "TELEPHONE": "(416)686-1434",
@@ -18,18 +18,18 @@
             "WEBSITEURL": null,
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -86,15 +86,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "BLOOR ST. W. CONDO",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "BLOOR ST. W. CONDO",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "110 Bloor St.W.",
-            "# of Units": 156,
-            "# of Terminations": null,
+            "#_of_Units": 156,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1980-12-23"
+            "Last_Status_Update": "1980-12-23 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

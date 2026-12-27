@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B32763",
+            "Account_Number": "B32763",
             "Umbrella": "Pointe of View",
-            "Umbrella ID": "11971959",
-            "VB_NAME": "Pointe of View Developments Inc.",
+            "Umbrella_ID": "11971959",
+            "VB_Name": "Pointe of View Developments Inc.",
             "OPERATINGNAME": "Pointe of View",
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2003-05-21",
+            "HCRA_INITIALLICENSEDATE": "2003-05-21 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2007-05-22 13:31:52.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2007-05-22T13:31:52.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "Blaney McMurtry LLP, 2 Queen St. E., Ste. 1500",
             "TELEPHONE": "416/593-2986",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.pointofview.com",
             "EMAIL": "tevans@blaney.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -113,15 +113,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "CLAIRLEA POINTE",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "CLAIRLEA POINTE",
+            "Project_Status": "Completed",
             "Location": "SCARBOROUGH",
             "Address": "684 Warden Ave",
-            "# of Units": 134,
-            "# of Terminations": null,
+            "#_of_Units": 134,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2006-01-17"
+            "Last_Status_Update": "2006-01-17 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

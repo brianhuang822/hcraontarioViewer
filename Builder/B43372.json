@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B43372",
+            "Account_Number": "B43372",
             "Umbrella": "Streetcar Developments",
-            "Umbrella ID": "12386791",
-            "VB_NAME": "1220 Dundas Street Inc.",
+            "Umbrella_ID": "12386791",
+            "VB_Name": "1220 Dundas Street Inc.",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2013-12-19",
+            "HCRA_INITIALLICENSEDATE": "2013-12-19 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2016-12-20 13:02:13.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2016-12-20T13:02:13.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1230 Dundas St., E.",
             "TELEPHONE": "416/686-9199",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.streetcar.ca",
             "EMAIL": "nancy@streetcar.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -245,15 +245,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Taylor",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Taylor",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "1238 Dundas St., E.",
-            "# of Units": 96,
-            "# of Terminations": null,
+            "#_of_Units": 96,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-05-31"
+            "Last_Status_Update": "2016-05-31 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B45324",
+            "Account_Number": "B45324",
             "Umbrella": "Terra Firma Homes",
-            "Umbrella ID": "12497125",
-            "VB_NAME": "Deco Towns Inc.",
+            "Umbrella_ID": "12497125",
+            "VB_Name": "Deco Towns Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2016-05-03",
+            "HCRA_INITIALLICENSEDATE": "2016-05-03 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2023-03-21 17:33:44.000 +0000",
-            "Expiry Date": "2021-05-04",
+            "HCRA_LICENSERENEWEDON": "2023-03-21T17:33:44.000Z",
+            "Expiry_Date": "2021-05-04 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "592 Annette Street",
             "TELEPHONE": "416-988-9550",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "terrafirmahomes.com",
             "EMAIL": "sam@terrafirmahomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 11,
@@ -129,15 +129,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Deco Towns",
-            "Project Status": null,
+            "Condo_Project_Name": "Deco Towns",
+            "Project_Status": "Pending",
             "Location": "TORONTO",
             "Address": "283-299 Gilmour Ave.",
-            "# of Units": 9,
-            "# of Terminations": null,
+            "#_of_Units": 9,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

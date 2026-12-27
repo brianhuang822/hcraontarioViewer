@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B32808",
+            "Account_Number": "B32808",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Prespa Sales & Rentals Limited",
+            "Umbrella_ID": null,
+            "VB_Name": "Prespa Sales & Rentals Limited",
             "OPERATINGNAME": null,
             "CITY": "St. Thomas",
-            "HCRA_INITIALLICENSEDATE": "2003-01-13",
+            "HCRA_INITIALLICENSEDATE": "2003-01-13 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2022-08-18 18:11:54.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2022-08-18T18:11:54.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "8750 Centennial Road",
             "TELEPHONE": "519-631-1739",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.prespahomes.ca",
             "EMAIL": "frank@prespahomes.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [],
@@ -50,15 +50,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Woodfield Walk Condominiums",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Woodfield Walk Condominiums",
+            "Project_Status": "Completed",
             "Location": "LONDON",
             "Address": "435 Colborne St.",
-            "# of Units": 43,
-            "# of Terminations": null,
+            "#_of_Units": 43,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2009-08-06"
+            "Last_Status_Update": "2009-08-06 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

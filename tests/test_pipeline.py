@@ -1,4 +1,5 @@
 import io
+import html
 import json
 import math
 import os
@@ -14,6 +15,7 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(1, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "tools"))
 import builder_pages as bp  # noqa: E402
 import community_places as cp  # noqa: E402
+import link_check as lc  # noqa: E402
 import process_data as pdm  # noqa: E402
 import scrape  # noqa: E402
 import project_nearby as near  # noqa: E402
@@ -138,6 +140,11 @@ def test_confidence_needs_a_narrow_range_and_enough_homes():
     wr = lambda width, size: {"lo": 2.0, "hi": 2.0 + width, "size": size}
     assert [pdm.confidence(wr(w, 5000)) for w in (1.4, 2.4, 3.0)] == [2, 1, 0]
     assert pdm.confidence(wr(0.1, 60)) == 1 and pdm.confidence(wr(0.1, 10)) == 0
+
+
+def test_a_score_that_could_be_among_the_worst_or_the_best_is_uncertain():
+    assert pdm.unsure([1.2, 5.0]) and pdm.unsure([1.9, 4.0])
+    assert not pdm.unsure([2.0, 5.0]) and not pdm.unsure([1.2, 3.9])
 
 
 def test_group_record_used_when_own_record_is_thin():
@@ -276,7 +283,10 @@ def test_build_end_to_end(tmp_path):
         {"NAME": "Tiny Homes", "ACCOUNTNUMBER": "B6", "LICENSESTATUS": "Licensed"},
         {"NAME": "Gone Bust Homes", "ACCOUNTNUMBER": "B5", "LICENSESTATUS": "Revoked"},
     ])
-    _write(root / "Builder" / "B6.json", {"builderSummary": [{"LICENCE_STATUS": "Licensed", "SUMM_TOTAL": 4}]})
+    _write(root / "Builder" / "B6.json", {"builderSummary": [{"LICENCE_STATUS": "Licensed", "SUMM_TOTAL": 4, "WEBSITEURL": "tiny.ca"}]})
+    _write(root / "Builder" / "B3.json", {"builderSummary": [{"LICENCE_STATUS": "Expired", "HCRA_LICENSERENEWEDON": "1996-05-01 00:00:00"}],
+                                          "builderCondoProjects": [{"Condo_Project_Name": "Old Mill", "Project_Status": "In Progress", "Location": "OTTAWA", "Address": "1 Mill St"}]})
+    _write(root / "link_check.json", {"https://tiny.ca": ["2026-12-21", "down", 2, ""], "https://solo.ca": ["2026-12-21", "", 0, "http://www.solo.ca"]})
     _write(root / "yearly.json", {"B2": ["2026-12-21", {"2016": [30], "2024": [10, 0, 6]}]})
     _write(root / "older_years.json", {"B2": [12, 1, 0, 0]})
     _write(root / "toronto_orders.json", {"fetched": "2026-12-20", "sites": {"5 KING ST W": ["2020-01-01", "", [["2021-02-03", "Stop Work", ""]]]},
@@ -330,7 +340,10 @@ def test_build_end_to_end(tmp_path):
     assert index["B6"].get("few") == 1 and "r" not in index["B6"] and meta["fewLicensed"] == 1
     assert "r" not in index["B3"]  # no data -> not rated, never a free 5.0
     shard = json.load(open(out / "d" / f"{pdm.shard_of('B2'):02d}.json"))
-    assert shard["B2"]["web"] == "https://solo.ca"
+    assert shard["B2"]["web"] == "http://www.solo.ca"                                            # the address that works
+    b6, b3 = (json.load(open(out / "d" / f"{pdm.shard_of(i):02d}.json"))[i] for i in ("B6", "B3"))
+    assert b6["wx"] == ["down", "https://tiny.ca"] and "web" not in b6
+    assert b3["condos"][0]["st"] == pages.OLD and "ap" not in index["B3"]
     assert shard["B2"]["sb"]["final"] == index["B2"]["r"]
     assert shard["B2"]["sb"]["age"] == ["2026-12-20", 0]
     assert shard["B2"]["old"] == [12, 1, 0, 0] and shard["B2"]["own"]["h"] == 40     # 2014-2015 shown apart, not in the totals
@@ -361,7 +374,8 @@ def test_build_end_to_end(tmp_path):
     assert recent["changes"][0]["id"] == "B5" and recent["changes"][0]["since"] == "2024-01-28"
     projects = json.load(open(out / "projects.json"))
     row = {p[0]: p for p in projects}
-    assert row["Bust Towers"][:9] == ["Bust Towers", "Cancelled", "Ottawa", "1 Main St", 90, "B5", "", 0, ""] and len(projects) == 3 and meta["projects"] == 2
+    assert row["Bust Towers"][:9] == ["Bust Towers", "Cancelled", "Ottawa", "1 Main St", 90, "B5", "", 0, ""] and len(projects) == 4 and meta["projects"] == 3
+    assert row["Old Mill"][1] == pages.OLD and "h" not in row["Old Mill"][9] and "v" not in row["Old Mill"][9]
     king, lost = row["King Place"][9], row["<b>Lost</b> Towers"]
     assert king["o"] == [["2021-02-03", "Stop Work", ""]] and king["r"][0][0] == "receivership" and king["r"][0][3] == 1
     assert king["t"] == ["t", "p"] and lost[9]["t"] == ["a", "n"] and "Type of home: townhouse (from building permits)" in (tmp_path / pages.page_of(row["King Place"])).read_text()
@@ -390,7 +404,8 @@ def test_build_end_to_end(tmp_path):
     assert rh["B2"] == [["2026-12-21", index["B2"]["r"], 40, 6, 0, 0, 0, index["B2"]["f"]]]
     assert "B3" not in rh and "rh" not in shard["B2"]
     assert json.load(open(root / "condo_history.json")) == {"bust towers|1 main st": [["Cancelled", "2026-12-21"]],
-                                                                 "king place|5 king street west": [["In Progress", "2026-12-21"]]}
+                                                                 "king place|5 king street west": [["In Progress", "2026-12-21"]],
+                                                                 "old mill|1 mill st": [["In Progress", "2026-12-21"]]}
 
     # Same day again: nothing new. A week later with more claims: a second copy, shown on the profile.
     pdm.build(root=str(root), out_dir=str(out), today=TODAY, verbose=False)
@@ -551,6 +566,20 @@ def test_plan_adds_capped_inactive_backlog_oldest_first(tmp_path, monkeypatch):
     assert plan(3) == ["B2", "B3", "B4"]          # oldest first: 2024 cache, then 2025
     assert plan(10) == ["B1", "B2", "B3", "B4"]
     assert "B0" in [j[2] for j in scrape.plan_entities(builders, manifest, "all", 20, now=now)]
+
+
+def test_plan_refreshes_inactive_builders_with_something_to_show_first(tmp_path, monkeypatch):
+    monkeypatch.setattr(scrape, "ROOT", str(tmp_path))
+    condo = lambda status: {"builderSummary": [{}], "builderCondoProjects": [{"Condo Project Name": "Oak", "Project Status": status}]}
+    records = {"B0": {"builderSummary": [{"SUMM_TOTAL": 0}]}, "B1": {"builderSummary": [{"SUMM_CC": 2}]}, "B2": condo("Completed"), "B3": condo("In Progress"), "B4": {"builderSummary": [None]}}
+    for bid, data in records.items():
+        _write(tmp_path / "Builder" / f"{bid}.json", data)
+    assert [scrape.shown_for(records[b]) for b in ("B0", "B1", "B2", "B3", "B4")] == [0, 1, 1, 2, 0]
+    builders = [{"ACCOUNTNUMBER": b, "LICENSESTATUS": "Expired"} for b in records]
+    manifest = {f"Builder/{b}": f"2025-0{i + 1}-01T00:00:00Z" for i, b in enumerate(records)}          # B0 is the oldest
+    now = scrape.datetime(2026, 12, 21, tzinfo=scrape.timezone.utc)
+    jobs = scrape.plan_entities(builders, manifest, "priority", 27, now=now, inactive_max_age_days=180, inactive_cap=2)
+    assert sorted(j[2] for j in jobs) == ["B1", "B2", "B3"]                # an unfinished project isn't part of the capped batch
 
 
 def test_list_problems_refuses_a_shrunken_list():
@@ -910,6 +939,7 @@ def test_project_verdicts():
     assert judged() == "ok" and judged(st="Completed") == "info" and judged(st="Cancelled") == "bad"
     assert judged({**good, "st": "Expired"}) == "bad" and judged({**good, "st": "Expired"}, st="Completed") == "info"
     assert judged({**good, "r": 1.5}) == "warn" and judged(d={**detail, "wn": [[2, "Insolvency proceeding under way"]]}) == "bad"
+    assert judged({**good, "r": 1.5, "wd": 1}, {"sb": {**detail["sb"], "rng": [1.2, 5]}}) == "ok"            # too uncertain to count against it
     r = lambda kind, same: {"r": [[kind, "2026-01-02", "https://gtapreconwatch.ca/project/oak/", same, "Oak"]]}
     assert judged(x=r("receivership", 1)) == "bad" and judged(x=r("receivership", 0)) == "warn" and judged(x=r("stalled", 1)) == "warn"
     old = _project("Oak Towers", st="Pending")
@@ -931,6 +961,39 @@ def test_project_page_names_match_the_app():
     assert json.loads(subprocess.check_output([node, "-e", js], text=True)) == [f"project/{pages.slug(n)}-abc123.html" for n in names]
 
 
+def _app(js, *parts):
+    """Run a snippet with parts of the app's code: [from, up to] markers."""
+    node = shutil.which("node")
+    if not node:
+        pytest.skip("node not installed")
+    src = open(os.path.join(os.path.dirname(pdm.__file__), "docs", "app.js"), encoding="utf-8").read()
+    code = "\n".join(src[src.index(a):src.index(b, src.index(a))] for a, b in parts)
+    return json.loads(subprocess.check_output([node, "-e", f"{code}\nconsole.log(JSON.stringify({js}))"], text=True))
+
+
+def test_a_builders_verdict_is_the_same_in_the_app_and_on_its_page():
+    sb = {"h": 500, "cc": 0, "mi": 1, "ma": 0}
+    cases = [({"r": 3.5}, [3, 4], []), ({"r": 1.5}, [1.2, 2], []), ({"r": 1.5, "wd": 1}, [1.2, 5], []), ({"few": 1}, None, []),
+             ({"r": 3.5, "w": 1}, [3, 4], [[1, "Owes Tarion $1,834"]]), ({"r": 4.5, "w": 2}, [4, 5], [[2, "Insolvency proceeding under way"]]),
+             ({"r": 4.5, "w": 1, "st": "Licensed with Conditions"}, [4, 5], [[1, "Conditions on the licence"]])]
+    builders = [{"id": "B1", "k": "b", "n": "Acme Homes", "st": "Licensed", "_since": 2016, **b} for b, _, _ in cases]
+    app = _app(f"{json.dumps(builders)}.map(b => verdict(b).slice(0, 2))", ("const STATUS_TEXT", "const STATUS_GROUPS"),
+               ("function ratingLabel(", "// HCRA counts homes"), ("function verdict(b)", "// Licence and money problems are part"))
+    page = [pages.builder_html(b, {"sb": {**sb, "rng": rng} if rng else {}, "wn": wn}, []) for b, (_, rng, wn) in zip(builders, cases)]
+    assert [f'<div class="verdict {level}"><b>{html.escape(head)}</b>' in p for (level, head), p in zip(app, page)] == [True] * len(cases)
+    assert [level for level, _ in app] == ["ok", "warn", "ok", "ok", "warn", "bad", "warn"]
+    assert _app('verdict({k: "b", st: "Revoked"})[1]', ("const STATUS_TEXT", "const STATUS_GROUPS"), ("function verdict(b)", "// Licence and money problems are part")) == "Not licensed now"
+
+
+def test_a_search_puts_the_closest_name_first():
+    b = lambda i, n, **kw: {"id": i, "n": n, "k": "b", "h": 0, **kw}
+    found = [b("other", "Oak (Mattamy) Ltd.", h=900), b("city", "Smith Homes", c="Mattamy", h=5000), b("small", "Mattamy (Oak) Limited", gh=9000, h=10),
+             b("group", "Mattamy Homes", k="u", h=9000), b("trade", "123 Ontario Inc.", op="Mattamy Glen", h=20)]
+    order = _app(f"(l => (sortList(l, '', ['mattamy']), l.map(b => b.id)))({json.dumps(found)})",
+                 ("function homesOf(", "// ---------- data"), ("const byName", "// ---------- list rendering"))
+    assert order == ["group", "trade", "small", "other", "city"]
+
+
 def test_places_only_accept_the_right_street_and_town():
     at = lambda name, category="Street", lat=43.7, lng=-79.4: {"name": name, "category": category, "lat": lat, "lng": lng}
     def pick(addr, *found, town="Toronto"):
@@ -945,6 +1008,134 @@ def test_places_only_accept_the_right_street_and_town():
     assert pick("15 Oak Lane", at("Oak Circle, City Of Toronto, Ontario")) is None                      # another kind of street
     assert pick("15 Oak", at("15 Oak Circle, City Of Toronto, Ontario"))[2] == "address"
     assert places.queries("*") == places.queries("") == [] and places.queries("St. Clair Ave. W.")[0][0] == "ST CLAIR AVENUE WEST"
+
+
+def test_places_prefer_the_projects_own_municipality(monkeypatch):
+    at = lambda name, lat: {"name": name + ", Ontario", "category": "Street", "lat": lat, "lng": -80.5}
+    monkeypatch.setattr(places, "ask", lambda q: [at("1274 Bleams Road, Township Of Wilmot", 43.40), at("Bleams Road, City Of Kitchener", 43.41)])
+    assert places.locate("1274 Bleams Road", "Kitchener", [(43.42, -80.5)]) == [43.41, -80.5, "street"]
+    monkeypatch.setattr(places, "ask", lambda q: [at("Waterdown Road, City Of Burlington", 43.32)])
+    assert places.locate("909 North Waterdown Road", "Hamilton", [(43.32, -80.5)]) is None               # another road
+    assert places.locate("909 Waterdown Road", "Hamilton", [(43.32, -80.5)]) == [43.32, -80.5, "street"]   # a road on the border
+
+
+def test_thornhill_is_placed_by_address(monkeypatch):
+    at = lambda name, category="Street": {"name": name + ", Ontario", "category": category, "lat": 43.81, "lng": -79.42}
+    known = [at("7 Clark Avenue West, City Of Vaughan"), at("7 Clark Avenue, City Of Markham"), at("7161 Yonge Street, City Of Vaughan"),
+             at("Bathurst Street & Steeles Avenue West, City Of Toronto,City Of Vaughan", "Intersection"), at("Elm Road, City Of Markham"), at("Elm Road, City Of Vaughan")]
+    monkeypatch.setattr(places, "ask", lambda q: known)
+    town = lambda addr: (places.locate(addr, "Thornhill", [(43.81, -79.42)]) or [None])[-1]
+    assert town("7 Clark Ave. W.") == "Vaughan" and town("Bathurst St. & Steeles Ave. W.") == "Vaughan"
+    assert town("7161 Yonge St.") == town("7163 Yonge Street") == "Markham" and town("7162 Yonge St.") == "Vaughan"      # odd numbers are on the east side
+    assert town("5 Elm Rd.") is None and town("5 Oak Rd.") is None                        # in both, or in neither
+    x, y = {}, {}
+    pages.located(x, "7 Clark Ave. W.", "Thornhill", {places.place_key("7 Clark Ave. W.", "Thornhill"): ["2026-12-27", 43.81, -79.42, "address", "Vaughan"]})
+    pages.located(y, "1 Oak Rd.", "Ajax", {places.place_key("1 Oak Rd.", "Ajax"): ["2026-12-27", 43.81, -79.42, "address"]}, on_map=False)
+    assert x == {"at": [43.81, -79.42, "address"], "in": "Vaughan"} and y == {}
+    row = _project("Fir", city="Thornhill")
+    row[9] = {"in": "Markham"}
+    assert pages.about_town(row, _towns())[1] == tf.code_of("Markham", _towns()["by"])
+
+
+# ---- dead links ----------------------------------------------------------------------------
+@pytest.mark.parametrize("url, final, title, body, state", [
+    ("https://x.ca", "https://www.x.ca/en/", "Oak Homes", "", "open"), ("https://x.ca", "https://x.ca/", "Slot Gacor Hari Ini", "", "sold"),
+    ("https://x.ca", "https://www.hugedomains.com/domain_profile.cfm?d=x", "x", "", "sold"), ("https://x.ca", "https://x.ca/", "x.ca is for sale", "", "sold"),
+    ("https://x.ca", "https://x.ca/", "", '<script>window.location.href="/lander"</script>', "sold"), ("https://x.ca", "https://x.ca/", "New homes for sale in Ajax", "", "open"),
+    ("https://x.ca", "https://x.ca/", "Slotegraaf Construction, Specialists", "", "open"), ("https://x.ca", "https://x.ca/", "Welcome to nginx!", "", "down"),
+    ("https://x.ca", "http://x.ca/cgi-sys/suspendedpage.cgi", "One moment", "", "down"), ("https://x.ca/oak", "https://x.ca/", "Oak Homes", "", "down"),
+    ("https://x.ca", "https://x.ca/", "", '<meta http-equiv="refresh" content="0;URL=/cgi-sys/defaultwebpage.cgi">', "down"),
+    ("https://x.ca/oak", "https://oakhomes.ca/", "Oak", "", "open"), ("https://x.ca/", "https://x.ca/", "Coming soon", "", "open")])
+def test_what_a_link_leads_to(url, final, title, body, state):
+    assert lc.judge(url, final, f"<title>{title}</title><body>{body}" + "<p>text</p>") == state
+    assert lc.judge("https://x.ca", "https://x.ca/", "<title></title><body> </body>") == "down"                  # nothing on it
+    assert lc.judge("https://x.ca", "https://x.ca/", '<meta http-equiv=Refresh content="0; url=https://y.ca/">') == "open" == lc.judge("https://x.ca", "https://x.ca/", "<div id=app></div><script src=app.js></script>")
+
+
+def test_a_home_page_is_tried_four_ways(monkeypatch):
+    assert lc.variants("https://www.x.ca") == ["https://www.x.ca", "https://x.ca", "http://www.x.ca", "http://x.ca"]
+    assert lc.variants("http://x.ca/")[:2] == ["http://x.ca/", "https://x.ca/"] and lc.variants("https://x.ca/oak") == ["https://x.ca/oak"]
+    monkeypatch.setattr(lc, "allowed", lambda u: "secret" not in u)
+    monkeypatch.setattr(lc, "visit", lambda u: "open" if u == "http://x.ca" else "sold" if "y.ca" in u else "down")
+    assert lc.check("https://www.x.ca") == ("", "http://x.ca") and lc.check("https://y.ca") == ("sold", "") and lc.check("https://z.ca/oak") == ("down", "")
+    assert lc.check("https://secret.ca") == ("", "")                         # robots.txt refuses: can't tell, so it stays
+
+
+def test_a_link_is_down_after_two_failures():
+    first = lc.updated(None, ("down", ""), "2026-12-07")
+    assert first == ["2026-12-07", "", 1, ""] and lc.updated(first, ("down", ""), "2026-12-14") == ["2026-12-14", "down", 2, ""]
+    assert lc.updated(["2026-12-14", "down", 2, ""], ("", "http://x.ca"), "2026-12-21") == ["2026-12-21", "", 0, "http://x.ca"]
+    assert lc.updated(["2026-12-14", "", 0, ""], ("sold", ""), "2026-12-21")[1] == "sold"
+    today = date(2026, 12, 21)
+    assert lc.due("u", None, today) and lc.due("u", first, today) and not lc.due("u", ["2026-12-14", "", 0, ""], today)
+    assert lc.due("u", ["2026-11-01", "", 0, ""], today) and lc.due("u", ["2026-12-21", "", 1, ""], today, failing=True) and not lc.due("u", ["2026-11-01", "", 0, ""], today, failing=True)
+
+
+def test_a_bad_connection_doesnt_mark_everything_down(tmp_path, monkeypatch, capsys):
+    monkeypatch.setattr(lc, "ROOT", str(tmp_path))
+    monkeypatch.setattr(lc.time, "sleep", lambda s: None)
+    urls = [f"https://x{i}.ca" for i in range(60)]
+    monkeypatch.setattr(lc, "links", lambda: dict.fromkeys(urls, "site"))
+    before = {u: ["2026-01-01", "", 0, ""] if i < 30 else ["2026-01-01", "down", 3, ""] for i, u in enumerate(urls)}
+    _write(tmp_path / lc.OUT, before)
+    monkeypatch.setattr(lc, "check", lambda u: ("down", ""))
+    lc.main([])
+    assert "::warning::" in capsys.readouterr().out and json.load(open(tmp_path / lc.OUT)) == before
+    monkeypatch.setattr(lc, "check", lambda u: ("down", "") if urls.index(u) >= 30 else ("", ""))         # only the dead ones fail again
+    lc.main([])
+    after = json.load(open(tmp_path / lc.OUT))
+    assert after[urls[0]][1:3] == ["", 0] and after[urls[40]][1:3] == ["down", 4]
+
+
+def test_links_that_dont_work_are_left_out():
+    checked = {"https://a.ca": ["2026-12-27", "down", 2, ""], "https://b.ca": ["2026-12-27", "", 0, "http://b.ca"], "https://x.ca/elm": ["2026-12-27", "sold", 0, ""]}
+    assert pdm.mend("https://a.ca", checked) == ("", "down") and pdm.mend("https://b.ca", checked) == ("http://b.ca", "") and pdm.mend("https://c.ca", checked) == ("https://c.ca", "")
+    detail = {"A": {"web": "https://x.ca"}}
+    pages_ = {"x.ca": ["2026-12-22", "https://x.ca/homes", "Communities", 0, [["Elm", "https://x.ca/elm"], ["Oak", "https://x.ca/oak"]], {"Elm Towers": "https://x.ca/elm"}]}
+    pdm.add_sale_links([{"id": "A", "k": "b", "st": "Licensed"}], detail.get, pages_, checked)
+    assert detail["A"]["pl"] == [["Oak", "https://x.ca/oak"]] and detail["A"]["pg"] == ["https://x.ca/homes", "Communities"]
+    assert pdm.project_links([["Elm Towers", "In Progress", "", "", 0, "A", "", 0, ""]], detail.get, pages_, checked) == {}
+
+
+def test_every_link_on_the_site_is_checked():
+    want = lc.links()
+    assert {"site", "page", "news", "text"} == set(want.values()) and want["https://obd.hcraontario.ca/"] == "text" and not any("{" in u or " " in u for u in want)
+
+
+@pytest.mark.parametrize("group, companies, owed", [
+    ((7_467_794_572, 80_000_000), [(47_000_000, 41_000_000), (777_331, 860_814)], 47_777_331),      # claims from an unlisted company, but absurd
+    ((335_000, 335_000), [(43_267, 313_833)], 335_000),                                               # claims from an unlisted company
+    ((4_100_000, 2_350_000), [(1_000_000, 2_000_000), (8_128, 350_000)], 1_008_128),                  # the same claims, counted over and over
+    ((1_834, 26_327), [(1_834, 26_327)], 1_834), ((1_419_001, 1_257_258), [(0, 19_392)], 1_419_001), ((0, 0), [(3_438, 0)], 0)])
+def test_a_group_total_that_cannot_be_right_is_added_up_from_its_companies(group, companies, owed):
+    row = lambda v: {"owed": float(v[0]), "tca": float(v[1]), "tab": 0.0, "breach": float(v[0])}
+    own = row(group)
+    pdm.mend_debt(own, [row(c) for c in companies])
+    assert own["owed"] == own["breach"] == owed and own.get("hcra", owed) == group[0]
+
+
+# ---- old records -------------------------------------------------------------------------------
+@pytest.mark.parametrize("status, ended, old", [
+    ("In Progress", "1996-05-01", True), ("Pending", "2016-12-20", True), ("In Progress", "2016-12-22", False), ("In Progress", "2026-01-01", False),
+    ("In Progress", "", False), ("Completed", "1996-05-01", False), ("Cancelled", "1996-05-01", False)])
+def test_projects_nobody_closed(status, ended, old):
+    assert pages.never_closed(status, ended, "2026-12-21") is old
+    assert not pages.is_active(pages.OLD, "Oak") and not pages.worth_a_page([*_project("Oak", st=pages.OLD)[:9], {}], "2026-12-21")
+
+
+@pytest.mark.parametrize("ended, homes, units, old", [
+    ("2022-05-01", 80, 100, True), ("2022-05-01", 79, 100, False), ("2022-05-01", 0, 0, False), ("2026-06-01", 100, 100, False), ("", 100, 100, False)])
+def test_projects_whose_homes_were_delivered(ended, homes, units, old):
+    assert pages.never_closed("Pending", ended, "2026-12-21", homes, units) is old
+    assert pages.planned([{"u": 80, "st": "Pending"}, {"u": 20, "st": "Completed"}, {"u": 50, "st": "Cancelled"}]) == 100
+
+
+@pytest.mark.parametrize("homes, last, said", [(100, 2022, True), (100, 2025, False), (70, 2022, False), (400, 2022, False)])
+def test_a_project_that_may_be_finished_says_so(homes, last, said):
+    row = [*_project("Oak", st="Pending")[:8], "2024-01-28", {}]
+    detail = {"condos": [{"u": 100, "st": "Pending"}], "yr": [[last, homes, 0, 0, 0, 0], [2026, 0, 0, 0, 0, 0]]}
+    level, _, text = next(c for c in pages.checks(row, {"id": "B1", "k": "b", "n": "Oak Inc.", "st": "Licensed", "h": homes}, detail, "2026-12-21") if c[1] == "Status at HCRA")
+    assert ("may be finished already" in text and f"none after {last}" in text) is said and (level == "info") is said
 
 
 # ---- home types ----------------------------------------------------------------------------

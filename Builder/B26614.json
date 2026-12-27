@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B26614",
+            "Account_Number": "B26614",
             "Umbrella": "Radake Industries",
-            "Umbrella ID": "12539799",
-            "VB_NAME": "1180201 Ontario Inc.",
+            "Umbrella_ID": "12539799",
+            "VB_Name": "1180201 Ontario Inc.",
             "OPERATINGNAME": null,
             "CITY": "BURLINGTON",
-            "HCRA_INITIALLICENSEDATE": "1999-07-14",
+            "HCRA_INITIALLICENSEDATE": "1999-07-14 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2001-07-15 12:38:25.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2001-07-15T12:38:25.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1316 Dundas St.",
             "TELEPHONE": "(905) 336-3376",
@@ -18,18 +18,18 @@
             "WEBSITEURL": null,
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -113,15 +113,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "MAPLE KEYS SUBDIVISION",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "MAPLE KEYS SUBDIVISION",
+            "Project_Status": "Completed",
             "Location": "WATERDOWN",
             "Address": "222 Fellowes Court",
-            "# of Units": 30,
-            "# of Terminations": null,
+            "#_of_Units": 30,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2000-10-04"
+            "Last_Status_Update": "2000-10-04 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

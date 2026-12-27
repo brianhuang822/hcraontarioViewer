@@ -1,26 +1,26 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B43464",
+            "Account_Number": "B43464",
             "Umbrella": "LJM Developments",
-            "Umbrella ID": "12541272",
-            "VB_NAME": "LJM Developments (Grimsby) Inc.",
+            "Umbrella_ID": "12541272",
+            "VB_Name": "LJM Developments (Grimsby) Inc.",
             "OPERATINGNAME": null,
             "CITY": "Burlington",
-            "HCRA_INITIALLICENSEDATE": "2014-04-04",
+            "HCRA_INITIALLICENSEDATE": "2014-04-04 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2023-04-27 20:27:56.000 +0000",
-            "Expiry Date": "2023-04-05",
+            "HCRA_LICENSERENEWEDON": "2023-04-27T20:27:56.000Z",
+            "Expiry_Date": "2023-04-05 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1860 Appleby Line",
             "TELEPHONE": "289-245-1900",
             "FAX": "289-245-1901",
             "WEBSITEURL": "www.ljmdevelopments.ca",
             "EMAIL": "mahsan@ljmdevelopments.ca",
-            "ACCOUNTNUMBER": "B43464",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 205,
             "SUMM_TOTAL": 205,
@@ -206,25 +206,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Waterview Condominiums",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Waterview Condominiums",
+            "Project_Status": "Completed",
             "Location": "GRIMSBY",
             "Address": " 560 North Service Rd. ",
-            "# of Units": 178,
-            "# of Terminations": null,
+            "#_of_Units": 178,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-11-10"
+            "Last_Status_Update": "2020-11-10 00:00:00"
         },
         {
-            "Condo Project Name": "Waterview Condominiums",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Waterview Condominiums",
+            "Project_Status": "Completed",
             "Location": "GRIMSBY",
             "Address": "560 North Service Rd.",
-            "# of Units": 83,
-            "# of Terminations": null,
+            "#_of_Units": 83,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-08-15"
+            "Last_Status_Update": "2018-08-15 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

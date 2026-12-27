@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B45913",
+            "Account_Number": "B45913",
             "Umbrella": "Daniels",
-            "Umbrella ID": "8560",
-            "VB_NAME": "Daniels Leslieville Corporation",
+            "Umbrella_ID": "8560",
+            "VB_Name": "Daniels Leslieville Corporation",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2017-02-07",
+            "HCRA_INITIALLICENSEDATE": "2017-02-07 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2023-09-01 18:22:34.000 +0000",
-            "Expiry Date": "2023-10-02",
+            "HCRA_LICENSERENEWEDON": "2025-08-26T20:55:41.000Z",
+            "Expiry_Date": "2023-10-02 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "130 Queens Quay East",
             "TELEPHONE": "416-598-2129",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "danielshomes.ca",
             "EMAIL": "info@danielscorp.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -635,15 +635,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Logan",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Logan",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": " 899 Queen St., E. ",
-            "# of Units": 59,
-            "# of Terminations": null,
+            "#_of_Units": 59,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-10-25"
+            "Last_Status_Update": "2019-10-25 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

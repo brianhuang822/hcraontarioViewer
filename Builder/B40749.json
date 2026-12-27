@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B40749",
+            "Account_Number": "B40749",
             "Umbrella": "Fieldgate Developments",
-            "Umbrella ID": "3450",
-            "VB_NAME": "Yonge Colony Homes Limited",
+            "Umbrella_ID": "3450",
+            "VB_Name": "Yonge Colony Homes Limited",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2010-09-24",
+            "HCRA_INITIALLICENSEDATE": "2010-09-24 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2013-08-02 12:00:28.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2013-08-02T12:00:28.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "5400 Yonge St., 2nd Flr.",
             "TELEPHONE": "416-227-2220",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.fieldgatehomes.com",
             "EMAIL": "info@fieldgatehomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -1920,25 +1920,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Bond Lake",
-            "Project Status": null,
-            "Location": "RICHMOND HILL",
-            "Address": "9 Old Colony Rd.",
-            "# of Units": 12,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Bond Lake",
-            "Project Status": null,
+            "Condo_Project_Name": "Bond Lake",
+            "Project_Status": "Pending",
             "Location": "RICHMOND HILL",
             "Address": "15 Old Colony Rd.",
-            "# of Units": 33,
-            "# of Terminations": null,
+            "#_of_Units": 33,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
+        },
+        {
+            "Condo_Project_Name": "Bond Lake",
+            "Project_Status": "Pending",
+            "Location": "RICHMOND HILL",
+            "Address": "9 Old Colony Rd.",
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

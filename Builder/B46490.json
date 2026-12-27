@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46490",
+            "Account_Number": "B46490",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Six Ten Milton Corp.",
+            "Umbrella_ID": null,
+            "VB_Name": "Six Ten Milton Corp.",
             "OPERATINGNAME": null,
             "CITY": "BURLINGTON",
-            "HCRA_INITIALLICENSEDATE": "2017-12-01",
+            "HCRA_INITIALLICENSEDATE": "2017-12-01 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2021-05-01 04:15:13.000 +0000",
-            "Expiry Date": "2021-05-01",
+            "HCRA_LICENSERENEWEDON": "2021-05-01T04:15:13.000Z",
+            "Expiry_Date": "2021-05-01 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "4151 Morris Dr., Unit 8",
             "TELEPHONE": "905/639-2330",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.610condos.com",
             "EMAIL": "sutherland3@bellnet.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -93,20 +93,21 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "6Ten Condos",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "6Ten Condos",
+            "Project_Status": "Completed",
             "Location": "MILTON",
             "Address": " 610 Farmstead Dr. ",
-            "# of Units": 170,
-            "# of Terminations": null,
+            "#_of_Units": 170,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-06-25"
+            "Last_Status_Update": "2020-06-25 00:00:00"
         }
     ],
     "builderConditions": [
         {
-            "HCRA_DESCRIPTION": "As indicated on the Condominium Project Profile Form, you will\u00a0Jablonsky,\u00a0Ast\u00a0& Partners as the Structural Engineer for the above condominium project.",
+            "HCRA_DESCRIPTION": "As indicated on the Condominium Project Profile Form, you will Jablonsky, Ast & Partners as the Structural Engineer for the above condominium project.",
             "HCRA_EFFECTIVEDATE": null
         }
-    ]
+    ],
+    "builderNOPs": []
 }

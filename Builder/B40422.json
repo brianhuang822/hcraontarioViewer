@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B40422",
+            "Account_Number": "B40422",
             "Umbrella": "Context",
-            "Umbrella ID": "11848069",
-            "VB_NAME": "Library District Inc.",
+            "Umbrella_ID": "11848069",
+            "VB_Name": "Library District Inc.",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2010-04-23",
+            "HCRA_INITIALLICENSEDATE": "2010-04-23 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2015-04-24 12:00:21.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2015-04-24T12:00:21.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "229 Yonge St., Ste. 500",
             "TELEPHONE": "416-863-0202",
             "FAX": "416-863-9696",
             "WEBSITEURL": "www.context.ca",
             "EMAIL": "nthiessen@context.ca",
-            "ACCOUNTNUMBER": "B40422",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 363,
-            "SUMM_TOTAL": 363,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -319,15 +319,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Library District",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Library District",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "170 Fort York Blvd.",
-            "# of Units": 364,
-            "# of Terminations": null,
+            "#_of_Units": 364,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2014-09-23"
+            "Last_Status_Update": "2014-09-23 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

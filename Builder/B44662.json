@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44662",
+            "Account_Number": "B44662",
             "Umbrella": "Shyamora luxury Homes",
-            "Umbrella ID": "12540882",
-            "VB_NAME": "2335779 Ontario Inc.",
+            "Umbrella_ID": "12540882",
+            "VB_Name": "2335779 Ontario Inc.",
             "OPERATINGNAME": null,
             "CITY": "MISSISSAUGA",
-            "HCRA_INITIALLICENSEDATE": "2015-08-04",
+            "HCRA_INITIALLICENSEDATE": "2015-08-04 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2020-10-27 13:27:37.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2020-10-27T13:27:37.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "85 Prologis Blvd.,  Ste. 1",
             "TELEPHONE": "905/799-3003",
@@ -18,18 +18,18 @@
             "WEBSITEURL": " ",
             "EMAIL": "mkhudal@shyamora.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -132,15 +132,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "London Towns",
-            "Project Status": null,
+            "Condo_Project_Name": "London Towns",
+            "Project_Status": "Pending",
             "Location": "OAKVILLE",
             "Address": "78, 80, 82 Trafalgar Rd.",
-            "# of Units": 3,
-            "# of Terminations": null,
+            "#_of_Units": 3,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

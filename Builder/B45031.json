@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B45031",
+            "Account_Number": "B45031",
             "Umbrella": "Haven Development",
-            "Umbrella ID": "12544530",
-            "VB_NAME": "400 East Mall GP Inc.",
+            "Umbrella_ID": "12544530",
+            "VB_Name": "400 East Mall GP Inc.",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2017-01-03",
+            "HCRA_INITIALLICENSEDATE": "2017-01-03 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2024-01-04 06:00:05.000 +0000",
-            "Expiry Date": "2024-01-04",
+            "HCRA_LICENSERENEWEDON": "2024-01-04T06:00:05.000Z",
+            "Expiry_Date": "2024-01-04 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1275 Finch Ave. W. Ste. 803",
             "TELEPHONE": "905-851-1010",
@@ -18,13 +18,13 @@
             "WEBSITEURL": "www.havendevelopments.ca",
             "EMAIL": "adam.pells@havendevelopments.ca",
             "ACCOUNTNUMBER": "B45031",
-            "Total Outstanding Amount": 23390,
+            "Total_Outstanding_Amount": 0,
             "TAB": 0,
-            "BREACH": 23390,
+            "BREACH": 0,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 62,
             "SUMM_TOTAL": 62,
-            "SUMM_CC": 1,
+            "SUMM_CC": 2,
             "SUMM_MINOR": 1,
             "SUMM_MINOR_AMT": 20495,
             "SUMM_MAJOR": 0,
@@ -119,20 +119,21 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "400 East mall",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "400 East mall",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": " 400 East Mall ",
-            "# of Units": 62,
-            "# of Terminations": null,
+            "#_of_Units": 62,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-03-10"
+            "Last_Status_Update": "2022-03-10 00:00:00"
         }
     ],
     "builderConditions": [
         {
-            "HCRA_DESCRIPTION": "You agree to use\u00a0Skygrid\u00a0as the Project Manager for the\u00a0aforementioned condominium\u00a0project. Should circumstances change, you must inform Tarion and a new risk assessment to determine the terms and conditions for the project will\u00a0be\u00a0conducted.\u00a0",
+            "HCRA_DESCRIPTION": "You agree to use Skygrid as the Project Manager for the aforementioned condominium project. Should circumstances change, you must inform Tarion and a new risk assessment to determine the terms and conditions for the project will be conducted. ",
             "HCRA_EFFECTIVEDATE": null
         }
-    ]
+    ],
+    "builderNOPs": []
 }

@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B3334",
+            "Account_Number": "B3334",
             "Umbrella": "Braebury Homes",
-            "Umbrella ID": "3439",
-            "VB_NAME": "Braebury Homes Corporation",
+            "Umbrella_ID": "3439",
+            "VB_Name": "Braebury Homes Corporation",
             "OPERATINGNAME": null,
             "CITY": "KINGSTON",
-            "HCRA_INITIALLICENSEDATE": "1984-03-22",
+            "HCRA_INITIALLICENSEDATE": "1984-03-22 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2021-04-23 04:15:34.000 +0000",
-            "Expiry Date": "2021-04-23",
+            "HCRA_LICENSERENEWEDON": "2021-04-23T04:15:34.000Z",
+            "Expiry_Date": "2021-04-23 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "366 King St. E., Ste. 400",
             "TELEPHONE": "613-546-3400",
             "FAX": "613-546-4213",
             "WEBSITEURL": "braeburyhomes.com",
             "EMAIL": "headoffice@braeburyhomes.com",
-            "ACCOUNTNUMBER": "B3334",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 270,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": 153,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 270,
+            "SUMM_TOTAL": 153,
             "SUMM_CC": 3,
             "SUMM_MINOR": 1,
             "SUMM_MINOR_AMT": 12233,
@@ -110,25 +110,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "CRESCENT TOWERS",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "CRESCENT TOWERS",
+            "Project_Status": "Completed",
             "Location": "KINGSTON",
             "Address": "130 Wright Crescent",
-            "# of Units": 42,
-            "# of Terminations": null,
+            "#_of_Units": 42,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1994-11-10"
+            "Last_Status_Update": "1994-11-10 00:00:00"
         },
         {
-            "Condo Project Name": "CATARAQUI TERRACE",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "CATARAQUI TERRACE",
+            "Project_Status": "Completed",
             "Location": "KINGSTON",
             "Address": "675 Davis Drive",
-            "# of Units": 12,
-            "# of Terminations": null,
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1991-08-31"
+            "Last_Status_Update": "1991-08-31 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

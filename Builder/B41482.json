@@ -1,26 +1,26 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B41482",
+            "Account_Number": "B41482",
             "Umbrella": "Lamb Development",
-            "Umbrella ID": "12397209",
-            "VB_NAME": "Brant Park Inc.",
+            "Umbrella_ID": "12397209",
+            "VB_Name": "Brant Park Inc.",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2011-09-26",
+            "HCRA_INITIALLICENSEDATE": "2011-09-26 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2023-10-24 15:37:06.000 +0000",
-            "Expiry Date": "2021-09-27",
+            "HCRA_LICENSERENEWEDON": "2023-10-24T15:37:06.000Z",
+            "Expiry_Date": "2021-09-27 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "778 King St. W.",
             "TELEPHONE": "416/368-5262",
             "FAX": "416/368-5114",
             "WEBSITEURL": " ",
             "EMAIL": "warranty@lambdevcorp.com",
-            "ACCOUNTNUMBER": "B41482",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 236,
             "SUMM_TOTAL": 236,
@@ -295,15 +295,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Brant Park",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Brant Park",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "39 Brant St.",
-            "# of Units": 236,
-            "# of Terminations": null,
+            "#_of_Units": 236,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-04-07"
+            "Last_Status_Update": "2017-04-07 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

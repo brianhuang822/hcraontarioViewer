@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B40490",
+            "Account_Number": "B40490",
             "Umbrella": "Two Hundred",
-            "Umbrella ID": "12524032",
-            "VB_NAME": "One Rainsford Inc.",
+            "Umbrella_ID": "12524032",
+            "VB_Name": "One Rainsford Inc.",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2010-05-28",
+            "HCRA_INITIALLICENSEDATE": "2010-05-28 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2017-05-29 12:01:00.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2017-05-29T12:01:00.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "59 Waverley Rd.",
             "TELEPHONE": "416/839-4628",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.onerainsford.com",
             "EMAIL": "mitchell@mloft.ca",
             "ACCOUNTNUMBER": "B40490",
-            "Total Outstanding Amount": 407736,
+            "Total_Outstanding_Amount": 0,
             "TAB": 0,
-            "BREACH": 407736,
+            "BREACH": 0,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 11,
-            "SUMM_TOTAL": 11,
-            "SUMM_CC": 4,
-            "SUMM_MINOR": 3,
-            "SUMM_MINOR_AMT": 418023.78,
+            "SUMM_CONDO": 0,
+            "SUMM_TOTAL": 0,
+            "SUMM_CC": 1,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 407621.28,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 418023.78
+            "SUMM_TOTAL_CLAIMS": 407621.28
         }
     ],
     "builderPDOs": [
@@ -124,15 +124,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "One Rainsford",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "One Rainsford",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 1 Rainsford Rd. ",
-            "# of Units": 28,
-            "# of Terminations": null,
+            "Address": "1 Rainsford Rd.",
+            "#_of_Units": 28,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2015-04-01"
+            "Last_Status_Update": "2015-04-01 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

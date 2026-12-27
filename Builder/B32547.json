@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B32547",
+            "Account_Number": "B32547",
             "Umbrella": "Crystal Homes",
-            "Umbrella ID": "11345",
-            "VB_NAME": "Crystal Homes (Oakville) Corporation",
+            "Umbrella_ID": "11345",
+            "VB_Name": "Crystal Homes (Oakville) Corporation",
             "OPERATINGNAME": null,
             "CITY": "BURLINGTON",
-            "HCRA_INITIALLICENSEDATE": "2002-06-26",
+            "HCRA_INITIALLICENSEDATE": "2002-06-26 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2020-10-08 03:02:06.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2020-10-08T03:02:06.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "2031 James St.",
             "TELEPHONE": "905/574-4859",
             "FAX": "289/337-4050",
             "WEBSITEURL": " ",
             "EMAIL": null,
-            "ACCOUNTNUMBER": "B32547",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 34,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": 29,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 34,
+            "SUMM_TOTAL": 29,
             "SUMM_CC": 2,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -228,25 +228,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Upper Glen Abbey West - Phase 5",
-            "Project Status": null,
+            "Condo_Project_Name": "Upper Glen Abbey West - Phase 5",
+            "Project_Status": "Pending",
             "Location": "OAKVILLE",
             "Address": "2280 Baronwood Dr. (Units 76 To 99",
-            "# of Units": 24,
-            "# of Terminations": null,
+            "#_of_Units": 24,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         },
         {
-            "Condo Project Name": "THE BROWNSTONES",
-            "Project Status": null,
+            "Condo_Project_Name": "THE BROWNSTONES",
+            "Project_Status": "Pending",
             "Location": "OAKVILLE",
             "Address": "Baronwood Dr.",
-            "# of Units": 75,
-            "# of Terminations": null,
+            "#_of_Units": 75,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

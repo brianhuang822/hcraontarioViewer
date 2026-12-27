@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B40892",
+            "Account_Number": "B40892",
             "Umbrella": "Colony Park Homes",
-            "Umbrella ID": "12449933",
-            "VB_NAME": "260 Burton Street Inc.",
+            "Umbrella_ID": "12449933",
+            "VB_Name": "260 Burton Street Inc.",
             "OPERATINGNAME": null,
             "CITY": "CONCORD",
-            "HCRA_INITIALLICENSEDATE": "2010-10-27",
+            "HCRA_INITIALLICENSEDATE": "2010-10-27 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2016-10-28 12:01:09.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2016-10-28T12:01:09.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "450 Bowes Rd., Unit 5 & 6",
             "TELEPHONE": "905-738-8821",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.colonyparkhomes.ca",
             "EMAIL": "joseph@colonyparkhomes.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 21,
+            "SUMM_FREEHOLD": 4,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 21,
+            "SUMM_TOTAL": 4,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -129,15 +129,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "260 Burton Street",
-            "Project Status": null,
+            "Condo_Project_Name": "260 Burton Street",
+            "Project_Status": "Pending",
             "Location": "BARRIE",
             "Address": "260 Burton Ave.",
-            "# of Units": 26,
-            "# of Terminations": null,
+            "#_of_Units": 26,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

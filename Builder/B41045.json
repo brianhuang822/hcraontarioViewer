@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B41045",
+            "Account_Number": "B41045",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "M.A. Homes Ltd.",
+            "Umbrella_ID": null,
+            "VB_Name": "M.A. Homes Ltd.",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2011-03-28",
+            "HCRA_INITIALLICENSEDATE": "2011-03-28 00:00:00",
             "LICENCE_STATUS": "Refused",
-            "HCRA_LICENSERENEWEDON": "2021-01-19 03:37:07.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2021-01-19T03:37:07.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "90 Wingold Ave., Unit 1",
             "TELEPHONE": "416/454-8285",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.mahomes.ca",
             "EMAIL": "emil@tomacm.com",
             "ACCOUNTNUMBER": "B41045",
-            "Total Outstanding Amount": 180190.19,
+            "Total_Outstanding_Amount": 180190.19,
             "TAB": 0,
             "BREACH": 180190.19,
-            "SUMM_FREEHOLD": 12,
+            "SUMM_FREEHOLD": 3,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 12,
+            "SUMM_TOTAL": 3,
             "SUMM_CC": 2,
             "SUMM_MINOR": 1,
             "SUMM_MINOR_AMT": 88605,
@@ -71,5 +71,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

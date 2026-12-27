@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B45562",
+            "Account_Number": "B45562",
             "Umbrella": "Porter",
-            "Umbrella ID": "12547058",
-            "VB_NAME": "J.P. Development Corporation",
+            "Umbrella_ID": "12547058",
+            "VB_Name": "J.P. Development Corporation",
             "OPERATINGNAME": null,
             "CITY": "Odessa",
-            "HCRA_INITIALLICENSEDATE": "2017-10-05",
+            "HCRA_INITIALLICENSEDATE": "2017-10-05 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2018-10-05 13:00:23.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2018-10-05T13:00:23.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "5918 Hwy 2 Loyalist TP RR1",
             "TELEPHONE": "613/634-7333",
             "FAX": "613/507-8842",
             "WEBSITEURL": " ",
             "EMAIL": "jpdevelopments@bell.net",
-            "ACCOUNTNUMBER": "B45562",
-            "Total Outstanding Amount": 26911.89,
-            "TAB": 0,
-            "BREACH": 26911.89,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 2,
             "SUMM_CONDO": 0,
             "SUMM_TOTAL": 2,
             "SUMM_CC": 1,
-            "SUMM_MINOR": 2,
-            "SUMM_MINOR_AMT": 23011.44,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 28511.44,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 23011.44
+            "SUMM_TOTAL_CLAIMS": 28511.44
         }
     ],
     "builderPDOs": [
@@ -59,8 +59,8 @@
         {
             "CHARGE_ID": "CHA108743",
             "CHARGE_AGAINST": "J.P. Development Corporation",
-            "CHARGE_DATE": "2016-07-29",
-            "DISPOSITION_DATE": "2017-02-15",
+            "CHARGE_DATE": "7/29/2016",
+            "DISPOSITION_DATE": "2/15/2017",
             "THE_FINE_": "5000",
             "CHARGE_TYPE": "ONHWPA - Sec 6 - Illegally acted as a Vendor of a New Home",
             "VICTIM_SURCHARGE_AMOUNT_": "1250",
@@ -68,7 +68,7 @@
             "DISPOSITION_TYPE": "Convicted Fine",
             "INVESTIGATION_": "9326772",
             "ORGANIZATION_NAME": "J.P. Development Corporation",
-            "PERSON_NAME": " ",
+            "PERSON_NAME": null,
             "CITY_OFFENCE": "Yarker, ON",
             "CITY_DEFENCE": "Kingston, ON",
             "VB_NUMBER": "B45562",
@@ -83,7 +83,7 @@
             "DEFENDANT_FIRST_NAME": "NULL",
             "DEFENDANT_LAST_NAME": "NULL",
             "CONVICTION_DESCRIPTION": "ONHWPA - Sec 6 - Illegally acted as a Vendor of a New Home",
-            "FROM_OFFENCE_DATE": "2015-08-29",
+            "FROM_OFFENCE_DATE": "8/29/2015",
             "TO_OFFENCE_DATE": "NULL",
             "RESULT_FROM_TRIAL": "No",
             "TOTAL_FINE_AMOUNT": "6250",
@@ -123,5 +123,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

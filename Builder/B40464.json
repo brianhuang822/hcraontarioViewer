@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B40464",
+            "Account_Number": "B40464",
             "Umbrella": "BSAR Group",
-            "Umbrella ID": "12510137",
-            "VB_NAME": "BSAR (Beverley) Ltd.",
+            "Umbrella_ID": "12510137",
+            "VB_Name": "BSAR (Beverley) Ltd.",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2010-05-14",
+            "HCRA_INITIALLICENSEDATE": "2010-05-14 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2021-07-08 19:55:23.000 +0000",
-            "Expiry Date": "2020-10-02",
+            "HCRA_LICENSERENEWEDON": "2021-07-08T19:55:23.000Z",
+            "Expiry_Date": "2020-10-02 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "250-36 Toronto Street",
             "TELEPHONE": "416/368-3400",
             "FAX": "416-368-3501",
             "WEBSITEURL": "www.bsargroup.com",
             "EMAIL": "thershberg@bsargroup.com",
-            "ACCOUNTNUMBER": "B40464",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 91,
-            "SUMM_TOTAL": 91,
+            "SUMM_CONDO": 13,
+            "SUMM_TOTAL": 13,
             "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -91,15 +91,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "12 Degrees",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "12 Degrees",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "15 Beverley St.",
-            "# of Units": 96,
-            "# of Terminations": null,
+            "#_of_Units": 96,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2015-12-02"
+            "Last_Status_Update": "2015-12-02 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

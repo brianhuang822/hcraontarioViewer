@@ -1,26 +1,26 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44328",
+            "Account_Number": "B44328",
             "Umbrella": "Primont",
-            "Umbrella ID": "3631",
-            "VB_NAME": "Primont Homes (Mount Pleasant II) Inc.",
+            "Umbrella_ID": "3631",
+            "VB_Name": "Primont Homes (Mount Pleasant II) Inc.",
             "OPERATINGNAME": null,
             "CITY": "RICHMOND HILL",
-            "HCRA_INITIALLICENSEDATE": "2015-03-25",
+            "HCRA_INITIALLICENSEDATE": "2015-03-25 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2019-03-26 13:00:01.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2019-03-26T13:00:01.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "9130 Leslie St., Ste. 301",
             "TELEPHONE": "905/770-7002",
             "FAX": "905/770-9798",
             "WEBSITEURL": "www.primonthomes.com",
             "EMAIL": "primont@primonthomes.com",
-            "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
-            "TAB": null,
-            "BREACH": null,
+            "ACCOUNTNUMBER": "B44328",
+            "Total_Outstanding_Amount": 0,
+            "TAB": 0,
+            "BREACH": 0,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 195,
             "SUMM_TOTAL": 195,
@@ -559,15 +559,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Newtons at Mount Pleasant",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Newtons at Mount Pleasant",
+            "Project_Status": "Completed",
             "Location": "BRAMPTON",
-            "Address": " 200 Veterans Dr. ",
-            "# of Units": 195,
-            "# of Terminations": null,
+            "Address": "200 Veterans Dr.",
+            "#_of_Units": 195,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-12-07"
+            "Last_Status_Update": "2018-12-07 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

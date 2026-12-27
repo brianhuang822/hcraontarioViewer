@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B41711",
+            "Account_Number": "B41711",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Lafleur De La Capitale Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Lafleur De La Capitale Inc.",
             "OPERATINGNAME": null,
             "CITY": "Ottawa",
-            "HCRA_INITIALLICENSEDATE": "2012-02-23",
+            "HCRA_INITIALLICENSEDATE": "2012-02-23 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2023-02-24 06:00:13.000 +0000",
-            "Expiry Date": "2023-02-24",
+            "HCRA_LICENSERENEWEDON": "2023-02-24T06:00:13.000Z",
+            "Expiry_Date": "2023-02-24 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "132 General Avenue",
             "TELEPHONE": "819-778-1800",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.lafleur.ca",
             "EMAIL": "info@lafleur.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -93,15 +93,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Bolton Carriage Homes",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Bolton Carriage Homes",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": "52-54 Bolton Rd.",
-            "# of Units": 3,
-            "# of Terminations": null,
+            "#_of_Units": 3,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-05-01"
+            "Last_Status_Update": "2019-05-01 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

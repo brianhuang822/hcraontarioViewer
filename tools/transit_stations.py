@@ -34,11 +34,11 @@ LINES = {       # name in the data: (name here, state, or None to use the data's
     "Scarborough Subway Extension": ("Line 2 subway extension", "c"), "Yonge North Subway Extension": ("Line 1 subway extension", "c"),
     "Eglinton Crosstown West Extension": ("Line 5 extension", "c"), "Hamilton B-Line LRT": ("Hamilton light rail", "p"),
     "Eglinton East LRT": ("Eglinton East light rail", "p"), "ION LRT (Stage 2)": ("ION light rail to Cambridge", "p")}
-GO = {"Caledonia": "c", "Mount Dennis": "o", "Confederation": "o", "Grimsby": "c", "Bloor-Lansdowne": "c", "St. Clair-Old Weston": "c", "East Harbour": "c",
+GO = {"Stratford": "o", "Caledonia": "c", "Mount Dennis": "o", "Confederation": "o", "Grimsby": "c", "Bloor-Lansdowne": "c", "St. Clair-Old Weston": "c", "East Harbour": "c",
       "Highway 27 / Woodbine": "c", "Ritson Road": "c", "Thornton’s Corners East": "c", "Courtice": "c", "Bowmanville": "c",
       "Finch-Kennedy": "h", "King-Liberty": "h", "Park Lawn": "h",      # deferred by Toronto council in 2024; paused with its development
       "Innisfil": "p", "Mulock": "p", "Kirby": "p", "Breslau": "p", "Beamsville": "p", "Milton-Trafalgar": "p"}
-SKIP = {("Kitchener", "Stratford"), ("Kitchener", "St. Marys"), ("Kitchener", "London"),       # GO trains stopped in 2023
+SKIP = {("Kitchener", "St. Marys"), ("Kitchener", "London"),       # GO trains stopped in 2023; Stratford's came back July 6, 2026
         ("Barrie", "Spadina-Front"), ("Yonge North Subway Extension", "Cummer/Drewry"),       # no longer in the plans
         ("Scarborough Subway Extension", "Kennedy"), ("Eglinton Crosstown West Extension", "Mount Dennis"), ("Eglinton East LRT", "Kennedy")}     # open: where the extension starts
 FIX = {"Highway 27 / Woodbine": "Woodbine", "Eglinton West": "Cedarvale", "Science Centre": "Don Valley", "Thornton’s Corners East": "Thornton’s Corners",

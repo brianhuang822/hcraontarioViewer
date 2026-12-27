@@ -39,7 +39,7 @@ FIR = {"slc.26A.L0010.C01.03": "tax", "slc.26A.L0010.C01.18": "value", "slc.26A.
 KIND = re.compile(r" (?:C|T|Tp|V|M|ST|County)$")
 
 # Villages and former towns, besides those in project_places. That list is also used to spot towns in the text of builders'
-# pages, where names like Bath would do harm. Places in two municipalities (Thornhill) are left out.
+# pages, where names like Bath would do harm. Places in two municipalities (project_places.SPLIT) are left out.
 ALSO = {"Georgian Bluffs": "kemble", "Russell": "embrun", "North Dumfries": "ayr", "North Grenville": "kemptville", "West Perth": "mitchell", "North Perth": "listowel",
         "Kawartha Lakes": "fenelon falls", "Trent Hills": "warkworth|campbellford", "Markham": "unionville", "Dysart et al": "haliburton", "Lucan Biddulph": "lucan",
         "Saugeen Shores": "southampton", "Georgian Bay": "port severn", "East Zorra-Tavistock": "tavistock|innerkip", "Huron-Kinloss": "ripley", "The Blue Mountains": "clarksburg",

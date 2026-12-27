@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B40909",
+            "Account_Number": "B40909",
             "Umbrella": "Highland Homes",
-            "Umbrella ID": "12539736",
-            "VB_NAME": "2252565  Ontario Limited",
+            "Umbrella_ID": "12539736",
+            "VB_Name": "2252565  Ontario Limited",
             "OPERATINGNAME": "Highland Homes",
             "CITY": "LONDON",
-            "HCRA_INITIALLICENSEDATE": "2010-12-17",
+            "HCRA_INITIALLICENSEDATE": "2010-12-17 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2018-12-18 14:00:05.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2018-12-18T14:00:05.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "521 Nottinghill Rd., Ste. 7",
             "TELEPHONE": "519-657-2510",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.HIGHLAND-HOMES.ca",
             "EMAIL": "jaclyn@incon.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 5,
+            "SUMM_FREEHOLD": 1,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 5,
+            "SUMM_TOTAL": 1,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -125,5 +125,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

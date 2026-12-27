@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B40609",
+            "Account_Number": "B40609",
             "Umbrella": "Greenpark Homes",
-            "Umbrella ID": "1489",
-            "VB_NAME": "Anagni Homes Ltd.",
+            "Umbrella_ID": "1489",
+            "VB_Name": "Anagni Homes Ltd.",
             "OPERATINGNAME": "Greenpark Homes",
             "CITY": "CONCORD",
-            "HCRA_INITIALLICENSEDATE": "2010-09-16",
+            "HCRA_INITIALLICENSEDATE": "2010-09-16 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2018-05-26 12:00:52.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2018-05-26T12:00:52.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "8700 Dufferin St.",
             "TELEPHONE": "416-661-5989",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.greenparkhomes.com",
             "EMAIL": "service@greenparkhomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 245,
-            "SUMM_TOTAL": 245,
+            "SUMM_CONDO": 223,
+            "SUMM_TOTAL": 223,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -3781,25 +3781,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Upper Village",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Upper Village",
+            "Project_Status": "Completed",
             "Location": "MARKHAM",
             "Address": "9506 Hwy 48",
-            "# of Units": 219,
-            "# of Terminations": null,
+            "#_of_Units": 219,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-12-15"
+            "Last_Status_Update": "2016-12-15 00:00:00"
         },
         {
-            "Condo Project Name": "The Upper Village",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Upper Village",
+            "Project_Status": "Completed",
             "Location": "MARKHAM",
             "Address": "9500 Markham Road",
-            "# of Units": 215,
-            "# of Terminations": null,
+            "#_of_Units": 215,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2013-12-17"
+            "Last_Status_Update": "2013-12-17 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

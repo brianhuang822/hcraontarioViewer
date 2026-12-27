@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B33806",
+            "Account_Number": "B33806",
             "Umbrella": "Baywood Homes",
-            "Umbrella ID": "3437",
-            "VB_NAME": "Baywood Homes (New England PH2A) Inc.",
+            "Umbrella_ID": "3437",
+            "VB_Name": "Baywood Homes (New England PH2A) Inc.",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2003-09-10",
+            "HCRA_INITIALLICENSEDATE": "2003-09-10 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2015-09-30 12:00:31.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2015-09-30T12:00:31.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "247 Ellerslie Ave.",
             "TELEPHONE": "416-633-7333",
             "FAX": "416-633-7491",
             "WEBSITEURL": "www.baywoodhomes.com",
             "EMAIL": "fcanon@baywoodhomes.com",
-            "ACCOUNTNUMBER": "B33806",
-            "Total Outstanding Amount": 77987.41,
-            "TAB": 0,
-            "BREACH": 77987.41,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 0,
             "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 39,
-            "SUMM_MINOR_AMT": 460102.6,
+            "SUMM_CC": 23,
+            "SUMM_MINOR": 22,
+            "SUMM_MINOR_AMT": 240900,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 460102.6
+            "SUMM_TOTAL_CLAIMS": 240900
         }
     ],
     "builderPDOs": [
@@ -347,5 +347,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

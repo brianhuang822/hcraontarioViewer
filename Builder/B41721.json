@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B41721",
+            "Account_Number": "B41721",
             "Umbrella": "Matas Homes",
-            "Umbrella ID": "11876587",
-            "VB_NAME": "Evian Townes Inc.",
+            "Umbrella_ID": "11876587",
+            "VB_Name": "Evian Townes Inc.",
             "OPERATINGNAME": null,
             "CITY": "OAKVILLE",
-            "HCRA_INITIALLICENSEDATE": "2012-10-17",
+            "HCRA_INITIALLICENSEDATE": "2012-10-17 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2016-10-13 19:54:24.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2016-10-13T19:54:24.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1075 Roxborough Dr.",
             "TELEPHONE": "905/465-4442",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.matashomes.com",
             "EMAIL": "customercare@matashomes.com",
             "ACCOUNTNUMBER": "B41721",
-            "Total Outstanding Amount": 724851.7,
-            "TAB": 139002.97,
-            "BREACH": 585848.73,
+            "Total_Outstanding_Amount": 724887.56,
+            "TAB": 140008.47,
+            "BREACH": 584879.09,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 14,
-            "SUMM_TOTAL": 14,
+            "SUMM_CONDO": 11,
+            "SUMM_TOTAL": 11,
             "SUMM_CC": 30,
-            "SUMM_MINOR": 13,
-            "SUMM_MINOR_AMT": 718195.13,
+            "SUMM_MINOR": 25,
+            "SUMM_MINOR_AMT": 717189.63,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 718195.13
+            "SUMM_TOTAL_CLAIMS": 717189.63
         }
     ],
     "builderPDOs": [
@@ -247,15 +247,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Evian",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Evian",
+            "Project_Status": "Completed",
             "Location": "BURLINGTON",
             "Address": "507-515 Elizabeth St.",
-            "# of Units": 14,
-            "# of Terminations": null,
+            "#_of_Units": 14,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-07-18"
+            "Last_Status_Update": "2016-07-18 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

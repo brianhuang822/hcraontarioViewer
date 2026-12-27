@@ -5,7 +5,8 @@
 
 The model's settings are refitted here on earlier years only, so nothing it is tested on helped to choose them.
 Compares rating_model.py with this site's first method (average problem rate, no year, size or group
-modelling), shows what the years-in-business points cost or add, and how often the likely range holds.
+modelling), shows what the years-in-business points cost or add, how often the likely range holds, and what
+happened to builders whose score the site shows in grey because that range is so wide.
 Uses the saved yearly.json and docs/data, no network.
 
 Limits: company groups and past claims are as HCRA lists them today, not as they were at each cutoff.
@@ -18,6 +19,7 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path[:0] = [ROOT, os.path.join(ROOT, "tools")]
+import process_data as pd  # noqa: E402
 import rating_model as rm  # noqa: E402
 
 LAST = 2026
@@ -101,6 +103,7 @@ def main():
     print(f"Tested on the two years after {' and '.join(map(str, TEST))}")
     results = {"established builders (25+ homes)": [], "all builders": []}
     rng = random.Random(1)
+    shown = {}                                       # (score band, grey?): what came later, by the score the site would have shown
     held = {0: [], 2: [], 5: []}                     # at least this many past problems: inside the range?
     for cut in TEST:
         model = rm.Model(records, groups, cut + 1.0, since, params)
@@ -113,6 +116,10 @@ def main():
             if model.size(i) <= 0 or exp < 1e-6:
                 continue
             seen = sum(y.get(k, (0,) * 4)[1] for k in ahead)
+            wr = pd.warranty_result(model, i, "b")
+            if isinstance(wr, dict):
+                band = "below 2" if round(wr["s"], 1) < 2 else "2 to 3.9" if round(wr["s"], 1) < 4 else "4 and up"
+                shown.setdefault((band, pd.unsure([round(wr["lo"], 1), round(wr["hi"], 1)])), []).append((g or i, min(seen, max(10, 5 * exp)), exp))
             k, r = model.posterior(i)
             record = model.record_score(k / r)
             row = (cut, g or i, k / r, old[i], min(seen, max(10, 5 * exp)), exp, -(record + model.age_points(i)))
@@ -153,6 +160,21 @@ def main():
     print(f"\nThe {rm.RANGE:.0%} range held for " + ", ".join(
         f"{sum(v) / len(v):.0%} of {'established builders' if not past else f'those with {past}+ past problems'} ({len(v):,})"
         for past, v in held.items()))
+
+    every = [r for rows in shown.values() for r in rows]
+    avg = sum(r[1] for r in every) / sum(r[2] for r in every)
+    print("\nLater conciliations by the score shown, against the average:")
+    for (band, grey), rows in sorted(shown.items()):
+        units = {}
+        for u, a, b in rows:
+            units.setdefault(u, []).append((a, b))
+        units, boots = list(units.values()), []
+        for _ in range(200):
+            pick = [x for _ in units for x in rng.choice(units)]
+            boots.append(sum(a for a, _ in pick) / sum(b for _, b in pick) / avg)
+        boots.sort()
+        print(f"    {band:8} {'grey' if grey else 'firm'}: {sum(r[1] for r in rows) / sum(r[2] for r in rows) / avg:.2f}x (95% range {boots[5]:.2f} to {boots[194]:.2f}), "
+              f"{sum(r[1] == 0 for r in rows) / len(rows):.0%} had none ({len(rows):,})")
 
 
 if __name__ == "__main__":

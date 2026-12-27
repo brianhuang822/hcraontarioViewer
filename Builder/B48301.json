@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48301",
+            "Account_Number": "B48301",
             "Umbrella": "Elevate Living",
-            "Umbrella ID": "12552450",
-            "VB_NAME": "2575115 Ontario Inc. ",
+            "Umbrella_ID": "12552450",
+            "VB_Name": "2575115 Ontario Inc. ",
             "OPERATINGNAME": null,
             "CITY": "THOROLD",
-            "HCRA_INITIALLICENSEDATE": "2020-09-11",
+            "HCRA_INITIALLICENSEDATE": "2020-09-11 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2021-09-12 04:15:14.000 +0000",
-            "Expiry Date": "2021-09-12",
+            "HCRA_LICENSERENEWEDON": "2021-09-12T04:15:14.000Z",
+            "Expiry_Date": "2021-09-12 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "13 Carleton St. South",
             "TELEPHONE": "905/246-8097",
@@ -18,7 +18,7 @@
             "WEBSITEURL": " ",
             "EMAIL": "drew@tothgroup.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 10,
@@ -96,15 +96,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Aspen Common",
-            "Project Status": null,
+            "Condo_Project_Name": "Aspen Common",
+            "Project_Status": "Pending",
             "Location": "ST. CATHARINES",
             "Address": " 125 Rykert Street ",
-            "# of Units": 10,
-            "# of Terminations": null,
+            "#_of_Units": 10,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

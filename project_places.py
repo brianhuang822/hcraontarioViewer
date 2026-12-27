@@ -11,7 +11,7 @@ without the house number is kept as "street", which the map shows as approximate
 A pin has no address to compare, so it only counts near the community's town, and not at an office of its builder.
 
 project_places.json: {"address|city": [checked, latitude, longitude, "address", "street", "corner" or "pin"] or [checked]}
-For a pin the key starts with its latitude and longitude.
+For a pin the key starts with its latitude and longitude. An address in SPLIT also has the municipality it's in at the end.
 
 Contains information licensed under the Open Government Licence - Canada (https://open.canada.ca/en/open-government-licence-canada).
 Standard library only. If the service is down the old file is kept, so a refresh never fails on this.
@@ -52,16 +52,20 @@ INSIDE = {"Toronto": "scarborough|etobicoke|north york|east york|york|weston|wil
           "Whitchurch-Stouffville": "stouffville", "Whitby": "brooklin", "Caledon": "bolton|caledon east", "New Tecumseth": "alliston|tottenham",
           "Bradford West Gwillimbury": "bradford|west gwillimbury|bondhead", "East Gwillimbury": "holland landing|sharon|mount albert|queensville", "King": "king city|schomberg|nobleton",
           "Georgina": "keswick|sutton|jacksons point", "Pelham": "fonthill", "Lincoln": "beamsville|vineland|jordan station", "West Lincoln": "smithville",
-          "Fort Erie": "ridgeway|crystal beach", "Brant": "paris", "Centre Wellington": "fergus|elora", "Prince Edward": "picton|wellington",
+          "Fort Erie": "ridgeway|crystal beach", "Brant": "paris", "Centre Wellington": "fergus|elora|west garafraxa", "Prince Edward": "picton|wellington",
           "The Blue Mountains": "blue mountains|thornbury|craigleith", "Haldimand": "caledonia|dunnville|jarvis|townsend", "Norfolk": "simcoe|port dover|delhi|port rowan",
           "Kawartha Lakes": "lindsay|bobcaygeon|kirkfield", "Middlesex Centre": "komoka|kilworth|kilworth heights|ilderton", "Clarence-Rockland": "rockland|clarence",
           "Scugog": "port perry", "Wilmot": "new hamburg|baden", "Woolwich": "elmira", "Niagara-On-The-Lake": "niagara on the lake|st. davids|virgil",
-          "Central Elgin": "port stanley|belmont", "Loyalist": "amherstview|odessa", "Greater Napanee": "napanee", "Selwyn": "lakefield", "Saugeen Shores": "port elgin",
+          "Central Elgin": "port stanley|belmont", "Loyalist": "amherstview|odessa", "Greater Napanee": "napanee", "Selwyn": "lakefield", "Saugeen Shores": "port elgin|saugeen", "Ramara": "longford", "Trent Hills": "hastings",
           "Clearview": "creemore|stayner|nottawa", "Mapleton": "drayton|moorefield", "Springwater": "midhurst|elmvale|minesing", "Perth East": "shakespeare|milverton",
           "North Middlesex": "ailsa craig|parkhill", "West Elgin": "rodney|west lorne", "Greater Sudbury": "hanmer|val caron|chelmsford|azilda", "South-West Oxford": "mount elgin",
           "Zorra": "thamesford|embro", "St. Clair": "corunna|courtright", "Oro-Medonte": "craighurst|horseshoe valley", "Alnwick/Haldimand": "grafton", "Hamilton Township": "baltimore",
           "Plympton-Wyoming": "wyoming|camlachie", "Essa": "angus", "Guelph/Eramosa": "rockwood", "Wellington North": "arthur|mount forest", "Thames Centre": "dorchester"}
 TOWN = {v: k for k, vs in INSIDE.items() for v in vs.split("|")}
+# Places that are in two municipalities. The service files each street under its own, which tells where an address is.
+SPLIT = {"thornhill": ("Vaughan", "Markham")}
+BORDER = {"thornhill": ("YONGE", "Vaughan", "Markham")}     # the street between them: even numbers are in the first, odd ones in the second
+BY_HAND = {"10 gatineau drive|thornhill": "Vaughan"}         # on a street the service doesn't know yet
 # Places the service knows by another name, or only by their main village.
 SEAT = {"brant": "County of Brant", "norfolk": "Norfolk County", "king": "King City", "springwater": "Midhurst", "sudbury": "Greater Sudbury", "st thomas": "St. Thomas",
         "sault ste marie": "Sault Ste. Marie", "west lincoln": "Smithville", "north dumfries": "Ayr", "muskoka lakes": "Port Carling", "georgian bay": "Port Severn"}
@@ -105,6 +109,10 @@ def km(a, b):
     return 6371 * math.hypot(x, math.radians(b[0] - a[0]))
 
 
+def in_town(result, town):
+    return result.get("name", "").partition(", ")[2].lower().split(",")[0].endswith(town.lower())
+
+
 def pick(results, number, streets, centre, town=""):
     """[latitude, longitude, kind] of the first result that really is this address, or None. town: the project's municipality."""
     for r in results:
@@ -126,6 +134,8 @@ def pick(results, number, streets, centre, town=""):
         kind = "corner" if len(streets) > 1 else "address" if number and number in got else "street"
         if len(streets) > 1 and r["category"] != "Intersection":
             continue
+        if town and kind == "street" and not in_town(r, town) and got != set(streets[0]):
+            continue                                    # Waterdown Road in the next town isn't North Waterdown Road
         return [round(at[0], 5), round(at[1], 5), kind]
     return None
 
@@ -161,14 +171,38 @@ def centre_of(city):
     return []
 
 
+def split(addr, city, centres):
+    """locate() for a city in SPLIT, with the municipality at the end: the one that knows the address best. None if neither does, or both equally."""
+    found = []
+    for town in SPLIT[city.strip().lower()]:
+        others = {t.lower() for t in SPLIT[city.strip().lower()]} - {town.lower()}
+        for text, number, streets in queries(addr):
+            filed = [r for r in ask(f"{text}, {town}, Ontario") if town.lower() in r.get("name", "").lower().partition(", ")[2]
+                     and not any(t in r["name"].lower().partition(", ")[2] for t in others)         # a corner on the border is in both
+                     and {d for s in streets for d in s} & WAYS <= set(words(r["name"].partition(", ")[0]))]       # Clark Avenue West is in one, Clark Avenue in the other
+            hit = next((h for h in (pick(filed, number, streets, c) for c in centres) if h), None)
+            if hit:
+                found.append([*hit, town])
+                break
+    exact = [f for f in found if f[2] != "street"] or found
+    border, even, odd = BORDER.get(city.strip().lower(), ("", "", ""))
+    numbers = [int(n) for _, n, streets in queries(addr) if n and border in streets[0]]
+    if exact and numbers and border:            # the service has the middle of the road, so it can't tell the sides apart
+        return [*exact[0][:3], odd if numbers[0] % 2 else even]
+    return exact[0] if len(exact) == 1 else None
+
+
 def locate(addr, city, centres):
-    for text, number, streets in queries(addr):
-        results = ask(f"{text}, {town_of(city)}, Ontario")
+    if city.strip().lower() in SPLIT:
+        return split(addr, city, centres)
+    town, asked = town_of(city), []
+    for text, number, streets in queries(addr):         # first in the municipality itself: 1274 Bleams Road exists in two
+        asked.append((ask(f"{text}, {town}, Ontario"), number, streets))
         for centre in centres:
-            found = pick(results, number, streets, centre, town_of(city))
+            found = pick([r for r in asked[-1][0] if in_town(r, town)], number, streets, centre, town)
             if found:
                 return found
-    return None
+    return next((found for results, number, streets in asked for centre in centres if (found := pick(results, number, streets, centre, town))), None)
 
 
 PIN = re.compile(r"(\d\d\.\d+), (-\d\d\.\d+)")
@@ -201,7 +235,8 @@ def locate_pin(spot, town, centres, near_offices):
 
 
 def wanted(root=ROOT):
-    """{key: (address, city)} of every project the map can show, from the last build and the latest reports.
+    """{key: (address, city)} of every project the map can show, from the last build and the latest reports, and of finished ones with
+    a page in a city in SPLIT.
     For a pin there's a third item, the builder's offices."""
     out, builder = {}, {}
     try:
@@ -209,7 +244,7 @@ def wanted(root=ROOT):
             for p in json.load(f):
                 if p[9].get("u"):
                     builder[p[9]["u"]] = p[5]
-                if p[1].startswith(("Pending", "In Progress")) and p[2] and p[3] not in ("", "*"):
+                if (p[1].startswith(("Pending", "In Progress")) or "h" in p[9] and p[2].strip().lower() in SPLIT) and p[2] and p[3] not in ("", "*"):
                     out[place_key(p[3], p[2])] = (p[3], p[2])
         with open(os.path.join(root, "project_reports.json"), encoding="utf-8") as f:
             for r in json.load(f)["projects"]:
@@ -235,7 +270,8 @@ def main():
             saved = json.load(f)
     old = (today - timedelta(days=RETRY_DAYS)).isoformat()
     want = wanted()
-    todo = [k for k in sorted(want) if k not in saved or (len(saved[k]) == 1 and saved[k][0] < old)]
+    # Not found, or only the street: ask again after a while, because the service sometimes gives a poorer answer than it can.
+    todo = [k for k in sorted(want) if k not in saved or (saved[k][0] < old and saved[k][3:4] in ([], ["street"]))]
     failed = 0
     with cf.ThreadPoolExecutor(WORKERS) as pool:
         cities = sorted({want[k][1] for k in todo})
@@ -257,7 +293,7 @@ def main():
             if found in ("later", "failed"):
                 failed += 1
             else:
-                saved[key] = [today.isoformat()] + (found or [])
+                saved[key] = [today.isoformat()] + (found or saved.get(key, [])[1:])
     saved = {k: v for k, v in sorted(saved.items()) if k in want}
     with open(OUT, "w", encoding="utf-8") as f:
         f.write("{\n" + ",\n".join(f"{json.dumps(k, ensure_ascii=False)}:{json.dumps(v)}" for k, v in saved.items()) + "\n}\n")

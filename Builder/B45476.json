@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B45476",
+            "Account_Number": "B45476",
             "Umbrella": "Muskoka Comfortable Living",
-            "Umbrella ID": "12545597",
-            "VB_NAME": "2514425 Ontario Limited",
+            "Umbrella_ID": "12545597",
+            "VB_Name": "2514425 Ontario Limited",
             "OPERATINGNAME": null,
             "CITY": "UTTERSON",
-            "HCRA_INITIALLICENSEDATE": "2016-11-30",
+            "HCRA_INITIALLICENSEDATE": "2016-11-30 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2017-12-01 13:01:31.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2017-12-01T13:01:31.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "536 Gryffin Lodge Rd.",
             "TELEPHONE": "705/571-2248",
@@ -18,7 +18,7 @@
             "WEBSITEURL": " ",
             "EMAIL": "billkaptein@gmail.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -117,15 +117,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Chaffey Heights",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Chaffey Heights",
+            "Project_Status": "Completed",
             "Location": "HUNTSVILLE",
             "Address": "55 Chaffey St.",
-            "# of Units": 5,
-            "# of Terminations": null,
+            "#_of_Units": 5,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-09-15"
+            "Last_Status_Update": "2017-09-15 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

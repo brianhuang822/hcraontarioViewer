@@ -1,26 +1,26 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B43981",
+            "Account_Number": "B43981",
             "Umbrella": "Madison Homes",
-            "Umbrella ID": "11757137",
-            "VB_NAME": "SCP Developments Limited",
+            "Umbrella_ID": "11757137",
+            "VB_Name": "SCP Developments Limited",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2014-10-10",
+            "HCRA_INITIALLICENSEDATE": "2014-10-10 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2020-10-27 13:15:36.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2020-10-27T13:15:36.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "369 Rimrock Rd.",
             "TELEPHONE": "416/661-4000",
             "FAX": "416/661-4229",
             "WEBSITEURL": "www.madisonhomes.ca",
             "EMAIL": "jeff@madisongroup.ca",
-            "ACCOUNTNUMBER": "B43981",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 164,
             "SUMM_TOTAL": 164,
@@ -381,15 +381,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Zigg St. Clair West",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Zigg St. Clair West",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 223 St. Clair Ave. W. ",
-            "# of Units": 164,
-            "# of Terminations": null,
+            "Address": "223 St. Clair Ave. W.",
+            "#_of_Units": 164,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-10-29"
+            "Last_Status_Update": "2018-10-29 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

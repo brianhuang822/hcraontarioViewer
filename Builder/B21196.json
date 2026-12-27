@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B21196",
+            "Account_Number": "B21196",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Princess Gardens Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Princess Gardens Inc.",
             "OPERATINGNAME": null,
             "CITY": "KINCARDINE",
-            "HCRA_INITIALLICENSEDATE": "9999-12-30",
+            "HCRA_INITIALLICENSEDATE": "9999-12-30 00:00:00",
             "LICENCE_STATUS": "Refused",
-            "HCRA_LICENSERENEWEDON": "1992-10-27 10:59:58.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "1992-10-27T10:59:58.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "P.O.B. 196",
             "TELEPHONE": "(519)395-2693",
@@ -18,7 +18,7 @@
             "WEBSITEURL": null,
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -72,15 +72,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "PRINCESS GARDEN",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "PRINCESS GARDEN",
+            "Project_Status": "Completed",
             "Location": "KINCARDINE",
             "Address": "855 Princes Street",
-            "# of Units": 22,
-            "# of Terminations": null,
+            "#_of_Units": 22,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1991-07-18"
+            "Last_Status_Update": "1991-07-18 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

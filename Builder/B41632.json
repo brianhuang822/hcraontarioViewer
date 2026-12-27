@@ -1,26 +1,26 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B41632",
+            "Account_Number": "B41632",
             "Umbrella": "BSAR Group",
-            "Umbrella ID": "12510137",
-            "VB_NAME": "BSAR (Eglinton) Ltd.",
+            "Umbrella_ID": "12510137",
+            "VB_Name": "BSAR (Eglinton) Ltd.",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2011-11-10",
+            "HCRA_INITIALLICENSEDATE": "2011-11-10 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2020-02-05 14:00:29.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2020-02-05T14:00:29.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "36 Toronto St., Ste. 250",
             "TELEPHONE": "416/368-3400",
             "FAX": "416/368-3501",
             "WEBSITEURL": "www.bsargroup.com",
             "EMAIL": "thershberg@bsargroup.com",
-            "ACCOUNTNUMBER": "B41632",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 91,
             "SUMM_TOTAL": 91,
@@ -91,15 +91,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Hill Condominiums",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Hill Condominiums",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "170 Chiltern Hill Rd.",
-            "# of Units": 91,
-            "# of Terminations": null,
+            "#_of_Units": 91,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-04-03"
+            "Last_Status_Update": "2018-04-03 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B36035",
+            "Account_Number": "B36035",
             "Umbrella": "Urban Capital Property Group",
-            "Umbrella ID": "11742466",
-            "VB_NAME": "Simcoe Nelson Property Inc.",
+            "Umbrella_ID": "11742466",
+            "VB_Name": "Simcoe Nelson Property Inc.",
             "OPERATINGNAME": "Boutique",
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2005-10-31",
+            "HCRA_INITIALLICENSEDATE": "2005-10-31 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2011-11-01 15:02:36.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2011-11-01T15:02:36.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "17 Nelson St.",
             "TELEPHONE": "416-304-0434",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.boutiquecondos.ca",
             "EMAIL": "reeve@urbancapital.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -383,25 +383,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Boutique 2",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Boutique 2",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "126 Simcoe St.",
-            "# of Units": 304,
-            "# of Terminations": null,
+            "#_of_Units": 304,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2011-04-26"
+            "Last_Status_Update": "2011-04-26 00:00:00"
         },
         {
-            "Condo Project Name": "Boutique",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Boutique",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "21 Nelson Street",
-            "# of Units": 334,
-            "# of Terminations": null,
+            "#_of_Units": 334,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2010-04-08"
+            "Last_Status_Update": "2010-04-08 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

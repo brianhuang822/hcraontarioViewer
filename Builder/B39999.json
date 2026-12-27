@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B39999",
+            "Account_Number": "B39999",
             "Umbrella": "Claridge Homes",
-            "Umbrella ID": "9732",
-            "VB_NAME": "South Beechwood Development (Phase 4) Corporation",
+            "Umbrella_ID": "9732",
+            "VB_Name": "South Beechwood Development (Phase 4) Corporation",
             "OPERATINGNAME": null,
             "CITY": "OTTAWA",
-            "HCRA_INITIALLICENSEDATE": "2009-12-30",
+            "HCRA_INITIALLICENSEDATE": "2009-12-30 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2016-12-31 13:01:39.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2016-12-31T13:01:39.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "210 Gladstone Ave., Ste. 2001",
             "TELEPHONE": "613-233-6030",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.claridgehomes.com",
             "EMAIL": "kyle.kehoe@claridgehomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 26,
-            "SUMM_TOTAL": 26,
+            "SUMM_CONDO": 1,
+            "SUMM_TOTAL": 1,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -816,15 +816,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "La Tiffani 2",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "La Tiffani 2",
+            "Project_Status": "Completed",
             "Location": "VANIER",
-            "Address": "90 Landry St.",
-            "# of Units": 195,
-            "# of Terminations": null,
+            "Address": " 90 Landry St. ",
+            "#_of_Units": 195,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2013-03-05"
+            "Last_Status_Update": "2013-03-05 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

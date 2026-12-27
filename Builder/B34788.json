@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B34788",
+            "Account_Number": "B34788",
             "Umbrella": "Royden Homes",
-            "Umbrella ID": "12200430",
-            "VB_NAME": "John Robert Royle",
+            "Umbrella_ID": "12200430",
+            "VB_Name": "John Robert Royle",
             "OPERATINGNAME": null,
             "CITY": "KINGSTON",
-            "HCRA_INITIALLICENSEDATE": "2004-08-25",
+            "HCRA_INITIALLICENSEDATE": "2004-08-25 00:00:00",
             "LICENCE_STATUS": "Refused",
-            "HCRA_LICENSERENEWEDON": "2020-10-10 01:54:28.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2020-10-10T01:54:28.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "427 Princess St., Unit 180",
             "TELEPHONE": "613/888-2510",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "southeastern-cm.com",
             "EMAIL": "tom@southeastern-cm.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 5,
+            "SUMM_FREEHOLD": 3,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 5,
+            "SUMM_TOTAL": 3,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -69,5 +69,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

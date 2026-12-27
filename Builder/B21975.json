@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B21975",
+            "Account_Number": "B21975",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Anglia Homes Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Anglia Homes Inc.",
             "OPERATINGNAME": null,
             "CITY": "MISSISSAUGA",
-            "HCRA_INITIALLICENSEDATE": "1993-02-09",
+            "HCRA_INITIALLICENSEDATE": "1993-02-09 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2000-03-02 14:54:34.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2000-03-02T14:54:34.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "Reddington & White",
             "TELEPHONE": "(905)896-7533",
@@ -18,18 +18,18 @@
             "WEBSITEURL": null,
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -86,25 +86,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "REDDINGTON DRIVE",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "REDDINGTON DRIVE",
+            "Project_Status": "Completed",
             "Location": "PALGRAVE",
             "Address": "33 Reddington Dr.",
-            "# of Units": 4,
-            "# of Terminations": null,
+            "#_of_Units": 4,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1996-11-08"
+            "Last_Status_Update": "1996-11-08 00:00:00"
         },
         {
-            "Condo Project Name": "THE ISLAND CLUB",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "THE ISLAND CLUB",
+            "Project_Status": "Completed",
             "Location": "PALGRAVE",
             "Address": "31 Reddington St.",
-            "# of Units": 6,
-            "# of Terminations": null,
+            "#_of_Units": 6,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1994-10-26"
+            "Last_Status_Update": "1994-10-26 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

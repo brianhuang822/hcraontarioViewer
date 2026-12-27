@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44856",
+            "Account_Number": "B44856",
             "Umbrella": "Mattamy Homes",
-            "Umbrella ID": "3337",
-            "VB_NAME": "Mattamy (Manse) Limited",
+            "Umbrella_ID": "3337",
+            "VB_Name": "Mattamy (Manse) Limited",
             "OPERATINGNAME": null,
             "CITY": "VAUGHAN",
-            "HCRA_INITIALLICENSEDATE": "2015-09-25",
+            "HCRA_INITIALLICENSEDATE": "2015-09-25 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2023-05-03 17:23:56.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2023-05-03T17:23:56.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "7800 Keele St., Ste. 300",
             "TELEPHONE": "416/637-0900",
             "FAX": "905/907-8300",
             "WEBSITEURL": " ",
             "EMAIL": "kathryn.borgatti@mattamycorp.com",
-            "ACCOUNTNUMBER": "B44856",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 54,
             "SUMM_CONDO": 76,
             "SUMM_TOTAL": 130,
             "SUMM_CC": 0,
-            "SUMM_MINOR": 1,
-            "SUMM_MINOR_AMT": 550,
+            "SUMM_MINOR": 0,
+            "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 550
+            "SUMM_TOTAL_CLAIMS": 0
         }
     ],
     "builderPDOs": [
@@ -1987,15 +1987,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Heron Park",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Heron Park",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": " 280 Manse Rd. ",
-            "# of Units": 76,
-            "# of Terminations": null,
+            "#_of_Units": 76,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-04-30"
+            "Last_Status_Update": "2018-04-30 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

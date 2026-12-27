@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B41736",
+            "Account_Number": "B41736",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Tofni Developments Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Tofni Developments Inc.",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2012-03-14",
+            "HCRA_INITIALLICENSEDATE": "2012-03-14 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2018-10-18 20:25:42.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2018-10-18T20:25:42.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "856 Dundas St., W.",
             "TELEPHONE": "416/603-7878",
             "FAX": "416/503-2442",
             "WEBSITEURL": " ",
             "EMAIL": "renato@tofnidev.com",
-            "ACCOUNTNUMBER": "B41736",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 9,
-            "SUMM_CONDO": 67,
-            "SUMM_TOTAL": 76,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": 0,
+            "SUMM_CONDO": 73,
+            "SUMM_TOTAL": 73,
             "SUMM_CC": 2,
             "SUMM_MINOR": 1,
             "SUMM_MINOR_AMT": 320.53,
@@ -93,25 +93,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Nero Condos + Lofthouses",
-            "Project Status": null,
-            "Location": "TORONTO",
-            "Address": "217/219 Manning Ave.",
-            "# of Units": 9,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Nero Condos  + Lofthouses",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Nero Condos  + Lofthouses",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": " 205 Manning Ave. ",
-            "# of Units": 75,
-            "# of Terminations": null,
+            "#_of_Units": 75,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-09-19"
+            "Last_Status_Update": "2017-09-19 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Nero Condos + Lofthouses",
+            "Project_Status": "Pending",
+            "Location": "TORONTO",
+            "Address": "217/219 Manning Ave.",
+            "#_of_Units": 9,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B45731",
+            "Account_Number": "B45731",
             "Umbrella": "Graystone Homes",
-            "Umbrella ID": "12545425",
-            "VB_NAME": "Legacy of Upper Richmond Village Inc.",
+            "Umbrella_ID": "12545425",
+            "VB_Name": "Legacy of Upper Richmond Village Inc.",
             "OPERATINGNAME": null,
             "CITY": "London",
-            "HCRA_INITIALLICENSEDATE": "2016-11-21",
+            "HCRA_INITIALLICENSEDATE": "2016-11-21 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2021-04-21 04:15:11.000 +0000",
-            "Expiry Date": "2021-04-21",
+            "HCRA_LICENSERENEWEDON": "2021-04-21T04:15:11.000Z",
+            "Expiry_Date": "2021-04-21 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1615 North Routledge Park",
             "TELEPHONE": "519-878-0356",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "graystonehomes.ca",
             "EMAIL": "tmclenaghan@graystonehomes.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 31,
@@ -115,15 +115,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Legacy of Upper Richmond Village",
-            "Project Status": null,
+            "Condo_Project_Name": "Legacy of Upper Richmond Village",
+            "Project_Status": "Pending",
             "Location": "LONDON",
             "Address": "2290 Torrey Pines",
-            "# of Units": 31,
-            "# of Terminations": null,
+            "#_of_Units": 31,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B45311",
+            "Account_Number": "B45311",
             "Umbrella": "Andrin Group",
-            "Umbrella ID": "8435",
-            "VB_NAME": "Andrin Glenway Two Limited",
+            "Umbrella_ID": "8435",
+            "VB_Name": "Andrin Glenway Two Limited",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2016-06-21",
+            "HCRA_INITIALLICENSEDATE": "2016-06-21 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2021-06-22 04:15:18.000 +0000",
-            "Expiry Date": "2021-06-22",
+            "HCRA_LICENSERENEWEDON": "2021-06-22T04:15:18.000Z",
+            "Expiry_Date": "2021-06-22 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "26 Lesmill Rd., Unit 3",
             "TELEPHONE": "416/733-3128",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "andrinhomes.com",
             "EMAIL": "amarchildon@andrinhomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 138,
+            "SUMM_FREEHOLD": 140,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 138,
+            "SUMM_TOTAL": 140,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -542,15 +542,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Glenway",
-            "Project Status": null,
+            "Condo_Project_Name": "Glenway",
+            "Project_Status": "Pending",
             "Location": "NEWMARKET",
             "Address": "Davis Drive",
-            "# of Units": 140,
-            "# of Terminations": null,
+            "#_of_Units": 140,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

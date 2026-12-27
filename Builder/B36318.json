@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B36318",
+            "Account_Number": "B36318",
             "Umbrella": "Gareene Homes/VHL Developments",
-            "Umbrella ID": "11728976",
-            "VB_NAME": "V.H.L. Developments (Markham Place) Inc.",
+            "Umbrella_ID": "11728976",
+            "VB_Name": "V.H.L. Developments (Markham Place) Inc.",
             "OPERATINGNAME": "Markham Place",
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2006-02-20",
+            "HCRA_INITIALLICENSEDATE": "2006-02-20 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2012-02-21 16:00:14.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2012-02-21T16:00:14.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "255 Duncan Mill Rd., Ste. 812",
             "TELEPHONE": "416-391-4870",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.markhamplace.com",
             "EMAIL": "markhamplace@bellnet.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -120,25 +120,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Markham Place, Phase II",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Markham Place, Phase II",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "6 Rosebank Dr.",
-            "# of Units": 203,
-            "# of Terminations": null,
+            "#_of_Units": 203,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2011-02-14"
+            "Last_Status_Update": "2011-02-14 00:00:00"
         },
         {
-            "Condo Project Name": "Markham Place",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Markham Place",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "8 Rosebank Dr.",
-            "# of Units": 205,
-            "# of Terminations": null,
+            "#_of_Units": 205,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2010-05-04"
+            "Last_Status_Update": "2010-05-04 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B7471",
+            "Account_Number": "B7471",
             "Umbrella": "FRAM Building Group",
-            "Umbrella ID": "1480",
-            "VB_NAME": "FRAM Construction Limited",
+            "Umbrella_ID": "1480",
+            "VB_Name": "FRAM Construction Limited",
             "OPERATINGNAME": null,
             "CITY": "MISSISSAUGA",
-            "HCRA_INITIALLICENSEDATE": "1983-04-14",
+            "HCRA_INITIALLICENSEDATE": "1983-04-14 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2007-04-15 13:31:43.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2007-04-15T13:31:43.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "141 Lakeshore Rd. East, 2nd Floor",
             "TELEPHONE": "(416)747-9661",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.framhomes.com",
             "EMAIL": "reception@framgroup.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -559,15 +559,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "1415 HAZELTON BLVD.",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "1415 HAZELTON BLVD.",
+            "Project_Status": "Completed",
             "Location": "BURLINGTON",
             "Address": "1415 Hazelton Blvd.",
-            "# of Units": 1,
-            "# of Terminations": null,
+            "#_of_Units": 1,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1991-10-30"
+            "Last_Status_Update": "1991-10-30 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

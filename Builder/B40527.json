@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B40527",
+            "Account_Number": "B40527",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Orchardview Holdings Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Orchardview Holdings Inc.",
             "OPERATINGNAME": null,
             "CITY": "CONCORD",
-            "HCRA_INITIALLICENSEDATE": "2010-08-10",
+            "HCRA_INITIALLICENSEDATE": "2010-08-10 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2021-05-17 17:29:29.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2021-05-17T17:29:29.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "40 Snidercroft Rd., Unit # 1",
             "TELEPHONE": "905/760-1111",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "dmatera@smc1991.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 217,
-            "SUMM_TOTAL": 217,
+            "SUMM_CONDO": 140,
+            "SUMM_TOTAL": 140,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -50,15 +50,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "TBD",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "TBD",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "58 Orchard View Blvd.",
-            "# of Units": 218,
-            "# of Terminations": null,
+            "#_of_Units": 218,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-04-01"
+            "Last_Status_Update": "2016-04-01 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

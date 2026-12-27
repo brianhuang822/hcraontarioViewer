@@ -1,26 +1,26 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44241",
+            "Account_Number": "B44241",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "1867431 Ontario Ltd.",
+            "Umbrella_ID": null,
+            "VB_Name": "1867431 Ontario Ltd.",
             "OPERATINGNAME": null,
             "CITY": "PORT ELGIN",
-            "HCRA_INITIALLICENSEDATE": "2015-10-01",
+            "HCRA_INITIALLICENSEDATE": "2015-10-01 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2020-10-27 13:13:40.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2020-10-27T13:13:40.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1632 Concession 12",
             "TELEPHONE": "519/832-3330",
             "FAX": "519/489-2779",
             "WEBSITEURL": " ",
             "EMAIL": "ahill@havendgi.com",
-            "ACCOUNTNUMBER": "B44241",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 16,
             "SUMM_TOTAL": 16,
@@ -107,15 +107,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Edinburgh Club",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Edinburgh Club",
+            "Project_Status": "Completed",
             "Location": "PORT ELGIN",
             "Address": "137 Elgin St.",
-            "# of Units": 16,
-            "# of Terminations": null,
+            "#_of_Units": 16,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-05-19"
+            "Last_Status_Update": "2016-05-19 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

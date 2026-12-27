@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B40320",
+            "Account_Number": "B40320",
             "Umbrella": "Menkes Developments",
-            "Umbrella ID": "3322",
-            "VB_NAME": "Gibson Square Two Residences Inc.",
+            "Umbrella_ID": "3322",
+            "VB_Name": "Gibson Square Two Residences Inc.",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2010-04-05",
+            "HCRA_INITIALLICENSEDATE": "2010-04-05 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2016-05-02 13:01:23.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2016-05-02T13:01:23.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "4711 Yonge St., Suite 1400",
             "TELEPHONE": "416-491-2222",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.menkes.com",
             "EMAIL": "mark.karam@menkes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 441,
-            "SUMM_TOTAL": 441,
+            "SUMM_CONDO": 1,
+            "SUMM_TOTAL": 1,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -981,15 +981,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Gibson Square Two Residences",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Gibson Square Two Residences",
+            "Project_Status": "Completed",
             "Location": "NORTH YORK",
             "Address": " 5168 Yonge St. ",
-            "# of Units": 442,
-            "# of Terminations": null,
+            "#_of_Units": 442,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2015-04-29"
+            "Last_Status_Update": "2015-04-29 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

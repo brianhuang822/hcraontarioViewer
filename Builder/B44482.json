@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44482",
+            "Account_Number": "B44482",
             "Umbrella": "Liberty Development",
-            "Umbrella ID": "11687838",
-            "VB_NAME": "1834373 Ontario Inc.",
+            "Umbrella_ID": "11687838",
+            "VB_Name": "1834373 Ontario Inc.",
             "OPERATINGNAME": null,
             "CITY": "Markham",
-            "HCRA_INITIALLICENSEDATE": "2015-08-07",
+            "HCRA_INITIALLICENSEDATE": "2015-08-07 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2020-10-27 13:20:53.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2020-10-27T13:20:53.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "3601 Highway 7 East",
             "TELEPHONE": "905/731-8687",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.libertydevelopment.ca",
             "EMAIL": "info@libertydevelopment.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -489,15 +489,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Village Residences",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Village Residences",
+            "Project_Status": "Completed",
             "Location": "NORTH YORK",
             "Address": " 591 Sheppard Ave. E. ",
-            "# of Units": 201,
-            "# of Terminations": null,
+            "#_of_Units": 201,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-03-10"
+            "Last_Status_Update": "2020-03-10 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

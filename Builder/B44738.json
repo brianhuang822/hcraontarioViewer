@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44738",
+            "Account_Number": "B44738",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Black Fox Construction Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Black Fox Construction Inc.",
             "OPERATINGNAME": "Black Fox Construction Inc.",
             "CITY": "Winnipeg",
-            "HCRA_INITIALLICENSEDATE": "2015-08-31",
+            "HCRA_INITIALLICENSEDATE": "2015-08-31 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2023-09-01 05:00:02.000 +0000",
-            "Expiry Date": "2023-09-01",
+            "HCRA_LICENSERENEWEDON": "2023-09-01T05:00:02.000Z",
+            "Expiry_Date": "2023-09-01 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "26 Swindon Way",
             "TELEPHONE": "807-407-9983",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.blackfoxconstruction.ca",
             "EMAIL": "bscurf@mts.net",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 3,
+            "SUMM_FREEHOLD": 2,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 3,
+            "SUMM_TOTAL": 2,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -99,5 +99,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

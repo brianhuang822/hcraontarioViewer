@@ -1,26 +1,26 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44317",
+            "Account_Number": "B44317",
             "Umbrella": "Branthaven Homes",
-            "Umbrella ID": "11374",
-            "VB_NAME": "BEC Trafalgar Limited Partnership",
+            "Umbrella_ID": "11374",
+            "VB_Name": "BEC Trafalgar Limited Partnership",
             "OPERATINGNAME": null,
             "CITY": "Burlington",
-            "HCRA_INITIALLICENSEDATE": "2015-03-18",
+            "HCRA_INITIALLICENSEDATE": "2015-03-18 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2024-01-11 19:35:01.000 +0000",
-            "Expiry Date": "2021-08-16",
+            "HCRA_LICENSERENEWEDON": "2024-12-19T14:45:39.000Z",
+            "Expiry_Date": "2021-08-16 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "720 Oval Court",
             "TELEPHONE": "905-333-8364",
             "FAX": "905-333-1720",
             "WEBSITEURL": "www.branthaven.com",
             "EMAIL": "kfunke@branthaven.com",
-            "ACCOUNTNUMBER": "B44317",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 364,
             "SUMM_CONDO": 0,
             "SUMM_TOTAL": 364,
@@ -559,15 +559,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "OAKVILLAGE",
-            "Project Status": null,
+            "Condo_Project_Name": "OAKVILLAGE",
+            "Project_Status": "Pending",
             "Location": "OAKVILLE",
             "Address": "351 Dundas St., E.",
-            "# of Units": 297,
-            "# of Terminations": null,
+            "#_of_Units": 297,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

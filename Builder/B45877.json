@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B45877",
+            "Account_Number": "B45877",
             "Umbrella": "Easton's Group",
-            "Umbrella ID": "12538587",
-            "VB_NAME": "Icona Developments Inc.",
+            "Umbrella_ID": "12538587",
+            "VB_Name": "Icona Developments Inc.",
             "OPERATINGNAME": null,
             "CITY": "MARKHAM",
-            "HCRA_INITIALLICENSEDATE": "2017-01-24",
+            "HCRA_INITIALLICENSEDATE": "2017-01-24 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2019-01-25 14:00:12.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2019-01-25T14:00:12.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "3100 Steeles Ave. E., Ste. 601",
             "TELEPHONE": "905/940-9409",
@@ -18,18 +18,18 @@
             "WEBSITEURL": " ",
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -165,15 +165,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Icona",
-            "Project Status": "Cancelled",
+            "Condo_Project_Name": "Icona",
+            "Project_Status": "Cancelled",
             "Location": "VAUGHAN",
             "Address": "3201 Highway 7",
-            "# of Units": 1633,
-            "# of Terminations": 1591,
+            "#_of_Units": 1633,
+            "#_of_Terminations": 1591,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-08-01"
+            "Last_Status_Update": "2018-08-01 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

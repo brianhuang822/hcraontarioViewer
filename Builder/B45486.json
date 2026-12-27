@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B45486",
+            "Account_Number": "B45486",
             "Umbrella": "Elm Developments",
-            "Umbrella ID": "12325451",
-            "VB_NAME": "Elm Carrville (2016) Inc.",
+            "Umbrella_ID": "12325451",
+            "VB_Name": "Elm Carrville (2016) Inc.",
             "OPERATINGNAME": null,
             "CITY": "CONCORD",
-            "HCRA_INITIALLICENSEDATE": "2016-09-14",
+            "HCRA_INITIALLICENSEDATE": "2016-09-14 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2021-09-15 04:15:10.000 +0000",
-            "Expiry Date": "2021-09-15",
+            "HCRA_LICENSERENEWEDON": "2021-09-15T04:15:10.000Z",
+            "Expiry_Date": "2021-09-15 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1931 Highway 7",
             "TELEPHONE": "905/709-8232",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "info@elmdevelopents.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 17,
+            "SUMM_FREEHOLD": 18,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 17,
+            "SUMM_TOTAL": 18,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -206,20 +206,21 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Avenue",
-            "Project Status": null,
+            "Condo_Project_Name": "The Avenue",
+            "Project_Status": "Pending",
             "Location": "RICHMOND HILL",
             "Address": "329-343 Carville Rd.",
-            "# of Units": 18,
-            "# of Terminations": null,
+            "#_of_Units": 18,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
     "builderConditions": [
         {
-            "HCRA_DESCRIPTION": "You must provide proof of registration within the next\u00a0THIRTY (30)\u00a0days for each of the courses listed below.\nOnce you have provided proof of registration within 30 days, you are required to show proof of successful completion of these courses within the next\u00a0SIX (6)\u00a0months. The core competencies must be held by the Directors or Officers (DO) of the Registrant.\u00a0\u00a0\nFailure to provide proof of successful completion within the next\u00a0SIX (6)\u00a0months\u00a0will\u00a0result in the Registrar increasing security requirements, reducing enrolment limits and/or issuing a Notice of Proposal to revoke your registration.\u00a0",
+            "HCRA_DESCRIPTION": "You must provide proof of registration within the next THIRTY (30) days for each of the courses listed below.\nOnce you have provided proof of registration within 30 days, you are required to show proof of successful completion of these courses within the next SIX (6) months. The core competencies must be held by the Directors or Officers (DO) of the Registrant.  \nFailure to provide proof of successful completion within the next SIX (6) months will result in the Registrar increasing security requirements, reducing enrolment limits and/or issuing a Notice of Proposal to revoke your registration. ",
             "HCRA_EFFECTIVEDATE": null
         }
-    ]
+    ],
+    "builderNOPs": []
 }

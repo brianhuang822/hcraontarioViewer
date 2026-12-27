@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B43231",
+            "Account_Number": "B43231",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "2383808 Ontario Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "2383808 Ontario Inc.",
             "OPERATINGNAME": null,
             "CITY": "Ottawa",
-            "HCRA_INITIALLICENSEDATE": "2013-12-03",
+            "HCRA_INITIALLICENSEDATE": "2013-12-03 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2023-12-04 06:00:29.000 +0000",
-            "Expiry Date": "2023-12-04",
+            "HCRA_LICENSERENEWEDON": "2023-12-04T06:00:29.000Z",
+            "Expiry_Date": "2023-12-04 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1010 Polytek Street",
             "TELEPHONE": "613-296-8304",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "blueprintbuilds.com",
             "EMAIL": "phil.lalonde.211@gmail.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 11,
+            "SUMM_FREEHOLD": 9,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 11,
+            "SUMM_TOTAL": 9,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -78,5 +78,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

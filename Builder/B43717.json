@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B43717",
+            "Account_Number": "B43717",
             "Umbrella": "Country Homes",
-            "Umbrella ID": "3444",
-            "VB_NAME": "Georgetown Country Properties Ltd.",
+            "Umbrella_ID": "3444",
+            "VB_Name": "Georgetown Country Properties Ltd.",
             "OPERATINGNAME": null,
             "CITY": "WOODBRIDGE",
-            "HCRA_INITIALLICENSEDATE": "2014-05-22",
+            "HCRA_INITIALLICENSEDATE": "2014-05-22 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2017-05-23 12:01:18.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2017-05-23T12:01:18.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "401 Vaughan Valley Blvd.",
             "TELEPHONE": "905/851-6616",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "ernie@countryhomes.ca",
             "EMAIL": "ernie@countryhomes.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 38,
@@ -331,15 +331,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Sterling",
-            "Project Status": null,
+            "Condo_Project_Name": "Sterling",
+            "Project_Status": "Pending",
             "Location": "GEORGETOWN",
             "Address": "Whitehorn Ln. & Kersey Ln.",
-            "# of Units": 38,
-            "# of Terminations": null,
+            "#_of_Units": 38,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

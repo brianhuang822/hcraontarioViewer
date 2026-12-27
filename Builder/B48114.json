@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48114",
+            "Account_Number": "B48114",
             "Umbrella": "J.J Rock Home",
-            "Umbrella ID": "500001148",
-            "VB_NAME": "FES Development Inc.",
+            "Umbrella_ID": "500001148",
+            "VB_Name": "FES Development Inc.",
             "OPERATINGNAME": null,
             "CITY": "Ottawa",
-            "HCRA_INITIALLICENSEDATE": "2020-03-27",
+            "HCRA_INITIALLICENSEDATE": "2020-03-27 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2023-03-28 05:00:03.000 +0000",
-            "Expiry Date": "2023-03-28",
+            "HCRA_LICENSERENEWEDON": "2023-03-28T05:00:03.000Z",
+            "Expiry_Date": "2023-03-28 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "878 Boyd Avenue",
             "TELEPHONE": "613-731-3815",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "fesdev.ca",
             "EMAIL": "james.liu@fesgroup.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 2,
             "SUMM_CONDO": 0,
             "SUMM_TOTAL": 2,
             "SUMM_CC": 5,
-            "SUMM_MINOR": 1,
-            "SUMM_MINOR_AMT": 2185.5,
+            "SUMM_MINOR": 2,
+            "SUMM_MINOR_AMT": 31642.36,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 2185.5
+            "SUMM_TOTAL_CLAIMS": 31642.36
         }
     ],
     "builderPDOs": [
@@ -90,5 +90,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

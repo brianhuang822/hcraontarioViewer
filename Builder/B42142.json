@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B42142",
+            "Account_Number": "B42142",
             "Umbrella": "Muskoka Comfortable Living",
-            "Umbrella ID": "12545597",
-            "VB_NAME": "2325501 Ontario Limited",
+            "Umbrella_ID": "12545597",
+            "VB_Name": "2325501 Ontario Limited",
             "OPERATINGNAME": null,
             "CITY": "UTTERSON",
-            "HCRA_INITIALLICENSEDATE": "2013-10-08",
+            "HCRA_INITIALLICENSEDATE": "2013-10-08 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2016-10-09 12:00:53.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2016-10-09T12:00:53.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "536 Gryffin Lodge Rd., R.R.3",
             "TELEPHONE": "705/789-4701",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "muskokaterrace.ca",
             "EMAIL": "willemkaptein@gmail.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 8,
-            "SUMM_TOTAL": 8,
+            "SUMM_CONDO": 2,
+            "SUMM_TOTAL": 2,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -96,25 +96,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Muskoka Terrace",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Muskoka Terrace",
+            "Project_Status": "Completed",
             "Location": "HUNTSVILLE",
             "Address": "50 Chaffey St.",
-            "# of Units": 5,
-            "# of Terminations": null,
+            "#_of_Units": 5,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-02-08"
+            "Last_Status_Update": "2016-02-08 00:00:00"
         },
         {
-            "Condo Project Name": "Muskoka Terrace",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Muskoka Terrace",
+            "Project_Status": "Completed",
             "Location": "HUNTSVILLE",
             "Address": "50 Chaffey St.",
-            "# of Units": 5,
-            "# of Terminations": null,
+            "#_of_Units": 5,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2014-04-07"
+            "Last_Status_Update": "2014-04-07 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

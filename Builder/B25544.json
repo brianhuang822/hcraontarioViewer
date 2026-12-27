@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B25544",
+            "Account_Number": "B25544",
             "Umbrella": "Beachside Manor",
-            "Umbrella ID": "12515045",
-            "VB_NAME": "Sagio Investments Limited",
+            "Umbrella_ID": "12515045",
+            "VB_Name": "Sagio Investments Limited",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "1996-06-25",
+            "HCRA_INITIALLICENSEDATE": "1996-06-25 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2018-06-26 12:00:42.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2018-06-26T12:00:42.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "125 Norfinch Dr., Ste. 200",
             "TELEPHONE": "416-514-2722",
             "FAX": "416/352-7807",
             "WEBSITEURL": "www.princetonmanor.ca",
             "EMAIL": "fred.lorusso@greenhillhomes.ca",
-            "ACCOUNTNUMBER": "B25544",
-            "Total Outstanding Amount": 9823.8,
-            "TAB": 0,
-            "BREACH": 9823.8,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 39,
-            "SUMM_TOTAL": 39,
+            "SUMM_CONDO": 10,
+            "SUMM_TOTAL": 10,
             "SUMM_CC": 1,
             "SUMM_MINOR": 1,
-            "SUMM_MINOR_AMT": 134700.28,
+            "SUMM_MINOR_AMT": 155750.28,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 134700.28
+            "SUMM_TOTAL_CLAIMS": 155750.28
         }
     ],
     "builderPDOs": [
@@ -140,15 +140,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Princeton Manor",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Princeton Manor",
+            "Project_Status": "Completed",
             "Location": "OAKVILLE",
-            "Address": " 70/73 Stewart St./Washington Ave. ",
-            "# of Units": 39,
-            "# of Terminations": null,
+            "Address": "70/73 Stewart St./Washington Ave.",
+            "#_of_Units": 39,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-04-11"
+            "Last_Status_Update": "2017-04-11 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

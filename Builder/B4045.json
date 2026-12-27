@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B4045",
+            "Account_Number": "B4045",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "625787 Ontario Limited",
+            "Umbrella_ID": null,
+            "VB_Name": "625787 Ontario Limited",
             "OPERATINGNAME": "John Bird Construction",
             "CITY": "BRIGHTON",
-            "HCRA_INITIALLICENSEDATE": "1985-09-04",
+            "HCRA_INITIALLICENSEDATE": "1985-09-04 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2019-10-05 13:00:13.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2019-10-05T13:00:13.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "541 Richmond Street, RR 7",
             "TELEPHONE": "613/391-8118",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.johnbirdconstruction.com",
             "EMAIL": "jbirdconstruction@hotmail.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 4,
+            "SUMM_FREEHOLD": 3,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 4,
+            "SUMM_TOTAL": 3,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -71,5 +71,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

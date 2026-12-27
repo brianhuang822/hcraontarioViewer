@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B39275",
+            "Account_Number": "B39275",
             "Umbrella": "Tridel",
-            "Umbrella ID": "796",
-            "VB_NAME": "Hullmark Centre Inc.",
+            "Umbrella_ID": "796",
+            "VB_Name": "Hullmark Centre Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2008-10-21",
+            "HCRA_INITIALLICENSEDATE": "2008-10-21 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2023-10-22 05:00:12.000 +0000",
-            "Expiry Date": "2023-10-22",
+            "HCRA_LICENSERENEWEDON": "2023-10-22T05:00:12.000Z",
+            "Expiry_Date": "2023-10-22 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "4800 Dufferin Street",
             "TELEPHONE": "416-661-9290",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.tridel.com",
             "EMAIL": "CMak@Tridel.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 557,
-            "SUMM_TOTAL": 557,
+            "SUMM_CONDO": 1,
+            "SUMM_TOTAL": 1,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -1236,25 +1236,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Hullmark Centre - 5 Sheppard Avenue East",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Hullmark Centre - 5 Sheppard Avenue East",
+            "Project_Status": "Completed",
             "Location": "NORTH YORK",
             "Address": "5 Sheppard Avenue East",
-            "# of Units": 335,
-            "# of Terminations": null,
+            "#_of_Units": 335,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2015-04-16"
+            "Last_Status_Update": "2015-04-16 00:00:00"
         },
         {
-            "Condo Project Name": "Hullmark Centre - 2 Anndale Drive",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Hullmark Centre - 2 Anndale Drive",
+            "Project_Status": "Completed",
             "Location": "NORTH YORK",
             "Address": " 2 Anndale Drive ",
-            "# of Units": 347,
-            "# of Terminations": null,
+            "#_of_Units": 347,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2014-03-21"
+            "Last_Status_Update": "2014-03-21 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

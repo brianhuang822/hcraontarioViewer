@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B41365",
-            "Umbrella": "Empire Communities",
-            "Umbrella ID": "3313",
-            "VB_NAME": "Riverstone Residences of Oakville Ltd.",
+            "Account_Number": "B41365",
+            "Umbrella": "Empire Homes",
+            "Umbrella_ID": "3313",
+            "VB_Name": "Riverstone Residences of Oakville Ltd.",
             "OPERATINGNAME": null,
             "CITY": "VAUGHAN",
-            "HCRA_INITIALLICENSEDATE": "2011-07-26",
+            "HCRA_INITIALLICENSEDATE": "2011-07-26 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2019-09-12 13:00:03.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2019-09-12T13:00:03.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "125 Villarboit Cres.",
             "TELEPHONE": "905-307-8102",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.empirecommunities.com",
             "EMAIL": "dgguizzetti@empirecommunities.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -540,8 +540,8 @@
             "OPERATINGNAME": null,
             "LICENCE_STATUS": "Expired",
             "MEMBERVBNUM": "B61458",
-            "MEMBERNAME": "ECRM Lundy\u2019s Townhomes Ltd. In it\u2019s capacity as General Partner for ECRM Lundy\u2019s Townhomes LP",
-            "MEMBEROPERATINGNAME": "ECRM Lundy\u2019s Townhomes Ltd. In it\u2019s capacity as General Partner for ECRM Lundy\u2019s Townhomes LP",
+            "MEMBERNAME": "ECRM Lundy’s Townhomes Ltd. In it’s capacity as General Partner for ECRM Lundy’s Townhomes LP",
+            "MEMBEROPERATINGNAME": "ECRM Lundy’s Townhomes Ltd. In it’s capacity as General Partner for ECRM Lundy’s Townhomes LP",
             "MEMBERLICENCESTATUS": "Licensed"
         },
         {
@@ -583,25 +583,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Rain Condos",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Rain Condos",
+            "Project_Status": "Completed",
             "Location": "OAKVILLE",
-            "Address": "55 Speers Road",
-            "# of Units": 252,
-            "# of Terminations": null,
+            "Address": " 55 Speers Road ",
+            "#_of_Units": 252,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-10-17"
+            "Last_Status_Update": "2017-10-17 00:00:00"
         },
         {
-            "Condo Project Name": "Rain Condos",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Rain Condos",
+            "Project_Status": "Completed",
             "Location": "OAKVILLE",
             "Address": "65 Speers Road",
-            "# of Units": 281,
-            "# of Terminations": null,
+            "#_of_Units": 281,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-08-15"
+            "Last_Status_Update": "2016-08-15 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

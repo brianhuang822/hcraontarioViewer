@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47054",
+            "Account_Number": "B47054",
             "Umbrella": "Willowfield Homes",
-            "Umbrella ID": "12289061",
-            "VB_NAME": "The Baby Point Inc.",
+            "Umbrella_ID": "12289061",
+            "VB_Name": "The Baby Point Inc.",
             "OPERATINGNAME": null,
             "CITY": "CONCORD",
-            "HCRA_INITIALLICENSEDATE": "2018-07-18",
+            "HCRA_INITIALLICENSEDATE": "2018-07-18 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2022-02-28 20:23:38.000 +0000",
-            "Expiry Date": "2021-07-19",
+            "HCRA_LICENSERENEWEDON": "2022-02-28T20:23:38.000Z",
+            "Expiry_Date": "2021-07-19 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "7077 Keele Street",
             "TELEPHONE": "905/738-0754",
@@ -18,18 +18,18 @@
             "WEBSITEURL": " ",
             "EMAIL": "vbagnarol@norstarcan.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -194,15 +194,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The BP South",
-            "Project Status": null,
+            "Condo_Project_Name": "The BP South",
+            "Project_Status": "Pending",
             "Location": "TORONTO",
             "Address": " 2 Raymond Ave. & 360/362/364/386/368 Jane St. ",
-            "# of Units": 6,
-            "# of Terminations": null,
+            "#_of_Units": 6,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

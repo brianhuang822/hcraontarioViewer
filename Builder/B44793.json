@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44793",
+            "Account_Number": "B44793",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Iviva Homes Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Iviva Homes Inc.",
             "OPERATINGNAME": null,
             "CITY": "Barrie",
-            "HCRA_INITIALLICENSEDATE": "2015-12-01",
+            "HCRA_INITIALLICENSEDATE": "2015-12-01 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2021-05-01 04:15:05.000 +0000",
-            "Expiry Date": "2021-05-01",
+            "HCRA_LICENSERENEWEDON": "2021-05-01T04:15:05.000Z",
+            "Expiry_Date": "2021-05-01 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "92 Caplan Ave, Suite 653",
             "TELEPHONE": "705-230-1073",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "ivivahomes.com",
             "EMAIL": "tim.m@ivivahomes.com",
             "ACCOUNTNUMBER": "B44793",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 47,
+            "Total_Outstanding_Amount": 36309.95,
+            "TAB": 16509.38,
+            "BREACH": 19800.57,
+            "SUMM_FREEHOLD": 49,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 47,
-            "SUMM_CC": 1,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_TOTAL": 49,
+            "SUMM_CC": 2,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 16930.79,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 16930.79
         }
     ],
     "builderPDOs": [
@@ -79,15 +79,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Bloom Towns",
-            "Project Status": null,
+            "Condo_Project_Name": "Bloom Towns",
+            "Project_Status": "Pending",
             "Location": "BARRIE",
             "Address": "540 Essa Rd.",
-            "# of Units": 52,
-            "# of Terminations": null,
+            "#_of_Units": 52,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

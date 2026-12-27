@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B840",
+            "Account_Number": "B840",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Kandes Developments Ltd.",
+            "Umbrella_ID": null,
+            "VB_Name": "Kandes Developments Ltd.",
             "OPERATINGNAME": null,
             "CITY": "OTTAWA",
-            "HCRA_INITIALLICENSEDATE": "1976-01-02",
+            "HCRA_INITIALLICENSEDATE": "1976-01-02 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "1985-03-17 10:59:58.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "1985-03-17T10:59:58.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "325 Dalhousie St. Ste.707",
             "TELEPHONE": "(613)230-4799",
@@ -18,7 +18,7 @@
             "WEBSITEURL": null,
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -72,15 +72,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "GILMOUR CONDO",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "GILMOUR CONDO",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": "295 Gilmour St.",
-            "# of Units": 17,
-            "# of Terminations": null,
+            "#_of_Units": 17,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1988-03-01"
+            "Last_Status_Update": "1988-03-01 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

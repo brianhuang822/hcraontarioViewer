@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60016",
-            "Umbrella": "Graywood Group",
-            "Umbrella ID": "12544934",
-            "VB_NAME": "33 Parliament GP Inc.",
+            "Account_Number": "B60016",
+            "Umbrella": null,
+            "Umbrella_ID": null,
+            "VB_Name": "33 Parliament GP Inc.",
             "OPERATINGNAME": "33 Parliament GP Inc.",
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2021-03-17",
+            "HCRA_INITIALLICENSEDATE": "2021-03-17 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2023-03-18 05:00:12.000 +0000",
-            "Expiry Date": "2023-03-18",
+            "HCRA_LICENSERENEWEDON": "2024-10-29T20:18:59.000Z",
+            "Expiry_Date": "2023-03-18 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "200 King Street West",
             "TELEPHONE": "416-599-2412",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "http://www.graywoodgroup.com",
             "EMAIL": "lsieger@graywoodgroup.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -254,17 +254,7 @@
             "MEMBERLICENCESTATUS": "Licensed"
         }
     ],
-    "builderCondoProjects": [
-        {
-            "Condo Project Name": "The Goode",
-            "Project Status": "In Progress",
-            "Location": "TORONTO",
-            "Address": " 33-37 Parliament Street ",
-            "# of Units": 540,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": ""
-        }
-    ],
-    "builderConditions": []
+    "builderCondoProjects": [],
+    "builderConditions": [],
+    "builderNOPs": []
 }

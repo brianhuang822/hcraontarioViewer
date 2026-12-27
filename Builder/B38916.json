@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B38916",
+            "Account_Number": "B38916",
             "Umbrella": "Pemberton Group",
-            "Umbrella ID": "9739",
-            "VB_NAME": "SMC Bay (Phase II) Inc.",
+            "Umbrella_ID": "9739",
+            "VB_Name": "SMC Bay (Phase II) Inc.",
             "OPERATINGNAME": "U Condos",
             "CITY": "CONCORD",
-            "HCRA_INITIALLICENSEDATE": "2008-06-24",
+            "HCRA_INITIALLICENSEDATE": "2008-06-24 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2018-06-24 12:01:03.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2018-06-24T12:01:03.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "7300 Keele St., Ste. 100",
             "TELEPHONE": "905-760-1111",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.pembertongroup.com",
             "EMAIL": "dmatera@smc1991.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 553,
-            "SUMM_TOTAL": 553,
+            "SUMM_CONDO": 388,
+            "SUMM_TOTAL": 388,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -1075,15 +1075,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "U Condos",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "U Condos",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "1080 Bay St.",
-            "# of Units": 554,
-            "# of Terminations": null,
+            "#_of_Units": 554,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-05-31"
+            "Last_Status_Update": "2016-05-31 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

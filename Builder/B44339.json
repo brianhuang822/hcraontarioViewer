@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44339",
+            "Account_Number": "B44339",
             "Umbrella": "Halminen Homes",
-            "Umbrella ID": "3354",
-            "VB_NAME": "Halminen Building Corp. (Courtice)",
+            "Umbrella_ID": "3354",
+            "VB_Name": "Halminen Building Corp. (Courtice)",
             "OPERATINGNAME": "Halminen Homes",
             "CITY": "Bowmanville",
-            "HCRA_INITIALLICENSEDATE": "2015-03-10",
+            "HCRA_INITIALLICENSEDATE": "2015-03-10 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2023-03-11 06:00:39.000 +0000",
-            "Expiry Date": "2023-03-11",
+            "HCRA_LICENSERENEWEDON": "2023-03-11T06:00:39.000Z",
+            "Expiry_Date": "2023-03-11 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "290 Lake Road",
             "TELEPHONE": "905-436-2600",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.halminenhomes.com",
             "EMAIL": "hannu@halminenhomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 301,
+            "SUMM_FREEHOLD": 221,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 301,
+            "SUMM_TOTAL": 221,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -191,5 +191,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

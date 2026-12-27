@@ -1,26 +1,26 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B43026",
+            "Account_Number": "B43026",
             "Umbrella": "Tridel",
-            "Umbrella ID": "796",
-            "VB_NAME": "Aqualina Bayside Toronto Inc.",
+            "Umbrella_ID": "796",
+            "VB_Name": "Aqualina Bayside Toronto Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2013-07-11",
+            "HCRA_INITIALLICENSEDATE": "2013-07-11 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2022-07-12 04:17:10.000 +0000",
-            "Expiry Date": "2022-07-12",
+            "HCRA_LICENSERENEWEDON": "2022-07-12T04:17:10.000Z",
+            "Expiry_Date": "2022-07-12 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "4800 Dufferin Street",
             "TELEPHONE": "416-661-9290",
             "FAX": "416-661-8923",
             "WEBSITEURL": "www.tridel.com",
             "EMAIL": "CMak@Tridel.com",
-            "ACCOUNTNUMBER": "B43026",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 362,
             "SUMM_TOTAL": 362,
@@ -1271,15 +1271,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Aqualina At Bayside Toronto",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Aqualina At Bayside Toronto",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "15 Merchants' Wharf",
-            "# of Units": 362,
-            "# of Terminations": null,
+            "#_of_Units": 362,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-02-20"
+            "Last_Status_Update": "2018-02-20 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }
