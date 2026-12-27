@@ -42,6 +42,7 @@ import builder_pages as bp
 import rating_model as rm
 import project_pages
 import toronto_orders as to
+import town_facts
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT_DIR = os.path.join(ROOT, "docs", "data")
@@ -109,6 +110,7 @@ TORONTO_ORDERS = "toronto_orders.json"  # building orders and permits at new bui
 REPORTS = "project_reports.json"        # reported trouble at pre-construction projects (project_reports.py)
 PLACES = "project_places.json"          # where active projects are (project_places.py)
 NEARBY = "project_nearby.json"          # tracks and other developments near active projects (project_nearby.py)
+TOWNS = "town_facts.json"               # property tax, growth and other facts about towns (town_facts.py)
 STATIONS = "transit_stations.json"      # stations, open or not yet, kept by hand (tools/transit_stations.py)
 HOME_TYPES = "project_types.json"       # what the homes are: apartments, townhouses, ... (project_types.py)
 BUILDER_PAGES = "builder_pages.json"   # the page on each builder's site that lists its homes (builder_pages.py)
@@ -1352,7 +1354,10 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
 
     docs = os.path.dirname(out_dir.rstrip("/"))
     near = {**(load_json(os.path.join(root, NEARBY), {}) or {}), **(load_json(os.path.join(root, STATIONS), {}) or {})}
-    made = project_pages.write_pages(projects, index, detail_of, docs, list_year - HOMES_WINDOW_YEARS, today.isoformat(), near)
+    towns = load_json(os.path.join(root, TOWNS), {}) or None
+    if towns:
+        towns["by"] = town_facts.codes(towns["towns"])
+    made = project_pages.write_pages(projects, index, detail_of, docs, list_year - HOMES_WINDOW_YEARS, today.isoformat(), near, towns)
     log(f"Pages: {made['pages']:,} ({made['changed']:,} changed)")
 
     size = os.path.getsize(os.path.join(out_dir, "index.json")) / 1e6

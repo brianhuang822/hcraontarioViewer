@@ -25,6 +25,7 @@ import urllib.parse
 from datetime import date
 
 import project_nearby as pn
+import town_facts as tf
 import project_places as pp
 import project_reports as pr
 import project_types as pt
@@ -333,6 +334,59 @@ def nearby(row, near):
     return out, "".join(sorted(notes))
 
 
+# ---- the town ---------------------------------------------------------------------------------
+def standing(lower):
+    """Where a number is among the larger towns, from the % of them that are lower."""
+    return "among the lowest" if lower <= 10 else "lower than most" if lower < 35 else "about the middle" if lower <= 65 else "higher than most" if lower < 90 else "among the highest"
+
+
+def growth(pop):
+    """Population change over five years in %, or None."""
+    return round(100 * (pop[1] / pop[2] - 1)) if pop and pop[2] else None
+
+
+def up(pct):
+    return f"up {pct}%" if pct > 0 else f"down {-pct}%" if pct < 0 else "no change"
+
+
+def about_town(row, towns):
+    """([(heading, html)], the town's code) for the "About the town" section, or ([], ""). towns: town_facts.json, plus "by": tf.codes()."""
+    code = tf.code_of(row[2], towns["by"]) if towns else ""
+    if not code:
+        return [], ""
+    t, middle, ontario, out = towns["towns"][code], towns["middle"], towns["ontario"], []
+    year, rate, bill, low_rate, low_bill = t["tax"]
+    mid, newest = middle["tax"][str(year)], max(int(y) for y in middle["tax"])
+    text = f"{rate:.2f}% of a home's assessed value in {year}, {standing(low_rate)} for Ontario's larger towns (middle: {mid[0]:.2f}%). "
+    if bill:
+        text += f"The average bill was ${bill:,} a home, condos and apartments included: {standing(low_bill)} (middle: ${mid[1]:,}). "
+    if t.get("was"):
+        text += f"The rate went up {tf.yearly(year, rate, t['was'])}% a year from {tf.BASE} (middle: {mid[2]}%)."
+    if year < newest:
+        text += f" {year} is the last year {e(t['n'])} has reported, so today's is likely higher."
+    out.append(("Property tax", text))
+    if not row[1].startswith(("Completed", "Cancel")):
+        out.append(("Tax on a new home", f"The first bills often cover only the land. The bill for the house comes later and can go back two years, so set money aside. Toronto and Ajax suggest saving the tax rate times your price: here, about ${round(8000 * rate, -2):,.0f} a year on an $800,000 home. "
+                    + ("Homes are assessed at what they'd have sold for in January 2016, so the real bill is likely lower." if year == newest else f"That uses the {year} rate, so allow for increases since.")))
+    if code == TORONTO:
+        out.append(("Extra tax when you buy", f'Toronto charges <a href="{TORONTO_LTT}" rel="noopener">its own land transfer tax</a> on top of Ontario\'s: $12,475 on an $800,000 home and $16,475 on a $1,000,000 one. First-time buyers can get up to $4,475 of it back.'))
+    text = []
+    if "pop" in t and growth(t["pop"]) is not None:
+        text.append(f"About {round(t['pop'][1], -3 if t['pop'][1] >= tf.BIG else -2):,} people in July {t['pop'][0]}, {up(growth(t['pop']))} in five years (Ontario: {up(growth(ontario['pop']))}).")
+    income, far = t.get("home", (0, 0))
+    if income:
+        text.append(f"Half of households made more than ${income:,} in 2020 (middle for larger towns: ${middle['home'][0]:,}).")
+    if far:
+        text.append(f"{far}% of commuters took 45 minutes or more to get to work in May 2021, when many people worked from home (middle: {middle['home'][1]}%).")
+    if text:
+        out.append(("Growth, income and commute", " ".join(text)))
+    if "crime" in t:
+        when_, index, force = t["crime"]
+        out.append(("Police-reported crime", f"Crime severity index of {index} in {when_}, against {ontario['crime'][1]} for Ontario. Lower is better."
+                    + (f" It covers all of the {e(force)} police area, not just {e(t['n'])}." if force else "")))
+    return out, code
+
+
 def checks(row, b, d, today):
     """[(level, heading, sentence as HTML)] for a project, most important first. Levels: bad, warn, info, ok."""
     name, st, city, addr, units, bid, on, term, since, x = row
@@ -432,7 +486,7 @@ HEAD = """<!DOCTYPE html>
 </head>
 <body class="plain">
 <header class="top"><div class="wrap top-inner"><div><p class="brand"><a href="../" class="home">Ontario Builder Lookup</a> <span class="tag">Unofficial</span></p></div>
-<nav class="tabs" aria-label="Site"><a href="../">Builders</a><a href="../#/condos">Projects</a><a href="../#/map">Map</a><a href="../#/deposits">Deposits</a><a href="../#/about">How it works</a></nav></div></header>
+<nav class="tabs" aria-label="Site"><a href="../">Builders</a><a href="../#/condos">Projects</a><a href="../#/map">Map</a><a href="../towns/">Towns</a><a href="../#/deposits">Deposits</a><a href="../#/about">How it works</a></nav></div></header>
 <main class="wrap page">
 """
 FOOT = """<p class="fetch-note">From HCRA's public <a href="https://obd.hcraontario.ca/" rel="noopener">Ontario Builder Directory</a>, refreshed weekly<span id="asof"></span>. Not affiliated with or endorsed by HCRA or Tarion. The score is this site's own calculation. Always check the official profile before you sign anything.{more}</p>
@@ -442,6 +496,11 @@ FOOT = """<p class="fetch-note">From HCRA's public <a href="https://obd.hcraonta
 """
 TORONTO_NOTE = ' Contains information licensed under the <a href="https://open.toronto.ca/open-data-licence/" rel="noopener">Open Government Licence – Toronto</a>.'
 RAIL_NOTE = ' Railway tracks: contains information licensed under the <a href="https://www.ontario.ca/page/open-government-licence-ontario" rel="noopener">Open Government Licence – Ontario</a>.'
+TORONTO = "20005"                               # its code
+TORONTO_LTT = "https://www.toronto.ca/services-payments/property-taxes-utilities/municipal-land-transfer-tax-mltt/"
+ONTARIO_LICENCE = '<a href="https://www.ontario.ca/page/open-government-licence-ontario" rel="noopener">Open Government Licence – Ontario</a>'
+STATCAN_LICENCE = '<a href="https://www.statcan.gc.ca/en/terms-conditions/open-licence" rel="noopener">Statistics Canada Open Licence</a>'
+TOWN_NOTE = f" Town facts: municipal returns to the province (contains information licensed under the {ONTARIO_LICENCE}) and Statistics Canada ({STATCAN_LICENCE}; this isn't an endorsement by Statistics Canada)."
 METROLINX_NOTE = ' Stations: contains information licensed under the <a href="https://www.metrolinx.com/en/about-us/open-data" rel="noopener">Open Government Licence – Ontario – Metrolinx</a>.'
 OTTAWA_NOTE = ' Stations: contains information licensed under the <a href="https://ottawa.ca/en/city-hall/get-know-your-city/open-data#open-data-licence-version-2-0" rel="noopener">Open Government Licence – City of Ottawa</a>.'
 PERMIT_NOTES = {
@@ -464,8 +523,8 @@ def item(level, heading, text):
     return f'<li class="chk {level}"><span class="chk-i" aria-hidden="true">{ICON[level][0]}</span><div><b>{e(heading)}</b> <span class="sr-only">({ICON[level][1]})</span><p>{text}</p></div></li>'
 
 
-def project_html(row, b, d, others, today, builder_page="", near=None):
-    """The page of one project. builder_page: the path of its builder's page, if it has one. near: see nearby()."""
+def project_html(row, b, d, others, today, builder_page="", near=None, towns=None):
+    """The page of one project. builder_page: the path of its builder's page, if it has one. near: see nearby(). towns: see about_town()."""
     name, st, city, addr, units, bid, on, term, since, x = row
     found = checks(row, b, d, today)
     level, headline, sentence = verdict(row, found)
@@ -477,6 +536,11 @@ def project_html(row, b, d, others, today, builder_page="", near=None):
     about = f"{name}{f' at {where}' if where else ''}" + (f", by {who}" if who else "") + f". {headline}. Builder's licence and warranty record" + ("" if own_site else ", status at HCRA") + (", Toronto building permit" if to.in_toronto(city) else "") + " and reported problems."
     rows = "".join(item(*f) for f in found)
     around, sources = nearby(row, near or {})
+    facts, code = about_town(row, towns)
+    town = f"""<h2>About {e(towns["towns"][code]["n"])}</h2>
+<ul class="checks">{"".join(item("info", h, t) for h, t in facts)}</ul>
+<p class="muted"><a href="../towns/#t{code}">Compare it with other towns</a>.</p>
+""" if facts else ""
     q = urllib.parse.quote_plus(" ".join(v for v in (name, addr if addr != "*" else "", city, "" if own_site else "condo", who) if v))
     go = [link(f"../#/b/{urllib.parse.quote(b['id'])}", f"Full record of {e(b['n'])}", "btn primary") if b else "",
           link(x["u"], "Page on the builder's site ↗", "btn") if x.get("u") else "",
@@ -498,7 +562,7 @@ def project_html(row, b, d, others, today, builder_page="", near=None):
 <h2>What the records say</h2>
 <ul class="checks">{rows}</ul>
 {f'<h2>What&#x27;s nearby</h2>{chr(10)}<ul class="checks">{"".join(item("info", h, t) for h, t in around)}</ul>{chr(10)}<p class="muted">Distances are in a straight line from the {"middle of the corner" if x["at"][2] == "corner" else "pin on the builder&#x27;s map" if x["at"][2] == "pin" else "address"}.</p>{chr(10)}' if around else ""}<div class="d-actions">{"".join(go)}</div>
-{ask}{more}""" + FOOT.format(more=(TORONTO_NOTE if to.in_toronto(city) else PERMIT_NOTES.get(pt.city_of(city), "") if x.get("t", "  ")[1] == "p" else "") + sources + (WATCH_NOTE if "r" in x else ""))
+{ask}{town}{more}""" + FOOT.format(more=(TORONTO_NOTE if to.in_toronto(city) else PERMIT_NOTES.get(pt.city_of(city), "") if x.get("t", "  ")[1] == "p" else "") + sources + (TOWN_NOTE if facts else "") + (WATCH_NOTE if "r" in x else ""))
 
 
 def builder_html(b, d, rows):
@@ -544,7 +608,49 @@ def index_html(folder, title, about, intro, rows):
     return head(title, about, folder + "/") + f"<h1>{e(title)}</h1>\n<p class=\"muted\">{intro}</p>\n{parts}" + FOOT.format(more=WATCH_NOTE if folder == "project" else "")
 
 
-def write_pages(projects, index, detail_of, docs, since, today=None, near=None):
+def towns_html(towns, listed):
+    """The page that compares towns. listed: {code: [the cities given for its active projects and communities]} of the towns with a project."""
+    facts, middle = towns["towns"], towns["middle"]
+    newest = max(int(y) for y in middle["tax"])
+    shown = sorted((t["n"].lower().removeprefix("the "), code) for code, t in facts.items() if code in listed or t.get("pop", [0, 0])[1] >= tf.BIG)
+    cell = lambda v, text, note="": f'<td class="num" data-v="{v}">{text}{f" <span class={chr(34)}muted{chr(34)}>{note}</span>" if note else ""}</td>' if v is not None else '<td class="num">–</td>'
+    rows = []
+    for _, code in shown:
+        t = facts[code]
+        year, rate, bill = t["tax"][:3]
+        old, rise, grew = f"({year})" if year < newest else "", tf.yearly(year, rate, t["was"]) if t.get("was") else None, growth(t.get("pop"))
+        income, far = t.get("home", (0, 0))
+        index, force = (t["crime"][1], t["crime"][2]) if "crime" in t else (None, "")
+        n, found = len(listed.get(code, ())), all(t["n"].lower() in c.lower() for c in listed.get(code, ()))       # searching for the town finds them all
+        rows.append(f'<tr id="t{code}"><th scope="row">{e(t["n"])}</th>' + cell(rate, f"{rate:.2f}%", old) + cell(bill or None, f"${bill:,}") + cell(rise, f"{rise}%") + cell(t["pop"][1] if "pop" in t else None, f"{t['pop'][1]:,}" if "pop" in t else "")
+                    + cell(grew, f"{grew:+d}%" if grew else "0%") + cell(income or None, f"${income:,}") + cell(far or None, f"{far}%") + cell(index, str(index), "*" if force else "") + cell(n, link("../#/condos/" + urllib.parse.quote(t["n"].lower()), str(n)) if n and found else str(n)) + "</tr>")
+    heads = (("Town", ""), ("Tax rate", "% of assessed value"), ("Average bill", "a year"), ("Rate rise", "a year since 2020"), ("People", f"July {towns['ontario']['pop'][0]}"), ("Growth", "five years"),
+             ("Household income", "middle, 2020"), ("Long commute", "45+ minutes, 2021"), ("Crime index", f"Ontario: {towns['ontario']['crime'][1]}"), ("Projects", "active, on this site"))
+    a, b = (facts.get(c) for c in ("19036", "37039"))       # Markham and Windsor
+    example = f" {a['n']}'s rate is {a['tax'][1]:.2f}% and {b['n']}'s is {b['tax'][1]:.2f}%, but the average bill is ${a['tax'][2]:,} in {a['n']} and ${b['tax'][2]:,} in {b['n']}, because homes in {a['n']} are worth more." if a and b and a["tax"][1] < b["tax"][1] and a["tax"][2] > b["tax"][2] > 0 else ""
+    title, mid = "Ontario property tax rates and town facts", middle["tax"][str(newest)]
+    return head(title, f"Property tax rates, average bills, growth, income, commute and crime for {len(shown)} Ontario towns and cities, for people buying a new home. {newest} rates.", "towns/").replace('class="wrap page"', 'class="wrap page wide"') + f"""<h1>{e(title)}</h1>
+<p class="muted">{len(shown)} towns and cities: those with a project on this site, and the others with {tf.BIG:,} people or more. Tap a heading to sort.</p>
+<p>In the middle of the larger towns, the {newest} rate is {mid[0]:.2f}% and the average bill is ${mid[1]:,}. <strong>Look at both.</strong> The rate tells you which town taxes a home of the same assessed value less. The bill tells you what a typical home there pays.{example}</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Towns compared"><table class="tbl towns" data-sort><thead><tr>{"".join(f'<th scope="col"{" class=num" if i else ""}><button type="button">{e(h)}</button>{f"<small>{e(s)}</small>" if s else ""}</th>' for i, (h, s) in enumerate(heads))}</tr></thead>
+<tbody>
+{chr(10).join(rows)}
+</tbody></table></div>
+<p class="muted">A year in brackets means the town hasn't reported since. * The police force or detachment covers more than this town.</p>
+<h2>How to read it</h2>
+<ul class="ask">
+<li><strong>Tax rate:</strong> all residential property tax (town, region and schools) divided by the assessed value it's charged on. Where a town charges some areas more, it's the average.</li>
+<li><strong>Assessed value isn't your price.</strong> The province still uses <a href="https://www.mpac.ca/en/UnderstandingYourAssessment/HomeownersHub" rel="noopener">what the home would have sold for on January 1, 2016</a>, even for a new home. So rates look too high where prices have gone up a lot since. When it's updated, homes that went up more than the rest of their town will pay a bigger share. No date is set.</li>
+<li><strong>Average bill:</strong> tax on all homes divided by the number of homes. That includes condos and rental apartments, so a new house usually pays more. Some towns charge for garbage separately.</li>
+<li><strong>Buying new:</strong> <a href="https://www.toronto.ca/services-payments/taxes-and-utilities/tax-and-utilities-answers/" rel="noopener">your first bills may cover only the land</a>. The one for the house <a href="https://ajax.ca/life-in-ajax/town-services/property-tax-services/" rel="noopener">can cover the current year and two before it</a>. Both towns suggest saving the rate times your price.</li>
+<li><strong>Buying in Toronto:</strong> the city charges <a href="{TORONTO_LTT}" rel="noopener">its own land transfer tax</a> on top of Ontario's: $16,475 on a $1,000,000 home.</li>
+<li><strong>Household income and long commutes</strong> are from the 2021 census. Many people were working from home that May. The 2026 census figures come out in July and December 2027.</li>
+<li><strong>Crime index:</strong> Statistics Canada's crime severity index, which counts serious crimes for more. It's based on <a href="https://www150.statcan.gc.ca/n1/daily-quotidien/260722/dq260722a-eng.htm" rel="noopener">what police recorded</a> and jumps around in small towns. Places with many visitors look worse than they are for residents.</li>
+</ul>
+""" + FOOT.format(more=TOWN_NOTE)
+
+
+def write_pages(projects, index, detail_of, docs, since, today=None, near=None, towns=None):
     """Write every page that changed, delete pages no longer needed, and write the sitemap. Returns counts for the log."""
     today = today or date.today().isoformat()
     by_id = {b["id"]: b for b in index}
@@ -564,10 +670,17 @@ def write_pages(projects, index, detail_of, docs, since, today=None, near=None):
     for p in rows:
         b = by_id.get(p[5])
         others = [o for o in of_group.get(group_of(p[5]), ()) if o is not p and o[0] != p[0]][:8] if b else []
-        pages[page_of(p)] = project_html(p, b, detail_of(p[5]) if b else {}, others, today, page_for.get(p[5], ""), near)
+        pages[page_of(p)] = project_html(p, b, detail_of(p[5]) if b else {}, others, today, page_for.get(p[5], ""), near, towns)
     for b in with_page:
         own = of_group.get(b["id"], []) if b["k"] == "u" else of_builder.get(b["id"], [])
         pages[page_for[b["id"]]] = builder_html({**b, "_since": since}, detail_of(b["id"]), own)
+    if towns:
+        listed = {}
+        for p in projects:
+            code = tf.code_of(p[2], towns["by"])
+            if code:
+                listed.setdefault(code, []).extend([p[2]] if is_active(p[1], p[0]) or not p[1] and "u" in p[9] else [])
+        pages["towns/index.html"] = towns_html(towns, listed)
     pages["project/index.html"] = index_html(
         "project", "Ontario condo projects and new communities by city", "Condo projects in Ontario by city (active, cancelled and recently finished ones) and new communities on builders' websites, each with its builder's record and warnings.",
         'Active, cancelled and recently finished condo projects, and communities on builders’ websites. <a href="../#/condos">Search them, or see them on a map</a>.',
@@ -584,6 +697,7 @@ def write_pages(projects, index, detail_of, docs, since, today=None, near=None):
                 os.remove(os.path.join(docs, folder, old))
     for path, text in pages.items():
         full = os.path.join(docs, path)
+        os.makedirs(os.path.dirname(full), exist_ok=True)
         try:
             with open(full, encoding="utf-8") as f:
                 if f.read() == text:
