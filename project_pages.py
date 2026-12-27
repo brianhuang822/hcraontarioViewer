@@ -65,6 +65,16 @@ def page_of(row):
     return f"project/{slug(row[0])}-{row[9]['h']}.html"
 
 
+OLD = "Old record, never closed"
+OLD_YEARS = 10                          # since the builder's licence ended
+
+
+def never_closed(status, ended, today):
+    """Is a "pending" or "in progress" project a leftover? Its builder can't have been building it for ten years. ended: when the
+    builder's licence ended, or was last renewed."""
+    return status.startswith(("Pending", "In Progress")) and "Legal" not in status and bool(ended) and ended < f"{int(today[:4]) - OLD_YEARS}{today[4:]}"
+
+
 def is_active(status, name):
     return status.startswith(("Pending", "In Progress")) and name not in ("", "*")
 
@@ -139,9 +149,21 @@ def stage_of(addr, city, stages):
     return max(found, key=lambda v: (to.STAGES.index(v[0]), v[1])) if found else None
 
 
+def located(x, addr, city, places, on_map=True):
+    """Add "at", if it goes on the map, and "in" to a row's facts."""
+    key = pp.place_key(addr, city)
+    at = places.get(key, [])
+    if len(at) > 1 and on_map:
+        x["at"] = at[1:4]
+    town = at[4] if len(at) > 4 else pp.BY_HAND.get(key)
+    if town:
+        x["in"] = town
+
+
 def add_facts(projects, keys, reports, stages, places, communities, today, builders=None, types=None, links=None):
     """Give every project row its last item, a dict: "h" page hash (if it has a page), "o" Toronto building orders, "s" permit stage,
-    "r" [[status, date, link, 1 if it's this project, its name there], ...], "at" [latitude, longitude, kind], "u" its page
+    "r" [[status, date, link, 1 if it's this project, its name there], ...], "at" [latitude, longitude, kind], "in" its
+    municipality if the city is in two (project_places.SPLIT), "u" its page
     on the builder's site and "t" [types of home, how that's known] (project_types.of). Then add rows for reported projects
     HCRA doesn't list, and for communities named on builders' sites. projects: rows of 9 with the orders (or None) as the tenth. communities: [(name, link, builder id, ids of the
     builder's group)]. links: {(project, builder id): its page on the builder's site}."""
@@ -161,9 +183,7 @@ def add_facts(projects, keys, reports, stages, places, communities, today, build
             x["s"] = stage
         if i in matched:
             x["r"] = [[r["st"], r["d"], r["url"], int(same), r["n"]] for r, same in matched[i]]
-        at = places.get(pp.place_key(p[3], p[2]))
-        if at and len(at) > 1 and (is_active(p[1], p[0]) or "r" in x):
-            x["at"] = at[1:]
+        located(x, p[3], p[2], places, is_active(p[1], p[0]) or "r" in x)
         if worth_a_page(p, today):
             x["h"] = page_hash(keys[i])
     for r in reports:
@@ -171,11 +191,10 @@ def add_facts(projects, keys, reports, stages, places, communities, today, build
             continue
         x = {"h": page_hash(r["url"]), "r": [[r["st"], r["d"], r["url"], 1, r["n"]]],
              "by": re.sub(r"\s*\(([^)]*)\)", lambda m: m[0] if BUSINESS.search(m[1]) else "", r["by"])}      # no names of people
-        stage, at = stage_of(r["addr"], r["city"], stages), places.get(pp.place_key(r["addr"], r["city"]))
+        stage = stage_of(r["addr"], r["city"], stages)
         if stage:
             x["s"] = stage
-        if at and len(at) > 1:
-            x["at"] = at[1:]
+        located(x, r["addr"], r["city"], places)
         projects.append([re.sub(r"\s*\([^)]*\)$", "", r["n"]), NOT_LISTED, r["city"], r["addr"], r["u"], "", "", 0, "", x])
     linked, pages = set((links or {}).values()), (types or {}).get("pages", {})
     for name, link, bid, ids in communities:
@@ -205,7 +224,8 @@ def community(name, link, bid, page, places):
     town, spot = (page + [""] * 4)[2:4]
     at, x = places.get(pp.place_key(spot, town), []) if spot else [], {"u": link}
     if len(at) > 1:
-        x.update(at=at[1:], h=page_hash(link))
+        x["h"] = page_hash(link)
+        located(x, spot, town, places)
     pin = pp.PIN.fullmatch(spot)
     if pin and len(at) == 1:                    # the pin and the town don't agree, so either could be wrong
         town = ""
@@ -351,7 +371,7 @@ def up(pct):
 
 def about_town(row, towns):
     """([(heading, html)], the town's code) for the "About the town" section, or ([], ""). towns: town_facts.json, plus "by": tf.codes()."""
-    code = tf.code_of(row[2], towns["by"]) if towns else ""
+    code = tf.code_of((row[9] or {}).get("in") or row[2], towns["by"]) if towns else ""
     if not code:
         return [], ""
     t, middle, ontario, out = towns["towns"][code], towns["middle"], towns["ontario"], []
@@ -538,7 +558,7 @@ def project_html(row, b, d, others, today, builder_page="", near=None, towns=Non
     around, sources = nearby(row, near or {})
     facts, code = about_town(row, towns)
     town = f"""<h2>About {e(towns["towns"][code]["n"])}</h2>
-<ul class="checks">{"".join(item("info", h, t) for h, t in facts)}</ul>
+{f'<p class="muted">{e(row[2])} is in two cities, {" and ".join(pp.SPLIT[row[2].strip().lower()])}. This address is in {e(x["in"])}.</p>{chr(10)}' if "in" in x else ""}<ul class="checks">{"".join(item("info", h, t) for h, t in facts)}</ul>
 <p class="muted"><a href="../towns/#t{code}">Compare it with other towns</a>.</p>
 """ if facts else ""
     q = urllib.parse.quote_plus(" ".join(v for v in (name, addr if addr != "*" else "", city, "" if own_site else "condo", who) if v))
@@ -677,9 +697,10 @@ def write_pages(projects, index, detail_of, docs, since, today=None, near=None, 
     if towns:
         listed = {}
         for p in projects:
-            code = tf.code_of(p[2], towns["by"])
+            city = p[9].get("in", p[2])
+            code = tf.code_of(city, towns["by"])
             if code:
-                listed.setdefault(code, []).extend([p[2]] if is_active(p[1], p[0]) or not p[1] and "u" in p[9] else [])
+                listed.setdefault(code, []).extend([city] if is_active(p[1], p[0]) or not p[1] and "u" in p[9] else [])
         pages["towns/index.html"] = towns_html(towns, listed)
     pages["project/index.html"] = index_html(
         "project", "Ontario condo projects and new communities by city", "Condo projects in Ontario by city (active, cancelled and recently finished ones) and new communities on builders' websites, each with its builder's record and warnings.",

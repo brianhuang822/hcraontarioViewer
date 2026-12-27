@@ -110,6 +110,7 @@ TORONTO_ORDERS = "toronto_orders.json"  # building orders and permits at new bui
 REPORTS = "project_reports.json"        # reported trouble at pre-construction projects (project_reports.py)
 PLACES = "project_places.json"          # where active projects are (project_places.py)
 NEARBY = "project_nearby.json"          # tracks and other developments near active projects (project_nearby.py)
+LINKS = "link_check.json"              # links that don't work (link_check.py)
 TOWNS = "town_facts.json"               # property tax, growth and other facts about towns (town_facts.py)
 STATIONS = "transit_stations.json"      # stations, open or not yet, kept by hand (tools/transit_stations.py)
 HOME_TYPES = "project_types.json"       # what the homes are: apartments, townhouses, ... (project_types.py)
@@ -226,6 +227,12 @@ def clean_url(v):
     if not re.match(r"^https?://", s, re.I):
         s = "https://" + s
     return s if re.match(r"^https?://[^\s<>\"']+$", s, re.I) else ""
+
+
+def mend(url, checked):
+    """(address to link to, "") for a link, or ("", "down" or "sold") if it doesn't work. checked: link_check.json."""
+    _, state, _, better = checked.get(url) or ("", "", 0, "")
+    return ("", state) if state else (better or url, "")
 
 
 def shard_of(key):
@@ -841,7 +848,7 @@ def is_active(condo):
     return project_pages.is_active(condo["st"], condo["n"])
 
 
-def add_sale_links(index, detail_of, pages):
+def add_sale_links(index, detail_of, pages, checked=None):
     """Where to see what a licensed builder or group is selling. Adds to its detail "gw" (its group's most used
     website, when HCRA has none for it), "pg" ([link, name] of the page there that lists its homes) and "pl" ([name, link]
     of the communities in its menu). Adds to its index entry "pg": 1 when there is a page for homes to buy or named
@@ -859,6 +866,7 @@ def add_sale_links(index, detail_of, pages):
         if web and not d.get("web"):
             d["gw"] = web
         _, link, name, _, named = (pages.get(bp.site_key(web)) or ("", "", "", 0, []))[:5]
+        link, named = link and mend(link, checked or {})[0], [c for c in named if mend(c[1], checked or {})[0]]
         if link:
             d["pg"] = [link, name]
         named = [c for c in named if not bp.GENERIC.search(c[0])]
@@ -871,13 +879,13 @@ def add_sale_links(index, detail_of, pages):
             b["ap"] = active
 
 
-def project_links(projects, detail_of, pages):
+def project_links(projects, detail_of, pages, checked=None):
     """{(project, builder id): link} of the active condo projects found by name on their builder's site."""
     out = {}
     for p in projects:
         d = detail_of(p[5])
         found = (pages.get(bp.site_key(d.get("web") or d.get("gw"))) or [])[5:]
-        if project_pages.is_active(p[1], p[0]) and found and p[0] in found[0]:
+        if project_pages.is_active(p[1], p[0]) and found and p[0] in found[0] and mend(found[0][p[0]], checked or {})[0]:
             out[p[0], p[5]] = found[0][p[0]]
     return out
 
@@ -1034,6 +1042,14 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
             if c["n"]:
                 condo_status.setdefault(condo_key(c["n"], c["addr"]), c["st"])
     condo_changes = update_condo_history(condo_hist, condo_status, list_date)
+    left_over = 0
+    for e in entities:
+        if e["k"] == "b" and not e["st"].startswith("Licensed"):
+            ended = max(iso_date(e["summ"].get("EXPIRY_DATE")), iso_date(e["summ"].get("HCRA_LICENSERENEWEDON")))
+            for c in e["condos"]:
+                if project_pages.never_closed(c["st"], ended, today.isoformat()):
+                    c["st"], left_over = project_pages.OLD, left_over + 1
+    log(f"Projects: {left_over:,} pending or in progress at HCRA are shown as old records, because their builder's licence ended over {project_pages.OLD_YEARS} years ago")
     for e in entities:
         for c in e["condos"]:
             h = condo_hist.get(condo_key(c["n"], c["addr"])) if c["n"] else None
@@ -1050,6 +1066,7 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
     if gone:
         log(f"Awards: {len(gone)} ids in {AWARDS} are no longer in HCRA's list: {', '.join(gone[:10])}")
 
+    checked_links = load_json(os.path.join(root, LINKS), {}) or {}
     # Pass 2: rate, build outputs.
     index, shards = [], [dict() for _ in range(SHARDS)]
     for e in entities:
@@ -1134,7 +1151,11 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
                 detail[k_dst] = v
         web = clean_url(s.get("WEBSITEURL"))
         if web:
-            detail["web"] = web
+            works, why = mend(web, checked_links)
+            if works:
+                detail["web"] = works
+            else:
+                detail["wx"] = [why, web]
         lic = {"first": first, "exp": iso_date(s.get("EXPIRY_DATE")),
                "renew": text(s.get("RENL_IN_PROCESS_FLAG")) == "Y"}
         if any(lic.values()):
@@ -1186,7 +1207,7 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
 
     # How each rating compares with similar builders (licensed builders, or other groups for a group).
     by_id = {b["id"]: b for b in index}
-    add_sale_links(index, lambda eid: shards[shard_of(eid)][eid], pages)
+    add_sale_links(index, lambda eid: shards[shard_of(eid)][eid], pages, checked_links)
     for kind in ("b", "u"):
         rows = []
         for b in index:
@@ -1270,7 +1291,7 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
     project_pages.add_facts(projects, keys, reports.get("projects") or [], city_orders.get("stages") or {},
                             load_json(os.path.join(root, PLACES), {}) or {}, communities(index, detail_of), today.isoformat(),
                             {b["id"]: " ".join(b.get(k) or "" for k in ("n", "op", "un")) for b in index},
-                            load_json(os.path.join(root, HOME_TYPES), {}) or {}, project_links(projects, detail_of, pages))
+                            load_json(os.path.join(root, HOME_TYPES), {}) or {}, project_links(projects, detail_of, pages, checked_links))
     project_pages.judge(projects, {b["id"]: b for b in index}, detail_of, today.isoformat())
     page_hash = {condo_key(p[0], p[3]): p[9]["h"] for p in projects if "h" in p[9] and p[1]}
     for e in entities:
