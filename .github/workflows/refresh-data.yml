@@ -80,6 +80,10 @@ jobs:
           python project_places.py
           python project_nearby.py
 
+      # Yearly figures, read about once a month because towns report through the year. Keeps the last copy if a source is down.
+      - name: Update property tax and other facts about towns
+        run: python town_facts.py
+
       - name: Build site data (refuses to publish data that looks broken)
         run: python process_data.py ${{ inputs.force && '--force' || '' }}
 
@@ -91,7 +95,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A builders.json fetch_manifest.json recent_actions.json status_history.json rating_history.json condo_history.json yearly.json toronto_orders.json builder_pages.json project_reports.json project_places.json project_types.json project_nearby.json Builder Umbrella PDO docs/data docs/feed.xml docs/sitemap.xml docs/project docs/builder
+          git add -A builders.json fetch_manifest.json recent_actions.json status_history.json rating_history.json condo_history.json yearly.json toronto_orders.json builder_pages.json project_reports.json project_places.json project_types.json project_nearby.json town_facts.json Builder Umbrella PDO docs/data docs/feed.xml docs/sitemap.xml docs/project docs/builder docs/towns
           if git diff --cached --quiet; then
             echo "No data changes."
             echo "pushed=false" >> "$GITHUB_OUTPUT"

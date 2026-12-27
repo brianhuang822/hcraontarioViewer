@@ -22,6 +22,7 @@ import project_places as places  # noqa: E402
 import project_reports as reports  # noqa: E402
 import project_types as kinds  # noqa: E402
 import toronto_orders as to  # noqa: E402
+import town_facts as tf  # noqa: E402
 
 TODAY = date(2026, 12, 21)
 GOOD = {"s": 4.5, "rec": 4.4, "lo": 4.0, "hi": 4.8, "x": 0.3, "p": 88, "own": 0.9, "size": 3000}   # a good warranty record
@@ -1246,3 +1247,113 @@ def test_station_list():
     state = {(r[0], r[1]): r[2] for r in rows}
     assert state["Ajax", "GO train"] == state["Mount Dennis", "Line 5 Eglinton"] == "o" and state["Park Lawn", "GO train"] == "h" and state["Bowmanville", "GO train"] == "c"
     assert set(pages.STATES) == {r[2] for r in rows} - {"o"}
+
+
+# ---- facts about towns ----
+def _return(code, name, tax, value, bills, homes, tier="LT"):
+    return [{"SLC": slc, "TIER_CODE": tier, "SGC_CODE": code, "MUNICIPALITY_DESC": name, "AMOUNT": str(v)}
+            for slc, v in zip(("slc.26A.L0010.C01.03", "slc.26A.L0010.C01.18", "slc.26A.L9110.C01.03", "slc.02X.L0040.C01.01", "slc.02X.L0020.C01.02"), (tax, value, bills, homes, "A Person"))]
+
+
+def test_tax_rate_and_bill_from_the_latest_return():
+    now = tf.returns(_return("18005", "Ajax T", 1300, 100000, 6e6, 1000) + _return("18000", "Durham R", 9, 9, 9, 9, tier="UT") + _return("34021", "St Thomas C", 0, 0, 0, 0))
+    last = tf.returns(_return("18005", "Ajax T", 1200, 100000, 5e6, 1000) + _return("34021", "St Thomas C", 1700, 100000, 3e6, 0) + _return("14028", "Trent Hills M", 1600, 100000, 4e6, 1000))
+    assert "18000" not in now and "Person" not in json.dumps([now, last])
+    got = tf.taxes({2025: now, 2024: last, 2020: tf.returns(_return("18005", "Ajax T", 1000, 100000, 1, 1))})
+    assert got["18005"] == {"n": "Ajax", "tax": [2025, 1.3, 6000], "was": 1.0}
+    assert got["34021"] == {"n": "St. Thomas", "tax": [2024, 1.7, 0]}           # nothing usable for 2025, and no number of homes
+    assert got["14045"]["n"] == "Trent Hills"
+    assert tf.yearly(2025, 1.3, 1.0) == 5.4
+
+
+def test_towns_are_compared_within_the_same_year():
+    years = {2025: tf.returns(_return("01001", "A C", 1000, 100000, 4e6, 1000) + _return("01002", "B C", 1400, 100000, 5e6, 1000) + _return("01003", "Tiny Tp", 4000, 100000, 9e6, 1000)),
+             2024: tf.returns(_return("01001", "A C", 900, 100000, 3e6, 1000) + _return("01004", "Late C", 1000, 100000, 3.5e6, 1000))}
+    people = {"01001": [2025, 50000, 1], "01002": [2025, 50000, 1], "01003": [2025, 500, 1], "01004": [2025, 50000, 1]}
+    facts = tf.taxes(years)
+    for code, t in facts.items():
+        t.update(pop=people[code], was=0.8, home=[90000, 20])
+    middle = tf.compare(facts, years, people)
+    assert middle["tax"]["2025"][:2] == [1.2, 4500] and middle["of"] == 3
+    assert facts["01002"]["tax"][3:] == [50, 50] and facts["01003"]["tax"][3:] == [100, 100]
+    assert facts["01004"]["tax"] == [2024, 1.0, 3500, 50, 50]                   # against A's 2024 return, not its 2025 one
+
+
+def test_police_forces_of_towns():
+    row = lambda geo, v: {"REF_DATE": "2025", "GEO": geo, "Statistics": "Crime severity index", "VALUE": v}
+    year, towns, forces, ontario = tf.crime([row("Ontario [35]", "57.17"), row("Hamilton, Ontario, municipal [1]", "62"), row("Northumberland (Hamilton), Ontario, Ontario Provincial Police, municipal [2]", "25"),
+                                             row("Northumberland (Alnwick/Haldimand), Ontario, Ontario Provincial Police, municipal [3]", "22"), row("Haldimand County, Ontario, Ontario Provincial Police, municipal [4]", "36"),
+                                             row("Durham Region (Oshawa/Whitby/Ajax), Ontario, municipal [5]", "43"), row("Lanark County (Perth), Ontario, Ontario Provincial Police, municipal [6]", "64"),
+                                             row("Perth, Ontario, Ontario Provincial Police, municipal [7]", "18"), row("Guelph, Ontario, municipal [8]", "58"), row("Wellington County, Ontario, Ontario Provincial Police, municipal [9]", "28"),
+                                             row("Peel Region (Mississauga/Brampton), Ontario, municipal [10]", "59"), row("Caledon, Ontario, Ontario Provincial Police, municipal [11]", "39")])
+    names = {"25005": "Hamilton", "14019": "Hamilton Township", "28018": "Haldimand", "18005": "Ajax", "09021": "Perth", "31030": "Perth East", "23008": "Guelph", "23025": "Centre Wellington",
+             "21005": "Mississauga", "21024": "Caledon", "44065": "Lake of Bays"}
+    facts = {code: {"n": n, "pop": [2025, 20000, 1]} for code, n in names.items()}
+    tf.add_crime(facts, year, towns, forces)
+    assert ontario == 57 and {t["n"]: t.get("crime", [0, 0, 0])[1:] for t in facts.values()} == {
+        "Hamilton": [62, ""], "Hamilton Township": [25, ""], "Haldimand": [36, ""], "Ajax": [43, "Durham Region"], "Perth": [64, ""], "Perth East": [18, "Perth County"], "Guelph": [58, ""],
+        "Centre Wellington": [28, "Wellington County"], "Mississauga": [59, "Peel Region"], "Caledon": [39, ""], "Lake of Bays": [0, 0]}
+
+
+def _towns():
+    with open(os.path.join(tf.ROOT, "town_facts.json"), encoding="utf-8") as f:
+        towns = json.load(f)
+    return {**towns, "by": tf.codes(towns["towns"])}
+
+
+@pytest.mark.parametrize("city, town", [("Ajax", "Ajax"), ("North York", "Toronto"), ("Bowmanville", "Clarington"), ("Kemptville", "North Grenville"), ("St Thomas", "St. Thomas"), ("St. Catharines", "St. Catharines"),
+                                        ("Paris", "Brant"), ("Picton", "Prince Edward County"), ("Hamilton", "Hamilton"), ("Baltimore", "Hamilton Township"), ("Sudbury", "Greater Sudbury"),
+                                        ("Niagara-On-The-Lake", "Niagara-on-the-Lake"), ("Blue Mountains", "The Blue Mountains"), ("Thornhill", ""), ("Durham", ""), ("", "")])
+def test_town_of_a_project(city, town):
+    towns = _towns()
+    assert towns["towns"].get(tf.code_of(city, towns["by"]), {}).get("n", "") == town
+
+
+def test_town_facts_look_right():
+    towns = _towns()
+    rates = [t["tax"][1] for t in towns["towns"].values()]
+    assert len(rates) > 380 and 0.3 < min(rates) and max(rates) < 5
+    assert set(towns["middle"]["tax"]) == {str(t["tax"][0]) for t in towns["towns"].values()}
+    assert 0.5 < towns["towns"]["20005"]["tax"][1] < 1.5 and towns["towns"]["20005"]["pop"][1] > 3e6
+    assert "@" not in json.dumps(towns)                                         # the returns also name municipal staff
+
+
+def test_about_the_town():
+    towns = {"towns": {"18005": {"n": "Ajax", "tax": [2025, 1.34, 6191, 41, 90], "was": 1.07, "pop": [2025, 141111, 131297], "home": [119000, 29], "crime": [2025, 43, "Durham Region"]},
+                       "20005": {"n": "Toronto", "tax": [2023, 0.68, 0, 2, 0], "home": [0, 0]}},
+             "middle": {"tax": {"2025": [1.4, 4382, 3.4], "2023": [1.27, 3938, 2.5]}, "home": [92000, 15]}, "ontario": {"pop": [2025, 110, 100], "crime": [2025, 57]}}
+    towns["by"] = tf.codes(towns["towns"])
+    got, code = pages.about_town(_project("Oak", city="Ajax", st="Pending"), towns)
+    text = dict(got)
+    assert code == "18005" and "1.34% of a home's assessed value in 2025, about the middle" in text["Property tax"] and "$6,191 a home, condos and apartments included: among the highest" in text["Property tax"]
+    assert "about $10,700 a year on an $800,000 home" in text["Tax on a new home"] and "Extra tax when you buy" not in text
+    assert "About 141,000 people in July 2025, up 7% in five years (Ontario: up 10%)" in text["Growth, income and commute"] and "not just Ajax" in text["Police-reported crime"]
+    text = dict(pages.about_town(_project("Elm", city="Etobicoke", st="Pending"), towns)[0])
+    assert "2023 is the last year Toronto has reported" in text["Property tax"] and "average bill" not in text["Property tax"] and "Extra tax when you buy" in text and "Growth, income and commute" not in text
+    assert "Tax on a new home" not in dict(pages.about_town(_project("Old", city="Ajax", st="Completed"), towns)[0])
+    assert pages.about_town(_project("Fir", city="Thornhill"), towns) == ([], "") == pages.about_town(_project("Fir", city="Ajax"), None)
+
+
+def test_the_page_that_compares_towns():
+    towns = _towns()
+    page = pages.towns_html(towns, {"18005": ["Ajax", "Ajax"], "18017": ["Bowmanville"]})
+    assert page.count("<tr id=") >= 150 and page.count("<th scope=\"col\"") == 10
+    ajax, clarington = (re.search(rf'<tr id="t{c}">.*?</tr>', page)[0] for c in ("18005", "18017"))
+    assert ajax.count("<td") == clarington.count("<td") == 9 and '<a href="../#/condos/ajax">2</a>' in ajax and "<a" not in clarington       # a search for Clarington wouldn't find it
+
+
+def test_town_facts_failures_keep_the_last_copy(tmp_path, monkeypatch, capsys):
+    monkeypatch.setattr(tf, "ROOT", str(tmp_path))
+    monkeypatch.setattr(sys, "argv", ["town_facts.py"])
+    kept = {"checked": "2026-01-01", "towns": {"18005": {"n": "Ajax", "tax": [2025, 1.3, 6000], "was": 1.0}}}
+    (tmp_path / "town_facts.json").write_text(json.dumps(kept))
+
+    def down(today, base):
+        assert base == {"18005": 1.0}
+        raise OSError("down")
+    monkeypatch.setattr(tf, "gather", down)
+    tf.main()
+    assert "WARNING" in capsys.readouterr().out and json.loads((tmp_path / "town_facts.json").read_text()) == kept
+    monkeypatch.setattr(tf, "gather", lambda today, base: ({}, {}, {}))         # an answer with next to nothing in it
+    tf.main()
+    assert "WARNING" in capsys.readouterr().out and json.loads((tmp_path / "town_facts.json").read_text()) == kept
