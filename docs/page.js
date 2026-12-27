@@ -4,6 +4,13 @@ fetch(new URL('data/asof.json', document.currentScript.src)).then(r => r.json())
   if (at && !isNaN(d)) at.textContent = `, last on ${d.toLocaleDateString('en-CA', { year: 'numeric', month: 'short', day: 'numeric' })}`;
 }).catch(() => {});
 
+// The More menu closes when something else is tapped, or with Esc.
+const more = document.querySelector('.more-tabs');
+if (more) {
+  document.addEventListener('click', e => { if (!more.contains(e.target)) more.open = false; });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && more.open) { more.open = false; more.querySelector('summary').focus(); } });
+}
+
 // Sort a table by the column whose heading is tapped: names from A, numbers from the largest, then the other way. Blanks stay last.
 for (const table of document.querySelectorAll('table[data-sort]')) {
   const heads = [...table.tHead.rows[0].cells], body = table.tBodies[0];

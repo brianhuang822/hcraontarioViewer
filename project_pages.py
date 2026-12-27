@@ -288,8 +288,12 @@ def orders_text(orders):
 def score_text(b, sb):
     if "r" in b:
         lo, hi = sb["rng"]
-        return ("warn" if b["r"] < 2 else "ok" if b["r"] >= 3 else "info",
-                f"{b['r']:.1f} out of 5, where 3 is the middle builder (likely range {lo:.1f} to {hi:.1f}). "
+        if b.get("wd"):      # too uncertain to count for or against it
+            level, said = "info", f"Too uncertain to call: about {b['r']:.1f} out of 5, but its likely range runs from {lo:.1f} to {hi:.1f}, so it could be among the worst or the best. "
+        else:
+            level = "warn" if b["r"] < 2 else "ok" if b["r"] >= 3 else "info"
+            said = f"{b['r']:.1f} out of 5, where 3 is the middle builder (likely range {lo:.1f} to {hi:.1f}). "
+        return (level, said +
                 f"Based on {sb['h']:,} homes: {_n(sb['cc'], 'conciliation')} against it, {_n(sb['mi'] + sb['ma'], 'paid claim')}.")
     return "info", "Too little warranty history to score." if b.get("few") else "Not scored."
 
@@ -457,8 +461,12 @@ def checks(row, b, d, today):
     return out
 
 
+STOP = ("bad", "Stop and check first", "At least one serious problem is on record. Don't pay a deposit until a lawyer has looked at it.")
+CHECK = ("warn", "Check before you pay", "Something here needs an answer from the builder or your lawyer.")
+
+
 def verdict(row, found):
-    """(level, headline, sentence)."""
+    """(level, headline, sentence) for a project."""
     st, x = row[1], row[9]
     levels = [level for level, _, _ in found]
     if st.startswith("Cancelled") or any(same and pr.STATUSES[k][1] for k, _, _, same, _ in x.get("r", ())):
@@ -468,9 +476,9 @@ def verdict(row, found):
             return "warn", "Finished, with trouble reported", "Ask your lawyer what the insolvency means for the building and any unsold units."
         return "info", "Finished", "HCRA lists this project as completed. Its builder's record is below."
     if "bad" in levels:
-        return "bad", "Stop and check first", "At least one serious problem is on record. Don't pay a deposit until a lawyer has looked at it."
+        return STOP
     if "warn" in levels:
-        return "warn", "Check before you pay", "Something here needs an answer from the builder or your lawyer."
+        return CHECK
     if not st and x.get("u"):
         return "info", "No warning about the builder", "Nothing on record about its builder is a red flag. There are no public records about this community itself."
     if not is_active(st, row[0]):
@@ -506,7 +514,7 @@ HEAD = """<!DOCTYPE html>
 </head>
 <body class="plain">
 <header class="top"><div class="wrap top-inner"><div><p class="brand"><a href="../" class="home">Ontario Builder Lookup</a> <span class="tag">Unofficial</span></p></div>
-<nav class="tabs" aria-label="Site"><a href="../">Builders</a><a href="../#/condos">Projects</a><a href="../#/map">Map</a><a href="../towns/">Towns</a><a href="../#/deposits">Deposits</a><a href="../#/about">How it works</a></nav></div></header>
+<nav class="tabs" aria-label="Site"><a href="../">Search</a><a href="../#/condos">Projects</a><a href="../towns/">Towns</a><a href="../#/deposits">Deposits</a><details class="more-tabs"><summary>More</summary><div><a href="../#/watch">Watchlist</a><a href="../#/compare">Compare</a><a href="../#/recent">HCRA actions</a><a href="../#/insights">Insights</a><a href="../#/about">How it works</a></div></details></nav></div></header>
 <main class="wrap page">
 """
 FOOT = """<p class="fetch-note">From HCRA's public <a href="https://obd.hcraontario.ca/" rel="noopener">Ontario Builder Directory</a>, refreshed weekly<span id="asof"></span>. Not affiliated with or endorsed by HCRA or Tarion. The score is this site's own calculation. Always check the official profile before you sign anything.{more}</p>
@@ -590,7 +598,7 @@ def builder_html(b, d, rows):
     name, op, group = b["n"], b.get("op", ""), b["k"] == "u"
     shown = f"{op} ({name})" if op and op.lower() not in name.lower() else name
     sb, own = d.get("sb") or {}, d.get("own") or {}
-    score = f"Scores {b['r']:.1f} out of 5" if "r" in b else "Too little history to score"
+    score = "Too little history to score" if "r" not in b else f"Score too uncertain to call (about {b['r']:.1f} out of 5)" if b.get("wd") else f"Scores {b['r']:.1f} out of 5"
     title = f"{op or name}: warranty record, licence and score"
     about = f"{shown}{', ' + b['c'] if b.get('c') else ''}. {score}. {'Related companies' if group else 'Licence'}, warranty claims, warnings and active condo projects, from public HCRA data."
     out = []
@@ -606,13 +614,17 @@ def builder_html(b, d, rows):
     if b.get("y") and not group:
         out.append(("info", f"First licensed in {b['y']}.", "Years in business"))
     items = "".join(item(lv, h, e(t)) for lv, t, h in out)
+    levels = {lv for lv, _, _ in out}
+    level, headline, sentence = STOP if "bad" in levels else CHECK if "warn" in levels else (
+        "ok", "No warning found", "Nothing here is a red flag. That isn't proof of good work, so read reviews and talk to recent buyers.")
     now = [p for p in rows if is_active(p[1], p[0]) and "h" in p[9]]
     then = sorted((p for p in rows if "h" in p[9] and p[1].startswith("Completed")), key=lambda p: p[6], reverse=True)
     part = lambda head_, ps: f'<h2>{head_}</h2>\n<ul class="also">{"".join(f"<li>{link("../" + page_of(p), e(p[0]))} <span class={chr(34)}muted{chr(34)}>{e(", ".join(v for v in (p[2], f"{p[4]:,} units" if p[4] else "", when(p[6])) if v))}</span></li>" for p in ps)}</ul>\n' if ps else ""
-    homes = f"{own['h']:,} homes delivered since {b['_since']}" if own.get("h") else ""
+    homes = f"{own['h']:,} home{'' if own['h'] == 1 else 's'} delivered since {b['_since']}" if own.get("h") else ""
     return head(title, about, f"builder/{b['id']}.html") + f"""<p class="crumb"><a href="../">{"Groups of related companies" if group else "Licensed builders"}</a></p>
 <h1>{e(op or name)}</h1>
 <p class="muted">{e(" · ".join(v for v in (name if op else "", b["id"], b.get("c", ""), homes) if v))}</p>
+<div class="verdict {level}"><b>{e(headline)}</b><p>{e(sentence)}</p></div>
 <ul class="checks">{items}</ul>
 <div class="d-actions">{link(f"../#/b/{urllib.parse.quote(b['id'])}", "See the full record", "btn primary")}{link(OBD + urllib.parse.quote(b["id"]), "Official HCRA profile ↗", "btn")}</div>
 {part("Condo projects pending or in progress", now[:40])}{part("Finished condo projects", then[:20])}""" + FOOT.format(more="")
@@ -709,7 +721,7 @@ def write_pages(projects, index, detail_of, docs, since, today=None, near=None, 
     pages["builder/index.html"] = index_html(
         "builder", "Ontario home builders by city", "Licensed home builders in Ontario by city, each with its licence, warranty record and score.",
         'Licensed builders and groups with a score, a warning or an active condo project. <a href="../">Search all of them</a>.',
-        [(b.get("c"), page_for[b["id"]][8:], b.get("op") or b["n"], f"{b['r']:.1f}/5" if "r" in b else "") for b in with_page])
+        [(b.get("c"), page_for[b["id"]][8:], b.get("op") or b["n"], f"{'~' if b.get('wd') else ''}{b['r']:.1f}/5" if "r" in b else "") for b in with_page])
     changed = 0
     for folder in ("project", "builder"):
         os.makedirs(os.path.join(docs, folder), exist_ok=True)

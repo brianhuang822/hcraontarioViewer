@@ -684,6 +684,12 @@ def confidence(wr):
     return min(level, 0 if wr["size"] < rm.MIN_HISTORY else 1 if wr["size"] < CONFIDENCE_HOMES else 2)
 
 
+def unsure(rng):
+    """The likely range runs from "worse than most" (under 2) to "better than most" (4 or more), so the score
+    can't say on which side of the middle this builder belongs."""
+    return rng[0] < 2 and rng[1] >= 4
+
+
 def rate_entity(own, group, wr):
     """Returns (rating or None, basis 'o'/'g'/None, breakdown dict or None, stats shown or None).
 
@@ -1110,6 +1116,8 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
         if rating is not None:
             entry["r"] = rating
             entry["cf"] = confidence(wr)
+            if unsure(breakdown["rng"]):
+                entry["wd"] = 1      # the site greys the score out
             if basis == "g":
                 entry["g"] = 1
         elif wr in ("few", "new"):
@@ -1316,6 +1324,7 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
         "licensed": len(licensed),
         "ratedLicensed": len(rated_licensed),
         "fewLicensed": sum(1 for b in licensed if b.get("few")),
+        "unsure": sum(1 for b in licensed if b.get("wd")),     # scores shown in grey
         "established": len(model.ref),
         "medianLicensed": round(statistics.median(rated_licensed), 2) if rated_licensed else None,
         "statusCounts": dict(sorted(status_counts.items(), key=lambda kv: -kv[1])),
@@ -1429,7 +1438,7 @@ def build_insights(index, licensed, movers=None):
     return {"ratingBins": bins, "rated": len(rated), "few": few, "unrated": len(licensed) - len(rated) - few, "flagged": flagged,
             "serious": sum(1 for b in licensed if b.get("w") == WARN_SERIOUS),
             "flags": flags, "cities": cities[:40], "firstLicensed": sorted(years.items()),
-            "confidence": conf, "groupBasis": sum(1 for b in rated if b.get("g")),
+            "confidence": conf, "unsure": sum(1 for b in rated if b.get("wd")), "groupBasis": sum(1 for b in rated if b.get("g")),
             "movers": movers}
 
 

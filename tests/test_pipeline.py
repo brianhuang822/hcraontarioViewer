@@ -1,4 +1,5 @@
 import io
+import html
 import json
 import math
 import os
@@ -139,6 +140,11 @@ def test_confidence_needs_a_narrow_range_and_enough_homes():
     wr = lambda width, size: {"lo": 2.0, "hi": 2.0 + width, "size": size}
     assert [pdm.confidence(wr(w, 5000)) for w in (1.4, 2.4, 3.0)] == [2, 1, 0]
     assert pdm.confidence(wr(0.1, 60)) == 1 and pdm.confidence(wr(0.1, 10)) == 0
+
+
+def test_a_score_that_could_be_among_the_worst_or_the_best_is_uncertain():
+    assert pdm.unsure([1.2, 5.0]) and pdm.unsure([1.9, 4.0])
+    assert not pdm.unsure([2.0, 5.0]) and not pdm.unsure([1.2, 3.9])
 
 
 def test_group_record_used_when_own_record_is_thin():
@@ -933,6 +939,7 @@ def test_project_verdicts():
     assert judged() == "ok" and judged(st="Completed") == "info" and judged(st="Cancelled") == "bad"
     assert judged({**good, "st": "Expired"}) == "bad" and judged({**good, "st": "Expired"}, st="Completed") == "info"
     assert judged({**good, "r": 1.5}) == "warn" and judged(d={**detail, "wn": [[2, "Insolvency proceeding under way"]]}) == "bad"
+    assert judged({**good, "r": 1.5, "wd": 1}, {"sb": {**detail["sb"], "rng": [1.2, 5]}}) == "ok"            # too uncertain to count against it
     r = lambda kind, same: {"r": [[kind, "2026-01-02", "https://gtapreconwatch.ca/project/oak/", same, "Oak"]]}
     assert judged(x=r("receivership", 1)) == "bad" and judged(x=r("receivership", 0)) == "warn" and judged(x=r("stalled", 1)) == "warn"
     old = _project("Oak Towers", st="Pending")
@@ -952,6 +959,39 @@ def test_project_page_names_match_the_app():
     names = ["L’Éclat & Co.", "  The One (Phase 2) ", "東京", "-", "A" * 80, "x" * 49 + " y", "Ångström–Straße ½"]
     js = f"{body} console.log(JSON.stringify({json.dumps(names)}.map(n => projectPage(n, {{ h: 'abc123' }}))))"
     assert json.loads(subprocess.check_output([node, "-e", js], text=True)) == [f"project/{pages.slug(n)}-abc123.html" for n in names]
+
+
+def _app(js, *parts):
+    """Run a snippet with parts of the app's code: [from, up to] markers."""
+    node = shutil.which("node")
+    if not node:
+        pytest.skip("node not installed")
+    src = open(os.path.join(os.path.dirname(pdm.__file__), "docs", "app.js"), encoding="utf-8").read()
+    code = "\n".join(src[src.index(a):src.index(b, src.index(a))] for a, b in parts)
+    return json.loads(subprocess.check_output([node, "-e", f"{code}\nconsole.log(JSON.stringify({js}))"], text=True))
+
+
+def test_a_builders_verdict_is_the_same_in_the_app_and_on_its_page():
+    sb = {"h": 500, "cc": 0, "mi": 1, "ma": 0}
+    cases = [({"r": 3.5}, [3, 4], []), ({"r": 1.5}, [1.2, 2], []), ({"r": 1.5, "wd": 1}, [1.2, 5], []), ({"few": 1}, None, []),
+             ({"r": 3.5, "w": 1}, [3, 4], [[1, "Owes Tarion $1,834"]]), ({"r": 4.5, "w": 2}, [4, 5], [[2, "Insolvency proceeding under way"]]),
+             ({"r": 4.5, "w": 1, "st": "Licensed with Conditions"}, [4, 5], [[1, "Conditions on the licence"]])]
+    builders = [{"id": "B1", "k": "b", "n": "Acme Homes", "st": "Licensed", "_since": 2016, **b} for b, _, _ in cases]
+    app = _app(f"{json.dumps(builders)}.map(b => verdict(b).slice(0, 2))", ("const STATUS_TEXT", "const STATUS_GROUPS"),
+               ("function ratingLabel(", "// HCRA counts homes"), ("function verdict(b)", "// Licence and money problems are part"))
+    page = [pages.builder_html(b, {"sb": {**sb, "rng": rng} if rng else {}, "wn": wn}, []) for b, (_, rng, wn) in zip(builders, cases)]
+    assert [f'<div class="verdict {level}"><b>{html.escape(head)}</b>' in p for (level, head), p in zip(app, page)] == [True] * len(cases)
+    assert [level for level, _ in app] == ["ok", "warn", "ok", "ok", "warn", "bad", "warn"]
+    assert _app('verdict({k: "b", st: "Revoked"})[1]', ("const STATUS_TEXT", "const STATUS_GROUPS"), ("function verdict(b)", "// Licence and money problems are part")) == "Not licensed now"
+
+
+def test_a_search_puts_the_closest_name_first():
+    b = lambda i, n, **kw: {"id": i, "n": n, "k": "b", "h": 0, **kw}
+    found = [b("other", "Oak (Mattamy) Ltd.", h=900), b("city", "Smith Homes", c="Mattamy", h=5000), b("small", "Mattamy (Oak) Limited", gh=9000, h=10),
+             b("group", "Mattamy Homes", k="u", h=9000), b("trade", "123 Ontario Inc.", op="Mattamy Glen", h=20)]
+    order = _app(f"(l => (sortList(l, '', ['mattamy']), l.map(b => b.id)))({json.dumps(found)})",
+                 ("function homesOf(", "// ---------- data"), ("const byName", "// ---------- list rendering"))
+    assert order == ["group", "trade", "small", "other", "city"]
 
 
 def test_places_only_accept_the_right_street_and_town():

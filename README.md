@@ -6,6 +6,9 @@ A static, dependency-free site for looking up Ontario new-home builders. It cove
 Tarion warranty record, convictions, HCRA Notices of Proposal, licence conditions, insolvency and
 cancelled condo projects, plus a transparent rating calculated from the warranty record and years in business. It also offers:
 
+- **One search** for builders and projects. Builders that aren't licensed now are listed too, below the licensed ones.
+- **A verdict first:** each profile opens with what to do (stop, check, or no warning found), and the details stay folded.
+- **Grey scores:** a score whose likely range runs from "worse than most" to "better than most" is marked as too uncertain to call.
 - **Licence and money warnings:** a separate level (none, warning, serious) next to the score, never in it.
 - **Freehold/condo filter**, a badge for Tarion's **Homeowners' Choice Awards**, and **Check reviews** links
   that open a search on Google Maps, HomeStars and BBB (nothing is fetched or stored: their terms don't allow it).
@@ -121,7 +124,7 @@ Full write-up on the site under "How ratings work".
      `tools/backtest.py` re-runs the test on past years.
    - A **second score** (`peer_ranks`) ranks builders with 50+ homes against others of the same home type and size only.
 2. **Whose figures are shown.** A company with under 25 delivered homes that belongs to a larger
-   related-company group shows the group's figures (labelled "group record").
+   related-company group shows the group's figures (its home count is marked "(group)").
 3. **Warnings are separate.** Barred status, HCRA Notices of Proposal, insolvency, recent convictions and large
    debts to Tarion are *serious*. Smaller debts, older convictions, open charges, licence conditions, cancelled
    condo projects and people links are a *warning*. None of them changes the score. As a set they didn't make its

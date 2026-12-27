@@ -17,20 +17,22 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
   <div class="wrap top-inner">
-    <div>
-      <h1><a href="./" class="home">Ontario Builder Lookup</a> <span class="tag">Unofficial</span></h1>
-      <p class="sub">Licence status, warranty record and regulatory history for Ontario new-home builders, from public HCRA data.</p>
-    </div>
+    <h1><a href="./" class="home">Ontario Builder Lookup</a> <span class="tag">Unofficial</span></h1>
     <nav class="tabs" aria-label="Views">
       <a href="#/" data-view="search">Search</a>
       <a href="#/condos" data-view="condos">Projects</a>
-      <a href="#/recent" data-view="recent">HCRA actions</a>
-      <a href="#/watch" data-view="watch">Watchlist</a>
-      <a href="#/compare" data-view="compare">Compare</a>
-      <a href="#/insights" data-view="insights">Insights</a>
       <a href="towns/">Towns</a>
       <a href="#/deposits" data-view="deposits">Deposits</a>
-      <a href="#/about" data-view="about">How it works</a>
+      <details class="more-tabs" id="moreTabs">
+        <summary>More</summary>
+        <div>
+          <a href="#/watch" data-view="watch">Watchlist</a>
+          <a href="#/compare" data-view="compare">Compare</a>
+          <a href="#/recent" data-view="recent">HCRA actions</a>
+          <a href="#/insights" data-view="insights">Insights</a>
+          <a href="#/about" data-view="about">How it works</a>
+        </div>
+      </details>
     </nav>
   </div>
 </header>
@@ -38,117 +40,25 @@
 <aside class="notice" aria-label="Disclaimer">
   <div class="wrap">
     <strong>Not affiliated with or endorsed by HCRA or Tarion.</strong>
-    Data comes from the <a href="https://obd.hcraontario.ca/" rel="noopener" target="_blank">HCRA Ontario Builder Directory</a>.
-    Ratings are this site's own calculation, not an official HCRA rating.
-    Always check a builder's official HCRA profile before you sign anything.
+    Scores are this site's own. Check the <a href="https://obd.hcraontario.ca/" rel="noopener" target="_blank">official HCRA profile</a> before you sign anything.
   </div>
 </aside>
 
 <main id="main" class="wrap">
-  <section class="kpis" aria-label="Summary">
-    <div class="kpi"><span class="kpi-label">Licensed builders</span><span class="kpi-value" id="kLicensed">–</span></div>
-    <div class="kpi"><span class="kpi-label">Licensed and rated</span><span class="kpi-value" id="kRated">–</span></div>
-    <div class="kpi"><span class="kpi-label">Too little history to rate</span><span class="kpi-value" id="kFew">–</span></div>
-    <div class="kpi"><span class="kpi-label">HCRA builder list as of</span><span class="kpi-value" id="kDate">–</span></div>
-  </section>
-
   <p class="stale-notice" id="staleNotice" hidden></p>
   <p class="watch-notice" id="watchNotice" role="status" hidden></p>
 
   <!-- SEARCH -->
   <section id="view-search" class="view" aria-labelledby="searchHeading">
-    <h2 id="searchHeading" class="sr-only">Search builders</h2>
-    <form class="controls" id="controls" role="search" onsubmit="return false">
+    <form class="hero" id="controls" role="search" onsubmit="return false">
+      <h2 id="searchHeading">Check a builder or project</h2>
       <div class="search-box">
-        <label for="q" class="sr-only">Search</label>
-        <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-        <input id="q" type="search" autocomplete="off" spellcheck="false"
-               placeholder="Builder name, licence # (B12345), city or group…">
+        <label for="q" class="sr-only">Builder, project, street, city or licence number</label>
+        <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <input id="q" type="search" autocomplete="off" spellcheck="false" enterkeyhint="search"
+               placeholder="Builder, project, street or city">
       </div>
-      <div class="filters">
-        <label>Status
-          <select id="fStatus">
-            <option value="licensed">Currently licensed</option>
-            <option value="watch">Licensed with conditions / HCRA proposal</option>
-            <option value="all">All</option>
-            <option value="inactive">Not licensed (expired, cancelled, resigned)</option>
-            <option value="barred">Revoked, refused or suspended</option>
-            <option value="unlicensed">Unlicensed / charged or convicted</option>
-            <option value="groups">Related-company groups</option>
-          </select>
-        </label>
-        <label>Rating
-          <select id="fRating">
-            <option value="">Any</option>
-            <option value="4">4.0 and up</option>
-            <option value="3">3.0 and up</option>
-            <option value="lt3">Below 3.0</option>
-            <option value="rated">Rated only</option>
-            <option value="own">Rated on its own record</option>
-            <option value="few">Too little history</option>
-            <option value="unrated">No warranty record</option>
-          </select>
-        </label>
-        <label>Homes delivered
-          <select id="fHomes">
-            <option value="0">Any</option>
-            <option value="10">10+</option>
-            <option value="50">50+</option>
-            <option value="250">250+</option>
-            <option value="1000">1,000+</option>
-          </select>
-        </label>
-        <label>Home type
-          <select id="fType">
-            <option value="">Any</option>
-            <option value="f">Mostly freehold (90%+)</option>
-            <option value="c">Mostly condo (90%+)</option>
-            <option value="m">Freehold and condo</option>
-          </select>
-        </label>
-        <label>New homes
-          <select id="fNew">
-            <option value="">Any</option>
-            <option value="any">Has something to look at</option>
-            <option value="condo">Active condo project</option>
-            <option value="page">Communities listed on its site</option>
-          </select>
-        </label>
-        <label>City
-          <input id="fCity" list="cityList" autocomplete="off" placeholder="Any">
-          <datalist id="cityList"></datalist>
-        </label>
-        <label>Warnings
-          <select id="fFlags">
-            <option value="">Any</option>
-            <option value="none">No warnings</option>
-            <option value="notserious">No serious warnings</option>
-            <option value="any">Has a warning</option>
-            <option value="serious">Has a serious warning</option>
-            <option value="nop">HCRA proposal pending</option>
-            <option value="insolvent">Insolvency</option>
-            <option value="convicted">Convicted</option>
-            <option value="pconv">Director/officer convicted</option>
-            <option value="linked">Linked to problem builder</option>
-            <option value="phoenix">Licensed after a linked problem</option>
-            <option value="charged">Open charges</option>
-            <option value="conditions">Licence conditions</option>
-            <option value="owes">Owes Tarion</option>
-            <option value="condo">Cancelled condo</option>
-          </select>
-        </label>
-      </div>
-      <div class="sortbar" role="group" aria-label="Sort by">
-        <span class="muted">Sort</span>
-        <button type="button" class="chip" data-sort="rating-desc">Best rated</button>
-        <button type="button" class="chip" data-sort="rating-asc">Worst rated</button>
-        <button type="button" class="chip" data-sort="similar-desc" title="Score against builders of the same home type and size">Best vs similar</button>
-        <button type="button" class="chip" data-sort="homes-desc">Most homes</button>
-        <button type="button" class="chip" data-sort="flags-desc">Most warnings</button>
-        <button type="button" class="chip" data-sort="newest">Newest licence</button>
-        <button type="button" class="chip" data-sort="name">Name A–Z</button>
-        <button type="button" class="chip ghost" id="resetBtn">Reset</button>
-      </div>
+      <p class="hint">Licence, warranty record and warnings before you sign. HCRA's list<span id="asOf"></span>.</p>
     </form>
 
     <div class="layout" id="layout">
@@ -156,13 +66,92 @@
         <div id="projectStrip" class="project-strip" role="region" aria-label="Matching projects" hidden></div>
         <div class="results-head">
           <p class="count" id="count" aria-live="polite">Loading builders…</p>
-          <button type="button" class="btn small" id="csvBtn" title="Download the current results as a spreadsheet">Download CSV</button>
+          <label class="sort">Sort <select id="fSort"></select></label>
         </div>
+        <details class="filter-box" id="filterBox">
+          <summary>Filters<span class="pill" id="filterCount" hidden></span></summary>
+          <div class="filters">
+            <label>Status
+              <select id="fStatus">
+                <option value="licensed">Currently licensed</option>
+                <option value="watch">Licensed with conditions / HCRA proposal</option>
+                <option value="all">All</option>
+                <option value="inactive">Not licensed (expired, cancelled, resigned)</option>
+                <option value="barred">Revoked, refused or suspended</option>
+                <option value="unlicensed">Unlicensed / charged or convicted</option>
+                <option value="groups">Related-company groups</option>
+              </select>
+            </label>
+            <label>Rating
+              <select id="fRating">
+                <option value="">Any</option>
+                <option value="4">4.0 and up</option>
+                <option value="3">3.0 and up</option>
+                <option value="lt3">Below 3.0</option>
+                <option value="rated">Rated only</option>
+                <option value="own">Rated on its own record</option>
+                <option value="few">Too little history</option>
+                <option value="unrated">No warranty record</option>
+              </select>
+            </label>
+            <label>Homes delivered
+              <select id="fHomes">
+                <option value="0">Any</option>
+                <option value="10">10+</option>
+                <option value="50">50+</option>
+                <option value="250">250+</option>
+                <option value="1000">1,000+</option>
+              </select>
+            </label>
+            <label>Home type
+              <select id="fType">
+                <option value="">Any</option>
+                <option value="f">Mostly freehold (90%+)</option>
+                <option value="c">Mostly condo (90%+)</option>
+                <option value="m">Freehold and condo</option>
+              </select>
+            </label>
+            <label>New homes
+              <select id="fNew">
+                <option value="">Any</option>
+                <option value="any">Has something to look at</option>
+                <option value="condo">Active condo project</option>
+                <option value="page">Communities listed on its site</option>
+              </select>
+            </label>
+            <label>City
+              <input id="fCity" list="cityList" autocomplete="off" placeholder="Any">
+              <datalist id="cityList"></datalist>
+            </label>
+            <label>Warnings
+              <select id="fFlags">
+                <option value="">Any</option>
+                <option value="none">No warnings</option>
+                <option value="notserious">No serious warnings</option>
+                <option value="any">Has a warning</option>
+                <option value="serious">Has a serious warning</option>
+                <option value="nop">HCRA proposal pending</option>
+                <option value="insolvent">Insolvency</option>
+                <option value="convicted">Convicted</option>
+                <option value="pconv">Director/officer convicted</option>
+                <option value="linked">Linked to problem builder</option>
+                <option value="phoenix">Licensed after a linked problem</option>
+                <option value="charged">Open charges</option>
+                <option value="conditions">Licence conditions</option>
+                <option value="owes">Owes Tarion</option>
+                <option value="condo">Cancelled condo</option>
+              </select>
+            </label>
+          </div>
+          <p class="filter-foot"><button type="button" class="btn small" id="resetBtn">Clear filters</button>
+            <button type="button" class="btn small" id="csvBtn" title="Download the current results as a spreadsheet">Download these results (CSV)</button></p>
+        </details>
+        <p class="score-key">Scores run from 1 to 5, and 3 is the middle builder. A <b>grey</b> score is too uncertain to call. <a href="#/about">How it works</a></p>
         <div id="list" class="list"></div>
         <div id="sentinel" aria-hidden="true"></div>
         <button type="button" id="more" class="more" hidden>Show more</button>
       </div>
-      <aside id="detail" class="detail" hidden aria-labelledby="dTitle"></aside>
+      <section id="detail" class="detail" hidden aria-labelledby="dTitle"></section>
     </div>
   </section>
 
@@ -173,7 +162,7 @@
       <p class="muted" id="condoIntro">Search projects by name, street, city or builder.</p>
     </div>
     <div class="condo-controls" role="search">
-      <label class="inline-filter">Search <input id="condoQ" type="search" autocomplete="off" placeholder="Project, street, city or builder…"></label>
+      <label class="inline-filter wide"><span class="sr-only">Search</span> <input id="condoQ" type="search" autocomplete="off" enterkeyhint="search" placeholder="Project, street, city or builder"></label>
       <label class="inline-filter">Show <select id="condoStatus"><option value="">All projects</option></select></label>
       <label class="inline-filter">Type of home <select id="condoType"><option value="">Any type</option></select></label>
       <span class="seg" id="projectViews"><a href="#/condos" data-pv="list">List</a><a href="#/map" data-pv="map">Map</a></span>
@@ -345,6 +334,7 @@
     </ul>
     <p><strong>Years in business.</strong> The record's score then gets <span data-param="agePoints">0.1</span> points for every 10 years since the first licence of the builder or its oldest related company, <span data-param="ageMax">0.5</span> at most, and everyone is ranked again so that 3 stays the middle. In the end that moves a score by about 0.3 at most: up for older builders, down for newer ones. <strong>This part is a judgement call, not a finding.</strong> In tests on past years, longevity didn't predict fewer warranty problems. The bonus made no clear difference to accuracy, so it's kept small. Longevity may say more about stability: of the builders licensed in January 2024, 0.8% of those with under 10 years had lost their licence or become insolvent by December 2026, against 0.3% of the older ones (40 cases in all). HCRA's dates start in 1976, so the oldest builders may be older than they look.</p>
     <p>The <strong>likely range</strong> shows how sure the score is. It's meant to hold 80% of the time. In tests on past years it held for 76% of established builders, but only 71% of those with five or more past problems, so read it as a rough guide. With fewer than <span data-param="minHistory">25</span> homes delivered before this year (including related companies) and no problems, there is <strong>too little history to rate</strong> and no score is shown.</p>
+    <p><strong>Grey scores are too uncertain to call.</strong> A score is greyed out when its likely range runs from below 2 ("worse than most") to 4 or more ("better than most"). That's <span id="unsureShare">many</span> of the scores of licensed builders, mostly small ones. A grey score doesn't count for or against a builder in the verdicts on this site. Look at its warnings, the share of homes with no problem, and what past buyers say.</p>
     <p><strong>A low score can still mean a good home.</strong> Problems are rare, so scores separate builders on small differences. Profiles therefore also show the share of homes with no problem on record. It's a minimum, because one home can have several problems, and it doesn't adjust for how new the homes are.</p>
     <p>Profiles also give the plain figures. For comparison, the Ontario average per 100 homes is <span data-pop="cc">–</span> conciliations, <span data-pop="mi">–</span> minor claims and <span data-pop="ma">–</span> major claims, leaving out the builders with the very worst records (0.1% of homes; one insolvent builder alone had 18% of all conciliations).</p>
     <h4>The second score: against similar builders</h4>
@@ -355,7 +345,7 @@
     <p>In December 2026 the method was tested on past years: its settings were fitted on outcomes up to 2023, builders were scored on data up to the end of 2023 and 2024, and the scores were checked against the next two years. Among established builders, the best-scored fifth went on to have 0.13× the average rate of conciliations and the worst-scored fifth 5.2×. That was a clear improvement on this site's first method. On a scale where 0 is useless and 1 is perfect, the score got 0.67. It would be 0.69 if company size still counted, a small but real loss (likely 0.01 to 0.04). A low score still isn't destiny: about half of the established builders with four or more past problems had no new one in the next two years.</p>
     <p>The approach follows published work on rating providers fairly: <a href="https://arxiv.org/abs/1510.00842" rel="noopener" target="_blank">George, Ročková, Rosenbaum, Satopää and Silber</a> on hospital death rates (they argue for using size, which this site has chosen not to do for the reason above, and for showing uncertainty), Christiansen and Morris (1997) on modelling rates in groups, and <a href="https://ideas.repec.org/a/cup/astinb/v31y2001i02p337-348_00.html" rel="noopener" target="_blank">Pinquet, Guillén and Bolancé (2001)</a> on older claims, and long records, predicting less. The code and the tests are in the <a href="https://github.com/brianhuang822/hcraontarioViewer/blob/main/rating_model.py" rel="noopener" target="_blank">source</a>.</p>
     <h3>2. Whose figures are shown</h3>
-    <p>Many large builders set up a separate numbered company for each project, so a brand-new project company often has no delivered homes yet. If the company has fewer than <span data-param="minOwnHomes">25</span> delivered homes and belongs to a larger <em>related-company group</em> (companies sharing directors or officers), the card says "group record" and the profile shows the group's figures. Companies with no homes at all are <strong>not rated</strong> instead of getting a free 5.0.</p>
+    <p>Many large builders set up a separate numbered company for each project, so a brand-new project company often has no delivered homes yet. If the company has fewer than <span data-param="minOwnHomes">25</span> delivered homes and belongs to a larger <em>related-company group</em> (companies sharing directors or officers), the card marks its home count "(group)" and the profile shows the group's figures. Companies with no homes at all are <strong>not rated</strong> instead of getting a free 5.0.</p>
     <h3>3. Licence and money warnings (next to the score, never in it)</h3>
     <p>A good warranty record doesn't mean a builder is safe to give a deposit to, so licence and money problems get their own level. Everything here is the company's own record unless it says otherwise.</p>
     <table class="tbl compact">
@@ -397,8 +387,9 @@
     </ul>
     <p>Contains information licensed under the <a href="https://open.toronto.ca/open-data-licence/" rel="noopener" target="_blank">Open Government Licence – Toronto</a>.</p>
 
-    <h3>7. Confidence</h3>
+    <h3>7. Confidence and verdicts</h3>
     <p>High when the likely range is at most 1.5 points wide, medium up to 2.5 points, low beyond that. Builders with under 100 homes (including related companies) never get high confidence, and builders under <span data-param="minHistory">25</span> are always low, because one problem can decide their score.</p>
+    <p>Each profile opens with a verdict. <strong>Not licensed now</strong> comes from HCRA's list. <strong>Stop and check first</strong> means a serious warning. <strong>Check before you pay</strong> means a smaller warning, or a score below 2 that isn't greyed out. <strong>No warning found</strong> isn't proof of good work, because these records have gaps.</p>
     <h3>8. New homes and active projects</h3>
     <p>Ontario has no public list of new houses for sale. HCRA lists condo projects only, so profiles bring together what there is:</p>
     <ul>
@@ -421,7 +412,7 @@
       <li>If the weekly refresh from HCRA stops, a notice at the top of the page says how old the data is. A refresh whose numbers drop sharply (a sign of a failed download) is not published.</li>
     </ul>
 
-    <h3>7. Project checks</h3>
+    <h3>9. Project checks</h3>
     <p>Each active, cancelled or recently finished condo project has its own page. It puts these records together:</p>
     <ul>
       <li><strong>HCRA's condo list:</strong> the builder, its licence and warnings, and the project's status. HCRA gives no date for pending or in-progress projects, and some stay listed as in progress after they're finished.</li>
@@ -432,7 +423,7 @@
       <li><strong>What's nearby:</strong> for projects known to an address, a corner or a pin, measured in a straight line. Railway tracks come from the province's rail network map. Canada's <a href="https://www.toronto.ca/wp-content/uploads/2017/08/8fcc-Fed-of-Cdn-Municipalities-Guidelines.pdf" target="_blank" rel="noopener">guidelines for building near railways</a> (2013) set the distances for noise and vibration studies. GO train, subway and light rail stations are marked open, being built or tested, planned, or on hold, as checked by hand in December 2026 against Metrolinx's 2026–27 business plan and city pages. Bus rapid transit isn't included. In Toronto it also counts housing the city lists as approved or under review but not built, 150 to 500 m away: anything closer is often the project itself. None of this changes a project's warnings.</li>
       <li><strong>About the town:</strong> property tax, growth, income, commute and crime, also on <a href="towns/">one page that compares towns</a>. The tax rate is what each town told the province it billed on homes, divided by their assessed value, so it can differ slightly from the rate on the town's site. A town is compared with those of 10,000 people or more in the same year. Villages get the facts of the municipality they're in. Thornhill is in both Vaughan and Markham, so its projects are placed by address.</li>
     </ul>
-    <p><strong>Stop and check</strong> means a serious problem is on record: the builder isn't licensed now or has a serious warning, or the project is reported insolvent, cancelled or turned into rentals. <strong>Check first</strong> means a smaller one, such as a score below 2 or a project pending for over two years. <strong>No warning found</strong> isn't proof that a project is fine.</p>
+    <p><strong>Stop and check</strong> means a serious problem is on record: the builder isn't licensed now or has a serious warning, or the project is reported insolvent, cancelled or turned into rentals. <strong>Check first</strong> means a smaller one, such as a score below 2 that isn't greyed out, or a project pending for over two years. <strong>No warning found</strong> isn't proof that a project is fine.</p>
     <p>The map shows pending, in-progress and reported projects whose address could be found, and communities whose page says where they are. The locations come from Natural Resources Canada, or from the pin on the builder's page, and can be off, mostly on new streets. The map pictures come from <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>, so opening the map sends your IP address and the area you're viewing to its servers. Nothing else on this site does that.</p>
 
     <h3>History</h3>
@@ -460,6 +451,7 @@
     Source: <a href="https://obd.hcraontario.ca/" rel="noopener" target="_blank">HCRA Ontario Builder Directory</a>.
     Unofficial; not affiliated with HCRA or Tarion. <span id="footDates"></span>
     · <a href="https://github.com/brianhuang822/hcraontarioViewer" rel="noopener" target="_blank">Source code</a>
+    · <a href="#/about">How it works</a>
     · By city: <a href="project/">projects</a>, <a href="builder/">builders</a>, <a href="towns/">property tax and town facts</a>
   </div>
 </footer>
