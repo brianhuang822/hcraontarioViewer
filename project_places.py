@@ -270,7 +270,8 @@ def main():
             saved = json.load(f)
     old = (today - timedelta(days=RETRY_DAYS)).isoformat()
     want = wanted()
-    todo = [k for k in sorted(want) if k not in saved or (len(saved[k]) == 1 and saved[k][0] < old)]
+    # Not found, or only the street: ask again after a while, because the service sometimes gives a poorer answer than it can.
+    todo = [k for k in sorted(want) if k not in saved or (saved[k][0] < old and saved[k][3:4] in ([], ["street"]))]
     failed = 0
     with cf.ThreadPoolExecutor(WORKERS) as pool:
         cities = sorted({want[k][1] for k in todo})
@@ -292,7 +293,7 @@ def main():
             if found in ("later", "failed"):
                 failed += 1
             else:
-                saved[key] = [today.isoformat()] + (found or [])
+                saved[key] = [today.isoformat()] + (found or saved.get(key, [])[1:])
     saved = {k: v for k, v in sorted(saved.items()) if k in want}
     with open(OUT, "w", encoding="utf-8") as f:
         f.write("{\n" + ",\n".join(f"{json.dumps(k, ensure_ascii=False)}:{json.dumps(v)}" for k, v in saved.items()) + "\n}\n")
