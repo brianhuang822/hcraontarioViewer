@@ -592,7 +592,7 @@ function projectSearch(name, addr, city, b) {
 }
 const siteName = u => u.replace(/^https?:\/\/(www\.)?/i, '').replace(/\/.*$/, '').toLowerCase();
 // d.wx: [why, address] of a website HCRA has on file that doesn't work (link_check.py).
-const deadSite = d => (d.wx ? `${siteName(d.wx[1])}, ${d.wx[0] === 'sold' ? 'no longer leads to the builder' : "didn't open when last checked"}` : '');
+const deadWhy = d => (d.wx[0] === 'sold' ? 'no longer leads to this builder' : "didn't open when last checked");
 function saleLinks(b, d, cls = 'btn') {
   const web = safeUrl(d.web || d.gw), page = d.pg && safeUrl(d.pg[0]), a = (u, t, c) => `<a class="${c}" href="${esc(u)}" target="_blank" rel="noopener noreferrer nofollow">${t} ↗</a>`;
   return [page && a(page, `“${esc(d.pg[1])}” page`, cls === 'btn' ? 'btn primary' : cls), web && a(web, `${d.web ? '' : "Group's site: "}${esc(siteName(web))}`, cls)].filter(Boolean);
@@ -617,7 +617,7 @@ function saleSection(b, d) {
     ${list.length ? `<p class="sale-head"><b>${list.length === 1 ? '1 condo project' : `${list.length} condo projects`}</b> HCRA lists as pending or in progress:</p>
       <ul class="sale">${first.map(item).join('')}</ul>${rest.length ? `<details><summary>Show ${rest.length} more</summary><ul class="sale">${rest.map(item).join('')}</ul></details>` : ''}` : ''}
     ${group && (group.ap || 0) > list.length ? `<p class="sale-head">Its group lists ${fmtN(group.ap)}: <button type="button" class="linkish" data-open="${esc(group.id)}">${esc(group.n)}</button></p>` : ''}
-    <p class="fetch-note">${d.wx ? `The website HCRA has on file, ${esc(deadSite(d))}, so it isn't linked. ` : ''}${d.web || d.gw ? `The website is the one HCRA has on file${d.web ? '' : ' for its group'}. Names and links come from its menu and can include sold-out communities. ` : d.wx ? '' : 'HCRA has no website on file. '}Ontario has no public list of new houses for sale, only condo projects, and HCRA doesn't say if units are still available. Before you pay anything, <a href="#/deposits${b.k === 'u' ? '' : `/${encodeURIComponent(b.id)}`}">check how your deposit is protected</a>.</p></section>`;
+    <p class="fetch-note">${d.wx ? `${esc(siteName(d.wx[1]))}, the website HCRA has on file, ${deadWhy(d)}, so it isn't linked. ` : ''}${d.web || d.gw ? `The website ${d.web ? 'is the one HCRA has on file' : "linked is its group's"}. Names and links come from its menu and can include sold-out communities. ` : d.wx ? '' : 'HCRA has no website on file. '}Ontario has no public list of new houses for sale, only condo projects, and HCRA doesn't say if units are still available. Before you pay anything, <a href="#/deposits${b.k === 'u' ? '' : `/${encodeURIComponent(b.id)}`}">check how your deposit is protected</a>.</p></section>`;
 }
 function reviewSection(b) {
   const { name, links } = reviewLinks(b);
@@ -870,7 +870,7 @@ function detailBody(b, d) {
   if (d.ph) kv.push(['Phone', `<a href="tel:${esc(d.ph.replace(/[^\d+]/g, ''))}">${esc(d.ph)}</a>`]);
   if (d.em) kv.push(['Email', `<a href="mailto:${esc(d.em)}">${esc(d.em)}</a>`]);
   if (safeUrl(d.web)) kv.push(['Website', `<a href="${esc(safeUrl(d.web))}" target="_blank" rel="noopener nofollow">${esc(d.web.replace(/^https?:\/\//, ''))}</a>`]);
-  else if (d.wx) kv.push(['Website', `<span class="muted">HCRA lists ${esc(deadSite(d))}</span>`]);
+  else if (d.wx) kv.push(['Website', `<span class="muted">${esc(siteName(d.wx[1]))} ${deadWhy(d)}</span>`]);
   if (b.un && b.k !== 'u') kv.push(['Related group', `<button type="button" class="linkish" data-open="${esc(b.u)}">${esc(b.un)}</button>`]);
   if (d.sh && d.sh.length > 1) {
     kv.push(['Status history', d.sh.map(([st, seen], i) => `${badge(st)} <span class="muted">${i ? 'first seen' : 'seen'} ${esc(fmtDate(seen))}</span>`).join('<br>') +

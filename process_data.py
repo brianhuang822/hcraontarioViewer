@@ -226,7 +226,7 @@ def clean_url(v):
         return ""
     if not re.match(r"^https?://", s, re.I):
         s = "https://" + s
-    return s if re.match(r"^https?://[^\s<>\"']+$", s, re.I) else ""
+    return s if re.match(r"^https?://[^\s<>\"'@/]+(/[^\s<>\"']*)?$", s, re.I) else ""        # no e-mail addresses
 
 
 def mend(url, checked):
@@ -1042,14 +1042,15 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
             if c["n"]:
                 condo_status.setdefault(condo_key(c["n"], c["addr"]), c["st"])
     condo_changes = update_condo_history(condo_hist, condo_status, list_date)
-    left_over = 0
+    left_over = set()
     for e in entities:
         if e["k"] == "b" and not e["st"].startswith("Licensed"):
             ended = max(iso_date(e["summ"].get("EXPIRY_DATE")), iso_date(e["summ"].get("HCRA_LICENSERENEWEDON")))
             for c in e["condos"]:
                 if project_pages.never_closed(c["st"], ended, today.isoformat()):
-                    c["st"], left_over = project_pages.OLD, left_over + 1
-    log(f"Projects: {left_over:,} pending or in progress at HCRA are shown as old records, because their builder's licence ended over {project_pages.OLD_YEARS} years ago")
+                    c["st"] = project_pages.OLD
+                    left_over.add((c["n"], c["addr"], c["loc"]))
+    log(f"Projects: {len(left_over):,} pending or in progress at HCRA are shown as old records, because their builder's licence ended over {project_pages.OLD_YEARS} years ago")
     for e in entities:
         for c in e["condos"]:
             h = condo_hist.get(condo_key(c["n"], c["addr"])) if c["n"] else None

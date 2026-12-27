@@ -1031,6 +1031,22 @@ def test_a_link_is_down_after_two_failures():
     assert lc.due("u", ["2026-11-01", "", 0, ""], today) and lc.due("u", ["2026-12-21", "", 1, ""], today, failing=True) and not lc.due("u", ["2026-11-01", "", 0, ""], today, failing=True)
 
 
+def test_a_bad_connection_doesnt_mark_everything_down(tmp_path, monkeypatch, capsys):
+    monkeypatch.setattr(lc, "ROOT", str(tmp_path))
+    monkeypatch.setattr(lc.time, "sleep", lambda s: None)
+    urls = [f"https://x{i}.ca" for i in range(60)]
+    monkeypatch.setattr(lc, "links", lambda: dict.fromkeys(urls, "site"))
+    before = {u: ["2026-01-01", "", 0, ""] if i < 30 else ["2026-01-01", "down", 3, ""] for i, u in enumerate(urls)}
+    _write(tmp_path / lc.OUT, before)
+    monkeypatch.setattr(lc, "check", lambda u: ("down", ""))
+    lc.main([])
+    assert "::warning::" in capsys.readouterr().out and json.load(open(tmp_path / lc.OUT)) == before
+    monkeypatch.setattr(lc, "check", lambda u: ("down", "") if urls.index(u) >= 30 else ("", ""))         # only the dead ones fail again
+    lc.main([])
+    after = json.load(open(tmp_path / lc.OUT))
+    assert after[urls[0]][1:3] == ["", 0] and after[urls[40]][1:3] == ["down", 4]
+
+
 def test_links_that_dont_work_are_left_out():
     checked = {"https://a.ca": ["2026-12-27", "down", 2, ""], "https://b.ca": ["2026-12-27", "", 0, "http://b.ca"], "https://x.ca/elm": ["2026-12-27", "sold", 0, ""]}
     assert pdm.mend("https://a.ca", checked) == ("", "down") and pdm.mend("https://b.ca", checked) == ("http://b.ca", "") and pdm.mend("https://c.ca", checked) == ("https://c.ca", "")

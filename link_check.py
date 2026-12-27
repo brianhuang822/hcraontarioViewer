@@ -5,9 +5,10 @@
     python link_check.py --failing        # look again at the ones that failed, whatever their age
 
 HCRA keeps the website a builder gave when it was licensed, and never checks it. Many are gone, for sale, or taken over by
-gambling sites. process_data.py leaves out the links listed here: see mend() there. A link counts as down after it failed on
-two runs, and is tried again every week. A home page is also tried with and without "www" and with http, and the address that
-works is kept. A site that refuses robots, in robots.txt or with an error, is taken to work.
+gambling sites. process_data.py leaves out the links that don't work: see mend() there. A link counts as down after it failed
+on two runs. It's tried again every week, and once a month after five failed runs. A home page is also tried with and without
+"www" and with http, and the address that works is kept. A site that refuses robots, in robots.txt or with an error, is taken
+to work.
 
 link_check.json: {link: [last checked, "", "down" or "sold", failed checks in a row, address that works instead or ""]}
 Standard library only. Problems never fail the weekly refresh; broken links in the site's own text are printed as warnings.
@@ -36,6 +37,7 @@ OUT = "link_check.json"
 UA = "Mozilla/5.0 (compatible; builder-directory-refresh/2.0)"
 MIN_AGE, SPREAD, RETRY = 20, 14, 6      # days between checks: 20 to 33, or 6 after a failed one
 FAILS = 2                               # failed runs before a link is down
+GIVE_UP = 5                             # failed runs before it's only tried as often as the others
 REFUSES = {401, 402, 403, 405, 406, 407, 409, 412, 415, 418, 429, 451, 999}
 SELLERS = ("hugedomains.com", "atom.com", "dan.com", "sedo.com", "afternic.com", "expireddomains.com", "spaceship.com", "buydomains.com", "domainmarket.com")
 SOLD = re.compile(r"\b(?:slots?\d*|slotgacor|gacor|togel|toto\d*|judi|casinos?|kasino|jackpot|escorts?|viagra)\b|\b\w+\.(?:com|ca|net|org)(?: is)? for sale\b|\bparked domain\b|\bdomain (?:is |name is )?(?:for sale|expired)\b", re.I)
@@ -121,6 +123,10 @@ def links(root=ROOT):
         with open(os.path.join(root, name), encoding="utf-8") as f:
             for m in re.finditer(r"href=\\?[\"'](https?://[^\"'\\]+)", f.read()):
                 add(m[1].replace("&amp;", "&"), "text")
+    with open(os.path.join(root, "awards.json"), encoding="utf-8") as f:
+        for year in json.load(f)["years"].values():
+            for u in year["sources"]:
+                add(u, "text")
     with open(os.path.join(root, "project_reports.json"), encoding="utf-8") as f:
         for r in json.load(f)["projects"]:
             add(r["url"], "news")
@@ -142,7 +148,7 @@ def links(root=ROOT):
 def due(url, row, today, failing=False):
     if not row or (failing and row[2]):
         return True
-    return not failing and row[0] <= (today - timedelta(days=RETRY if row[2] else MIN_AGE + zlib.crc32(url.encode()) % SPREAD)).isoformat()
+    return not failing and row[0] <= (today - timedelta(days=RETRY if 0 < row[2] < GIVE_UP else MIN_AGE + zlib.crc32(url.encode()) % SPREAD)).isoformat()
 
 
 def updated(old, found, today):
@@ -173,13 +179,15 @@ def main(argv=None):
             done[u] = check(u)
             time.sleep(0.3)
         return done
-    checked = 0
+    checked, worked, broke = 0, 0, 0            # worked: at the last check
     with cf.ThreadPoolExecutor(40) as pool:
         for done in pool.map(one, by_site.values()):
             for u, found in done.items():
+                if u in saved and not saved[u][1] and not saved[u][2]:
+                    worked, broke = worked + 1, broke + (found[0] == "down")
                 saved[u], checked = updated(saved.get(u), found, today.isoformat()), checked + 1
-    if checked > 200 and sum(saved[u][2] > 0 for u in saved if saved[u][0] == today.isoformat()) > 0.6 * checked and not args.failing:
-        print("::warning::Most links failed, so the connection may be at fault. Keeping the last results.")
+    if worked > 20 and broke > worked / 2:
+        print("::warning::Most links that worked before failed, so the connection may be at fault. Keeping the last results.")
         return 0
     saved = {u: r for u, r in sorted(saved.items()) if u in want}
     with open(path, "w", encoding="utf-8") as f:
