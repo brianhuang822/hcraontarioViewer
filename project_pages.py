@@ -4,8 +4,9 @@
 process_data.py calls this. The app only shows a builder or project after JavaScript has run and behind a "#" address,
 which search engines ignore, so these pages hold the same facts as ordinary HTML:
 
-  docs/project/<name>-<hash>.html   active, cancelled and recently finished condo projects, and any with reported trouble or
-                                    a Toronto building order. Older finished ones are only in the app's search.
+  docs/project/<name>-<hash>.html   active, cancelled and recently finished condo projects, any with reported trouble or a
+                                    Toronto building order, and communities on builders' sites whose place is known.
+                                    Older finished ones and the other communities are only in the app's search.
   docs/builder/<id>.html            licensed builders and groups with a score, a warning or an active project, except those
                                     whose name is only a person's own name
   docs/project/, docs/builder/      an index of each, by city, so that crawlers can follow links to every page
@@ -23,6 +24,7 @@ import unicodedata
 import urllib.parse
 from datetime import date
 
+import project_nearby as pn
 import project_places as pp
 import project_reports as pr
 import project_types as pt
@@ -144,8 +146,9 @@ def add_facts(projects, keys, reports, stages, places, communities, today, build
     builder's group)]. links: {(project, builder id): its page on the builder's site}."""
     matched = match_reports(projects, reports, builders)
     told = {id(r) for rows in matched.values() for r, same in rows if same}
-    row_of = {}
+    row_of, rows_by = {}, {}
     for i, p in enumerate(projects):
+        rows_by.setdefault(p[5], []).append(p)
         x = {}
         if p[9] is not None:
             x["o"] = p[9]
@@ -173,20 +176,46 @@ def add_facts(projects, keys, reports, stages, places, communities, today, build
         if at and len(at) > 1:
             x["at"] = at[1:]
         projects.append([re.sub(r"\s*\([^)]*\)$", "", r["n"]), NOT_LISTED, r["city"], r["addr"], r["u"], "", "", 0, "", x])
-    linked = set((links or {}).values())
+    linked, pages = set((links or {}).values()), (types or {}).get("pages", {})
     for name, link, bid, ids in communities:
         rows = [p for i in ids for p in row_of.get((plain(name), i), []) if plain(name)]
+        row = community(name, link, bid, pages.get(link, []), places)
+        rows = rows or [p for i in ids for p in rows_by.get(i, []) if same_place(p, row)]       # listed under another name
         for p in rows:
             p[9].setdefault("u", link)
         if not rows and link not in linked:     # a project with this page is listed already
-            projects.append([name, "", "", "", 0, bid, "", 0, "", {"u": link}])
+            projects.append(row)
     for p in projects:
         if (p[0], p[5]) in (links or {}) and p[1]:
             p[9].setdefault("u", links[p[0], p[5]])
-        kind = pt.of(p[0], p[2], p[3], p[4], p[9].get("u"), types or {})
+        kind = pt.of(p[0], p[2], p[3] if p[1] else "", p[4], p[9].get("u"), types or {})     # a community's address can be one of its lots
         if kind:
             p[9]["t"] = kind
     projects.sort(key=lambda p: p[0].lower())
+
+
+def proper(town):
+    """'niagara-on-the-lake' -> 'Niagara-on-the-Lake'."""
+    return {"lasalle": "LaSalle"}.get(town, re.sub(r"[^\W\d_]+", lambda m: m[0] if m.start() and m[0] in ("on", "the", "of") else m[0].capitalize(), town))
+
+
+def community(name, link, bid, page, places):
+    """The row of a community that's only on its builder's site. page: what project_types.py read there."""
+    town, spot = (page + [""] * 4)[2:4]
+    at, x = places.get(pp.place_key(spot, town), []) if spot else [], {"u": link}
+    if len(at) > 1:
+        x.update(at=at[1:], h=page_hash(link))
+    pin = pp.PIN.fullmatch(spot)
+    if pin and len(at) == 1:                    # the pin and the town don't agree, so either could be wrong
+        town = ""
+    return [name, "", proper(town), "" if pin else spot, 0, bid, "", 0, "", x]
+
+
+def same_place(p, row):
+    """Is a community this project of the same group: at the same address, or within 100 m of an active one?"""
+    a, b = p[9].get("at"), row[9].get("at")
+    return bool(row[3] and set(to.address_keys(p[3])) & set(to.address_keys(row[3]))) \
+        or bool(a and b and is_active(p[1], p[0]) and "street" not in (a[2], b[2]) and pp.km(a, b) < 0.1)
 
 
 # ---- what the pages say -------------------------------------------------------------------------
@@ -252,6 +281,58 @@ def old_status(since, today):
     return bool(since) and since <= f"{int(today[:4]) - OLD_STATUS_YEARS}{today[4:]}"
 
 
+STATES = {"c": "being built or tested", "p": "planned, with main construction not started", "h": "planned, but on hold"}
+GUIDELINES = '<a href="https://www.toronto.ca/wp-content/uploads/2017/08/8fcc-Fed-of-Cdn-Municipalities-Guidelines.pdf" rel="noopener">guidelines for building near railways</a>'
+
+
+def nearby(row, near):
+    """[(heading, sentence as HTML)] about what's around a project whose place is known exactly, and the notes its sources
+    ask for. near: project_nearby.json, with the list of stations as "stations" and the day it was checked as "checked"."""
+    at, out, notes = row[9].get("at"), [], []
+    if not at or at[2] not in pn.EXACT:
+        return out, ""
+    by = lambda found: f" ({e(found[1])})" if found[1] not in ("", "Unknown") else ""
+    rail = near.get("rail", {}).get(pn.spot(at))
+    if rail:
+        main, yard, other = (rail[1].get(k) for k in ("main", "yard", "other"))
+        text = []
+        if main and main[0] <= 300:
+            text.append(f"A main railway line is {pn.far(main[0])} away{by(main)}. Canada's {GUIDELINES} call for a noise study within 300 m of a busy one"
+                        + (", and a vibration study within 75 m" if main[0] <= 75 else "") + ". Ask the builder for it, and what was done about it.")
+        elif main:
+            text.append(f"The nearest main railway line is {pn.far(main[0])} away{by(main)}.")
+        else:
+            text.append("No main railway line within 1 km.")
+        if yard and re.search(r"GO Transit|VIA|O-Train|Heritage", yard[1]):         # the guideline is about freight
+            if yard[0] <= 300:
+                text.append(f"There's a yard for passenger trains {pn.far(yard[0])} away{by(yard)}, so ask about noise from it too.")
+        elif yard:
+            text.append(f"There's a freight yard {pn.far(yard[0])} away{by(yard)}. " + ("The guidelines call for a noise study within 1 km of one."
+                        if main and main[0] <= 300 else f"Canada's {GUIDELINES} call for a noise study within 1 km of one."))
+        if other and other[0] <= 75:
+            text.append(f"A smaller track is {pn.far(other[0])} away{by(other)}, so ask how often trains use it.")
+        out.append(("Railway", " ".join(text)))
+        notes.append(RAIL_NOTE)
+    now, later, covered = pn.stations(at, near.get("stations", ()))
+    if covered:
+        out.append(("Stations open now", f"The nearest is {e(now[1])} ({e(now[2])}), {pn.far(now[0])} away." if now else "No GO train, subway or light rail station within 5 km."))
+        if later:
+            out.append(("Stations not open yet", "; ".join(f"{e(name)} ({e(line)}), {pn.far(m)} away: {STATES[state]}" for m, name, line, state in later)
+                        + f". Status in {when(near['checked'][:7])}. No opening date is certain, so don't pay extra for one."))
+        notes += {OTTAWA_NOTE if s[2] == "O-Train" else METROLINX_NOTE for s in [now, *later] if s}
+    other = near.get("toronto", {}).get(pn.spot(at))
+    if other:
+        n, homes, top = other
+        names = ", ".join(f"{e(a)} ({_n(h, 'home')}, {'approved' if ok else 'under review'})" for a, h, ok in top)
+        text = f"{n} other housing developments 150 to 500 m away are approved or under review but not finished, with {homes:,} homes in all. The largest: {names}." if n > 1 else \
+            f"One other housing development 150 to 500 m away isn't finished: {names}." if n else \
+            "The city's list has no unfinished housing development 150 to 500 m away. Closer ones aren't counted, because they could be this project."
+        if homes >= 500:
+            text += " Expect construction around you, and many similar homes for sale or rent when yours is ready."
+        out.append(("Other developments", text))
+    return out, "".join(sorted(notes))
+
+
 def checks(row, b, d, today):
     """[(level, heading, sentence as HTML)] for a project, most important first. Levels: bad, warn, info, ok."""
     name, st, city, addr, units, bid, on, term, since, x = row
@@ -267,7 +348,7 @@ def checks(row, b, d, today):
         out.append(("info", "Builder", (f"Reported as {e(x['by'])}. " if x.get("by") else "") + "HCRA's condo list doesn't have this project, so its builder's licence and record aren't linked here. Search the builder's name on this site."))
     else:
         level, text = licence(b)
-        if not active and level == "bad":           # normal once a project company has finished its only building
+        if not active and level == "bad" and (st or "u" not in x):      # normal once a project company has finished its only building
             level = "info"
         elif active and level == "bad":
             text += " If the building is already finished, HCRA may just not have updated the project."
@@ -284,6 +365,8 @@ def checks(row, b, d, today):
             text += " That's a long wait, so ask what's holding it up." if waiting else \
                 " Large buildings can take that long, but HCRA's list can also be out of date, so ask when it will be finished."
         out.append(("warn" if old and waiting else "info", "Status at HCRA", e(text)))
+    elif not st and x.get("u"):
+        out.append(("info", "Where it's listed", f'On <a href="{e(x["u"])}" rel="noopener nofollow">the builder\'s own website</a>, and it may be sold out. HCRA only lists condo projects, and this isn\'t one of them under this name. Ontario has no public list of new houses, so nothing official says how far along it is.'))
     elif st:
         cancelled = "cancel" in st.lower()
         out.append(("bad" if st.startswith("Cancelled") else "warn" if cancelled else "info", "Status at HCRA",
@@ -314,6 +397,8 @@ def verdict(row, found):
         return "bad", "Stop and check first", "At least one serious problem is on record. Don't pay a deposit until a lawyer has looked at it."
     if "warn" in levels:
         return "warn", "Check before you pay", "Something here needs an answer from the builder or your lawyer."
+    if not st and x.get("u"):
+        return "info", "No warning about the builder", "Nothing on record about its builder is a red flag. There are no public records about this community itself."
     if not is_active(st, row[0]):
         return "info", "Little on record", "HCRA gives no status for this project."
     return "ok", "No warning found", "Nothing here is a red flag. That isn't proof the project is fine: these records have gaps."
@@ -322,7 +407,7 @@ def verdict(row, found):
 def judge(projects, by_id, detail_of, today):
     """Add "v" to the rows the app shows a warning for: 2 for "bad" and 1 for "warn", as on their page."""
     for p in projects:
-        if is_active(p[1], p[0]) or p[1] == NOT_LISTED:
+        if is_active(p[1], p[0]) or p[1] == NOT_LISTED or (not p[1] and p[9].get("u")):
             b = by_id.get(p[5])
             level = {"bad": 2, "warn": 1}.get(verdict(p, checks(p, b, detail_of(p[5]) if b else {}, today))[0])
             if level:
@@ -356,6 +441,9 @@ FOOT = """<p class="fetch-note">From HCRA's public <a href="https://obd.hcraonta
 </html>
 """
 TORONTO_NOTE = ' Contains information licensed under the <a href="https://open.toronto.ca/open-data-licence/" rel="noopener">Open Government Licence – Toronto</a>.'
+RAIL_NOTE = ' Railway tracks: contains information licensed under the <a href="https://www.ontario.ca/page/open-government-licence-ontario" rel="noopener">Open Government Licence – Ontario</a>.'
+METROLINX_NOTE = ' Stations: contains information licensed under the <a href="https://www.metrolinx.com/en/about-us/open-data" rel="noopener">Open Government Licence – Ontario – Metrolinx</a>.'
+OTTAWA_NOTE = ' Stations: contains information licensed under the <a href="https://ottawa.ca/en/city-hall/get-know-your-city/open-data#open-data-licence-version-2-0" rel="noopener">Open Government Licence – City of Ottawa</a>.'
 PERMIT_NOTES = {
     "hamilton": ' Type of home: contains public sector Data made available under the <a href="https://www.hamilton.ca/city-council/data-maps/open-data/open-data-licence-terms-and-conditions" rel="noopener">City of Hamilton’s Open Data Licence</a>.',
     "cambridge": ' Type of home: contains information licensed under the <a href="https://www.cambridge.ca/mayor-city-council-government/open-data/" rel="noopener">Open Government License – City of Cambridge</a>.',
@@ -372,39 +460,45 @@ def link(url, text, cls=""):
     return f'<a{f" class={chr(34)}{cls}{chr(34)}" if cls else ""} href="{e(url)}"{"" if url.startswith("..") else " rel=" + chr(34) + "noopener nofollow" + chr(34)}>{text}</a>'
 
 
-def project_html(row, b, d, others, today, builder_page=""):
-    """The page of one project. builder_page: the path of its builder's page, if it has one."""
+def item(level, heading, text):
+    return f'<li class="chk {level}"><span class="chk-i" aria-hidden="true">{ICON[level][0]}</span><div><b>{e(heading)}</b> <span class="sr-only">({ICON[level][1]})</span><p>{text}</p></div></li>'
+
+
+def project_html(row, b, d, others, today, builder_page="", near=None):
+    """The page of one project. builder_page: the path of its builder's page, if it has one. near: see nearby()."""
     name, st, city, addr, units, bid, on, term, since, x = row
     found = checks(row, b, d, today)
     level, headline, sentence = verdict(row, found)
+    own_site = not st and "u" in x              # a community that's only on its builder's site
     where = ", ".join(v for v in (addr if addr != "*" else "", city) if v)
     who = (b.get("op") or b["n"]) if b else x.get("by", "")
     kind = pt.label(x.get("t"))
     title = f"{name}{f', {where}' if where else ''}: builder and warnings"      # the address tells phases apart
-    about = f"{name}{f' at {where}' if where else ''}" + (f", by {who}" if who else "") + f". {headline}. Builder's licence and warranty record, status at HCRA" + (", Toronto building permit" if to.in_toronto(city) else "") + " and reported problems."
-    rows = "".join(f'<li class="chk {lv}"><span class="chk-i" aria-hidden="true">{ICON[lv][0]}</span><div><b>{e(h)}</b> <span class="sr-only">({ICON[lv][1]})</span><p>{t}</p></div></li>' for lv, h, t in found)
-    q = urllib.parse.quote_plus(" ".join(v for v in (name, addr if addr != "*" else "", city, "condo", who) if v))
+    about = f"{name}{f' at {where}' if where else ''}" + (f", by {who}" if who else "") + f". {headline}. Builder's licence and warranty record" + ("" if own_site else ", status at HCRA") + (", Toronto building permit" if to.in_toronto(city) else "") + " and reported problems."
+    rows = "".join(item(*f) for f in found)
+    around, sources = nearby(row, near or {})
+    q = urllib.parse.quote_plus(" ".join(v for v in (name, addr if addr != "*" else "", city, "" if own_site else "condo", who) if v))
     go = [link(f"../#/b/{urllib.parse.quote(b['id'])}", f"Full record of {e(b['n'])}", "btn primary") if b else "",
           link(x["u"], "Page on the builder's site ↗", "btn") if x.get("u") else "",
           link(f"https://www.google.com/search?q={q}", "Search the web ↗", "btn"),
-          link(f"https://www.openstreetmap.org/?mlat={x['at'][0]}&mlon={x['at'][1]}#map=16/{x['at'][0]}/{x['at'][1]}", "Map" + ("" if x["at"][2] == "address" else " (approximate)") + " ↗", "btn") if x.get("at") else ""]
+          link(f"https://www.openstreetmap.org/?mlat={x['at'][0]}&mlon={x['at'][1]}#map=16/{x['at'][0]}/{x['at'][1]}", "Map" + (" (approximate)" if x["at"][2] == "street" else "") + " ↗", "btn") if x.get("at") else ""]
     ask = "" if st.startswith("Completed") else f"""<h2>Before you sign</h2>
 <ul class="ask"><li>The seller named on the contract should be a licensed company. {f"HCRA lists <b>{e(b['n'])}</b> ({e(b['id'])}) for this project." if b and b["k"] != "u" else "Look its exact name up on this site."}</li>
 <li>Ask for the building permit number, and what happens to your deposit if the permit never comes.</li>
-<li>You can cancel a new condo purchase within 10 days, so have a lawyer read the contract right away.</li>
+<li>{"A new freehold house has no cooling-off period until 2028, so have a lawyer read the contract before you sign. If it's a condo, you can cancel within 10 days." if own_site else "You can cancel a new condo purchase within 10 days, so have a lawyer read the contract right away."}</li>
 <li><a href="../#/deposits{f"/{e(urllib.parse.quote(b['id']))}" if b and b["k"] != "u" else ""}">Check how much of your deposit is protected</a>.</li></ul>
 """
     more = f'<h2>Other projects by {e(who)}</h2>\n<ul class="also">{"".join(f"<li>{link("../" + page_of(o), e(o[0]))} <span class={chr(34)}muted{chr(34)}>{e(", ".join(v for v in (o[2], o[1]) if v))}</span></li>" for o in others)}</ul>\n' if others else ""
     by = link("../" + builder_page, e(who)) if builder_page else e(who)
-    return head(title, about, page_of(row)) + f"""<p class="crumb"><a href="../#/condos">Condo projects</a></p>
+    return head(title, about, page_of(row)) + f"""<p class="crumb"><a href="../#/condos">{"Projects" if own_site else "Condo projects"}</a></p>
 <h1>{e(name)}</h1>
 <p class="muted">{e(where)}{f" · {units:,} units" if units else ""}{f" · by {by}" if who else ""}</p>
 {f'<p class="muted">Type of home: {e(kind.lower())} ({KNOWN_BY[x["t"][1]]})</p>' if kind else ""}
 <div class="verdict {level}"><b>{e(headline)}</b><p>{e(sentence)}</p></div>
 <h2>What the records say</h2>
 <ul class="checks">{rows}</ul>
-<div class="d-actions">{"".join(go)}</div>
-{ask}{more}""" + FOOT.format(more=(TORONTO_NOTE if to.in_toronto(city) else PERMIT_NOTES.get(pt.city_of(city), "") if x.get("t", "  ")[1] == "p" else "") + (WATCH_NOTE if "r" in x else ""))
+{f'<h2>What&#x27;s nearby</h2>{chr(10)}<ul class="checks">{"".join(item("info", h, t) for h, t in around)}</ul>{chr(10)}<p class="muted">Distances are in a straight line from the {"middle of the corner" if x["at"][2] == "corner" else "pin on the builder&#x27;s map" if x["at"][2] == "pin" else "address"}.</p>{chr(10)}' if around else ""}<div class="d-actions">{"".join(go)}</div>
+{ask}{more}""" + FOOT.format(more=(TORONTO_NOTE if to.in_toronto(city) else PERMIT_NOTES.get(pt.city_of(city), "") if x.get("t", "  ")[1] == "p" else "") + sources + (WATCH_NOTE if "r" in x else ""))
 
 
 def builder_html(b, d, rows):
@@ -427,7 +521,7 @@ def builder_html(b, d, rows):
         out.append(("info", "The score uses the record of its group of related companies, because its own is short.", "Whose record"))
     if b.get("y") and not group:
         out.append(("info", f"First licensed in {b['y']}.", "Years in business"))
-    items = "".join(f'<li class="chk {lv}"><span class="chk-i" aria-hidden="true">{ICON[lv][0]}</span><div><b>{e(h)}</b> <span class="sr-only">({ICON[lv][1]})</span><p>{e(t)}</p></div></li>' for lv, t, h in out)
+    items = "".join(item(lv, h, e(t)) for lv, t, h in out)
     now = [p for p in rows if is_active(p[1], p[0]) and "h" in p[9]]
     then = sorted((p for p in rows if "h" in p[9] and p[1].startswith("Completed")), key=lambda p: p[6], reverse=True)
     part = lambda head_, ps: f'<h2>{head_}</h2>\n<ul class="also">{"".join(f"<li>{link("../" + page_of(p), e(p[0]))} <span class={chr(34)}muted{chr(34)}>{e(", ".join(v for v in (p[2], f"{p[4]:,} units" if p[4] else "", when(p[6])) if v))}</span></li>" for p in ps)}</ul>\n' if ps else ""
@@ -450,7 +544,7 @@ def index_html(folder, title, about, intro, rows):
     return head(title, about, folder + "/") + f"<h1>{e(title)}</h1>\n<p class=\"muted\">{intro}</p>\n{parts}" + FOOT.format(more=WATCH_NOTE if folder == "project" else "")
 
 
-def write_pages(projects, index, detail_of, docs, since, today=None):
+def write_pages(projects, index, detail_of, docs, since, today=None, near=None):
     """Write every page that changed, delete pages no longer needed, and write the sitemap. Returns counts for the log."""
     today = today or date.today().isoformat()
     by_id = {b["id"]: b for b in index}
@@ -470,14 +564,14 @@ def write_pages(projects, index, detail_of, docs, since, today=None):
     for p in rows:
         b = by_id.get(p[5])
         others = [o for o in of_group.get(group_of(p[5]), ()) if o is not p and o[0] != p[0]][:8] if b else []
-        pages[page_of(p)] = project_html(p, b, detail_of(p[5]) if b else {}, others, today, page_for.get(p[5], ""))
+        pages[page_of(p)] = project_html(p, b, detail_of(p[5]) if b else {}, others, today, page_for.get(p[5], ""), near)
     for b in with_page:
         own = of_group.get(b["id"], []) if b["k"] == "u" else of_builder.get(b["id"], [])
         pages[page_for[b["id"]]] = builder_html({**b, "_since": since}, detail_of(b["id"]), own)
     pages["project/index.html"] = index_html(
-        "project", "Ontario condo projects by city", "Condo projects in Ontario by city: active, cancelled and recently finished ones, each with its builder's record and warnings.",
-        'Active, cancelled and recently finished projects. <a href="../#/condos">Search them, or see them on a map</a>.',
-        [(p[2], page_of(p)[8:], p[0], ", ".join(v for v in (p[1], pt.label(p[9].get("t")).lower()) if v)) for p in rows])
+        "project", "Ontario condo projects and new communities by city", "Condo projects in Ontario by city (active, cancelled and recently finished ones) and new communities on builders' websites, each with its builder's record and warnings.",
+        'Active, cancelled and recently finished condo projects, and communities on builders’ websites. <a href="../#/condos">Search them, or see them on a map</a>.',
+        [(p[2], page_of(p)[8:], p[0], ", ".join(v for v in (p[1] or "On the builder's website", pt.label(p[9].get("t")).lower()) if v)) for p in rows])
     pages["builder/index.html"] = index_html(
         "builder", "Ontario home builders by city", "Licensed home builders in Ontario by city, each with its licence, warranty record and score.",
         'Licensed builders and groups with a score, a warning or an active condo project. <a href="../">Search all of them</a>.',

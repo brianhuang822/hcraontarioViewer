@@ -1211,8 +1211,8 @@ function mapPopup(p) {
 }
 async function drawMap() {
   const rows = condoRows.filter(p => p[9].at);
-  $('#mapNote').textContent = rows.length ? `${fmtN(rows.length)} of ${fmtN(condoRows.length)} matching projects are on the map: only pending, in-progress and reported projects with an address the map service knows. The table below has them all.`
-    : 'None of the matching projects are on the map. Only pending, in-progress and reported projects with a known address are.';
+  $('#mapNote').textContent = rows.length ? `${fmtN(rows.length)} of ${fmtN(condoRows.length)} matching projects are on the map: pending, in-progress and reported ones with an address the map service knows, and communities whose page says where they are. The table below has them all.`
+    : 'None of the matching projects are on the map. Only pending, in-progress and reported projects and builders\' communities with a known address are.';
   try { await loadLeaflet(); } catch (e) { $('#mapNote').textContent = `Couldn't show the map: ${e.message}. The table below still works.`; return; }
   if (projectView() !== 'map') return;
   if (!map) {

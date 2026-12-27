@@ -13,8 +13,10 @@ import pytest
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(1, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "tools"))
 import builder_pages as bp  # noqa: E402
+import community_places as cp  # noqa: E402
 import process_data as pdm  # noqa: E402
 import scrape  # noqa: E402
+import project_nearby as near  # noqa: E402
 import project_pages as pages  # noqa: E402
 import project_places as places  # noqa: E402
 import project_reports as reports  # noqa: E402
@@ -1000,11 +1002,13 @@ def test_home_type_failures_keep_the_last_copy(monkeypatch, capsys):
     old = {"5 KING ST|toronto": {"a": 2}, "9 KING ST E|hamilton": {"t": 1}}
     assert kinds.permits(old, set(old)) == old and capsys.readouterr().out.count("::warning::") == 4
     a, b, c = "https://x.ca/a", "https://x.ca/b", "https://y.ca/c"
-    monkeypatch.setattr(kinds, "read_site", lambda links, stop: {a: None, b: "t"} if a in links else {})
-    had = {a: ["2026-11-01", "h"], c: ["2026-11-01", "s"], "https://gone.ca/": ["2026-11-01", "h"]}
-    got, sites = kinds.pages(had, {a, b, c}, TODAY)
-    assert got == {a: ["2026-11-01", "h"], b: ["2026-12-21", "t"], c: ["2026-11-01", "s"]} and sites == 2      # a couldn't be read, no time left for c
-    assert kinds.pages(got, {a, b}, TODAY)[1] == 1 and kinds.pages({b: got[b]}, {b}, TODAY)[1] == 0            # a is tried again next week
+    monkeypatch.setattr(kinds, "read_site", lambda links, stop, names, towns: {a: None, b: ["t", "ajax", ""]} if a in links else {})
+    had = {a: ["2026-11-01", "h", "whitby", ""], c: ["2026-11-01", "s"], "https://gone.ca/": ["2026-11-01", "h"]}
+    names = dict.fromkeys((a, b, c), "Oak")
+    got, sites = kinds.pages(had, names, TODAY)
+    assert got == {a: had[a], b: ["2026-12-21", "t", "ajax", ""], c: had[c]} and sites == 2                    # a couldn't be read, no time left for c
+    assert kinds.pages(got, {a: "", b: ""}, TODAY)[1] == 1 and kinds.pages({b: got[b]}, {b: ""}, TODAY)[1] == 0  # a is tried again next week
+    assert kinds.pages({b: ["2026-12-21", "t"]}, {b: ""}, TODAY)[1] == 1                                       # read before places were looked for
 
 
 def test_home_type_labels_match_the_app():
@@ -1092,3 +1096,150 @@ def test_deposit_registration_deadline(signed, today, registered, expected):
 def test_late_claims_share_the_fund():
     assert _deposit("d.lateShare(100000, 16000000)") == 93_750   # Tarion's own worked example
     assert _deposit("d.lateShare(100000, 15000000)") == 100_000
+
+
+# ---------- where communities are, and what's near (community_places.py, project_nearby.py) ----------
+TOWNS = cp.city_words(["ajax", "whitby", "london", "simcoe", "keswick", "barrie", "toronto"])
+
+
+@pytest.mark.parametrize("name,link,title,parts,town", [
+    ("Kingswood – Cobourg", "https://x.ca/a", "", [], ""),                                          # not a town in the list
+    ("Oak Ajax", "https://x.ca/a", "New Homes in Whitby | Acme", [], "ajax"),
+    ("Oak", "https://x.ca/communities/st-thomas/oak", "", [], ""),
+    ("Oak", "https://x.ca/ajax/oak", "Oak | New Homes in London and Barrie", [], "ajax"),
+    ("Simcoe Landing Keswick", "https://x.ca/a", "", [], "keswick"),                                 # Simcoe Landing is a name
+    ("Emeralds of Maple Grove", "https://x.ca/a", "", [], ""),
+    ("Oak", "https://x.ca/a", "Oak", ["Homes in the heart of Ajax", "Close to Whitby Mall"], "ajax"),
+    ("Oak", "https://x.ca/a", "Oak", ["We build in Ajax, Whitby, London and Barrie"], ""),           # where the company works
+    ("Oak", "https://x.ca/a", "Oak", ["Homes in Ajax", "Homes in Whitby"], ""),
+])
+def test_town_of_a_community(name, link, title, parts, town):
+    assert cp.find_city(TOWNS, name, link, title, parts) == town
+
+
+def test_community_addresses_leave_out_offices():
+    found = lambda *parts: cp.addresses(TOWNS, list(parts))
+    assert found("Oak", "Ajax, ON", "282 Monarch Avenue", "Register") == {"282 Monarch Avenue": ""}
+    assert found("Located at OUT Fanshawe Park Road & Aldersbrook Gate") == {"Fanshawe Park Road & Aldersbrook Gate": ""}
+    assert found("Sales Centre", "3646 Innes Road, Whitby, ON") == {} == found("Headquarters", "668 Hansen Rd,", "Ajax, ON")
+    assert found("Contact Sam at 416-555-0199", "3600 Langstaff Rd., Concord") == {} == found("9 Oak St., Unit 14")
+    assert found("204 Flavelle Way,", "Whitby, ON") == {"204 Flavelle Way": "whitby"}
+    assert found("121 Mary Street, Creemore") == ({"121 Mary Street": "creemore"} if "creemore" in places.TOWN else {"121 Mary Street": None})
+
+
+def test_place_of_a_community():
+    page = '<h2>Our site</h2><script>var at = {lat: 43.8512345, lng: -79.0212345};</script>'
+    of = lambda page="", parts=(), **kw: cp.place(TOWNS, "Oak Ajax", "https://x.ca/oak", "", page, list(parts), **kw)
+    assert of(page) == ["ajax", "43.85123, -79.02123"] and of(page, elsewhere={(43.85123, -79.02123)}) == ["ajax", ""]      # a map of the office
+    assert of(page.replace("Our site", "Visit our sales centre")) == ["ajax", ""]
+    assert of(parts=["282 Monarch Avenue"]) == ["ajax", "282 Monarch Avenue"]
+    assert of(parts=["282 Monarch Avenue", "284 Monarch Avenue", "286 Monarch Avenue"]) == ["ajax", ""]      # a list of lots
+    assert of(parts=["204 Flavelle Way, Whitby"]) == ["whitby", "204 Flavelle Way"]                          # an address says its own town
+    assert cp.place(TOWNS, "Oak", "https://x.ca/oak", "", page, []) is None
+    assert cp.pins('<iframe src="https://www.google.com/maps/embed?pb=!1m18!2d-79.0212345!3d43.8512345!2m3"></iframe>') == {(43.85123, -79.02123)}
+
+
+def test_a_pin_must_be_near_its_town_and_not_at_the_office(monkeypatch):
+    asked = []
+    monkeypatch.setattr(places, "locate", lambda addr, city, centres: asked.append(city) or [43.8501, -79.0201, "address"])
+    at = lambda spot, offices=(): places.locate_pin(spot, "ajax", [(43.85, -79.02)], offices)
+    assert at("43.851, -79.021") == [43.851, -79.021, "pin"] and at("43.4, -80.4") is None
+    assert at("43.851, -79.021", {("5 Main St", "")}) is None and asked == ["ajax"]
+    assert at("43.87, -79.021", {("5 Main St", "Ajax")}) == [43.87, -79.021, "pin"]
+
+
+def test_community_rows():
+    saved = {places.place_key("282 Monarch Avenue", "ajax"): ["2026-12-27", 43.85, -79.04, "address"], places.place_key("43.4, -80.4", "ajax"): ["2026-12-27"]}
+    row = lambda *page: pages.community("Oak", "https://x.ca/oak", "B1", list(page), saved)
+    got = row("2026-12-27", "h", "ajax", "282 Monarch Avenue")
+    assert got[2:4] == ["Ajax", "282 Monarch Avenue"] and got[9]["at"] == [43.85, -79.04, "address"] and got[9]["h"]
+    assert row("2026-12-27", "h", "ajax", "43.4, -80.4")[2:4] == ["", ""]                             # its map is somewhere else
+    assert row("2026-12-27", "h", "niagara-on-the-lake", "")[2] == "Niagara-on-the-Lake" and row()[2] == "" and "h" not in row()[9]
+    good = {"id": "B1", "k": "b", "n": "Acme Homes", "st": "Licensed", "r": 3.5}
+    detail = {"sb": {"rng": [3, 4], "h": 500, "cc": 0, "mi": 1, "ma": 0}}
+    verdict = lambda b=good, d=detail: pages.verdict(got, pages.checks(got, b, d, "2026-12-21"))[0]
+    assert verdict() == "info" and verdict({**good, "st": "Expired"}) == "bad" and verdict(d={**detail, "wn": [[1, "Conditions on licence"]]}) == "warn"
+
+
+def test_a_community_listed_under_another_name_is_not_added_twice():
+    spots = {"https://x.ca/rose": "282 Monarch Avenue", "https://x.ca/muse": "461 Green Road", "https://x.ca/elm": "9 Elm Street"}
+    saved = {places.place_key(a, "ajax"): ["2026-12-27", 43.8425, -79.0250 - i / 100, "address"] for i, a in enumerate(spots.values())}
+    saved[places.place_key("212 Bayly St W", "Ajax")] = ["2026-12-27", 43.8427, -79.0250, "address"]
+    rows = [_project("Rose Hill", "212 Bayly St W", "Ajax", "Pending"), _project("MUSE Condos", "461 Green Rd.", "Ajax", "Completed", bid="B2")]
+    kinds_ = {"pages": {link: ["2026-12-27", "", "ajax", spot] for link, spot in spots.items()}}
+    pages.add_facts(rows, ["a", "b"], [], {}, saved, [("The Roses", "https://x.ca/rose", "B1", ["B1", "B2"]), ("Muse", "https://x.ca/muse", "B1", ["B1", "B2"]),
+                                                      ("Elm Park", "https://x.ca/elm", "B1", ["B1", "B2"])], "2026-12-21", types=kinds_)
+    assert {p[0]: p[9].get("u") for p in rows} == {"Rose Hill": "https://x.ca/rose", "MUSE Condos": "https://x.ca/muse", "Elm Park": "https://x.ca/elm"}
+
+
+def test_distance_to_the_nearest_tracks():
+    track = lambda kind, lon, use="Freight", status="Operational": {"attributes": {"TRACKCLASS": kind, "USETYPE": use, "STATUS": status, "OPERATOENA": "CN"},
+                                                                    "geometry": {"paths": [[[lon, 43.80], [lon, 43.90]]]}}
+    at = (43.85, -79.0)
+    got = near.tracks(at, [track("Main", -79.005), track("Main", -79.002), track("Main", -79.0001, "Tourist"), track("Yard", -79.0, status="Discontinued"), track("Spur", -79.02)])
+    assert got == {"main": [160, "CN"], "other": [10, "CN"]}
+    assert near.to_line(at, [[-79.0, 43.86], [-79.0, 43.87]]) == pytest.approx(1112, abs=1)            # past the end of the line
+    assert near.far(14) == "about 10 m" and near.far(168) == "about 150 m" and near.far(990) == "about 1.0 km" and near.far(3) == "about 10 m"
+
+
+def test_toronto_grid_to_latitude_and_longitude():
+    lat, lon = near.degrees(314300, 4834900)                                                         # City Hall is about here
+    assert near.metres((lat, lon), (43.6534, -79.3841)) < 600
+
+
+def test_other_developments_count_each_site_once():
+    row = lambda number, homes, status="Active": {"Pipeline Status": status, "Application Number": number, "Address": f"{homes} X BAY ST   ", "Proposed Residential Units": homes}
+    spots = {"1 OZ": (314300, 4834900), "1 SA": (314310, 4834900), "2 OZ": (314600, 4834900), "3 OZ": (314650, 4835000), "4 OZ": (314600, 4835100)}
+    sites = near.developments([row("1 SA", 300), row("1  OZ", 310, "Under Review"), row("2 OZ", 200), row("3 OZ", 0), row("4 OZ", 90, "Built"), row("9 OZ", 50)], spots)
+    assert [s[2:] for s in sites] == [("310 Bay St", 310, 0), ("200 Bay St", 200, 1)]
+    here = near.degrees(314300, 4834900)
+    assert near.around(here, sites) == [1, 200, [["200 Bay St", 200, 1]]]                             # the first is this site
+
+
+def test_nearby_failures_keep_the_last_copy(tmp_path, monkeypatch, capsys):
+    def down(*a, **k): raise OSError("down")
+    monkeypatch.setattr(near.urllib.request, "urlopen", down)
+    monkeypatch.setattr(near.to, "rows", down)
+    monkeypatch.setattr(near.time, "sleep", lambda s: None)
+    monkeypatch.setattr(near.pp, "OUT", str(tmp_path / "places.json"))
+    monkeypatch.setattr(near, "OUT", str(tmp_path / "near.json"))
+    (tmp_path / "places.json").write_text(json.dumps({"1 a st|toronto": ["2026-12-01", 43.7, -79.4, "address"], "b st|toronto": ["2026-12-01", 43.8, -79.4, "street"], "2 c st|ajax": ["2026-12-01", 43.85, -79.02, "pin"]}))
+    had = {"fetched": "2025-01-01", "rail": {"43.7, -79.4": ["2025-01-01", {"main": [100, "CN"]}], "1, 1": ["2025-01-01", {}]}, "toronto": {"43.7, -79.4": [1, 5, []], "1, 1": [0, 0, []]}}
+    (tmp_path / "near.json").write_text(json.dumps(had))
+    assert near.main() == 0 and capsys.readouterr().out.count("::warning::") == 2
+    got = json.loads((tmp_path / "near.json").read_text())
+    assert got["rail"] == {"43.7, -79.4": ["2025-01-01", {"main": [100, "CN"]}]} and got["toronto"] == {"43.7, -79.4": [1, 5, []]}
+
+
+def test_nearby_section():
+    row = _project("Oak Towers")
+    data = {"checked": "2026-12-27", "stations": [["Pape", "Line 2 subway", "o", 43.68, -79.345], ["Oak", "Ontario Line subway", "c", 43.684, -79.345], ["Elm", "Ontario Line subway", "c", 43.685, -79.345],
+                                                  ["Park Lawn", "GO train", "h", 43.6841, -79.345]],
+            "rail": {"43.683, -79.345": ["2026-12-27", {"main": [70, "Canadian National"], "yard": [900, "Unknown"]}]}, "toronto": {"43.683, -79.345": [2, 900, [["5 A St", 800, 1], ["6 A St", 100, 0]]]}}
+    row[9] = {"at": [43.683, -79.345, "address"]}
+    got, sources = pages.nearby(row, data)
+    text = dict(got)
+    assert "about 70 m away (Canadian National)" in text["Railway"] and "vibration" in text["Railway"] and "freight yard about 900 m away. " in text["Railway"]
+    assert "Pape (Line 2 subway), about 350 m away" in text["Stations open now"]
+    assert "Oak (Ontario Line subway), about 100 m away: being built" in text["Stations not open yet"] and "on hold" in text["Stations not open yet"] and "Elm" not in text["Stations not open yet"]
+    assert "2 other housing developments 150 to 500 m away are approved or under review but not finished, with 900 homes in all" in text["Other developments"] and "5 A St (800 homes, approved)" in text["Other developments"]
+    assert "Metrolinx" in sources and "Ottawa" not in sources
+    data["rail"]["43.683, -79.345"][1] = {"yard": [200, "GO Transit – Metrolinx"], "other": [60, ""]}
+    data["toronto"]["43.683, -79.345"] = [1, 7, [["5 A St", 7, 1]]]
+    text = dict(pages.nearby(row, data)[0])
+    assert "yard for passenger trains" in text["Railway"] and "guidelines" not in text["Railway"] and "smaller track is about 60 m away, so" in text["Railway"]
+    assert text["Other developments"] == "One other housing development 150 to 500 m away isn't finished: 5 A St (7 homes, approved)."
+    row[9] = {"at": [43.683, -79.345, "street"]}
+    assert pages.nearby(row, data) == ([], "")                                                       # not exact enough to say
+    row[9] = {"at": [42.3, -83.0, "address"]}
+    assert pages.nearby(row, data) == ([], "")                                                       # no list of stations there, and not checked for tracks
+
+
+def test_station_list():
+    with open(near.STATIONS, encoding="utf-8") as f:
+        data = json.load(f)
+    rows = data["stations"]
+    assert len(rows) > 300 and all(len(r) == 5 and r[0] and r[2] in "ocph" and 41 < r[3] < 47 and -84 < r[4] < -74 for r in rows)
+    state = {(r[0], r[1]): r[2] for r in rows}
+    assert state["Ajax", "GO train"] == state["Mount Dennis", "Line 5 Eglinton"] == "o" and state["Park Lawn", "GO train"] == "h" and state["Bowmanville", "GO train"] == "c"
+    assert set(pages.STATES) == {r[2] for r in rows} - {"o"}

@@ -50,7 +50,8 @@ NOT = re.compile(r"past|complet|sold|previous|former|commerc|commeric|rental|for
                  r"|login|portfolio|involve|giving|charit|medical|service|warranty|contact|about|privacy|register|testimonial|award|financ|broker", re.I)
 # Menu entries under "Communities" that aren't a community.
 GENERIC = re.compile(r"^(?:see|view|show|learn|read|shop|find|explore|discover) |^(?:custom|modular|model|show|signature|estate|our|your|design) homes?$|\bmove.?in\b|quick (?:closing|possession)"
-                     r"|^(?:all|current|present|inventory|home|homes|house|overview|location|lots|map|more|other|faqs?|brochure|bungalows?|detached|semi-?detached|town ?homes?|town ?houses?|condos?|singles)$"
+                     r"|^(?:all|current|present|inventory|home|homes|house|overview|location|lots|map|more|other|faqs?|brochure|bungalows?|detached|semi-?detached|town ?homes?|town ?houses?|condos?|singles|now open|areas we serve|community finder)$"
+                     r"|^(?:(?:high|mid|low)-?rise|single-?family|detached|semi-?detached|(?:\d|two|one)-?storey|future|custom|affordable)? ?(?:homes?|condos|singles|towns)$|^(?:custom homes|land|(?:building )?lots) for sale$"
                      r"|floor ?plans?|site ?(?:map|plan)|amenit|feature|finish|design (?:studio|cent)|neighbou?rhood$|lifestyle|vision|builder|team|video|virtual|tour|elevation|incentive|visit|availab", re.I)
 
 
