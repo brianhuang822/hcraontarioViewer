@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48968",
+            "Account_Number": "B48968",
             "Umbrella": "Sorichetti Homes",
-            "Umbrella ID": "12553196",
-            "VB_NAME": "Sorichetti Homes LTD.",
+            "Umbrella_ID": "12553196",
+            "VB_Name": "Sorichetti Homes LTD.",
             "OPERATINGNAME": null,
             "CITY": "OSHAWA",
-            "HCRA_INITIALLICENSEDATE": "2021-01-22",
+            "HCRA_INITIALLICENSEDATE": "2021-01-22 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2023-01-24 04:15:20.000 +0000",
-            "Expiry Date": "2023-01-23",
+            "HCRA_LICENSERENEWEDON": "2023-01-24T04:15:20.000Z",
+            "Expiry_Date": "2023-01-23 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "737 Oshawa Blvd. N.",
             "TELEPHONE": "416-984-3648",
             "FAX": null,
             "WEBSITEURL": "www.sorichettihomes.com",
             "EMAIL": "russell@sorichettihomes.com",
-            "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
-            "TAB": null,
-            "BREACH": null,
+            "ACCOUNTNUMBER": "B48968",
+            "Total_Outstanding_Amount": 51980.3,
+            "TAB": 10525.5,
+            "BREACH": 41454.8,
             "SUMM_FREEHOLD": 1,
             "SUMM_CONDO": 0,
             "SUMM_TOTAL": 1,
-            "SUMM_CC": 1,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_CC": 3,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 8183.73,
+            "SUMM_MAJOR": 1,
+            "SUMM_MAJOR_AMT": 65432.9,
+            "SUMM_TOTAL_CLAIMS": 73616.63
         }
     ],
     "builderPDOs": [
@@ -116,5 +116,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

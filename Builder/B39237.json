@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B39237",
+            "Account_Number": "B39237",
             "Umbrella": "Country Wide Homes",
-            "Umbrella ID": "12046256",
-            "VB_NAME": "Country Wide Homes at Newmarket Inc.",
+            "Umbrella_ID": "12046256",
+            "VB_Name": "Country Wide Homes at Newmarket Inc.",
             "OPERATINGNAME": "Country Wide Homes",
             "CITY": "CONCORD",
-            "HCRA_INITIALLICENSEDATE": "2008-12-17",
+            "HCRA_INITIALLICENSEDATE": "2008-12-17 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2018-06-13 12:00:41.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2018-06-13T12:00:41.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1500 Hwy. 7",
             "TELEPHONE": "905-907-1500",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.countrywidehomes.ca",
             "EMAIL": "cmaggioni@countrywidehomes.ca",
             "ACCOUNTNUMBER": "B39237",
-            "Total Outstanding Amount": 10427.36,
-            "TAB": 10427.36,
+            "Total_Outstanding_Amount": 0,
+            "TAB": 0,
             "BREACH": 0,
-            "SUMM_FREEHOLD": 150,
+            "SUMM_FREEHOLD": 147,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 150,
+            "SUMM_TOTAL": 147,
             "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 9500,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 9500
         }
     ],
     "builderPDOs": [
@@ -738,5 +738,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

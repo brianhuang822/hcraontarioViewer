@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B40906",
+            "Account_Number": "B40906",
             "Umbrella": "Claridge Homes",
-            "Umbrella ID": "9732",
-            "VB_NAME": "Claridge Homes (Plaza 4) Inc.",
+            "Umbrella_ID": "9732",
+            "VB_Name": "Claridge Homes (Plaza 4) Inc.",
             "OPERATINGNAME": null,
             "CITY": "Ottawa",
-            "HCRA_INITIALLICENSEDATE": "2010-11-17",
+            "HCRA_INITIALLICENSEDATE": "2010-11-17 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2023-12-06 22:24:33.000 +0000",
-            "Expiry Date": "2021-04-17",
+            "HCRA_LICENSERENEWEDON": "2023-12-06T22:24:33.000Z",
+            "Expiry_Date": "2021-04-17 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "505 Preston Street",
             "TELEPHONE": "613-233-6030",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.claridgehomes.com",
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 202,
-            "SUMM_TOTAL": 202,
+            "SUMM_CONDO": 122,
+            "SUMM_TOTAL": 122,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -858,15 +858,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Claridge Plaza Phase 4",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Claridge Plaza Phase 4",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": "195 Besserer St.",
-            "# of Units": 234,
-            "# of Terminations": null,
+            "#_of_Units": 234,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-09-08"
+            "Last_Status_Update": "2016-09-08 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

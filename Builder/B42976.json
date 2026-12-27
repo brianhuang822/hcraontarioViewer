@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B42976",
+            "Account_Number": "B42976",
             "Umbrella": "Coletara Development",
-            "Umbrella ID": "12218672",
-            "VB_NAME": "115 Fleming Holdings Inc.",
+            "Umbrella_ID": "12218672",
+            "VB_Name": "115 Fleming Holdings Inc.",
             "OPERATINGNAME": null,
             "CITY": "MISSISSAUGA",
-            "HCRA_INITIALLICENSEDATE": "2013-06-19",
+            "HCRA_INITIALLICENSEDATE": "2013-06-19 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2017-06-20 12:01:04.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2017-06-20T12:01:04.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "966 Pantera Dr., Unit 22",
             "TELEPHONE": "905/624-4100",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.coletara.com",
             "EMAIL": "pkemper@coletara.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 62,
+            "SUMM_FREEHOLD": 52,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 62,
+            "SUMM_TOTAL": 52,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -179,5 +179,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

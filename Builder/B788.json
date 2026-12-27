@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B788",
+            "Account_Number": "B788",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Du Barry Construction (1982) Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Du Barry Construction (1982) Inc.",
             "OPERATINGNAME": null,
             "CITY": "OTTAWA",
-            "HCRA_INITIALLICENSEDATE": "1976-01-02",
+            "HCRA_INITIALLICENSEDATE": "1976-01-02 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "1987-12-25 10:59:58.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "1987-12-25T10:59:58.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "D. C. Gavsie",
             "TELEPHONE": "(613)232-1781",
@@ -18,7 +18,7 @@
             "WEBSITEURL": null,
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -72,15 +72,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "DU BARRY",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "DU BARRY",
+            "Project_Status": "Completed",
             "Location": "VANIER",
             "Address": "316 Savard Ave.",
-            "# of Units": 35,
-            "# of Terminations": null,
+            "#_of_Units": 35,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1985-12-31"
+            "Last_Status_Update": "1985-12-31 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

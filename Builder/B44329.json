@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44329",
+            "Account_Number": "B44329",
             "Umbrella": "Homes By DeSantis",
-            "Umbrella ID": "1491",
-            "VB_NAME": "Homes By DeSantis (Casablanca) Inc.",
+            "Umbrella_ID": "1491",
+            "VB_Name": "Homes By DeSantis (Casablanca) Inc.",
             "OPERATINGNAME": null,
             "CITY": "Grimsby",
-            "HCRA_INITIALLICENSEDATE": "2015-05-12",
+            "HCRA_INITIALLICENSEDATE": "2015-05-12 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2019-05-13 13:00:21.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2019-05-13T13:00:21.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "13 Windward Drive, Suite 501",
             "TELEPHONE": "289-235-7485",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.homesbydesantis.com",
             "EMAIL": "byu@desantishomes.com",
             "ACCOUNTNUMBER": "B44329",
-            "Total Outstanding Amount": 0,
+            "Total_Outstanding_Amount": 0,
             "TAB": 0,
             "BREACH": 0,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 124,
             "SUMM_TOTAL": 124,
             "SUMM_CC": 0,
-            "SUMM_MINOR": 1,
-            "SUMM_MINOR_AMT": 11850,
+            "SUMM_MINOR": 0,
+            "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 11850
+            "SUMM_TOTAL_CLAIMS": 0
         }
     ],
     "builderPDOs": [
@@ -225,15 +225,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "AquaBlu",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "AquaBlu",
+            "Project_Status": "Completed",
             "Location": "GRIMSBY",
-            "Address": " 10 Concord Pl. ",
-            "# of Units": 124,
-            "# of Terminations": null,
+            "Address": "10 Concord Pl.",
+            "#_of_Units": 124,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-12-20"
+            "Last_Status_Update": "2017-12-20 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

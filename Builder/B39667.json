@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B39667",
+            "Account_Number": "B39667",
             "Umbrella": "Lindvest",
-            "Umbrella ID": "12540791",
-            "VB_NAME": "Lindvest Properties (Westshep) Limited",
+            "Umbrella_ID": "12540791",
+            "VB_Name": "Lindvest Properties (Westshep) Limited",
             "OPERATINGNAME": "Westown Condo Townhomes",
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2009-05-06",
+            "HCRA_INITIALLICENSEDATE": "2009-05-06 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2023-07-12 18:16:16.000 +0000",
-            "Expiry Date": "2021-05-15",
+            "HCRA_LICENSERENEWEDON": "2023-07-12T18:16:16.000Z",
+            "Expiry_Date": "2021-05-15 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "3625 Dufferin Street",
             "TELEPHONE": "416-635-7575",
             "FAX": "416/630-3095",
             "WEBSITEURL": "www.lindvest.com",
             "EMAIL": "ltomizza@lindvest.com",
-            "ACCOUNTNUMBER": "B39667",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 244,
-            "SUMM_TOTAL": 244,
+            "SUMM_CONDO": 240,
+            "SUMM_TOTAL": 240,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -425,35 +425,36 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Brownstones at Westown - Phase 2",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Brownstones at Westown - Phase 2",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "2355 Sheppard Ave West, 60 Parrotta Drive",
-            "# of Units": 88,
-            "# of Terminations": null,
+            "#_of_Units": 88,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-12-16"
+            "Last_Status_Update": "2019-12-16 00:00:00"
         },
         {
-            "Condo Project Name": "The Brown Stones At Westown",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Brown Stones At Westown",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 2335 / 100 Sheppard Ave. W. / Parrotta Dr. ",
-            "# of Units": 152,
-            "# of Terminations": null,
+            "Address": "2335 / 100 Sheppard Ave. W. / Parrotta Dr.",
+            "#_of_Units": 152,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-06-29"
+            "Last_Status_Update": "2017-06-29 00:00:00"
         },
         {
-            "Condo Project Name": "Westown Condo Townhomes",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Westown Condo Townhomes",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": " Isaac Devins Blvd.",
-            "# of Units": 110,
-            "# of Terminations": null,
+            "#_of_Units": 110,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2012-01-16"
+            "Last_Status_Update": "2012-01-16 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

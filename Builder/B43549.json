@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B43549",
+            "Account_Number": "B43549",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Terra View Riverside Ltd.",
+            "Umbrella_ID": null,
+            "VB_Name": "Terra View Riverside Ltd.",
             "OPERATINGNAME": null,
             "CITY": "Guelph",
-            "HCRA_INITIALLICENSEDATE": "2014-09-12",
+            "HCRA_INITIALLICENSEDATE": "2014-09-12 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2022-12-14 19:17:38.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2022-12-14T19:17:38.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "45 Speedvale Avenue East",
             "TELEPHONE": "519-841-2979",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.terra-view.com",
             "EMAIL": "lisa@terra-view.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 4,
-            "SUMM_CONDO": 21,
-            "SUMM_TOTAL": 25,
+            "SUMM_CONDO": 18,
+            "SUMM_TOTAL": 22,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -50,25 +50,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Riverside",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Riverside",
+            "Project_Status": "Completed",
             "Location": "GUELPH",
             "Address": "72 York Rd.",
-            "# of Units": 13,
-            "# of Terminations": null,
+            "#_of_Units": 13,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-01-10"
+            "Last_Status_Update": "2017-01-10 00:00:00"
         },
         {
-            "Condo Project Name": "Riverside",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Riverside",
+            "Project_Status": "Completed",
             "Location": "GUELPH",
             "Address": "72 York Rd.",
-            "# of Units": 9,
-            "# of Terminations": null,
+            "#_of_Units": 9,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-02-17"
+            "Last_Status_Update": "2016-02-17 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

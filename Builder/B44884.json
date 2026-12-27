@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44884",
+            "Account_Number": "B44884",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "467 Charlton Avenue Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "467 Charlton Avenue Inc.",
             "OPERATINGNAME": null,
             "CITY": "Hamilton",
-            "HCRA_INITIALLICENSEDATE": "2016-04-26",
+            "HCRA_INITIALLICENSEDATE": "2016-04-26 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2023-06-27 18:40:59.000 +0000",
-            "Expiry Date": "2022-04-27",
+            "HCRA_LICENSERENEWEDON": "2024-03-21T18:20:33.000Z",
+            "Expiry_Date": "2022-04-27 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1051 Main Street East",
             "TELEPHONE": "905-667-8930",
@@ -18,18 +18,18 @@
             "WEBSITEURL": null,
             "EMAIL": "elisha@vankleef.ca",
             "ACCOUNTNUMBER": "B44884",
-            "Total Outstanding Amount": 16893.43,
+            "Total_Outstanding_Amount": 0,
             "TAB": 0,
-            "BREACH": 16893.43,
+            "BREACH": 0,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 162,
             "SUMM_TOTAL": 162,
             "SUMM_CC": 22,
-            "SUMM_MINOR": 16,
-            "SUMM_MINOR_AMT": 94729.3,
+            "SUMM_MINOR": 21,
+            "SUMM_MINOR_AMT": 120414.01,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 94729.3
+            "SUMM_TOTAL_CLAIMS": 120414.01
         }
     ],
     "builderPDOs": [
@@ -72,25 +72,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Vistas on Charlton",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Vistas on Charlton",
+            "Project_Status": "Completed",
             "Location": "HAMILTON",
-            "Address": " 479 Charlton Ave. E. ",
-            "# of Units": 54,
-            "# of Terminations": null,
+            "Address": "479 Charlton Ave. E.",
+            "#_of_Units": 54,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-04-23"
+            "Last_Status_Update": "2021-04-23 00:00:00"
         },
         {
-            "Condo Project Name": "Vistas on Charlton",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Vistas on Charlton",
+            "Project_Status": "Completed",
             "Location": "HAMILTON",
-            "Address": " 467 Charlton Ave. E. ",
-            "# of Units": 108,
-            "# of Terminations": null,
+            "Address": "467 Charlton Ave. E.",
+            "#_of_Units": 108,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-10-08"
+            "Last_Status_Update": "2020-10-08 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

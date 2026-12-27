@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B42049",
+            "Account_Number": "B42049",
             "Umbrella": "Bazis",
-            "Umbrella ID": "12300311",
-            "VB_NAME": "NE Holdings Inc.",
+            "Umbrella_ID": "12300311",
+            "VB_Name": "NE Holdings Inc.",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2012-06-04",
+            "HCRA_INITIALLICENSEDATE": "2012-06-04 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2020-10-27 13:26:41.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2020-10-27T13:26:41.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "2300 Yonge St., Ste. 807",
             "TELEPHONE": "416/486-4242",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.metropia.ca",
             "EMAIL": "ds@metropia.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -165,15 +165,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "E-Condos",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "E-Condos",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 8 Eglinton Ave., E. ",
-            "# of Units": 623,
-            "# of Terminations": null,
+            "Address": "8 Eglinton Ave., E.",
+            "#_of_Units": 623,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-08-08"
+            "Last_Status_Update": "2019-08-08 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

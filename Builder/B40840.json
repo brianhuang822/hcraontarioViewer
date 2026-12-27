@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B40840",
+            "Account_Number": "B40840",
             "Umbrella": "Lanterra Developments",
-            "Umbrella ID": "12380291",
-            "VB_NAME": "Duflaw Realty Ltd.",
+            "Umbrella_ID": "12380291",
+            "VB_Name": "Duflaw Realty Ltd.",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2010-11-03",
+            "HCRA_INITIALLICENSEDATE": "2010-11-03 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2022-12-07 17:40:43.000 +0000",
-            "Expiry Date": "2021-11-04",
+            "HCRA_LICENSERENEWEDON": "2022-12-07T17:40:43.000Z",
+            "Expiry_Date": "2021-11-04 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "2811 Dufferin St.",
             "TELEPHONE": "416/635-7424",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.lanterradevelopments.com",
             "EMAIL": "mmandelbaum@lanterradev.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 1391,
-            "SUMM_TOTAL": 1391,
+            "SUMM_CONDO": 975,
+            "SUMM_TOTAL": 975,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -319,35 +319,36 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Treviso III",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Treviso III",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "3087-3101 Dufferin St & Lawerence Ave. W.",
-            "# of Units": 372,
-            "# of Terminations": null,
+            "#_of_Units": 372,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-03-07"
+            "Last_Status_Update": "2019-03-07 00:00:00"
         },
         {
-            "Condo Project Name": "Treviso II",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Treviso II",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": "830 Lawrence Ave. W.",
-            "# of Units": 586,
-            "# of Terminations": null,
+            "Address": " 830 Lawrence Ave. W. ",
+            "#_of_Units": 586,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-03-23"
+            "Last_Status_Update": "2017-03-23 00:00:00"
         },
         {
-            "Condo Project Name": "Treviso Condominiums",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Treviso Condominiums",
+            "Project_Status": "Completed",
             "Location": "NORTH YORK",
             "Address": "800 Lawrence Ave. W.",
-            "# of Units": 435,
-            "# of Terminations": null,
+            "#_of_Units": 435,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2015-08-27"
+            "Last_Status_Update": "2015-08-27 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

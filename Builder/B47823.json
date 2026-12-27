@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47823",
+            "Account_Number": "B47823",
             "Umbrella": "Stateview Homes",
-            "Umbrella ID": "12545762",
-            "VB_NAME": "STATEVIEW HOMES (S COLLECTION) INC.",
+            "Umbrella_ID": "12545762",
+            "VB_Name": "STATEVIEW HOMES (S COLLECTION) INC.",
             "OPERATINGNAME": null,
             "CITY": "Woodbridge",
-            "HCRA_INITIALLICENSEDATE": "2020-08-05",
+            "HCRA_INITIALLICENSEDATE": "2020-08-05 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2023-08-06 05:00:06.000 +0000",
-            "Expiry Date": "2023-08-06",
+            "HCRA_LICENSERENEWEDON": "2023-08-06T05:00:06.000Z",
+            "Expiry_Date": "2023-08-06 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "410 Chrislea Road",
             "TELEPHONE": "905-851-1849",
@@ -18,7 +18,7 @@
             "WEBSITEURL": " ",
             "EMAIL": "daniel@stateviewhomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 11,
@@ -341,5 +341,33 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": [
+        {
+            "NOP_ID": "95",
+            "LICENCE_NUMBER": "B47823",
+            "VB_IN_COMPLIANCE": "false",
+            "LICENCE_ACTION": "NOP Suspension",
+            "STATUS_REASON": "Expired",
+            "LICENSE_STATUS_DISPLAY_OBD": "Expired",
+            "LICENSE_STATUS_SEQ": "3",
+            "LIC_ACTN_RNK": "1",
+            "DUE_DATE": "2023-06-19T00:00:00.000Z",
+            "COMPLETED_BY": null,
+            "CREATED_ON_DATE": "2024-10-11T00:00:00.000Z",
+            "SHOW_ON_OBD_FLAG": "true",
+            "LIC_JOIN_FLAG": "true",
+            "DATE_ISSUED": "2023-06-19T00:00:00.000Z",
+            "PROFILE_BANNER": "LICENSE EXPIRED DURING SUSPENSION",
+            "CUSTOMER_VALUE": "STATEVIEW HOMES (S COLLECTION) INC.",
+            "OBD_HEADER_VALUE": "SUSPENSION ORDER",
+            "ACTION_VALUE": "NOP Suspension",
+            "DOCUMENT_NAME": "Notice of Proposal to Suspend",
+            "SHAREPOINT_URL": "https://hcraontario.sharepoint.com/:b:/s/CRMProdPublic/IQAvO75ExUM2SonJ2wFTZRfoAXBqbr6Ta4EKCsH90uAJ70U",
+            "SYS_CREATION_USERID": "sqladminuser",
+            "SYS_CREATION_TS": "2026-12-27T04:56:59.643Z",
+            "SYS_LAST_MODIFIED_USERID": "sqladminuser",
+            "SYS_LAST_MODIFIED_TS": "2026-12-27T04:56:59.643Z"
+        }
+    ]
 }

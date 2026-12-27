@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B42425",
+            "Account_Number": "B42425",
             "Umbrella": "Adi Development Group",
-            "Umbrella ID": "12540242",
-            "VB_NAME": "Adi Development (Modern) Inc.",
+            "Umbrella_ID": "12540242",
+            "VB_Name": "Adi Development (Modern) Inc.",
             "OPERATINGNAME": null,
             "CITY": "BURLINGTON",
-            "HCRA_INITIALLICENSEDATE": "2012-11-15",
+            "HCRA_INITIALLICENSEDATE": "2012-11-15 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2017-11-16 13:00:58.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2017-11-16T13:00:58.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1100 Burloak Dr. Suite  700",
             "TELEPHONE": "905/335-2929",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.adidevelopments.com",
             "EMAIL": "tariq@adidevelopments.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 78,
-            "SUMM_TOTAL": 78,
+            "SUMM_CONDO": 4,
+            "SUMM_TOTAL": 4,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -182,15 +182,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Mod'rn Condominium",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Mod'rn Condominium",
+            "Project_Status": "Completed",
             "Location": "BURLINGTON",
             "Address": " 1284 Guelph Line ",
-            "# of Units": 78,
-            "# of Terminations": null,
+            "#_of_Units": 78,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2015-12-01"
+            "Last_Status_Update": "2015-12-01 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

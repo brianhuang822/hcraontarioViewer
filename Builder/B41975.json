@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B41975",
+            "Account_Number": "B41975",
             "Umbrella": "Great Gulf Homes",
-            "Umbrella ID": "1487",
-            "VB_NAME": "Silver Lynx Developments Inc.",
+            "Umbrella_ID": "1487",
+            "VB_Name": "Silver Lynx Developments Inc.",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2012-05-28",
+            "HCRA_INITIALLICENSEDATE": "2012-05-28 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2023-05-26 20:21:43.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2023-05-26T20:21:43.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "3751 Victoria Park Ave.",
             "TELEPHONE": "416/449-1340",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.greatgulf.com",
             "EMAIL": "clientservice@greatgulfhomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -1173,15 +1173,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Brockton Commons",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Brockton Commons",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 51 Florence St. ",
-            "# of Units": 36,
-            "# of Terminations": null,
+            "Address": "51 Florence St.",
+            "#_of_Units": 36,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-08-20"
+            "Last_Status_Update": "2019-08-20 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B42480",
+            "Account_Number": "B42480",
             "Umbrella": "The Kaitlin Group",
-            "Umbrella ID": "12267407",
-            "VB_NAME": "Kaitlin Corporation",
+            "Umbrella_ID": "12267407",
+            "VB_Name": "Kaitlin Corporation",
             "OPERATINGNAME": null,
             "CITY": "BOWMANVILLE",
-            "HCRA_INITIALLICENSEDATE": "2012-12-19",
+            "HCRA_INITIALLICENSEDATE": "2012-12-19 00:00:00",
             "LICENCE_STATUS": "Resigned",
-            "HCRA_LICENSERENEWEDON": "2021-04-22 13:50:53.000 +0000",
-            "Expiry Date": "2021-05-19",
+            "HCRA_LICENSERENEWEDON": "2021-04-22T13:50:53.000Z",
+            "Expiry_Date": "2021-05-19 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "70 Port Darlington Rd.",
             "TELEPHONE": "905/642-7050",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.kaitlincorp.com",
             "EMAIL": "info@kaitlincorp.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 51,
+            "SUMM_FREEHOLD": 12,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 51,
+            "SUMM_TOTAL": 12,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -355,15 +355,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Lakebreeze Towns",
-            "Project Status": null,
+            "Condo_Project_Name": "Lakebreeze Towns",
+            "Project_Status": "Pending",
             "Location": "NEWCASTLE",
             "Address": "300-330 Lakebreeze Dr.",
-            "# of Units": 12,
-            "# of Terminations": null,
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

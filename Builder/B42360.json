@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B42360",
+            "Account_Number": "B42360",
             "Umbrella": "Symmetry Developments",
-            "Umbrella ID": "12465607",
-            "VB_NAME": "202 Bathurst Holdings Inc.",
+            "Umbrella_ID": "12465607",
+            "VB_Name": "202 Bathurst Holdings Inc.",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2012-10-09",
+            "HCRA_INITIALLICENSEDATE": "2012-10-09 00:00:00",
             "LICENCE_STATUS": "Refused",
-            "HCRA_LICENSERENEWEDON": "2017-06-22 02:21:08.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2017-06-22T02:21:08.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "340 Lonsdale Rd., Unit 406",
             "TELEPHONE": "647/388-6992",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.symmetrydevelopments.ca",
             "EMAIL": "sayfhassantoronto@gmail.com",
             "ACCOUNTNUMBER": "B42360",
-            "Total Outstanding Amount": 86281.44,
+            "Total_Outstanding_Amount": 30384.78,
             "TAB": 0,
-            "BREACH": 86281.44,
+            "BREACH": 30384.78,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 23,
-            "SUMM_TOTAL": 23,
+            "SUMM_CONDO": 24,
+            "SUMM_TOTAL": 24,
             "SUMM_CC": 25,
-            "SUMM_MINOR": 21,
-            "SUMM_MINOR_AMT": 870336.32,
+            "SUMM_MINOR": 23,
+            "SUMM_MINOR_AMT": 976547.32,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 870336.32
+            "SUMM_TOTAL_CLAIMS": 976547.32
         }
     ],
     "builderPDOs": [
@@ -141,15 +141,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Origami Lofts",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Origami Lofts",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "109 Wolseley St.",
-            "# of Units": 23,
-            "# of Terminations": null,
+            "#_of_Units": 23,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-09-19"
+            "Last_Status_Update": "2017-09-19 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

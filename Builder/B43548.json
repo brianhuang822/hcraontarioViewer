@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B43548",
+            "Account_Number": "B43548",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "375 Lakeshore Developments Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "375 Lakeshore Developments Inc.",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2014-04-01",
+            "HCRA_INITIALLICENSEDATE": "2014-04-01 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2017-04-02 12:01:29.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2017-04-02T12:01:29.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "77 Bloor Street West",
             "TELEPHONE": "416/923-1714",
@@ -18,18 +18,18 @@
             "WEBSITEURL": " ",
             "EMAIL": "thahn@canahahns.com",
             "ACCOUNTNUMBER": "B43548",
-            "Total Outstanding Amount": 2518914.14,
-            "TAB": 172303,
-            "BREACH": 2346611.14,
+            "Total_Outstanding_Amount": 2573528.01,
+            "TAB": 207186.23,
+            "BREACH": 2366341.78,
             "SUMM_FREEHOLD": 18,
             "SUMM_CONDO": 0,
             "SUMM_TOTAL": 18,
-            "SUMM_CC": 9,
-            "SUMM_MINOR": 16,
-            "SUMM_MINOR_AMT": 1293065.42,
-            "SUMM_MAJOR": 7,
-            "SUMM_MAJOR_AMT": 554141.87,
-            "SUMM_TOTAL_CLAIMS": 1847207.29
+            "SUMM_CC": 11,
+            "SUMM_MINOR": 12,
+            "SUMM_MINOR_AMT": 1454110.75,
+            "SUMM_MAJOR": 5,
+            "SUMM_MAJOR_AMT": 670403.87,
+            "SUMM_TOTAL_CLAIMS": 2124514.62
         }
     ],
     "builderPDOs": [
@@ -65,15 +65,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Parklane",
-            "Project Status": null,
+            "Condo_Project_Name": "Parklane",
+            "Project_Status": "Pending",
             "Location": "MISSISSAUGA",
             "Address": "375 Lakeshore Rd. W.",
-            "# of Units": 18,
-            "# of Terminations": null,
+            "#_of_Units": 18,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,26 +1,26 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B41101",
+            "Account_Number": "B41101",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Epic On Triangle Park Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Epic On Triangle Park Inc.",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2011-03-04",
+            "HCRA_INITIALLICENSEDATE": "2011-03-04 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2018-03-05 13:01:18.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2018-03-05T13:01:18.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "10 Wanless Ave., Ste 201",
             "TELEPHONE": "416/481-2222",
             "FAX": "416/481-8000",
             "WEBSITEURL": " ",
             "EMAIL": "phoebe@plazacorp.com",
-            "ACCOUNTNUMBER": "B41101",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 423,
             "SUMM_TOTAL": 423,
@@ -100,15 +100,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Epic On Triangle Park",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Epic On Triangle Park",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "68 Abell St.",
-            "# of Units": 477,
-            "# of Terminations": null,
+            "#_of_Units": 477,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-04-07"
+            "Last_Status_Update": "2017-04-07 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

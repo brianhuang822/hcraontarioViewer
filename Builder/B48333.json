@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48333",
+            "Account_Number": "B48333",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "B. McGregor Developments Limited",
+            "Umbrella_ID": null,
+            "VB_Name": "B. McGregor Developments Limited",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2020-07-28",
+            "HCRA_INITIALLICENSEDATE": "2020-07-28 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2022-07-29 04:15:24.000 +0000",
-            "Expiry Date": "2022-07-29",
+            "HCRA_LICENSERENEWEDON": "2022-07-29T04:15:24.000Z",
+            "Expiry_Date": "2022-07-29 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "15 Balsam Road",
             "TELEPHONE": "416-407-6580",
@@ -18,7 +18,7 @@
             "WEBSITEURL": null,
             "EMAIL": "cosburnbrian@gmail.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 7,
@@ -100,15 +100,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Enclave of Stratburn Way",
-            "Project Status": null,
+            "Condo_Project_Name": "The Enclave of Stratburn Way",
+            "Project_Status": "Pending",
             "Location": "MARKHAM",
             "Address": " 57 + 59 Bridlefield Lane ",
-            "# of Units": 7,
-            "# of Terminations": null,
+            "#_of_Units": 7,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

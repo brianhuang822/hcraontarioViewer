@@ -1,26 +1,26 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B45432",
+            "Account_Number": "B45432",
             "Umbrella": "Times Group",
-            "Umbrella ID": "11737292",
-            "VB_NAME": "1857481 Ontario Inc.",
+            "Umbrella_ID": "11737292",
+            "VB_Name": "1857481 Ontario Inc.",
             "OPERATINGNAME": null,
             "CITY": "MARKHAM",
-            "HCRA_INITIALLICENSEDATE": "2016-09-15",
+            "HCRA_INITIALLICENSEDATE": "2016-09-15 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2020-10-27 13:19:55.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2020-10-27T13:19:55.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "3985 Highway 7 East, Suite 202",
             "TELEPHONE": "905/940-6286",
             "FAX": "905/940-1573",
             "WEBSITEURL": "www.timesgroupcorp.com",
             "EMAIL": "saeid@timesgroupcorp.com",
-            "ACCOUNTNUMBER": "B45432",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 355,
             "SUMM_TOTAL": 355,
@@ -405,15 +405,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "TBD",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "TBD",
+            "Project_Status": "Completed",
             "Location": "RICHMOND HILL",
             "Address": " 386 - 400 Highway 7 East - 386, 396, 400 ",
-            "# of Units": 356,
-            "# of Terminations": null,
+            "#_of_Units": 356,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-01-09"
+            "Last_Status_Update": "2020-01-09 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,26 +1,26 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44920",
+            "Account_Number": "B44920",
             "Umbrella": "Branthaven Homes",
-            "Umbrella ID": "11374",
-            "VB_NAME": "Branthaven Dakota Inc.",
+            "Umbrella_ID": "11374",
+            "VB_Name": "Branthaven Dakota Inc.",
             "OPERATINGNAME": null,
             "CITY": "BURLINGTON",
-            "HCRA_INITIALLICENSEDATE": "2015-10-29",
+            "HCRA_INITIALLICENSEDATE": "2015-10-29 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2020-10-30 13:00:01.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2020-10-30T13:00:01.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "720 Oval Crt.",
             "TELEPHONE": "905/333-8364",
             "FAX": "905/333-1720",
             "WEBSITEURL": "www.branthaven.com",
             "EMAIL": "kfunke@branthaven.com",
-            "ACCOUNTNUMBER": "B44920",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 194,
             "SUMM_CONDO": 0,
             "SUMM_TOTAL": 194,
@@ -573,15 +573,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "FREEDOM",
-            "Project Status": null,
+            "Condo_Project_Name": "FREEDOM",
+            "Project_Status": "Pending",
             "Location": "HAMILTON",
             "Address": "1890 Rymal Rd.",
-            "# of Units": 192,
-            "# of Terminations": null,
+            "#_of_Units": 192,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

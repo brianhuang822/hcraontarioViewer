@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46853",
+            "Account_Number": "B46853",
             "Umbrella": "Golden Falcon Homes",
-            "Umbrella ID": "12545088",
-            "VB_NAME": "2500564 Ontario Limited",
+            "Umbrella_ID": "12545088",
+            "VB_Name": "2500564 Ontario Limited",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2018-05-22",
+            "HCRA_INITIALLICENSEDATE": "2018-05-22 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2022-12-02 16:43:26.000 +0000",
-            "Expiry Date": "2021-05-23",
+            "HCRA_LICENSERENEWEDON": "2022-12-02T16:43:26.000Z",
+            "Expiry_Date": "2021-05-23 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1 Valleybrook Drive",
             "TELEPHONE": "647-748-4044",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.goldenfalconhomes.com",
             "EMAIL": "admin@goldenfalconhomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 14,
@@ -144,15 +144,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Taunton Gate",
-            "Project Status": null,
+            "Condo_Project_Name": "Taunton Gate",
+            "Project_Status": "Pending",
             "Location": "WHITBY",
             "Address": "4070 Garrard Road",
-            "# of Units": 14,
-            "# of Terminations": null,
+            "#_of_Units": 14,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

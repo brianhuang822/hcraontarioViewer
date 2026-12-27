@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44015",
+            "Account_Number": "B44015",
             "Umbrella": "Chestnut Hill Developments",
-            "Umbrella ID": "9627",
-            "VB_NAME": "Pine Ridge Building Corp.",
+            "Umbrella_ID": "9627",
+            "VB_Name": "Pine Ridge Building Corp.",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2014-11-18",
+            "HCRA_INITIALLICENSEDATE": "2014-11-18 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2019-11-19 14:00:15.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2019-11-19T14:00:15.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "150 Ferrand Drive, Ste. 801",
             "TELEPHONE": "416/499-9995",
@@ -18,7 +18,7 @@
             "WEBSITEURL": " ",
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -482,15 +482,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Lotus Condominiums",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Lotus Condominiums",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "7 Kenaston Gardens",
-            "# of Units": 234,
-            "# of Terminations": null,
+            "#_of_Units": 234,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-10-15"
+            "Last_Status_Update": "2018-10-15 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

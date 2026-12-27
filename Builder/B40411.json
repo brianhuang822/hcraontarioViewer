@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B40411",
+            "Account_Number": "B40411",
             "Umbrella": "Beaverhall Homes",
-            "Umbrella ID": "12326",
-            "VB_NAME": "Ocean Club Residences Inc.",
+            "Umbrella_ID": "12326",
+            "VB_Name": "Ocean Club Residences Inc.",
             "OPERATINGNAME": null,
             "CITY": "RICHMOND HILL",
-            "HCRA_INITIALLICENSEDATE": "2010-05-10",
+            "HCRA_INITIALLICENSEDATE": "2010-05-10 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2018-05-11 12:01:02.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2018-05-11T12:01:02.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "40 Vogell Rd., Unit 17",
             "TELEPHONE": "905-770-9983",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.beaverhall.com",
             "EMAIL": "jrawling@beaverhall.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 514,
-            "SUMM_TOTAL": 514,
+            "SUMM_CONDO": 11,
+            "SUMM_TOTAL": 11,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -355,15 +355,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Ocean Club",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Ocean Club",
+            "Project_Status": "Completed",
             "Location": "ETOBICOKE",
             "Address": "59/60 Annie Craig Dr.",
-            "# of Units": 516,
-            "# of Terminations": null,
+            "#_of_Units": 516,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2015-11-27"
+            "Last_Status_Update": "2015-11-27 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

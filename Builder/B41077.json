@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B41077",
+            "Account_Number": "B41077",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Christopher Heights Development Corporation",
+            "Umbrella_ID": null,
+            "VB_Name": "Christopher Heights Development Corporation",
             "OPERATINGNAME": null,
             "CITY": "Waterloo",
-            "HCRA_INITIALLICENSEDATE": "2011-04-28",
+            "HCRA_INITIALLICENSEDATE": "2011-04-28 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2018-04-29 12:01:02.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2018-04-29T12:01:02.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "180 Frobisher Dr., Unit # 3",
             "TELEPHONE": "519-208 -2215",
             "FAX": "226-820-1708",
             "WEBSITEURL": "www.aberdeenhomes.ca",
             "EMAIL": "sabrina.r@crescenthomes.ca",
-            "ACCOUNTNUMBER": "B41077",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 27,
-            "SUMM_TOTAL": 27,
+            "SUMM_CONDO": 11,
+            "SUMM_TOTAL": 11,
             "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -50,35 +50,36 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Strathaven Court",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Strathaven Court",
+            "Project_Status": "Completed",
             "Location": "CAMBRIDGE",
             "Address": "40 Cheese Factory Rd",
-            "# of Units": 16,
-            "# of Terminations": null,
+            "#_of_Units": 16,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-03-18"
+            "Last_Status_Update": "2016-03-18 00:00:00"
         },
         {
-            "Condo Project Name": "Strathaven Court",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Strathaven Court",
+            "Project_Status": "Completed",
             "Location": "CAMBRIDGE",
             "Address": "20 Cheese Factory Rd.",
-            "# of Units": 8,
-            "# of Terminations": null,
+            "#_of_Units": 8,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2014-11-12"
+            "Last_Status_Update": "2014-11-12 00:00:00"
         },
         {
-            "Condo Project Name": "Strathaven Court",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Strathaven Court",
+            "Project_Status": "Completed",
             "Location": "CAMBRIDGE",
             "Address": "10 Cheese Factory Rd.",
-            "# of Units": 8,
-            "# of Terminations": null,
+            "#_of_Units": 8,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2013-11-29"
+            "Last_Status_Update": "2013-11-29 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

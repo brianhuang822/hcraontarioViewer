@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B42572",
+            "Account_Number": "B42572",
             "Umbrella": "Menkes Developments",
-            "Umbrella ID": "3322",
-            "VB_NAME": "365 Residences Inc.",
+            "Umbrella_ID": "3322",
+            "VB_Name": "365 Residences Inc.",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2013-02-13",
+            "HCRA_INITIALLICENSEDATE": "2013-02-13 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2020-02-14 14:00:56.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2020-02-14T14:00:56.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "4711 Yonge St., Ste. 1400",
             "TELEPHONE": "416/491-2222",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.menkes.com",
             "EMAIL": "mark.karam@menkes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -974,15 +974,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "365 Church",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "365 Church",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "365-375 Church St.",
-            "# of Units": 387,
-            "# of Terminations": null,
+            "#_of_Units": 387,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-09-12"
+            "Last_Status_Update": "2017-09-12 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

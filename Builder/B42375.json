@@ -1,26 +1,26 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B42375",
+            "Account_Number": "B42375",
             "Umbrella": "Broccolini Group",
-            "Umbrella ID": "12538610",
-            "VB_NAME": "Slater Street (Ottawa) Inc.",
+            "Umbrella_ID": "12538610",
+            "VB_Name": "Slater Street (Ottawa) Inc.",
             "OPERATINGNAME": null,
             "CITY": "MISSISSAUGA",
-            "HCRA_INITIALLICENSEDATE": "2012-10-03",
+            "HCRA_INITIALLICENSEDATE": "2012-10-03 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2020-10-27 13:25:24.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2020-10-27T13:25:24.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "2680 Skymark Avenue",
             "TELEPHONE": "514/737-0076",
             "FAX": "514/737-8749",
             "WEBSITEURL": "www.broccolini.com",
             "EMAIL": "julie.smith@broccolini.com",
-            "ACCOUNTNUMBER": "B42375",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 173,
             "SUMM_TOTAL": 173,
@@ -155,15 +155,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Slater",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Slater",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": "199 Slater St.",
-            "# of Units": 178,
-            "# of Terminations": null,
+            "#_of_Units": 178,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-05-12"
+            "Last_Status_Update": "2017-05-12 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

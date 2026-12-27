@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B40201",
+            "Account_Number": "B40201",
             "Umbrella": "The Remington Group",
-            "Umbrella ID": "12538591",
-            "VB_NAME": "Nexus Residences Inc.",
+            "Umbrella_ID": "12538591",
+            "VB_Name": "Nexus Residences Inc.",
             "OPERATINGNAME": "Nexus",
             "CITY": "VAUGHAN",
-            "HCRA_INITIALLICENSEDATE": "2010-03-12",
+            "HCRA_INITIALLICENSEDATE": "2010-03-12 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2022-01-11 14:54:30.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2022-01-11T14:54:30.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "7501 Keele St., Ste. 100",
             "TELEPHONE": "905-761-8200",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "ddranitsaris@remingtongroupinc.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 219,
-            "SUMM_TOTAL": 219,
+            "SUMM_CONDO": 1,
+            "SUMM_TOTAL": 1,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -227,15 +227,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Nexus Residences",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Nexus Residences",
+            "Project_Status": "Completed",
             "Location": "MARKHAM",
             "Address": "8110 &8130 Birchmount Rd.",
-            "# of Units": 378,
-            "# of Terminations": null,
+            "#_of_Units": 378,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2014-02-10"
+            "Last_Status_Update": "2014-02-10 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

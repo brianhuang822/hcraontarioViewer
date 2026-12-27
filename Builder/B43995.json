@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B43995",
+            "Account_Number": "B43995",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Reman Corporation",
+            "Umbrella_ID": null,
+            "VB_Name": "Reman Corporation",
             "OPERATINGNAME": null,
             "CITY": "STRATHROY",
-            "HCRA_INITIALLICENSEDATE": "9999-12-30",
+            "HCRA_INITIALLICENSEDATE": "9999-12-30 00:00:00",
             "LICENCE_STATUS": "Refused",
-            "HCRA_LICENSERENEWEDON": "2016-03-15 18:44:02.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2016-03-15T18:44:02.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "28313 Centre Rd.",
             "TELEPHONE": "519/246-1049",
@@ -18,7 +18,7 @@
             "WEBSITEURL": " ",
             "EMAIL": "rolandkroh@hotmail.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -93,15 +93,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Strathmill",
-            "Project Status": null,
+            "Condo_Project_Name": "Strathmill",
+            "Project_Status": "Pending",
             "Location": "STRATHROY",
             "Address": "369 Metcalfe St.",
-            "# of Units": 24,
-            "# of Terminations": null,
+            "#_of_Units": 24,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

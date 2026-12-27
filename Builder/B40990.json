@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B40990",
+            "Account_Number": "B40990",
             "Umbrella": "Concord CityPlace",
-            "Umbrella ID": "12143241",
-            "VB_NAME": "Concord Adex Properties Limited",
+            "Umbrella_ID": "12143241",
+            "VB_Name": "Concord Adex Properties Limited",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2011-01-05",
+            "HCRA_INITIALLICENSEDATE": "2011-01-05 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2023-01-07 04:15:07.000 +0000",
-            "Expiry Date": "2023-01-06",
+            "HCRA_LICENSERENEWEDON": "2023-01-07T04:15:07.000Z",
+            "Expiry_Date": "2023-01-06 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "82 Queens Wharf Road",
             "TELEPHONE": "416-813-0333",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "therese.tran@concordadex.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 1565,
-            "SUMM_TOTAL": 1565,
+            "SUMM_CONDO": 649,
+            "SUMM_TOTAL": 649,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -180,25 +180,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Block 37-  Building CC (Forward), DD and EE",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Block 37-  Building CC (Forward), DD and EE",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": " 70/80/90 Queens Wharf Road ",
-            "# of Units": 625,
-            "# of Terminations": null,
+            "#_of_Units": 625,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-11-13"
+            "Last_Status_Update": "2018-11-13 00:00:00"
         },
         {
-            "Condo Project Name": "Block 33-  Building AA (Quartz)",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Block 33-  Building AA (Quartz)",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "75 Queens Wharf Rd.",
-            "# of Units": 943,
-            "# of Terminations": null,
+            "#_of_Units": 943,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2015-06-02"
+            "Last_Status_Update": "2015-06-02 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

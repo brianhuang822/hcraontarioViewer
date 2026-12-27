@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B39250",
+            "Account_Number": "B39250",
             "Umbrella": "Matas Homes",
-            "Umbrella ID": "11876587",
-            "VB_NAME": "Rebecca Street Developments Inc.",
+            "Umbrella_ID": "11876587",
+            "VB_Name": "Rebecca Street Developments Inc.",
             "OPERATINGNAME": null,
             "CITY": "OAKVILLE",
-            "HCRA_INITIALLICENSEDATE": "2009-08-31",
+            "HCRA_INITIALLICENSEDATE": "2009-08-31 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2013-10-05 12:00:24.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2013-10-05T12:00:24.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "109 Thomas St., Box 69606",
             "TELEPHONE": "905-465-4442",
             "FAX": "905-465-0851",
             "WEBSITEURL": "www.matashomes.com",
             "EMAIL": null,
-            "ACCOUNTNUMBER": "B39250",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 1,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -261,15 +261,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Villagewest",
-            "Project Status": null,
+            "Condo_Project_Name": "Villagewest",
+            "Project_Status": "Pending",
             "Location": "OAKVILLE",
             "Address": "140 Rebecca St.",
-            "# of Units": 16,
-            "# of Terminations": null,
+            "#_of_Units": 16,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

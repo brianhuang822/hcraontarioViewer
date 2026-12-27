@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B45252",
+            "Account_Number": "B45252",
             "Umbrella": "Lancaster Homes",
-            "Umbrella ID": "12112438",
-            "VB_NAME": "Lindenbrook Properties Inc. and 2380409 Ontario",
+            "Umbrella_ID": "12112438",
+            "VB_Name": "Lindenbrook Properties Inc. and 2380409 Ontario",
             "OPERATINGNAME": null,
             "CITY": "RICHMOND HILL",
-            "HCRA_INITIALLICENSEDATE": "2016-03-31",
+            "HCRA_INITIALLICENSEDATE": "2016-03-31 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2023-07-05 15:14:22.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2023-07-05T15:14:22.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "9251 Yonge St., Ste. 300",
             "TELEPHONE": "905/731-6099",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.lancasterhomes.ca",
             "EMAIL": "natalia.dasilva@lancasterhomes.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 38,
@@ -165,15 +165,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Charing Cross",
-            "Project Status": null,
+            "Condo_Project_Name": "Charing Cross",
+            "Project_Status": "Pending",
             "Location": "OSHAWA",
             "Address": "Simcoe Street N. And Winchester Road E.",
-            "# of Units": 38,
-            "# of Terminations": null,
+            "#_of_Units": 38,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,26 +1,26 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B41544",
+            "Account_Number": "B41544",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Station Development Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Station Development Inc.",
             "OPERATINGNAME": null,
             "CITY": "OTTAWA",
-            "HCRA_INITIALLICENSEDATE": "2011-11-14",
+            "HCRA_INITIALLICENSEDATE": "2011-11-14 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2023-06-14 19:14:16.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2023-06-14T19:14:16.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1187 Bank St., Ste. 200",
             "TELEPHONE": "613/730-7000",
             "FAX": "613/730-3030",
             "WEBSITEURL": "www.campanale.com",
             "EMAIL": "tony@campanale.com",
-            "ACCOUNTNUMBER": "B41544",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 33,
             "SUMM_TOTAL": 33,
@@ -50,15 +50,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Longfields Station",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Longfields Station",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": "613 & 615 Longfields Dr.",
-            "# of Units": 36,
-            "# of Terminations": null,
+            "#_of_Units": 36,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-03-31"
+            "Last_Status_Update": "2017-03-31 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

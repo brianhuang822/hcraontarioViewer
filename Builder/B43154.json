@@ -1,26 +1,26 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B43154",
+            "Account_Number": "B43154",
             "Umbrella": "Willowdale Development",
-            "Umbrella ID": "12548159",
-            "VB_NAME": "U.I.D. Development Inc.",
+            "Umbrella_ID": "12548159",
+            "VB_Name": "U.I.D. Development Inc.",
             "OPERATINGNAME": null,
             "CITY": "WATERLOO",
-            "HCRA_INITIALLICENSEDATE": "2014-02-14",
+            "HCRA_INITIALLICENSEDATE": "2014-02-14 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2020-10-27 13:26:33.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2020-10-27T13:26:33.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "18 James St., Ground Floor",
             "TELEPHONE": "519/725-3246",
             "FAX": null,
             "WEBSITEURL": " ",
             "EMAIL": "lingli@uid-development.com",
-            "ACCOUNTNUMBER": "B43154",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 85,
             "SUMM_TOTAL": 85,
@@ -84,15 +84,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "K2 Waterloo",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "K2 Waterloo",
+            "Project_Status": "Completed",
             "Location": "WATERLOO",
-            "Address": " 158 King St. N. ",
-            "# of Units": 169,
-            "# of Terminations": null,
+            "Address": "158 King St. N.",
+            "#_of_Units": 169,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-08-08"
+            "Last_Status_Update": "2018-08-08 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

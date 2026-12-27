@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B40170",
+            "Account_Number": "B40170",
             "Umbrella": "Richmond Homes",
-            "Umbrella ID": "12540325",
-            "VB_NAME": "Crown Developments Ltd.",
+            "Umbrella_ID": "12540325",
+            "VB_Name": "Crown Developments Ltd.",
             "OPERATINGNAME": null,
             "CITY": "LONDON",
-            "HCRA_INITIALLICENSEDATE": "2010-01-28",
+            "HCRA_INITIALLICENSEDATE": "2010-01-28 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2017-01-29 13:00:43.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2017-01-29T13:00:43.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1777 Highbury Ave. N., Ste. 9",
             "TELEPHONE": "519-679-4101",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "john.tilas@sympatico.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 2,
+            "SUMM_FREEHOLD": 1,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 2,
+            "SUMM_TOTAL": 1,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -84,15 +84,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Stoneridge Estates",
-            "Project Status": null,
+            "Condo_Project_Name": "Stoneridge Estates",
+            "Project_Status": "Pending",
             "Location": "LONDON",
             "Address": "1777 Highbury Ave. N.",
-            "# of Units": 10,
-            "# of Terminations": null,
+            "#_of_Units": 10,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

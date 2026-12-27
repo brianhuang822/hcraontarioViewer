@@ -1,30 +1,30 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B41865",
+            "Account_Number": "B41865",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "2217439 Ontario Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "2217439 Ontario Inc.",
             "OPERATINGNAME": "Grand Palace",
             "CITY": "THORNHILL",
-            "HCRA_INITIALLICENSEDATE": "2012-04-19",
+            "HCRA_INITIALLICENSEDATE": "2012-04-19 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2020-10-27 13:18:16.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2020-10-27T13:18:16.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "50 Minthorn Blvd., Ste. 201",
             "TELEPHONE": "905/597-0200",
             "FAX": "905/597-9362",
             "WEBSITEURL": " ",
             "EMAIL": "corrado@guizzetti.com",
-            "ACCOUNTNUMBER": "B41865",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 517,
             "SUMM_TOTAL": 517,
-            "SUMM_CC": 6,
+            "SUMM_CC": 7,
             "SUMM_MINOR": 2,
             "SUMM_MINOR_AMT": 30400,
             "SUMM_MAJOR": 0,
@@ -79,25 +79,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Grand Palace",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Grand Palace",
+            "Project_Status": "Completed",
             "Location": "RICHMOND HILL",
             "Address": " 9618 Yonge St. ",
-            "# of Units": 188,
-            "# of Terminations": null,
+            "#_of_Units": 188,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-08-02"
+            "Last_Status_Update": "2019-08-02 00:00:00"
         },
         {
-            "Condo Project Name": "Grand Palace",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Grand Palace",
+            "Project_Status": "Completed",
             "Location": "RICHMOND HILL",
             "Address": "9612 Yonge St.",
-            "# of Units": 331,
-            "# of Terminations": null,
+            "#_of_Units": 331,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-10-28"
+            "Last_Status_Update": "2016-10-28 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

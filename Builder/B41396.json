@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B41396",
+            "Account_Number": "B41396",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Allegra On Woodstream Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Allegra On Woodstream Inc.",
             "OPERATINGNAME": null,
             "CITY": "BRAMPTON",
-            "HCRA_INITIALLICENSEDATE": "2011-08-25",
+            "HCRA_INITIALLICENSEDATE": "2011-08-25 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2018-08-26 12:01:27.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2018-08-26T12:01:27.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "323 Deerhurst Dr.",
             "TELEPHONE": "905/799-9000",
             "FAX": "905/799-2358",
             "WEBSITEURL": " ",
             "EMAIL": "info@allegracondos.com",
-            "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
-            "TAB": null,
-            "BREACH": null,
+            "ACCOUNTNUMBER": "B41396",
+            "Total_Outstanding_Amount": 2030569.21,
+            "TAB": 2030569.21,
+            "BREACH": 0,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 384,
-            "SUMM_TOTAL": 384,
+            "SUMM_CONDO": 45,
+            "SUMM_TOTAL": 45,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -79,25 +79,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Allegra Condominiums",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Allegra Condominiums",
+            "Project_Status": "Completed",
             "Location": "WOODBRIDGE",
             "Address": "12 Woodstream Blvd.",
-            "# of Units": 213,
-            "# of Terminations": null,
+            "#_of_Units": 213,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-02-16"
+            "Last_Status_Update": "2016-02-16 00:00:00"
         },
         {
-            "Condo Project Name": "Allegra Condominiums",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Allegra Condominiums",
+            "Project_Status": "Completed",
             "Location": "WOODBRIDGE",
             "Address": " 24 Woodstream Blvd. ",
-            "# of Units": 172,
-            "# of Terminations": null,
+            "#_of_Units": 172,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2015-04-20"
+            "Last_Status_Update": "2015-04-20 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

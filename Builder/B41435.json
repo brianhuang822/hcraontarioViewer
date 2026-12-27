@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B41435",
+            "Account_Number": "B41435",
             "Umbrella": "Emery Homes",
-            "Umbrella ID": "11760265",
-            "VB_NAME": "Emery The Essential Limited",
+            "Umbrella_ID": "11760265",
+            "VB_Name": "Emery The Essential Limited",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2011-08-30",
+            "HCRA_INITIALLICENSEDATE": "2011-08-30 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2020-10-27 13:30:14.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2020-10-27T13:30:14.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "620 Wilson Ave., Ste. 350",
             "TELEPHONE": "416/630-6927",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.emeryhomes.net",
             "EMAIL": "kkubicki@emeryinvestments.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 186,
-            "SUMM_TOTAL": 186,
+            "SUMM_CONDO": 185,
+            "SUMM_TOTAL": 185,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -278,15 +278,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Essential",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Essential",
+            "Project_Status": "Completed",
             "Location": "MARKHAM",
             "Address": "540 Bur Oak Avenue",
-            "# of Units": 186,
-            "# of Terminations": null,
+            "#_of_Units": 186,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-10-05"
+            "Last_Status_Update": "2016-10-05 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

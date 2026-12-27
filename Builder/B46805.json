@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46805",
+            "Account_Number": "B46805",
             "Umbrella": "DQI",
-            "Umbrella ID": "12547706",
-            "VB_NAME": "1475649 Ontario Limited",
+            "Umbrella_ID": "12547706",
+            "VB_Name": "1475649 Ontario Limited",
             "OPERATINGNAME": null,
             "CITY": "OAKVILLE",
-            "HCRA_INITIALLICENSEDATE": "2018-02-21",
+            "HCRA_INITIALLICENSEDATE": "2018-02-21 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2020-02-22 14:00:41.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2020-02-22T14:00:41.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "447 Kerr St.",
             "TELEPHONE": "905/339-0223",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "dqi.ca",
             "EMAIL": "scott@dqi.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 7,
-            "SUMM_TOTAL": 7,
+            "SUMM_CONDO": 4,
+            "SUMM_TOTAL": 4,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -108,45 +108,46 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Millpond Homes",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Millpond Homes",
+            "Project_Status": "Completed",
             "Location": "THORNBURY",
             "Address": "59 King St. E.",
-            "# of Units": 3,
-            "# of Terminations": null,
+            "#_of_Units": 3,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-12-04"
+            "Last_Status_Update": "2017-12-04 00:00:00"
         },
         {
-            "Condo Project Name": "Millpond Homes",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Millpond Homes",
+            "Project_Status": "Completed",
             "Location": "THORNBURY",
             "Address": "59 King St. E.",
-            "# of Units": 3,
-            "# of Terminations": null,
+            "#_of_Units": 3,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-05-27"
+            "Last_Status_Update": "2016-05-27 00:00:00"
         },
         {
-            "Condo Project Name": "Millpond Homes",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Millpond Homes",
+            "Project_Status": "Completed",
             "Location": "THORNBURY",
             "Address": "59 King St. E.",
-            "# of Units": 3,
-            "# of Terminations": null,
+            "#_of_Units": 3,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2015-12-04"
+            "Last_Status_Update": "2015-12-04 00:00:00"
         },
         {
-            "Condo Project Name": "Millpond Homes",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Millpond Homes",
+            "Project_Status": "Completed",
             "Location": "THORNBURY",
             "Address": "63 King St., E.",
-            "# of Units": 3,
-            "# of Terminations": null,
+            "#_of_Units": 3,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2014-01-31"
+            "Last_Status_Update": "2014-01-31 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

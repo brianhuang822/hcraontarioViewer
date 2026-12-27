@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B41301",
+            "Account_Number": "B41301",
             "Umbrella": "Urbancorp",
-            "Umbrella ID": "2402",
-            "VB_NAME": "Urbancorp (The Beach) Developments Inc.",
+            "Umbrella_ID": "2402",
+            "VB_Name": "Urbancorp (The Beach) Developments Inc.",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2011-06-07",
+            "HCRA_INITIALLICENSEDATE": "2011-06-07 00:00:00",
             "LICENCE_STATUS": "Refused",
-            "HCRA_LICENSERENEWEDON": "2016-10-15 03:16:21.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2016-10-15T03:16:21.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "201A - 32 Lisgar Street",
             "TELEPHONE": "416-928-5001",
@@ -18,18 +18,18 @@
             "WEBSITEURL": " ",
             "EMAIL": null,
             "ACCOUNTNUMBER": "B41301",
-            "Total Outstanding Amount": 1809505.96,
-            "TAB": 106816.42,
-            "BREACH": 1702689.54,
-            "SUMM_FREEHOLD": 25,
+            "Total_Outstanding_Amount": 1809505.96,
+            "TAB": 106396.42,
+            "BREACH": 1703109.54,
+            "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 25,
-            "SUMM_CC": 54,
-            "SUMM_MINOR": 28,
-            "SUMM_MINOR_AMT": 1433714.8,
-            "SUMM_MAJOR": 1,
-            "SUMM_MAJOR_AMT": 55210.32,
-            "SUMM_TOTAL_CLAIMS": 1488925.12
+            "SUMM_TOTAL": 0,
+            "SUMM_CC": 47,
+            "SUMM_MINOR": 37,
+            "SUMM_MINOR_AMT": 1286154.6,
+            "SUMM_MAJOR": 0,
+            "SUMM_MAJOR_AMT": 0,
+            "SUMM_TOTAL_CLAIMS": 1286154.6
         }
     ],
     "builderPDOs": [
@@ -539,5 +539,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B40210",
-            "Umbrella": "OHM Groups",
-            "Umbrella ID": "12541784",
-            "VB_NAME": "OHM Developments Inc.",
+            "Account_Number": "B40210",
+            "Umbrella": null,
+            "Umbrella_ID": null,
+            "VB_Name": "OHM Developments Inc.",
             "OPERATINGNAME": null,
             "CITY": "GUELPH",
-            "HCRA_INITIALLICENSEDATE": "2010-02-12",
+            "HCRA_INITIALLICENSEDATE": "2010-02-12 00:00:00",
             "LICENCE_STATUS": "Refused",
-            "HCRA_LICENSERENEWEDON": "2020-10-10 02:39:21.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2020-10-10T02:39:21.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "151 Farley Dr.",
             "TELEPHONE": "519/212-7302",
@@ -18,13 +18,13 @@
             "WEBSITEURL": " ",
             "EMAIL": "puni@ohmdevelopment.ca",
             "ACCOUNTNUMBER": "B40210",
-            "Total Outstanding Amount": 647320.63,
+            "Total_Outstanding_Amount": 647320.63,
             "TAB": 0,
             "BREACH": 647320.63,
             "SUMM_FREEHOLD": 2,
             "SUMM_CONDO": 0,
             "SUMM_TOTAL": 2,
-            "SUMM_CC": 3,
+            "SUMM_CC": 20,
             "SUMM_MINOR": 14,
             "SUMM_MINOR_AMT": 581014.31,
             "SUMM_MAJOR": 0,
@@ -125,5 +125,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

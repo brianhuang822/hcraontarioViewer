@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B39516",
+            "Account_Number": "B39516",
             "Umbrella": "Namara & Garden Park Homes",
-            "Umbrella ID": "11882379",
-            "VB_NAME": "2109655 Ontario Limited",
+            "Umbrella_ID": "11882379",
+            "VB_Name": "2109655 Ontario Limited",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2009-05-26",
+            "HCRA_INITIALLICENSEDATE": "2009-05-26 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2012-05-27 15:02:38.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2012-05-27T15:02:38.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "484 King St. E.",
             "TELEPHONE": "416-362-2922",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.tidesonkingston.com",
             "EMAIL": "garyo@namara.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -177,15 +177,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Tides on Kingston",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Tides on Kingston",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "1725 to 1737 Kingston Road",
-            "# of Units": 7,
-            "# of Terminations": null,
+            "#_of_Units": 7,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2010-05-31"
+            "Last_Status_Update": "2010-05-31 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

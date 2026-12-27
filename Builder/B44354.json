@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44354",
+            "Account_Number": "B44354",
             "Umbrella": "Wyview Group",
-            "Umbrella ID": "500000627",
-            "VB_NAME": "2426483 Ontario Limited",
+            "Umbrella_ID": "500000627",
+            "VB_Name": "2426483 Ontario Limited",
             "OPERATINGNAME": null,
             "CITY": "MARKHAM",
-            "HCRA_INITIALLICENSEDATE": "2015-06-26",
+            "HCRA_INITIALLICENSEDATE": "2015-06-26 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2022-06-27 04:15:06.000 +0000",
-            "Expiry Date": "2022-06-27",
+            "HCRA_LICENSERENEWEDON": "2022-06-27T04:15:06.000Z",
+            "Expiry_Date": "2022-06-27 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "4151 Highway 7 East",
             "TELEPHONE": "905-604-8077",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.wyviewgroup.com",
             "EMAIL": "info@wyviewgroup.com",
             "ACCOUNTNUMBER": "B44354",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
+            "Total_Outstanding_Amount": 1461.88,
+            "TAB": 1461.88,
             "BREACH": 0,
             "SUMM_FREEHOLD": 72,
             "SUMM_CONDO": 379,
             "SUMM_TOTAL": 451,
             "SUMM_CC": 3,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 2450,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 2450
         }
     ],
     "builderPDOs": [
@@ -131,25 +131,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Unionville Gardens",
-            "Project Status": null,
-            "Location": "MARKHAM",
-            "Address": "3972 Hwy. 7 E.",
-            "# of Units": 72,
-            "# of Terminations": null,
-            "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
-        },
-        {
-            "Condo Project Name": "Unionville Gardens",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Unionville Gardens",
+            "Project_Status": "Completed",
             "Location": "MARKHAM",
             "Address": " 268 & 278 Buchanan Dr. ",
-            "# of Units": 379,
-            "# of Terminations": null,
+            "#_of_Units": 379,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-09-24"
+            "Last_Status_Update": "2020-09-24 00:00:00"
+        },
+        {
+            "Condo_Project_Name": "Unionville Gardens",
+            "Project_Status": "Pending",
+            "Location": "MARKHAM",
+            "Address": "3972 Hwy. 7 E.",
+            "#_of_Units": 72,
+            "#_of_Terminations": null,
+            "HCRA_CANCELLATIONREASON": null,
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B42562",
+            "Account_Number": "B42562",
             "Umbrella": "Townwood Homes",
-            "Umbrella ID": "11624882",
-            "VB_NAME": "Skiatook Investments Inc.",
+            "Umbrella_ID": "11624882",
+            "VB_Name": "Skiatook Investments Inc.",
             "OPERATINGNAME": null,
             "CITY": "CONCORD",
-            "HCRA_INITIALLICENSEDATE": "2013-05-13",
+            "HCRA_INITIALLICENSEDATE": "2013-05-13 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2017-05-14 12:01:07.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2017-05-14T12:01:07.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1 Bradwick Dr., Unit 1",
             "TELEPHONE": "905/669-1615",
             "FAX": "905/669-1646",
             "WEBSITEURL": "www.townwoodhomes.com",
             "EMAIL": "mail@townwoodhomes.com",
-            "ACCOUNTNUMBER": "B42562",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 133,
-            "SUMM_TOTAL": 133,
+            "SUMM_CONDO": 65,
+            "SUMM_TOTAL": 65,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -182,15 +182,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "MACKENZIE RIDGE TERRACES",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "MACKENZIE RIDGE TERRACES",
+            "Project_Status": "Completed",
             "Location": "MAPLE",
             "Address": "1331 Major Mackenzie Dr.",
-            "# of Units": 142,
-            "# of Terminations": null,
+            "#_of_Units": 142,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-02-09"
+            "Last_Status_Update": "2016-02-09 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

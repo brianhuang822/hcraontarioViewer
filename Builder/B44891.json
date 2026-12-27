@@ -1,26 +1,26 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44891",
+            "Account_Number": "B44891",
             "Umbrella": "Roca Homes",
-            "Umbrella ID": "12543811",
-            "VB_NAME": "Queen Elizabeth Custom Residences Inc.",
+            "Umbrella_ID": "12543811",
+            "VB_Name": "Queen Elizabeth Custom Residences Inc.",
             "OPERATINGNAME": null,
             "CITY": "Ottawa",
-            "HCRA_INITIALLICENSEDATE": "2015-12-17",
+            "HCRA_INITIALLICENSEDATE": "2015-12-17 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2022-05-17 04:15:04.000 +0000",
-            "Expiry Date": "2022-05-17",
+            "HCRA_LICENSERENEWEDON": "2022-05-17T04:15:04.000Z",
+            "Expiry_Date": "2022-05-17 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "24 George St West",
             "TELEPHONE": "613-422-3737",
             "FAX": "613-422-6837",
             "WEBSITEURL": "http://www.rocahomes.ca",
             "EMAIL": "roberto@rocahomes.ca",
-            "ACCOUNTNUMBER": "B44891",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 18,
             "SUMM_TOTAL": 18,
@@ -84,15 +84,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Queen Elizabeth Custom Residences",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Queen Elizabeth Custom Residences",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": "364, 372 Queen Elizabeth Dr. And 1 Fifth Ave.",
-            "# of Units": 18,
-            "# of Terminations": null,
+            "#_of_Units": 18,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-04-30"
+            "Last_Status_Update": "2019-04-30 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

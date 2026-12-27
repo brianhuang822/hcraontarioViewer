@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B42302",
+            "Account_Number": "B42302",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "2084935 Ontario Limited",
+            "Umbrella_ID": null,
+            "VB_Name": "2084935 Ontario Limited",
             "OPERATINGNAME": null,
             "CITY": "OAKVILLE",
-            "HCRA_INITIALLICENSEDATE": "2013-01-02",
+            "HCRA_INITIALLICENSEDATE": "2013-01-02 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2021-06-02 04:15:19.000 +0000",
-            "Expiry Date": "2021-06-02",
+            "HCRA_LICENSERENEWEDON": "2021-06-02T04:15:19.000Z",
+            "Expiry_Date": "2021-06-02 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "288 Balsam Dr.",
             "TELEPHONE": "416/400-2152",
             "FAX": null,
             "WEBSITEURL": " www.Jacobslanding.ca",
             "EMAIL": "alan_mclean2@yahoo.ca",
-            "ACCOUNTNUMBER": "B42302",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 11,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": 8,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 11,
+            "SUMM_TOTAL": 8,
             "SUMM_CC": 1,
             "SUMM_MINOR": 1,
             "SUMM_MINOR_AMT": 7500,
@@ -93,15 +93,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Jacob's Landing",
-            "Project Status": null,
+            "Condo_Project_Name": "Jacob's Landing",
+            "Project_Status": "Pending",
             "Location": "ST. CATHARINES",
             "Address": "58 - 62 Simpson Rd.",
-            "# of Units": 12,
-            "# of Terminations": null,
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

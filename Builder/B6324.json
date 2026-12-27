@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B6324",
+            "Account_Number": "B6324",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Bank Of Montreal",
+            "Umbrella_ID": null,
+            "VB_Name": "Bank Of Montreal",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "1978-08-02",
+            "HCRA_INITIALLICENSEDATE": "1978-08-02 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2002-05-18 12:32:50.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2002-05-18T12:32:50.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "Special Accounts Management Unit",
             "TELEPHONE": "(416)643-1623",
@@ -18,18 +18,18 @@
             "WEBSITEURL": null,
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [],
@@ -50,45 +50,46 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "SCARBOROUGH FAIR BLDG. L",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "SCARBOROUGH FAIR BLDG. L",
+            "Project_Status": "Completed",
             "Location": "SCARBOROUGH",
             "Address": "2550 Lawrence Avenue East",
-            "# of Units": 277,
-            "# of Terminations": null,
+            "#_of_Units": 277,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1992-11-02"
+            "Last_Status_Update": "1992-11-02 00:00:00"
         },
         {
-            "Condo Project Name": "SCARBOROUGH FAIR BLDG M",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "SCARBOROUGH FAIR BLDG M",
+            "Project_Status": "Completed",
             "Location": "SCARBOROUGH",
             "Address": "1470 Midland Avenue",
-            "# of Units": 273,
-            "# of Terminations": null,
+            "#_of_Units": 273,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1992-10-20"
+            "Last_Status_Update": "1992-10-20 00:00:00"
         },
         {
-            "Condo Project Name": "KRESSVIEW SPRINGS CONDOMINIUMS",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "KRESSVIEW SPRINGS CONDOMINIUMS",
+            "Project_Status": "Completed",
             "Location": "CAMBRIDGE",
             "Address": "237 King St. W.",
-            "# of Units": 24,
-            "# of Terminations": null,
+            "#_of_Units": 24,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1990-07-01"
+            "Last_Status_Update": "1990-07-01 00:00:00"
         },
         {
-            "Condo Project Name": null,
-            "Project Status": "Completed",
+            "Condo_Project_Name": null,
+            "Project_Status": "Completed",
             "Location": "KITCHENER",
             "Address": "230 Clarke Rd.",
-            "# of Units": 4,
-            "# of Terminations": null,
+            "#_of_Units": 4,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1978-06-01"
+            "Last_Status_Update": "1978-06-01 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

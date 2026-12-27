@@ -1,26 +1,26 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B41571",
+            "Account_Number": "B41571",
             "Umbrella": "Zen Homes",
-            "Umbrella ID": "12508691",
-            "VB_NAME": "303 Kingston Ltd.",
+            "Umbrella_ID": "12508691",
+            "VB_Name": "303 Kingston Ltd.",
             "OPERATINGNAME": "Zen Homes",
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2011-10-27",
+            "HCRA_INITIALLICENSEDATE": "2011-10-27 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2016-10-28 12:01:22.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2016-10-28T12:01:22.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "60 Haslett Ave., Unit C101",
             "TELEPHONE": "905/604-8700",
             "FAX": "905/604-8701",
             "WEBSITEURL": "www.zenhomesinc.com",
             "EMAIL": "kktang@zenhomesinc.com",
-            "ACCOUNTNUMBER": "B41571",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 50,
             "SUMM_TOTAL": 50,
@@ -112,15 +112,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Beach Club Lofts",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Beach Club Lofts",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "60 Haslett Ave.",
-            "# of Units": 50,
-            "# of Terminations": null,
+            "#_of_Units": 50,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-05-19"
+            "Last_Status_Update": "2016-05-19 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

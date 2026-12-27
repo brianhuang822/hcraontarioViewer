@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B41781",
+            "Account_Number": "B41781",
             "Umbrella": "Vandyk Properties",
-            "Umbrella ID": "3326",
-            "VB_NAME": "Vandyk-Windows On The Green Limited",
+            "Umbrella_ID": "3326",
+            "VB_Name": "Vandyk-Windows On The Green Limited",
             "OPERATINGNAME": null,
             "CITY": "MISSISSAUGA",
-            "HCRA_INITIALLICENSEDATE": "2012-06-07",
+            "HCRA_INITIALLICENSEDATE": "2012-06-07 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2017-06-08 12:01:26.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2017-06-08T12:01:26.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1944 Fowler Dr.",
             "TELEPHONE": "905/823-4606",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.vandyk.com",
             "EMAIL": "rma@vandyk.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 150,
-            "SUMM_TOTAL": 150,
+            "SUMM_CONDO": 10,
+            "SUMM_TOTAL": 10,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -468,15 +468,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Windows On The Green",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Windows On The Green",
+            "Project_Status": "Completed",
             "Location": "MISSISSAUGA",
-            "Address": "3170 Erin Mills Parkway",
-            "# of Units": 150,
-            "# of Terminations": null,
+            "Address": " 3170 Erin Mills Parkway ",
+            "#_of_Units": 150,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2015-11-05"
+            "Last_Status_Update": "2015-11-05 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

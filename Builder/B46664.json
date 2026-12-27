@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46664",
+            "Account_Number": "B46664",
             "Umbrella": "Grid Developments",
-            "Umbrella ID": "12538378",
-            "VB_NAME": "Grid (Dupont) Inc.",
+            "Umbrella_ID": "12538378",
+            "VB_Name": "Grid (Dupont) Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2017-12-01",
+            "HCRA_INITIALLICENSEDATE": "2017-12-01 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2022-12-03 04:15:40.000 +0000",
-            "Expiry Date": "2022-12-02",
+            "HCRA_LICENSERENEWEDON": "2022-12-03T04:15:40.000Z",
+            "Expiry_Date": "2022-12-02 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "80 Carlton Street",
             "TELEPHONE": "416-413-1300",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "griddevelopments.com",
             "EMAIL": "brooke@aykler.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 7,
@@ -141,15 +141,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Piano",
-            "Project Status": null,
+            "Condo_Project_Name": "Piano",
+            "Project_Status": "Pending",
             "Location": "TORONTO",
             "Address": "1025 Dupont St.",
-            "# of Units": 7,
-            "# of Terminations": null,
+            "#_of_Units": 7,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

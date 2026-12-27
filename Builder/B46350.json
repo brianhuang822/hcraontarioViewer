@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46350",
+            "Account_Number": "B46350",
             "Umbrella": "The Wright Group",
-            "Umbrella ID": "12547916",
-            "VB_NAME": "Wright General Contractors Ltd",
+            "Umbrella_ID": "12547916",
+            "VB_Name": "Wright General Contractors Ltd",
             "OPERATINGNAME": null,
             "CITY": "Brights Grove",
-            "HCRA_INITIALLICENSEDATE": "2017-07-31",
+            "HCRA_INITIALLICENSEDATE": "2017-07-31 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2022-08-01 04:15:24.000 +0000",
-            "Expiry Date": "2022-08-01",
+            "HCRA_LICENSERENEWEDON": "2022-08-01T04:15:24.000Z",
+            "Expiry_Date": "2022-08-01 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "P.O. Box 124",
             "TELEPHONE": "519-331-1121",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.twgc.ca",
             "EMAIL": "amanda@twgc.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 3,
+            "SUMM_FREEHOLD": 6,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 3,
+            "SUMM_TOTAL": 6,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -104,5 +104,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

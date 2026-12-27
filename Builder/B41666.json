@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B41666",
+            "Account_Number": "B41666",
             "Umbrella": "Gardener Homes",
-            "Umbrella ID": "12540190",
-            "VB_NAME": "Gardener Homes Inc.",
+            "Umbrella_ID": "12540190",
+            "VB_Name": "Gardener Homes Inc.",
             "OPERATINGNAME": "Gardener Homes Inc.",
             "CITY": "Pars",
-            "HCRA_INITIALLICENSEDATE": "2011-10-31",
+            "HCRA_INITIALLICENSEDATE": "2011-10-31 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2023-11-01 05:00:04.000 +0000",
-            "Expiry Date": "2023-11-01",
+            "HCRA_LICENSERENEWEDON": "2023-11-01T05:00:04.000Z",
+            "Expiry_Date": "2023-11-01 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "18 Cardinal Lane",
             "TELEPHONE": "519-851-9425",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.gardenerhomes.ca",
             "EMAIL": "gardenerhomes@hotmail.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 23,
+            "SUMM_FREEHOLD": 17,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 23,
+            "SUMM_TOTAL": 17,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -83,5 +83,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

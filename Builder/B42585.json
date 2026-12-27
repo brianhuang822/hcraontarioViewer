@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B42585",
+            "Account_Number": "B42585",
             "Umbrella": "Opus Homes",
-            "Umbrella ID": "12492708",
-            "VB_NAME": "Opus Homes (Valley Lands) Inc.",
+            "Umbrella_ID": "12492708",
+            "VB_Name": "Opus Homes (Valley Lands) Inc.",
             "OPERATINGNAME": null,
             "CITY": "VAUGHAN",
-            "HCRA_INITIALLICENSEDATE": "2013-03-06",
+            "HCRA_INITIALLICENSEDATE": "2013-03-06 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2016-03-07 14:01:20.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2016-03-07T14:01:20.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "331 Cityview Blvd., Ste. 201",
             "TELEPHONE": "905/832-2522",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.opushomes.com",
             "EMAIL": "carm@opushomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 52,
+            "SUMM_FREEHOLD": 1,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 52,
+            "SUMM_TOTAL": 1,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -325,5 +325,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

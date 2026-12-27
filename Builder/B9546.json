@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B9546",
+            "Account_Number": "B9546",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "The Carlyle Residences(iii)inc",
+            "Umbrella_ID": null,
+            "VB_Name": "The Carlyle Residences(iii)inc",
             "OPERATINGNAME": null,
             "CITY": "WESTON",
-            "HCRA_INITIALLICENSEDATE": "1988-07-22",
+            "HCRA_INITIALLICENSEDATE": "1988-07-22 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "1991-08-08 09:59:58.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "1991-08-08T09:59:58.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "5109 Steeles Ave. W. Suite 206",
             "TELEPHONE": "(416)746-3752",
@@ -18,18 +18,18 @@
             "WEBSITEURL": null,
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -58,15 +58,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "CARLYLE III",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "CARLYLE III",
+            "Project_Status": "Completed",
             "Location": "MISSISSAUGA",
             "Address": "155 Hilcrest Ave.",
-            "# of Units": 341,
-            "# of Terminations": null,
+            "#_of_Units": 341,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1991-10-23"
+            "Last_Status_Update": "1991-10-23 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B41003",
+            "Account_Number": "B41003",
             "Umbrella": "Di Blasio Homes",
-            "Umbrella ID": "12465212",
-            "VB_NAME": "Artemis Ridge Limited",
+            "Umbrella_ID": "12465212",
+            "VB_Name": "Artemis Ridge Limited",
             "OPERATINGNAME": null,
             "CITY": "Mississauga",
-            "HCRA_INITIALLICENSEDATE": "2011-02-09",
+            "HCRA_INITIALLICENSEDATE": "2011-02-09 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2022-02-11 04:15:08.000 +0000",
-            "Expiry Date": "2022-02-10",
+            "HCRA_LICENSERENEWEDON": "2022-02-11T04:15:08.000Z",
+            "Expiry_Date": "2022-02-10 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "5975 Whittle Road",
             "TELEPHONE": "905-890-2263",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.diblasiohomes.com",
             "EMAIL": "miriam@diblasiocorp.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 36,
-            "SUMM_TOTAL": 36,
+            "SUMM_CONDO": 31,
+            "SUMM_TOTAL": 31,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -89,15 +89,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Artemis Ridge",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Artemis Ridge",
+            "Project_Status": "Completed",
             "Location": "MISSISSAUGA",
             "Address": "6750 McLaughlin Rd.",
-            "# of Units": 36,
-            "# of Terminations": null,
+            "#_of_Units": 36,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-01-24"
+            "Last_Status_Update": "2018-01-24 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

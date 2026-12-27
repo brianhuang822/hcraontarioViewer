@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B42565",
+            "Account_Number": "B42565",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Infinite Homes Limited",
+            "Umbrella_ID": null,
+            "VB_Name": "Infinite Homes Limited",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "9999-12-30",
+            "HCRA_INITIALLICENSEDATE": "9999-12-30 00:00:00",
             "LICENCE_STATUS": "Refused",
-            "HCRA_LICENSERENEWEDON": "2013-06-03 20:07:07.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2013-06-03T20:07:07.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1 Watergarden Way, Unit 6",
             "TELEPHONE": "416/222-7997",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "infinite-homes.com",
             "EMAIL": "info@infinite-homes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -93,15 +93,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Zenith Homes",
-            "Project Status": null,
+            "Condo_Project_Name": "Zenith Homes",
+            "Project_Status": "Pending",
             "Location": "VAUGHAN",
             "Address": "Sicilia St.",
-            "# of Units": 8,
-            "# of Terminations": null,
+            "#_of_Units": 8,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B42486",
+            "Account_Number": "B42486",
             "Umbrella": "The Kaitlin Group",
-            "Umbrella ID": "12267407",
-            "VB_NAME": "Aspen Gardens Ltd.",
+            "Umbrella_ID": "12267407",
+            "VB_Name": "Aspen Gardens Ltd.",
             "OPERATINGNAME": null,
             "CITY": "STOUFFVILLE",
-            "HCRA_INITIALLICENSEDATE": "2013-02-11",
+            "HCRA_INITIALLICENSEDATE": "2013-02-11 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2020-02-12 14:00:07.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2020-02-12T14:00:07.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "28 Sandiford Dr., Ste. 201",
             "TELEPHONE": "905/642-7050",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.kaitlingcorp.com",
             "EMAIL": "info@kaitlincorp.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -355,25 +355,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Modo Building B",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Modo Building B",
+            "Project_Status": "Completed",
             "Location": "BOWMANVILLE",
             "Address": " 80 Aspen Springs Dr. ",
-            "# of Units": 112,
-            "# of Terminations": null,
+            "#_of_Units": 112,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-09-12"
+            "Last_Status_Update": "2018-09-12 00:00:00"
         },
         {
-            "Condo Project Name": "Aspen Gardens",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Aspen Gardens",
+            "Project_Status": "Completed",
             "Location": "BOWMANVILLE",
             "Address": " 84 Aspen Springs Dr. ",
-            "# of Units": 111,
-            "# of Terminations": null,
+            "#_of_Units": 111,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-06-06"
+            "Last_Status_Update": "2018-06-06 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

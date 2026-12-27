@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44443",
+            "Account_Number": "B44443",
             "Umbrella": "Halminen Homes",
-            "Umbrella ID": "3354",
-            "VB_NAME": "Villas of McLaughlin Heights Inc.",
+            "Umbrella_ID": "3354",
+            "VB_Name": "Villas of McLaughlin Heights Inc.",
             "OPERATINGNAME": null,
             "CITY": "BOWMANVILLE",
-            "HCRA_INITIALLICENSEDATE": "2015-06-03",
+            "HCRA_INITIALLICENSEDATE": "2015-06-03 00:00:00",
             "LICENCE_STATUS": "Resigned",
-            "HCRA_LICENSERENEWEDON": "2021-05-21 13:53:39.000 +0000",
-            "Expiry Date": "2021-06-04",
+            "HCRA_LICENSERENEWEDON": "2021-05-21T13:53:39.000Z",
+            "Expiry_Date": "2021-06-04 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "290 Lake Rd.",
             "TELEPHONE": "905/436-2600",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.halminenhomes.com",
             "EMAIL": "hannu@halminenhomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -192,25 +192,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Villas of McLaughlin Heights",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Villas of McLaughlin Heights",
+            "Project_Status": "Completed",
             "Location": "COURTICE",
             "Address": "1430 Gord Vinson Ave.",
-            "# of Units": 40,
-            "# of Terminations": null,
+            "#_of_Units": 40,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-10-31"
+            "Last_Status_Update": "2017-10-31 00:00:00"
         },
         {
-            "Condo Project Name": "Villas of McLaughlin Heights",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Villas of McLaughlin Heights",
+            "Project_Status": "Completed",
             "Location": "COURTICE",
             "Address": "1430 Gord Vinson Ave.",
-            "# of Units": 39,
-            "# of Terminations": null,
+            "#_of_Units": 39,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-03-16"
+            "Last_Status_Update": "2017-03-16 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

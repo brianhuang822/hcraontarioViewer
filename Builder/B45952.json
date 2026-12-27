@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B45952",
+            "Account_Number": "B45952",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Times 4503 Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Times 4503 Inc.",
             "OPERATINGNAME": null,
             "CITY": "Markham",
-            "HCRA_INITIALLICENSEDATE": "2017-04-19",
+            "HCRA_INITIALLICENSEDATE": "2017-04-19 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2023-06-20 19:45:31.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2023-06-20T19:45:31.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "3985 Highway 7 East",
             "TELEPHONE": "905-940-6286",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.timesgroupcorp.com",
             "EMAIL": "emily@timesgroupcorp.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -50,15 +50,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Galleria Towns",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Galleria Towns",
+            "Project_Status": "Completed",
             "Location": "MARKHAM",
             "Address": "  South Park Rd./Saddlecreek Dr. ",
-            "# of Units": 134,
-            "# of Terminations": null,
+            "#_of_Units": 134,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-04-23"
+            "Last_Status_Update": "2020-04-23 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

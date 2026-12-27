@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B40865",
-            "Umbrella": "Tridel",
-            "Umbrella ID": "796",
-            "VB_NAME": "Residences At Old Mill Inc.",
+            "Account_Number": "B40865",
+            "Umbrella": null,
+            "Umbrella_ID": null,
+            "VB_Name": "Residences At Old Mill Inc.",
             "OPERATINGNAME": null,
-            "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2010-10-15",
+            "CITY": "Toronto",
+            "HCRA_INITIALLICENSEDATE": "2010-10-15 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2020-10-27 13:13:07.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2026-10-26T17:02:06.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
-            "ADDRESS": "4800 Dufferin St., Ste. 200",
+            "ADDRESS": "4800 Dufferin Street, Suite 200",
             "TELEPHONE": "416-661-9290",
             "FAX": "416-661-8923",
             "WEBSITEURL": "www.tridel.com",
             "EMAIL": "sshapiro@deltera.com",
-            "ACCOUNTNUMBER": "B40865",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 494,
-            "SUMM_TOTAL": 494,
+            "SUMM_CONDO": 10,
+            "SUMM_TOTAL": 10,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -1229,25 +1229,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Two Old Mill",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Two Old Mill",
+            "Project_Status": "Completed",
             "Location": "YORK",
             "Address": "2 Old Mill Dr.",
-            "# of Units": 215,
-            "# of Terminations": null,
+            "#_of_Units": 215,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2015-07-24"
+            "Last_Status_Update": "2015-07-24 00:00:00"
         },
         {
-            "Condo Project Name": "One Old Mill",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "One Old Mill",
+            "Project_Status": "Completed",
             "Location": "YORK",
             "Address": "1 Old Mill Dr.",
-            "# of Units": 279,
-            "# of Terminations": null,
+            "#_of_Units": 279,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2014-12-19"
+            "Last_Status_Update": "2014-12-19 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

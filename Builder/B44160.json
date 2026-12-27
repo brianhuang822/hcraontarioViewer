@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44160",
+            "Account_Number": "B44160",
             "Umbrella": "Claridge Homes",
-            "Umbrella ID": "9732",
-            "VB_NAME": "Claridge Homes (Tribeca 3) Inc.",
+            "Umbrella_ID": "9732",
+            "VB_Name": "Claridge Homes (Tribeca 3) Inc.",
             "OPERATINGNAME": null,
             "CITY": "OTTAWA",
-            "HCRA_INITIALLICENSEDATE": "2015-05-28",
+            "HCRA_INITIALLICENSEDATE": "2015-05-28 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2020-10-27 13:11:00.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2020-10-27T13:11:00.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "210 Gladstone Ave., Ste. 2001",
             "TELEPHONE": "613/233-6030",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.claridgehomes.com",
             "EMAIL": "josh.frenkel@claridgehomes.com",
             "ACCOUNTNUMBER": "B44160",
-            "Total Outstanding Amount": 0,
+            "Total_Outstanding_Amount": 0,
             "TAB": 0,
             "BREACH": 0,
             "SUMM_FREEHOLD": 0,
@@ -823,15 +823,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Lofts @ Tribeca",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Lofts @ Tribeca",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": "197 Lisgar St.",
-            "# of Units": 20,
-            "# of Terminations": null,
+            "#_of_Units": 20,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-11-14"
+            "Last_Status_Update": "2017-11-14 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

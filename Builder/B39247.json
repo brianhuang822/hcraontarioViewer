@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B39247",
+            "Account_Number": "B39247",
             "Umbrella": "Madison Homes",
-            "Umbrella ID": "11757137",
-            "VB_NAME": "Madison Homes Jefferson Limited",
+            "Umbrella_ID": "11757137",
+            "VB_Name": "Madison Homes Jefferson Limited",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2008-10-15",
+            "HCRA_INITIALLICENSEDATE": "2008-10-15 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2017-10-16 12:01:10.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2017-10-16T12:01:10.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "369 Rimrock Rd.",
             "TELEPHONE": "416-661-4000",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.madisonhomes.ca",
             "EMAIL": "lisa@madisongroup.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 81,
+            "SUMM_FREEHOLD": 32,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 81,
+            "SUMM_TOTAL": 32,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -352,5 +352,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

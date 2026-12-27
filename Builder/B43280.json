@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B43280",
+            "Account_Number": "B43280",
             "Umbrella": "Kingwood Homes",
-            "Umbrella ID": "12541026",
-            "VB_NAME": "Village On The Grand Limited",
+            "Umbrella_ID": "12541026",
+            "VB_Name": "Village On The Grand Limited",
             "OPERATINGNAME": null,
             "CITY": "Burlington",
-            "HCRA_INITIALLICENSEDATE": "2014-01-10",
+            "HCRA_INITIALLICENSEDATE": "2014-01-10 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2019-01-11 14:00:01.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2019-01-11T14:00:01.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "3060 Mainway, Suite 100",
             "TELEPHONE": "416/363-3137",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.kingwoodhomes.ca",
             "EMAIL": "aditommaso@kingwoodhomes.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 95,
+            "SUMM_FREEHOLD": 45,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 95,
+            "SUMM_TOTAL": 45,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -134,15 +134,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Village On The Grand",
-            "Project Status": null,
+            "Condo_Project_Name": "Village On The Grand",
+            "Project_Status": "Pending",
             "Location": "PARIS",
             "Address": "80 Willow St.",
-            "# of Units": 95,
-            "# of Terminations": null,
+            "#_of_Units": 95,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

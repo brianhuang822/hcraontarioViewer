@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B42130",
+            "Account_Number": "B42130",
             "Umbrella": "Mizrahi Design Build",
-            "Umbrella ID": "12487135",
-            "VB_NAME": "One8One Davenport Inc.",
+            "Umbrella_ID": "12487135",
+            "VB_Name": "One8One Davenport Inc.",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2012-07-09",
+            "HCRA_INITIALLICENSEDATE": "2012-07-09 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2021-07-10 04:16:00.000 +0000",
-            "Expiry Date": "2021-07-10",
+            "HCRA_LICENSERENEWEDON": "2021-07-10T04:16:00.000Z",
+            "Expiry_Date": "2021-07-10 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "125 Hazelton Ave.",
             "TELEPHONE": "416/487-9863",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.181davenport.com",
             "EMAIL": "sam@mizrahidevelopments.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -132,15 +132,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "181 Davenport",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "181 Davenport",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "181 Davenport Rd.",
-            "# of Units": 68,
-            "# of Terminations": null,
+            "#_of_Units": 68,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-09-15"
+            "Last_Status_Update": "2017-09-15 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

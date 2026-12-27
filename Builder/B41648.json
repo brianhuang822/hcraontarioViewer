@@ -1,26 +1,26 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B41648",
+            "Account_Number": "B41648",
             "Umbrella": "Chestnut Hill Developments",
-            "Umbrella ID": "9627",
-            "VB_NAME": "Sheridan Mews Limited",
+            "Umbrella_ID": "9627",
+            "VB_Name": "Sheridan Mews Limited",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2011-11-02",
+            "HCRA_INITIALLICENSEDATE": "2011-11-02 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2017-11-03 12:01:00.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2017-11-03T12:01:00.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "150 Ferrand Dr., Ste. 801",
             "TELEPHONE": "416/499-9995",
             "FAX": "416/499-1844",
             "WEBSITEURL": " ",
             "EMAIL": "dfriedman@chestnuthillhomes.ca",
-            "ACCOUNTNUMBER": "B41648",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 156,
             "SUMM_TOTAL": 156,
@@ -524,15 +524,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Life Condos",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Life Condos",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 68 Merton St. ",
-            "# of Units": 157,
-            "# of Terminations": null,
+            "Address": "68 Merton St.",
+            "#_of_Units": 157,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-11-04"
+            "Last_Status_Update": "2016-11-04 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

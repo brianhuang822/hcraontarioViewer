@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B42760",
+            "Account_Number": "B42760",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "1051727 Ontario Ltd.",
+            "Umbrella_ID": null,
+            "VB_Name": "1051727 Ontario Ltd.",
             "OPERATINGNAME": null,
             "CITY": "Woodbridge",
-            "HCRA_INITIALLICENSEDATE": "2015-08-31",
+            "HCRA_INITIALLICENSEDATE": "2015-08-31 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2022-09-01 04:15:27.000 +0000",
-            "Expiry Date": "2022-09-01",
+            "HCRA_LICENSERENEWEDON": "2022-09-01T04:15:27.000Z",
+            "Expiry_Date": "2022-09-01 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "7393 Weston Road",
             "TELEPHONE": "416-519-5562",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.oggitowns.com",
             "EMAIL": "johnd@daytonaauto.ca",
             "ACCOUNTNUMBER": "B42760",
-            "Total Outstanding Amount": 29537.22,
+            "Total_Outstanding_Amount": 0,
             "TAB": 0,
-            "BREACH": 29537.22,
+            "BREACH": 0,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 169,
             "SUMM_TOTAL": 169,
-            "SUMM_CC": 26,
-            "SUMM_MINOR": 10,
-            "SUMM_MINOR_AMT": 52643.89,
+            "SUMM_CC": 28,
+            "SUMM_MINOR": 13,
+            "SUMM_MINOR_AMT": 543110.14,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 52643.89
+            "SUMM_TOTAL_CLAIMS": 543110.14
         }
     ],
     "builderPDOs": [
@@ -79,14 +79,14 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Oggi Urban Towns",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Oggi Urban Towns",
+            "Project_Status": "Completed",
             "Location": "VAUGHAN",
-            "Address": " 5289 &5309 Hwy. 7, W. Of Kipling Ave. ",
-            "# of Units": 169,
-            "# of Terminations": null,
+            "Address": "5289 Hwy. 7",
+            "#_of_Units": 169,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-07-27"
+            "Last_Status_Update": "2021-07-27 00:00:00"
         }
     ],
     "builderConditions": [
@@ -94,5 +94,6 @@
             "HCRA_DESCRIPTION": "You agree to use Oggi Developments as the Project Manager for the aforementioned condominium project. Should circumstances change, you must inform Tarion and a new risk assessment to determine the terms and conditions for the project will be conducted.",
             "HCRA_EFFECTIVEDATE": null
         }
-    ]
+    ],
+    "builderNOPs": []
 }

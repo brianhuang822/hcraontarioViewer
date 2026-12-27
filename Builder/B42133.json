@@ -1,26 +1,26 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B42133",
+            "Account_Number": "B42133",
             "Umbrella": "Brownstones On Wallace",
-            "Umbrella ID": "12226409",
-            "VB_NAME": "Fuse Development Corporation",
+            "Umbrella_ID": "12226409",
+            "VB_Name": "Fuse Development Corporation",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2012-05-29",
+            "HCRA_INITIALLICENSEDATE": "2012-05-29 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2018-05-30 12:00:45.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2018-05-30T12:00:45.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "30 Powerhouse St., Ste. 101",
             "TELEPHONE": "416/483-1066",
             "FAX": "416/483-1068",
             "WEBSITEURL": " ",
             "EMAIL": "customercare@brownstonesservice.com",
-            "ACCOUNTNUMBER": "B42133",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 286,
             "SUMM_TOTAL": 286,
@@ -156,15 +156,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "THE FUSE",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "THE FUSE",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": "1420 Dupont St.",
-            "# of Units": 286,
-            "# of Terminations": null,
+            "Address": " 1420 Dupont St. ",
+            "#_of_Units": 286,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-09-20"
+            "Last_Status_Update": "2017-09-20 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

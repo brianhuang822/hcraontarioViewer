@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B43417",
+            "Account_Number": "B43417",
             "Umbrella": "Canderel",
-            "Umbrella ID": "12380286",
-            "VB_NAME": "454 Yonge GP Inc.",
+            "Umbrella_ID": "12380286",
+            "VB_Name": "454 Yonge GP Inc.",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2014-01-28",
+            "HCRA_INITIALLICENSEDATE": "2014-01-28 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2020-01-29 14:01:01.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2020-01-29T14:01:01.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1075 Bay St., Ste. #400",
             "TELEPHONE": "416/593-6366",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.canderel.com",
             "EMAIL": "cevans@canderel.com",
             "ACCOUNTNUMBER": "B43417",
-            "Total Outstanding Amount": 0,
+            "Total_Outstanding_Amount": 0,
             "TAB": 0,
             "BREACH": 0,
             "SUMM_FREEHOLD": 0,
@@ -259,15 +259,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "YC Condos",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "YC Condos",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "7 Grenville St.",
-            "# of Units": 639,
-            "# of Terminations": null,
+            "#_of_Units": 639,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-09-25"
+            "Last_Status_Update": "2019-09-25 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

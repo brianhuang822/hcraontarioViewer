@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B41392",
+            "Account_Number": "B41392",
             "Umbrella": "Baycliffe Homes",
-            "Umbrella ID": "11663699",
-            "VB_NAME": "1669821 Ontario Limited",
+            "Umbrella_ID": "11663699",
+            "VB_Name": "1669821 Ontario Limited",
             "OPERATINGNAME": null,
             "CITY": "WOODBRIDGE",
-            "HCRA_INITIALLICENSEDATE": "2011-07-22",
+            "HCRA_INITIALLICENSEDATE": "2011-07-22 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2014-07-23 13:00:30.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2014-07-23T13:00:30.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1 Ashbridge Cir., Unit 3C",
             "TELEPHONE": "905-264-2229",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.baycliffehomes.com",
             "EMAIL": "jfalvo@baycliffehomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 2,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 2,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -227,5 +227,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

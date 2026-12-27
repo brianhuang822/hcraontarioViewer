@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B43764",
+            "Account_Number": "B43764",
             "Umbrella": "Plazacorp Investments",
-            "Umbrella ID": "10076",
-            "VB_NAME": "Wellesley Residences Corp.",
+            "Umbrella_ID": "10076",
+            "VB_Name": "Wellesley Residences Corp.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2014-06-16",
+            "HCRA_INITIALLICENSEDATE": "2014-06-16 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2023-06-17 05:00:05.000 +0000",
-            "Expiry Date": "2023-06-17",
+            "HCRA_LICENSERENEWEDON": "2023-06-17T05:00:05.000Z",
+            "Expiry_Date": "2023-06-17 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "10 Wanless Avenue",
             "TELEPHONE": "416-481-2222",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.pureplaza.cam",
             "EMAIL": "aeizenman@plazacorp.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -444,15 +444,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "50 Wellesley",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "50 Wellesley",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": " 50 Wellesley St., E. ",
-            "# of Units": 377,
-            "# of Terminations": null,
+            "#_of_Units": 377,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-06-19"
+            "Last_Status_Update": "2019-06-19 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

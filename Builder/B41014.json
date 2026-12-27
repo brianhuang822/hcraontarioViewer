@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B41014",
+            "Account_Number": "B41014",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "2264052 Ontario Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "2264052 Ontario Inc.",
             "OPERATINGNAME": null,
             "CITY": "BROCKVILLE",
-            "HCRA_INITIALLICENSEDATE": "2011-06-30",
+            "HCRA_INITIALLICENSEDATE": "2011-06-30 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2017-07-01 12:01:26.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2017-07-01T12:01:26.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1443 Maplewood Dr.",
             "TELEPHONE": "613-802-4702",
             "FAX": null,
             "WEBSITEURL": " ",
             "EMAIL": "orrenlouch@gmail.com",
-            "ACCOUNTNUMBER": "B41014",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": 2,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 1,
+            "SUMM_TOTAL": 2,
+            "SUMM_CC": 2,
             "SUMM_MINOR": 1,
-            "SUMM_MINOR_AMT": 1390,
+            "SUMM_MINOR_AMT": 5900,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 1390
+            "SUMM_TOTAL_CLAIMS": 5900
         }
     ],
     "builderPDOs": [
@@ -71,5 +71,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

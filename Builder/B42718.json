@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B42718",
+            "Account_Number": "B42718",
             "Umbrella": "Tower Hill",
-            "Umbrella ID": "12458964",
-            "VB_NAME": "2221 Yonge Holdings Inc.",
+            "Umbrella_ID": "12458964",
+            "VB_Name": "2221 Yonge Holdings Inc.",
             "OPERATINGNAME": null,
             "CITY": "Markham",
-            "HCRA_INITIALLICENSEDATE": "2013-05-02",
+            "HCRA_INITIALLICENSEDATE": "2013-05-02 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2023-05-03 05:00:04.000 +0000",
-            "Expiry Date": "2023-05-03",
+            "HCRA_LICENSERENEWEDON": "2023-05-03T05:00:04.000Z",
+            "Expiry_Date": "2023-05-03 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "8500 Leslie Street",
             "TELEPHONE": "416-361-1399",
@@ -18,7 +18,7 @@
             "WEBSITEURL": null,
             "EMAIL": "alissao@towerhill.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -139,15 +139,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "2221 Yonge Condominiums On Yonge at Eglington",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "2221 Yonge Condominiums On Yonge at Eglington",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 2221 Yonge St. ",
-            "# of Units": 605,
-            "# of Terminations": null,
+            "Address": "2221 Yonge St.",
+            "#_of_Units": 605,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-06-10"
+            "Last_Status_Update": "2021-06-10 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

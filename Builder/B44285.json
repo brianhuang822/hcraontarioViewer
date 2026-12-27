@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44285",
+            "Account_Number": "B44285",
             "Umbrella": "Jain Homes",
-            "Umbrella ID": "12541083",
-            "VB_NAME": "Senlac Holdings Corp.",
+            "Umbrella_ID": "12541083",
+            "VB_Name": "Senlac Holdings Corp.",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2015-07-22",
+            "HCRA_INITIALLICENSEDATE": "2015-07-22 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2020-10-27 13:19:32.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2020-10-27T13:19:32.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "6 Carlaw Ave., Ste. 200",
             "TELEPHONE": "416/466-2144",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.atria.ca",
             "EMAIL": "hans.jain@atria.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 2,
@@ -139,15 +139,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "TBD",
-            "Project Status": null,
+            "Condo_Project_Name": "TBD",
+            "Project_Status": "Pending",
             "Location": "TORONTO",
             "Address": "20 Senlac Rd.",
-            "# of Units": 2,
-            "# of Terminations": null,
+            "#_of_Units": 2,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

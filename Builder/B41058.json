@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B41058",
+            "Account_Number": "B41058",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Loren Bornstein",
+            "Umbrella_ID": null,
+            "VB_Name": "Loren Bornstein",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2011-03-21",
+            "HCRA_INITIALLICENSEDATE": "2011-03-21 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2020-03-22 13:00:13.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2020-03-22T13:00:13.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "388 Spadina Rd.",
             "TELEPHONE": "416-500-5541",
@@ -18,7 +18,7 @@
             "WEBSITEURL": " ",
             "EMAIL": "loren.bornstein@gmail.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 1,
@@ -45,8 +45,8 @@
         {
             "CHARGE_ID": "CHA109262",
             "CHARGE_AGAINST": "Lorne Bornstein",
-            "CHARGE_DATE": "2019-03-21",
-            "DISPOSITION_DATE": "2019-12-09",
+            "CHARGE_DATE": "3/21/2019",
+            "DISPOSITION_DATE": "12/9/2019",
             "THE_FINE_": "3500",
             "CHARGE_TYPE": "ONHWPA - Sec 12 - Failed to Enrol New Home",
             "VICTIM_SURCHARGE_AMOUNT_": "875",
@@ -69,8 +69,8 @@
             "DEFENDANT_FIRST_NAME": "Lorne",
             "DEFENDANT_LAST_NAME": "Bornstein",
             "CONVICTION_DESCRIPTION": "ONHWPA - Sec 12 - Failed to Enrol New Home",
-            "FROM_OFFENCE_DATE": "2013-11-23",
-            "TO_OFFENCE_DATE": "2019-03-21",
+            "FROM_OFFENCE_DATE": "11/23/2013",
+            "TO_OFFENCE_DATE": "3/21/2019",
             "RESULT_FROM_TRIAL": "No",
             "TOTAL_FINE_AMOUNT": "4375",
             "FINE_AMOUNT_ON_APPEAL": "NULL",
@@ -97,5 +97,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

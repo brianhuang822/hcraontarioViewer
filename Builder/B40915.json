@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B40915",
+            "Account_Number": "B40915",
             "Umbrella": "Branthaven Homes",
-            "Umbrella ID": "11374",
-            "VB_NAME": "Branthaven River Ridge Inc.",
+            "Umbrella_ID": "11374",
+            "VB_Name": "Branthaven River Ridge Inc.",
             "OPERATINGNAME": null,
             "CITY": "BURLINGTON",
-            "HCRA_INITIALLICENSEDATE": "2010-10-28",
+            "HCRA_INITIALLICENSEDATE": "2010-10-28 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2016-10-29 12:01:23.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2016-10-29T12:01:23.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "720 Oval Crt.",
             "TELEPHONE": "905-333-8364",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.branthaven.com",
             "EMAIL": "kfunke@branthaven.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 46,
+            "SUMM_FREEHOLD": 5,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 46,
+            "SUMM_TOTAL": 5,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -544,5 +544,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

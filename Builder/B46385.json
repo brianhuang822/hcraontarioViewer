@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46385",
+            "Account_Number": "B46385",
             "Umbrella": "North Drive Investments",
-            "Umbrella ID": "12542480",
-            "VB_NAME": "NDI (1 Forest Hill Road) Inc.",
+            "Umbrella_ID": "12542480",
+            "VB_Name": "NDI (1 Forest Hill Road) Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2017-09-15",
+            "HCRA_INITIALLICENSEDATE": "2017-09-15 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2023-09-16 05:00:14.000 +0000",
-            "Expiry Date": "2023-09-16",
+            "HCRA_LICENSERENEWEDON": "2023-09-16T05:00:14.000Z",
+            "Expiry_Date": "2023-09-16 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1988 Bloor Street West",
             "TELEPHONE": "647-328-5291",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "northdrive.ca",
             "EMAIL": "tmorassutti@northdrive.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -165,15 +165,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "1 Forest Hill Road",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "1 Forest Hill Road",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": "1 Forest Hill Rd.",
-            "# of Units": 41,
-            "# of Terminations": null,
+            "Address": " 1 Forest Hill Rd. ",
+            "#_of_Units": 41,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-06-11"
+            "Last_Status_Update": "2021-06-11 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

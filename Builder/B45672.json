@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B45672",
+            "Account_Number": "B45672",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Garwood Homes Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Garwood Homes Inc.",
             "OPERATINGNAME": null,
             "CITY": "NIAGARA ON THE LAKE",
-            "HCRA_INITIALLICENSEDATE": "2017-01-06",
+            "HCRA_INITIALLICENSEDATE": "2017-01-06 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2019-01-07 14:00:13.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2019-01-07T14:00:13.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "4 Karsam Ct SS1",
             "TELEPHONE": "905/468-1555",
@@ -18,18 +18,18 @@
             "WEBSITEURL": " www.garwoodhomes.ca",
             "EMAIL": "bob@garwoodhomes.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -142,15 +142,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Homes on Portage",
-            "Project Status": null,
+            "Condo_Project_Name": "The Homes on Portage",
+            "Project_Status": "Pending",
             "Location": "NIAGARA FALLS",
             "Address": "5065 Portage Rd.",
-            "# of Units": 4,
-            "# of Terminations": null,
+            "#_of_Units": 4,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

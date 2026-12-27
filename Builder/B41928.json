@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B41928",
+            "Account_Number": "B41928",
             "Umbrella": "Devron Developments",
-            "Umbrella ID": "12535446",
-            "VB_NAME": "Avongate Development Holding Inc.",
+            "Umbrella_ID": "12535446",
+            "VB_Name": "Avongate Development Holding Inc.",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2012-05-10",
+            "HCRA_INITIALLICENSEDATE": "2012-05-10 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2016-05-11 13:01:32.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2016-05-11T13:01:32.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "31 Scarsdale Road, Unit 5",
             "TELEPHONE": "416/471-3706",
             "FAX": "416/546-3708",
             "WEBSITEURL": "www.devron.com",
             "EMAIL": "info@devron.com",
-            "ACCOUNTNUMBER": "B41928",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 90,
-            "SUMM_TOTAL": 90,
+            "SUMM_CONDO": 6,
+            "SUMM_TOTAL": 6,
             "SUMM_CC": 1,
             "SUMM_MINOR": 1,
             "SUMM_MINOR_AMT": 1030.08,
@@ -195,15 +195,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "FLO Condominiums",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "FLO Condominiums",
+            "Project_Status": "Completed",
             "Location": "NORTH YORK",
             "Address": "28 Avondale Ave.",
-            "# of Units": 94,
-            "# of Terminations": null,
+            "#_of_Units": 94,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-02-23"
+            "Last_Status_Update": "2016-02-23 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

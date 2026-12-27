@@ -1,26 +1,26 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B43900",
+            "Account_Number": "B43900",
             "Umbrella": "Brownstones on Lawrence",
-            "Umbrella ID": "12545989",
-            "VB_NAME": "BROWNSTONES ON ST. CLAIR INC.",
+            "Umbrella_ID": "12545989",
+            "VB_Name": "BROWNSTONES ON ST. CLAIR INC.",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2014-10-15",
+            "HCRA_INITIALLICENSEDATE": "2014-10-15 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2019-10-16 13:00:03.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2019-10-16T13:00:03.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "95 Barber Greene, Ste. 302",
             "TELEPHONE": "416/449-6350",
             "FAX": null,
             "WEBSITEURL": " ",
             "EMAIL": "dgodfrey@yorkwoodhomes.com",
-            "ACCOUNTNUMBER": "B43900",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 23,
             "SUMM_CONDO": 0,
             "SUMM_TOTAL": 23,
@@ -112,15 +112,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Brownstones On St. Clair",
-            "Project Status": null,
+            "Condo_Project_Name": "Brownstones On St. Clair",
+            "Project_Status": "Pending",
             "Location": "TORONTO",
             "Address": "3765 St. Clair Ave. E.",
-            "# of Units": 21,
-            "# of Terminations": null,
+            "#_of_Units": 21,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

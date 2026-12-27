@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B41943",
-            "Umbrella": "Empire Communities",
-            "Umbrella ID": "3313",
-            "VB_NAME": "Empire Communities (2183 Lakeshore Blvd.) Ltd.",
+            "Account_Number": "B41943",
+            "Umbrella": "Empire Homes",
+            "Umbrella_ID": "3313",
+            "VB_Name": "Empire Communities (2183 Lakeshore Blvd.) Ltd.",
             "OPERATINGNAME": null,
             "CITY": "Vaughan",
-            "HCRA_INITIALLICENSEDATE": "2012-04-05",
+            "HCRA_INITIALLICENSEDATE": "2012-04-05 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2022-09-12 04:15:56.000 +0000",
-            "Expiry Date": "2022-09-12",
+            "HCRA_LICENSERENEWEDON": "2022-09-12T04:15:56.000Z",
+            "Expiry_Date": "2022-09-12 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "125 Villarboit Crescent",
             "TELEPHONE": "905-307-8102",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.empirecommunities.com",
             "EMAIL": "dgguizzetti@empirecommunities.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -137,8 +137,8 @@
             "OPERATINGNAME": null,
             "LICENCE_STATUS": "Expired",
             "MEMBERVBNUM": "B61458",
-            "MEMBERNAME": "ECRM Lundy\u2019s Townhomes Ltd. In it\u2019s capacity as General Partner for ECRM Lundy\u2019s Townhomes LP",
-            "MEMBEROPERATINGNAME": "ECRM Lundy\u2019s Townhomes Ltd. In it\u2019s capacity as General Partner for ECRM Lundy\u2019s Townhomes LP",
+            "MEMBERNAME": "ECRM Lundy’s Townhomes Ltd. In it’s capacity as General Partner for ECRM Lundy’s Townhomes LP",
+            "MEMBEROPERATINGNAME": "ECRM Lundy’s Townhomes Ltd. In it’s capacity as General Partner for ECRM Lundy’s Townhomes LP",
             "MEMBERLICENCESTATUS": "Licensed"
         },
         {
@@ -576,25 +576,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Eau Du Soleil Sky Tower",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Eau Du Soleil Sky Tower",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 2183 Lake Shore Blvd. W. ",
-            "# of Units": 1083,
-            "# of Terminations": null,
+            "Address": "2183 Lake Shore Blvd. W.",
+            "#_of_Units": 1083,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-05-01"
+            "Last_Status_Update": "2020-05-01 00:00:00"
         },
         {
-            "Condo Project Name": "Eau Du Soleil Podium",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Eau Du Soleil Podium",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 2183 Lake Shore Blvd. W. ",
-            "# of Units": 197,
-            "# of Terminations": null,
+            "Address": "2183 Lake Shore Blvd. W.",
+            "#_of_Units": 197,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-11-26"
+            "Last_Status_Update": "2019-11-26 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

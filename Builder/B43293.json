@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B43293",
+            "Account_Number": "B43293",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "1872854 Ontario Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "1872854 Ontario Inc.",
             "OPERATINGNAME": null,
             "CITY": "CONCORD",
-            "HCRA_INITIALLICENSEDATE": "2013-12-11",
+            "HCRA_INITIALLICENSEDATE": "2013-12-11 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2017-02-02 13:02:31.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2017-02-02T13:02:31.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "29 Floral Pkwy.",
             "TELEPHONE": "905/669-9292",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.granitecondos.com",
             "EMAIL": "lwilson@granitecondos.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 48,
-            "SUMM_TOTAL": 48,
+            "SUMM_CONDO": 17,
+            "SUMM_TOTAL": 17,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -79,15 +79,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Victoria Place",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Victoria Place",
+            "Project_Status": "Completed",
             "Location": "ALLISTON",
             "Address": "69 Boyne St.",
-            "# of Units": 48,
-            "# of Terminations": null,
+            "#_of_Units": 48,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-03-15"
+            "Last_Status_Update": "2016-03-15 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

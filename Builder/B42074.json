@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B42074",
+            "Account_Number": "B42074",
             "Umbrella": "Dundee Kilmer Developments",
-            "Umbrella ID": "12539165",
-            "VB_NAME": "Canary Block 4 Inc.",
+            "Umbrella_ID": "12539165",
+            "VB_Name": "Canary Block 4 Inc.",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2012-05-16",
+            "HCRA_INITIALLICENSEDATE": "2012-05-16 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2017-06-11 12:01:58.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2017-06-11T12:01:58.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "30 Adelaide St. E., Ste. 1600",
             "TELEPHONE": "416/593-2986",
@@ -18,7 +18,7 @@
             "WEBSITEURL": " ",
             "EMAIL": "tevans@blaney.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -155,15 +155,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Canary Park",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Canary Park",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": " 120 Bayview Avenue ",
-            "# of Units": 439,
-            "# of Terminations": null,
+            "#_of_Units": 439,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-10-28"
+            "Last_Status_Update": "2016-10-28 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

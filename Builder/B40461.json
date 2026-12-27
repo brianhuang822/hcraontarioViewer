@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B40461",
+            "Account_Number": "B40461",
             "Umbrella": "Graywood Group",
-            "Umbrella ID": "12544934",
-            "VB_NAME": "5 St. Joseph Development Ltd.",
+            "Umbrella_ID": "12544934",
+            "VB_Name": "5 St. Joseph Development Ltd.",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2010-05-20",
+            "HCRA_INITIALLICENSEDATE": "2010-05-20 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2018-05-21 12:01:11.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2018-05-21T12:01:11.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "200 King St. West, Ste. 1602, Box 42",
             "TELEPHONE": "416-599-1930",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.FIVEcondos.com",
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 537,
-            "SUMM_TOTAL": 537,
+            "SUMM_CONDO": 83,
+            "SUMM_TOTAL": 83,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -263,15 +263,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Five",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Five",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "5 St. Joseph St.",
-            "# of Units": 539,
-            "# of Terminations": null,
+            "#_of_Units": 539,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-04-28"
+            "Last_Status_Update": "2016-04-28 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

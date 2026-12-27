@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B43309",
+            "Account_Number": "B43309",
             "Umbrella": "Matas Homes",
-            "Umbrella ID": "11876587",
-            "VB_NAME": "Garden Drive Townes Inc.",
+            "Umbrella_ID": "11876587",
+            "VB_Name": "Garden Drive Townes Inc.",
             "OPERATINGNAME": null,
             "CITY": "OAKVILLE",
-            "HCRA_INITIALLICENSEDATE": "9999-12-30",
+            "HCRA_INITIALLICENSEDATE": "9999-12-30 00:00:00",
             "LICENCE_STATUS": "Refused",
-            "HCRA_LICENSERENEWEDON": "2016-02-01 21:19:32.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2016-02-01T21:19:32.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "88 Nelson St.",
             "TELEPHONE": "905/465-4442",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.matashomes.com",
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -247,15 +247,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Wave",
-            "Project Status": null,
+            "Condo_Project_Name": "The Wave",
+            "Project_Status": "Pending",
             "Location": "OAKVILLE",
             "Address": "113-131 Grand Dr.",
-            "# of Units": 20,
-            "# of Terminations": null,
+            "#_of_Units": 20,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

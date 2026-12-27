@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B8399",
+            "Account_Number": "B8399",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Threshold Living Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Threshold Living Inc.",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "1986-04-03",
+            "HCRA_INITIALLICENSEDATE": "1986-04-03 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2018-04-04 12:01:13.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2018-04-04T12:01:13.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "4B Bracondale Hill Rd.",
             "TELEPHONE": "647/831-4226",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.trottamarkson.com",
             "EMAIL": "trotta.thresholdliving@gmail.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 4,
+            "SUMM_FREEHOLD": 2,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 4,
+            "SUMM_TOTAL": 2,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -78,5 +78,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

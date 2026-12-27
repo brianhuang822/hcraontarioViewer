@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B45010",
+            "Account_Number": "B45010",
             "Umbrella": "Winzen",
-            "Umbrella ID": "11738955",
-            "VB_NAME": "Winzen Rockcliffe Town Residences Limited",
+            "Umbrella_ID": "11738955",
+            "VB_Name": "Winzen Rockcliffe Town Residences Limited",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2015-11-30",
+            "HCRA_INITIALLICENSEDATE": "2015-11-30 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2017-12-01 13:01:26.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2017-12-01T13:01:26.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "30 Algie Ave.",
             "TELEPHONE": "416/253-5900",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.winzen.ca",
             "EMAIL": "bzenkovich@winzen.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -235,15 +235,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Rockcliffe Townhouses",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Rockcliffe Townhouses",
+            "Project_Status": "Completed",
             "Location": "WATERDOWN",
             "Address": "122 Dundas St. E.",
-            "# of Units": 22,
-            "# of Terminations": null,
+            "#_of_Units": 22,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-03-29"
+            "Last_Status_Update": "2017-03-29 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

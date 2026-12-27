@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B8294",
+            "Account_Number": "B8294",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Financial Trustco Properties Ltd.,",
+            "Umbrella_ID": null,
+            "VB_Name": "Financial Trustco Properties Ltd.,",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "1985-11-20",
+            "HCRA_INITIALLICENSEDATE": "1985-11-20 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "1989-01-25 10:59:58.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "1989-01-25T10:59:58.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "55 Yonge Street",
             "TELEPHONE": "(416)366-8999",
@@ -18,18 +18,18 @@
             "WEBSITEURL": null,
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 2,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -79,35 +79,36 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "ST. LAURENT CONDO",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "ST. LAURENT CONDO",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": "545 Stlawrent Bl.",
-            "# of Units": 32,
-            "# of Terminations": null,
+            "#_of_Units": 32,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1989-01-11"
+            "Last_Status_Update": "1989-01-11 00:00:00"
         },
         {
-            "Condo Project Name": null,
-            "Project Status": "Completed",
+            "Condo_Project_Name": null,
+            "Project_Status": "Completed",
             "Location": "GLOUCESTER",
             "Address": "1589 St.Bernard St.",
-            "# of Units": 48,
-            "# of Terminations": null,
+            "#_of_Units": 48,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1988-11-21"
+            "Last_Status_Update": "1988-11-21 00:00:00"
         },
         {
-            "Condo Project Name": "ST. LAURENT",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "ST. LAURENT",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": " 545 St.Laurent Blvd. ",
-            "# of Units": 221,
-            "# of Terminations": null,
+            "#_of_Units": 221,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1984-09-29"
+            "Last_Status_Update": "1984-09-29 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

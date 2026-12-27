@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B41618",
+            "Account_Number": "B41618",
             "Umbrella": "Quadcam Development Group",
-            "Umbrella ID": "12541433",
-            "VB_NAME": "Vista Parc Limited",
+            "Umbrella_ID": "12541433",
+            "VB_Name": "Vista Parc Limited",
             "OPERATINGNAME": null,
             "CITY": "WOODBRIDGE",
-            "HCRA_INITIALLICENSEDATE": "2011-10-21",
+            "HCRA_INITIALLICENSEDATE": "2011-10-21 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2018-10-21 13:00:13.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2018-10-21T13:00:13.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "77 Woodstream Blvd.",
             "TELEPHONE": "905/850-8883",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.vistaparc.ca",
             "EMAIL": "jemac@quadcam.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 122,
-            "SUMM_TOTAL": 122,
+            "SUMM_CONDO": 4,
+            "SUMM_TOTAL": 4,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -101,15 +101,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Vista Parc",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Vista Parc",
+            "Project_Status": "Completed",
             "Location": "WOODBRIDGE",
             "Address": "4700 Highway 7",
-            "# of Units": 122,
-            "# of Terminations": null,
+            "#_of_Units": 122,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2015-01-21"
+            "Last_Status_Update": "2015-01-21 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

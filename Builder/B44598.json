@@ -1,26 +1,26 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44598",
+            "Account_Number": "B44598",
             "Umbrella": "Fernbrook Homes",
-            "Umbrella ID": "1478",
-            "VB_NAME": "Fernbrook Homes (Innisfil 1) Limited",
+            "Umbrella_ID": "1478",
+            "VB_Name": "Fernbrook Homes (Innisfil 1) Limited",
             "OPERATINGNAME": null,
             "CITY": "Concord",
-            "HCRA_INITIALLICENSEDATE": "2015-07-24",
+            "HCRA_INITIALLICENSEDATE": "2015-07-24 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2023-07-25 05:00:28.000 +0000",
-            "Expiry Date": "2023-07-25",
+            "HCRA_LICENSERENEWEDON": "2023-07-25T05:00:28.000Z",
+            "Expiry_Date": "2023-07-25 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "2220 Highway 7 West, Unit 5",
             "TELEPHONE": "416-667-0447",
             "FAX": "416-667-8747",
             "WEBSITEURL": "www.fernbrookhomes.com",
             "EMAIL": "bpoon@fernbrookhomes.com",
-            "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
-            "TAB": null,
-            "BREACH": null,
+            "ACCOUNTNUMBER": "B44598",
+            "Total_Outstanding_Amount": 0,
+            "TAB": 0,
+            "BREACH": 0,
             "SUMM_FREEHOLD": 159,
             "SUMM_CONDO": 0,
             "SUMM_TOTAL": 159,
@@ -2036,5 +2036,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,26 +1,26 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B42985",
+            "Account_Number": "B42985",
             "Umbrella": "The Aragon Group",
-            "Umbrella ID": "8437",
-            "VB_NAME": "Aragon (Port Royal) Properties Ltd.",
+            "Umbrella_ID": "8437",
+            "VB_Name": "Aragon (Port Royal) Properties Ltd.",
             "OPERATINGNAME": null,
             "CITY": "VANCOUVER",
-            "HCRA_INITIALLICENSEDATE": "2013-09-25",
+            "HCRA_INITIALLICENSEDATE": "2013-09-25 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2020-10-27 13:27:07.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2020-10-27T13:27:07.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1628 West 1st Ave.",
             "TELEPHONE": "416/531-6361",
             "FAX": "416/531-3659",
             "WEBSITEURL": "www.aragon.ca",
             "EMAIL": "david@aragon.ca",
-            "ACCOUNTNUMBER": "B42985",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 86,
             "SUMM_TOTAL": 86,
@@ -187,15 +187,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "ENIGMA",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "ENIGMA",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": " 138 St. Helens Ave. ",
-            "# of Units": 86,
-            "# of Terminations": null,
+            "#_of_Units": 86,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-02-26"
+            "Last_Status_Update": "2020-02-26 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

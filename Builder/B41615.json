@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B41615",
+            "Account_Number": "B41615",
             "Umbrella": "Claridge Homes",
-            "Umbrella ID": "9732",
-            "VB_NAME": "Claridge Homes (Metcalfe Tower 2) Inc.",
+            "Umbrella_ID": "9732",
+            "VB_Name": "Claridge Homes (Metcalfe Tower 2) Inc.",
             "OPERATINGNAME": null,
             "CITY": "Ottawa",
-            "HCRA_INITIALLICENSEDATE": "2011-10-25",
+            "HCRA_INITIALLICENSEDATE": "2011-10-25 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2018-10-25 13:00:00.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2018-10-25T13:00:00.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "505 Preston Street, 2nd Floor",
             "TELEPHONE": "613/233-6030",
             "FAX": "613/233-8290",
             "WEBSITEURL": "www.claridgehomes.com",
             "EMAIL": "kyle.kehoe@claridgehomes.com",
-            "ACCOUNTNUMBER": "B41615",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 179,
-            "SUMM_TOTAL": 179,
+            "SUMM_CONDO": 68,
+            "SUMM_TOTAL": 68,
             "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -844,15 +844,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Tribeca East",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Tribeca East",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": "40 Nepean St,",
-            "# of Units": 179,
-            "# of Terminations": null,
+            "#_of_Units": 179,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2015-12-23"
+            "Last_Status_Update": "2015-12-23 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

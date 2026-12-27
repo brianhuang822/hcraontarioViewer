@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B45361",
+            "Account_Number": "B45361",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Terra Park Developments Limited",
+            "Umbrella_ID": null,
+            "VB_Name": "Terra Park Developments Limited",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2016-07-26",
+            "HCRA_INITIALLICENSEDATE": "2016-07-26 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2022-07-27 04:15:12.000 +0000",
-            "Expiry Date": "2022-07-27",
+            "HCRA_LICENSERENEWEDON": "2022-07-27T04:15:12.000Z",
+            "Expiry_Date": "2022-07-27 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "20 De Boers Dr., Ste. 525",
             "TELEPHONE": "416-901-6528",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.studiojci.com",
             "EMAIL": "jchung@terraparkdev.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -86,25 +86,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Riverview Park Residences",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Riverview Park Residences",
+            "Project_Status": "Completed",
             "Location": "LISTOWEL",
             "Address": " 595 Havelock Ave. S. ",
-            "# of Units": 18,
-            "# of Terminations": null,
+            "#_of_Units": 18,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-04-07"
+            "Last_Status_Update": "2021-04-07 00:00:00"
         },
         {
-            "Condo Project Name": "Parkmeadow",
-            "Project Status": "Cancelled",
+            "Condo_Project_Name": "Parkmeadow",
+            "Project_Status": "Cancelled",
             "Location": "LISTOWEL",
             "Address": " Bright Street East And Nichol Avenue South",
-            "# of Units": 75,
-            "# of Terminations": 25,
+            "#_of_Units": 75,
+            "#_of_Terminations": 25,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-03-01"
+            "Last_Status_Update": "2018-03-01 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

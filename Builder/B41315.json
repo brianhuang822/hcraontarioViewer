@@ -1,30 +1,30 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B41315",
+            "Account_Number": "B41315",
             "Umbrella": "Guizzetti",
-            "Umbrella ID": "12532078",
-            "VB_NAME": "Grand Genesis Inc.",
+            "Umbrella_ID": "12532078",
+            "VB_Name": "Grand Genesis Inc.",
             "OPERATINGNAME": null,
             "CITY": "RICHMOND HILL",
-            "HCRA_INITIALLICENSEDATE": "2011-05-31",
+            "HCRA_INITIALLICENSEDATE": "2011-05-31 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2018-06-01 12:01:13.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2018-06-01T12:01:13.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "9251 Yonge St., Ste. 200",
             "TELEPHONE": "905-597-0200",
             "FAX": "905-597-9362",
             "WEBSITEURL": " ",
             "EMAIL": "stefano@guizzetti.com",
-            "ACCOUNTNUMBER": "B41315",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 257,
-            "SUMM_TOTAL": 257,
-            "SUMM_CC": 5,
+            "SUMM_CONDO": 5,
+            "SUMM_TOTAL": 5,
+            "SUMM_CC": 3,
             "SUMM_MINOR": 1,
             "SUMM_MINOR_AMT": 2800,
             "SUMM_MAJOR": 0,
@@ -103,15 +103,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Grand Genesis",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Grand Genesis",
+            "Project_Status": "Completed",
             "Location": "RICHMOND HILL",
             "Address": " 9088-9090 Yonge St. ",
-            "# of Units": 257,
-            "# of Terminations": null,
+            "#_of_Units": 257,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2015-06-18"
+            "Last_Status_Update": "2015-06-18 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

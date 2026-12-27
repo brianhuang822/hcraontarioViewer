@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46237",
+            "Account_Number": "B46237",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "2200 Bromsgrove Development Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "2200 Bromsgrove Development Inc.",
             "OPERATINGNAME": "Haven Developments",
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2017-10-30",
+            "HCRA_INITIALLICENSEDATE": "2017-10-30 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2023-09-06 18:27:22.000 +0000",
-            "Expiry Date": "2022-10-31",
+            "HCRA_LICENSERENEWEDON": "2023-09-06T18:27:22.000Z",
+            "Expiry_Date": "2022-10-31 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1275 Finch Ave. W. Ste. 803",
             "TELEPHONE": "905-851-1010",
@@ -18,13 +18,13 @@
             "WEBSITEURL": "www.havendevelopments.ca",
             "EMAIL": "adam.pells@havendevelopments.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 74,
             "SUMM_TOTAL": 74,
-            "SUMM_CC": 0,
+            "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -50,20 +50,21 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "2200 Bromsgrove",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "2200 Bromsgrove",
+            "Project_Status": "Completed",
             "Location": "MISSISSAUGA",
             "Address": " 2200 Bromsgrove Rd. ",
-            "# of Units": 74,
-            "# of Terminations": null,
+            "#_of_Units": 74,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2022-06-23"
+            "Last_Status_Update": "2022-06-23 00:00:00"
         }
     ],
     "builderConditions": [
         {
-            "HCRA_DESCRIPTION": " You agree to use\u00a0Gillam Urban Constructors Inc.\u00a0as the Project Manager for the\u00a0aforementioned condominium\u00a0project. Should circumstances change, you must inform Tarion and a new risk assessment to determine the terms and conditions for\u00a0the project will\u00a0be conducted.",
+            "HCRA_DESCRIPTION": " You agree to use Gillam Urban Constructors Inc. as the Project Manager for the aforementioned condominium project. Should circumstances change, you must inform Tarion and a new risk assessment to determine the terms and conditions for the project will be conducted.",
             "HCRA_EFFECTIVEDATE": null
         }
-    ]
+    ],
+    "builderNOPs": []
 }

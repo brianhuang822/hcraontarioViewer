@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B45418",
+            "Account_Number": "B45418",
             "Umbrella": "Nascent Developments",
-            "Umbrella ID": "12543805",
-            "VB_NAME": "Nascent (Tisdale) Inc.",
+            "Umbrella_ID": "12543805",
+            "VB_Name": "Nascent (Tisdale) Inc.",
             "OPERATINGNAME": null,
             "CITY": "Markham",
-            "HCRA_INITIALLICENSEDATE": "2017-04-26",
+            "HCRA_INITIALLICENSEDATE": "2017-04-26 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2022-04-27 04:15:24.000 +0000",
-            "Expiry Date": "2022-04-27",
+            "HCRA_LICENSERENEWEDON": "2022-04-27T04:15:24.000Z",
+            "Expiry_Date": "2022-04-27 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "5 McIntosh Drive, Suite 205",
             "TELEPHONE": "416/854-9771",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.Nascentdevelopments.com",
             "EMAIL": "mrawra@nascentdevelopments.com",
             "ACCOUNTNUMBER": "B45418",
-            "Total Outstanding Amount": 1169500,
+            "Total_Outstanding_Amount": 690010,
             "TAB": 0,
-            "BREACH": 1169500,
+            "BREACH": 690010,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 0,
             "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 13,
-            "SUMM_MINOR_AMT": 1000000,
+            "SUMM_CC": 16,
+            "SUMM_MINOR": 16,
+            "SUMM_MINOR_AMT": 1180000,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 1000000
+            "SUMM_TOTAL_CLAIMS": 1180000
         }
     ],
     "builderPDOs": [
@@ -119,5 +119,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

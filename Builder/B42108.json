@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B42108",
+            "Account_Number": "B42108",
             "Umbrella": "Grid Developments",
-            "Umbrella ID": "12538378",
-            "VB_NAME": "1321 Gerrard Developments Inc.",
+            "Umbrella_ID": "12538378",
+            "VB_Name": "1321 Gerrard Developments Inc.",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2012-07-10",
+            "HCRA_INITIALLICENSEDATE": "2012-07-10 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2018-07-11 12:01:29.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2018-07-11T12:01:29.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "344 Bloor St. W., Ste. 508",
             "TELEPHONE": "416/961-0051",
@@ -18,7 +18,7 @@
             "WEBSITEURL": " ",
             "EMAIL": "gpopper@bellnet.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -155,15 +155,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "East Village Leslieville",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "East Village Leslieville",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 1321 Gerrard St., E. ",
-            "# of Units": 31,
-            "# of Terminations": null,
+            "Address": "1321 Gerrard St., E.",
+            "#_of_Units": 31,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-05-30"
+            "Last_Status_Update": "2018-05-30 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

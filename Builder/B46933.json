@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46933",
+            "Account_Number": "B46933",
             "Umbrella": "Lindvest",
-            "Umbrella ID": "12540791",
-            "VB_NAME": "Lindvest Properties (Clarington) Limited",
+            "Umbrella_ID": "12540791",
+            "VB_Name": "Lindvest Properties (Clarington) Limited",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2018-06-06",
+            "HCRA_INITIALLICENSEDATE": "2018-06-06 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2021-06-07 04:15:22.000 +0000",
-            "Expiry Date": "2021-06-07",
+            "HCRA_LICENSERENEWEDON": "2021-06-07T04:15:22.000Z",
+            "Expiry_Date": "2021-06-07 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "3625 Dufferin St., Ste. 200",
             "TELEPHONE": null,
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.Lindvest.com",
             "EMAIL": "cmacnaughton@lindvest.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 37,
@@ -432,15 +432,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Towns at Gracefields",
-            "Project Status": null,
+            "Condo_Project_Name": "The Towns at Gracefields",
+            "Project_Status": "Pending",
             "Location": "NEWCASTLE",
             "Address": "Aldridge Ln.",
-            "# of Units": 37,
-            "# of Terminations": null,
+            "#_of_Units": 37,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

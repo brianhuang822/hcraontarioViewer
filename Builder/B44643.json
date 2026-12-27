@@ -1,26 +1,26 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44643",
+            "Account_Number": "B44643",
             "Umbrella": "Castleridge Homes",
-            "Umbrella ID": "12186044",
-            "VB_NAME": "Claireville Heights II Ltd.",
+            "Umbrella_ID": "12186044",
+            "VB_Name": "Claireville Heights II Ltd.",
             "OPERATINGNAME": null,
             "CITY": "BRAMPTON",
-            "HCRA_INITIALLICENSEDATE": "2015-08-04",
+            "HCRA_INITIALLICENSEDATE": "2015-08-04 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2021-08-05 04:15:30.000 +0000",
-            "Expiry Date": "2021-08-05",
+            "HCRA_LICENSERENEWEDON": "2021-08-05T04:15:30.000Z",
+            "Expiry_Date": "2021-08-05 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "91 Deltapark Blvd. Ste. 4",
             "TELEPHONE": "905/799-3979",
             "FAX": "905/799-6575",
             "WEBSITEURL": "www.castleridgehomes.ca",
             "EMAIL": "jmantia@castleridgehomes.ca",
-            "ACCOUNTNUMBER": "B44643",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 243,
             "SUMM_TOTAL": 243,
@@ -186,25 +186,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Cocoon Condo's (At the Clarington)",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Cocoon Condo's (At the Clarington)",
+            "Project_Status": "Completed",
             "Location": "BRAMPTON",
             "Address": "65 Yorkland Blvd.",
-            "# of Units": 126,
-            "# of Terminations": null,
+            "#_of_Units": 126,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-01-03"
+            "Last_Status_Update": "2020-01-03 00:00:00"
         },
         {
-            "Condo Project Name": "The Clairington - Tower Two",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Clairington - Tower Two",
+            "Project_Status": "Completed",
             "Location": "BRAMPTON",
-            "Address": " 55 Yorkland Blvd. ",
-            "# of Units": 126,
-            "# of Terminations": null,
+            "Address": "55 Yorkland Blvd.",
+            "#_of_Units": 126,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-09-28"
+            "Last_Status_Update": "2017-09-28 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

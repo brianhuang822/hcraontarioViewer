@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B43652",
+            "Account_Number": "B43652",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "North Point (London) Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "North Point (London) Inc.",
             "OPERATINGNAME": null,
             "CITY": "London",
-            "HCRA_INITIALLICENSEDATE": "2015-01-16",
+            "HCRA_INITIALLICENSEDATE": "2015-01-16 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2022-04-07 19:21:23.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2022-04-07T19:21:23.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "200 Village Walk Blvd., Ste. 401",
             "TELEPHONE": "519-439-3881",
@@ -18,13 +18,13 @@
             "WEBSITEURL": "www.executivecondo.com",
             "EMAIL": "khenshaw@domusdev.com",
             "ACCOUNTNUMBER": "B43652",
-            "Total Outstanding Amount": 1305619.27,
+            "Total_Outstanding_Amount": 1305619.27,
             "TAB": 1305619.27,
             "BREACH": 0,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 43,
             "SUMM_TOTAL": 43,
-            "SUMM_CC": 1,
+            "SUMM_CC": 2,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -50,15 +50,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "North Point Lofts",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "North Point Lofts",
+            "Project_Status": "Completed",
             "Location": "LONDON",
-            "Address": "1705 Fiddlehead Place",
-            "# of Units": 51,
-            "# of Terminations": null,
+            "Address": " 1705 Fiddlehead Place ",
+            "#_of_Units": 51,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-10-25"
+            "Last_Status_Update": "2016-10-25 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

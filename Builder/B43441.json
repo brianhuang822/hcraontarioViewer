@@ -1,26 +1,26 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B43441",
+            "Account_Number": "B43441",
             "Umbrella": "Lamb Development",
-            "Umbrella ID": "12397209",
-            "VB_NAME": "The Harlowe Inc.",
+            "Umbrella_ID": "12397209",
+            "VB_Name": "The Harlowe Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2014-01-31",
+            "HCRA_INITIALLICENSEDATE": "2014-01-31 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2023-10-24 15:35:57.000 +0000",
-            "Expiry Date": "2023-02-01",
+            "HCRA_LICENSERENEWEDON": "2023-10-24T15:35:57.000Z",
+            "Expiry_Date": "2023-02-01 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "778 King Street West",
             "TELEPHONE": "416-368-5262",
             "FAX": null,
             "WEBSITEURL": "www.lambdevcorp.com",
             "EMAIL": "warranty@lambdevcorp.com",
-            "ACCOUNTNUMBER": "B43441",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 218,
             "SUMM_TOTAL": 218,
@@ -295,15 +295,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Harlowe",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Harlowe",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "608 Richmond St., W.",
-            "# of Units": 218,
-            "# of Terminations": null,
+            "#_of_Units": 218,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-03-12"
+            "Last_Status_Update": "2019-03-12 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

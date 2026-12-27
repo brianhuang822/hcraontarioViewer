@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B42368",
+            "Account_Number": "B42368",
             "Umbrella": "Onni Group",
-            "Umbrella ID": "12406135",
-            "VB_NAME": "Onni (Encore) Developments Ltd.",
+            "Umbrella_ID": "12406135",
+            "VB_Name": "Onni (Encore) Developments Ltd.",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2013-03-11",
+            "HCRA_INITIALLICENSEDATE": "2013-03-11 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2020-03-12 13:00:36.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2020-03-12T13:00:36.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "177 Fort York Blvd.",
             "TELEPHONE": "416/260-8200",
@@ -18,13 +18,13 @@
             "WEBSITEURL": "www.onni.co",
             "EMAIL": "rnazerali@onni.com",
             "ACCOUNTNUMBER": "B42368",
-            "Total Outstanding Amount": 0,
+            "Total_Outstanding_Amount": 0,
             "TAB": 0,
             "BREACH": 0,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 523,
             "SUMM_TOTAL": 523,
-            "SUMM_CC": 1,
+            "SUMM_CC": 2,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
@@ -113,15 +113,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Westlake Encore",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Westlake Encore",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": " 10 Park Lawn Rd. ",
-            "# of Units": 523,
-            "# of Terminations": null,
+            "#_of_Units": 523,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-09-18"
+            "Last_Status_Update": "2018-09-18 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

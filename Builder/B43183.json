@@ -1,26 +1,26 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B43183",
+            "Account_Number": "B43183",
             "Umbrella": "Tiffany Park Homes",
-            "Umbrella ID": "11656309",
-            "VB_NAME": "Tiffany Park Homes (Islington) Ltd.",
+            "Umbrella_ID": "11656309",
+            "VB_Name": "Tiffany Park Homes (Islington) Ltd.",
             "OPERATINGNAME": null,
             "CITY": "NORTH YORK",
-            "HCRA_INITIALLICENSEDATE": "2013-10-01",
+            "HCRA_INITIALLICENSEDATE": "2013-10-01 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2021-10-02 04:15:19.000 +0000",
-            "Expiry Date": "2021-10-02",
+            "HCRA_LICENSERENEWEDON": "2021-10-02T04:15:19.000Z",
+            "Expiry_Date": "2021-10-02 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "601 Magnetic Dr., Unit 1 & 2",
             "TELEPHONE": "416/665-8880",
             "FAX": "416/665-8871",
             "WEBSITEURL": "www.tiffanyparkhomes.com",
             "EMAIL": "sales@tiffanyparkhomes.com",
-            "ACCOUNTNUMBER": "B43183",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 176,
             "SUMM_TOTAL": 176,
@@ -318,25 +318,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Westhaven Towns On Islington",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Westhaven Towns On Islington",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": "1040 Islington Ave.",
-            "# of Units": 64,
-            "# of Terminations": null,
+            "Address": " 1040 Islington Ave. ",
+            "#_of_Units": 64,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-01-11"
+            "Last_Status_Update": "2019-01-11 00:00:00"
         },
         {
-            "Condo Project Name": "Westhaven Towns On Islington",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Westhaven Towns On Islington",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "1040 Islington Ave.",
-            "# of Units": 112,
-            "# of Terminations": null,
+            "#_of_Units": 112,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-06-25"
+            "Last_Status_Update": "2018-06-25 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

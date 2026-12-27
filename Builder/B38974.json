@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B38974",
+            "Account_Number": "B38974",
             "Umbrella": "Berkley Homes",
-            "Umbrella ID": "11734325",
-            "VB_NAME": "Berkley Homes (Blue Water) Inc.",
+            "Umbrella_ID": "11734325",
+            "VB_Name": "Berkley Homes (Blue Water) Inc.",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2008-07-09",
+            "HCRA_INITIALLICENSEDATE": "2008-07-09 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2016-07-10 12:00:47.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2016-07-10T12:00:47.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "476 Richmond St. W., Ste. 200",
             "TELEPHONE": "416/422-0880",
@@ -18,18 +18,18 @@
             "WEBSITEURL": " ",
             "EMAIL": "piaboni@berkleydevelopments.com",
             "ACCOUNTNUMBER": "B38974",
-            "Total Outstanding Amount": 7192.43,
-            "TAB": 7192.43,
+            "Total_Outstanding_Amount": 210510,
+            "TAB": 210510,
             "BREACH": 0,
-            "SUMM_FREEHOLD": 24,
+            "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 24,
+            "SUMM_TOTAL": 0,
             "SUMM_CC": 1,
-            "SUMM_MINOR": 2,
-            "SUMM_MINOR_AMT": 118332.23,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 16450,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 118332.23
+            "SUMM_TOTAL_CLAIMS": 16450
         }
     ],
     "builderPDOs": [
@@ -246,5 +246,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

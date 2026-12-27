@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B40109",
+            "Account_Number": "B40109",
             "Umbrella": "Great Gulf Homes",
-            "Umbrella ID": "1487",
-            "VB_NAME": "Lifegreat Developments Ltd.",
+            "Umbrella_ID": "1487",
+            "VB_Name": "Lifegreat Developments Ltd.",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2009-11-30",
+            "HCRA_INITIALLICENSEDATE": "2009-11-30 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2019-12-01 14:00:05.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2019-12-01T14:00:05.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "3751 Victoria Park Ave.",
             "TELEPHONE": "416-449-1340",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 556,
-            "SUMM_TOTAL": 556,
+            "SUMM_CONDO": 1,
+            "SUMM_TOTAL": 1,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -1201,15 +1201,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "X2",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "X2",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "101 Charles St. East",
-            "# of Units": 557,
-            "# of Terminations": null,
+            "#_of_Units": 557,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2015-02-17"
+            "Last_Status_Update": "2015-02-17 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

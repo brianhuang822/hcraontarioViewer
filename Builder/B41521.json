@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B41521",
+            "Account_Number": "B41521",
             "Umbrella": "Weldan Properties",
-            "Umbrella ID": "11757315",
-            "VB_NAME": "Weldan Properties (Haig) Inc.",
+            "Umbrella_ID": "11757315",
+            "VB_Name": "Weldan Properties (Haig) Inc.",
             "OPERATINGNAME": null,
             "CITY": "MISSISSAUGA",
-            "HCRA_INITIALLICENSEDATE": "2011-11-02",
+            "HCRA_INITIALLICENSEDATE": "2011-11-02 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2017-11-03 12:00:56.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2017-11-03T12:00:56.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "2212 Oneida Crt.",
             "TELEPHONE": "905/281-8579",
             "FAX": "905/281-1116",
             "WEBSITEURL": "www.weldanproperties.com",
             "EMAIL": "weldanproperties@rogers.com",
-            "ACCOUNTNUMBER": "B41521",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 77,
-            "SUMM_TOTAL": 77,
+            "SUMM_CONDO": 18,
+            "SUMM_TOTAL": 18,
             "SUMM_CC": 8,
             "SUMM_MINOR": 6,
             "SUMM_MINOR_AMT": 9327.94,
@@ -120,15 +120,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Greenside at Lakeview",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Greenside at Lakeview",
+            "Project_Status": "Completed",
             "Location": "MISSISSAUGA",
             "Address": " 1135 Haig Blvd. ",
-            "# of Units": 77,
-            "# of Terminations": null,
+            "#_of_Units": 77,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-08-03"
+            "Last_Status_Update": "2016-08-03 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

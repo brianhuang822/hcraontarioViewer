@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B43326",
+            "Account_Number": "B43326",
             "Umbrella": "Brigil Homes",
-            "Umbrella ID": "11990816",
-            "VB_NAME": "6382983 Canada Inc.",
+            "Umbrella_ID": "11990816",
+            "VB_Name": "6382983 Canada Inc.",
             "OPERATINGNAME": null,
             "CITY": "Gatineau",
-            "HCRA_INITIALLICENSEDATE": "2014-07-08",
+            "HCRA_INITIALLICENSEDATE": "2014-07-08 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2022-07-09 04:15:19.000 +0000",
-            "Expiry Date": "2022-07-09",
+            "HCRA_LICENSERENEWEDON": "2022-07-09T04:15:19.000Z",
+            "Expiry_Date": "2022-07-09 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "98 Rue Lois",
             "TELEPHONE": null,
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.brigil.com",
             "EMAIL": "slacroix@brigil.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 141,
-            "SUMM_TOTAL": 141,
+            "SUMM_CONDO": 143,
+            "SUMM_TOTAL": 143,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -173,15 +173,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Petries Landing Tower 2",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Petries Landing Tower 2",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": " 200 Inlet Private ",
-            "# of Units": 145,
-            "# of Terminations": null,
+            "#_of_Units": 145,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-08-27"
+            "Last_Status_Update": "2019-08-27 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

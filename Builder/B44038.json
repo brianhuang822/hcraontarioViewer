@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44038",
+            "Account_Number": "B44038",
             "Umbrella": "Inzola Group",
-            "Umbrella ID": "12542211",
-            "VB_NAME": "Hall Road Developments Inc.",
+            "Umbrella_ID": "12542211",
+            "VB_Name": "Hall Road Developments Inc.",
             "OPERATINGNAME": null,
             "CITY": "BRAMPTON",
-            "HCRA_INITIALLICENSEDATE": "2014-11-11",
+            "HCRA_INITIALLICENSEDATE": "2014-11-11 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2018-11-12 14:00:03.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2018-11-12T14:00:03.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "105 Heart Lake Rd., Unit 1",
             "TELEPHONE": "905/453-8266",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.inzola.com",
             "EMAIL": "sam@inzola.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -143,15 +143,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Georgetown Terraces",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Georgetown Terraces",
+            "Project_Status": "Completed",
             "Location": "GEORGETOWN",
             "Address": "50 Hall Rd.",
-            "# of Units": 56,
-            "# of Terminations": null,
+            "#_of_Units": 56,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-04-17"
+            "Last_Status_Update": "2018-04-17 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

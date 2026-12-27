@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44909",
+            "Account_Number": "B44909",
             "Umbrella": "Cachet Estate Homes",
-            "Umbrella ID": "9947",
-            "VB_NAME": "Cachet Estate Homes (Orangeville) Inc.",
+            "Umbrella_ID": "9947",
+            "VB_Name": "Cachet Estate Homes (Orangeville) Inc.",
             "OPERATINGNAME": null,
             "CITY": "CONCORD",
-            "HCRA_INITIALLICENSEDATE": "2015-11-02",
+            "HCRA_INITIALLICENSEDATE": "2015-11-02 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2021-11-03 04:15:29.000 +0000",
-            "Expiry Date": "2021-11-03",
+            "HCRA_LICENSERENEWEDON": "2021-11-03T04:15:29.000Z",
+            "Expiry_Date": "2021-11-03 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "361 Connie Cres., Ste. 200",
             "TELEPHONE": "905/764-1983",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.cachethomes.com",
             "EMAIL": "marilyn@cachethomes.com",
             "ACCOUNTNUMBER": "B44909",
-            "Total Outstanding Amount": 0,
+            "Total_Outstanding_Amount": 0,
             "TAB": 0,
             "BREACH": 0,
             "SUMM_FREEHOLD": 159,
@@ -437,15 +437,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Cachet Orangeville",
-            "Project Status": null,
+            "Condo_Project_Name": "Cachet Orangeville",
+            "Project_Status": "Pending",
             "Location": "ORANGEVILLE",
             "Address": "Hansen Blvd., Parkinson Cres.",
-            "# of Units": 25,
-            "# of Terminations": null,
+            "#_of_Units": 25,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

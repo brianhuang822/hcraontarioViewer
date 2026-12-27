@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B42583",
+            "Account_Number": "B42583",
             "Umbrella": "Longwood Homes",
-            "Umbrella ID": "11962",
-            "VB_NAME": "1180686 Ontario Inc.",
+            "Umbrella_ID": "11962",
+            "VB_Name": "1180686 Ontario Inc.",
             "OPERATINGNAME": null,
             "CITY": "GLOUCESTER",
-            "HCRA_INITIALLICENSEDATE": "2013-02-15",
+            "HCRA_INITIALLICENSEDATE": "2013-02-15 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2017-02-16 13:01:24.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2017-02-16T13:01:24.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1010 Polytek St., Unit 5",
             "TELEPHONE": "613/746-1300",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.longwoodhuilders.com",
             "EMAIL": "g.whissel@longwoodbuilders.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 21,
-            "SUMM_TOTAL": 21,
+            "SUMM_CONDO": 1,
+            "SUMM_TOTAL": 1,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -108,25 +108,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Dorima",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Dorima",
+            "Project_Status": "Completed",
             "Location": "ORLEANS",
             "Address": "2020 Dormina St.",
-            "# of Units": 8,
-            "# of Terminations": null,
+            "#_of_Units": 8,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2015-05-05"
+            "Last_Status_Update": "2015-05-05 00:00:00"
         },
         {
-            "Condo Project Name": "Dorima",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Dorima",
+            "Project_Status": "Completed",
             "Location": "ORLEANS",
             "Address": "2020 Dorima St.",
-            "# of Units": 16,
-            "# of Terminations": null,
+            "#_of_Units": 16,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2014-09-23"
+            "Last_Status_Update": "2014-09-23 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

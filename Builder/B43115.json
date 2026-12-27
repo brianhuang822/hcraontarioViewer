@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B43115",
+            "Account_Number": "B43115",
             "Umbrella": "Geranium Homes",
-            "Umbrella ID": "1484",
-            "VB_NAME": "Geranium Homes (Uptownes) Inc.",
+            "Umbrella_ID": "1484",
+            "VB_Name": "Geranium Homes (Uptownes) Inc.",
             "OPERATINGNAME": null,
             "CITY": "MARKHAM",
-            "HCRA_INITIALLICENSEDATE": "2013-10-02",
+            "HCRA_INITIALLICENSEDATE": "2013-10-02 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2019-10-03 13:00:21.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2019-10-03T13:00:21.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "3190 Steeles Ave. E., Ste. 300",
             "TELEPHONE": "905/477-1177",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.geraniumhomes.com",
             "EMAIL": "boazf@geranium.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 57,
-            "SUMM_CONDO": 80,
-            "SUMM_TOTAL": 137,
+            "SUMM_FREEHOLD": 27,
+            "SUMM_CONDO": 56,
+            "SUMM_TOTAL": 83,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -887,35 +887,36 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Geranium Homes (Uptownes)",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Geranium Homes (Uptownes)",
+            "Project_Status": "Completed",
             "Location": "STOUFFVILLE",
             "Address": "302 John Davis Gate",
-            "# of Units": 30,
-            "# of Terminations": null,
+            "#_of_Units": 30,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-10-13"
+            "Last_Status_Update": "2016-10-13 00:00:00"
         },
         {
-            "Condo Project Name": "Geranium Homes (Uptownes)",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Geranium Homes (Uptownes)",
+            "Project_Status": "Completed",
             "Location": "STOUFFVILLE",
             "Address": "246 John Davis Gate",
-            "# of Units": 24,
-            "# of Terminations": null,
+            "#_of_Units": 24,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-03-23"
+            "Last_Status_Update": "2016-03-23 00:00:00"
         },
         {
-            "Condo Project Name": "Geranium Homes (Uptownes)",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Geranium Homes (Uptownes)",
+            "Project_Status": "Completed",
             "Location": "STOUFFVILLE",
             "Address": "148-248 Glad Park Ave.",
-            "# of Units": 26,
-            "# of Terminations": null,
+            "#_of_Units": 26,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2015-05-28"
+            "Last_Status_Update": "2015-05-28 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

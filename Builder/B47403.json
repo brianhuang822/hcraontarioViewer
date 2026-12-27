@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B47403",
+            "Account_Number": "B47403",
             "Umbrella": "Suburban Homes",
-            "Umbrella ID": "12286084",
-            "VB_NAME": "Brotto Residential Rentals Inc.",
+            "Umbrella_ID": "12286084",
+            "VB_Name": "Brotto Residential Rentals Inc.",
             "OPERATINGNAME": null,
             "CITY": "Tecumseh",
-            "HCRA_INITIALLICENSEDATE": "2019-05-07",
+            "HCRA_INITIALLICENSEDATE": "2019-05-07 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2023-05-08 05:00:20.000 +0000",
-            "Expiry Date": "2023-05-08",
+            "HCRA_LICENSERENEWEDON": "2023-05-08T05:00:20.000Z",
+            "Expiry_Date": "2023-05-08 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1133 Lesperance Road",
             "TELEPHONE": "519-735-1800",
@@ -18,7 +18,7 @@
             "WEBSITEURL": " ",
             "EMAIL": "clefave@brotto.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -139,15 +139,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Fairview",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Fairview",
+            "Project_Status": "Completed",
             "Location": "WINDSOR",
             "Address": " 480 Fairview Blvd. ",
-            "# of Units": 15,
-            "# of Terminations": null,
+            "#_of_Units": 15,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-07-30"
+            "Last_Status_Update": "2020-07-30 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

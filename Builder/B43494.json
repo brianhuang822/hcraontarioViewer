@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B43494",
+            "Account_Number": "B43494",
             "Umbrella": "Falconcrest Homes",
-            "Umbrella ID": "4014",
-            "VB_NAME": "PB Homes Corporation",
+            "Umbrella_ID": "4014",
+            "VB_Name": "PB Homes Corporation",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2014-01-28",
+            "HCRA_INITIALLICENSEDATE": "2014-01-28 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2018-01-29 13:01:16.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2018-01-29T13:01:16.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "955 Wilson Ave., Unit 1",
             "TELEPHONE": "416/638-5980",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.falconcresthomes.com",
             "EMAIL": "jdiluca@dilucagroup.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 105,
+            "SUMM_FREEHOLD": 45,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 105,
+            "SUMM_TOTAL": 45,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -452,5 +452,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

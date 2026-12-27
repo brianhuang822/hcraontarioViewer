@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B40056",
+            "Account_Number": "B40056",
             "Umbrella": "Tribute Communities",
-            "Umbrella ID": "10301",
-            "VB_NAME": "Sussexwest Developments Inc.",
+            "Umbrella_ID": "10301",
+            "VB_Name": "Sussexwest Developments Inc.",
             "OPERATINGNAME": null,
             "CITY": "PICKERING",
-            "HCRA_INITIALLICENSEDATE": "2009-11-16",
+            "HCRA_INITIALLICENSEDATE": "2009-11-16 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2016-08-02 12:01:30.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2016-08-02T12:01:30.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1815 Ironstone Manor, Unit 1",
             "TELEPHONE": "905-839-3500",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.tributecommunities.com",
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 318,
-            "SUMM_TOTAL": 318,
+            "SUMM_CONDO": 3,
+            "SUMM_TOTAL": 3,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -1377,15 +1377,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Residences at RCMI On University",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Residences at RCMI On University",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "426 University Ave.",
-            "# of Units": 318,
-            "# of Terminations": null,
+            "#_of_Units": 318,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2014-05-05"
+            "Last_Status_Update": "2014-05-05 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

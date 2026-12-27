@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B41547",
+            "Account_Number": "B41547",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Aspen Ridge Homes (Richmond II) Ltd.",
+            "Umbrella_ID": null,
+            "VB_Name": "Aspen Ridge Homes (Richmond II) Ltd.",
             "OPERATINGNAME": null,
             "CITY": "CONCORD",
-            "HCRA_INITIALLICENSEDATE": "2011-09-14",
+            "HCRA_INITIALLICENSEDATE": "2011-09-14 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2021-04-02 04:15:24.000 +0000",
-            "Expiry Date": "2021-04-02",
+            "HCRA_LICENSERENEWEDON": "2021-04-02T04:15:24.000Z",
+            "Expiry_Date": "2021-04-02 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "29 Floral Pkwy.",
             "TELEPHONE": "905/669-9292",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.aspenridgehomes.com",
             "EMAIL": "info@aspenridgehomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -86,15 +86,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Studio 2",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Studio 2",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "30 Nelson St.",
-            "# of Units": 411,
-            "# of Terminations": null,
+            "#_of_Units": 411,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-02-08"
+            "Last_Status_Update": "2017-02-08 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

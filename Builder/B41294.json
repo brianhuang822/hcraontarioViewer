@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B41294",
+            "Account_Number": "B41294",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Grand Willow Co-operative Development Corporation",
+            "Umbrella_ID": null,
+            "VB_Name": "Grand Willow Co-operative Development Corporation",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2011-07-11",
+            "HCRA_INITIALLICENSEDATE": "2011-07-11 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2022-05-19 20:41:02.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2022-05-19T20:41:02.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "468 Queen St. E., Ste. 310, P.O. Box 28",
             "TELEPHONE": "416/867-1501",
             "FAX": "416/867-1743",
             "WEBSITEURL": "www.optionsforhomes.ca",
             "EMAIL": "garyb@optionsforhomes.ca",
-            "ACCOUNTNUMBER": "B41294",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 80,
-            "SUMM_TOTAL": 80,
+            "SUMM_CONDO": 21,
+            "SUMM_TOTAL": 21,
             "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -50,15 +50,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Riverfront Condominiums",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Riverfront Condominiums",
+            "Project_Status": "Completed",
             "Location": "CAMBRIDGE",
             "Address": "155 Water St. S.",
-            "# of Units": 80,
-            "# of Terminations": null,
+            "#_of_Units": 80,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-11-24"
+            "Last_Status_Update": "2016-11-24 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

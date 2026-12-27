@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B40259",
+            "Account_Number": "B40259",
             "Umbrella": "Beaverhall Homes",
-            "Umbrella ID": "12326",
-            "VB_NAME": "8 Mercer Street Residences Inc.",
+            "Umbrella_ID": "12326",
+            "VB_Name": "8 Mercer Street Residences Inc.",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2010-03-30",
+            "HCRA_INITIALLICENSEDATE": "2010-03-30 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2018-03-31 12:01:09.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2018-03-31T12:01:09.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "200 King St., W., Box 42, Suite 1602",
             "TELEPHONE": "905-770-9983",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "jrawling@beaverhall.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 412,
-            "SUMM_TOTAL": 412,
+            "SUMM_CONDO": 32,
+            "SUMM_TOTAL": 32,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -355,15 +355,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Mercer",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Mercer",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "8 Mercer St.",
-            "# of Units": 412,
-            "# of Terminations": null,
+            "#_of_Units": 412,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2015-06-09"
+            "Last_Status_Update": "2015-06-09 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B43002",
+            "Account_Number": "B43002",
             "Umbrella": "Brandy Lane Homes",
-            "Umbrella ID": "1459",
-            "VB_NAME": "Wyldewood Development Corporation",
+            "Umbrella_ID": "1459",
+            "VB_Name": "Wyldewood Development Corporation",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2013-08-19",
+            "HCRA_INITIALLICENSEDATE": "2013-08-19 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2018-08-20 12:01:09.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2018-08-20T12:01:09.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "4580 Dufferin St., Ste. 307",
             "TELEPHONE": "416/636-4111",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.brandylanehomes.com",
             "EMAIL": "davidhirsh@brandylanehomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -299,15 +299,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Wylde Wood Cove",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Wylde Wood Cove",
+            "Project_Status": "Completed",
             "Location": "COLLINGWOOD",
             "Address": "  11566- 11616.  Hwy 26. W. ",
-            "# of Units": 177,
-            "# of Terminations": null,
+            "#_of_Units": 177,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-07-31"
+            "Last_Status_Update": "2017-07-31 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

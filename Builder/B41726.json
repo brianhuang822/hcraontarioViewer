@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B41726",
+            "Account_Number": "B41726",
             "Umbrella": "Two Hundred",
-            "Umbrella ID": "12524032",
-            "VB_NAME": "Two Hundred Inc.",
+            "Umbrella_ID": "12524032",
+            "VB_Name": "Two Hundred Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2012-02-22",
+            "HCRA_INITIALLICENSEDATE": "2012-02-22 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2022-02-24 04:15:03.000 +0000",
-            "Expiry Date": "2022-02-23",
+            "HCRA_LICENSERENEWEDON": "2022-02-24T04:15:03.000Z",
+            "Expiry_Date": "2022-02-23 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "59 Waverley Road",
             "TELEPHONE": "416-698-9068",
@@ -18,18 +18,18 @@
             "WEBSITEURL": " ",
             "EMAIL": "karstenriedel@rogers.com",
             "ACCOUNTNUMBER": "B41726",
-            "Total Outstanding Amount": 0,
+            "Total_Outstanding_Amount": 6373.78,
             "TAB": 0,
-            "BREACH": 0,
+            "BREACH": 6373.78,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 24,
             "SUMM_TOTAL": 24,
-            "SUMM_CC": 3,
-            "SUMM_MINOR": 1,
-            "SUMM_MINOR_AMT": 7500,
+            "SUMM_CC": 4,
+            "SUMM_MINOR": 3,
+            "SUMM_MINOR_AMT": 26450,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 7500
+            "SUMM_TOTAL_CLAIMS": 26450
         }
     ],
     "builderPDOs": [
@@ -131,15 +131,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Two Hundred",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Two Hundred",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 200 Woodbine Avenue ",
-            "# of Units": 31,
-            "# of Terminations": null,
+            "Address": "200 Woodbine Avenue",
+            "#_of_Units": 31,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2021-06-22"
+            "Last_Status_Update": "2021-06-22 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

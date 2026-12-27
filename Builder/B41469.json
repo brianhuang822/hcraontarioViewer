@@ -1,26 +1,26 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B41469",
+            "Account_Number": "B41469",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "1772014 Ontario Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "1772014 Ontario Inc.",
             "OPERATINGNAME": null,
             "CITY": "Markham",
-            "HCRA_INITIALLICENSEDATE": "2011-08-31",
+            "HCRA_INITIALLICENSEDATE": "2011-08-31 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2023-06-20 19:45:36.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2023-06-20T19:45:36.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "3985 Highway 7 East",
             "TELEPHONE": "905-940-6286",
             "FAX": "905-940-1573",
             "WEBSITEURL": "www.timesgroupcorp.com",
             "EMAIL": "emily@timesgroupcorp.com",
-            "ACCOUNTNUMBER": "B41469",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 420,
             "SUMM_TOTAL": 420,
@@ -50,15 +50,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Key West",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Key West",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "36 Park Lawn Rd.",
-            "# of Units": 421,
-            "# of Terminations": null,
+            "#_of_Units": 421,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-10-19"
+            "Last_Status_Update": "2016-10-19 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

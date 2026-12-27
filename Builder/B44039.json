@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44039",
+            "Account_Number": "B44039",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Branthaven Aldershot Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Branthaven Aldershot Inc.",
             "OPERATINGNAME": null,
             "CITY": "Burlington",
-            "HCRA_INITIALLICENSEDATE": "2014-11-07",
+            "HCRA_INITIALLICENSEDATE": "2014-11-07 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2023-06-21 22:36:13.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2023-06-21T22:36:13.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "720 Oval Court",
             "TELEPHONE": "905-333-8364",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.branthaven.com",
             "EMAIL": "kfunke@branthaven.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -50,15 +50,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Jazz",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Jazz",
+            "Project_Status": "Completed",
             "Location": "BURLINGTON",
             "Address": " 457 Plains Rd., E. ",
-            "# of Units": 85,
-            "# of Terminations": null,
+            "#_of_Units": 85,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-10-18"
+            "Last_Status_Update": "2016-10-18 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

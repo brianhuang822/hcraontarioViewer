@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B48366",
+            "Account_Number": "B48366",
             "Umbrella": "Your Home Developments",
-            "Umbrella ID": "12539095",
-            "VB_NAME": "Your Home Developments (Finley) Inc.",
+            "Umbrella_ID": "12539095",
+            "VB_Name": "Your Home Developments (Finley) Inc.",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2020-10-22",
+            "HCRA_INITIALLICENSEDATE": "2020-10-22 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2022-10-23 04:15:14.000 +0000",
-            "Expiry Date": "2022-10-23",
+            "HCRA_LICENSERENEWEDON": "2022-10-23T04:15:14.000Z",
+            "Expiry_Date": "2022-10-23 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "4965 Steeles Avenue West",
             "TELEPHONE": "416-745-6686",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "yourhomedevelopments.com",
             "EMAIL": "Karen@yhdev.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 16,
@@ -211,15 +211,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Lakewalk Towns",
-            "Project Status": null,
+            "Condo_Project_Name": "Lakewalk Towns",
+            "Project_Status": "Pending",
             "Location": "AJAX",
             "Address": " 925-937 Fenley Ave. ",
-            "# of Units": 16,
-            "# of Terminations": null,
+            "#_of_Units": 16,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

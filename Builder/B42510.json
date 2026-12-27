@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B42510",
+            "Account_Number": "B42510",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Springcress Ravenhill Common Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Springcress Ravenhill Common Inc.",
             "OPERATINGNAME": null,
             "CITY": "OTTAWA",
-            "HCRA_INITIALLICENSEDATE": "2013-02-01",
+            "HCRA_INITIALLICENSEDATE": "2013-02-01 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2017-02-02 13:00:53.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2017-02-02T13:00:53.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "6 Gurdwara Rd., Ste. 200",
             "TELEPHONE": "613/225-6000",
             "FAX": "613/225-6014",
             "WEBSITEURL": "www.springcress.com",
             "EMAIL": "springcress@bellnet.ca",
-            "ACCOUNTNUMBER": "B42510",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 17,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": 3,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 17,
+            "SUMM_TOTAL": 3,
             "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -72,15 +72,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Ravenhill Common",
-            "Project Status": null,
+            "Condo_Project_Name": "Ravenhill Common",
+            "Project_Status": "Pending",
             "Location": "OTTAWA",
             "Address": "450 Churchill Ave.",
-            "# of Units": 19,
-            "# of Terminations": null,
+            "#_of_Units": 19,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

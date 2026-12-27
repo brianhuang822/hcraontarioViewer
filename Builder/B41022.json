@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B41022",
+            "Account_Number": "B41022",
             "Umbrella": "Mattamy Homes",
-            "Umbrella ID": "3337",
-            "VB_NAME": "Mattamy (Wykland) Limited",
+            "Umbrella_ID": "3337",
+            "VB_Name": "Mattamy (Wykland) Limited",
             "OPERATINGNAME": null,
             "CITY": "VAUGHAN",
-            "HCRA_INITIALLICENSEDATE": "2010-12-21",
+            "HCRA_INITIALLICENSEDATE": "2010-12-21 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2021-09-20 16:45:26.000 +0000",
-            "Expiry Date": "2021-05-21",
+            "HCRA_LICENSERENEWEDON": "2021-09-20T16:45:26.000Z",
+            "Expiry_Date": "2021-05-21 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "7880 Keele St., Ste. 3",
             "TELEPHONE": "905/907-8888",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.mattamyhomes.com",
             "EMAIL": "renee.medeiros@mattamycorp.com ",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 209,
+            "SUMM_FREEHOLD": 105,
             "SUMM_CONDO": 314,
-            "SUMM_TOTAL": 523,
+            "SUMM_TOTAL": 419,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -2036,35 +2036,36 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Condominiums Of Cornell- Phase II",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Condominiums Of Cornell- Phase II",
+            "Project_Status": "Completed",
             "Location": "MARKHAM",
             "Address": " 58 Adam Sellers St. ",
-            "# of Units": 106,
-            "# of Terminations": null,
+            "#_of_Units": 106,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-04-24"
+            "Last_Status_Update": "2020-04-24 00:00:00"
         },
         {
-            "Condo Project Name": "Cornell Centre Condo",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Cornell Centre Condo",
+            "Project_Status": "Completed",
             "Location": "MARKHAM",
-            "Address": " 2 Adam Sellers St. ",
-            "# of Units": 138,
-            "# of Terminations": null,
+            "Address": "2 Adam Sellers St.",
+            "#_of_Units": 138,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-04-09"
+            "Last_Status_Update": "2019-04-09 00:00:00"
         },
         {
-            "Condo Project Name": "Cornell Centre",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Cornell Centre",
+            "Project_Status": "Completed",
             "Location": "MARKHAM",
             "Address": "Bur Oak Ave. & Hwy. 7",
-            "# of Units": 70,
-            "# of Terminations": null,
+            "#_of_Units": 70,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-04-24"
+            "Last_Status_Update": "2018-04-24 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

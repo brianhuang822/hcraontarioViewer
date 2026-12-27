@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B42161",
+            "Account_Number": "B42161",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "2312791 Ontario Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "2312791 Ontario Inc.",
             "OPERATINGNAME": null,
             "CITY": "OTTAWA",
-            "HCRA_INITIALLICENSEDATE": "2012-07-18",
+            "HCRA_INITIALLICENSEDATE": "2012-07-18 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2016-08-24 21:22:32.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2016-08-24T21:22:32.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "123 Armstrong St.",
             "TELEPHONE": "613/293-5734",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "bhatt_neel@hotmail.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 3,
+            "SUMM_FREEHOLD": 1,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 3,
+            "SUMM_TOTAL": 1,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -85,5 +85,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

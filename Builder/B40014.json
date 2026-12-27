@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B40014",
+            "Account_Number": "B40014",
             "Umbrella": "JTC",
-            "Umbrella ID": "12387096",
-            "VB_NAME": "Jacques Trudel Construction Inc.",
+            "Umbrella_ID": "12387096",
+            "VB_Name": "Jacques Trudel Construction Inc.",
             "OPERATINGNAME": null,
             "CITY": "Timmins",
-            "HCRA_INITIALLICENSEDATE": "2009-11-12",
+            "HCRA_INITIALLICENSEDATE": "2009-11-12 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2022-11-14 04:15:16.000 +0000",
-            "Expiry Date": "2022-11-13",
+            "HCRA_LICENSERENEWEDON": "2022-11-14T04:15:16.000Z",
+            "Expiry_Date": "2022-11-13 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "440 Dalton Road",
             "TELEPHONE": "705-268-3538",
@@ -18,12 +18,12 @@
             "WEBSITEURL": "www.JacquesTrudelConstruction.com",
             "EMAIL": "trudelco@ntl.sympatico.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 2,
+            "SUMM_FREEHOLD": 1,
             "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 2,
+            "SUMM_TOTAL": 1,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -104,5 +104,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B43348",
+            "Account_Number": "B43348",
             "Umbrella": "Aventus Development",
-            "Umbrella ID": "12540211",
-            "VB_NAME": "2371632 Ontario Inc.",
+            "Umbrella_ID": "12540211",
+            "VB_Name": "2371632 Ontario Inc.",
             "OPERATINGNAME": null,
             "CITY": "BURLINGTON",
-            "HCRA_INITIALLICENSEDATE": "2014-01-02",
+            "HCRA_INITIALLICENSEDATE": "2014-01-02 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2022-04-13 02:17:36.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2022-04-13T02:17:36.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1418 Ontario St.",
             "TELEPHONE": "905/304-6200",
@@ -18,7 +18,7 @@
             "WEBSITEURL": " ",
             "EMAIL": "jason@riserealestate.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -151,15 +151,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Icon Residences",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Icon Residences",
+            "Project_Status": "Completed",
             "Location": "WATERLOO",
-            "Address": " 330 Phillip St. ",
-            "# of Units": 624,
-            "# of Terminations": null,
+            "Address": "330 Phillip St.",
+            "#_of_Units": 624,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-04-18"
+            "Last_Status_Update": "2017-04-18 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

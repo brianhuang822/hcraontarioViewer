@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B43975",
+            "Account_Number": "B43975",
             "Umbrella": "Context",
-            "Umbrella ID": "11848069",
-            "VB_NAME": "Yorkdale Residences Inc.",
+            "Umbrella_ID": "11848069",
+            "VB_Name": "Yorkdale Residences Inc.",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2014-09-12",
+            "HCRA_INITIALLICENSEDATE": "2014-09-12 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2020-10-27 13:10:31.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2020-10-27T13:10:31.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "229 Yonge St., Ste. 500",
             "TELEPHONE": "416/863-0202",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.theyorkdalecondos.com",
             "EMAIL": "nthiessen@context.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -347,15 +347,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Yorkdale Condominiums",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Yorkdale Condominiums",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
-            "Address": " 160 Flemington Rd. ",
-            "# of Units": 314,
-            "# of Terminations": null,
+            "Address": "160 Flemington Rd.",
+            "#_of_Units": 314,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-07-10"
+            "Last_Status_Update": "2019-07-10 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

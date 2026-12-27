@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46820",
+            "Account_Number": "B46820",
             "Umbrella": "ASLL",
-            "Umbrella ID": "12552756",
-            "VB_NAME": "Dania Projects Development Inc.",
+            "Umbrella_ID": "12552756",
+            "VB_Name": "Dania Projects Development Inc.",
             "OPERATINGNAME": null,
             "CITY": "Mississauga",
-            "HCRA_INITIALLICENSEDATE": "2018-06-11",
+            "HCRA_INITIALLICENSEDATE": "2018-06-11 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2023-06-12 05:00:11.000 +0000",
-            "Expiry Date": "2023-06-12",
+            "HCRA_LICENSERENEWEDON": "2023-06-12T05:00:11.000Z",
+            "Expiry_Date": "2023-06-12 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "2255 Dundas Street West",
             "TELEPHONE": "905-334-0106",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.daniaprojects.com",
             "EMAIL": "ahmed@daniaprojects.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 5,
             "SUMM_TOTAL": 5,
             "SUMM_CC": 2,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_MINOR": 1,
+            "SUMM_MINOR_AMT": 9479.11,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 9479.11
         }
     ],
     "builderPDOs": [
@@ -126,15 +126,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "255 Woolwich Street",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "255 Woolwich Street",
+            "Project_Status": "Completed",
             "Location": "WATERLOO",
             "Address": " 255 Woolwich St. ",
-            "# of Units": 8,
-            "# of Terminations": null,
+            "#_of_Units": 8,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-12-30"
+            "Last_Status_Update": "2020-12-30 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

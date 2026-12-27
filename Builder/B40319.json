@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B40319",
+            "Account_Number": "B40319",
             "Umbrella": "Will-O Homes",
-            "Umbrella ID": "12476555",
-            "VB_NAME": "Will-O Homes (H.D.) Inc.",
+            "Umbrella_ID": "12476555",
+            "VB_Name": "Will-O Homes (H.D.) Inc.",
             "OPERATINGNAME": null,
             "CITY": "PETERSBURG",
-            "HCRA_INITIALLICENSEDATE": "2010-04-21",
+            "HCRA_INITIALLICENSEDATE": "2010-04-21 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2012-04-23 15:01:01.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2012-04-23T15:01:01.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "55 Reinhart Pl., P.O. Box 187",
             "TELEPHONE": "519/214-0163",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "willohomes.com",
             "EMAIL": "sales@willohomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -169,25 +169,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Howe Drive",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Howe Drive",
+            "Project_Status": "Completed",
             "Location": "KITCHENER",
             "Address": "38 Howe Dr.",
-            "# of Units": 12,
-            "# of Terminations": null,
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2011-05-04"
+            "Last_Status_Update": "2011-05-04 00:00:00"
         },
         {
-            "Condo Project Name": "Howe Drive",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Howe Drive",
+            "Project_Status": "Completed",
             "Location": "KITCHENER",
             "Address": "38 Howe Dr.",
-            "# of Units": 12,
-            "# of Terminations": null,
+            "#_of_Units": 12,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2011-01-07"
+            "Last_Status_Update": "2011-01-07 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

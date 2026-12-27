@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44305",
+            "Account_Number": "B44305",
             "Umbrella": "Del Ridge Homes",
-            "Umbrella ID": "12538303",
-            "VB_NAME": "Del Ridge (East Markham I) Inc.",
+            "Umbrella_ID": "12538303",
+            "VB_Name": "Del Ridge (East Markham I) Inc.",
             "OPERATINGNAME": null,
             "CITY": "MARKHAM",
-            "HCRA_INITIALLICENSEDATE": "2015-04-02",
+            "HCRA_INITIALLICENSEDATE": "2015-04-02 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2019-04-03 13:00:03.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2019-04-03T13:00:03.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "200 Cachet Woods Crt., Ste.303",
             "TELEPHONE": "905/887-4552",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.delridgehomes.com",
             "EMAIL": "info@delridgehomes.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -225,15 +225,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Greenlife East Markham",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Greenlife East Markham",
+            "Project_Status": "Completed",
             "Location": "MARKHAM",
             "Address": "7325 Markham Rd.",
-            "# of Units": 261,
-            "# of Terminations": null,
+            "#_of_Units": 261,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2018-04-25"
+            "Last_Status_Update": "2018-04-25 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

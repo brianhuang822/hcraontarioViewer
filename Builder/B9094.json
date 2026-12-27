@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B9094",
+            "Account_Number": "B9094",
             "Umbrella": "Camrost-Felcorp",
-            "Umbrella ID": "1462",
-            "VB_NAME": "Cam-Valley Developments Ltd.",
+            "Umbrella_ID": "1462",
+            "VB_Name": "Cam-Valley Developments Ltd.",
             "OPERATINGNAME": "Camrost 2000/felcorp",
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "1988-02-19",
+            "HCRA_INITIALLICENSEDATE": "1988-02-19 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "1993-02-21 10:59:58.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "1993-02-21T10:59:58.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "250 Davisville Avenue",
             "TELEPHONE": "(905)738-8700",
@@ -18,18 +18,18 @@
             "WEBSITEURL": "www.camrost-felcorp.com",
             "EMAIL": "lgibson@camrost.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -499,25 +499,26 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "TOWN MANORS OF SAWMILL VALLEY",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "TOWN MANORS OF SAWMILL VALLEY",
+            "Project_Status": "Completed",
             "Location": "MISSISSAUGA",
             "Address": "1905 Broad Hollow Gate",
-            "# of Units": 55,
-            "# of Terminations": null,
+            "#_of_Units": 55,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1995-10-03"
+            "Last_Status_Update": "1995-10-03 00:00:00"
         },
         {
-            "Condo Project Name": "GRANITE GATES",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "GRANITE GATES",
+            "Project_Status": "Completed",
             "Location": "MISSISSAUGA",
             "Address": "1800 The College Wy.",
-            "# of Units": 154,
-            "# of Terminations": null,
+            "#_of_Units": 154,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "1991-10-03"
+            "Last_Status_Update": "1991-10-03 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

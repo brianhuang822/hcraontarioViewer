@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B42319",
+            "Account_Number": "B42319",
             "Umbrella": "Tribute Communities",
-            "Umbrella ID": "10301",
-            "VB_NAME": "Tribute (College Street) Limited",
+            "Umbrella_ID": "10301",
+            "VB_Name": "Tribute (College Street) Limited",
             "OPERATINGNAME": null,
             "CITY": "PICKERING",
-            "HCRA_INITIALLICENSEDATE": "2012-09-20",
+            "HCRA_INITIALLICENSEDATE": "2012-09-20 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2018-08-02 12:01:21.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2018-08-02T12:01:21.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1815 Ironstone Manor, Unit 1",
             "TELEPHONE": "905/839-3500",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.tributecommunities.com",
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -1377,15 +1377,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The College Condominium At Spadina",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The College Condominium At Spadina",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "297 College St.",
-            "# of Units": 226,
-            "# of Terminations": null,
+            "#_of_Units": 226,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-11-02"
+            "Last_Status_Update": "2016-11-02 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

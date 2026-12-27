@@ -1,30 +1,30 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44917",
+            "Account_Number": "B44917",
             "Umbrella": "Royal Pine Homes",
-            "Umbrella ID": "3335",
-            "VB_NAME": "Braylea Investments Inc.",
+            "Umbrella_ID": "3335",
+            "VB_Name": "Braylea Investments Inc.",
             "OPERATINGNAME": null,
             "CITY": "Woobridge",
-            "HCRA_INITIALLICENSEDATE": "2015-11-06",
+            "HCRA_INITIALLICENSEDATE": "2015-11-06 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2022-11-08 04:15:15.000 +0000",
-            "Expiry Date": "2022-11-07",
+            "HCRA_LICENSERENEWEDON": "2022-11-08T04:15:15.000Z",
+            "Expiry_Date": "2022-11-07 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "3550 Langstaff Rd, Ste 200",
             "TELEPHONE": "416-213-7181",
             "FAX": "905-856-6543",
             "WEBSITEURL": "www.royalpinehomes.com",
             "EMAIL": "nick@royalpinehomes.com",
-            "ACCOUNTNUMBER": "B44917",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 150,
             "SUMM_TOTAL": 150,
-            "SUMM_CC": 0,
+            "SUMM_CC": 1,
             "SUMM_MINOR": 1,
             "SUMM_MINOR_AMT": 500.22,
             "SUMM_MAJOR": 0,
@@ -535,15 +535,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Hampton Place",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Hampton Place",
+            "Project_Status": "Completed",
             "Location": "STOUFFVILLE",
             "Address": "25 Baker Hill Blvd.",
-            "# of Units": 156,
-            "# of Terminations": null,
+            "#_of_Units": 156,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-08-20"
+            "Last_Status_Update": "2020-08-20 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

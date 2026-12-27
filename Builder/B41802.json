@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B41802",
+            "Account_Number": "B41802",
             "Umbrella": "Forest Hill Homes",
-            "Umbrella ID": "11658980",
-            "VB_NAME": "609 Avenue Toronto Developments Ltd.",
+            "Umbrella_ID": "11658980",
+            "VB_Name": "609 Avenue Toronto Developments Ltd.",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2012-06-20",
+            "HCRA_INITIALLICENSEDATE": "2012-06-20 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2023-06-21 05:00:12.000 +0000",
-            "Expiry Date": "2023-06-21",
+            "HCRA_LICENSERENEWEDON": "2023-06-21T05:00:12.000Z",
+            "Expiry_Date": "2023-06-21 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "2700 Dufferin Street, Unit 34",
             "TELEPHONE": "416-787-0256",
@@ -18,7 +18,7 @@
             "WEBSITEURL": " ",
             "EMAIL": "general@statebuild.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -396,15 +396,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "609 Avenue Road",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "609 Avenue Road",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": " 609 Avenue Rd. ",
-            "# of Units": 161,
-            "# of Terminations": null,
+            "#_of_Units": 161,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-09-03"
+            "Last_Status_Update": "2020-09-03 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B40228",
+            "Account_Number": "B40228",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "7296282 Canada Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "7296282 Canada Inc.",
             "OPERATINGNAME": null,
             "CITY": "CUMBERLAND",
-            "HCRA_INITIALLICENSEDATE": "2010-02-17",
+            "HCRA_INITIALLICENSEDATE": "2010-02-17 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2021-07-18 04:15:11.000 +0000",
-            "Expiry Date": "2021-07-18",
+            "HCRA_LICENSERENEWEDON": "2021-07-18T04:15:11.000Z",
+            "Expiry_Date": "2021-07-18 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1511 Creagan Crt.",
             "TELEPHONE": "613-859-2416",
@@ -18,12 +18,12 @@
             "WEBSITEURL": " ",
             "EMAIL": "richdesjard@rogers.com",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 27,
+            "SUMM_FREEHOLD": 17,
             "SUMM_CONDO": 26,
-            "SUMM_TOTAL": 53,
+            "SUMM_TOTAL": 43,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -65,35 +65,36 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Condos des B\u00e9n\u00e9voles",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Condos des Bénévoles",
+            "Project_Status": "Completed",
             "Location": "LIMOGES",
-            "Address": "48 Rue Des B\u00e9n\u00e9voles",
-            "# of Units": 40,
-            "# of Terminations": null,
+            "Address": "48 Rue Des Bénévoles",
+            "#_of_Units": 40,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-11-29"
+            "Last_Status_Update": "2017-11-29 00:00:00"
         },
         {
-            "Condo Project Name": "Desjardins Condos",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Desjardins Condos",
+            "Project_Status": "Completed",
             "Location": "LIMOGES",
             "Address": "41 Main St.",
-            "# of Units": 11,
-            "# of Terminations": null,
+            "#_of_Units": 11,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2011-08-09"
+            "Last_Status_Update": "2011-08-09 00:00:00"
         },
         {
-            "Condo Project Name": "Condos Desjardins -Limoges",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Condos Desjardins -Limoges",
+            "Project_Status": "Completed",
             "Location": "LIMOGES",
             "Address": "39 Main St.",
-            "# of Units": 11,
-            "# of Terminations": null,
+            "#_of_Units": 11,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2011-01-10"
+            "Last_Status_Update": "2011-01-10 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

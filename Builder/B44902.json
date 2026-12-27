@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44902",
+            "Account_Number": "B44902",
             "Umbrella": "Ideal Group",
-            "Umbrella ID": "12538701",
-            "VB_NAME": "Ideal (MM) Developments Inc.",
+            "Umbrella_ID": "12538701",
+            "VB_Name": "Ideal (MM) Developments Inc.",
             "OPERATINGNAME": null,
             "CITY": "Markham",
-            "HCRA_INITIALLICENSEDATE": "2015-11-06",
+            "HCRA_INITIALLICENSEDATE": "2015-11-06 00:00:00",
             "LICENCE_STATUS": "Refused",
-            "HCRA_LICENSERENEWEDON": "2023-07-13 20:57:49.000 +0000",
-            "Expiry Date": "2021-04-06",
+            "HCRA_LICENSERENEWEDON": "2023-07-13T20:57:49.000Z",
+            "Expiry_Date": "2021-04-06 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1100 Rodick Road",
             "TELEPHONE": "416-754-3500",
@@ -18,14 +18,14 @@
             "WEBSITEURL": "www.idealdevelopments.com",
             "EMAIL": "shaji@idealdevelopments.com",
             "ACCOUNTNUMBER": "B44902",
-            "Total Outstanding Amount": 918045.81,
+            "Total_Outstanding_Amount": 918045.81,
             "TAB": 0,
             "BREACH": 918045.81,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 0,
             "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 14,
+            "SUMM_CC": 14,
+            "SUMM_MINOR": 8,
             "SUMM_MINOR_AMT": 784990,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
@@ -122,15 +122,43 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Richmond Towns",
-            "Project Status": null,
+            "Condo_Project_Name": "Richmond Towns",
+            "Project_Status": "Pending",
             "Location": "RICHMOND HILL",
             "Address": " 219,227 Major MacKenzie Dr. E. ",
-            "# of Units": 11,
-            "# of Terminations": null,
+            "#_of_Units": 11,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": [
+        {
+            "NOP_ID": "42",
+            "LICENCE_NUMBER": "B44902",
+            "VB_IN_COMPLIANCE": "false",
+            "LICENCE_ACTION": "NOP Not to Renew",
+            "STATUS_REASON": "Refused",
+            "LICENSE_STATUS_DISPLAY_OBD": "Refused",
+            "LICENSE_STATUS_SEQ": "3",
+            "LIC_ACTN_RNK": "1",
+            "DUE_DATE": "2021-09-09T00:00:00.000Z",
+            "COMPLETED_BY": "16e20b64-0e51-eb11-bb23-0022486d7ec8",
+            "CREATED_ON_DATE": "2024-10-11T00:00:00.000Z",
+            "SHOW_ON_OBD_FLAG": "true",
+            "LIC_JOIN_FLAG": "true",
+            "DATE_ISSUED": "2021-09-09T00:00:00.000Z",
+            "PROFILE_BANNER": "LICENSE REFUSED",
+            "CUSTOMER_VALUE": "Ideal (MM) Developments Inc.",
+            "OBD_HEADER_VALUE": "NOTICE TO REFUSE",
+            "ACTION_VALUE": "NOP Not to Renew",
+            "DOCUMENT_NAME": "Notice of Proposal to Refuse to Renew",
+            "SHAREPOINT_URL": "https://hcraontario.sharepoint.com/:b:/s/CRMProdPublic/IQC96q7I6iicR7vImOq8NB6cAZaz3iv5HMSdVW0hYBbiF9g",
+            "SYS_CREATION_USERID": "sqladminuser",
+            "SYS_CREATION_TS": "2026-12-27T04:56:59.643Z",
+            "SYS_LAST_MODIFIED_USERID": "sqladminuser",
+            "SYS_LAST_MODIFIED_TS": "2026-12-27T04:56:59.643Z"
+        }
+    ]
 }

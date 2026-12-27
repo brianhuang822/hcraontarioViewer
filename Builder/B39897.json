@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B39897",
+            "Account_Number": "B39897",
             "Umbrella": "Lanterra Developments",
-            "Umbrella ID": "12380291",
-            "VB_NAME": "The Riverhouse at the Old Mill Limited",
+            "Umbrella_ID": "12380291",
+            "VB_Name": "The Riverhouse at the Old Mill Limited",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2009-10-06",
+            "HCRA_INITIALLICENSEDATE": "2009-10-06 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2016-10-28 00:06:18.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2016-10-28T00:06:18.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "2811 Dufferin St.",
             "TELEPHONE": "416/635-7424",
             "FAX": "416/619-3558",
             "WEBSITEURL": "www.lanterradevelopments.com",
             "EMAIL": "mmandelbaum@lanterradev.com",
-            "ACCOUNTNUMBER": "B39897",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 98,
-            "SUMM_TOTAL": 98,
+            "SUMM_CONDO": 4,
+            "SUMM_TOTAL": 4,
             "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -319,15 +319,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Riverhouse at the Old Mill",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Riverhouse at the Old Mill",
+            "Project_Status": "Completed",
             "Location": "ETOBICOKE",
             "Address": "30 Old Mill Rd.",
-            "# of Units": 101,
-            "# of Terminations": null,
+            "#_of_Units": 101,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2014-10-01"
+            "Last_Status_Update": "2014-10-01 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

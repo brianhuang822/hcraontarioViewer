@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B60578",
+            "Account_Number": "B60578",
             "Umbrella": "Stateview Homes",
-            "Umbrella ID": "12545762",
-            "VB_NAME": "Stateview Homes (Minu Towns) Inc.",
+            "Umbrella_ID": "12545762",
+            "VB_Name": "Stateview Homes (Minu Towns) Inc.",
             "OPERATINGNAME": "Stateview Homes (Minu Towns) Inc.",
             "CITY": "Woodbridge",
-            "HCRA_INITIALLICENSEDATE": "2021-09-01",
+            "HCRA_INITIALLICENSEDATE": "2021-09-01 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2023-09-02 05:00:04.000 +0000",
-            "Expiry Date": "2023-09-02",
+            "HCRA_LICENSERENEWEDON": "2023-09-02T05:00:04.000Z",
+            "Expiry_Date": "2023-09-02 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "410 Chrislea Road",
             "TELEPHONE": "905-851-1849",
             "FAX": null,
             "WEBSITEURL": "https://stateviewhomes.com/",
             "EMAIL": "daniel@stateviewhomes.com",
-            "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
-            "TAB": null,
-            "BREACH": null,
+            "ACCOUNTNUMBER": "B60578",
+            "Total_Outstanding_Amount": 15473319.04,
+            "TAB": 0,
+            "BREACH": 15473319.04,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 0,
             "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
+            "SUMM_CC": 143,
+            "SUMM_MINOR": 143,
+            "SUMM_MINOR_AMT": 13230713.2,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_TOTAL_CLAIMS": 13230713.2
         }
     ],
     "builderPDOs": [
@@ -83,7 +83,47 @@
             "PDO_CONTACT_INFO": "905-851-1849"
         }
     ],
-    "builderConvictions": [],
+    "builderConvictions": [
+        {
+            "CHARGE_ID": "50000467-CHA003",
+            "CHARGE_AGAINST": "Stateview Homes (Minu Towns) Inc.",
+            "CHARGE_DATE": "4/22/2025",
+            "DISPOSITION_DATE": null,
+            "THE_FINE_": null,
+            "CHARGE_TYPE": "NHCLA-Section 71(1)(b) - Fails to comply with Condition of License - representing 131 homes",
+            "VICTIM_SURCHARGE_AMOUNT_": null,
+            "CHARGE_CREATE_DATE": null,
+            "DISPOSITION_TYPE": null,
+            "INVESTIGATION_": "50000467",
+            "ORGANIZATION_NAME": null,
+            "PERSON_NAME": null,
+            "CITY_OFFENCE": "Markham ON",
+            "CITY_DEFENCE": "Woodbridge ON",
+            "VB_NUMBER": "B60578",
+            "PERSON_ID": null,
+            "IS_VB_IN_OBD": "Y",
+            "IS_PERSON_IN_OBD": null,
+            "IS_ORGANIZATION_IN_OBD": null,
+            "ORGANIZATION_ID": null,
+            "LABEL": null,
+            "OFFENSE_LOWER_MUNICIPALITY_NAME": null,
+            "INFORMATION_NUMBER": null,
+            "DEFENDANT_FIRST_NAME": null,
+            "DEFENDANT_LAST_NAME": null,
+            "CONVICTION_DESCRIPTION": null,
+            "FROM_OFFENCE_DATE": null,
+            "TO_OFFENCE_DATE": null,
+            "RESULT_FROM_TRIAL": null,
+            "TOTAL_FINE_AMOUNT": null,
+            "FINE_AMOUNT_ON_APPEAL": null,
+            "CHARGE_TIME": null,
+            "PROBATION_ORDER": null,
+            "PROBATION_TERM": null,
+            "UNDER_APPEAL": null,
+            "UMBRELLA": null,
+            "UMBRELLA_ID": null
+        }
+    ],
     "builderMembers": [
         {
             "Account Number": "B60578",
@@ -328,15 +368,43 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Minu Towns",
-            "Project Status": null,
+            "Condo_Project_Name": "Minu Towns",
+            "Project_Status": "Pending",
             "Location": "MARKHAM",
             "Address": " 0 Ninth line ",
-            "# of Units": 147,
-            "# of Terminations": null,
+            "#_of_Units": 147,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": [
+        {
+            "NOP_ID": "6",
+            "LICENCE_NUMBER": "B60578",
+            "VB_IN_COMPLIANCE": "false",
+            "LICENCE_ACTION": "NOP Suspension",
+            "STATUS_REASON": "Expired",
+            "LICENSE_STATUS_DISPLAY_OBD": "Expired",
+            "LICENSE_STATUS_SEQ": "3",
+            "LIC_ACTN_RNK": "1",
+            "DUE_DATE": "2023-06-19T00:00:00.000Z",
+            "COMPLETED_BY": null,
+            "CREATED_ON_DATE": "2024-10-11T00:00:00.000Z",
+            "SHOW_ON_OBD_FLAG": "true",
+            "LIC_JOIN_FLAG": "true",
+            "DATE_ISSUED": "2023-06-19T00:00:00.000Z",
+            "PROFILE_BANNER": "LICENSE EXPIRED DURING SUSPENSION",
+            "CUSTOMER_VALUE": "Stateview Homes (Minu Towns) Inc.",
+            "OBD_HEADER_VALUE": "SUSPENSION ORDER",
+            "ACTION_VALUE": "NOP Suspension",
+            "DOCUMENT_NAME": "Notice of Proposal to Suspend",
+            "SHAREPOINT_URL": "https://hcraontario.sharepoint.com/:b:/s/CRMProdPublic/IQBB0GPUwK3US4p4q_vkmOxZAStbC4vqPBHvIPC84o0oHms",
+            "SYS_CREATION_USERID": "sqladminuser",
+            "SYS_CREATION_TS": "2026-12-27T04:56:59.643Z",
+            "SYS_LAST_MODIFIED_USERID": "sqladminuser",
+            "SYS_LAST_MODIFIED_TS": "2026-12-27T04:56:59.643Z"
+        }
+    ]
 }

@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B46176",
+            "Account_Number": "B46176",
             "Umbrella": "Madison Homes",
-            "Umbrella ID": "11757137",
-            "VB_NAME": "Madison Liverpool Limited",
+            "Umbrella_ID": "11757137",
+            "VB_Name": "Madison Liverpool Limited",
             "OPERATINGNAME": null,
             "CITY": "Toronto",
-            "HCRA_INITIALLICENSEDATE": "2017-05-03",
+            "HCRA_INITIALLICENSEDATE": "2017-05-03 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2022-05-04 04:15:19.000 +0000",
-            "Expiry Date": "2022-05-04",
+            "HCRA_LICENSERENEWEDON": "2022-05-04T04:15:19.000Z",
+            "Expiry_Date": "2022-05-04 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "369 Rimrock Road",
             "TELEPHONE": "416-661-4000",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.madisonhomes.ca",
             "EMAIL": "jhasserjian@madisongroup.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 67,
@@ -381,15 +381,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Frenchman's Bay, Pickering",
-            "Project Status": null,
+            "Condo_Project_Name": "Frenchman's Bay, Pickering",
+            "Project_Status": "Pending",
             "Location": "PICKERING",
             "Address": "747 Liverpool Rd.",
-            "# of Units": 67,
-            "# of Terminations": null,
+            "#_of_Units": 67,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": null
+            "Last_Status_Update": ""
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

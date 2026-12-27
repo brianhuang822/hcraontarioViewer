@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B43228",
+            "Account_Number": "B43228",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Urlando Management Design Build Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Urlando Management Design Build Inc.",
             "OPERATINGNAME": null,
             "CITY": "MISSISSAUGA",
-            "HCRA_INITIALLICENSEDATE": "2015-01-05",
+            "HCRA_INITIALLICENSEDATE": "2015-01-05 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2017-03-17 12:01:30.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2017-03-17T12:01:30.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1469 Chasehurst Drive",
             "TELEPHONE": "905/826-5812",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.umdesign.ca",
             "EMAIL": "rocco@umdesign.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 1,
@@ -59,8 +59,8 @@
         {
             "CHARGE_ID": "CHA108067",
             "CHARGE_AGAINST": "Urlando Management Design Build Inc",
-            "CHARGE_DATE": "2013-10-24",
-            "DISPOSITION_DATE": "2014-10-07",
+            "CHARGE_DATE": "10/24/2013",
+            "DISPOSITION_DATE": "10/7/2014",
             "THE_FINE_": "2500",
             "CHARGE_TYPE": "ONHWPA - Sec 6 - Illegally acted as a Builder of a New Home",
             "VICTIM_SURCHARGE_AMOUNT_": "625",
@@ -68,7 +68,7 @@
             "DISPOSITION_TYPE": "Convicted Fine",
             "INVESTIGATION_": "9325977",
             "ORGANIZATION_NAME": "Urlando Management Design Build Inc.",
-            "PERSON_NAME": " ",
+            "PERSON_NAME": null,
             "CITY_OFFENCE": "Innisfil, ON",
             "CITY_DEFENCE": "Mississauga, ON",
             "VB_NUMBER": "B43228",
@@ -83,7 +83,7 @@
             "DEFENDANT_FIRST_NAME": "NULL",
             "DEFENDANT_LAST_NAME": "NULL",
             "CONVICTION_DESCRIPTION": "ONHWPA - Sec 6 - Illegally acted as a Builder of a New Home",
-            "FROM_OFFENCE_DATE": "2012-05-03",
+            "FROM_OFFENCE_DATE": "5/3/2012",
             "TO_OFFENCE_DATE": "NULL",
             "RESULT_FROM_TRIAL": "No",
             "TOTAL_FINE_AMOUNT": "3125",
@@ -111,5 +111,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

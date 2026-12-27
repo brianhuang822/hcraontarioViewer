@@ -1,26 +1,26 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B42656",
+            "Account_Number": "B42656",
             "Umbrella": "Royal Park Homes",
-            "Umbrella ID": "3298",
-            "VB_NAME": "Southwynd Estates Inc.",
+            "Umbrella_ID": "3298",
+            "VB_Name": "Southwynd Estates Inc.",
             "OPERATINGNAME": null,
             "CITY": "WOODBRIDGE",
-            "HCRA_INITIALLICENSEDATE": "2013-03-15",
+            "HCRA_INITIALLICENSEDATE": "2013-03-15 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2022-03-16 04:15:04.000 +0000",
-            "Expiry Date": "2022-03-16",
+            "HCRA_LICENSERENEWEDON": "2022-03-16T04:15:04.000Z",
+            "Expiry_Date": "2022-03-16 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "65 Royalpark Way",
             "TELEPHONE": "416/736-8635",
             "FAX": "905/850-2405",
             "WEBSITEURL": "www.royalpark.com",
             "EMAIL": "caugurusa@royalpark.com",
-            "ACCOUNTNUMBER": "B42656",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 81,
             "SUMM_TOTAL": 81,
@@ -405,15 +405,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Baker Street Residences",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Baker Street Residences",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "396-404 Hopewell Ave.",
-            "# of Units": 81,
-            "# of Terminations": null,
+            "#_of_Units": 81,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-12-15"
+            "Last_Status_Update": "2017-12-15 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

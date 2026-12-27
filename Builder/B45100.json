@@ -1,26 +1,26 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B45100",
+            "Account_Number": "B45100",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Canal Lofts Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Canal Lofts Inc.",
             "OPERATINGNAME": null,
             "CITY": "Ottawa",
-            "HCRA_INITIALLICENSEDATE": "2016-06-13",
+            "HCRA_INITIALLICENSEDATE": "2016-06-13 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2019-06-14 13:00:01.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2019-06-14T13:00:01.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1937 Porto Rollo Boulevard, P.O. Box 17057",
             "TELEPHONE": "613-255-5065",
             "FAX": "613/230-5282",
             "WEBSITEURL": "surfacecondos.com",
             "EMAIL": "info@surfacedevelopments.com",
-            "ACCOUNTNUMBER": "B45100",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 23,
             "SUMM_TOTAL": 23,
@@ -50,15 +50,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Canal Lofts",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Canal Lofts",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
-            "Address": " 47 Havelock St. ",
-            "# of Units": 23,
-            "# of Terminations": null,
+            "Address": "47 Havelock St.",
+            "#_of_Units": 23,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-03-08"
+            "Last_Status_Update": "2019-03-08 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

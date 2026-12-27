@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B40556",
+            "Account_Number": "B40556",
             "Umbrella": "Willowfield Homes",
-            "Umbrella ID": "12289061",
-            "VB_NAME": "Norstar Portrait Inc.",
+            "Umbrella_ID": "12289061",
+            "VB_Name": "Norstar Portrait Inc.",
             "OPERATINGNAME": null,
             "CITY": "CONCORD",
-            "HCRA_INITIALLICENSEDATE": "2010-06-23",
+            "HCRA_INITIALLICENSEDATE": "2010-06-23 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2020-10-27 13:29:59.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2020-10-27T13:29:59.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "7077 Keele St., Ste. 102",
             "TELEPHONE": "905-738-0754",
@@ -18,18 +18,18 @@
             "WEBSITEURL": " ",
             "EMAIL": "cdcruz@norstarcan.com",
             "ACCOUNTNUMBER": "B40556",
-            "Total Outstanding Amount": 179400.53,
-            "TAB": 179400.53,
+            "Total_Outstanding_Amount": 3638.31,
+            "TAB": 3638.31,
             "BREACH": 0,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 38,
-            "SUMM_TOTAL": 38,
-            "SUMM_CC": 2,
-            "SUMM_MINOR": 1,
-            "SUMM_MINOR_AMT": 5584.38,
+            "SUMM_CONDO": 12,
+            "SUMM_TOTAL": 12,
+            "SUMM_CC": 1,
+            "SUMM_MINOR": 0,
+            "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 0,
             "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 5584.38
+            "SUMM_TOTAL_CLAIMS": 0
         }
     ],
     "builderPDOs": [
@@ -180,15 +180,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Portrait",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Portrait",
+            "Project_Status": "Completed",
             "Location": "TORONTO",
             "Address": "701 Sheppard Ave. W.",
-            "# of Units": 199,
-            "# of Terminations": null,
+            "#_of_Units": 199,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2014-01-28"
+            "Last_Status_Update": "2014-01-28 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

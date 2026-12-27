@@ -1,35 +1,35 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B43524",
+            "Account_Number": "B43524",
             "Umbrella": "Surface Developments",
-            "Umbrella ID": "12541059",
-            "VB_NAME": "Hampton Park Lofts Inc.",
+            "Umbrella_ID": "12541059",
+            "VB_Name": "Hampton Park Lofts Inc.",
             "OPERATINGNAME": null,
             "CITY": "OTTAWA",
-            "HCRA_INITIALLICENSEDATE": "2014-03-14",
+            "HCRA_INITIALLICENSEDATE": "2014-03-14 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2017-03-15 12:01:08.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2017-03-15T12:01:08.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "61 Forest Hill Ave.",
             "TELEPHONE": "613/233-4210",
             "FAX": "613/230-5282",
             "WEBSITEURL": "www.surfacedevelopments.com",
             "EMAIL": "jakub@surfacedevelopments.com",
-            "ACCOUNTNUMBER": "B43524",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 17,
-            "SUMM_TOTAL": 17,
+            "SUMM_CONDO": 0,
+            "SUMM_TOTAL": 0,
             "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
             "SUMM_MAJOR": 1,
-            "SUMM_MAJOR_AMT": 12750,
-            "SUMM_TOTAL_CLAIMS": 12750
+            "SUMM_MAJOR_AMT": 912750,
+            "SUMM_TOTAL_CLAIMS": 912750
         }
     ],
     "builderPDOs": [
@@ -132,15 +132,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Hampton Park Lofts",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Hampton Park Lofts",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
-            "Address": " 1308 Thames Ave. ",
-            "# of Units": 18,
-            "# of Terminations": null,
+            "Address": "1308 Thames Ave.",
+            "#_of_Units": 18,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2015-10-22"
+            "Last_Status_Update": "2015-10-22 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

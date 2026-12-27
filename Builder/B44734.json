@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B44734",
+            "Account_Number": "B44734",
             "Umbrella": "170 Preston",
-            "Umbrella ID": "12543528",
-            "VB_NAME": "170 Preston Street Ltd.",
+            "Umbrella_ID": "12543528",
+            "VB_Name": "170 Preston Street Ltd.",
             "OPERATINGNAME": null,
             "CITY": "OTTAWA",
-            "HCRA_INITIALLICENSEDATE": "2015-12-10",
+            "HCRA_INITIALLICENSEDATE": "2015-12-10 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2017-12-11 13:01:22.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2017-12-11T13:01:22.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "197 Preston St.",
             "TELEPHONE": "613/227-3448",
@@ -18,7 +18,7 @@
             "WEBSITEURL": "www.roofoverhead.ca",
             "EMAIL": "info@roofoverhead.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": 0,
@@ -105,15 +105,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "170 Preston",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "170 Preston",
+            "Project_Status": "Completed",
             "Location": "OTTAWA",
             "Address": "170 Preston St.",
-            "# of Units": 15,
-            "# of Terminations": null,
+            "#_of_Units": 15,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2017-09-21"
+            "Last_Status_Update": "2017-09-21 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

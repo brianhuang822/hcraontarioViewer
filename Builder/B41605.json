@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B41605",
+            "Account_Number": "B41605",
             "Umbrella": "Brandy Lane Homes",
-            "Umbrella ID": "1459",
-            "VB_NAME": "Wilson Station Development Corporation",
+            "Umbrella_ID": "1459",
+            "VB_Name": "Wilson Station Development Corporation",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2011-09-30",
+            "HCRA_INITIALLICENSEDATE": "2011-09-30 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2017-10-01 12:01:27.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2017-10-01T12:01:27.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "4580 Dufferin St., Ste. 307",
             "TELEPHONE": "416/636-4111",
             "FAX": "416/636-8222",
             "WEBSITEURL": "www.brandylanehomes.com",
             "EMAIL": "davidhirsh@brandylanehomes.com",
-            "ACCOUNTNUMBER": "B41605",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 388,
-            "SUMM_TOTAL": 388,
+            "SUMM_CONDO": 22,
+            "SUMM_TOTAL": 22,
             "SUMM_CC": 1,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -292,15 +292,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Wilson Station",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Wilson Station",
+            "Project_Status": "Completed",
             "Location": "NORTH YORK",
             "Address": "555/565 Wilson Ave.",
-            "# of Units": 388,
-            "# of Terminations": null,
+            "#_of_Units": 388,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2016-01-21"
+            "Last_Status_Update": "2016-01-21 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

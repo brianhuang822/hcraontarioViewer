@@ -1,29 +1,29 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B42230",
+            "Account_Number": "B42230",
             "Umbrella": "Biddington Homes",
-            "Umbrella ID": "12553112",
-            "VB_NAME": "Biddington Homes Oakville Inc.",
+            "Umbrella_ID": "12553112",
+            "VB_Name": "Biddington Homes Oakville Inc.",
             "OPERATINGNAME": null,
             "CITY": "TORONTO",
-            "HCRA_INITIALLICENSEDATE": "2012-08-29",
+            "HCRA_INITIALLICENSEDATE": "2012-08-29 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2020-10-27 13:17:58.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "2020-10-27T13:17:58.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1962 Yonge St., Ste. 200",
             "TELEPHONE": "416/924-2244",
             "FAX": "416/924-1170",
             "WEBSITEURL": "www.biddington.com",
             "EMAIL": "alash@biddington.com",
-            "ACCOUNTNUMBER": "B42230",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
-            "SUMM_FREEHOLD": 52,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
+            "SUMM_FREEHOLD": 25,
             "SUMM_CONDO": 36,
-            "SUMM_TOTAL": 88,
+            "SUMM_TOTAL": 61,
             "SUMM_CC": 0,
             "SUMM_MINOR": 0,
             "SUMM_MINOR_AMT": 0,
@@ -112,15 +112,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "Block 55",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "Block 55",
+            "Project_Status": "Completed",
             "Location": "OAKVILLE",
             "Address": " 2199/2205 Lillykin St. ",
-            "# of Units": 36,
-            "# of Terminations": null,
+            "#_of_Units": 36,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2020-05-29"
+            "Last_Status_Update": "2020-05-29 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

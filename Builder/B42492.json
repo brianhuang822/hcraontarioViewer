@@ -1,26 +1,26 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B42492",
+            "Account_Number": "B42492",
             "Umbrella": "EBC Group",
-            "Umbrella ID": "12398455",
-            "VB_NAME": "Pace Developments (The Mark) Ltd.",
+            "Umbrella_ID": "12398455",
+            "VB_Name": "Pace Developments (The Mark) Ltd.",
             "OPERATINGNAME": null,
             "CITY": "RICHMOND HILL",
-            "HCRA_INITIALLICENSEDATE": "2012-11-16",
+            "HCRA_INITIALLICENSEDATE": "2012-11-16 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2021-04-16 04:15:08.000 +0000",
-            "Expiry Date": "2021-04-16",
+            "HCRA_LICENSERENEWEDON": "2021-04-16T04:15:08.000Z",
+            "Expiry_Date": "2021-04-16 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "30 Wertheim Crt., Unit 3, Bldg. A",
             "TELEPHONE": "905/731-5069",
             "FAX": "905/731-5269",
             "WEBSITEURL": "www.pacedevelopments.com",
             "EMAIL": "yvonne@pacedev.ca",
-            "ACCOUNTNUMBER": "B42492",
-            "Total Outstanding Amount": 0,
-            "TAB": 0,
-            "BREACH": 0,
+            "ACCOUNTNUMBER": null,
+            "Total_Outstanding_Amount": null,
+            "TAB": null,
+            "BREACH": null,
             "SUMM_FREEHOLD": 0,
             "SUMM_CONDO": 219,
             "SUMM_TOTAL": 219,
@@ -213,15 +213,16 @@
     ],
     "builderCondoProjects": [
         {
-            "Condo Project Name": "The Mark Condo",
-            "Project Status": "Completed",
+            "Condo_Project_Name": "The Mark Condo",
+            "Project_Status": "Completed",
             "Location": "MARKHAM",
             "Address": " 9560 Markham Rd. ",
-            "# of Units": 220,
-            "# of Terminations": null,
+            "#_of_Units": 220,
+            "#_of_Terminations": null,
             "HCRA_CANCELLATIONREASON": null,
-            "Last Status Update": "2019-05-30"
+            "Last_Status_Update": "2019-05-30 00:00:00"
         }
     ],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }
