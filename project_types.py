@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""What kind of homes each project has: condo apartments, townhouses, semi-detached or detached houses.
+"""What kind of homes each project has (condo apartments, townhouses, semi-detached or detached houses), and where the
+communities on builders' sites are.
 
     python project_types.py         # writes project_types.json (a few minutes at most)
 
@@ -14,17 +15,22 @@ a private road. No public list says which, so of() works it out, best evidence f
 
 Anything else has no known type, and the site says so.
 
-project_types.json: {"fetched", "permits": {"address|municipality": {type: permits}}, "pages": {link: [checked, types]}}
+The builders' pages are read for a second reason: HCRA's list has no freehold communities, so their own page is the only
+place that says where they are. community_places.py finds the town, and an address or a map pin if there is one.
+
+project_types.json: {"fetched", "permits": {"address|municipality": {type: permits}},
+                     "pages": {link: [checked, types, town, "latitude, longitude" or address or ""]}}
 Types: a condo apartment, t townhouse, s semi-detached, h detached.
 
 Permits: contains information licensed under the Open Government Licence - Toronto, the Open Government License - City of
 Cambridge and the Open Government Licence - The Corporation of the City of Kitchener, and public sector Data made available
 under the City of Hamilton's Open Data Licence. (Mississauga's terms include an indemnity and Waterloo's file has no licence,
-so neither is used.) Builders' pages: robots.txt is followed, each page is read about once a month, and only the types are kept.
+so neither is used.) Builders' pages: robots.txt is followed, each page is read about once a month, and only this is kept.
 Standard library only. Whatever can't be reached keeps its last copy, so a refresh never fails on this.
 """
 
 import concurrent.futures as cf
+import html
 import json
 import os
 import re
@@ -38,6 +44,7 @@ from datetime import date, timedelta
 from html.parser import HTMLParser
 
 import builder_pages as bp
+import community_places as cp
 import project_places as pp
 import toronto_orders as to
 
@@ -234,9 +241,10 @@ def from_page(parts):
     return "".join(k for k, hit in zip("atsh", hits) if hit)
 
 
-def read_site(links, stop):
-    """{link: types, or None if it couldn't be read} for the pages of one site there was time for. Text on most of its
-    pages is the site's own, not the community's, so it's left out."""
+def read_site(links, stop, names, towns):
+    """{link: [types, town, spot], or None if it couldn't be read} for the pages of one site there was time for. Text on
+    most of its pages is the site's own, not the community's, so it's left out. names: {link: community}. towns: a pattern
+    from community_places, which also says what a spot is."""
     at, robots, pages, out = urllib.parse.urlsplit(links[0]), urllib.robotparser.RobotFileParser(), {}, {}
     try:
         robots.parse(bp.get(f"{at.scheme}://{at.netloc}/robots.txt", 100_000)[1].splitlines())
@@ -248,42 +256,64 @@ def read_site(links, stop):
         out[link] = None
         if not robots.can_fetch(bp.UA, link):
             continue
-        parts = []
+        page, parts = "", []
         for wait in (3, 0):
             try:
-                parts = Text(bp.get(link, 3_000_000)[1]).parts
+                page = bp.get(link, 3_000_000)[1]
+                parts = Text(page).parts
                 break
             except (urllib.error.HTTPError, bp.Blocked):      # an answer, just not the page
                 break
             except Exception:
                 time.sleep(wait)
         if parts and not any(bp.WAITING.search(p) for p in parts[:3]):
-            pages[link] = parts
+            pages[link] = page, parts
         time.sleep(0.5)
-    seen = {}
-    for parts in pages.values():
+    seen, spots = {}, {}
+    for page, parts in pages.values():
         for p in parts:
             seen[p] = seen.get(p, 0) + 1
+        for spot in cp.pins(page) | set(cp.addresses(towns, parts)):
+            spots[spot] = spots.get(spot, 0) + 1
     common = {p for p, n in seen.items() if len(pages) > 1 and n >= max(2, 0.6 * len(pages))}
-    return {**out, **{link: from_page([p for p in parts if p not in common]) for link, parts in pages.items()}}
+    shared = {spot for spot, n in spots.items() if n > 1}           # a sales office, or a map of all communities
+    for link, (page, parts) in pages.items():
+        title = re.search(r"<title[^>]*>([^<]*)", page, re.I)
+        where = cp.place(towns, names.get(link, ""), link, html.unescape(title[1]) if title else "", page, parts, common, shared)
+        out[link] = [from_page([p for p in parts if p not in common]), *(where or ("", ""))]
+    return out
 
 
-def pages(old, links, today):
-    """({link: [checked, types]}, sites read). A site is read again when one of its pages is new or was last read a month
-    ago. A page that can't be read, which happens to about one in twenty, keeps its last types and is tried again next time."""
+def pages(old, links, today, towns=None):
+    """({link: [checked, types, town, spot]}, sites read). links: {link: community, or "" for a listed project}. A site is read
+    again when one of its pages is new or was last read a month ago. A page that can't be read, which happens to about one in
+    twenty, keeps what it had and is tried again next time."""
     sites, limit = {}, (today - timedelta(days=MAX_AGE)).isoformat()
     for link in sorted(links):
         sites.setdefault(bp.site_key(link), []).append(link)
-    todo = [ls for ls in sites.values() if any(old.get(link, [""])[0] <= limit for link in ls)]
+    todo = [ls for ls in sites.values() if any(old.get(link, [""])[0] <= limit or len(old[link]) < 4 for link in ls)]
     out, stop = {k: v for k, v in old.items() if k in links}, time.monotonic() + BUDGET
     with cf.ThreadPoolExecutor(16) as pool:     # different sites, so each one still gets a page at a time
-        for ls, found in zip(todo, pool.map(lambda ls: read_site(ls, stop), todo)):
-            for link, types in found.items():
-                if types is not None:
-                    out[link] = [today.isoformat(), types]
+        for ls, found in zip(todo, pool.map(lambda ls: read_site(ls, stop, links, towns), todo)):
+            for link, got in found.items():
+                if got is not None:
+                    out[link] = [today.isoformat(), *got]
                 else:
-                    out.setdefault(link, ["", ""])
+                    out[link] = (out.get(link, []) + ["", "", "", ""][len(out.get(link, [])):])
     return dict(sorted(out.items())), len(todo)
+
+
+def towns():
+    """Towns with at least two projects in HCRA's list, from the last build. One could be a typing mistake."""
+    count = {}
+    try:
+        with open(os.path.join(ROOT, "docs", "data", "projects.json"), encoding="utf-8") as f:
+            for p in json.load(f):
+                if p[1] and p[2]:
+                    count[p[2].strip().lower()] = count.get(p[2].strip().lower(), 0) + 1
+    except OSError:
+        pass
+    return [c for c, n in count.items() if n > 1]
 
 
 # ---- all together -------------------------------------------------------------------------------
@@ -320,16 +350,17 @@ def main():
         with open(OUT, encoding="utf-8") as f:
             old = json.load(f)
     with open(bp.OUT, encoding="utf-8") as f:
-        links = {link for row in json.load(f).values() for link in [*(u for _, u in row[4]), *(row[5].values() if len(row) > 5 else ())]}
+        rows = json.load(f).values()
+    links = {link: "" for row in rows if len(row) > 5 for link in row[5].values()} | {link: name for row in rows for name, link in row[4]}
     today, wanted = date.today(), project_addresses()
     with cf.ThreadPoolExecutor(2) as pool:
-        a, b = pool.submit(permits, old.get("permits", {}), wanted), pool.submit(pages, old.get("pages", {}), links, today)
+        a, b = pool.submit(permits, old.get("permits", {}), wanted), pool.submit(pages, old.get("pages", {}), links, today, cp.city_words(towns()))
         at, (read, sites) = a.result(), b.result()
     line = lambda d: ",\n".join(f"{json.dumps(k, ensure_ascii=False)}:{json.dumps(v)}" for k, v in d.items())
     with open(OUT, "w", encoding="utf-8") as f:
         f.write(f'{{"fetched":"{today.isoformat()}","permits":{{\n{line(at)}\n}},"pages":{{\n{line(read)}\n}}}}\n')
     print(f"{len(at):,} project addresses with new-home permits. {sum(bool(v[1]) for v in read.values()):,} of {len(read):,} community pages "
-          f"name a type of home ({sites:,} sites read)")
+          f"name a type of home, {sum(bool(v[2]) for v in read.values()):,} a town and {sum(bool(v[3]) for v in read.values()):,} an exact place ({sites:,} sites read)")
     return 0
 
 

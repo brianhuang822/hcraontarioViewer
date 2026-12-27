@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Map locations for condo projects that are pending or in progress, and for reported ones (project_reports.py).
+"""Map locations for condo projects that are pending or in progress, for reported ones (project_reports.py), and for
+communities whose page on the builder's site gives an address or a map pin (community_places.py).
 
     python project_places.py        # adds missing places to project_places.json (one or two requests per new address)
 
@@ -7,7 +8,10 @@ Addresses are looked up in Natural Resources Canada's geolocation service, once 
 an address, so a result only counts when its street name matches and it lies near the project's own city. A result
 without the house number is kept as "street", which the map shows as approximate. Anything else is left off the map.
 
-project_places.json: {"address|city": [checked, latitude, longitude, "address", "street" or "corner"] or [checked]}
+A pin has no address to compare, so it only counts near the community's town, and not at an office of its builder.
+
+project_places.json: {"address|city": [checked, latitude, longitude, "address", "street", "corner" or "pin"] or [checked]}
+For a pin the key starts with its latitude and longitude.
 
 Contains information licensed under the Open Government Licence - Canada (https://open.canada.ca/en/open-government-licence-canada).
 Standard library only. If the service is down the old file is kept, so a refresh never fails on this.
@@ -44,16 +48,23 @@ TYPES = {"STREET", "AVENUE", "ROAD", "DRIVE", "BOULEVARD", "CRESCENT", "COURT", 
 # The service files streets under the municipality, so look for a village's or suburb's streets there.
 INSIDE = {"Toronto": "scarborough|etobicoke|north york|east york|york|weston|willowdale", "Clarington": "bowmanville|courtice|newcastle|newcastle village",
           "Halton Hills": "georgetown|acton", "Hamilton": "stoney creek|ancaster|dundas|waterdown|binbrook|mount hope|carlisle|flamborough|glanbrook",
-          "Ottawa": "orleans|gloucester|kanata|stittsville|nepean|manotick|carp|rockcliffe park|barrhaven|vanier", "Vaughan": "woodbridge|maple|concord|kleinburg",
+          "Ottawa": "orleans|gloucester|kanata|stittsville|nepean|manotick|carp|rockcliffe park|barrhaven|vanier|greely", "Vaughan": "woodbridge|maple|concord|kleinburg",
           "Whitchurch-Stouffville": "stouffville", "Whitby": "brooklin", "Caledon": "bolton|caledon east", "New Tecumseth": "alliston|tottenham",
-          "Bradford West Gwillimbury": "bradford|west gwillimbury", "East Gwillimbury": "holland landing|sharon|mount albert", "King": "king city|schomberg|nobleton",
+          "Bradford West Gwillimbury": "bradford|west gwillimbury|bondhead", "East Gwillimbury": "holland landing|sharon|mount albert|queensville", "King": "king city|schomberg|nobleton",
           "Georgina": "keswick|sutton|jacksons point", "Pelham": "fonthill", "Lincoln": "beamsville|vineland|jordan station", "West Lincoln": "smithville",
           "Fort Erie": "ridgeway|crystal beach", "Brant": "paris", "Centre Wellington": "fergus|elora", "Prince Edward": "picton|wellington",
           "The Blue Mountains": "blue mountains|thornbury|craigleith", "Haldimand": "caledonia|dunnville|jarvis|townsend", "Norfolk": "simcoe|port dover|delhi|port rowan",
           "Kawartha Lakes": "lindsay|bobcaygeon|kirkfield", "Middlesex Centre": "komoka|kilworth|kilworth heights|ilderton", "Clarence-Rockland": "rockland|clarence",
-          "Scugog": "port perry", "Wilmot": "new hamburg|baden", "Woolwich": "elmira", "Niagara-On-The-Lake": "niagara on the lake|st. davids",
-          "Central Elgin": "port stanley|belmont", "Loyalist": "amherstview|odessa", "Greater Napanee": "napanee", "Selwyn": "lakefield", "Saugeen Shores": "port elgin"}
+          "Scugog": "port perry", "Wilmot": "new hamburg|baden", "Woolwich": "elmira", "Niagara-On-The-Lake": "niagara on the lake|st. davids|virgil",
+          "Central Elgin": "port stanley|belmont", "Loyalist": "amherstview|odessa", "Greater Napanee": "napanee", "Selwyn": "lakefield", "Saugeen Shores": "port elgin",
+          "Clearview": "creemore|stayner|nottawa", "Mapleton": "drayton|moorefield", "Springwater": "midhurst|elmvale|minesing", "Perth East": "shakespeare|milverton",
+          "North Middlesex": "ailsa craig|parkhill", "West Elgin": "rodney|west lorne", "Greater Sudbury": "hanmer|val caron|chelmsford|azilda", "South-West Oxford": "mount elgin",
+          "Zorra": "thamesford|embro", "St. Clair": "corunna|courtright", "Oro-Medonte": "craighurst|horseshoe valley", "Alnwick/Haldimand": "grafton", "Hamilton Township": "baltimore",
+          "Plympton-Wyoming": "wyoming|camlachie", "Essa": "angus", "Guelph/Eramosa": "rockwood", "Wellington North": "arthur|mount forest", "Thames Centre": "dorchester"}
 TOWN = {v: k for k, vs in INSIDE.items() for v in vs.split("|")}
+# Places the service knows by another name, or only by their main village.
+SEAT = {"brant": "County of Brant", "norfolk": "Norfolk County", "king": "King City", "springwater": "Midhurst", "sudbury": "Greater Sudbury", "st thomas": "St. Thomas",
+        "sault ste marie": "Sault Ste. Marie", "west lincoln": "Smithville", "north dumfries": "Ayr", "muskoka lakes": "Port Carling", "georgian bay": "Port Severn"}
 
 
 WAYS = {"NORTH", "SOUTH", "EAST", "WEST"}
@@ -141,7 +152,7 @@ def ask(q):
 
 def centre_of(city):
     """[(latitude, longitude), ...] of the places in Ontario with this name, or of its municipality."""
-    for name in dict.fromkeys([city.strip(), town_of(city)]):
+    for name in dict.fromkeys([city.strip(), town_of(city), SEAT.get(town_of(city).lower(), city.strip())]):
         found = [(r["lat"], r["lng"]) for r in ask(f"{name}, Ontario")
                  if r.get("province") == "Ontario" and r.get("lat") is not None and re.split(r"[,(]", r.get("name", ""))[0].strip().lower() == name.lower()
                  and r.get("category") not in ("Street", "Intersection", "Lake", "River", "Creek", "Bay", "Island")]
@@ -160,18 +171,57 @@ def locate(addr, city, centres):
     return None
 
 
+PIN = re.compile(r"(\d\d\.\d+), (-\d\d\.\d+)")
+PIN_KM = 15                 # some municipalities are large, and a pin has no street name to get wrong
+AT_OFFICE_KM = 0.4
+
+
+def offices(bid, root=ROOT):
+    """Addresses of a builder, or of a group, in HCRA's record."""
+    for folder, table, city in (("Builder", "builderSummary", "CITY"), ("Umbrella", "umbrellaSummary", "City")):
+        try:
+            with open(os.path.join(root, folder, f"{bid}.json"), encoding="utf-8") as f:
+                rows = json.load(f).get(table) or []
+            return {(r["ADDRESS"], r.get(city) or "") for r in rows if r.get("ADDRESS")}
+        except (OSError, ValueError):
+            pass
+    return set()
+
+
+def locate_pin(spot, town, centres, near_offices):
+    """The pin as [latitude, longitude, "pin"], or None if it's far from the community's town or at its builder's office."""
+    at = tuple(float(v) for v in PIN.fullmatch(spot).groups())
+    if not any(km(at, c) <= PIN_KM for c in centres):
+        return None
+    for addr, city in near_offices:
+        found = locate(addr, city or town, [at])
+        if found and found[2] == "address" and km(at, found) < AT_OFFICE_KM:
+            return None
+    return [*at, "pin"]
+
+
 def wanted(root=ROOT):
-    """{key: (address, city)} of every project the map can show, from the last build and the latest reports."""
-    out = {}
+    """{key: (address, city)} of every project the map can show, from the last build and the latest reports.
+    For a pin there's a third item, the builder's offices."""
+    out, builder = {}, {}
     try:
         with open(os.path.join(root, "docs", "data", "projects.json"), encoding="utf-8") as f:
             for p in json.load(f):
+                if p[9].get("u"):
+                    builder[p[9]["u"]] = p[5]
                 if p[1].startswith(("Pending", "In Progress")) and p[2] and p[3] not in ("", "*"):
                     out[place_key(p[3], p[2])] = (p[3], p[2])
         with open(os.path.join(root, "project_reports.json"), encoding="utf-8") as f:
             for r in json.load(f)["projects"]:
                 if r["addr"] and r["city"]:
                     out[place_key(r["addr"], r["city"])] = (r["addr"], r["city"])
+        with open(os.path.join(root, "builder_pages.json"), encoding="utf-8") as f:
+            communities = {link for row in json.load(f).values() for _, link in row[4]}
+        with open(os.path.join(root, "project_types.json"), encoding="utf-8") as f:
+            for link, page in json.load(f)["pages"].items():
+                if link in communities and len(page) > 3 and page[3]:
+                    pin = PIN.fullmatch(page[3])
+                    out[place_key(page[3], page[2])] = (page[3], page[2], *((offices(builder.get(link, ""), root),) if pin else ()))
     except OSError:
         pass
     return out
@@ -198,9 +248,9 @@ def main():
         def one(key):
             if time.monotonic() - start > BUDGET:
                 return key, "later"
-            addr, city = want[key]
+            addr, city, *builders = want[key]
             try:
-                return key, locate(addr, city, centres[city]) if centres[city] else "failed"
+                return key, "failed" if not centres[city] else locate_pin(addr, city, centres[city], *builders) if builders else locate(addr, city, centres[city])
             except (OSError, ValueError):
                 return key, "failed"
         for key, found in pool.map(one, todo):
@@ -213,7 +263,7 @@ def main():
         f.write("{\n" + ",\n".join(f"{json.dumps(k, ensure_ascii=False)}:{json.dumps(v)}" for k, v in saved.items()) + "\n}\n")
     kinds = [v[3] for v in saved.values() if len(v) > 1]
     print(f"{len(want):,} addresses: {len(kinds):,} on the map ({kinds.count('address'):,} exact, {kinds.count('street'):,} street only, "
-          f"{kinds.count('corner'):,} corners), {len(saved) - len(kinds):,} not found, {failed:,} left for the next run")
+          f"{kinds.count('corner'):,} corners, {kinds.count('pin'):,} pins), {len(saved) - len(kinds):,} not found, {failed:,} left for the next run")
     return 0
 
 

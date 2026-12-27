@@ -108,6 +108,8 @@ OLDER = "older_years.json"             # 2014-2015 figures HCRA no longer shows 
 TORONTO_ORDERS = "toronto_orders.json"  # building orders and permits at new buildings (toronto_orders.py)
 REPORTS = "project_reports.json"        # reported trouble at pre-construction projects (project_reports.py)
 PLACES = "project_places.json"          # where active projects are (project_places.py)
+NEARBY = "project_nearby.json"          # tracks and other developments near active projects (project_nearby.py)
+STATIONS = "transit_stations.json"      # stations, open or not yet, kept by hand (tools/transit_stations.py)
 HOME_TYPES = "project_types.json"       # what the homes are: apartments, townhouses, ... (project_types.py)
 BUILDER_PAGES = "builder_pages.json"   # the page on each builder's site that lists its homes (builder_pages.py)
 RATING_METHOD_SINCE = "2026-12-21"   # ratings saved in the history before this used an older method
@@ -857,6 +859,7 @@ def add_sale_links(index, detail_of, pages):
         _, link, name, _, named = (pages.get(bp.site_key(web)) or ("", "", "", 0, []))[:5]
         if link:
             d["pg"] = [link, name]
+        named = [c for c in named if not bp.GENERIC.search(c[0])]
         if named:
             d["pl"] = named
         if named or bp.BEST.search(name):
@@ -1267,7 +1270,7 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
                             {b["id"]: " ".join(b.get(k) or "" for k in ("n", "op", "un")) for b in index},
                             load_json(os.path.join(root, HOME_TYPES), {}) or {}, project_links(projects, detail_of, pages))
     project_pages.judge(projects, {b["id"]: b for b in index}, detail_of, today.isoformat())
-    page_hash = {condo_key(p[0], p[3]): p[9]["h"] for p in projects if "h" in p[9]}
+    page_hash = {condo_key(p[0], p[3]): p[9]["h"] for p in projects if "h" in p[9] and p[1]}
     for e in entities:
         for c in detail_of(e["id"]).get("condos", ()):
             if condo_key(c["n"], c["addr"]) in page_hash:
@@ -1348,7 +1351,8 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
         f.write(atom_feed(recent, changes, meta["generated"], names_by_id, today))
 
     docs = os.path.dirname(out_dir.rstrip("/"))
-    made = project_pages.write_pages(projects, index, detail_of, docs, list_year - HOMES_WINDOW_YEARS, today.isoformat())
+    near = {**(load_json(os.path.join(root, NEARBY), {}) or {}), **(load_json(os.path.join(root, STATIONS), {}) or {})}
+    made = project_pages.write_pages(projects, index, detail_of, docs, list_year - HOMES_WINDOW_YEARS, today.isoformat(), near)
     log(f"Pages: {made['pages']:,} ({made['changed']:,} changed)")
 
     size = os.path.getsize(os.path.join(out_dir, "index.json")) / 1e6

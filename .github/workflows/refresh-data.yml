@@ -62,19 +62,23 @@ jobs:
       - name: Fetch Toronto building orders and permits
         run: python toronto_orders.py
 
-      # Both keep the last copy and only warn if their source is down.
-      - name: Fetch reported trouble at projects, and locate new ones for the map
-        run: |
-          python project_reports.py
-          python project_places.py
+      # Keeps the last copy and only warns if the source is down.
+      - name: Fetch reported trouble at projects
+        run: python project_reports.py
 
       # Home pages of licensed builders, each about once a month. Sites that don't answer are skipped.
       - name: Look for communities pages on builder sites
         run: python builder_pages.py
 
       # New-home permits of four cities, and community pages on builders' sites about once a month. Keeps the last copy of what's down.
-      - name: Work out what type of homes each project has
+      - name: Work out what type of homes each project has, and where communities are
         run: python project_types.py
+
+      # Both keep the last copy and only warn if their source is down.
+      - name: Locate new projects and communities for the map, and find what's near them
+        run: |
+          python project_places.py
+          python project_nearby.py
 
       - name: Build site data (refuses to publish data that looks broken)
         run: python process_data.py ${{ inputs.force && '--force' || '' }}
@@ -87,7 +91,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A builders.json fetch_manifest.json recent_actions.json status_history.json rating_history.json condo_history.json yearly.json toronto_orders.json builder_pages.json project_reports.json project_places.json project_types.json Builder Umbrella PDO docs/data docs/feed.xml docs/sitemap.xml docs/project docs/builder
+          git add -A builders.json fetch_manifest.json recent_actions.json status_history.json rating_history.json condo_history.json yearly.json toronto_orders.json builder_pages.json project_reports.json project_places.json project_types.json project_nearby.json Builder Umbrella PDO docs/data docs/feed.xml docs/sitemap.xml docs/project docs/builder
           if git diff --cached --quiet; then
             echo "No data changes."
             echo "pushed=false" >> "$GITHUB_OUTPUT"
