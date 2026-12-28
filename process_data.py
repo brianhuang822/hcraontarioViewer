@@ -112,7 +112,7 @@ TOWNS = "town_facts.json"               # property tax, growth and other facts a
 STATIONS = "transit_stations.json"      # stations, open or not yet, kept by hand (tools/transit_stations.py)
 HOME_TYPES = "project_types.json"       # what the homes are: apartments, townhouses, ... (project_types.py)
 BUILDER_PAGES = "builder_pages.json"   # the page on each builder's site that lists its homes (builder_pages.py)
-RATING_METHOD_SINCE = "2026-12-28"   # ratings saved in the history before this used an older method
+RATING_METHOD_SINCE = "2026-12-27"   # ratings saved in the history before this used an older method
 RATING_METHOD = 6                    # raise when the score's meaning changes, so watchlists can say so
 CONDO_HISTORY = "condo_history.json"
 CONDO_UNCHANGED_YEARS = 2   # pending/in-progress projects unchanged this long are pointed out
@@ -273,7 +273,7 @@ def fill_blank_group(group, companies):
     """HCRA's record of some groups is blank although their companies have homes: add up the companies. True if it did."""
     if not group or group["h"] or problem_count(group) or not any(c["h"] for c in companies):
         return False
-    group.update({k: round(sum(c[k] for c in companies), 2) for k in group if k in companies[0]})
+    group.update({k: round(sum(c[k] for c in companies), 2) for k in group}, sum=1)
     return True
 
 
@@ -485,38 +485,40 @@ def rating_snapshot(rating, own, flags):
     return None if rating is None and not any(row[1:]) else row
 
 
-def update_rating_history(history, snaps, on):
+def update_rating_history(history, snaps, on, last=None):
     """Append [date] + snapshot when an entity's inputs, warning flags or number change. A different number
     because the method changed isn't news: the row stays as it was until something else happens.
+    last: the numbers published before this build, if by the same method.
     A second build on the same date replaces that date's entry. Returns the number of entities updated."""
-    n = 0
+    n, last = 0, last or {}
     for eid, snap in snaps.items():
-        hist = history.get(eid)
+        hist, number = history.get(eid), last.get(eid, snap and snap[0])
         if snap is None and not hist:
             continue
         if snap is None:
             snap = [None, 0, 0, 0, 0, 0, 0]
         if hist:
-            last = hist[-1]
-            if on < last[0]:
+            row = hist[-1]
+            if on < row[0]:
                 continue
-            if last[0] == on:
-                if last[1:] == snap:
+            if row[0] == on:
+                if row[1:] == snap:
                     continue
                 n += 1
                 hist.pop()
-                if not hist or _rating_changed(hist[-1], snap):
+                if not hist or _rating_changed(hist[-1], snap, number):
                     hist.append([on] + snap)
                 continue
-            if not _rating_changed(last, snap):
+            if not _rating_changed(row, snap, number):
                 continue
         history.setdefault(eid, []).append([on] + snap)
         n += 1
     return n
 
 
-def _rating_changed(row, snap):
-    return row[2:] != snap[1:] or (row[0] >= RATING_METHOD_SINCE and row[1] != snap[0])
+def _rating_changed(row, snap, number):
+    """number: the last one published, for a row that was saved with an older method."""
+    return row[2:] != snap[1:] or snap[0] != (row[1] if row[0] >= RATING_METHOD_SINCE else number)
 
 
 def condo_key(name, addr):
@@ -624,7 +626,7 @@ def model_years(own, rows, list_year, older=None):
     totals are spread evenly over the window. older: the 2014-2015 total, for builders with homes since."""
     if rows is not None:
         years = {y: [v[0] + v[1], v[2], v[3], v[4]] for y, v in rows.items()}
-        return rm.add_older(years, older) if own["h"] else years
+        return rm.add_older(years, older) if any(v[0] for v in years.values()) else years
     if not own or not (own["h"] or own["cc"] or own["mi"] or own["ma"]):
         return {}
     n = HOMES_WINDOW_YEARS + 1
@@ -648,12 +650,13 @@ def population_rates(stats_iter):
     return {**out, "homes": homes}
 
 
-def rate_entity(own, group, number, group_number):
+def rate_entity(own, group, number):
     """Returns (whose homes the figures shown are: "o" its own, "g" its group's or None, those figures or None).
 
-    A builder with a number shows its own record. One without shows its group's when that is larger."""
+    A builder with a number shows its own record. One without shows its group's when that is larger. Some have
+    problems on record but no homes."""
     homes, more = (own or {}).get("h", 0), (group or {}).get("h", 0)
-    if homes and (number or more <= homes):
+    if own and (number or (homes or problem_count(own)) and more <= homes):
         return "o", own
     return ("g", group) if more else (None, None)
 
@@ -1026,7 +1029,7 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
         group = umbrella_stats.get(uid) if uid else None
 
         rating, group_rating = number_of.get(e["id"]), number_of.get(uid) if uid else None
-        basis, stats = rate_entity(own, group, rating, group_rating)
+        basis, stats = rate_entity(own, group, rating)
         flags, warn = warnings_for(e["st"], own, group, stats, e["charges"], e["conditions"],
                                    e["insolvency"], e["condos"], today)
         lk = links.get(e["id"], [])
@@ -1125,9 +1128,13 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
                 sb["up"] = group_rating          # its group's number
             if rating and rm.number(model.score(who, 1), rating) != rating:
                 sb["one"] = rm.number(model.score(who, 1), rating)       # what one more problem would make it
-            before = older.get(who)
-            if before and (rating or group_rating) and (stats["h"] < rm.MIN_HISTORY or any(before[1:])):
-                sb["old"] = [before[0], sum(before[1:])]       # homes and problems of 2014-2015, counted but not in the figures
+            first_year = list_year - HOMES_WINDOW_YEARS
+            before = [v for y, v in (by_group.get(who) or by_builder.get(who, ("", {}))[1]).items() if y < first_year]
+            before = [round(sum(v[0] for v in before)), round(sum(sum(v[1:]) for v in before))]
+            if any(before) and (rating or group_rating) and (stats["h"] < rm.MIN_HISTORY or before[1]):
+                sb["old"] = before + [first_year]       # homes and problems of the years before that: counted, but not in the figures
+            if stats.get("sum"):
+                sb["sum"] = 1        # added up from the companies: HCRA's record of the group is blank
             recent_homes = sum(v[0] + (v[1] if len(v) > 1 else 0) for y, v in (yearly_of.get(who) or {}).items() if y > list_year - 2)
             if recent_homes * 2 > stats["h"]:
                 sb["new"] = 1        # most of its homes are too new to have shown their problems
@@ -1178,18 +1185,17 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
             peers = compare(sb["h"], b["t"], me)
             if peers:
                 sb["same"] = peers
-        if b.get("u") and b.get("y"):
+        if b.get("y") and b.get("u") in by_id and by_id[b["u"]]["k"] == "u":        # HCRA lists a few builders as a group
             first_of[b["u"]] = min(first_of.get(b["u"], 9999), b["y"])
     for uid, year in first_of.items():
-        if uid in by_id:
-            by_id[uid]["y"] = year       # a group is as old as its oldest company
+        by_id[uid]["y"] = year       # a group is as old as its oldest company
 
     # Ratings and warranty figures over time (written to disk only if the build passes its checks).
     for uid, own in umbrella_stats.items():
         for row in rating_hist.get(uid, ()) if own and own.get("hcra") else ():
             if row[6] == int(round(own["hcra"])):          # saved before mend_debt() was added
                 row[6] = int(round(own["owed"]))
-    rating_changes = update_rating_history(rating_hist, snaps, list_date)
+    rating_changes = update_rating_history(rating_hist, snaps, list_date, last)
     for eid, hist in rating_hist.items():
         if len(hist) > 1 and eid in snaps:
             shards[shard_of(eid)][eid]["rh"] = hist

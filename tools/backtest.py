@@ -61,13 +61,32 @@ def old_scores(records, groups, years):
 
 def concentration(rows, w=None):
     """Gini index of later problems over exposure, worst-rated first: 0 = rating says nothing, 1 = perfect."""
-    rows = sorted(((-s, y * k, e * k) for (s, y, e), k in zip(rows, w or [1] * len(rows))), key=lambda r: r[0])
-    ty, te = sum(r[1] for r in rows), sum(r[2] for r in rows)
+    tied = {}                       # builders with the same score count together, in no order
+    for (s, y, e), k in zip(rows, w or [1] * len(rows)):
+        t = tied.setdefault(-s, [0.0, 0.0])
+        t[0] += y * k
+        t[1] += e * k
+    ty, te = sum(t[0] for t in tied.values()), sum(t[1] for t in tied.values())
     area = cy = 0.0
-    for _, y, e in rows:
+    for _, (y, e) in sorted(tied.items()):
         area += (2 * cy + y) * e
         cy += y
     return area / (ty * te) - 1
+
+
+def lower_was_worse(rows, gap, lo=1.5, hi=3.5):
+    """Of pairs of builders from lo to hi and less than gap apart, where one did worse later: how often the lower one."""
+    right = total = 0
+    for cut in TEST:
+        mid = sorted((-r["score"], r["later"] / r["exp"], r["unit"]) for r in rows if r["cut"] == cut and lo <= -r["score"] < hi)
+        for i, (s, later, unit) in enumerate(mid):
+            for s2, later2, unit2 in mid[i + 1:]:
+                if s2 - s >= gap:
+                    break
+                if s2 > s and later != later2 and unit != unit2:
+                    total += 1
+                    right += later > later2
+    return right / total
 
 
 def spread(rows, figure, rng, n=200):
@@ -105,7 +124,7 @@ def main():
             if not model.enough(i) or exp < 1e-6:
                 continue
             seen = sum(y.get(k, zero)[1] for k in ahead)
-            rows.append({"unit": g or i, "later": min(seen, max(10, 5 * exp)), "exp": exp, "homes": -model.old[i], "first": old[i], "score": -model.score(i),
+            rows.append({"unit": g or i, "cut": cut, "later": min(seen, max(10, 5 * exp)), "exp": exp, "homes": -model.old[i], "first": old[i], "score": -model.score(i),
                          "number": -rm.number(model.score(i)), "again": any(rm.problems(y.get(k, zero)) for k in ahead), "clean": model.oe[i][0] == 0})
     print(f"Tested on the two years after {' and '.join(map(str, TEST))}: {len(rows):,} builder-cutoffs with {rm.MIN_HISTORY}+ homes of their own, {len({r['unit'] for r in rows}):,} company groups")
     print("How well each puts later conciliations on the worst-rated (0 = useless, 1 = perfect):")
@@ -114,6 +133,8 @@ def main():
         lo, hi = spread(rows, gini(key), rng, 100)
         a, b = spread(rows, lambda rs: gini(key)(rs) - gini("number")(rs), rng, 100)
         print(f"    {label:38} {gini(key)(rows):.3f} (95% range {lo:.2f} to {hi:.2f}); against the number {gini(key)(rows) - gini('number')(rows):+.3f} ({a:+.3f} to {b:+.3f})")
+    print("Two builders between 1.5 and 3.5: the lower one did worse later (of pairs where one did) in "
+          + ", ".join(f"{lower_was_worse(rows, gap):.0%} when less than {gap} apart" for gap in (0.25, 0.5, 1, 2)))
     avg = sum(r["later"] for r in rows) / sum(r["exp"] for r in rows)
     times = lambda rs: sum(r["later"] for r in rs) / sum(r["exp"] for r in rs) / avg
     share = lambda rs: sum(r["again"] for r in rs) / len(rs)

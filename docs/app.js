@@ -424,7 +424,7 @@ function sortList(arr, sort, tokens = []) {
   }
   // Builders with the same number aren't really apart, so the longest in business comes first (then A to Z).
   // Those without a number of their own follow, by their group's.
-  const rated = (a, b, dir) => (b.r ? 1 : 0) - (a.r ? 1 : 0) || dir * ((a.r || 0) - (b.r || 0)) || (groupScore(b) ? 1 : 0) - (groupScore(a) ? 1 : 0)
+  const rated = (a, b, dir) => licensedNow(b) - licensedNow(a) || (b.r ? 1 : 0) - (a.r ? 1 : 0) || dir * ((a.r || 0) - (b.r || 0)) || (groupScore(b) ? 1 : 0) - (groupScore(a) ? 1 : 0)
     || (a.r ? 0 : dir * ((groupScore(a) || 0) - (groupScore(b) || 0))) || (a.y || 9999) - (b.y || 9999) || byName(a, b);
   const cmp = {
     'rating-desc': (a, b) => rated(a, b, -1),
@@ -572,10 +572,10 @@ function verdict(b) {
   if (b.w) return ['warn', 'Check before you pay', `Something on record needs an answer from ${it} or your lawyer.${status}`];
   const up = groupScore(b);
   if ((b.r || up) === 1) return ['warn', 'Check before you pay', `No licence or money warnings, but ${b.r ? 'its homes' : "its related companies' homes"} have many more problems on record than most builders'. Ask how it handles repairs, and talk to recent buyers.`];
-  if (!b.r && b.pb >= MANY_PROBLEMS) return ['warn', 'Check before you pay', `No licence or money warnings, but it has ${plural(b.pb, 'problem')} on record for only ${plural(b.h, 'home')}. Ask what happened, and talk to recent buyers.`];
-  const said = n => (n === 3 ? 'are in the middle for problems on record' : `have ${NUMBERS[n].toLowerCase()} on record`);
-  const record = b.r ? `its homes ${said(b.r)}` : up ? `it's too new to have a record, but its related companies' homes ${said(up)}` : "it hasn't delivered enough homes to judge its warranty record";
-  return ['ok', 'No warning found', `${group ? 'No' : 'Licensed, with no'} licence or money warnings, ${(b.r || up) <= 2 && (b.r || up) ? 'but' : 'and'} ${record}. That isn't proof of good work, so read reviews and talk to recent buyers.`];
+  if (!b.r && b.pb >= MANY_PROBLEMS) return ['warn', 'Check before you pay', `No licence or money warnings, but it has ${plural(b.pb, 'problem')} on record${b.h ? ` for only ${plural(b.h, 'home')}` : ` and no homes ${deliveredSince(b)}`}. Ask what happened, and talk to recent buyers.`];
+  const said = (whose, n) => (n === 3 ? `${whose} warranty record scores in the middle` : `${whose} homes have ${NUMBERS[n].toLowerCase()} on record`);
+  const record = b.r ? said('its', b.r) : up ? `it has too few homes for a score of its own. ${said("Its related companies'", up)}` : "it hasn't delivered enough homes to judge its warranty record";
+  return ['ok', 'No warning found', `${group ? 'No' : 'Licensed, with no'} licence or money warnings, ${b.r && b.r <= 2 ? 'but' : 'and'} ${record}. That isn't proof of good work, so read reviews and talk to recent buyers.`];
 }
 // Licence and money problems are part of the verdict, but never of the score.
 function verdictSection(b, d) {
@@ -591,7 +591,7 @@ function verdictSection(b, d) {
   }
   const list = items.map(([lv, t]) => `<li${lv === 2 ? ' class="serious"' : ''}>${esc(t)}${lv === 2 && b.w === 2 && items.some(x => x[0] === 1) ? ' <span class="muted">(serious)</span>' : ''}</li>`).join('');
   return `<section class="verdict ${level}" aria-label="In short"><b>${headline}</b><p>${esc(sentence)}</p>
-    ${list ? `<ul>${list}</ul><p class="fetch-note">${extra}These don't change the score below. <a href="#/about">What they mean</a></p>` : ''}</section>`;
+    ${list ? `<ul>${list}</ul><p class="fetch-note">${extra}${b.r || groupScore(b) ? "These don't change the score below. " : ''}<a href="#/about">What they mean</a></p>` : ''}</section>`;
 }
 function awardSection(b, d) {
   if (!d || !d.aw || !d.aw.length) return '';
@@ -645,36 +645,37 @@ function reviewSection(b) {
 }
 
 // Homes and problems from years that HCRA has dropped: in the score, but not in the figures above it.
-const oldYearsText = sb => `The score also counts ${plural(sb.old[0], 'home')} and ${plural(sb.old[1], 'problem')} from 2014 and 2015, which HCRA no longer shows.`;
+const oldYearsText = sb => `The score also counts ${plural(sb.old[0], 'home')} and ${plural(sb.old[1], 'problem')} from years before ${sb.old[2]}, which HCRA no longer shows.`;
 
 function ratingSection(b, d) {
   const sb = d && d.sb, up = groupScore(b), least = state.meta.params.minHistory;
   const g = b.k !== 'u' && b.u ? state.byId.get(b.u) : null;
   const groupLink = g ? `<button type="button" class="linkish" data-open="${esc(g.id)}">${esc(g.n)}</button>` : '';
   const n = sb ? sb.cc + sb.mi + sb.ma : 0;
-  const count = sb ? `<b>${plural(n, 'problem')[0].toUpperCase() + plural(n, 'problem').slice(1)}</b> on record for ${sb.basis === 'g' ? 'their' : 'its'} ${plural(sb.h, 'home')} ${deliveredSince(sb.basis === 'g' ? g : b)}${n ? ` (${[sb.cc && plural(sb.cc, 'conciliation'), sb.mi + sb.ma && plural(sb.mi + sb.ma, 'paid claim')].filter(Boolean).join(' and ')})` : ''}. ${sameText(sb)}` : '';
+  const since = deliveredSince(sb && sb.basis === 'g' ? g : b);
+  const count = sb ? `<b>${plural(n, 'problem')[0].toUpperCase() + plural(n, 'problem').slice(1)}</b> on record ${sb.h ? `for ${sb.basis === 'g' ? 'their' : 'its'} ${plural(sb.h, 'home')} ${since}` : `and no homes ${since}`}${n ? ` (${[sb.cc && plural(sb.cc, 'conciliation'), sb.mi + sb.ma && plural(sb.mi + sb.ma, 'paid claim')].filter(Boolean).join(' and ')})` : ''}. ${sameText(sb)}` : '';
   const notes = [];
   if (b.r) {
-    if (up) notes.push(`Together with its related companies (${groupLink}, ${fmtN(g.h)} homes), the score is <b>${up} of 5</b>.`);
+    if (up) notes.push(`Together with its group of related companies, ${groupLink} (${fmtN(g.h)} homes), the score is <b>${up} of 5</b>.`);
     if (sb && sb.old) notes.push(oldYearsText(sb));
-    if (sb && !n && !(sb.old && sb.old[1]) && b.r < 5) notes.push('No problems on record, but too few homes for a 5.');
+    if (sb && !n && !(sb.old && sb.old[1]) && b.r < 5) notes.push('No problems on record, but too few homes of the right age for a 5: old enough to show problems, and still recent.');
     if (sb && sb.new) notes.push('Most of these homes are under two years old, and problems usually take a year or two to show.');
     if (sb && sb.same && (b.r <= 2 ? n <= sb.same[4] : b.r >= 4 && n > sb.same[4])) notes.push('The score can differ from that comparison, because recent problems count more.');
     notes.push(`Read it as a rough guide: it could be one higher or lower.${sb && sb.one ? ` One more problem this year would make it a ${sb.one}.` : ''}`);
   } else {
-    const none = b.h ? `This company has delivered ${plural(b.h, 'home')} of its own ${deliveredSince(b).replace('delivered ', '')}. It takes ${least} from before this year to get a score.` : up || b.few ? 'This company has no homes of its own on record yet.' : '';
+    const none = b.h ? `This company has delivered ${plural(b.h, 'home')} of its own ${deliveredSince(b).replace('delivered ', '')}. It takes ${least} from before this year to get a score.` : up || b.few ? `This company has no homes of its own ${deliveredSince(b)}.` : '';
     if (up && sb && sb.old) notes.push(oldYearsText(sb));
     if (up) notes.push(`${none}${b.pb ? ` <b>It already has ${plural(b.pb, 'problem')} on record.</b>` : ''}`);
     else if (b.few) {
       notes.push(b.few === 2 ? `Too new to score: fewer than ${least} of these homes are from before this year, and problems usually take a year or two to show.`
-        : `Too few to score fairly either way: it takes ${least} homes from before this year.${sb && sb.basis === 'g' && b.pb ? ` This company itself has ${plural(b.pb, 'problem')} on record for ${plural(b.h, 'home')}.` : ''}`);
-      if (b.few === 1) notes.push('In past years, 24% of such small builders with a problem on record had another within two years, against 6% of those with none.');
+        : `Too few to score fairly either way: it takes ${least} homes from before this year.${sb && sb.basis === 'g' && b.pb ? ` This company itself has ${plural(b.pb, 'problem')} on record${b.h ? ` for ${plural(b.h, 'home')}` : ' and no homes'}.` : ''}`);
+      if (b.few === 1 && sb && sb.h) notes.push(`In past years, ${b.pb >= MANY_PROBLEMS ? '35% of such small builders with three or more problems' : '24% of such small builders with a problem'} on record had another within two years, against 6% of those with none.`);
     } else notes.push(`No homes ${deliveredSince(b)} for this ${b.k === 'u' ? 'group' : 'company or a related group'}, so there is nothing to score. Check the warnings and licence status instead.`);
   }
   let html = `<section class="d-sec first" aria-labelledby="hRating"><h3 id="hRating">Warranty record</h3>
     <div class="rating-row">${scoreRing(b, true)}<div><div class="label">${scoreLabel(b)}</div>
       ${up && !b.r ? `<div>Its related companies, ${groupLink}, score <b>${up} of 5</b>: ${NUMBERS[up].toLowerCase()}.</div>` : ''}${sb ? `<div class="clean">${cleanText(b, sb)}</div>` : ''}</div></div>
-    ${count ? `<p class="basis">${count}</p>` : ''}${notes.map(t => `<p class="basis">${t}</p>`).join('')}`;
+    ${count ? `<p class="basis">${count}</p>` : ''}${sb && sb.sum ? "<p class=\"basis\">HCRA's own record of the group is blank, so these figures are added up from its companies.</p>" : ''}${notes.map(t => `<p class="basis">${t}</p>`).join('')}`;
   if (!sb) return html + '</section>';
   const why = `<p class="summary">${b.r || up ? `The score compares ${b.r ? 'its' : 'their'} problems with what Ontario builders averaged for as many homes of the same age, with recent years counting more, and ranks the result among ${fmtN(state.meta.independent)} independent builders. The best eighth get 5, the worst eighth 1, and a quarter each 2, 3 and 4.` : 'There is no score, but these are the plain figures.'} Company size, home type, reviews, and licence or money warnings aren't in it.</p>${rrBars(sb)}<p class="made-of"><a href="#/about">How scores work</a></p>`;
   return html + `<details class="why"><summary>${b.r || up ? 'Why this score' : 'The figures'}</summary>${why}</details></section>`;
@@ -689,7 +690,7 @@ function cleanShare(sb) {
 }
 function cleanText(b, sb) {
   const whose = sb.basis === 'g' ? 'their' : 'its', share = cleanShare(sb), pop = state.meta.pop;
-  if (!share) return `More problems than homes on record.`;
+  if (!share) return sb.h || sb.cc + sb.mi + sb.ma ? 'More problems than homes on record.' : '';
   const than = `The Ontario average is ${(100 - pop.cc - pop.mi - pop.ma).toFixed(1)}%.`;
   return share === '100%' ? `<b>None</b> of ${whose} ${fmtN(sb.h)} homes has a problem on record.`
     : `<b>${share[0].toUpperCase() + share.slice(1)}</b> of ${whose} ${fmtN(sb.h)} homes have no problem on record. ${than}`;

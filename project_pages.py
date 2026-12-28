@@ -312,21 +312,24 @@ def score_text(b, sb):
     """(level, sentence) for the warranty record. A 1 is a warning: its own, or its group's when it has no number."""
     if not sb:
         return "info", "No homes on record, so there is nothing to score."
+    homes = lambda n: f"for {_n(n, 'home')}" if n else "but no homes delivered in the years HCRA shows"
     n, up, group = b.get("r"), sb.get("up"), sb["basis"] == "g"
-    count = f"Based on {'their' if group else 'its'} {_n(sb['h'], 'home')}: {_n(sb['cc'], 'conciliation')}, {_n(sb['mi'] + sb['ma'], 'paid claim')}.{same_text(sb)}"
+    figures = f"{_n(sb['cc'], 'conciliation')}, {_n(sb['mi'] + sb['ma'], 'paid claim')}"
+    count = (f"Based on {'their' if group else 'its'} {_n(sb['h'], 'home')}: {figures}." if sb["h"] else
+             f"On record: {figures}, {homes(0)}.") + same_text(sb)
+    if sb.get("sum"):
+        count += " HCRA's own record of the group is blank, so these are added up from its companies."
     if sb.get("old"):
-        count += f" The score also counts {_n(sb['old'][0], 'home')} and {_n(sb['old'][1], 'problem')} from 2014 and 2015, which HCRA no longer shows."
-    own = f" This company itself has {_n(b['pb'], 'problem')} on record for {_n(b['h'], 'home')}." if b.get("pb") and group else ""
+        count += f" The score also counts {_n(sb['old'][0], 'home')} and {_n(sb['old'][1], 'problem')} from years before {sb['old'][2]}, which HCRA no longer shows."
+    own = f" This company itself has {_n(b['pb'], 'problem')} on record {homes(b['h'])}." if b.get("pb") and group else ""
     if n:
         said = f"{n} out of 5: {NUMBERS[n]}. {count}{f' Its related companies together score {up} out of 5.' if up else ''}"
     elif up:
-        n, said = up, f"Too few homes of its own for a score. Its related companies score {up} out of 5: {NUMBERS[up]}. {count}{own}"
+        said = f"Too few homes of its own for a score. Its related companies score {up} out of 5: {NUMBERS[up]}. {count}{own}"
     else:
         said = f"Too little history to score. {count}{own}"
-    level = LEVELS[n] if n else "info"
-    if many_problems(b):
-        level = "warn"
-    elif level == "ok" and b["k"] != "u" and not b["st"].startswith("Licensed"):
+    level = LEVELS[n] if n else "warn" if up == 1 or many_problems(b) else "info"       # a group's 5 is no green tick
+    if level == "ok" and b["k"] != "u" and not b["st"].startswith("Licensed"):
         level = "info"          # an old good record says nothing about a builder that has no licence now
     return level, said
 

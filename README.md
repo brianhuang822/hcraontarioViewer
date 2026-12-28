@@ -114,11 +114,11 @@ Full write-up on the site under "How it works".
      The counts shown on profiles stay HCRA's own 11 years.
    - A number only changes once the score is 0.1 past the cut, so builders at the edge don't flip each week. The last number
      comes from the published `docs/data`, so a rebuild on the same files gives the same result.
-   - **Not in the score, on purpose:** decimals (scores closer than about a point were a coin flip between 1.5 and 3.5), company
+   - **Not in the score, on purpose:** decimals (less than a quarter point between two middling builders was a coin flip), company
      size, years in business (no link with later warranty problems; shown as a fact, and used to order builders with the same
      score), related companies' records, home type.
    - `tools/backtest.py` prints the figures quoted on the site: what later happened to builders with each number, and what the
-     whole numbers cost in accuracy (0.60 against 0.64 with decimals).
+     whole numbers cost in accuracy (0.61 against 0.64 with decimals).
    - Based on [George et al. on Medicare's Hospital Compare](https://arxiv.org/abs/1510.00842),
      Christiansen & Morris (1997), [Marshall & Spiegelhalter (1998)](https://pmc.ncbi.nlm.nih.gov/articles/PMC28567/) and
      [Pinquet et al. (2001)](https://ideas.repec.org/a/cup/astinb/v31y2001i02p337-348_00.html).

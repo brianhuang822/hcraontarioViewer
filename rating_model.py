@@ -18,7 +18,8 @@ A Gamma-Poisson (empirical Bayes) model, standard library only. The result is a 
    eighth or so get 5 and the worst eighth 1, a quarter each 2, 3 and 4 (CUTS on a scale from 1 to 5).
 
 What the number leaves out, on purpose:
-  - decimals. Between 1.5 and 3.5 the lower of two scores belonged to the worse builder only half of the time.
+  - decimals. Between 1.5 and 3.5, the lower of two scores less than a quarter point apart belonged to the builder
+    that did worse later only half of the time.
   - related companies' records, which gave new shell companies a score for homes they never built. Leaving them out
     costs no clear accuracy for companies with a record of their own.
   - company size. Smaller builders do have more recorded problems per home on average, but part of that gap is how

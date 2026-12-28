@@ -99,18 +99,21 @@ def test_conviction_classification():
 
 # ---- rating ---------------------------------------------------------------------------------
 def test_whose_figures_are_shown():
-    shown = lambda own, group, number=None, group_number=None: pdm.rate_entity(own, group, number, group_number)
+    shown = lambda own, group, number=None: pdm.rate_entity(own, group, number)
     assert shown(stats(h=0), None) == (None, None) and shown(None, None) == (None, None)
     own, group = stats(h=30, cc=1), stats(h=20000, cc=20)
-    assert shown(own, group, 3, 5) == ("o", own)                 # a number of its own: its own homes, however large the group is
-    assert shown(own, group, None, 5) == ("g", group)            # none yet (its homes are from this year): the group's
-    assert shown(stats(h=0), group, None, 5) == ("g", group)
+    assert shown(own, group, 3) == ("o", own)                 # a number of its own: its own homes, however large the group is
+    assert shown(own, group) == ("g", group)            # none yet (its homes are from this year): the group's
+    assert shown(stats(h=0), group) == ("g", group)
+    assert shown(stats(h=0), group, 3) == ("o", stats(h=0))      # scored on homes of years that HCRA has dropped
+    bad = stats(h=0, cc=75)
+    assert shown(bad, None) == shown(bad, stats()) == ("o", bad) and shown(bad, group) == ("g", group)      # problems but no homes
     assert shown(own, None) == ("o", own) and shown(own, stats(h=30)) == ("o", own)
 
 
 def test_a_groups_blank_record_is_filled_from_its_companies():
     group = stats()
-    assert pdm.fill_blank_group(group, [stats(h=30, cc=1), stats(h=10, owed=5)]) and group == stats(h=40, cc=1, owed=5)
+    assert pdm.fill_blank_group(group, [stats(h=30, cc=1), stats(h=10, owed=5)]) and group == {**stats(h=40, cc=1, owed=5), "sum": 1}
     kept = stats(h=7)
     assert not pdm.fill_blank_group(kept, [stats(h=30)]) and kept == stats(h=7)
     assert not pdm.fill_blank_group(stats(), [stats()]) and not pdm.fill_blank_group(stats(), []) and not pdm.fill_blank_group(None, [stats(h=3)])
@@ -310,7 +313,7 @@ def test_build_end_to_end(tmp_path):
     b6, b3 = (json.load(open(out / "d" / f"{pdm.shard_of(i):02d}.json"))[i] for i in ("B6", "B3"))
     assert b6["wx"] == ["down", "https://tiny.ca"] and "web" not in b6
     assert b3["condos"][0]["st"] == pages.OLD and "ap" not in index["B3"]
-    assert {**shard["B2"]["sb"], "one": 0} == {"basis": "o", "h": 40, "cc": 6, "mi": 0, "ma": 0, "one": 0, "old": [12, 1]} and index["B2"]["y"] == 2026
+    assert {**shard["B2"]["sb"], "one": 0} == {"basis": "o", "h": 40, "cc": 6, "mi": 0, "ma": 0, "one": 0, "old": [12, 1, 2016]} and index["B2"]["y"] == 2026
     b1 = json.load(open(out / "d" / f"{pdm.shard_of('B1'):02d}.json"))["B1"]["sb"]
     assert b1["basis"] == "g" and b1["up"] == index["900"]["r"] and b1["h"] == 5000                              # no homes of its own: its group's, labelled
     assert shard["B2"]["old"] == [12, 1, 0, 0] and shard["B2"]["own"]["h"] == 40     # 2014-2015 shown apart, not in the totals
@@ -457,12 +460,14 @@ def test_rating_history_replaces_the_same_day():
     assert h == {"B1": [["2024-01-28"] + snap, ["2026-12-21", 3, 120, 1, 0, 0, 0, 0]]}
     pdm.update_rating_history(h, {"B1": snap}, "2026-12-21")       # same day, back to the old values
     assert h["B1"] == [["2024-01-28"] + snap]
-    pdm.update_rating_history(h, {"B1": snap[:-1] + [256]}, "2026-12-27")   # a new red flag alone counts
+    pdm.update_rating_history(h, {"B1": snap[:-1] + [256]}, "2026-12-26")   # a new red flag alone counts
     assert len(h["B1"]) == 2
     pdm.update_rating_history(h, {"B1": snap}, "2026-01-01")       # older data never rewrites history
     assert len(h["B1"]) == 2 and pdm.rating_snapshot(None, None, 0) is None
     now = [4] + snap[1:-1] + [256]
-    assert pdm.update_rating_history(h, {"B1": now}, "2027-01-04") == 0                        # 3.5 was scored another way
+    assert pdm.update_rating_history(h, {"B1": now}, "2027-01-04", {"B1": 4}) == 0             # 3.5 was scored another way
+    again = json.loads(json.dumps(h))
+    assert pdm.update_rating_history(again, {"B1": now}, "2027-01-04", {"B1": 5}) == 1         # but 5 was published last week
     h["B1"][-1][:2] = ["2026-12-28", 5]
     assert pdm.update_rating_history(h, {"B1": now}, "2027-01-04") == 1 and h["B1"][-1][:2] == ["2027-01-04", 4]      # a new number is news
 
@@ -696,7 +701,7 @@ def test_dropped_and_recovered_years_count_in_the_model_but_not_in_the_totals():
     assert out["h"] == 10 and out["cc"] == 0 and list(rows) == [2016, 2020]
     years = pdm.model_years(out, rows, 2027, [8, 0, 2, 0])
     assert years == {2014: [4, 0, 1, 0], 2015: [4, 0, 1, 0], 2016: [30, 1, 0, 0], 2020: [10, 0, 0, 0]}
-    assert 2014 not in pdm.model_years(dict(out, h=0), rows, 2027, [8, 0, 2, 0])    # nothing delivered since: not revived
+    assert pdm.model_years(dict(out, h=0), {}, 2027, [8, 0, 2, 0]) == {}            # nothing delivered since: not revived
 
 
 def test_remainder_of_the_2024_snapshot():
@@ -960,6 +965,21 @@ def test_a_builders_verdict_is_the_same_in_the_app_and_on_its_page():
     assert _app("[NUMBERS.slice(1), MANY_PROBLEMS]", *parts, before=groups) == [[t[0].upper() + t[1:].replace(" builders", "") for t in pages.NUMBERS[1:]], pages.MANY_PROBLEMS]
 
 
+def test_a_plain_page_counts_problems_without_homes_and_never_ticks_a_groups_score():
+    text = lambda b, sb: pages.score_text({"k": "b", "st": "Licensed", "h": 0, **b}, {"cc": 0, "mi": 0, "ma": 0, **sb})
+    level, said = text({"few": 1, "pb": 26}, {"basis": "o", "h": 0, "cc": 20, "mi": 6})
+    assert level == "warn" and "20 conciliations, 6 paid claims, but no homes" in said
+    assert text({}, {"basis": "g", "h": 900, "up": 5})[0] == "info" and text({}, {"basis": "g", "h": 900, "up": 1})[0] == "warn"
+    assert text({"r": 5}, {"basis": "o", "h": 900})[0] == "ok" and text({"r": 5, "st": "Expired"}, {"basis": "o", "h": 900})[0] == "info"
+    assert "years before 2017" in text({"r": 2}, {"basis": "o", "h": 30, "old": [12, 1, 2017]})[1]
+
+
+def test_homes_of_dropped_years_still_count():
+    own, rows = stats(h=0), {2016: [30, 0, 2, 0, 0]}
+    assert pdm.model_years(own, rows, 2027, [12, 1, 0, 0]) == {2014: [6, .5, 0, 0], 2015: [6, .5, 0, 0], 2016: [30, 2, 0, 0]}
+    assert pdm.model_years(own, {}, 2027, [12, 1, 0, 0]) == {}
+
+
 def test_only_the_ends_are_coloured_and_only_with_a_licence():
     b = lambda **kw: {"k": "b", "st": "Licensed", **kw}
     rows = [b(r=1), b(r=2), b(r=4), b(r=5), b(r=5, st="Expired"), b(r=1, st="Revoked"), b(), {"k": "u", "st": "NULL/UMBRELLA", "r": 5}]
@@ -968,13 +988,13 @@ def test_only_the_ends_are_coloured_and_only_with_a_licence():
 
 
 def test_the_best_score_comes_first_then_the_longest_licensed():
-    b = lambda i, **kw: {"id": i, "n": i, "k": "b", "h": 100, **kw}
-    found = [b("shell-of-5", u="G5"), b("new-5", r=5, y=2020), b("nothing"), b("old-5", r=5, y=1980, h=30), b("big-4", r=4, y=1976, h=9000), b("B-5", r=5), b("A-5", r=5), b("shell-of-2", u="G2")]
+    b = lambda i, **kw: {"id": i, "n": i, "k": "b", "st": "Licensed", "h": 100, **kw}
+    found = [b("shell-of-5", u="G5"), b("new-5", r=5, y=2020), b("nothing"), b("old-5", r=5, y=1980, h=30), b("big-4", r=4, y=1976, h=9000), b("B-5", r=5), b("A-5", r=5), b("shell-of-2", u="G2"), b("ended-5", r=5, y=1976, st="Expired")]
     order = lambda sort: _app(f"(l => (sortList(l, '{sort}'), l.map(b => b.id)))({json.dumps(found)})", ("const NUMBERS", "// HCRA counts homes"),
-                              ("function homesOf(", "// ---------- data"), ("const byName", "// ---------- list rendering"),
+                              ("function homesOf(", "// ---------- data"), ("const byName", "// ---------- list rendering"), ("const licensedNow", "\n"),
                               before="const state = {byId: new Map([['G5', {r: 5}], ['G2', {r: 2}]])};")
-    assert order("rating-desc") == ["old-5", "new-5", "A-5", "B-5", "big-4", "shell-of-5", "shell-of-2", "nothing"]
-    assert order("rating-asc") == ["big-4", "old-5", "new-5", "A-5", "B-5", "shell-of-2", "shell-of-5", "nothing"]
+    assert order("rating-desc") == ["old-5", "new-5", "A-5", "B-5", "big-4", "shell-of-5", "shell-of-2", "nothing", "ended-5"]
+    assert order("rating-asc") == ["big-4", "old-5", "new-5", "A-5", "B-5", "shell-of-2", "shell-of-5", "nothing", "ended-5"]
 
 
 def test_a_search_puts_the_closest_name_first():
