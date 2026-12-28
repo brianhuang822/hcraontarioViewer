@@ -325,7 +325,7 @@ def score_text(b, sb):
     if n:
         said = f"{n} out of 5: {NUMBERS[n]}. {count}{f' Its related companies together score {up} out of 5.' if up else ''}"
     elif up:
-        said = f"Too few homes of its own for a score. Its related companies score {up} out of 5: {NUMBERS[up]}. {count}{own}"
+        said = f"Too few homes of its own from before this year for a score. Its related companies score {up} out of 5: {NUMBERS[up]}. {count}{own}"
     else:
         said = f"Too little history to score. {count}{own}"
     level = LEVELS[n] if n else "warn" if up == 1 or many_problems(b) else "info"       # a group's 5 is no green tick

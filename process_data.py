@@ -920,7 +920,8 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
     for e in entities:
         if e["uid"] and e["own"]:
             companies.setdefault(e["uid"], []).append(e["own"])
-    blank = [uid for uid, own in umbrella_stats.items() if fill_blank_group(own, companies.get(uid, []))]
+    saved = {e["id"] for e in entities if e["yr"]}          # a record with years on file isn't blank, even when HCRA has dropped them all
+    blank = [uid for uid, own in umbrella_stats.items() if uid not in saved and fill_blank_group(own, companies.get(uid, []))]
     for uid, own in umbrella_stats.items():
         mend_debt(own, companies.get(uid, []))
     mended = [own["owed"] for own in umbrella_stats.values() if own and own.get("hcra")]

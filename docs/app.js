@@ -574,7 +574,7 @@ function verdict(b) {
   if ((b.r || up) === 1) return ['warn', 'Check before you pay', `No licence or money warnings, but ${b.r ? 'its homes' : "its related companies' homes"} have many more problems on record than most builders'. Ask how it handles repairs, and talk to recent buyers.`];
   if (!b.r && b.pb >= MANY_PROBLEMS) return ['warn', 'Check before you pay', `No licence or money warnings, but it has ${plural(b.pb, 'problem')} on record${b.h ? ` for only ${plural(b.h, 'home')}` : ` and no homes ${deliveredSince(b)}`}. Ask what happened, and talk to recent buyers.`];
   const said = (whose, n) => (n === 3 ? `${whose} warranty record scores in the middle` : `${whose} homes have ${NUMBERS[n].toLowerCase()} on record`);
-  const record = b.r ? said('its', b.r) : up ? `it has too few homes for a score of its own. ${said("Its related companies'", up)}` : "it hasn't delivered enough homes to judge its warranty record";
+  const record = b.r ? said('its', b.r) : up ? `it has too few homes from before this year for a score of its own. ${said("Its related companies'", up)}` : "it hasn't delivered enough homes before this year to judge its warranty record";
   return ['ok', 'No warning found', `${group ? 'No' : 'Licensed, with no'} licence or money warnings, ${b.r && b.r <= 2 ? 'but' : 'and'} ${record}. That isn't proof of good work, so read reviews and talk to recent buyers.`];
 }
 // Licence and money problems are part of the verdict, but never of the score.
