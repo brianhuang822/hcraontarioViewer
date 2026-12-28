@@ -790,7 +790,7 @@ function historySection(b, d) {
     <thead><tr><th scope="col">As of</th><th scope="col" class="num">Score</th><th scope="col" class="num">Homes</th><th scope="col" class="num">Concil.</th>
       <th scope="col" class="num">Minor</th><th scope="col" class="num">Major</th><th scope="col" class="num">Owed Tarion</th><th scope="col">Warnings</th></tr></thead>
     <tbody>${rows}</tbody></table></div>
-    <p class="fetch-note">Copies this site saved when the record changed ${b.k === 'u' ? '' : "(the company's own figures)"}. ${d.rh[0][0] < state.meta.methodSince ? `* Scored with a method this site used before ${esc(fmtDate(state.meta.methodSince))}, sometimes on its group's record, so not comparable with today's score. ` : ''}HCRA counts homes and claims over the current year and the 10 before it, so the home count drops each January when the oldest year falls out.</p>`;
+    <p class="fetch-note">Copies this site saved when the record changed${b.k === 'u' ? '' : " (the company's own figures)"}. ${d.rh[0][0] < state.meta.methodSince ? `* Scored with a method this site used before ${esc(fmtDate(state.meta.methodSince))}, sometimes on its group's record, so not comparable with today's score. ` : ''}HCRA counts homes and claims over the current year and the 10 before it, so the home count drops each January when the oldest year falls out.</p>`;
 }
 
 function listSection(title, items, fn, extra = '') {
@@ -1033,7 +1033,7 @@ function renderWatch() {
   const host = $('#watchBody');
   const ids = Object.keys(state.watch);
   if (!ids.length) {
-    host.innerHTML = `<p class="muted">You're not watching any builders. Open a builder and choose <b>☆ Watch</b>. Your list stays in this browser only, and nothing is sent anywhere. Next time you visit, you'll see what changed: licence status, rating and warnings.</p>`;
+    host.innerHTML = `<p class="muted">You're not watching any builders. Open a builder and choose <b>☆ Watch</b>. Your list stays in this browser only, and nothing is sent anywhere. Next time you visit, you'll see what changed: licence status, score and warnings.</p>`;
     return;
   }
   const rows = ids.map(id => [id, watchChanges(id)]).sort((a, b) => b[1].length - a[1].length || nameOf(a[0]).localeCompare(nameOf(b[0])));
