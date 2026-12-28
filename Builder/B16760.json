@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B16760",
+            "Account_Number": "B16760",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "Carlisle Drywall Inc.",
+            "Umbrella_ID": null,
+            "VB_Name": "Carlisle Drywall Inc.",
             "OPERATINGNAME": "Randelle",
             "CITY": "Burlington",
-            "HCRA_INITIALLICENSEDATE": "1989-06-08",
+            "HCRA_INITIALLICENSEDATE": "1989-06-08 00:00:00",
             "LICENCE_STATUS": "Expired",
-            "HCRA_LICENSERENEWEDON": "2023-06-09 05:00:22.000 +0000",
-            "Expiry Date": "2023-06-09",
+            "HCRA_LICENSERENEWEDON": "2023-06-09T05:00:22.000Z",
+            "Expiry_Date": "2023-06-09 00:00:00",
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "1550 Yorkton Court",
             "TELEPHONE": "905-333-0111",
@@ -18,18 +18,18 @@
             "WEBSITEURL": " ",
             "EMAIL": "cdinc@cogeco.ca",
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
-            "SUMM_FREEHOLD": 0,
-            "SUMM_CONDO": 0,
-            "SUMM_TOTAL": 0,
-            "SUMM_CC": 0,
-            "SUMM_MINOR": 0,
-            "SUMM_MINOR_AMT": 0,
-            "SUMM_MAJOR": 0,
-            "SUMM_MAJOR_AMT": 0,
-            "SUMM_TOTAL_CLAIMS": 0
+            "SUMM_FREEHOLD": null,
+            "SUMM_CONDO": null,
+            "SUMM_TOTAL": null,
+            "SUMM_CC": null,
+            "SUMM_MINOR": null,
+            "SUMM_MINOR_AMT": null,
+            "SUMM_MAJOR": null,
+            "SUMM_MAJOR_AMT": null,
+            "SUMM_TOTAL_CLAIMS": null
         }
     ],
     "builderPDOs": [
@@ -92,5 +92,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }

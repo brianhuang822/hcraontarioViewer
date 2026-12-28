@@ -1,16 +1,16 @@
 {
     "builderSummary": [
         {
-            "Account Number": "B15727",
+            "Account_Number": "B15727",
             "Umbrella": null,
-            "Umbrella ID": null,
-            "VB_NAME": "490874 Ontario Ltd.",
+            "Umbrella_ID": null,
+            "VB_Name": "490874 Ontario Ltd.",
             "OPERATINGNAME": "Regency Contractors",
             "CITY": "WINDSOR",
-            "HCRA_INITIALLICENSEDATE": "9999-12-30",
+            "HCRA_INITIALLICENSEDATE": "9999-12-30 00:00:00",
             "LICENCE_STATUS": "Refused",
-            "HCRA_LICENSERENEWEDON": "1984-04-06 09:59:58.000 +0000",
-            "Expiry Date": null,
+            "HCRA_LICENSERENEWEDON": "1984-04-06T09:59:58.000Z",
+            "Expiry_Date": null,
             "RENL_IN_PROCESS_FLAG": "N",
             "ADDRESS": "3719 Walker Rd.,",
             "TELEPHONE": "(519)966-3383",
@@ -18,7 +18,7 @@
             "WEBSITEURL": null,
             "EMAIL": null,
             "ACCOUNTNUMBER": null,
-            "Total Outstanding Amount": null,
+            "Total_Outstanding_Amount": null,
             "TAB": null,
             "BREACH": null,
             "SUMM_FREEHOLD": null,
@@ -64,5 +64,6 @@
         }
     ],
     "builderCondoProjects": [],
-    "builderConditions": []
+    "builderConditions": [],
+    "builderNOPs": []
 }
