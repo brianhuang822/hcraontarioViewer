@@ -301,17 +301,50 @@ def orders_text(orders):
     return "warn", f"{len(orders)} issued while it was being built" + (f", {still} still open." if still else ", all closed.") + " An order doesn't say who was at fault."
 
 
+NUMBERS = ("", "many more problems than most builders", "more problems than most builders", "in the middle",
+           "fewer problems than most builders", "far fewer problems than most builders")
+LEVELS = ("", "warn", "info", "info", "info", "ok")
+MANY_PROBLEMS = 3           # on too few homes for a score, this many are worth asking about: about 1 in 3 such builders had another within two years
+SIZE_TYPES = {"f": "mostly freehold, ", "c": "mostly condo, ", "m": "freehold and condo, "}
+
+
 def score_text(b, sb):
-    if "r" in b:
-        lo, hi = sb["rng"]
-        if b.get("wd"):      # too uncertain to be a warning by itself
-            level, said = "info", f"{'Leans low, but uncertain' if b['r'] < 2 else 'Too uncertain to call'}: about {b['r']:.1f} out of 5, with a likely range from {lo:.1f} to {hi:.1f}, so it could be among the worst or the best. "
-        else:
-            level = "warn" if b["r"] < 2 else "ok" if b["r"] >= 3 else "info"
-            said = f"{b['r']:.1f} out of 5, where 3 is the middle builder (likely range {lo:.1f} to {hi:.1f}). "
-        return (level, said +
-                f"Based on {sb['h']:,} homes: {_n(sb['cc'], 'conciliation')} against it, {_n(sb['mi'] + sb['ma'], 'paid claim')}.")
-    return "info", "Too little warranty history to score." if b.get("few") else "Not scored."
+    """(level, sentence) for the warranty record. A 1 is a warning: its own, or its group's when it has no number."""
+    if not sb:
+        return "info", "No homes on record, so there is nothing to score."
+    homes = lambda n: f"for {_n(n, 'home')}" if n else "but no homes delivered in the years HCRA shows"
+    n, up, group = b.get("r"), sb.get("up"), sb["basis"] == "g"
+    figures = f"{_n(sb['cc'], 'conciliation')}, {_n(sb['mi'] + sb['ma'], 'paid claim')}"
+    count = (f"Based on {'their' if group else 'its'} {_n(sb['h'], 'home')}: {figures}." if sb["h"] else
+             f"On record: {figures}, {homes(0)}.") + same_text(sb)
+    if sb.get("sum"):
+        count += " HCRA's own record of the group is blank, so these are added up from its companies."
+    if sb.get("old"):
+        count += f" The score also counts {_n(sb['old'][0], 'home')} and {_n(sb['old'][1], 'problem')} from years before {sb['old'][2]}, which HCRA no longer shows."
+    own = f" This company itself has {_n(b['pb'], 'problem')} on record {homes(b['h'])}." if b.get("pb") and group else ""
+    if n:
+        said = f"{n} out of 5: {NUMBERS[n]}. {count}{f' Its related companies together score {up} out of 5.' if up else ''}"
+    elif up:
+        said = f"Too few homes of its own from before this year for a score. Its related companies score {up} out of 5: {NUMBERS[up]}. {count}{own}"
+    else:
+        said = f"Too little history to score. {count}{own}"
+    level = LEVELS[n] if n else "warn" if up == 1 or many_problems(b) else "info"       # a group's 5 is no green tick
+    if level == "ok" and b["k"] != "u" and not b["st"].startswith("Licensed"):
+        level = "info"          # an old good record says nothing about a builder that has no licence now
+    return level, said
+
+
+def many_problems(b):
+    return not b.get("r") and b.get("pb", 0) >= MANY_PROBLEMS
+
+
+def same_text(sb):
+    if not sb.get("same"):
+        return ""
+    n, t, lo, hi, middle, quarter = sb["same"]
+    return (f" Of {n:,} builders about that size ({SIZE_TYPES.get(t, '')}{lo:,} to {hi:,} homes), " +
+            ("at least three quarters have no problem on record." if not quarter else
+             f"the middle one has {_n(middle, 'problem')} on record and a quarter have {quarter:,} or more."))
 
 
 def _n(k, word):
@@ -617,7 +650,7 @@ def builder_html(b, d, rows):
     name, op, group = b["n"], b.get("op", ""), b["k"] == "u"
     shown = f"{op} ({name})" if op and op.lower() not in name.lower() else name
     sb, own = d.get("sb") or {}, d.get("own") or {}
-    score = "Too little history to score" if "r" not in b else f"Uncertain score, about {b['r']:.1f} out of 5" if b.get("wd") else f"Scores {b['r']:.1f} out of 5"
+    score = f"Scores {b['r']} out of 5" if "r" in b else f"Its related companies score {sb['up']} out of 5" if sb.get("up") else "Too little history to score"
     title = f"{op or name}: warranty record, licence and score"
     about = f"{shown}{', ' + b['c'] if b.get('c') else ''}. {score}. {'Related companies' if group else 'Licence'}, warranty claims, warnings and active condo projects, from public HCRA data."
     out = []
@@ -628,8 +661,6 @@ def builder_html(b, d, rows):
     if not d.get("wn"):
         out.append(("ok", "No licence action, conviction, insolvency, debt to Tarion or cancelled condo found in HCRA's record.", "Warnings"))
     out.append((*score_text(b, sb), "Warranty record"))
-    if sb.get("basis") == "g":
-        out.append(("info", "The score uses the record of its group of related companies, because its own is short.", "Whose record"))
     if b.get("y") and not group:
         out.append(("info", f"First licensed in {b['y']}.", "Years in business"))
     items = "".join(item(lv, h, e(t)) for lv, t, h in out)
@@ -707,7 +738,7 @@ def write_pages(projects, index, detail_of, docs, since, today=None, near=None, 
     by_id = {b["id"]: b for b in index}
     group_of = lambda bid: (by_id.get(bid) or {}).get("u") or bid
     of_builder, of_group, pages = {}, {}, {}
-    with_page = [b for b in index if (b["st"].startswith("Licensed") or b["k"] == "u" and b.get("m", 0) > 1) and ("r" in b or b.get("w") or b.get("ap"))
+    with_page = [b for b in index if (b["st"].startswith("Licensed") or b["k"] == "u" and b.get("m", 0) > 1) and ("r" in b or b.get("g") or b.get("pb") or b.get("w") or b.get("ap"))
                  and (BUSINESS.search(b["n"]) or BUSINESS.search(b.get("op", "")))]
     page_for = {b["id"]: f"builder/{b['id']}.html" for b in with_page}
     rows = [p for p in projects if "h" in p[9]]
@@ -740,7 +771,7 @@ def write_pages(projects, index, detail_of, docs, since, today=None, near=None, 
     pages["builder/index.html"] = index_html(
         "builder", "Ontario home builders by city", "Licensed home builders in Ontario by city, each with its licence, warranty record and score.",
         'Licensed builders and groups with a score, a warning or an active condo project. <a href="../">Search all of them</a>.',
-        [(b.get("c"), page_for[b["id"]][8:], b.get("op") or b["n"], f"{'~' if b.get('wd') else ''}{b['r']:.1f}/5" if "r" in b else "") for b in with_page])
+        [(b.get("c"), page_for[b["id"]][8:], b.get("op") or b["n"], f"{b['r']}/5" if "r" in b else "") for b in with_page])
     changed = 0
     for folder in ("project", "builder"):
         os.makedirs(os.path.join(docs, folder), exist_ok=True)

@@ -137,49 +137,37 @@ function badge(st) {
   const [cls, icon] = statusClass(st);
   return `<span class="badge ${cls}"><i aria-hidden="true">${icon}</i>${esc(statusLabel(st))}</span>`;
 }
-function ratingClass(r) {
-  if (r == null) return 's-none';
-  if (r >= 4) return 's-good';
-  if (r >= 3) return 's-avg';
-  if (r >= 2) return 's-warn';
-  return 's-bad';
-}
-// b.wd: the likely range runs from "worse than most" to "better than most", so the score can't say which it is.
-const scoreClass = b => (b.wd ? 's-wide' : ratingClass(b.r));
-const scoreLabel = b => (b.few ? 'Too little history to rate' : b.wd ? (b.r < 2 ? 'Leans low, but uncertain' : 'Too uncertain to call') : ratingLabel(b.r));
-const scoreText = b => (b.few ? 'Too little history' : b.r == null ? 'Not rated' : b.wd ? `about ${b.r.toFixed(1)}/5, uncertain` : `${b.r.toFixed(1)}/5`);
-function ratingLabel(r) {
-  if (r == null) return 'Not rated';
-  if (r >= 4) return 'Better than most';
-  if (r >= 3) return 'Above the middle';
-  if (r >= 2) return 'Below the middle';
-  return 'Worse than most';
-}
+// The score is a whole number, b.r, 1 (worst) to 5, from the builder's own homes. Without enough of them it has none,
+// and the site shows its group's instead, labelled as the group's.
+const NUMBERS = ['', 'Many more problems than most', 'More problems than most', 'In the middle', 'Fewer problems than most', 'Far fewer problems than most'];
+const MANY_PROBLEMS = 3;   // on too few homes for a score. Same as in project_pages.py
+const groupScore = b => (b.k !== 'u' && b.u && (state.byId.get(b.u) || {}).r) || null;
+const plural = (n, word) => `${n ? fmtN(n) : 'no'} ${word}${n === 1 ? '' : 's'}`;
+// Only the ends get a colour. A builder without a licence gets none: its old record says little about it now.
+const scoreClass = b => (!b.r ? 's-none' : b.r === 1 && licensedNow(b) ? 's-bad' : b.r === 5 && licensedNow(b) ? 's-good' : 's-avg');
+const scoreLabel = b => (b.r ? NUMBERS[b.r] : groupScore(b) ? 'No score of its own' : b.few ? 'Too little history to score' : 'Not scored');
+const scoreText = b => (b.r ? `${b.r} of 5` : groupScore(b) ? `related companies ${groupScore(b)} of 5` : b.few ? 'too little history to score' : 'not scored');
 // HCRA counts homes delivered in the current calendar year and the 10 before it, as of the day a
 // record was fetched. Older copies (s0, or a builder with no homes last fetched in another year) start earlier.
 const homesSince = b => (b && (b.s0 || (!b.h && b.fx && Number(b.fx.slice(0, 4)) - 10))) || (state.meta && state.meta.params.homesSince) || '';
 const deliveredSince = b => { const y = homesSince(b); return y ? `delivered since ${y}` : 'delivered'; };
 const PEER_TYPES = { f: 'mostly freehold', c: 'mostly condo', m: 'mixed freehold and condo' };
+const SIZE_TYPES = { f: 'mostly freehold, ', c: 'mostly condo, ', m: 'freehold and condo, ' };
 const HOME_TYPES = { f: 'Mostly freehold', c: 'Mostly condo', m: 'Freehold and condo' };
-// Where the rating sits among similar builders ("similar" = kind, home type and size band).
-function peerText(b, sb) {
-  const p = sb && sb.peer;
-  if (!p) return '';
-  const who = b.k === 'u' ? 'related-company groups' : 'licensed builders';
-  const size = p.hi ? `${fmtN(p.lo)}–${fmtN(p.hi - 1)} homes` : `${fmtN(p.lo)}+ homes`;
-  const kind = [PEER_TYPES[p.t], size].filter(Boolean).join(', ');
-  const place = p.p >= 99 ? 'almost all' : p.p <= 1 ? 'almost none' : `${p.p}%`;
-  return `Rated higher than ${place} of ${fmtN(p.n)} similar ${who} (${kind}), whose main scores have a median of ${p.med.toFixed(1)}.`;
-}
-// b.v: the same record scored against similar builders only. 3 is the middle one.
-function simScore(b) {
-  return b.v == null ? '' : `<span class="sim" title="Score against builders of the same home type and size, where 3 is the middle one"><b class="${ratingClass(b.v)}">${b.v.toFixed(1)}</b> vs similar</span>`;
+// Plain counts for builders of about the same size, with no model behind them.
+function sameText(sb) {
+  if (!sb.same) return '';
+  const [n, t, lo, hi, middle, quarter] = sb.same;
+  return `Of ${fmtN(n)} builders about that size (${SIZE_TYPES[t] || ''}${fmtN(lo)} to ${fmtN(hi)} homes), ${quarter
+    ? `the middle one has ${plural(middle, 'problem')} on record and a quarter have ${fmtN(quarter)} or more` : 'at least three quarters have no problem on record'}.`;
 }
 function scoreRing(b, big = false) {
   const ring = (label, inner) => `<span class="score ${scoreClass(b)}${big ? ' big' : ''}" aria-label="${label}">${inner}</span>`;
-  if (b.few) return ring('Too little history to rate', `<b>–</b><small>too ${b.few === 2 ? 'new' : `few${big ? ' homes' : ''}`}</small>`);
-  if (b.r == null) return ring('Not rated', `<b>NR</b>${big ? '<small>not rated</small>' : ''}`);
-  return ring(`Rating ${b.wd ? 'about ' : ''}${b.r} out of 5, ${scoreLabel(b).toLowerCase()}`, `<b>${b.r.toFixed(1)}</b><small>${b.wd ? 'unsure' : big ? 'out of 5' : '/5'}</small>`);
+  if (b.r) return ring(`Score ${b.r} out of 5: ${scoreLabel(b).toLowerCase()}`, `<b>${b.r}</b><small>of 5</small>`);
+  const up = groupScore(b);
+  if (up) return ring(`No score of its own. Its related companies score ${up} out of 5`, `<b>–</b><small>${big ? 'related: ' : 'group '}${up}</small>`);
+  if (b.few) return ring('Too little history to score', `<b>–</b><small>too ${b.few === 2 ? 'new' : `few${big ? ' homes' : ''}`}</small>`);
+  return ring('Not scored', `<b>–</b><small>no homes</small>`);
 }
 function flagChips(f) {
   if (!f) return '';
@@ -340,7 +328,7 @@ function syncControls() {
   syncSort();
 }
 // The default order is the closest name when there's a search, and the best score when there isn't.
-const SORTS = { 'rating-desc': 'Best rated', 'rating-asc': 'Worst rated', 'similar-desc': 'Best vs similar builders', 'homes-desc': 'Most homes',
+const SORTS = { 'rating-desc': 'Best score', 'rating-asc': 'Worst score', 'homes-desc': 'Most homes',
   'flags-desc': 'Most warnings', newest: 'Newest licence', name: 'Name A–Z' };
 function syncSort() {
   const el = $('#fSort'), searching = !!state.f.q.trim(), order = state.f.sort;
@@ -385,12 +373,12 @@ function applyFilters() {
     if (flFn && !flFn(b)) return false;
     if (f.r) {
       const r = b.r;
-      if (f.r === 'rated' && r == null) return false;
-      if (f.r === 'own' && (r == null || b.g)) return false;
+      if ((f.r === 'rated' || f.r === 'own') && !r) return false;      // 'own' is from links made before December 2026
+      if (f.r === 'group' && (r || !groupScore(b))) return false;
       if (f.r === 'few' && !b.few) return false;
-      if (f.r === 'unrated' && (r != null || b.few)) return false;
-      if (f.r === 'lt3' && !(r != null && r < 3)) return false;
-      if ((f.r === '4' || f.r === '3') && !(r != null && r >= +f.r)) return false;
+      if (f.r === 'unrated' && (r || b.few || groupScore(b))) return false;
+      if (f.r === 'lt3' && !(r < 3)) return false;
+      if (['5', '4', '3'].includes(f.r) && !(r >= +f.r)) return false;
     }
     return true;
   };
@@ -434,19 +422,13 @@ function sortList(arr, sort, tokens = []) {
     const rank = new Map(arr.map(b => [b, nameMatch(b, tokens)]));
     return arr.sort((a, b) => rank.get(a) - rank.get(b) || (b.h || 0) - (a.h || 0) || homesOf(b) - homesOf(a) || byName(a, b));
   }
-  const similar = (a, b) => (a.v == null) - (b.v == null) || (b.v ?? 0) - (a.v ?? 0) || rated(a, b, -1);
-  const rated = (a, b, dir) => {
-    const ra = a.r ?? null, rb = b.r ?? null;
-    if (ra == null && rb == null) return homesOf(b) - homesOf(a) || byName(a, b);
-    if (ra == null) return 1;
-    if (rb == null) return -1;
-    // Same rating: a company's own record beats a borrowed group record, then more evidence first.
-    return dir * (ra - rb) || (a.g ? 1 : 0) - (b.g ? 1 : 0) || (b.cf ?? -1) - (a.cf ?? -1) || homesOf(b) - homesOf(a) || byName(a, b);
-  };
+  // Builders with the same number aren't really apart, so the longest in business comes first (then A to Z).
+  // Those without a number of their own follow, by their group's.
+  const rated = (a, b, dir) => licensedNow(b) - licensedNow(a) || (b.r ? 1 : 0) - (a.r ? 1 : 0) || dir * ((a.r || 0) - (b.r || 0)) || (groupScore(b) ? 1 : 0) - (groupScore(a) ? 1 : 0)
+    || (a.r ? 0 : dir * ((groupScore(a) || 0) - (groupScore(b) || 0))) || (a.y || 9999) - (b.y || 9999) || byName(a, b);
   const cmp = {
     'rating-desc': (a, b) => rated(a, b, -1),
     'rating-asc': (a, b) => rated(a, b, 1),
-    'similar-desc': similar,
     'homes-desc': (a, b) => homesOf(b) - homesOf(a) || byName(a, b),
     'flags-desc': (a, b) => b._fc - a._fc || (a.r ?? 9) - (b.r ?? 9) || byName(a, b),
     'newest': (a, b) => (b.y || 0) - (a.y || 0) || byName(a, b),
@@ -466,10 +448,10 @@ function cardHtml(b) {
     <span class="main">
       <span class="name">${esc(b.n)}</span>
       ${sub ? `<span class="op">${sub}</span>` : ''}
-      <span class="meta">${badge(b.st)}${b.c ? `<span>${esc(b.c)}</span>` : ''}${b.un ? `<span title="Related-company group">◇ ${esc(b.un)}</span>` : ''}${b.t ? `<span>${HOME_TYPES[b.t]}</span>` : ''}</span>
+      <span class="meta">${badge(b.st)}${b.c ? `<span>${esc(b.c)}</span>` : ''}${b.un ? `<span title="Related-company group">◇ ${esc(b.un)}</span>` : ''}${b.t ? `<span>${HOME_TYPES[b.t]}</span>` : ''}${b.y ? `<span title="First licensed">since ${b.y}</span>` : ''}</span>
       ${b.w || b.aw ? `<span class="chips">${warnPill(b.w)}${flagChips(b.f)}${awardChip(b)}</span>` : ''}
     </span>
-    <span class="side"><span>${homesTxt}</span>${state.f.sort === 'similar-desc' ? simScore(b) : ''}<span>${esc(b.id)}</span></span>
+    <span class="side"><span>${homesTxt}</span>${b.pb ? `<span>${plural(b.pb, 'problem')} ${b.g ? 'of its own' : 'on record'}</span>` : ''}<span>${esc(b.id)}</span></span>
   </button>`;
 }
 
@@ -558,7 +540,7 @@ function detailHead(b) {
       <button type="button" class="d-close" aria-label="Close details">✕</button></div>
     <div class="d-id">
       ${sub ? `<div class="op">${sub}</div>` : ''}
-      <div class="meta">${badge(b.st)}<span>${esc(b.id)}</span>${b.c ? `<span>${esc(b.c)}</span>` : ''}</div>
+      <div class="meta">${badge(b.st)}<span>${esc(b.id)}</span>${b.c ? `<span>${esc(b.c)}</span>` : ''}${b.y ? `<span>first licensed ${b.y}</span>` : ''}</div>
       ${b.k === 'u' ? `<p class="fetch-note">${STATUS_TEXT[b.st]}</p>` : ''}
       <div class="d-actions">
         <a class="btn primary" href="${officialUrl(b)}" target="_blank" rel="noopener">Official HCRA profile ↗</a>
@@ -588,10 +570,12 @@ function verdict(b) {
   const status = !group && b.st !== 'Licensed' && STATUS_TEXT[b.st] ? ` ${STATUS_TEXT[b.st]}` : '';      // conditions, or an HCRA proposal
   if (b.w === 2) return ['bad', 'Stop and check first', `At least one serious problem is on record. Don't pay a deposit until a lawyer has looked at it.${status}`];
   if (b.w) return ['warn', 'Check before you pay', `Something on record needs an answer from ${it} or your lawyer.${status}`];
-  if (b.r != null && b.r < 2 && !b.wd) return ['warn', 'Check before you pay', `No licence or money warnings, but the warranty record is worse than most. Ask how it handles repairs, and talk to recent buyers.`];
-  const record = b.few || b.r == null ? "it hasn't delivered enough homes to judge its warranty record" : b.wd ? (b.r < 2 ? "its warranty record leans worse than most, but there's too little of it to be sure" : 'its warranty record is too uncertain to call')
-    : `its warranty record is ${ratingLabel(b.r).toLowerCase()}`;
-  return ['ok', 'No warning found', `${group ? 'No' : 'Licensed, with no'} licence or money warnings, and ${record}. That isn't proof of good work, so read reviews and talk to recent buyers.`];
+  const up = groupScore(b);
+  if ((b.r || up) === 1) return ['warn', 'Check before you pay', `No licence or money warnings, but ${b.r ? 'its homes' : "its related companies' homes"} have many more problems on record than most builders'. Ask how it handles repairs, and talk to recent buyers.`];
+  if (!b.r && b.pb >= MANY_PROBLEMS) return ['warn', 'Check before you pay', `No licence or money warnings, but it has ${plural(b.pb, 'problem')} on record${b.h ? ` for only ${plural(b.h, 'home')}` : ` and no homes ${deliveredSince(b)}`}. Ask what happened, and talk to recent buyers.`];
+  const said = (whose, n) => (n === 3 ? `${whose} warranty record scores in the middle` : `${whose} homes have ${NUMBERS[n].toLowerCase()} on record`);
+  const record = b.r ? said('its', b.r) : up ? `it has too few homes from before this year for a score of its own. ${said("Its related companies'", up)}` : "it hasn't delivered enough homes before this year to judge its warranty record";
+  return ['ok', 'No warning found', `${group ? 'No' : 'Licensed, with no'} licence or money warnings, ${b.r && b.r <= 2 ? 'but' : 'and'} ${record}. That isn't proof of good work, so read reviews and talk to recent buyers.`];
 }
 // Licence and money problems are part of the verdict, but never of the score.
 function verdictSection(b, d) {
@@ -607,7 +591,7 @@ function verdictSection(b, d) {
   }
   const list = items.map(([lv, t]) => `<li${lv === 2 ? ' class="serious"' : ''}>${esc(t)}${lv === 2 && b.w === 2 && items.some(x => x[0] === 1) ? ' <span class="muted">(serious)</span>' : ''}</li>`).join('');
   return `<section class="verdict ${level}" aria-label="In short"><b>${headline}</b><p>${esc(sentence)}</p>
-    ${list ? `<ul>${list}</ul><p class="fetch-note">${extra}These don't change the score below. <a href="#/about">What they mean</a></p>` : ''}</section>`;
+    ${list ? `<ul>${list}</ul><p class="fetch-note">${extra}${b.r || groupScore(b) ? "These don't change the score below. " : ''}<a href="#/about">What they mean</a></p>` : ''}</section>`;
 }
 function awardSection(b, d) {
   if (!d || !d.aw || !d.aw.length) return '';
@@ -660,40 +644,41 @@ function reviewSection(b) {
     <p class="fetch-note">Searches for “${esc(name)}” on other sites, so check that a result is really this builder. This site doesn't copy, check or score reviews. They can be old, one-sided or fake, so look for the same complaint from many people.</p>`);
 }
 
+// Homes and problems from years that HCRA has dropped: in the score, but not in the figures above it.
+const oldYearsText = sb => `The score also counts ${plural(sb.old[0], 'home')} and ${plural(sb.old[1], 'problem')} from years before ${sb.old[2]}, which HCRA no longer shows.`;
+
 function ratingSection(b, d) {
-  const sb = d && d.sb;
-  let basis = '';
-  if (b.few) {
-    const g = b.u && b.k !== 'u' ? state.byId.get(b.u) : null;
-    basis = `${fmtN(b.h)} home${b.h === 1 ? '' : 's'} ${deliveredSince(b)}${g && g.h > b.h ? ` (${fmtN(g.h)} with its related companies)` : ''} and no problems on record. That's a clean start, but under ${state.meta.params.minHistory} homes is too few to score fairly either way.`;
-    if (b.few === 2) basis = `${fmtN(b.h)} home${b.h === 1 ? '' : 's'} ${deliveredSince(b)} and no problems on record, but fewer than ${state.meta.params.minHistory} homes${b.u && b.k !== 'u' ? ', counting its related companies,' : ''} were delivered before this year. Problems usually surface a year or two later, so it's too soon to score.`;
-  } else if (b.r == null) {
-    basis = b.k === 'u'
-      ? `No homes ${deliveredSince(b)} across this group, so there is no warranty record to rate.`
-      : `No homes ${deliveredSince(b)} for this company or a related group, so there is no warranty record to rate. Check the warnings and licence status instead.`;
-  } else if (b.g) {
-    basis = `Mostly its related-company group's record: <button type="button" class="linkish" data-open="${esc(b.u)}">${esc(b.un || 'group')}</button>, ${fmtN(b.gh)} homes ${deliveredSince(state.byId.get(b.u))}. This company has ${fmtN(b.h)} of its own.`;
+  const sb = d && d.sb, up = groupScore(b), least = state.meta.params.minHistory;
+  const g = b.k !== 'u' && b.u ? state.byId.get(b.u) : null;
+  const groupLink = g ? `<button type="button" class="linkish" data-open="${esc(g.id)}">${esc(g.n)}</button>` : '';
+  const n = sb ? sb.cc + sb.mi + sb.ma : 0;
+  const since = deliveredSince(sb && sb.basis === 'g' ? g : b);
+  const count = sb ? `<b>${plural(n, 'problem')[0].toUpperCase() + plural(n, 'problem').slice(1)}</b> on record ${sb.h ? `for ${sb.basis === 'g' ? 'their' : 'its'} ${plural(sb.h, 'home')} ${since}` : `and no homes ${since}`}${n ? ` (${[sb.cc && plural(sb.cc, 'conciliation'), sb.mi + sb.ma && plural(sb.mi + sb.ma, 'paid claim')].filter(Boolean).join(' and ')})` : ''}. ${sameText(sb)}` : '';
+  const notes = [];
+  if (b.r) {
+    if (up) notes.push(`Together with its group of related companies, ${groupLink} (${fmtN(g.h)} homes), the score is <b>${up} of 5</b>.`);
+    if (sb && sb.old) notes.push(oldYearsText(sb));
+    if (sb && !n && !(sb.old && sb.old[1]) && b.r < 5) notes.push('No problems on record, but too few homes of the right age for a 5: old enough to show problems, and still recent.');
+    if (sb && sb.new) notes.push('Most of these homes are under two years old, and problems usually take a year or two to show.');
+    if (sb && sb.same && (b.r <= 2 ? n <= sb.same[4] : b.r >= 4 && n > sb.same[4])) notes.push('The score can differ from that comparison, because recent problems count more.');
+    notes.push(`Read it as a rough guide: it could be one higher or lower.${sb && sb.one ? ` One more problem this year would make it a ${sb.one}.` : ''}`);
   } else {
-    basis = `${fmtN(b.h)} homes ${deliveredSince(b)}.${sb && sb.own != null && sb.own < 90 ? ` About ${sb.own}% of the score comes from its own record and the rest from ${b.u ? 'its related companies and ' : ''}Ontario's average.` : ''}`;
+    const none = b.h ? `This company has delivered ${plural(b.h, 'home')} of its own ${deliveredSince(b).replace('delivered ', '')}. It takes ${least} from before this year to get a score.` : up || b.few ? `This company has no homes of its own ${deliveredSince(b)}.` : '';
+    if (up && sb && sb.old) notes.push(oldYearsText(sb));
+    if (up) notes.push(`${none}${b.pb ? ` <b>It already has ${plural(b.pb, 'problem')} on record.</b>` : ''}`);
+    else if (b.few) {
+      notes.push(b.few === 2 ? `Too new to score: fewer than ${least} of these homes are from before this year, and problems usually take a year or two to show.`
+        : `Too few to score fairly either way: it takes ${least} homes from before this year.${sb && sb.basis === 'g' && b.pb ? ` This company itself has ${plural(b.pb, 'problem')} on record${b.h ? ` for ${plural(b.h, 'home')}` : ' and no homes'}.` : ''}`);
+      if (b.few === 1 && sb && sb.h) notes.push(`In past years, ${b.pb >= MANY_PROBLEMS ? '35% of such small builders with three or more problems' : '24% of such small builders with a problem'} on record had another within two years, against 6% of those with none.`);
+    } else notes.push(`No homes ${deliveredSince(b)} for this ${b.k === 'u' ? 'group' : 'company or a related group'}, so there is nothing to score. Check the warnings and licence status instead.`);
   }
-  const rng = sb && sb.rng, [lo, hi] = rng || [];
   let html = `<section class="d-sec first" aria-labelledby="hRating"><h3 id="hRating">Warranty record</h3>
     <div class="rating-row">${scoreRing(b, true)}<div><div class="label">${scoreLabel(b)}</div>
-      ${rng ? `<div class="basis">Likely range ${lo === hi ? lo.toFixed(1) : `${lo.toFixed(1)} to ${hi.toFixed(1)}`}${b.wd ? ', so it could be among the worst or the best' : `, ${['low', 'medium', 'high'][b.cf]} confidence`}.</div>` : ''}
-      ${sb ? `<div class="clean">${cleanText(b, sb)}</div>` : ''}</div></div><p class="basis">${basis}</p>`;
-  if (!sb || !d) return html + `</section>`;
-  let why = `<p class="summary">${explain(b, d)}</p>`;
-  if (rng) {
-    // The scale runs 1 to 5; 3 is the middle established builder.
-    const at = v => ((v - 1) / 4 * 100).toFixed(1);
-    why += `<div class="peer"><div class="peer-track" aria-hidden="true"><span class="peer-range" style="left:${at(lo)}%;width:${(at(hi) - at(lo)).toFixed(1)}%"></span><span class="peer-dot" style="left:${at(b.r)}%"></span></div>
-      <div class="peer-axis" aria-hidden="true"><span>1</span><span class="mid" style="left:${at(3)}%">3 = middle builder</span><span>5</span></div>
-      <p>The bar is the likely range. In tests on past years, about 3 in 4 builders stayed inside theirs. This warranty record beats ${sb.p >= 99 ? 'almost all' : sb.p <= 1 ? 'almost none' : `${sb.p}%`} of established licensed builders.</p></div>`;
-  }
-  if (b.v != null && sb.peer) why += `<div class="sim-row"><span class="score ${b.wd ? 's-wide' : ratingClass(b.v)}" aria-label="${b.v} out of 5 against similar builders"><b>${b.v.toFixed(1)}</b><small>/5</small></span><div><b>Against similar ${b.k === 'u' ? 'groups' : 'builders'}</b><div class="muted">Ranked only among them, so 3 is the middle one. ${esc(peerText(b, sb))}</div></div></div>`;
-  if (sb.rec != null) why += `<p class="made-of"><b>What's in the score:</b> warranty record ${sb.rec.toFixed(1)}, years in business ${ageMove(b, sb)}${sb.age ? ` (${yearsText(sb.age)})` : ' (first licence date unknown)'}.${state.meta.params.ageTypical ? ` The typical established builder has ${state.meta.params.ageTypical} years, so newer ones lose a little and older ones gain.` : ''}</p>`;
-  why += rrBars(sb) + '<p class="made-of"><a href="#/about">How scores work</a></p>';
-  return html + `<details class="why"><summary>Why this score</summary>${why}</details></section>`;
+      ${up && !b.r ? `<div>Its related companies, ${groupLink}, score <b>${up} of 5</b>: ${NUMBERS[up].toLowerCase()}.</div>` : ''}${sb ? `<div class="clean">${cleanText(b, sb)}</div>` : ''}</div></div>
+    ${count ? `<p class="basis">${count}</p>` : ''}${sb && sb.sum ? "<p class=\"basis\">HCRA's own record of the group is blank, so these figures are added up from its companies.</p>" : ''}${notes.map(t => `<p class="basis">${t}</p>`).join('')}`;
+  if (!sb) return html + '</section>';
+  const why = `<p class="summary">${b.r || up ? `The score compares ${b.r ? 'its' : 'their'} problems with what Ontario builders averaged for as many homes of the same age, with recent years counting more, and ranks the result among ${fmtN(state.meta.independent)} independent builders. The best eighth get 5, the worst eighth 1, and a quarter each 2, 3 and 4.` : 'There is no score, but these are the plain figures.'} Company size, home type, reviews, and licence or money warnings aren't in it.</p>${rrBars(sb)}<p class="made-of"><a href="#/about">How scores work</a></p>`;
+  return html + `<details class="why"><summary>${b.r || up ? 'Why this score' : 'The figures'}</summary>${why}</details></section>`;
 }
 
 // How many homes had nothing go wrong. One home can have several problems, so it's a minimum.
@@ -704,46 +689,12 @@ function cleanShare(sb) {
   return n ? `at least ${p >= 99 ? (Math.floor(p * 10) / 10).toFixed(1) : Math.floor(p)}%` : '100%';
 }
 function cleanText(b, sb) {
-  const whose = sb.basis === 'g' ? "its group's" : 'its', share = cleanShare(sb), pop = state.meta.pop;
-  if (!share) return `More problems than homes on record.`;
-  const than = sb.peer && sb.peer.ok != null ? `Similar ${b.k === 'u' ? 'groups' : 'builders'} average ${sb.peer.ok.toFixed(1)}%.` : `The Ontario average is ${(100 - pop.cc - pop.mi - pop.ma).toFixed(1)}%.`;
+  const whose = sb.basis === 'g' ? 'their' : 'its', share = cleanShare(sb), pop = state.meta.pop;
+  if (!share) return sb.h || sb.cc + sb.mi + sb.ma ? 'More problems than homes on record.' : '';
+  const than = `The Ontario average is ${(100 - pop.cc - pop.mi - pop.ma).toFixed(1)}%.`;
   return share === '100%' ? `<b>None</b> of ${whose} ${fmtN(sb.h)} homes has a problem on record.`
     : `<b>${share[0].toUpperCase() + share.slice(1)}</b> of ${whose} ${fmtN(sb.h)} homes have no problem on record. ${than}`;
 }
-// What years in business did to the score, from the rounded figures shown so that they add up.
-function ageMove(b, sb) {
-  const v = Math.round((b.r - sb.rec) * 10) / 10;
-  return v > 0 ? `+${v.toFixed(1)}` : v < 0 ? `−${Math.abs(v).toFixed(1)}` : '±0.0';
-}
-const yearsText = ([d, n, via]) => `${n === 1 ? '1 year' : n < 1 ? 'under a year' : `${n} years`}, ${via ? 'counted from a related company first licensed' : 'first licensed'} ${d < '1977' ? '1976 or earlier' : d.slice(0, 4)}`;
-// "about 1 in 66 homes" (or "about 2.6 per home" for the rare builder with more problems than homes).
-function oddsText(n, homes) {
-  if (!n || !homes) return 'none';
-  const k = homes / n;
-  return k >= 1.5 ? `about 1 in ${fmtN(Math.round(k))} homes` : `about ${(n / homes).toFixed(1)} per home`;
-}
-const timesText = x => (x > 50 ? 'over 50×' : x >= 10 ? `about ${Math.round(x)}×` : x >= 0.1 ? `about ${x.toFixed(1)}×` : 'under a tenth of');
-// A plain-English reading of the rating.
-function explain(b, d) {
-  const sb = d.sb || {};
-  const parts = [];
-  if (b.few) {
-    parts.push(`Too little history to rate: ${fmtN(b.h)} home${b.h === 1 ? '' : 's'} ${deliveredSince(b)} and no conciliations or claims.`);
-  } else if (b.r == null) {
-    parts.push(b.k === 'u' ? `No homes ${deliveredSince(b)} across this group, so there is no warranty record to rate.`
-      : `Not rated: no homes ${deliveredSince(b)} for this company or a related group.`);
-  } else {
-    const who = sb.basis === 'g' ? 'its related group' : b.k === 'u' ? 'this group' : 'this builder';
-    const odds = oddsText(sb.cc, sb.h);
-    parts.push(b.wd ? `About ${b.r.toFixed(1)} out of 5, but uncertain.` : `${b.r.toFixed(1)} out of 5 (${ratingLabel(b.r).toLowerCase()}).`);
-    parts.push(sb.cc ? `Of ${fmtN(sb.h)} homes ${who} delivered, ${fmtN(sb.cc)} led to a chargeable conciliation: ${odds}, against ${oddsText(state.meta.pop.cc, 100)} across Ontario.`
-      : `None of the ${fmtN(sb.h)} homes ${who} delivered led to a chargeable conciliation (Ontario average: ${oddsText(state.meta.pop.cc, 100)}).`);
-    if (sb.x >= 1.25 || sb.x <= 0.8) parts.push(`Allowing for ${b.k === 'u' ? 'home count and timing' : 'home count, timing and related companies'}, its problem rate is ${timesText(sb.x)} the middle established builder's.`);
-    if (b.cf === 0 && !b.wd) parts.push('Low confidence: the likely range is wide, so treat the score as a rough guide.');
-  }
-  return parts.map(esc).join(' ');
-}
-
 // Problems per 100 homes against the Ontario average (raw figures, no adjustments).
 function rrBars(sb) {
   const pop = state.meta.pop;
@@ -824,21 +775,22 @@ function warrantyTable(b, d) {
 function historySection(b, d) {
   if (!d.rh || d.rh.length < 2) return '';
   const flagNames = f => FLAG_INFO.filter(([bit]) => f & bit).map(([, l]) => l);
+  // Scores saved before methodSince had a decimal and another method behind them: shown with *, and not comparable.
+  const score = (r, old) => (r == null ? '–' : old ? `<span class="muted">${r.toFixed(1)}*</span>` : `<b>${r}</b>`);
   const rows = d.rh.slice().reverse().map(([on, r, h, cc, mi, ma, owed, f], i, arr) => {
     const prev = arr[i + 1];
-    const old = on < state.meta.methodSince;      // rated with the method used before then: not comparable
-    const delta = prev && !old && prev[0] >= state.meta.methodSince && r != null && prev[1] != null ? r - prev[1] : 0;
-    const move = Math.abs(delta) >= 0.05 ? ` <span class="muted">(${delta > 0 ? '+' : '−'}${Math.abs(delta).toFixed(1)})</span>` : '';
+    const old = on < state.meta.methodSince;
+    const was = prev && !old && prev[0] >= state.meta.methodSince && prev[1] && r && prev[1] !== r ? ` <span class="muted">(was ${prev[1]})</span>` : '';
     const fl = flagNames(f || 0);
-    return `<tr><td>${esc(fmtDate(on))}</td><td class="num">${r == null ? 'NR' : old ? `<span class="muted">${r.toFixed(1)}*</span>` : r.toFixed(1) + move}</td><td class="num">${fmtN(h)}</td>
+    return `<tr><td>${esc(fmtDate(on))}</td><td class="num">${score(r, old)}${was}</td><td class="num">${fmtN(h)}</td>
       <td class="num">${fmtN(cc)}</td><td class="num">${fmtN(mi)}</td><td class="num">${fmtN(ma)}</td><td class="num">${owed ? money.format(owed) : '–'}</td>
       <td>${fl.length ? `<span class="muted">${esc(fl.join(', '))}</span>` : '–'}</td></tr>`;
   }).join('');
   return `<h4>Record over time</h4><div class="table-wrap" tabindex="0" role="region" aria-label="Record over time, table (scrolls sideways)"><table class="tbl compact hist">
-    <thead><tr><th scope="col">As of</th><th scope="col" class="num">Rating</th><th scope="col" class="num">Homes</th><th scope="col" class="num">Concil.</th>
+    <thead><tr><th scope="col">As of</th><th scope="col" class="num">Score</th><th scope="col" class="num">Homes</th><th scope="col" class="num">Concil.</th>
       <th scope="col" class="num">Minor</th><th scope="col" class="num">Major</th><th scope="col" class="num">Owed Tarion</th><th scope="col">Warnings</th></tr></thead>
     <tbody>${rows}</tbody></table></div>
-    <p class="fetch-note">Copies this site saved when the record changed (company's own figures; the rating may use its group's). ${d.rh[0][0] < state.meta.methodSince ? `* Rated with the method this site used before ${esc(fmtDate(state.meta.methodSince))}, so not comparable with later ratings. ` : ''}HCRA counts homes and claims over the current year and the 10 before it, so the home count drops each January when the oldest year falls out.</p>`;
+    <p class="fetch-note">Copies this site saved when the record changed${b.k === 'u' ? '' : " (the company's own figures)"}. ${d.rh[0][0] < state.meta.methodSince ? `* Scored with a method this site used before ${esc(fmtDate(state.meta.methodSince))}, sometimes on its group's record, so not comparable with today's score. ` : ''}HCRA counts homes and claims over the current year and the 10 before it, so the home count drops each January when the oldest year falls out.</p>`;
 }
 
 function listSection(title, items, fn, extra = '') {
@@ -1035,6 +987,7 @@ function renderRecent() {
 }
 
 // ---------- watchlist ----------
+const WHOLE_NUMBERS = 6;      // the scoring method from which scores have no decimals (RATING_METHOD in process_data.py)
 function snapshot(b) { return { r: b.r ?? null, st: b.st, f: b.f || 0, t: state.meta.listDate, m: state.meta.method }; }
 function toggleWatch(id) {
   if (state.watch[id]) delete state.watch[id];
@@ -1053,8 +1006,8 @@ function watchChanges(id) {
   if (!b) return ["No longer in HCRA's builder list"];
   const out = [];
   if (w.st !== b.st) out.push(`Licence status: ${statusLabel(w.st)} → ${statusLabel(b.st)}`);
-  const rr = v => (v == null ? 'not rated' : v.toFixed(1));
-  if ((w.r ?? null) !== (b.r ?? null)) out.push(`Rating: ${rr(w.r)} → ${rr(b.r)}${w.m !== state.meta.method ? ' (this site changed how it rates builders)' : ''}`);
+  const rr = (v, m) => (!v ? 'none' : m >= WHOLE_NUMBERS ? v : v.toFixed(1));
+  if ((w.r ?? null) !== (b.r ?? null)) out.push(`Score: ${rr(w.r, w.m)} → ${rr(b.r, state.meta.method)}${w.m !== state.meta.method ? " (this site changed how it scores builders, so this isn't news about the builder)" : ''}`);
   const now = b.f || 0, then = w.f || 0;
   for (const [bit, label] of FLAG_INFO) {
     if (now & bit && !(then & bit)) out.push(`New warning: ${label}`);
@@ -1080,7 +1033,7 @@ function renderWatch() {
   const host = $('#watchBody');
   const ids = Object.keys(state.watch);
   if (!ids.length) {
-    host.innerHTML = `<p class="muted">You're not watching any builders. Open a builder and choose <b>☆ Watch</b>. Your list stays in this browser only, and nothing is sent anywhere. Next time you visit, you'll see what changed: licence status, rating and warnings.</p>`;
+    host.innerHTML = `<p class="muted">You're not watching any builders. Open a builder and choose <b>☆ Watch</b>. Your list stays in this browser only, and nothing is sent anywhere. Next time you visit, you'll see what changed: licence status, score and warnings.</p>`;
     return;
   }
   const rows = ids.map(id => [id, watchChanges(id)]).sort((a, b) => b[1].length - a[1].length || nameOf(a[0]).localeCompare(nameOf(b[0])));
@@ -1249,7 +1202,7 @@ function mapPopup(p) {
   const [name, st, city, addr, units, bid, , , , x] = p, b = state.byId.get(bid), report = reportOf(p);
   return `<div class="map-pop">${projectName(name, x)} ${projectWarn(p)}<div>${esc([addr, city].filter(Boolean).join(', '))}${x.at[2] === 'street' ? ' (street only, so the dot is approximate)' : ''}</div>
     <div>${esc([st, units && `${fmtN(units)} units`, typeLabel(x)].filter(Boolean).join(' · '))}</div>${report ? `<div>${esc(REPORTED[report[0]])}</div>` : ''}
-    <div>${b ? `By <a href="#/b/${encodeURIComponent(bid)}">${esc(b.op || b.n)}</a>${b.r != null ? `, ${scoreText(b)}` : ''}` : x.by ? `Reported as ${esc(x.by)}` : ''}</div></div>`;
+    <div>${b ? `By <a href="#/b/${encodeURIComponent(bid)}">${esc(b.op || b.n)}</a>${b.r || groupScore(b) ? `, ${scoreText(b)}` : ''}` : x.by ? `Reported as ${esc(x.by)}` : ''}</div></div>`;
 }
 async function drawMap() {
   const rows = condoRows.filter(p => p[9].at);
@@ -1341,29 +1294,26 @@ function moversHtml(mv) {
   const table = (title, rows) => `<figure class="chart"><figcaption><b>${esc(title)}</b></figcaption>
     <div class="table-wrap"><table class="tbl compact"><thead><tr><th scope="col">Builder</th><th scope="col" class="num">${esc(fmtDate(mv.since))}</th><th scope="col" class="num">Now</th><th scope="col" class="num">Homes now</th></tr></thead><tbody>` +
     (rows.map(([id, r0, r1, , h1]) => `<tr><td>${state.byId.has(id) ? `<button type="button" class="linkish" data-open="${esc(id)}">${esc(nameOf(id))}</button>` : esc(id)}</td>
-      <td class="num">${r0.toFixed(1)}</td><td class="num"><b>${r1.toFixed(1)}</b></td><td class="num">${fmtN(h1)}</td></tr>`).join('') || '<tr><td colspan="4" class="muted">None</td></tr>') +
+      <td class="num">${r0}</td><td class="num"><b>${r1}</b></td><td class="num">${fmtN(h1)}</td></tr>`).join('') || '<tr><td colspan="4" class="muted">None</td></tr>') +
     `</tbody></table></div></figure>`;
   return `<h3>Biggest score changes since ${esc(fmtDate(mv.since))}</h3>
-    <p class="muted">Of ${fmtN(mv.n)} licensed builders with ${fmtN(mv.minHomes)}+ homes of their own both then and now, <b>${fmtN(mv.up)}</b> rose and <b>${fmtN(mv.down)}</b> fell by ${mv.minDelta.toFixed(1)} points or more.
-      Both scores use today's method. Scores rank builders against each other, so one can move because others did.</p>
+    <p class="muted">Of ${fmtN(mv.n)} licensed builders with ${fmtN(mv.minHomes)}+ homes of their own both then and now, <b>${fmtN(mv.up)}</b> rose and <b>${fmtN(mv.down)}</b> fell by two or more, both scored with today's method. Falling is quicker than climbing: one problem can take a score down by two, and it takes years without new ones to climb back.</p>
     <div class="chart-grid">${table('Improved most', mv.topUp)}${table('Worsened most', mv.topDown)}</div>`;
 }
 function insightsHtml(i) {
-  const bins = i.ratingBins.map((n, k) => [`${(1 + k * 0.5).toFixed(1)}${k === 7 ? '–5.0' : '–' + (1.4 + k * 0.5).toFixed(1)}`, n]);
+  const bins = i.ratingBins.map((n, k) => [`${k + 1}`, n]);
   const years = i.firstLicensed.filter(([y]) => y >= 2000);
   const m = state.meta;
   let html = `<div class="kpis mini">
       <div class="kpi"><span class="kpi-label">Licensed builders</span><span class="kpi-value">${fmtN(m.licensed)}</span></div>
-      <div class="kpi"><span class="kpi-label">With a score</span><span class="kpi-value">${fmtN(m.ratedLicensed)} <small class="muted">(${Math.round((m.ratedLicensed / m.licensed) * 100)}%)</small></span></div>
+      <div class="kpi"><span class="kpi-label">With a score of their own</span><span class="kpi-value">${fmtN(m.ratedLicensed)} <small class="muted">(${Math.round((m.ratedLicensed / m.licensed) * 100)}%)</small></span></div>
+      <div class="kpi"><span class="kpi-label">Only their related companies have one</span><span class="kpi-value">${fmtN(i.groupOnly)}</span></div>
       <div class="kpi"><span class="kpi-label">Too little history for one</span><span class="kpi-value">${fmtN(m.fewLicensed)}</span></div>
-      <div class="kpi"><span class="kpi-label">Uncertain score (grey)</span><span class="kpi-value">${fmtN(i.unsure)} <small class="muted">(${Math.round((i.unsure / i.rated) * 100)}% of scores)</small></span></div>
-      <div class="kpi"><span class="kpi-label">With any warning</span><span class="kpi-value">${fmtN(i.flagged)} <small class="muted">(${Math.round((i.flagged / (i.rated + i.few + i.unrated)) * 100)}%)</small></span></div>
-      <div class="kpi"><span class="kpi-label">With a serious warning</span><span class="kpi-value">${fmtN(i.serious)} <small class="muted">(${Math.round((i.serious / (i.rated + i.few + i.unrated)) * 100)}%)</small></span></div>
-      <div class="kpi"><span class="kpi-label">Rated mostly on a group record</span><span class="kpi-value">${fmtN(i.groupBasis)}</span></div>
-      <div class="kpi"><span class="kpi-label">High-confidence ratings</span><span class="kpi-value">${fmtN(i.confidence.high)}</span></div>
+      <div class="kpi"><span class="kpi-label">With any warning</span><span class="kpi-value">${fmtN(i.flagged)} <small class="muted">(${Math.round((i.flagged / m.licensed) * 100)}%)</small></span></div>
+      <div class="kpi"><span class="kpi-label">With a serious warning</span><span class="kpi-value">${fmtN(i.serious)} <small class="muted">(${Math.round((i.serious / m.licensed) * 100)}%)</small></span></div>
     </div>`;
   html += `<div class="chart-grid">`;
-  html += barChart({ id: 'chRatings', title: 'Ratings of licensed builders', rows: bins, note: `3 is the middle established builder. Another ${fmtN(i.few)} have too little history to rate and ${fmtN(i.unrated)} have no warranty record.` });
+  html += barChart({ id: 'chRatings', title: 'Scores of licensed builders', rows: bins, note: `Own records only, and 3 is the middle. More get 4 or 5 than 1 or 2 because the scale is set by independent builders, and companies that belong to groups do better on average.` });
   html += barChart({ id: 'chFlags', title: 'Warnings among licensed builders', rows: i.flags.map(([k, v]) => [k, v]), fmtLabel: k => FLAG_NAMES[k] || k, horizontal: true, onClick: 'flag',
     note: 'Select a bar to list those builders.' });
   html += `</div>`;
@@ -1372,9 +1322,9 @@ function insightsHtml(i) {
     note: 'Includes builders that are no longer licensed.' });
   html += `<h3>Cities with the most licensed builders</h3>
     <div class="table-wrap"><table class="tbl" id="cityTbl"><thead><tr><th scope="col">City (head office)</th><th scope="col" class="num">Licensed</th>
-      <th scope="col" class="num">Rated</th><th scope="col" class="num">Median rating</th><th scope="col" class="num">With warnings</th><th scope="col" class="num">Homes ${esc(deliveredSince())}</th></tr></thead><tbody>` +
-    i.cities.map(([c, n, rated, med, flagged, homes]) => `<tr><td><a href="?city=${encodeURIComponent(c)}#/" data-city="${esc(c)}">${esc(c)}</a></td><td class="num">${fmtN(n)}</td>
-      <td class="num">${fmtN(rated)}</td><td class="num">${med != null ? med.toFixed(1) : '–'}</td>
+      <th scope="col" class="num">With a score</th><th scope="col" class="num">Score 4 or 5</th><th scope="col" class="num">With warnings</th><th scope="col" class="num">Homes ${esc(deliveredSince())}</th></tr></thead><tbody>` +
+    i.cities.map(([c, n, rated, good, flagged, homes]) => `<tr><td><a href="?city=${encodeURIComponent(c)}#/" data-city="${esc(c)}">${esc(c)}</a></td><td class="num">${fmtN(n)}</td>
+      <td class="num">${fmtN(rated)}</td><td class="num">${rated ? `${fmtN(good)} <span class="muted">(${Math.round((good / rated) * 100)}%)</span>` : '–'}</td>
       <td class="num">${fmtN(flagged)} <span class="muted">(${Math.round((flagged / n) * 100)}%)</span></td><td class="num">${fmtN(homes)}</td></tr>`).join('') +
     `</tbody></table></div><p class="fetch-note">City is the builder's head-office city from HCRA, not where it builds.</p>`;
   return html;
@@ -1428,15 +1378,12 @@ async function compareTable(pins) {
   const rows = await Promise.all(pins.map(async id => [state.byId.get(id), await loadDetail(id).catch(() => ({}))]));
   const defs = [
     ['Licence status', (b) => badge(b.st)],
-    ['Rating', (b) => `${scoreRing(b)} <div>${scoreLabel(b)}${b.r != null && !b.wd ? ` · ${['low', 'medium', 'high'][b.cf]} confidence` : ''}</div>`],
+    ['Score', (b) => `${scoreRing(b)} <div>${scoreLabel(b)}</div>`],
+    ['Score with related companies', (b) => (groupScore(b) ? `${groupScore(b)} of 5 <span class="muted">(${esc(b.un || 'group')})</span>` : '–')],
     ['Licence and money warnings', (b) => (b.w ? `<span class="chips">${warnPill(b.w)}${flagChips(b.f)}</span>` : 'None')],
-    ['Likely range', (b, d) => (d.sb && d.sb.rng ? `${d.sb.rng[0].toFixed(1)}–${d.sb.rng[1].toFixed(1)}` : '–')],
-    ['Score vs similar builders', (b, d) => (b.v != null && d.sb && d.sb.peer ? `<b>${b.v.toFixed(1)}</b> · rated higher than ${d.sb.peer.p}% <span class="muted">(median ${d.sb.peer.med.toFixed(1)})</span>` : '–')],
-    ['Record used', (b) => (b.r == null ? '–' : b.g ? `Group: ${esc(b.un || '')}` : 'Own')],
-    ['Homes with no problem on record', (b, d) => { const s = d.sb && cleanShare(d.sb); return s ? `${s[0].toUpperCase() + s.slice(1)}${d.sb.peer && d.sb.peer.ok != null ? ` <span class="muted">(similar builders ${d.sb.peer.ok.toFixed(1)}%)</span>` : ''}` : '–'; }],
-    ['Warranty record alone', (b, d) => (d.sb && d.sb.rec != null ? d.sb.rec.toFixed(1) : '–')],
-    ['Years in business', (b, d) => (d.sb && d.sb.rec != null ? `${d.sb.age ? yearsText(d.sb.age) : 'Unknown'} <span class="muted">(${ageMove(b, d.sb)} on the score)</span>` : '–')],
-    ['Homes delivered', (b, d) => (d.sb && d.sb.h ? fmtN(d.sb.h) + (d.sb.basis === 'g' ? ' (group)' : '') : fmtN(b.h))],
+    ['Builders about that size', (b, d) => (d.sb && sameText(d.sb)) || '–'],
+    ['Homes with no problem on record', (b, d) => { const s = d.sb && cleanShare(d.sb); return s ? `${s[0].toUpperCase() + s.slice(1)}` : '–'; }],
+    ['Homes delivered', (b, d) => (d.sb && d.sb.h ? fmtN(d.sb.h) + (d.sb.basis === 'g' ? ' <span class="muted">(related companies)</span>' : '') : fmtN(b.h))],
     ['Home type', (b) => HOME_TYPES[b.t] || '–'],
     ['Conciliations / 100 homes', (b, d) => vsAvg(d.sb, 'cc')],
     ['Minor claims / 100 homes', (b, d) => vsAvg(d.sb, 'mi')],
@@ -1472,13 +1419,13 @@ function csvCell(v) {
   return /[",\n\r]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
 }
 function downloadCsv() {
-  const head = ['licence_or_id', 'name', 'operating_name', 'status', 'city', 'related_group', 'rating', 'score_vs_similar', 'rating_basis',
-    'confidence', 'homes_under_warranty_own', 'homes_under_warranty_basis', 'home_type', 'warning_level', 'warnings', 'tarion_award', 'first_licensed_year', 'hcra_profile'];
+  const head = ['licence_or_id', 'name', 'operating_name', 'status', 'city', 'related_group', 'score', 'related_group_score', 'why_no_score',
+    'homes_own', 'homes_own_or_group', 'home_type', 'warning_level', 'warnings', 'tarion_award', 'first_licensed_year', 'hcra_profile'];
   const lines = [head.join(',')];
   for (const b of state.filtered) {
     const flags = FLAG_INFO.filter(([bit]) => (b.f || 0) & bit).map(([, l]) => l).join('; ');
-    lines.push([b.id, b.n, b.op || '', statusLabel(b.st), b.c || '', b.un || '', b.r ?? '', b.v ?? '', b.r == null ? '' : b.g ? 'group' : 'own',
-      b.few ? 'too little history' : b.r == null ? '' : ['low', 'medium', 'high'][b.cf], b.h || 0, homesOf(b), PEER_TYPES[b.t] || '', ['none', 'warning', 'serious'][b.w || 0], flags,
+    lines.push([b.id, b.n, b.op || '', statusLabel(b.st), b.c || '', b.un || '', b.r ?? '', groupScore(b) ?? '',
+      b.r ? '' : b.few || b.h ? 'too little history' : 'no homes of its own', b.h || 0, homesOf(b), PEER_TYPES[b.t] || '', ['none', 'warning', 'serious'][b.w || 0], flags,
       b.aw ? `${b.aw[0] ? 'winner' : 'finalist'} ${b.aw[1]}${b.aw[2] ? ' (group)' : ''}` : '', b.y || '', officialUrl(b)].map(csvCell).join(','));
   }
   const blob = new Blob(['\ufeff' + lines.join('\r\n')], { type: 'text/csv;charset=utf-8' });
@@ -1635,9 +1582,8 @@ function go(hash) {
 // ---------- init ----------
 function fillMeta() {
   const m = state.meta;
-  $('#nEst').textContent = fmtN(m.established);
+  $('#nEst').textContent = fmtN(m.independent);
   $('#asOf').textContent = ` as of ${fmtDate(m.listDate)}`;
-  if (m.unsure) $('#unsureShare').textContent = `${Math.round(m.unsure / m.ratedLicensed * 100)}%`;
   for (const el of $$('[data-pop]')) {
     const k = el.dataset.pop;
     el.textContent = m.pop[k].toFixed(k === 'ma' ? 3 : 2);
@@ -1647,7 +1593,7 @@ function fillMeta() {
     if (v != null) el.textContent = v;
   }
   if (m.oldestFetch) $('#oldestFetch').textContent = `as long ago as ${fmtDate(m.oldestFetch)}`;
-  $('#genInfo').textContent = `Site data generated ${fmtDate(m.generated.slice(0, 10))} from ${fmtN(m.total)} HCRA directory entries. Ratings compare builders with ${fmtN(m.established)} established licensed builders; currently licensed builders delivered ${fmtN(m.popHomes)} homes since ${homesSince()}.`;
+  $('#genInfo').textContent = `Site data generated ${fmtDate(m.generated.slice(0, 10))} from ${fmtN(m.total)} HCRA directory entries. Scores compare builders with ${fmtN(m.independent)} independent licensed builders; currently licensed builders delivered ${fmtN(m.popHomes)} homes since ${homesSince()}.`;
   $('#footDates').textContent = `Builder list as of ${fmtDate(m.listDate)}.`;
   // The weekly refresh refuses to publish broken data, so a failure shows up as old data: say so.
   const [ly, lm, ld] = m.listDate.split('-').map(Number);

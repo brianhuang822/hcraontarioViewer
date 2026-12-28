@@ -61,13 +61,6 @@ def rank_agreement(a, b):
     return 1 - 6 * sum((ra[i] - rb[i]) ** 2 for i in ra) / (n * (n * n - 1))
 
 
-def test_gamma_quantile_known_values():
-    assert rm.gamma_quantile(1, 0.9) == pytest.approx(-math.log(0.1))            # exponential distribution
-    assert rm.gamma_quantile(5, 0.5) == pytest.approx(4.670909, rel=1e-6)        # half the median of chi-square(10)
-    assert rm.gamma_cdf(0.1, rm.gamma_quantile(0.1, 0.1)) == pytest.approx(0.1)
-    assert rm.gamma_cdf(300, rm.gamma_quantile(300, 0.9)) == pytest.approx(0.9)
-
-
 def test_nelder_mead_finds_a_minimum():
     x = rm.nelder_mead(lambda p: (p[0] - 3) ** 2 + 10 * (p[1] + p[0]) ** 2, [0.0, 0.0])
     assert x == pytest.approx([3, -3], abs=0.02)
@@ -83,14 +76,6 @@ def test_a_conciliation_and_a_claim_in_the_same_year_count_once():
     assert rm.problems([10, 2, 1, 0]) == 2 and rm.problems([10, 1, 2, 0]) == 2      # the claims the conciliations explain
     assert rm.problems([10, 0, 3, 0]) == 3 and rm.problems([10, 0, 0, 0]) == 0
     assert rm.problems([10, 1, 0, 1]) == 2 and rm.problems([10, 0, 1, 1]) == 3      # a major structural claim still counts double
-
-
-def test_company_size_does_not_change_the_starting_point():
-    # A small and a large builder without related companies both start at Ontario's average.
-    records = {"small": ("", {2024: [30, 0, 0, 0]}, True), "large": ("", {2024: [9000, 60, 0, 0]}, True)}
-    m = rm.Model(records, {}, NOW)
-    assert m.prior("small") == m.prior("large") == 1.0
-    assert m.rate("small") < 1                         # a clean record only ever helps
 
 
 def test_older_years_are_split_and_never_overwrite():
@@ -111,107 +96,69 @@ def test_model_ranks_builders_better_than_raw_rates(world):
     assert model_fit > 0.7 and model_fit > rank_agreement(raw, truth) + 0.02
 
 
-def _covered(records, truth, model, strength):
-    unit = sum(truth.values()) / sum(model.rate(i) for i in records)      # the model's rates are relative
-    inside = 0
-    for i in records:
-        k, r = model.posterior(i)
-        q = lambda p: rm.gamma_quantile(k * strength, p) / (r * strength)
-        inside += q(0.1) <= truth[i] / unit <= q(0.9)
-    return inside / len(records)
-
-
-def test_likely_range_holds_whether_or_not_builders_change(world, changing_world):
-    for records, _, truth, model in (world, changing_world):
-        assert _covered(records, truth, model, rm.RANGE_STRENGTH) >= rm.RANGE
-    # Taking a long record at face value (no fading) is what made the ranges too narrow before.
-    records, groups, truth, _ = changing_world
-    face_value = rm.Model(records, groups, NOW, params={**rm.PARAMS, "fade": 1e9})
-    assert _covered(records, truth, face_value, 1.0) < 0.7
-
-
 def test_fitting_trusts_long_records_when_builders_never_change(world):
-    alone = {i: r for i, r in world[0].items() if not r[0]}      # related companies differ, so leave them out
-    fitted, _, rows = fit_rating.fit(alone, {}, (2021, 2023))
-    assert set(fitted) == set(rm.PARAMS) and rows == 2 * len(alone) == 1800
+    fitted, _, rows = fit_rating.fit(world[0], world[1], (2021, 2023))
+    assert set(fitted) == set(rm.PARAMS) and 2 * 1200 < rows <= 2 * len(world[0])      # those with enough homes
     assert fitted["fade"] > 20                          # real builders do change: PARAMS has it under 1
     assert rm.PARAMS["fade"] < 1
 
 
+def test_a_score_becomes_a_whole_number():
+    assert [rm.number(s) for s in (1, 1.49, 1.5, 2.5, 3.0, 3.5, 4.49, 4.5, 5)] == [1, 1, 2, 3, 3, 4, 4, 5, 5]
+
+
+def test_a_number_holds_until_the_score_is_clearly_past_the_cut():
+    assert rm.number(2.55, 2) == 2 and rm.number(2.61, 2) == 3        # up
+    assert rm.number(2.45, 3) == 3 and rm.number(2.39, 3) == 2        # and down
+    assert rm.number(3.45, 4) == 4 and rm.number(4.55, 4) == 4
+    assert rm.number(2.55, 4) == 3 and rm.number(2.55, 1) == 3 and rm.number(4.6, 1) == 5      # more than one apart: no holding
+    assert rm.number(2.55, 3) == rm.number(2.55, None) == 3
+
+
 def test_scores_run_from_worst_to_best_with_three_in_the_middle(world):
     model = world[3]
-    scores = sorted(1 + 4 * model.share_worse(model.rate(i)) for i in world[0])
-    assert scores[len(scores) // 2] == pytest.approx(3, abs=0.15) and scores[0] < 1.05 and scores[-1] > 4.95
+    scores = sorted(model.score(i) for i in model.independent)
+    assert scores[len(scores) // 2] == pytest.approx(3, abs=0.02) and scores[0] < 1.05 and scores[-1] > 4.95
+    n = [sum(rm.number(s) == k for s in scores) / len(scores) for k in range(1, 6)]
+    assert n == pytest.approx([1 / 8, 1 / 4, 1 / 4, 1 / 4, 1 / 8], abs=0.03)
 
 
-def _score_with(world, years, group=""):
+def test_a_group_counts_once_in_the_ranking(world):
+    records, groups, _, model = world
+    assert len(model.ref) == 900 - sum(not r[0] and not model.enough(i) for i, r in records.items()) + sum(model.enough(g) for g in groups)
+    many = {f"Z{k}": ("GZ", {y: [10, 0, 0, 0] for y in YEARS}, True) for k in range(300)}
+    crowd = rm.Model({**records, **many}, {**groups, "GZ": {y: [3000, 0, 0, 0] for y in YEARS}}, NOW)
+    assert len(crowd.ref) == len(model.ref) + 1
+    assert crowd.score("B700") == pytest.approx(model.score("B700"), abs=0.03)      # 300 clean companies of one group push nobody down
+
+
+def _score(world, years):
     records, groups, _, _ = world
-    model = rm.Model({**records, "X": (group, years, True)}, groups, NOW)
-    return model.score(model.posterior("X")), model
+    return rm.Model({**records, "X": ("", years, True)}, groups, NOW).score("X")
 
 
 def test_record_details_move_the_score_the_right_way(world):
     flat = lambda n, cc=0, when=2025: {y: [n, cc if y == when else 0, 0, 0] for y in YEARS}
-    clean, _ = _score_with(world, flat(30))
-    recent, model = _score_with(world, flat(30, 6, 2025))
-    old, _ = _score_with(world, flat(30, 6, 2017))
-    assert clean["s"] > old["s"] > recent["s"]                                       # recent problems weigh more
-    major, _ = _score_with(world, {**flat(30), 2025: [30, 0, 0, 3]})
-    minor, _ = _score_with(world, {**flat(30), 2025: [30, 0, 3, 0]})
-    assert minor["s"] > major["s"]                                                   # structural claims count double
-    small, _ = _score_with(world, flat(3))
-    big, _ = _score_with(world, flat(300))
-    assert big["s"] > small["s"] and big["hi"] - big["lo"] < small["hi"] - small["lo"]   # more homes, more certainty
-    assert all(r["lo"] <= r["s"] <= r["hi"] for r in (clean, recent, old, major, minor, small, big))
-    assert model.own_share("X") > 0.5
+    clean, recent, old = (_score(world, flat(30, *v)) for v in ((), (6, 2025), (6, 2017)))
+    assert clean > old > recent                                                          # recent problems weigh more
+    major, minor = (_score(world, {**flat(30), 2025: [30, 0, *v]}) for v in ((0, 3), (3, 0)))
+    assert minor > major                                                                 # structural claims count double
+    assert _score(world, flat(300)) > _score(world, flat(3)) > 2.5                       # a short clean record is no 5, and never marked down
+    model = world[3]
+    assert model.score("B5", 1) < model.score("B5")                                      # one more problem this year
 
 
-def test_a_long_clean_record_is_not_sunk_by_related_companies(world):
+def test_a_company_is_scored_on_its_own_homes_only(world):
     records, groups, _, _ = world
-    bad = {y: [100, 40, 20, 5] for y in YEARS}
-    clean = {y: [150, 0, 0, 0] for y in YEARS}
+    bad, clean = {y: [100, 40, 20, 5] for y in YEARS}, {y: [150, 0, 0, 0] for y in YEARS}
     both = {y: [a + b for a, b in zip(bad[y], clean[y])] for y in YEARS}
-    model = rm.Model({**records, "X": ("GX", clean, True), "Y": ("GX", bad, True)}, {**groups, "GX": both}, NOW)
-    x, y = (model.score(model.posterior(i))["s"] for i in ("X", "Y"))
-    assert x > 3 and y < 1.5
-
-
-def test_years_in_business_help_a_little(world):
-    records, groups, _, _ = world
-    same = {y: [30, 1 if y == 2024 else 0, 0, 0] for y in YEARS}
-    three = {"new": 2024.0, "mid": 2002.0, "old": 1976.0, "older": 1960.0}
-    rng = random.Random(2)
-    since = {**{i: rng.uniform(1976, 2026) for i in records}, **three}
-    recs = {**records, **{i: ("", same, True) for i in [*three, "unknown"]}}
-    model = rm.Model(recs, groups, NOW, since)
-    s = {i: model.score(model.posterior(i), i) for i in [*three, "unknown"]}
-    assert len({round(v["rec"], 9) for v in s.values()}) == 1                    # the same warranty record
-    assert s["unknown"]["s"] <= s["new"]["s"] < s["mid"]["s"] < s["old"]["s"] == s["older"]["s"]   # capped at 50 years
-    assert s["older"]["s"] - s["unknown"]["s"] < 0.6
-    every = sorted(model.score(model.posterior(i), i)["s"] for i in recs if model.old_homes(i) >= rm.MIN_HISTORY)
-    assert every[len(every) // 2] == pytest.approx(3, abs=0.05)                  # 3 is still the middle
-    assert all(v["lo"] <= v["s"] <= v["hi"] for v in s.values())
-
-
-def test_short_record_leans_on_its_group(world):
-    records, groups, truth, _ = world
-    rate = lambda g: sum(r[1] for r in groups[g].values()) / sum(r[0] for r in groups[g].values())
-    size = {g: sum(r[0] for r in y.values()) for g, y in groups.items()}
-    big = sorted((g for g in groups if size[g] > 800), key=rate)
-    good, _ = _score_with(world, {2026: [2, 0, 0, 0]}, big[0])
-    bad, _ = _score_with(world, {2026: [2, 0, 0, 0]}, big[-1])
-    assert good["s"] > bad["s"] + 1
-
-
-def test_new_company_gets_its_groups_score(world):
-    records, groups, _, _ = world
-    group = {y: [40, 1 if y == 2022 else 0, 0, 0] for y in YEARS}
-    model = rm.Model({**records, "X": ("GX", {}, True), "Y": ("GX", group, True)}, {**groups, "GX": group}, NOW)
-    x, g, y = (model.score(p) for p in (model.posterior("X"), model.group_posterior("GX"), model.posterior("Y")))
-    assert x["s"] == pytest.approx(g["s"]) and g["s"] == pytest.approx(y["s"])
+    model = rm.Model({**records, "X": ("GX", clean, True), "Y": ("GX", bad, True), "alone": ("", clean, True), "new": ("GX", {2026: [80, 0, 0, 0]}, True)},
+                     {**groups, "GX": both}, NOW)
+    assert model.score("X") == model.score("alone") > 4.5 and model.score("Y") < 1.5 and model.score("GX") < 2
+    assert model.enough("X") and not model.enough("new")                                 # this year's homes are too new to say anything
 
 
 def test_group_without_its_own_record_is_added_up():
     y = {2024: [10, 1, 0, 0]}
-    model = rm.Model({"A": ("G", y, True), "B": ("G", y, True)}, {}, NOW)
-    assert model.ghomes["G"] == 20 and model.size("A") == 20
+    model = rm.Model({"A": ("G", y, True), "B": ("G", y, True), "C": ("G", {2024: [10, 0, 0, 0]}, False)}, {}, NOW)
+    assert model.homes["G"] == 30 and model.enough("G") and not model.enough("A") and list(model.independent) == ["G"]

@@ -27,16 +27,11 @@ import toronto_orders as to  # noqa: E402
 import town_facts as tf  # noqa: E402
 
 TODAY = date(2026, 12, 21)
-GOOD = {"s": 4.5, "rec": 4.4, "lo": 4.0, "hi": 4.8, "x": 0.3, "p": 88, "own": 0.9, "size": 3000}   # a good warranty record
 
 
 def stats(h=0, cc=0, mi=0, ma=0, owed=0):
     return {"h": h, "fh": h, "co": 0, "cc": cc, "mi": mi, "ma": ma, "mia": 0, "maa": 0, "tca": 0,
             "owed": owed, "tab": 0, "breach": 0}
-
-
-def rate(own=None, group=None, wr=GOOD):
-    return pdm.rate_entity(own, group, wr)
 
 
 def warn(status="Licensed", own=None, group=None, shown=None, charges=(), conditions=(), insolvency=(), condos=()):
@@ -103,62 +98,37 @@ def test_conviction_classification():
 
 
 # ---- rating ---------------------------------------------------------------------------------
-def test_no_homes_or_too_little_history_is_not_rated():
-    for own, wr in ((stats(h=0), None), (stats(h=5), "few")):
-        rating, basis, _, _ = rate(own=own, wr=wr)
-        assert rating is None and basis is None
+def test_whose_figures_are_shown():
+    shown = lambda own, group, number=None: pdm.rate_entity(own, group, number)
+    assert shown(stats(h=0), None) == (None, None) and shown(None, None) == (None, None)
+    own, group = stats(h=30, cc=1), stats(h=20000, cc=20)
+    assert shown(own, group, 3) == ("o", own)                 # a number of its own: its own homes, however large the group is
+    assert shown(own, group) == ("g", group)            # none yet (its homes are from this year): the group's
+    assert shown(stats(h=0), group) == ("g", group)
+    assert shown(stats(h=0), group, 3) == ("o", stats(h=0))      # scored on homes of years that HCRA has dropped
+    bad = stats(h=0, cc=75)
+    assert shown(bad, None) == shown(bad, stats()) == ("o", bad) and shown(bad, group) == ("g", group)      # problems but no homes
+    assert shown(own, None) == ("o", own) and shown(own, stats(h=30)) == ("o", own)
 
 
-def test_homes_from_this_year_are_too_new_to_judge():
-    this_year = pdm.rm.Model({"A": ("", {2026: [103, 0, 0, 0]}, True), "B": ("", {2026: [103, 2, 0, 0]}, True),
-                              "C": ("", {2025: [103, 0, 0, 0]}, True), "D": ("", {2025: [9, 0, 0, 0]}, True)}, {}, 2026.97)
-    out = {i: pdm.warranty_result(this_year, i, "b") for i in "ABCD"}
-    assert out["A"] == "new" and out["D"] == "few"
-    assert isinstance(out["B"], dict) and isinstance(out["C"], dict)      # a problem, or older homes, can be scored
-    assert pdm.confidence(out["B"]) == 0
+def test_a_groups_blank_record_is_filled_from_its_companies():
+    group = stats()
+    assert pdm.fill_blank_group(group, [stats(h=30, cc=1), stats(h=10, owed=5)]) and group == {**stats(h=40, cc=1, owed=5), "sum": 1}
+    kept = stats(h=7)
+    assert not pdm.fill_blank_group(kept, [stats(h=30)]) and kept == stats(h=7)
+    assert not pdm.fill_blank_group(stats(), [stats()]) and not pdm.fill_blank_group(stats(), []) and not pdm.fill_blank_group(None, [stats(h=3)])
 
 
-def test_years_in_business_count_from_the_oldest_related_company():
-    since = pdm.business_since([("G", "", "u", ""), ("A", "G", "b", "2020-05-01"), ("B", "G", "b", "1985-01-02"),
-                                ("C", "G", "b", ""), ("D", "", "b", "1900-01-01"), ("E", "", "b", "2001-01-01")])
-    assert since == {"G": ("1985-01-02", True), "A": ("1985-01-02", True), "B": ("1985-01-02", False),
-                     "C": ("1985-01-02", True), "E": ("2001-01-01", False)}      # 1900 means "unknown"
+def test_builders_of_the_same_size_are_compared_by_plain_counts():
+    units = {f"F{i}": (100 + i, "f", i % 4) for i in range(40)}                       # 100 to 139 freehold homes, 0 to 3 problems
+    units |= {f"C{i}": (100, "c", 50) for i in range(40)} | {"small": (49, "f", 99), "big": (201, "f", 99)}
+    compare = pdm.same_size(units)
+    assert compare(100, "f", "F0") == [39, "f", 50, 200, 2, 3]                        # not itself, condo builders or other sizes
+    assert compare(100, "m", "X") == [80, "", 50, 200, 50, 50]                       # too few mixed builders: all types
+    assert compare(5000, "f", "X") is None
+    assert compare(101, "f", "X")[2:4] == [51, 202]
 
 
-def test_share_of_homes_without_a_problem_is_a_minimum():
-    share = lambda h, cc=0, mi=0, ma=0: pdm.clean_share({"h": h, "cc": cc, "mi": mi, "ma": ma})
-    assert share(200) == 100 and share(200, 2, 1, 1) == pytest.approx(98) and share(3, 5) == 0
-
-
-def test_debts_dont_change_the_score():
-    rating, _, sb, _ = rate(own=stats(h=3000, owed=500000))
-    assert rating == sb["final"] == 4.5 and sb["rng"] == [4.0, 4.8] and sb["rec"] == 4.4
-    assert "adj" not in sb and "cap" not in sb
-
-
-def test_confidence_needs_a_narrow_range_and_enough_homes():
-    wr = lambda width, size: {"lo": 2.0, "hi": 2.0 + width, "size": size}
-    assert [pdm.confidence(wr(w, 5000)) for w in (1.4, 2.4, 3.0)] == [2, 1, 0]
-    assert pdm.confidence(wr(0.1, 60)) == 1 and pdm.confidence(wr(0.1, 10)) == 0
-
-
-def test_a_score_that_could_be_among_the_worst_or_the_best_is_uncertain():
-    assert pdm.unsure([1.2, 5.0]) and pdm.unsure([1.9, 4.0])
-    assert not pdm.unsure([2.0, 5.0]) and not pdm.unsure([1.2, 3.9])
-
-
-def test_group_record_used_when_own_record_is_thin():
-    rating, basis, sb, _ = rate(own=stats(h=0), group=stats(h=20000, cc=20, mi=10, ma=1))
-    assert basis == "g" and rating is not None and rating > 4
-    assert sb["h"] == 20000
-
-
-def test_own_record_preferred_when_large_enough():
-    _, basis, _, _ = rate(own=stats(h=pdm.MIN_OWN_HOMES), group=stats(h=20000))
-    assert basis == "o"
-
-
-# ---- licence and money warnings ----------------------------------------------------------------
 def test_clean_builder_has_no_warnings():
     assert warn(own=stats(h=3000), condos=[{"st": "Completed"}]) == (0, [], 0)
 
@@ -204,7 +174,6 @@ def test_group_debt_shows_when_the_groups_figures_are_used():
 
 
 def test_unrated_builders_still_get_warnings():
-    assert rate(own=None, wr=None)[0] is None
     flags, out, _ = warn(status="Unlicensed", charges=[{"s": "charged", "dd": "", "cd": "2026-06-23"}])
     assert flags & pdm.FLAG_CHARGED and out == [[pdm.WARN_SOME, "1 charge not yet resolved"]]
 
@@ -335,17 +304,18 @@ def test_build_end_to_end(tmp_path):
     meta = pdm.build(root=str(root), out_dir=str(out), today=TODAY, verbose=False)
     index = _index(out)
     assert meta["total"] == 7 and meta["licensed"] == 4 and meta["more"] == 2
-    assert index["B1"]["g"] == 1 and index["B1"]["un"] == "Big Group" and index["B1"]["r"] > 3.5
-    assert index["B2"]["r"] < 3 and index["B2"]["c"] == "Ajax"
-    assert index["B6"].get("few") == 1 and "r" not in index["B6"] and meta["fewLicensed"] == 1
+    assert index["B1"]["g"] == 1 and index["B1"]["un"] == "Big Group" and "r" not in index["B1"] and "few" not in index["B1"]
+    assert index["B2"]["r"] < index["B4"]["r"] <= index["900"]["r"] and index["B2"]["c"] == "Ajax"
+    assert index["B6"].get("few") == 1 and "r" not in index["B6"] and (meta["ratedLicensed"], meta["groupLicensed"], meta["fewLicensed"]) == (2, 1, 1)
     assert "r" not in index["B3"]  # no data -> not rated, never a free 5.0
     shard = json.load(open(out / "d" / f"{pdm.shard_of('B2'):02d}.json"))
     assert shard["B2"]["web"] == "http://www.solo.ca"                                            # the address that works
     b6, b3 = (json.load(open(out / "d" / f"{pdm.shard_of(i):02d}.json"))[i] for i in ("B6", "B3"))
     assert b6["wx"] == ["down", "https://tiny.ca"] and "web" not in b6
     assert b3["condos"][0]["st"] == pages.OLD and "ap" not in index["B3"]
-    assert shard["B2"]["sb"]["final"] == index["B2"]["r"]
-    assert shard["B2"]["sb"]["age"] == ["2026-12-20", 0]
+    assert {**shard["B2"]["sb"], "one": 0} == {"basis": "o", "h": 40, "cc": 6, "mi": 0, "ma": 0, "one": 0, "old": [12, 1, 2016]} and index["B2"]["y"] == 2026
+    b1 = json.load(open(out / "d" / f"{pdm.shard_of('B1'):02d}.json"))["B1"]["sb"]
+    assert b1["basis"] == "g" and b1["up"] == index["900"]["r"] and b1["h"] == 5000                              # no homes of its own: its group's, labelled
     assert shard["B2"]["old"] == [12, 1, 0, 0] and shard["B2"]["own"]["h"] == 40     # 2014-2015 shown apart, not in the totals
     assert shard["B2"]["yr"] == [[2016, 30, 0, 0, 0, 0], [2024, 10, 0, 6, 0, 0]]
 
@@ -429,6 +399,24 @@ def test_build_end_to_end(tmp_path):
     assert pdm.build(root=str(root), out_dir=str(out), today=TODAY, verbose=False, force=True)["licensed"] == 2
 
 
+def test_a_number_near_the_cut_keeps_what_was_published(tmp_path, monkeypatch):
+    _write(tmp_path / "fetch_manifest.json", {"_list": "2026-12-28T07:41:00Z"})
+    _write(tmp_path / "builders.json", [{"NAME": f"{i} Homes", "ACCOUNTNUMBER": i, "LICENSESTATUS": "Licensed"} for i in ("A", "B", "C")])
+    for i, problems in (("A", 0), ("B", 5), ("C", 40)):
+        _write(tmp_path / "Builder" / f"{i}.json", {"builderSummary": [{"LICENCE_STATUS": "Licensed", "SUMM_TOTAL": 500, "SUMM_CC": problems}]})
+    out = tmp_path / "out"
+    def built(b=None, method=pdm.RATING_METHOD):
+        if b:                                   # as if this was the last build
+            last = json.load(open(out / "index.json"))
+            next(x for x in last["b"] if x["id"] == "B")["r"], last["meta"]["method"] = b, method
+            _write(out / "index.json", last)
+        pdm.build(root=str(tmp_path), out_dir=str(out), today=TODAY, verbose=False)
+        return [_index(out)[i]["r"] for i in "ABC"]
+    assert built() == built() == built(2) == [4, 3, 2]                   # clearly in the middle, whatever it was before
+    monkeypatch.setattr(pdm.rm, "HOLD", 0.6)
+    assert built(2) == [4, 2, 2] and built(2, pdm.RATING_METHOD - 1) == [4, 3, 2]      # another method's number isn't held
+
+
 def test_link_people_marks_same_group_and_orders_by_severity():
     people_of = {"A": {"1": {"n": "Ann", "r": {"Director"}}, "2": {"n": "Bob", "r": {"Officer"}}},
                  "R": {"1": {"n": "Ann", "r": {"Director"}}},
@@ -461,21 +449,27 @@ def test_phoenix_links_need_a_record_dated_before_first_licence():
     assert pdm.phoenix_links("", rows, dates) == set()
 
 
-def test_rating_history_ignores_small_drift_and_replaces_same_day():
+def test_rating_history_replaces_the_same_day():
     h = {}
     snap = [3.5, 100, 1, 0, 0, 0, 0]
     assert pdm.update_rating_history(h, {"B1": snap, "B2": None}, "2024-01-28") == 1
-    assert pdm.update_rating_history(h, {"B1": [3.6] + snap[1:]}, "2026-12-21") == 0   # Ontario average drift
-    assert pdm.update_rating_history(h, {"B1": [3.8] + snap[1:]}, "2026-12-21") == 1   # a real move
-    assert pdm.update_rating_history(h, {"B1": [3.9, 120, 1, 0, 0, 0, 0]}, "2026-12-21") == 1  # rebuilt same day
-    assert pdm.update_rating_history(h, {"B1": [3.9, 120, 1, 0, 0, 0, 0]}, "2026-12-21") == 0  # nothing new: not counted
-    assert h == {"B1": [["2024-01-28"] + snap, ["2026-12-21", 3.9, 120, 1, 0, 0, 0, 0]]}
+    assert pdm.update_rating_history(h, {"B1": [4] + snap[1:]}, "2026-12-21") == 0             # only the method changed
+    assert pdm.update_rating_history(h, {"B1": [4, 120, 1, 0, 0, 0, 0]}, "2026-12-21") == 1
+    assert pdm.update_rating_history(h, {"B1": [3, 120, 1, 0, 0, 0, 0]}, "2026-12-21") == 1    # rebuilt same day
+    assert pdm.update_rating_history(h, {"B1": [3, 120, 1, 0, 0, 0, 0]}, "2026-12-21") == 0    # nothing new: not counted
+    assert h == {"B1": [["2024-01-28"] + snap, ["2026-12-21", 3, 120, 1, 0, 0, 0, 0]]}
     pdm.update_rating_history(h, {"B1": snap}, "2026-12-21")       # same day, back to the old values
     assert h["B1"] == [["2024-01-28"] + snap]
-    pdm.update_rating_history(h, {"B1": snap[:-1] + [256]}, "2026-12-28")   # a new red flag alone counts
+    pdm.update_rating_history(h, {"B1": snap[:-1] + [256]}, "2026-12-26")   # a new red flag alone counts
     assert len(h["B1"]) == 2
     pdm.update_rating_history(h, {"B1": snap}, "2026-01-01")       # older data never rewrites history
     assert len(h["B1"]) == 2 and pdm.rating_snapshot(None, None, 0) is None
+    now = [4] + snap[1:-1] + [256]
+    assert pdm.update_rating_history(h, {"B1": now}, "2027-01-04", {"B1": 4}) == 0             # 3.5 was scored another way
+    again = json.loads(json.dumps(h))
+    assert pdm.update_rating_history(again, {"B1": now}, "2027-01-04", {"B1": 5}) == 1         # but 5 was published last week
+    h["B1"][-1][:2] = ["2026-12-28", 5]
+    assert pdm.update_rating_history(h, {"B1": now}, "2027-01-04") == 1 and h["B1"][-1][:2] == ["2027-01-04", 4]      # a new number is news
 
 
 def test_condo_history_tracks_first_seen_of_each_status():
@@ -641,32 +635,10 @@ def test_status_history_records_changes_once():
     assert h["B2"] == [["Licensed", "2026-12-21"]]
 
 
-# ---- similar-builder ranks -------------------------------------------------------------------
+# ---- home types ------------------------------------------------------------------------------
 def test_peer_type():
     t = lambda fh, co: pdm.peer_type({"fh": fh, "co": co})
     assert (t(100, 0), t(90, 10), t(50, 50), t(5, 95), t(0, 0)) == ("f", "f", "m", "c", "m")
-
-
-def test_peer_ranks_compare_like_with_like():
-    # 40 mid-size freehold builders rated 2.0-3.95 (steps of 0.05), plus condo builders that must not count.
-    rows = [(f"F{i}", round(2 + i * 0.05, 2), 300, "f", True, 98.0 + i % 2) for i in range(40)]
-    rows += [(f"C{i}", 5.0, 300, "c", True, 100.0) for i in range(40)]
-    rows += [("small", 1.0, 49, "f", True, 50.0), ("big", 1.0, 5000, "f", True, 50.0)]
-    out = pdm.peer_ranks(rows)
-    assert out["F0"] == {"s": 1.0, "p": 0, "n": 39, "t": "f", "lo": 200, "hi": 1000, "med": 3.0, "ok": 98.5}
-    assert out["F39"]["p"] == 100 and out["F39"]["s"] == 5.0
-    assert out["C5"]["s"] == 3.0
-    assert out["C5"]["p"] == 50                     # all tied: the middle, not the bottom or the top
-    assert "small" not in out                       # too few homes to rank
-    assert "big" not in out                         # no peers its size
-
-
-def test_peer_ranks_fall_back_across_home_types_and_skip_group_rated():
-    rows = [(f"F{i}", 3.0, 100, "f", True, 99.0) for i in range(40)] + [("M", 4.0, 100, "m", True, 99.0), ("G", 2.0, 100, "f", False, 99.0)]
-    out = pdm.peer_ranks(rows)
-    assert out["M"]["t"] == "" and out["M"]["n"] == 40 and out["M"]["p"] == 100
-    assert out["G"]["n"] == 40 and out["G"]["p"] == 0       # ranked, but not a peer itself
-    assert out["F0"]["n"] == 39
 
 
 # ---- year-by-year figures ------------------------------------------------------------------------
@@ -729,7 +701,7 @@ def test_dropped_and_recovered_years_count_in_the_model_but_not_in_the_totals():
     assert out["h"] == 10 and out["cc"] == 0 and list(rows) == [2016, 2020]
     years = pdm.model_years(out, rows, 2027, [8, 0, 2, 0])
     assert years == {2014: [4, 0, 1, 0], 2015: [4, 0, 1, 0], 2016: [30, 1, 0, 0], 2020: [10, 0, 0, 0]}
-    assert 2014 not in pdm.model_years(dict(out, h=0), rows, 2027, [8, 0, 2, 0])    # nothing delivered since: not revived
+    assert pdm.model_years(dict(out, h=0), {}, 2027, [8, 0, 2, 0]) == {}            # nothing delivered since: not revived
 
 
 def test_remainder_of_the_2024_snapshot():
@@ -930,16 +902,20 @@ def test_report_matching_needs_two_signs():
 
 
 def test_project_verdicts():
-    good = {"id": "B1", "k": "b", "n": "Acme Homes", "st": "Licensed", "r": 3.5}
-    detail = {"sb": {"rng": [3, 4], "h": 500, "cc": 0, "mi": 1, "ma": 0}}
+    good = {"id": "B1", "k": "b", "n": "Acme Homes", "st": "Licensed", "r": 4, "h": 500}
+    detail = {"sb": {"basis": "o", "h": 500, "cc": 0, "mi": 1, "ma": 0}}
     def judged(b=good, d=detail, x=None, **kw):
         row = _project("Oak Towers", **kw)
         row[9] = x or {}
         return pages.verdict(row, pages.checks(row, b, d, "2026-12-21"))[0]
     assert judged() == "ok" and judged(st="Completed") == "info" and judged(st="Cancelled") == "bad"
     assert judged({**good, "st": "Expired"}) == "bad" and judged({**good, "st": "Expired"}, st="Completed") == "info"
-    assert judged({**good, "r": 1.5}) == "warn" and judged(d={**detail, "wn": [[2, "Insolvency proceeding under way"]]}) == "bad"
-    assert judged({**good, "r": 1.5, "wd": 1}, {"sb": {**detail["sb"], "rng": [1.2, 5]}}) == "ok"            # too uncertain to count against it
+    assert judged({**good, "r": 1}) == "warn" and judged({**good, "r": 2}) == "ok" and judged(d={**detail, "wn": [[2, "Insolvency proceeding under way"]]}) == "bad"
+    shell = {k: v for k, v in good.items() if k != "r"}                                             # no score of its own
+    up = lambda n: {"sb": {**detail["sb"], "basis": "g", "up": n}}
+    assert judged(shell, up(1)) == "warn" and judged(shell, up(2)) == "ok"
+    assert judged({**good, "r": 3}, {"sb": {**detail["sb"], "up": 1}}) == "ok"                         # its own record comes first
+    assert judged({**shell, "few": 1, "h": 9, "pb": 3}) == "warn" and judged({**shell, "few": 1, "h": 9, "pb": 2}) == "ok"
     r = lambda kind, same: {"r": [[kind, "2026-01-02", "https://gtapreconwatch.ca/project/oak/", same, "Oak"]]}
     assert judged(x=r("receivership", 1)) == "bad" and judged(x=r("receivership", 0)) == "warn" and judged(x=r("stalled", 1)) == "warn"
     old = _project("Oak Towers", st="Pending")
@@ -961,28 +937,64 @@ def test_project_page_names_match_the_app():
     assert json.loads(subprocess.check_output([node, "-e", js], text=True)) == [f"project/{pages.slug(n)}-abc123.html" for n in names]
 
 
-def _app(js, *parts):
+def _app(js, *parts, before=""):
     """Run a snippet with parts of the app's code: [from, up to] markers."""
     node = shutil.which("node")
     if not node:
         pytest.skip("node not installed")
     src = open(os.path.join(os.path.dirname(pdm.__file__), "docs", "app.js"), encoding="utf-8").read()
     code = "\n".join(src[src.index(a):src.index(b, src.index(a))] for a, b in parts)
-    return json.loads(subprocess.check_output([node, "-e", f"{code}\nconsole.log(JSON.stringify({js}))"], text=True))
+    return json.loads(subprocess.check_output([node, "-e", f"{before}\n{code}\nconsole.log(JSON.stringify({js}))"], text=True))
 
 
 def test_a_builders_verdict_is_the_same_in_the_app_and_on_its_page():
-    sb = {"h": 500, "cc": 0, "mi": 1, "ma": 0}
-    cases = [({"r": 3.5}, [3, 4], []), ({"r": 1.5}, [1.2, 2], []), ({"r": 1.5, "wd": 1}, [1.2, 5], []), ({"few": 1}, None, []),
-             ({"r": 3.5, "w": 1}, [3, 4], [[1, "Owes Tarion $1,834"]]), ({"r": 4.5, "w": 2}, [4, 5], [[2, "Insolvency proceeding under way"]]),
-             ({"r": 4.5, "w": 1, "st": "Licensed with Conditions"}, [4, 5], [[1, "Conditions on the licence"]])]
-    builders = [{"id": "B1", "k": "b", "n": "Acme Homes", "st": "Licensed", "_since": 2016, **b} for b, _, _ in cases]
-    app = _app(f"{json.dumps(builders)}.map(b => verdict(b).slice(0, 2))", ("const STATUS_TEXT", "const STATUS_GROUPS"),
-               ("function ratingLabel(", "// HCRA counts homes"), ("function verdict(b)", "// Licence and money problems are part"))
-    page = [pages.builder_html(b, {"sb": {**sb, "rng": rng} if rng else {}, "wn": wn}, []) for b, (_, rng, wn) in zip(builders, cases)]
+    sb = {"basis": "o", "h": 500, "cc": 0, "mi": 1, "ma": 0}
+    licensed = {"id": "B1", "k": "b", "n": "Acme Homes", "st": "Licensed", "_since": 2016, "h": 500}
+    cases = [({"r": 3}, {}, []), ({"r": 1}, {}, []), ({"r": 2}, {}, []), ({"few": 1}, {}, []), ({"few": 1, "h": 9, "pb": 3}, {}, []), ({"few": 1, "h": 9, "pb": 2}, {}, []),
+             ({"u": "G1", "h": 1}, {"basis": "g", "up": 1}, []), ({"u": "G2", "h": 1}, {"basis": "g", "up": 2}, []), ({"u": "G1", "r": 4}, {"up": 1}, []),
+             ({"r": 3, "w": 1}, {}, [[1, "Owes Tarion $1,834"]]), ({"r": 5, "w": 2}, {}, [[2, "Insolvency proceeding under way"]]),
+             ({"r": 5, "w": 1, "st": "Licensed with Conditions"}, {}, [[1, "Conditions on the licence"]])]
+    builders = [{**licensed, **b} for b, _, _ in cases]
+    parts = (("const STATUS_TEXT", "const STATUS_GROUPS"), ("const NUMBERS", "// HCRA counts homes"), ("function verdict(b)", "// Licence and money problems are part"))
+    groups = "const state = {byId: new Map([['G1', {r: 1}], ['G2', {r: 2}]])}, fmtN = String; const licensedNow = b => b.st.startsWith('Licensed');"
+    app = _app(f"{json.dumps(builders)}.map(b => verdict(b).slice(0, 2))", *parts, before=groups)
+    page = [pages.builder_html(b, {"sb": {**sb, **more}, "wn": wn}, []) for b, (_, more, wn) in zip(builders, cases)]
     assert [f'<div class="verdict {level}"><b>{html.escape(head)}</b>' in p for (level, head), p in zip(app, page)] == [True] * len(cases)
-    assert [level for level, _ in app] == ["ok", "warn", "ok", "ok", "warn", "bad", "warn"]
-    assert _app('verdict({k: "b", st: "Revoked"})[1]', ("const STATUS_TEXT", "const STATUS_GROUPS"), ("function verdict(b)", "// Licence and money problems are part")) == "Not licensed now"
+    assert [level for level, _ in app] == ["ok", "warn", "ok", "ok", "warn", "ok", "warn", "ok", "ok", "warn", "bad", "warn"]
+    assert _app('verdict({k: "b", st: "Revoked"})[1]', *parts, before=groups) == "Not licensed now"
+    assert _app("[NUMBERS.slice(1), MANY_PROBLEMS]", *parts, before=groups) == [[t[0].upper() + t[1:].replace(" builders", "") for t in pages.NUMBERS[1:]], pages.MANY_PROBLEMS]
+
+
+def test_a_plain_page_counts_problems_without_homes_and_never_ticks_a_groups_score():
+    text = lambda b, sb: pages.score_text({"k": "b", "st": "Licensed", "h": 0, **b}, {"cc": 0, "mi": 0, "ma": 0, **sb})
+    level, said = text({"few": 1, "pb": 26}, {"basis": "o", "h": 0, "cc": 20, "mi": 6})
+    assert level == "warn" and "20 conciliations, 6 paid claims, but no homes" in said
+    assert text({}, {"basis": "g", "h": 900, "up": 5})[0] == "info" and text({}, {"basis": "g", "h": 900, "up": 1})[0] == "warn"
+    assert text({"r": 5}, {"basis": "o", "h": 900})[0] == "ok" and text({"r": 5, "st": "Expired"}, {"basis": "o", "h": 900})[0] == "info"
+    assert "years before 2017" in text({"r": 2}, {"basis": "o", "h": 30, "old": [12, 1, 2017]})[1]
+
+
+def test_homes_of_dropped_years_still_count():
+    own, rows = stats(h=0), {2016: [30, 0, 2, 0, 0]}
+    assert pdm.model_years(own, rows, 2027, [12, 1, 0, 0]) == {2014: [6, .5, 0, 0], 2015: [6, .5, 0, 0], 2016: [30, 2, 0, 0]}
+    assert pdm.model_years(own, {}, 2027, [12, 1, 0, 0]) == {}
+
+
+def test_only_the_ends_are_coloured_and_only_with_a_licence():
+    b = lambda **kw: {"k": "b", "st": "Licensed", **kw}
+    rows = [b(r=1), b(r=2), b(r=4), b(r=5), b(r=5, st="Expired"), b(r=1, st="Revoked"), b(), {"k": "u", "st": "NULL/UMBRELLA", "r": 5}]
+    assert _app(f"{json.dumps(rows)}.map(scoreClass)", ("const NUMBERS", "// HCRA counts homes"), ("const licensedNow", "\n")) == [
+        "s-bad", "s-avg", "s-avg", "s-good", "s-avg", "s-avg", "s-none", "s-good"]
+
+
+def test_the_best_score_comes_first_then_the_longest_licensed():
+    b = lambda i, **kw: {"id": i, "n": i, "k": "b", "st": "Licensed", "h": 100, **kw}
+    found = [b("shell-of-5", u="G5"), b("new-5", r=5, y=2020), b("nothing"), b("old-5", r=5, y=1980, h=30), b("big-4", r=4, y=1976, h=9000), b("B-5", r=5), b("A-5", r=5), b("shell-of-2", u="G2"), b("ended-5", r=5, y=1976, st="Expired")]
+    order = lambda sort: _app(f"(l => (sortList(l, '{sort}'), l.map(b => b.id)))({json.dumps(found)})", ("const NUMBERS", "// HCRA counts homes"),
+                              ("function homesOf(", "// ---------- data"), ("const byName", "// ---------- list rendering"), ("const licensedNow", "\n"),
+                              before="const state = {byId: new Map([['G5', {r: 5}], ['G2', {r: 2}]])};")
+    assert order("rating-desc") == ["old-5", "new-5", "A-5", "B-5", "big-4", "shell-of-5", "shell-of-2", "nothing", "ended-5"]
+    assert order("rating-asc") == ["big-4", "old-5", "new-5", "A-5", "B-5", "shell-of-2", "shell-of-5", "nothing", "ended-5"]
 
 
 def test_a_search_puts_the_closest_name_first():
@@ -1350,8 +1362,8 @@ def test_community_rows():
     assert got[2:4] == ["Ajax", "282 Monarch Avenue"] and got[9]["at"] == [43.85, -79.04, "address"] and got[9]["h"]
     assert row("2026-12-27", "h", "ajax", "43.4, -80.4")[2:4] == ["", ""]                             # its map is somewhere else
     assert row("2026-12-27", "h", "niagara-on-the-lake", "")[2] == "Niagara-on-the-Lake" and row()[2] == "" and "h" not in row()[9]
-    good = {"id": "B1", "k": "b", "n": "Acme Homes", "st": "Licensed", "r": 3.5}
-    detail = {"sb": {"rng": [3, 4], "h": 500, "cc": 0, "mi": 1, "ma": 0}}
+    good = {"id": "B1", "k": "b", "n": "Acme Homes", "st": "Licensed", "r": 4, "h": 500}
+    detail = {"sb": {"basis": "o", "h": 500, "cc": 0, "mi": 1, "ma": 0}}
     verdict = lambda b=good, d=detail: pages.verdict(got, pages.checks(got, b, d, "2026-12-21"))[0]
     assert verdict() == "info" and verdict({**good, "st": "Expired"}) == "bad" and verdict(d={**detail, "wn": [[1, "Conditions on licence"]]}) == "warn"
 
