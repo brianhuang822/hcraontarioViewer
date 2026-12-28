@@ -19,10 +19,9 @@ It also reads yearly.json (homes and claims by calendar year, kept by scrape.py)
 Before writing anything it compares the new figures with the last build and stops with an
 error if the data looks broken (see sanity_problems); pass --force to override.
 
-The rating is this project's own calculation, NOT an HCRA rating. It is a statistical model of the
-warranty record plus a small allowance for years in business (rating_model.py), and peer_ranks turns it into a
-second score against similar builders. Shown next to them, never in them: licence and money problems as a warning
-level (warnings_for), Tarion's Homeowners' Choice Awards as a badge (awards.json, edited by hand) and Toronto
+The rating is this project's own calculation, NOT an HCRA rating: a whole number from 1 to 5 from a statistical
+model of the warranty record (rating_model.py). Shown next to it, never in it: the plain counts of builders of
+the same size (same_size), years in business, licence and money problems as a warning level (warnings_for), Tarion's Homeowners' Choice Awards as a badge (awards.json, edited by hand) and Toronto
 building orders and permits on condo projects (toronto_orders.py), reported trouble at projects (project_reports.py) and
 project locations (project_places.py). project_pages.py turns the result into the plain pages under docs/project and docs/builder.
 """
@@ -33,7 +32,6 @@ import json
 import math
 import os
 import re
-import statistics
 import sys
 import urllib.parse
 from datetime import date, datetime, timezone
@@ -53,7 +51,6 @@ UMBRELLA = "NULL/UMBRELLA"
 TARION_CONVICTION = "NULL/TarionConviction"
 
 # ---- rating parameters (documented on the site) -------------------------------------------
-MIN_OWN_HOMES = 25          # below this, prefer the related-group record when it is larger
 AVERAGE_TRIM = 0.001        # share of homes, with the worst records, left out of the displayed Ontario average
 RECENT_YEARS = 10
 OWED_BIG = 25000            # owed to Tarion at/above this AND ...
@@ -64,10 +61,10 @@ OWED_BIG_PER_HOME = 50      # ... at least this per home on record is a serious 
 # and conciliations are counted over the same years. The oldest year drops out every January.
 HOMES_WINDOW_YEARS = 10
 
-# "Similar builders" for the percentile shown beside a rating: same kind, home type and size band.
-PEER_BANDS = ((50, 200), (200, 1000), (1000, None))   # homes; smaller records say too little to rank
+# "Builders of the same size": independent ones (a group counts once) of the same home type with half to double the homes.
+SAME_SIZE = 2
 PEER_TYPE_SHARE = 0.9       # this share of one home type makes a builder "mostly" that type
-PEER_MIN = 30               # with fewer peers than this, compare across home types instead
+SAME_SIZE_MIN = 20          # with fewer than this, compare across home types instead
 
 FLAG_CONVICTED = 1
 FLAG_CHARGED = 2
@@ -115,16 +112,13 @@ TOWNS = "town_facts.json"               # property tax, growth and other facts a
 STATIONS = "transit_stations.json"      # stations, open or not yet, kept by hand (tools/transit_stations.py)
 HOME_TYPES = "project_types.json"       # what the homes are: apartments, townhouses, ... (project_types.py)
 BUILDER_PAGES = "builder_pages.json"   # the page on each builder's site that lists its homes (builder_pages.py)
-RATING_METHOD_SINCE = "2026-12-21"   # ratings saved in the history before this used an older method
-RATING_METHOD = 5                    # raise when the score's meaning changes, so watchlists can say so
+RATING_METHOD_SINCE = "2026-12-28"   # ratings saved in the history before this used an older method
+RATING_METHOD = 6                    # raise when the score's meaning changes, so watchlists can say so
 CONDO_HISTORY = "condo_history.json"
-RATING_MOVE_MIN = 0.25      # a rating move this big is recorded even if the inputs didn't change
 CONDO_UNCHANGED_YEARS = 2   # pending/in-progress projects unchanged this long are pointed out
 MOVERS_MIN_HOMES = 50       # Insights "biggest moves": own record of at least this many homes, then and now
-MOVERS_MIN_DELTA = 0.5
+MOVERS_MIN_DELTA = 2        # one number can be a tiny shift across a cut
 MOVERS_YEARS = 2             # ... comparing today with the end of the calendar year this many years back
-CONFIDENCE_WIDTHS = (1.5, 2.5)   # likely range at most this wide: high, medium confidence (else low)
-CONFIDENCE_HOMES = 100           # fewer homes than this (with related companies): medium confidence at most
 
 # ---- sanity checks before publishing ------------------------------------------------------------
 # A build is refused when a figure falls this far below the last published build: that is
@@ -243,23 +237,6 @@ def shard_of(key):
     return h % SHARDS
 
 
-def business_since(rows):
-    """{id: (first licence date, True if it's a related company's)} from [(id, group id, kind, first date)]: the
-    earliest first licence among a builder and its related companies. HCRA has 1900 where the date is unknown."""
-    ok = [(i, uid, kind, d) for i, uid, kind, d in rows if d and d >= "1950"]
-    group = {}
-    for _, uid, kind, d in ok:
-        if uid and kind == "b":
-            group[uid] = min(group.get(uid, d), d)
-    own = {i: d for i, _, _, d in ok}
-    out = {}
-    for i, uid, kind, _ in rows:
-        dates = [d for d in (own.get(i), group.get(i if kind == "u" else uid)) if d]
-        if dates:
-            out[i] = (min(dates), min(dates) != own.get(i))
-    return out
-
-
 def years_ago(iso, today):
     if not iso:
         return None
@@ -290,6 +267,14 @@ def summary_stats(s):
         "tab": round(tab, 2),
         "breach": round(breach, 2),
     }
+
+
+def fill_blank_group(group, companies):
+    """HCRA's record of some groups is blank although their companies have homes: add up the companies. True if it did."""
+    if not group or group["h"] or problem_count(group) or not any(c["h"] for c in companies):
+        return False
+    group.update({k: round(sum(c[k] for c in companies), 2) for k in group if k in companies[0]})
+    return True
 
 
 def mend_debt(group, companies):
@@ -501,8 +486,8 @@ def rating_snapshot(rating, own, flags):
 
 
 def update_rating_history(history, snaps, on):
-    """Append [date] + snapshot when an entity's inputs or warning flags change, or its rating moves
-    by RATING_MOVE_MIN or more (smaller moves are the Ontario average drifting, not news).
+    """Append [date] + snapshot when an entity's inputs, warning flags or number change. A different number
+    because the method changed isn't news: the row stays as it was until something else happens.
     A second build on the same date replaces that date's entry. Returns the number of entities updated."""
     n = 0
     for eid, snap in snaps.items():
@@ -520,22 +505,18 @@ def update_rating_history(history, snaps, on):
                     continue
                 n += 1
                 hist.pop()
-                if not hist or _rating_changed(hist[-1][1:], snap):
+                if not hist or _rating_changed(hist[-1], snap):
                     hist.append([on] + snap)
                 continue
-            if not _rating_changed(last[1:], snap):
+            if not _rating_changed(last, snap):
                 continue
         history.setdefault(eid, []).append([on] + snap)
         n += 1
     return n
 
 
-def _rating_changed(old, new):
-    if old[1:] != new[1:]:
-        return True
-    if (old[0] is None) != (new[0] is None):
-        return True
-    return old[0] is not None and abs(old[0] - new[0]) >= RATING_MOVE_MIN - 1e-9
+def _rating_changed(row, snap):
+    return row[2:] != snap[1:] or (row[0] >= RATING_METHOD_SINCE and row[1] != snap[0])
 
 
 def condo_key(name, addr):
@@ -584,8 +565,8 @@ def sanity_problems(meta, prev):
     """Reasons to refuse publishing this build, comparing it with the last published meta."""
     out = []
     lic = meta.get("licensed") or 0
-    # Builders with too little history to score still have a warranty record, so they count here.
-    recorded = lambda m: (m.get("ratedLicensed") or 0) + (m.get("fewLicensed") or 0)
+    # Builders without a number of their own can still have a warranty record, so they count here.
+    recorded = lambda m: sum(m.get(k) or 0 for k in ("ratedLicensed", "groupLicensed", "fewLicensed"))
     share = recorded(meta) / lic if lic else 0
     if lic >= 1000 and share < SANITY_MIN_RATED_SHARE:
         out.append(f"only {share:.0%} of licensed builders have a warranty record (expected at least {SANITY_MIN_RATED_SHARE:.0%})")
@@ -667,72 +648,19 @@ def population_rates(stats_iter):
     return {**out, "homes": homes}
 
 
-def warranty_result(model, eid, kind):
-    """The model's score for a builder ("b") or related-company group ("u"), "few" when there's too
-    little history to score (under rm.MIN_HISTORY homes delivered before this year, related companies
-    included, and no problems),
-    or None without any homes on record."""
-    if kind == "u":
-        if model.ghomes.get(eid, 0) <= 0:
-            return None
-        size, old, seen, post = model.ghomes[eid], model.gold[eid], model.goe[eid][0], model.group_posterior(eid)
-    else:
-        if eid not in model.records or model.size(eid) <= 0:
-            return None
-        g = model.records[eid][0]
-        size, old, seen = model.size(eid), model.old_homes(eid), model.oe[eid][0] + model.goe.get(g, (0, 0))[0]
-        post = model.posterior(eid)
-    if old < rm.MIN_HISTORY and not seen:
-        return "few" if size < rm.MIN_HISTORY else "new"      # "new": enough homes, but too recent to show problems
-    out = model.score(post, eid)
-    out["own"] = model.own_share(eid) if kind == "b" else None
-    out["size"] = old
-    return out
+def rate_entity(own, group, number, group_number):
+    """Returns (whose homes the figures shown are: "o" its own, "g" its group's or None, those figures or None).
+
+    A builder with a number shows its own record. One without shows its group's when that is larger."""
+    homes, more = (own or {}).get("h", 0), (group or {}).get("h", 0)
+    if homes and (number or more <= homes):
+        return "o", own
+    return ("g", group) if more else (None, None)
 
 
-def confidence(wr):
-    """0 low, 1 medium, 2 high, from how wide the likely range of the score is. With few homes a single
-    problem can decide the score, so those never get high confidence, however narrow the range."""
-    width = wr["hi"] - wr["lo"]
-    level = 2 if width <= CONFIDENCE_WIDTHS[0] else 1 if width <= CONFIDENCE_WIDTHS[1] else 0
-    return min(level, 0 if wr["size"] < rm.MIN_HISTORY else 1 if wr["size"] < CONFIDENCE_HOMES else 2)
-
-
-def unsure(rng):
-    """The likely range runs from "worse than most" (under 2) to "better than most" (4 or more), so the score
-    can't say on which side of the middle this builder belongs."""
-    return rng[0] < 2 and rng[1] >= 4
-
-
-def rate_entity(own, group, wr):
-    """Returns (rating or None, basis 'o'/'g'/None, breakdown dict or None, stats shown or None).
-
-    The rating is the model's score: the warranty record plus a small allowance for years in business. wr is
-    the warranty_result: the model's score, "few", "new" or None. The basis says whose homes the figures shown are: the builder's own, or its group's when it
-    has under MIN_OWN_HOMES itself."""
-    basis, stats = None, None
-    if own and own["h"] >= MIN_OWN_HOMES:
-        basis, stats = "o", own
-    elif group and group["h"] > (own["h"] if own else 0):
-        basis, stats = "g", group
-    elif own and own["h"] > 0:
-        basis, stats = "o", own
-    if stats is None or not isinstance(wr, dict):
-        return None, None, None, stats
-    r1 = lambda v: round(v, 1)
-    breakdown = {
-        "basis": basis,
-        "h": stats["h"], "cc": stats["cc"], "mi": stats["mi"], "ma": stats["ma"],
-        "x": round(wr["x"], 2),             # estimated problem rate, middle established builder = 1
-        "p": round(wr["p"]),                # % of established licensed builders with a worse record
-        "rec": r1(wr["rec"]),               # the score before the years-in-business points
-        "rng": [r1(wr["lo"]), r1(wr["hi"])],
-        "final": r1(wr["s"]),
-        "type": peer_type(stats),
-    }
-    if wr["own"] is not None:
-        breakdown["own"] = round(100 * wr["own"])   # % of the estimate that comes from its own record
-    return breakdown["final"], basis, breakdown, stats
+def problem_count(stats):
+    """Conciliations and paid claims, as HCRA lists them."""
+    return stats["cc"] + stats["mi"] + stats["ma"]
 
 
 def warnings_for(status, own, group, stats, charges, conditions, insolvency, condos, today):
@@ -810,47 +738,28 @@ def peer_type(stats):
     return "m"
 
 
-def clean_share(sb):
-    """The least % of homes that can have no problem on record: one home can have several."""
-    return max(0.0, 100 * (1 - (sb["cc"] + sb["mi"] + sb["ma"]) / sb["h"])) if sb["h"] else 100.0
+def same_size(units):
+    """Plain counts of independent builders of about the same size: no model, no weights.
 
-
-def peer_ranks(rows):
-    """Where each rating sits among similar builders.
-
-    rows: [(id, rating, homes, home type, counts as a peer, % of homes without a problem)]. Returns
-    {id: {"s": score against them, 1 to 5, 3 = the middle one, "p": % of peers rated lower (ties count half),
-    "n": peers, "t": home type or "" when compared across types, "lo"/"hi": size band, "med": the peers' median
-    rating, "ok": their average % of homes without a problem}}. Records under the smallest band get none."""
-    def band(h):
-        return next((b for b in PEER_BANDS if h >= b[0] and (b[1] is None or h < b[1])), None)
-    pools, clean = {}, {}
-    for eid, r, h, t, is_peer, ok in rows:
-        b = band(h)
-        if b and is_peer:
-            for key in ((b, t), (b, "")):
-                pools.setdefault(key, []).append(r)
-                clean.setdefault(key, []).append(ok)
+    units: {id: (homes, home type, problems)}. Returns a function (homes, type, id to leave out) ->
+    [builders compared, home type or "" when compared across types, fewest homes, most homes, problems of the middle
+    one, a quarter have at least this many], or None when there are too few."""
+    pools = {}
+    for i, (h, t, n) in units.items():
+        for key in (t, ""):
+            pools.setdefault(key, []).append((h, n, i))
     for v in pools.values():
         v.sort()
-    out = {}
-    for eid, r, h, t, is_peer, _ in rows:
-        b = band(h)
-        if not b:
-            continue
-        for key in ((b, t), (b, "")):
+
+    def compare(h, t, me):
+        lo, hi = math.ceil(h / SAME_SIZE), h * SAME_SIZE
+        for key in (t, ""):
             pool = pools.get(key, [])
-            n = len(pool) - (1 if is_peer else 0)     # everyone but this builder
-            if n < PEER_MIN:
-                continue
-            lower = bisect.bisect_left(pool, r)
-            ties = bisect.bisect_right(pool, r) - lower - (1 if is_peer else 0)
-            share = (lower + ties / 2) / n
-            out[eid] = {"s": round(1 + 4 * share, 1), "p": round(100 * share), "n": n, "t": key[1],
-                        "lo": b[0], "hi": b[1], "med": round(statistics.median(pool), 1),
-                        "ok": round(statistics.mean(clean[key]), 1)}
-            break
-    return out
+            v = sorted(n for _, n, i in pool[bisect.bisect_left(pool, (lo,)):bisect.bisect_left(pool, (hi + 1,))] if i != me)
+            if len(v) >= SAME_SIZE_MIN:
+                return [len(v), key, lo, hi, v[len(v) // 2], v[3 * len(v) // 4]]
+        return None
+    return compare
 
 
 def toronto_site(condo, sites):
@@ -1008,25 +917,29 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
     for e in entities:
         if e["uid"] and e["own"]:
             companies.setdefault(e["uid"], []).append(e["own"])
+    blank = [uid for uid, own in umbrella_stats.items() if fill_blank_group(own, companies.get(uid, []))]
     for uid, own in umbrella_stats.items():
         mend_debt(own, companies.get(uid, []))
     mended = [own["owed"] for own in umbrella_stats.values() if own and own.get("hcra")]
     log(f"Groups: HCRA's total owed to Tarion doesn't fit their companies' records for {len(mended)}, so the companies are added up")
+    log(f"Groups: HCRA's own record is blank for {len(blank)} with homes in their companies' records, so the companies are added up")
 
     # The warranty model (rating_model.py), today and as of a past year for the "biggest moves" list.
     by_group = {e["id"]: model_years(e["own"], e["yr"], list_year, older.get(e["id"])) for e in entities if e["k"] == "u"}
-    by_group = {g: y for g, y in by_group.items() if y}
+    by_group = {g: y for g, y in by_group.items() if y and g not in blank}       # the model adds those up itself, year by year
     by_builder = {}
     for e in entities:
         if e["k"] == "b":
             y = model_years(e["own"], e["yr"], list_year, older.get(e["id"]))
             if y or e["uid"] in by_group:
                 by_builder[e["id"]] = (e["uid"], y, e["st"].startswith("Licensed"))
-    since = business_since([(e["id"], e["uid"], e["k"], iso_date(e["summ"].get("HCRA_INITIALLICENSEDATE"))) for e in entities])
-    first_year = {i: decimal_year(d) for i, (d, _) in since.items()}
-    model = rm.Model(by_builder, by_group, decimal_year(list_date), first_year)
-    past = rm.Model(by_builder, by_group, float(list_year - MOVERS_YEARS + 1), first_year)
-    log(f"Rating model: {len(model.ref):,} established licensed builders")
+    model = rm.Model(by_builder, by_group, decimal_year(list_date))
+    past = rm.Model(by_builder, by_group, float(list_year - MOVERS_YEARS + 1))
+    # The numbers of the last build with this method: one only changes once the score is clearly past the cut.
+    published = [load_json(os.path.join(out_dir, f), {}) or {} for f in ("index.json", "index-more.json")]
+    last = {b["id"]: b.get("r") for f in published for b in f.get("b", ())} if (published[0].get("meta") or {}).get("method") == RATING_METHOD else {}
+    number_of = {e["id"]: rm.number(model.score(e["id"]), last.get(e["id"])) for e in entities if model.enough(e["id"])}
+    log(f"Rating model: {len(model.ref):,} independent builders, {len(number_of):,} builders and groups with a number")
 
     # People: links between builders through shared principals/directors/officers.
     people_of = {e["id"]: e["people"] for e in entities if e.get("people")}
@@ -1103,6 +1016,7 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
         log(f"Awards: {len(gone)} ids in {AWARDS} are no longer in HCRA's list: {', '.join(gone[:10])}")
 
     checked_links = load_json(os.path.join(root, LINKS), {}) or {}
+    yearly_of = {e["id"]: e["yr"] for e in entities}
     # Pass 2: rate, build outputs.
     index, shards = [], [dict() for _ in range(SHARDS)]
     for e in entities:
@@ -1111,8 +1025,8 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
         uname = text(s.get("UMBRELLA")) or (names.get(uid, "") if uid else "")
         group = umbrella_stats.get(uid) if uid else None
 
-        wr = warranty_result(model, e["id"], "u" if e["k"] == "u" else "b")
-        rating, basis, breakdown, stats = rate_entity(own, group, wr)
+        rating, group_rating = number_of.get(e["id"]), number_of.get(uid) if uid else None
+        basis, stats = rate_entity(own, group, rating, group_rating)
         flags, warn = warnings_for(e["st"], own, group, stats, e["charges"], e["conditions"],
                                    e["insolvency"], e["condos"], today)
         lk = links.get(e["id"], [])
@@ -1126,13 +1040,13 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
             flags |= FLAG_PERSON_CONVICTED
             warn.append([WARN_SOME, "A current principal, director or officer has a personal conviction"])
         first = iso_date(s.get("HCRA_INITIALLICENSEDATE"))
+        first = first if first >= "1950" else ""           # HCRA has 1900 where the date is unknown
         phx = phoenix_links(first, lk, pdates) if e["k"] == "b" else set()
         if phx:
             flags |= FLAG_PHOENIX
             warn.append([WARN_SOME, "First licensed after a linked builder's serious record"])
         snaps[e["id"]] = rating_snapshot(rating, own, flags)
 
-        basis_h = breakdown["h"] if breakdown and "h" in breakdown else (own["h"] if own else 0)
         entry = {"id": e["id"], "k": e["k"], "n": text(row.get("NAME")) or "Unknown", "st": e["st"]}
         op = text(row.get("OPERATINGNAME"))
         if op and op != entry["n"]:
@@ -1142,15 +1056,15 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
         city = clean_city(row.get("ADDRESS_2_CITY")) or clean_city(s.get("CITY"))
         if city:
             entry["c"] = city
-        if rating is not None:
+        if rating:
             entry["r"] = rating
-            entry["cf"] = confidence(wr)
-            if unsure(breakdown["rng"]):
-                entry["wd"] = 1      # the site greys the score out
-            if basis == "g":
-                entry["g"] = 1
-        elif wr in ("few", "new"):
-            entry["few"] = 1 if wr == "few" else 2      # some homes, but too few (1) or too new (2) for a score
+        else:
+            if own and problem_count(own):
+                entry["pb"] = problem_count(own)      # no number, so the list says what is on record
+            if stats and not group_rating:
+                entry["few"] = 1 if stats["h"] < rm.MIN_HISTORY else 2      # too few homes (1) or too new (2) for a number
+        if basis == "g":
+            entry["g"] = 1          # the figures shown are its group's
         entry["h"] = own["h"] if own else 0
         # The site takes it that a record with homes counts them from meta.homesSince, and one without
         # from its fetch year; s0 is the first year when that isn't so.
@@ -1158,7 +1072,7 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
         if old_copy and (e["yr"] is None) == bool(entry["h"]):
             entry["s0"] = (int(e["fx"][:4]) if e["yr"] is None else list_year) - HOMES_WINDOW_YEARS
         if basis == "g":
-            entry["gh"] = basis_h
+            entry["gh"] = group["h"]
         if stats and stats["h"]:
             entry["t"] = peer_type(stats)     # mostly freehold, mostly condo or mixed
         if flags:
@@ -1204,11 +1118,19 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
             detail["yr"] = [[y] + v[:5] for y, v in sorted(e["yr"].items()) if any(v[:5])]
             if own["h"] and older.get(e["id"]):
                 detail["old"] = older[e["id"]]     # 2014-2015: [homes, conciliations, minor, major]
-        if breakdown:
-            if e["id"] in since:
-                d, via = since[e["id"]]     # years in business, and 1 if counted from a related company's licence
-                breakdown["age"] = [d, int(model.years_in_business(e["id"]))] + ([1] if via and e["k"] != "u" else [])
-            detail["sb"] = breakdown
+        if stats:
+            sb = detail["sb"] = {"basis": basis, **{k: stats[k] for k in ("h", "cc", "mi", "ma")}}
+            who = uid if basis == "g" else e["id"]
+            if group_rating:
+                sb["up"] = group_rating          # its group's number
+            if rating and rm.number(model.score(who, 1), rating) != rating:
+                sb["one"] = rm.number(model.score(who, 1), rating)       # what one more problem would make it
+            before = older.get(who)
+            if before and (rating or group_rating) and (stats["h"] < rm.MIN_HISTORY or any(before[1:])):
+                sb["old"] = [before[0], sum(before[1:])]       # homes and problems of 2014-2015, counted but not in the figures
+            recent_homes = sum(v[0] + (v[1] if len(v) > 1 else 0) for y, v in (yearly_of.get(who) or {}).items() if y > list_year - 2)
+            if recent_homes * 2 > stats["h"]:
+                sb["new"] = 1        # most of its homes are too new to have shown their problems
         if warn:
             detail["wn"] = warn
         if stats and stats is group and group["owed"] > (own["owed"] if own else 0):
@@ -1243,20 +1165,24 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
             detail["sh"] = hist
         shards[shard_of(e["id"])][e["id"]] = detail
 
-    # How each rating compares with similar builders (licensed builders, or other groups for a group).
+    # Next to each number: the plain counts of independent builders of the same size and home type.
     by_id = {b["id"]: b for b in index}
     add_sale_links(index, lambda eid: shards[shard_of(eid)][eid], pages, checked_links)
-    for kind in ("b", "u"):
-        rows = []
-        for b in index:
-            sb = shards[shard_of(b["id"])][b["id"]].get("sb") if b["k"] == kind and "r" in b else None
-            if sb and (kind == "u" or b["st"].startswith("Licensed")):
-                # A company rated on its group's record is ranked, but isn't counted as a peer:
-                # one group's record would otherwise be counted once per project company.
-                rows.append((b["id"], b["r"], sb["h"], sb["type"], sb["basis"] == "o", clean_share(sb)))
-        for eid, rank in peer_ranks(rows).items():
-            shards[shard_of(eid)][eid]["sb"]["peer"] = rank
-            by_id[eid]["v"] = rank["s"]       # score against similar builders
+    stats_of = {e["id"]: e["own"] for e in entities if e["own"] and e["own"]["h"]}
+    compare = same_size({i: (stats_of[i]["h"], peer_type(stats_of[i]), problem_count(stats_of[i])) for i in model.independent if i in stats_of})
+    first_of = {}
+    for b in index:
+        sb = shards[shard_of(b["id"])][b["id"]].get("sb")
+        if sb and sb["h"] >= rm.MIN_HISTORY:
+            me = b["id"] if b["id"] in model.independent else b.get("u")
+            peers = compare(sb["h"], b["t"], me)
+            if peers:
+                sb["same"] = peers
+        if b.get("u") and b.get("y"):
+            first_of[b["u"]] = min(first_of.get(b["u"], 9999), b["y"])
+    for uid, year in first_of.items():
+        if uid in by_id:
+            by_id[uid]["y"] = year       # a group is as old as its oldest company
 
     # Ratings and warranty figures over time (written to disk only if the build passes its checks).
     for uid, own in umbrella_stats.items():
@@ -1356,10 +1282,9 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
         "total": len(index),
         "licensed": len(licensed),
         "ratedLicensed": len(rated_licensed),
+        "groupLicensed": sum(1 for b in licensed if "r" not in b and "r" in by_id.get(b.get("u"), {})),     # only its group has a number
         "fewLicensed": sum(1 for b in licensed if b.get("few")),
-        "unsure": sum(1 for b in licensed if b.get("wd")),     # scores shown in grey
-        "established": len(model.ref),
-        "medianLicensed": round(statistics.median(rated_licensed), 2) if rated_licensed else None,
+        "independent": len(model.ref),
         "statusCounts": dict(sorted(status_counts.items(), key=lambda kv: -kv[1])),
         "pop": {k: round(v * 100, 4) for k, v in pop.items() if k != "homes"},
         "popHomes": pop["homes"],
@@ -1368,10 +1293,9 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
         "awardSources": award_sources,
         "torontoOrders": city_orders.get("fetched", ""),
         "reports": reports.get("fetched", ""),
-        "params": {"minHistory": rm.MIN_HISTORY, "halfLife": rm.HALF_LIFE, "minOwnHomes": MIN_OWN_HOMES,
+        "params": {"minHistory": rm.MIN_HISTORY, "halfLife": rm.HALF_LIFE,
                    "recentYears": RECENT_YEARS, "owedBig": OWED_BIG, "owedBigPerHome": OWED_BIG_PER_HOME,
                    "homesSince": list_year - HOMES_WINDOW_YEARS,
-                   "ageTypical": round(statistics.median(model.ref_years)) if model.ref_years else None, "agePoints": rm.AGE_POINTS, "ageMax": rm.AGE_MAX,
                    "shards": SHARDS},
     }
 
@@ -1386,7 +1310,7 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
     first_load = [b for b in index if b["k"] == "u" or b["st"].startswith("Licensed")]
     later_load = [b for b in index if not (b["k"] == "u" or b["st"].startswith("Licensed"))]
     meta["more"] = len(later_load)
-    insights = build_insights(index, licensed, rating_movers(licensed, model, past, list_year - MOVERS_YEARS))
+    insights = build_insights(index, licensed, meta, rating_movers(licensed, model, past, list_year - MOVERS_YEARS))
 
     # Refuse to publish data that looks broken (a failed fetch, an API change) before writing anything.
     prev = (load_json(os.path.join(out_dir, "index.json"), {}) or {}).get("meta")
@@ -1430,7 +1354,7 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
         f"in a {size2:.1f} MB background index), {SHARDS} detail shards, {len(recent)} recent actions")
     log(f"History: {rating_changes:,} rating records and {condo_changes:,} condo statuses changed as of {list_date}")
     log(f"Licensed builders: {len(licensed)}, rated: {len(rated_licensed)}, too little history: {meta['fewLicensed']}, "
-        f"median rating {meta['medianLicensed']}")
+        f"{meta['groupLicensed']:,} more have a group with a number")
     lic_flags = {name: sum(1 for b in licensed if b.get("f", 0) & bit)
                  for name, bit in (("linked", FLAG_LINKED), ("personConvicted", FLAG_PERSON_CONVICTED),
                                    ("phoenix", FLAG_PHOENIX))}
@@ -1439,12 +1363,10 @@ def build(root=ROOT, out_dir=OUT_DIR, today=None, verbose=True, force=False):
     return meta
 
 
-def build_insights(index, licensed, movers=None):
+def build_insights(index, licensed, meta, movers=None):
     """Province-wide figures for the Insights page (licensed builders unless noted)."""
     rated = [b for b in licensed if "r" in b]
-    bins = [0] * 8   # 0.5-wide bins: [1.0,1.5) ... [4.5,5.0]
-    for b in rated:
-        bins[min(7, max(0, int((b["r"] - 1) / 0.5 + 1e-9)))] += 1
+    bins = [sum(b["r"] == n for b in rated) for n in range(1, 6)]
     flag_names = [("owes", FLAG_OWES), ("conditions", FLAG_CONDITIONS), ("convicted", FLAG_CONVICTED),
                   ("insolvent", FLAG_INSOLVENT), ("condo", FLAG_CONDO_CANCELLED), ("nop", FLAG_NOP),
                   ("charged", FLAG_CHARGED), ("linked", FLAG_LINKED), ("personConvicted", FLAG_PERSON_CONVICTED),
@@ -1458,25 +1380,23 @@ def build_insights(index, licensed, movers=None):
     cities = []
     for city, bs in by_city.items():
         rs = [b["r"] for b in bs if "r" in b]
-        cities.append([city, len(bs), len(rs), round(statistics.median(rs), 1) if rs else None,
+        cities.append([city, len(bs), len(rs), sum(r >= 4 for r in rs),
                        sum(1 for b in bs if b.get("f")), sum(b["h"] for b in bs)])
     cities.sort(key=lambda c: -c[1])
     years = {}
     for b in index:
         if b["k"] == "b" and b.get("y"):
             years[b["y"]] = years.get(b["y"], 0) + 1
-    conf = {name: sum(1 for b in rated if b.get("cf") == i) for i, name in enumerate(("low", "medium", "high"))}
     flagged = sum(1 for b in licensed if b.get("f", 0) & ~FLAG_BARRED)
-    few = sum(1 for b in licensed if b.get("few"))
-    return {"ratingBins": bins, "rated": len(rated), "few": few, "unrated": len(licensed) - len(rated) - few, "flagged": flagged,
+    few, only = meta["fewLicensed"], meta["groupLicensed"]
+    return {"ratingBins": bins, "rated": len(rated), "few": few, "groupOnly": only, "unrated": len(licensed) - len(rated) - few - only, "flagged": flagged,
             "serious": sum(1 for b in licensed if b.get("w") == WARN_SERIOUS),
             "flags": flags, "cities": cities[:40], "firstLicensed": sorted(years.items()),
-            "confidence": conf, "unsure": sum(1 for b in rated if b.get("wd")), "groupBasis": sum(1 for b in rated if b.get("g")),
             "movers": movers}
 
 
 def rating_movers(licensed, model, past, year, top=10):
-    """How licensed builders' scores moved since the end of `year`: the same
+    """Licensed builders whose number moved by MOVERS_MIN_DELTA or more since the end of `year`: the same
     method run on the record up to then. Only builders with MOVERS_MIN_HOMES+ homes of their own both
     then and now, so small samples don't dominate."""
     if not model.ref or not past.ref:
@@ -1484,11 +1404,11 @@ def rating_movers(licensed, model, past, year, top=10):
     rows = []
     for b in licensed:
         i = b["id"]
-        if "r" not in b or min(past.homes.get(i, 0), model.homes.get(i, 0)) < MOVERS_MIN_HOMES:
+        if "r" not in b or not past.enough(i) or min(past.homes.get(i, 0), model.homes.get(i, 0)) < MOVERS_MIN_HOMES:
             continue
-        was, now = (round(m.score(m.posterior(i), i)["s"], 1) for m in (past, model))
+        was, now = rm.number(past.score(i)), b["r"]
         rows.append([i, was, now, round(past.homes[i]), round(model.homes[i])])
-    move = lambda r: round(r[2] - r[1], 1)
+    move = lambda r: r[2] - r[1]
     up = sorted((r for r in rows if move(r) >= MOVERS_MIN_DELTA), key=lambda r: (-move(r), -r[4], r[0]))
     down = sorted((r for r in rows if move(r) <= -MOVERS_MIN_DELTA), key=lambda r: (move(r), -r[4], r[0]))
     return {"since": f"{year}-12-31", "n": len(rows), "up": len(up), "down": len(down), "minDelta": MOVERS_MIN_DELTA,

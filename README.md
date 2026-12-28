@@ -4,16 +4,15 @@ Live site: **https://brianhuang822.github.io/hcraontarioViewer/** (the path is c
 
 A static, dependency-free site for looking up Ontario new-home builders. It covers licence status,
 Tarion warranty record, convictions, HCRA Notices of Proposal, licence conditions, insolvency and
-cancelled condo projects, plus a transparent rating calculated from the warranty record and years in business. It also offers:
+cancelled condo projects, plus a transparent 1 to 5 score worked out from the warranty record. It also offers:
 
 - **One search** for builders and projects. Builders that aren't licensed now are listed too, below the licensed ones.
 - **A verdict first:** each profile opens with what to do (stop, check, or no warning found), and the details stay folded.
-- **Grey scores:** a score whose likely range runs from "worse than most" to "better than most" is marked as uncertain.
-  `tools/backtest.py` shows what grey scores meant in past years.
+- **A score that doesn't claim too much:** a whole number from 1 to 5 from the builder's own homes, only with enough of them, next to
+  a plain count for builders about that size. `tools/backtest.py` shows what each number meant in past years.
 - **Licence and money warnings:** a separate level (none, warning, serious) next to the score, never in it.
 - **Freehold/condo filter**, a badge for Tarion's **Homeowners' Choice Awards**, and **Check reviews** links
   that open a search on Google Maps, HomeStars and BBB (nothing is fetched or stored: their terms don't allow it).
-
 - **Deposit protection:** a calculator and guide to how much of a new-home deposit Tarion or the Condominium
   Act protects, with sign-up and claim deadlines. Nothing typed into it leaves the browser.
 - **People links:** builders that share a principal, director or officer (matched on HCRA's own person
@@ -23,15 +22,15 @@ cancelled condo projects, plus a transparent rating calculated from the warranty
   sharing their people already had a revocation, refusal, suspension, conviction or insolvency on file.
   Only shown when the data shows the order.
 - **Who built this condo?:** search all ~7,900 condo projects HCRA lists, by building, street or city.
-- **Watchlist:** follow builders on your device and see what changed (status, rating, warnings) since
+- **Watchlist:** follow builders on your device and see what changed (status, score, warnings) since
   your last visit. Stored in `localStorage` only.
-- **History:** licence status, rating, warranty figures, warnings and condo-project statuses, kept
+- **History:** licence status, score, warranty figures, warnings and condo-project statuses, kept
   whenever they change and seeded from the January 2024 snapshot in this repo's git history. Profiles
   show a "Record over time" table, the condo search can list projects with no status change in 2+
   years, and Insights lists the biggest changes over two years. Plus an
   [Atom feed](https://brianhuang822.github.io/hcraontarioViewer/feed.xml) of HCRA actions and licence changes.
 - **Year by year:** homes delivered and problems per calendar year on each profile.
-- **Insights:** rating distribution, warnings, and figures by city.
+- **Insights:** score distribution, warnings, and figures by city.
 - **Compare** up to 4 builders (shareable link), **CSV export**, typo-tolerant search, and print-friendly profiles.
 - **Fast first load:** licensed builders and groups (~0.25 MB gzipped) load first and the other ~38,600
   entries follow in the background.
@@ -52,7 +51,7 @@ cancelled condo projects, plus a transparent rating calculated from the warranty
 | `builders.json` | The full directory list (deduplicated). |
 | `fetch_manifest.json` | When each record was last fetched (`Builder/<id>`, `Builder/<id>#pdos` for its people list, `PDO/<person id>`); drives refresh scheduling and the "fetched on" dates in the UI. Each record gets a stable refresh age between half and all of `--max-age-days`, so refreshes spread across weekly runs. |
 | `status_history.json` | Licence status of every builder each time it changed, as first observed (seeded from the January 2024 snapshot). |
-| `rating_history.json` | Per builder: `[date, rating, homes, conciliations, minor, major, owed, flags]`, added when the figures or warnings change or the rating moves by 0.25+. Written by `process_data.py`; the 2024-01-28 rows were rebuilt from the `16a3f6e` snapshot. Rows before `RATING_METHOD_SINCE` used the previous rating method. |
+| `rating_history.json` | Per builder: `[date, score, homes, conciliations, minor, major, owed, flags]`, added when the figures, the warnings or the score change. Written by `process_data.py`; the 2024-01-28 rows were rebuilt from the `16a3f6e` snapshot. Rows before `RATING_METHOD_SINCE` used earlier scoring methods. |
 | `condo_history.json` | Per condo project (`name\|address`): `[status, first seen]`, added when the status changes. |
 | `tools/seed_history.py` | Rebuilds the January 2024 rows of both history files from the snapshot in git history (one-off; already run). |
 | `yearly.json` | Homes and claims by calendar year for every builder and group with a record: `[fetched, {year: [freehold, condo, conciliations, minor, major, minor $, major $]}]`. Refetched only when a record's totals stop matching it. **HCRA drops its oldest year each January; this file keeps it**, so don't rebuild it from scratch. |
@@ -69,14 +68,14 @@ cancelled condo projects, plus a transparent rating calculated from the warranty
 | `project_pages.py` → `docs/project/`, `docs/builder/`, `docs/towns/`, `docs/sitemap.xml` | Plain HTML pages that search engines can read: about 3,400 projects, 4,500 builders and one that compares towns. `process_data.py` calls it. Only pages whose facts changed are rewritten. |
 | `recent_actions.json` | HCRA's recent regulatory actions feed. |
 | `process_data.py` | Normalises the raw data (the API renamed many fields between 2024 and 2026), rates every entity, appends to the history files and writes `docs/data/`. Before writing, it compares the result with the last published build and stops (exit code 2, nothing written) if a key figure fell sharply. A project HCRA lists as pending or in progress whose builder's licence ended over 10 years ago is shown as an old record, not as active (`never_closed()` in `project_pages.py`). |
-| `rating_model.py` | The statistical part of the rating (standard library only). |
+| `rating_model.py` | The statistical part of the score (standard library only). |
 | `awards.json` | Tarion Homeowners' Choice Award winners and finalists, matched to HCRA ids by hand. **Edit it yourself when Tarion announces new ones** (each spring); nothing refreshes it. |
 | `tools/check_signals.py` | Tests the warnings and the award badge against what happened next, using the January 2024 snapshot in git history. |
 | `tools/fit_rating.py` | Works out the model's settings (`PARAMS`) from what happened after past years. Rerun about once a year. |
-| `tools/backtest.py` | Scores builders on data up to past years and checks what happened next, against the first method, with and without years in business. |
+| `tools/backtest.py` | Scores builders on data up to past years and checks what happened next. Prints the figures quoted on the site. |
 | `docs/deposit.js` | The deposit protection rules (limits, dates, sign-up deadline). **Recheck by hand when Regulation 892 or the Condominium Act changes**, along with the wording in the `view-deposits` section of `index.html`, then update `checked`. Next known date: January 1, 2028 (freehold cooling-off right). |
 | `docs/` | The site: `index.html`, `app.js`, `style.css`, `page.js` (adds the data's date to the plain pages), `vendor/` (Leaflet 1.9.4 for the map, BSD-2-Clause), `feed.xml`, `data/index.json` (meta + licensed builders and groups, ~0.25 MB gzipped), `data/index-more.json` (everyone else, loaded in the background), `data/d/NN.json` (64 lazily loaded detail shards), `data/p/NN.json` (people shards), `data/recent.json`, `data/projects.json`, `data/insights.json`. |
-| `tests/` | `pytest` suite for normalisation, rating rules, scraper planning, and the Python/JS shard-hash match. |
+| `tests/` | `pytest` suite for normalisation, scoring rules, scraper planning, and the Python/JS shard-hash match. |
 | `.github/workflows/refresh-data.yml` | Weekly scheduled refresh → rebuild → test → commit → request a Pages build. |
 
 ## Running it locally
@@ -95,37 +94,37 @@ cd docs && python -m http.server 8000   # open http://localhost:8000
 
 No third-party packages are needed except `pytest` for the tests.
 
-## The rating, briefly
+## The score, briefly
 
-Full write-up on the site under "How ratings work".
+Full write-up on the site under "How it works".
 
-1. **Warranty record** (`rating_model.py`). A builder's score is its rank among ~2,100 established
-   licensed builders (25+ homes before this year, with related companies): 5 is the best, **3 is the middle builder**,
-   1 is the worst. What gets ranked is an estimated rate of problems per home: chargeable
-   conciliations, minor claims and major structural claims (×2). A conciliation and a claim in the same year count once,
-   because Tarion often pays a claim for what a conciliation found.
+1. **The score** (`rating_model.py`) is a whole number from 1 to 5: a builder's rank among ~1,200 independent licensed
+   builders, where a group of related companies counts once. The best eighth get 5, the worst eighth 1, a quarter each
+   2, 3 and 4. What gets ranked is an estimated rate of problems per home: chargeable conciliations, minor claims and
+   major structural claims (×2). A conciliation and a claim in the same year count once, because Tarion often pays a claim
+   for what a conciliation found.
    - Each year's problems are compared with the homes likely to show problems that year (they surface
      1–2 years after delivery) at that year's Ontario rate. The worst 1% is left out of that rate, so one
      collapse doesn't lift everyone else.
    - A year's weight halves every 3 years.
-   - Short records borrow from the builder's related companies, then from Ontario's average
-     (Gamma–Poisson empirical Bayes). Company size isn't used, on purpose: it made the score slightly more accurate
-     at predicting later conciliations (0.69 against 0.67), but it marked small builders with clean records down for others'
-     problems, and part of the size gap may be how problems get recorded. Long records count less and less per home, because
-     builders change. The settings are the ones that best predicted the next two years (`tools/fit_rating.py`).
-   - Years in business add 0.1 points per 10 years (0.5 at most) before a final ranking, so 3 stays the middle.
-     This is a judgement call: longevity didn't predict warranty problems, and at this size it doesn't hurt either.
+   - Short records are pulled toward Ontario's average (Gamma–Poisson empirical Bayes). Long records count less and less
+     per home, because builders change. The settings are the ones that best predicted the next two years
+     (`tools/fit_rating.py`).
    - Homes and problems from 2014 on count, including years HCRA has dropped (`yearly.json`, `older_years.json`).
      The counts shown on profiles stay HCRA's own 11 years.
-   - Every score has a likely range (80%). Under 25 homes before this year with no problems is **too little history to
-     rate**. No homes at all is **Not rated**.
+   - A number only changes once the score is 0.1 past the cut, so builders at the edge don't flip each week. The last number
+     comes from the published `docs/data`, so a rebuild on the same files gives the same result.
+   - **Not in the score, on purpose:** decimals (scores closer than about a point were a coin flip between 1.5 and 3.5), company
+     size, years in business (no link with later warranty problems; shown as a fact, and used to order builders with the same
+     score), related companies' records, home type.
+   - `tools/backtest.py` prints the figures quoted on the site: what later happened to builders with each number, and what the
+     whole numbers cost in accuracy (0.60 against 0.64 with decimals).
    - Based on [George et al. on Medicare's Hospital Compare](https://arxiv.org/abs/1510.00842),
-     Christiansen & Morris (1997) and
+     Christiansen & Morris (1997), [Marshall & Spiegelhalter (1998)](https://pmc.ncbi.nlm.nih.gov/articles/PMC28567/) and
      [Pinquet et al. (2001)](https://ideas.repec.org/a/cup/astinb/v31y2001i02p337-348_00.html).
-     `tools/backtest.py` re-runs the test on past years.
-   - A **second score** (`peer_ranks`) ranks builders with 50+ homes against others of the same home type and size only.
-2. **Whose figures are shown.** A company with under 25 delivered homes that belongs to a larger
-   related-company group shows the group's figures (its home count is marked "(group)").
+2. **Whose homes.** Only its own, and at least 25 from before this year. A company with fewer has no score: its group's is shown
+   next to it, labelled as the group's. With too few homes in the whole group there is only the count. Next to every score is a plain
+   comparison (`same_size`): the problems of the middle independent builder with half to double the homes and the same home type.
 3. **Warnings are separate.** Barred status, HCRA Notices of Proposal, insolvency, recent convictions and large
    debts to Tarion are *serious*. Smaller debts, older convictions, open charges, licence conditions, cancelled
    condo projects and people links are a *warning*. None of them changes the score. As a set they didn't make its

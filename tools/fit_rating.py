@@ -5,12 +5,13 @@
     python tools/fit_rating.py 2019 2020 2021     # chosen cutoffs only
 
 For each cutoff the model sees only the years up to it, and is judged on the problems of the two years after
-(negative-binomial likelihood). One builder's collapse can't dominate: its later problems are capped at 10 or
+(negative-binomial likelihood). Only companies with enough homes for a number count. One builder's collapse can't dominate: its later problems are capped at 10 or
 5x the expected number, whichever is more. Standard library only, no network.
 
-"usual" is what a builder without any record averages (Ontario = 1). It is far above 1, because a few small
-builders have very bad records. It is only used here: leave it out and the fit stops trusting records to make up
-for it. Scores start everyone at Ontario's average instead, so that a short clean record isn't marked down for them.
+"usual" is the average rate of these builders when each counts the same, whatever its size (Ontario = 1). It is far
+above 1, because a few small builders have very bad records. It is only used here: leave it out and the fit stops
+trusting records to make up for it. Scores start everyone at Ontario's average instead, so that a short clean record
+isn't marked down for them.
 """
 
 import math
@@ -32,7 +33,7 @@ def outcomes(records, model, cut):
     out = {}
     for i, (_, y, _) in records.items():
         exp = sum(rm.at_risk(y, k) * level[k] for k in ahead)
-        if model.size(i) > 0 and exp >= 1e-6:      # new companies count too: their group's record is all there is
+        if model.enough(i) and exp >= 1e-6:
             out[i] = min(sum(rm.problems(y.get(k, zero)) for k in ahead), max(10, 5 * exp)), exp
     return out
 
@@ -41,10 +42,7 @@ def rows_for(records, groups, cutoffs):
     rows = []
     for cut in cutoffs:
         m = rm.Model(records, groups, cut + 1.0)
-        for i, (y, exp) in outcomes(records, m, cut).items():
-            (o, e), g = m.oe[i], records[i][0]
-            go, ge = m.goe.get(g, (o, e))
-            rows.append((o, e, max(go - o, 0), max(ge - e, 0), y, exp))
+        rows += [(*m.oe[i], y, exp) for i, (y, exp) in outcomes(records, m, cut).items()]
     return rows
 
 
@@ -57,11 +55,9 @@ def fit(records, groups, cutoffs=CUTOFFS, start=rm.PARAMS):
             return 1e18
         a, fade, s, usual = (exp(v) for v in p)
         total = 0.0
-        for o, e, go, ge, y, ex in rows:
-            d = 1 / (1 + ge / fade)
-            prior = (a + d * go) / (a / usual + d * ge)
+        for o, e, y, ex in rows:
             d = 1 / (1 + e / fade)
-            mu = ex * (a + d * o) / (a / prior + d * e)
+            mu = ex * (a + d * o) / (a / usual + d * e)
             total += s * log1p(mu / s)
             if y:
                 total -= lgamma(y + s) - lgamma(s) + y * log(mu / (s + mu))
