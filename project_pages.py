@@ -33,6 +33,7 @@ import toronto_orders as to
 
 SITE = "https://brianhuang822.github.io/hcraontarioViewer/"
 OBD = "https://obd.hcraontario.ca/profile/"
+REPO = "https://github.com/brianhuang822/hcraontarioViewer"
 NOT_LISTED = "Not in HCRA's list"
 MONTHS = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
 RECENT_YEARS = 10           # finished projects older than this get no page unless something is on record
@@ -574,6 +575,13 @@ FOOT = """<p class="fetch-note">From HCRA's public <a href="https://obd.hcraonta
 </body>
 </html>
 """
+def report(what, page):
+    """A public form on GitHub with the page filled in (.github/ISSUE_TEMPLATE/mistake.yml). Same as reportHtml() in the app."""
+    q = lambda t: urllib.parse.quote(t, safe="")
+    return (f'<p class="fetch-note">See a mistake here? <a href="{REPO}/issues/new?template=mistake.yml&amp;title={q(f"Mistake: {what}")}&amp;page={q(SITE + page)}" '
+            'rel="noopener nofollow">Report it</a>. Reports are public and need a free GitHub account.</p>\n')
+
+
 TORONTO_NOTE = ' Contains information licensed under the <a href="https://open.toronto.ca/open-data-licence/" rel="noopener">Open Government Licence – Toronto</a>.'
 RAIL_NOTE = ' Railway tracks: contains information licensed under the <a href="https://www.ontario.ca/page/open-government-licence-ontario" rel="noopener">Open Government Licence – Ontario</a>.'
 TORONTO = "20005"                               # its code
@@ -642,7 +650,7 @@ def project_html(row, b, d, others, today, builder_page="", near=None, towns=Non
 <h2>What the records say</h2>
 <ul class="checks">{rows}</ul>
 {f'<h2>What&#x27;s nearby</h2>{chr(10)}<ul class="checks">{"".join(item("info", h, t) for h, t in around)}</ul>{chr(10)}<p class="muted">Distances are in a straight line from the {"middle of the corner" if x["at"][2] == "corner" else "pin on the builder&#x27;s map" if x["at"][2] == "pin" else "address"}.</p>{chr(10)}' if around else ""}<div class="d-actions">{"".join(go)}</div>
-{ask}{town}{more}""" + FOOT.format(more=(TORONTO_NOTE if to.in_toronto(city) else PERMIT_NOTES.get(pt.city_of(city), "") if x.get("t", "  ")[1] == "p" else "") + sources + (TOWN_NOTE if facts else "") + (WATCH_NOTE if "r" in x else ""))
+{ask}{town}{more}""" + report(name, page_of(row)) + FOOT.format(more=(TORONTO_NOTE if to.in_toronto(city) else PERMIT_NOTES.get(pt.city_of(city), "") if x.get("t", "  ")[1] == "p" else "") + sources + (TOWN_NOTE if facts else "") + (WATCH_NOTE if "r" in x else ""))
 
 
 def builder_html(b, d, rows):
@@ -677,7 +685,7 @@ def builder_html(b, d, rows):
 <div class="verdict {level}"><b>{e(headline)}</b><p>{e(sentence)}</p></div>
 <ul class="checks">{items}</ul>
 <div class="d-actions">{link(f"../#/b/{urllib.parse.quote(b['id'])}", "See the full record", "btn primary")}{link(OBD + urllib.parse.quote(b["id"]), "Official HCRA profile ↗", "btn")}</div>
-{part("Condo projects pending or in progress", now[:40])}{part("Finished condo projects", then[:20])}""" + FOOT.format(more="")
+{part("Condo projects pending or in progress", now[:40])}{part("Finished condo projects", then[:20])}""" + report(f"{op or name} ({b['id']})", f"builder/{b['id']}.html") + FOOT.format(more="")
 
 
 def index_html(folder, title, about, intro, rows):
@@ -729,7 +737,7 @@ def towns_html(towns, listed):
 <li><strong>Household income and long commutes</strong> are from the 2021 census. Many people were working from home that May. The 2026 census figures come out in July and December 2027.</li>
 <li><strong>Crime index:</strong> Statistics Canada's crime severity index, which counts serious crimes for more. It's based on <a href="https://www150.statcan.gc.ca/n1/daily-quotidien/260722/dq260722a-eng.htm" rel="noopener">what police recorded</a> and jumps around in small towns. Places with many visitors look worse than they are for residents.</li>
 </ul>
-""" + FOOT.format(more=TOWN_NOTE)
+""" + report("Towns", "towns/") + FOOT.format(more=TOWN_NOTE)
 
 
 def write_pages(projects, index, detail_of, docs, since, today=None, near=None, towns=None):

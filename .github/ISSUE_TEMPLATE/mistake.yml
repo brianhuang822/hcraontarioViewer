@@ -1,0 +1,32 @@
+name: Report a mistake
+description: Something on the site is wrong, out of date, or a link is dead.
+title: "Mistake: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This report is public.** Please leave out phone numbers, e-mail addresses, home addresses and other personal details.
+
+        Licence, warranty and condo project records come from HCRA. If HCRA's own page has the same mistake, only HCRA can correct it, and this site then follows at a later weekly refresh.
+  - type: input
+    id: page
+    attributes:
+      label: Page
+      description: The address of the page with the mistake.
+      placeholder: https://brianhuang822.github.io/hcraontarioViewer/
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is wrong?
+      description: Quote the line if you can.
+    validations:
+      required: true
+  - type: textarea
+    id: right
+    attributes:
+      label: What should it say, and where can that be checked?
+      description: A link to an official page or document helps the most.
+    validations:
+      required: false

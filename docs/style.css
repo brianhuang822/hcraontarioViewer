@@ -264,6 +264,7 @@ details.d-sec > summary h3 { font-size: .95rem; font-weight: 600; }
 #view-recent .prose, .view.panel .prose { padding: 0; }
 #changesTbl { margin-bottom: 6px; }
 .prose h3 { margin-top: 1.4em; }
+.prose summary h3 { margin: 0; }
 .inline-filter { display: inline-flex; gap: 8px; align-items: center; font-size: .85rem; color: var(--ink-2); margin: 4px 0 12px; }
 .inline-filter input { font: inherit; padding: 6px 9px; border: 1px solid var(--hair); border-radius: 8px; background: var(--surface); color: var(--ink); }
 
