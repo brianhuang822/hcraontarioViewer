@@ -7,6 +7,7 @@ import re
 import shutil
 import subprocess
 import sys
+import urllib.parse
 from datetime import date
 
 import pytest
@@ -978,6 +979,27 @@ def test_homes_of_dropped_years_still_count():
     own, rows = stats(h=0), {2016: [30, 0, 2, 0, 0]}
     assert pdm.model_years(own, rows, 2027, [12, 1, 0, 0]) == {2014: [6, .5, 0, 0], 2015: [6, .5, 0, 0], 2016: [30, 2, 0, 0]}
     assert pdm.model_years(own, {}, 2027, [12, 1, 0, 0]) == {}
+
+
+def test_the_report_link_is_the_same_in_the_app_and_on_a_plain_page():
+    form = open(os.path.join(os.path.dirname(pdm.__file__), ".github", "ISSUE_TEMPLATE", "mistake.yml"), encoding="utf-8").read()
+    assert "id: page" in form and "This report is public" in form                                      # the field that the link fills in
+    b = {"id": "B1", "k": "b", "n": 'Mom & "Pop" <Homes>', "st": "Licensed", "_since": 2016, "h": 0}
+    page = html.unescape(re.search(r'<a href="([^"]+)" rel="noopener nofollow">Report it', pages.builder_html(b, {}, []))[1])
+    app = _app(f"reportHtml({json.dumps(b['n'] + ' (B1)')}, '#/b/B1')", ("function reportHtml", "// ---------- people"),
+               before="const location = {origin: 'https://brianhuang822.github.io', pathname: '/hcraontarioViewer/'}, esc = s => s.replaceAll('&', '&amp;').replaceAll('\"', '&quot;');")
+    fields = lambda url: urllib.parse.parse_qs(urllib.parse.urlsplit(url).query)
+    app = fields(html.unescape(re.search(r'href="([^"]+)"', app)[1]))
+    assert fields(page) == {"template": ["mistake.yml"], "title": ['Mistake: Mom & "Pop" <Homes> (B1)'], "page": [pages.SITE + "builder/B1.html"]}
+    assert app == {**fields(page), "page": [pages.SITE + "#/b/B1"]}
+
+
+def test_links_into_how_it_works_lead_somewhere():
+    docs = os.path.join(os.path.dirname(pdm.__file__), "docs")
+    home, app = (open(os.path.join(docs, f), encoding="utf-8").read() for f in ("index.html", "app.js"))
+    parts = set(re.findall(r'id="about-(\w+)"', home))
+    linked = set(re.findall(r'#/about/(\w+)"', app + home))
+    assert linked and linked <= parts
 
 
 def test_only_the_ends_are_coloured_and_only_with_a_licence():

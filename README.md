@@ -32,6 +32,7 @@ cancelled condo projects, plus a transparent 1 to 5 score worked out from the wa
 - **Year by year:** homes delivered and problems per calendar year on each profile.
 - **Insights:** score distribution, warnings, and figures by city.
 - **Compare** up to 4 builders (shareable link), **CSV export**, typo-tolerant search, and print-friendly profiles.
+- **Report a mistake:** every builder and project page links to a [public form](.github/ISSUE_TEMPLATE/mistake.yml) on GitHub with the page filled in.
 - **Fast first load:** licensed builders and groups (~0.25 MB gzipped) load first and the other ~38,600
   entries follow in the background.
 - **Safeguards:** a refresh whose numbers drop sharply isn't published, and the site says how old its

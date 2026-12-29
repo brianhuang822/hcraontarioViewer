@@ -591,7 +591,7 @@ function verdictSection(b, d) {
   }
   const list = items.map(([lv, t]) => `<li${lv === 2 ? ' class="serious"' : ''}>${esc(t)}${lv === 2 && b.w === 2 && items.some(x => x[0] === 1) ? ' <span class="muted">(serious)</span>' : ''}</li>`).join('');
   return `<section class="verdict ${level}" aria-label="In short"><b>${headline}</b><p>${esc(sentence)}</p>
-    ${list ? `<ul>${list}</ul><p class="fetch-note">${extra}${b.r || groupScore(b) ? "These don't change the score below. " : ''}<a href="#/about">What they mean</a></p>` : ''}</section>`;
+    ${list ? `<ul>${list}</ul><p class="fetch-note">${extra}${b.r || groupScore(b) ? "These don't change the score below. " : ''}<a href="#/about/warnings">What they mean</a></p>` : ''}</section>`;
 }
 function awardSection(b, d) {
   if (!d || !d.aw || !d.aw.length) return '';
@@ -677,7 +677,7 @@ function ratingSection(b, d) {
       ${up && !b.r ? `<div>Its related companies, ${groupLink}, score <b>${up} of 5</b>: ${NUMBERS[up].toLowerCase()}.</div>` : ''}${sb ? `<div class="clean">${cleanText(b, sb)}</div>` : ''}</div></div>
     ${count ? `<p class="basis">${count}</p>` : ''}${sb && sb.sum ? "<p class=\"basis\">HCRA's own record of the group is blank, so these figures are added up from its companies.</p>" : ''}${notes.map(t => `<p class="basis">${t}</p>`).join('')}`;
   if (!sb) return html + '</section>';
-  const why = `<p class="summary">${b.r || up ? `The score compares ${b.r ? 'its' : 'their'} problems with what Ontario builders averaged for as many homes of the same age, with recent years counting more, and ranks the result among ${fmtN(state.meta.independent)} independent builders. The best eighth get 5, the worst eighth 1, and a quarter each 2, 3 and 4.` : 'There is no score, but these are the plain figures.'} Company size, home type, reviews, and licence or money warnings aren't in it.</p>${rrBars(sb)}<p class="made-of"><a href="#/about">How scores work</a></p>`;
+  const why = `<p class="summary">${b.r || up ? `The score compares ${b.r ? 'its' : 'their'} problems with what Ontario builders averaged for as many homes of the same age, with recent years counting more, and ranks the result among ${fmtN(state.meta.independent)} independent builders. The best eighth get 5, the worst eighth 1, and a quarter each 2, 3 and 4.` : 'There is no score, but these are the plain figures.'} Company size, home type, reviews, and licence or money warnings aren't in it.</p>${rrBars(sb)}<p class="made-of"><a href="#/about/score">How scores work</a></p>`;
   return html + `<details class="why"><summary>${b.r || up ? 'Why this score' : 'The figures'}</summary>${why}</details></section>`;
 }
 
@@ -870,8 +870,15 @@ function detailBody(b, d) {
   if (kv.length) html += fold('Licence and contact', `<dl class="kv">${kv.map(([k, v]) => `<dt>${k}</dt><dd>${k.startsWith('First') || k.startsWith('Licence') ? esc(v) : v}</dd>`).join('')}</dl>`);
 
   html += `<p class="d-foot"><button type="button" class="btn small" data-unfold>Open every section</button> <button type="button" class="btn small" data-print>Print</button></p>
-    <p class="fetch-note">Details fetched from HCRA on ${esc(fmtDate(d.fx) || 'an unknown date')}. HCRA's official profile is always the authority.</p>`;
+    <p class="fetch-note">Details fetched from HCRA on ${esc(fmtDate(d.fx) || 'an unknown date')}. HCRA's official profile is always the authority.</p>
+    ${reportHtml(`${b.n} (${b.id})`, `#/b/${encodeURIComponent(b.id)}`)}`;
   return html;
+}
+
+// A public form on GitHub with the page filled in (.github/ISSUE_TEMPLATE/mistake.yml). Same as report() in project_pages.py.
+function reportHtml(what, hash) {
+  const url = `https://github.com/brianhuang822/hcraontarioViewer/issues/new?template=mistake.yml&title=${encodeURIComponent(`Mistake: ${what}`)}&page=${encodeURIComponent(new URL(hash, location.origin + location.pathname))}`;
+  return `<p class="fetch-note">See a mistake here? <a href="${esc(url)}" target="_blank" rel="noopener nofollow">Report it</a>. Reports are public and need a free GitHub account.</p>`;
 }
 
 // ---------- people ----------
@@ -1064,7 +1071,7 @@ function cityOrders(list) {
   return `<details class="orders"><summary>${list.length} Toronto building order${list.length === 1 ? '' : 's'}${open ? ` (${open === list.length ? '' : `${open} `}still open)` : ''}</summary>
     <ul>${list.map(([on, kind, done]) => `<li>${esc(fmtDate(on))}: ${esc(kind)}${done ? `, closed ${esc(fmtDate(done))}` : ', still open'}</li>`).join('')}</ul></details>`;
 }
-const CITY_ORDERS_NOTE = `<p class="fetch-note">Toronto building orders are written by city inspectors while a building permit is open. They're matched by street address, and an order doesn't say who was at fault. Not part of the score. <a href="#/about">More about them</a>. Contains information licensed under the <a href="https://open.toronto.ca/open-data-licence/" target="_blank" rel="noopener">Open Government Licence – Toronto</a>.</p>`;
+const CITY_ORDERS_NOTE = `<p class="fetch-note">Toronto building orders are written by city inspectors while a building permit is open. They're matched by street address, and an order doesn't say who was at fault. Not part of the score. <a href="#/about/orders">More about them</a>. Contains information licensed under the <a href="https://open.toronto.ca/open-data-licence/" target="_blank" rel="noopener">Open Government Licence – Toronto</a>.</p>`;
 // A project's own page. slug() in project_pages.py must give the same name.
 function projectPage(name, x) {
   if (!x || !x.h) return '';
@@ -1529,7 +1536,10 @@ function currentView() {
 function route() {
   const h = location.hash || '#/';
   const view = currentView();
+  const moved = $(`#view-${view}`).hidden;
   for (const v of VIEWS) $(`#view-${v}`).hidden = v !== view;
+  if (moved && state.byLink && !/^#\/b\//.test(h)) window.scrollTo(0, 0);      // Back and Forward keep their place
+  state.byLink = false;
   for (const a of $$('.tabs a')) {
     if (a.dataset.view === view) a.setAttribute('aria-current', 'page');
     else a.removeAttribute('aria-current');
@@ -1564,6 +1574,12 @@ function route() {
       }
       renderCompare();
     });
+  }
+  const about = view === 'about' && document.getElementById(`about-${h.split('/')[2]}`);      // #/about/warnings opens that part
+  if (about) {
+    about.open = true;
+    about.scrollIntoView();
+    $('summary', about).focus({ preventScroll: true });
   }
   const m = h.match(/^#\/b\/(.+)$/);
   if (m) {
@@ -1638,6 +1654,8 @@ function bind() {
     }, { rootMargin: '600px' }).observe($('#sentinel'));
   }
   document.addEventListener('click', e => {
+    const link = e.target.closest('a[href^="#/"]');
+    state.byLink = !!link && link.hash !== location.hash;
     const card = e.target.closest('.card');
     if (card) {
       state.lastFocus = card;
@@ -1674,7 +1692,7 @@ function bind() {
     if (e.target.closest('[data-print]')) return window.print();
     const unfold = e.target.closest('[data-unfold]');
     if (unfold) {
-      const all = $$('#dBody details'), open = all.some(x => !x.open);
+      const all = $$(`${unfold.dataset.unfold || '#dBody'} details`), open = all.some(x => !x.open);
       for (const x of all) x.open = open;
       unfold.textContent = open ? 'Close every section' : 'Open every section';
       return;
@@ -1694,7 +1712,7 @@ function bind() {
   const tabs = $('#moreTabs');           // the More menu closes when something else is tapped, or with Esc
   document.addEventListener('click', e => { if (tabs.open && (!tabs.contains(e.target) || e.target.closest('a'))) tabs.open = false; });
   let shut = [];                          // print a profile with every section open
-  window.addEventListener('beforeprint', () => { shut = $$('#dBody details:not([open])'); for (const x of shut) x.open = true; });
+  window.addEventListener('beforeprint', () => { shut = $$('#dBody details:not([open]), #view-about details:not([open])'); for (const x of shut) x.open = true; });
   window.addEventListener('afterprint', () => { for (const x of shut) x.open = false; });
   document.addEventListener('keydown', e => {
     if (e.key === 'Escape' && tabs.open) { tabs.open = false; $('summary', tabs).focus(); return; }
